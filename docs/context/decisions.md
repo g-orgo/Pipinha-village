@@ -391,3 +391,13 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - Preços das vagas do Cristal da Ambição e o ritmo de XP da Mercantil e das Especialidades.
 - Lista de mods "fora" da migração pode mudar conforme a checagem avança.
 - Os registros com **a portar** precisam de porta na 1.21.1 antes de valer.
+
+#### 2026-11-29: máquinas da Artesã sem a trava da Sala da Caldeira (pedido do dono)
+- **Causa**: Roda d'água, Roda d'água grande, Rolamento de moinho, Motor a vapor, Rolamento mecânico, Rolamento de relógio e Montador de carrinho pediam `boiler_room_complete`. A Society Trading tira a troca travada da lista (`ShopData.getFilteredTrades` antes da busca), então a busca não achava nada.
+- **Decisão**: as 7 trocas de `kubejs/data/society_trading/shops/librarian.json` ficam sem `stage_required`. Os preços não mudaram.
+
+#### 2026-11-29: RAM do pack (pedido do dono)
+- **Decisão**: ModernFix com `mixin.perf.dynamic_resources=true` (modelos sob demanda) e `mixin.perf.deduplicate_location=true` em `config/modernfix-mixins.properties`. Heap e flags da JVM ficam no perfil do CurseForge, que o dono ajusta (o launcher aberto sobrescreve `minecraftinstance.json`).
+- **Como medir**: F3 (linha "Mem", pico depois de uns 10 min andando) e Monitor do Sistema; `/spark heapsummary` para ver o que ocupa o heap.
+- **Reverter**: apagar as duas linhas do ModernFix se aparecer modelo ou textura errada.
+

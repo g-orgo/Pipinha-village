@@ -990,8 +990,6 @@
         "count": 14
       },
       "numismatics_cost": 896,
-      "stage_required": "boiler_room_complete",
-      "unlock_description": "jei.society_trading.boiler_room_complete",
       "trade_id": "librarian_water_wheel_for_crown"
     },
     {
@@ -1004,8 +1002,6 @@
         "count": 3
       },
       "numismatics_cost": 1536,
-      "stage_required": "boiler_room_complete",
-      "unlock_description": "jei.society_trading.boiler_room_complete",
       "trade_id": "librarian_large_water_wheel_for_crown"
     },
     {
@@ -1018,8 +1014,6 @@
         "count": 1
       },
       "numismatics_cost": 512,
-      "stage_required": "boiler_room_complete",
-      "unlock_description": "jei.society_trading.boiler_room_complete",
       "trade_id": "librarian_windmill_bearing_for_crown"
     },
     {
@@ -1056,8 +1050,6 @@
         "count": 2
       },
       "numismatics_cost": 1024,
-      "stage_required": "boiler_room_complete",
-      "unlock_description": "jei.society_trading.boiler_room_complete",
       "trade_id": "librarian_steam_engine_for_crown"
     },
     {
@@ -1346,8 +1338,6 @@
         "count": 3
       },
       "numismatics_cost": 1536,
-      "stage_required": "boiler_room_complete",
-      "unlock_description": "jei.society_trading.boiler_room_complete",
       "trade_id": "librarian_mechanical_bearing_for_crown"
     },
     {
@@ -1360,8 +1350,6 @@
         "count": 3
       },
       "numismatics_cost": 192,
-      "stage_required": "boiler_room_complete",
-      "unlock_description": "jei.society_trading.boiler_room_complete",
       "trade_id": "librarian_clockwork_bearing_for_crown"
     },
     {
@@ -1482,8 +1470,6 @@
         "count": 3
       },
       "numismatics_cost": 1536,
-      "stage_required": "boiler_room_complete",
-      "unlock_description": "jei.society_trading.boiler_room_complete",
       "trade_id": "librarian_cart_assembler_for_sun"
     },
     {

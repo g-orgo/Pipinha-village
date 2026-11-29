@@ -111,7 +111,7 @@ sturdy_farmland = "terra arada -> farmland, aspersores -> ar"
 
 O que foi feito em 2026-11-29 e ainda não foi visto no jogo?
 > Sunrise Gardening 1.4 (quebra de planta, colheita no clique e Ultimine sobre solo arado voltam a dropar), waypoints da 1.20.1 de volta no mapa do Solito (10, mais o "Revisitar aqui"), config do LSO da 1.20.1 ativo (correr não aquece mais), as 7 máquinas da Artesã sem a trava da Sala da Caldeira, `dialogshop` com log `[dialogshop]` e nova tentativa, e ModernFix com `dynamic_resources` e `deduplicate_location`.
-> **Ainda em aberto:** onde a água purificada parou em 16 (no save do Solito há uma pilha de 19, e nenhum mod limita o item); conferir texturas e modelos estranhos depois do `dynamic_resources`; ler `[dialogshop]` na próxima conversa com a Artesã na Feira do Livro.
+> **Ainda em aberto:** o frasco vazio (`minecraft:glass_bottle`) parando em 16: nenhum mod nem config do pack muda o stack dele (jars, configs e save conferidos); o script do pack agora fixa 64 e `kubejs/server_scripts/debug/bottleStackCheck.js` loga `[bottlestack]` no login com o limite real de cada pilha; conferir texturas e modelos estranhos depois do `dynamic_resources`; ler `[dialogshop]` na próxima conversa com a Artesã na Feira do Livro.
 
 O que foi feito em 2026-11-20 e 2026-11-21 e ainda não foi visto no jogo?
 > Ficou sem teste no jogo: caixas do capítulo "Companheiros" com o propósito de cada animal, doma universal de 61 animais, EMI na crafting station, saída e clique duplo da crafting station, tags de comida, câmera livre montada, roupas no Curios, temperatura segurada do LSO, skills do Puffish, hostis só fora da superfície, porta alta do Dramatic Doors e cidades no modo LEGACY do Lost Cities. O histórico de cada item está em `history.md`.

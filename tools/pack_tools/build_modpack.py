@@ -12,6 +12,7 @@ import argparse
 import fnmatch
 import os
 import shutil
+import subprocess
 import sys
 import time
 import zipfile
@@ -148,6 +149,14 @@ def main():
     too_big = [arc for full, arc, _ in entries if os.path.getsize(full) > MAX_BYTES]
     if too_big:
         print("ERROR files over 95 MB:", ", ".join(too_big))
+        return 1
+
+    # Every registered item must keep a working inventory icon (see docs/context/erros-comuns.md).
+    icons = subprocess.run([sys.executable, os.path.join(INSTANCE, "tools", "pack_tools", "item_icons",
+                                                         "check_item_icons.py")], capture_output=True, text=True)
+    if icons.returncode != 0:
+        print(icons.stdout[-3000:] + icons.stderr[-1000:])
+        print("ERROR item icon check failed: run tools/pack_tools/item_icons/check_item_icons.py --fix")
         return 1
 
     per_top, total = summarize(entries)

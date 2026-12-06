@@ -208,6 +208,8 @@ global.handleSpecialHarvest = (
     global.husbandryForagingDefinitions.forEach((definition) => {
       if (definition.animal.equals(type)) {
         definition.forages.forEach((forage) => {
+          if (forage.petOnly && plushieModifiers) return;
+          if (forage.tamedOnly && !plushieModifiers && !global.isTamedAnimal(target)) return;
           resolvedCount = forage.countMult;
           if (forage.stage && stages.has(forage.stage.name)) {
             resolvedCount = forage.stage.newCountMult;
@@ -396,7 +398,9 @@ global.getMagicShearsOutput = (level, target, player, plushieModifiers, stages) 
     .withParameter($LootContextParams.TOOL, player ? player.getMainHandItem() : Item.empty)
     .withLuck(player && !player.isFake() ? player.getLuck() : 0)
     .create($LootContextParamSets.ENTITY);
-  const droppedLoot = lootTable.getRandomItems(lootParams).toArray();
+  let lootList = lootTable.getRandomItems(lootParams);
+  if (!plushieModifiers && global.birdEggs[String(target.type)] && global.isTamedAnimal(target)) lootList.add(Item.of(global.birdEggs[String(target.type)]));
+  const droppedLoot = lootList.toArray();
   let harvestReady = hearts >= 5 && (freshAnimal || day > ageLastMagicHarvested);
   if (HUSBANDRY_OUTPUT_DEBUG) console.info(`[magicShears] target=${target.type} hearts=${hearts} mood=${mood} quality=${mood >= 160 ? global.getHusbandryQuality(hearts, mood) : 0} day=${day} last=${ageLastMagicHarvested} ready=${harvestReady} table=${lootTableId} tableDrops=${droppedLoot.length}`);
   let newLoot = [];

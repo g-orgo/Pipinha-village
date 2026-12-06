@@ -115,13 +115,14 @@ StartupEvents.registry("block", (e) => {
   createBoulder("blackstone");
   createBoulder("end_stone");
 
+  // KubeJS 2101: any keyed .texture(key, tex) switches the block model to block/cube, whose faces
+  // then have no texture; a single .texture(tex) gives cube_all (faces and particle).
   const createSkullVariant = (type, path) => {
     e.create(`society:skull_${type}`)
       .soundType("stone")
       .resistance(3600000)
       .requiresTool(true)
       .texture(path)
-      .texture("particle", path)
       .unbreakable()
       .tagBlock("society:skull_block");
   };
@@ -247,8 +248,7 @@ StartupEvents.registry("block", (e) => {
     .soundType("azalea_leaves")
     .hardness(1.0)
     .resistance(1.0)
-    .requiresTool(false)
-    .texture("particle", "herbalbrews:block/green_tea_leaf2");
+    .requiresTool(false);
 
   e.create("herbalbrews:rooibos_leaf_block")
     .texture("herbalbrews:block/green_tea_leaf2")
@@ -256,8 +256,7 @@ StartupEvents.registry("block", (e) => {
     .soundType("azalea_leaves")
     .hardness(1.0)
     .resistance(1.0)
-    .requiresTool(false)
-    .texture("particle", "herbalbrews:block/green_tea_leaf2");
+    .requiresTool(false);
 
   const createCrate = (type) => {
     e.create(`society:${type}_crate`)
@@ -296,8 +295,7 @@ StartupEvents.registry("block", (e) => {
     .soundType("azalea_leaves")
     .hardness(1.0)
     .resistance(1.0)
-    .requiresTool(false)
-    .texture("particle", "herbalbrews:block/green_tea_leaf1");
+    .requiresTool(false);
 
   // Decor
   e

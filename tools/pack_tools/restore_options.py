@@ -1,4 +1,4 @@
-"""Canonical options.txt for Sunlit Valley (owner-approved standard, 2026-10-26).
+"""Canonical options.txt for Pipinha's Village (owner-approved standard, last set 2026-12-06).
 
 options_canonical.txt holds the owner's ideal options.txt. When the game resets
 options (resource reload failure, CurseForge bug), the tracked lines below are
@@ -74,7 +74,7 @@ def apply():
     lines += [v for k, v in fixes.items() if k not in seen]
     with open(OPTIONS, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
-    print(f"restored {len(fixes)} lines (backup: sunlit_tools/options.before-restore.txt)")
+    print(f"restored {len(fixes)} lines (backup: tools/pack_tools/options.before-restore.txt)")
 
 
 def key_label(value):
@@ -89,8 +89,8 @@ def write_md():
     opts = dict(l.split(":", 1) for l in lines if ":" in l)
     packs = re.findall(r'"((?:[^"\\]|\\.)*)"', opts.get("resourcePacks", "[]"))
     out = ["# Backup das configurações (atalhos + resourcepacks + vídeo/geral)", "",
-           f"> Padrão definido pelo dono em 2026-10-26. Gerado em {time.strftime('%Y-%m-%d')} a partir de",
-           "> `sunlit_tools/options_canonical.txt` por `sunlit_tools/restore_options.py --md`.",
+           f"> Padrão definido pelo dono (última troca em 2026-12-05). Gerado em {time.strftime('%Y-%m-%d')} a partir de",
+           "> `tools/pack_tools/options_canonical.txt` por `tools/pack_tools/restore_options.py --md`.",
            "> Quando o options.txt for resetado por erro, restaurar com `restore_options.py --apply`",
            "> (jogo fechado). Para mudar o padrão: ajustar no jogo, fechar e rodar `--save` e `--md`.", "",
            "## Geral", ""]

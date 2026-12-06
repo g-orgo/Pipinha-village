@@ -1,5 +1,12 @@
 console.info("[SOCIETY] husbandryDefinitions.js loaded");
 
+global.birdEggs = {
+  "minecraft:chicken": "minecraft:egg",
+  "untitledduckmod:duck": "untitledduckmod:duck_egg",
+  "untitledduckmod:goose": "untitledduckmod:goose_egg",
+  "autumnity:turkey": "autumnity:turkey_egg",
+};
+
 const truffleForage = [
   {
     item: "society:truffle",
@@ -399,11 +406,21 @@ global.husbandryForagingDefinitions = [
     animal: "minecraft:chicken",
     forages: [
       {
+        item: "minecraft:egg",
+        countMult: 1,
+        chance: 1,
+        minHearts: 0,
+        hasQuality: true,
+        tamedOnly: true,
+        petOnly: true,
+      },
+      {
         item: "society:large_egg",
         countMult: 1,
         chance: 1,
         minHearts: 4,
         hasQuality: true,
+        tamedOnly: true,
       },
     ],
   },
@@ -411,11 +428,21 @@ global.husbandryForagingDefinitions = [
     animal: "untitledduckmod:duck",
     forages: [
       {
+        item: "untitledduckmod:duck_egg",
+        countMult: 1,
+        chance: 1,
+        minHearts: 0,
+        hasQuality: true,
+        tamedOnly: true,
+        petOnly: true,
+      },
+      {
         item: "society:large_duck_egg",
         countMult: 1,
         chance: 1,
         minHearts: 4,
         hasQuality: true,
+        tamedOnly: true,
       },
     ],
   },
@@ -423,11 +450,21 @@ global.husbandryForagingDefinitions = [
     animal: "untitledduckmod:goose",
     forages: [
       {
+        item: "untitledduckmod:goose_egg",
+        countMult: 1,
+        chance: 1,
+        minHearts: 0,
+        hasQuality: true,
+        tamedOnly: true,
+        petOnly: true,
+      },
+      {
         item: "society:large_goose_egg",
         countMult: 1,
         chance: 1,
         minHearts: 4,
         hasQuality: true,
+        tamedOnly: true,
       },
     ],
   },
@@ -435,11 +472,21 @@ global.husbandryForagingDefinitions = [
     animal: "autumnity:turkey",
     forages: [
       {
+        item: "autumnity:turkey_egg",
+        countMult: 1,
+        chance: 1,
+        minHearts: 0,
+        hasQuality: true,
+        tamedOnly: true,
+        petOnly: true,
+      },
+      {
         item: "society:large_turkey_egg",
         countMult: 1,
         chance: 1,
         minHearts: 4,
         hasQuality: true,
+        tamedOnly: true,
       },
       {
         item: "windswept:elder_feather",

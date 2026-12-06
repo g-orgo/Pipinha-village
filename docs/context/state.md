@@ -26,7 +26,7 @@ F6 = "em andamento"                    # 30 capítulos, ícones restaurados
 F7 = "em andamento"                    # society: VillageLoot, EmbersTextAPI
 F8 = "em andamento"                    # paletas e loot prontos; perfis e estruturas faltam
 F9 = "cópia convertida, validator PASS"# refeita após Botania, Fantasy's Furniture e Sunrise
-F10 = "pendente"                       # resource packs, FancyMenu, atalhos
+F10 = "em parte"                       # packs pesados desligados (2026-12-05); FancyMenu pendente
 F11 = "em parte"                       # main virou a 1.21.1 (2026-11-21); Modpack.zip novo pendente
 ```
 

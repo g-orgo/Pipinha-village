@@ -1,9 +1,9 @@
-"""Guarda da lista de resourcepacks do options.txt (Sunlit Valley).
+"""Guarda da lista de resourcepacks do options.txt (Pipinha's Village).
 
 Problema: as vezes o jogo cai numa corrida de threads (ConcurrentModificationException
 no ModelBakery, com o mixin do Jade no meio) durante a recarga de recursos; o fallback
 do jogo esvazia a selecao de packs e SALVA o options.txt com `resourcePacks:[]`. Na
-proxima abertura (inclusive via QuickPlay) os visuais somem (Excalibur, FreshAnimations...).
+proxima abertura (inclusive via QuickPlay) os visuais do pack somem.
 
 O que este script faz: vigia o options.txt e, se a linha resourcePacks aparecer vazia
 (`resourcePacks:[]`), recoloca a linha canonica (packs_canonical.txt). Qualquer outra
@@ -19,7 +19,7 @@ import sys
 import time
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-INSTANCE = os.path.dirname(BASE)
+INSTANCE = os.path.dirname(os.path.dirname(BASE))
 OPTIONS = os.path.join(INSTANCE, "options.txt")
 CANON_FILE = os.path.join(BASE, "packs_canonical.txt")
 INTERVAL = 5

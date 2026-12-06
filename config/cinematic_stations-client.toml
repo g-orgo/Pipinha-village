@@ -1,0 +1,59 @@
+#Stations this add-on brings to Cinematic Interactions. false = the block is left alone: it works as if
+#Cinematic weren't installed (its own window, or another mod such as Hands-On takes it).
+[modded]
+	#farmersdelight:cooking_pot
+	cooking_pot = true
+	#minersdelight:copper_pot
+	copper_pot = true
+	#culturaldelights:oven
+	cultural_oven = true
+	#culturaldelights:vat
+	cultural_vat = true
+
+#Cinematic's own stations. false = the block is left alone (Cinematic doesn't touch it at all), unlike
+#Cinematic's own scene toggles in cinematic-client.toml, which open the plain window instead.
+[vanilla]
+	#minecraft:crafting_table
+	crafting_table = true
+	#minecraft:furnace
+	furnace = true
+	#minecraft:smoker
+	smoker = true
+	#minecraft:blast_furnace
+	blast_furnace = true
+	#minecraft:enchanting_table
+	enchanting_table = true
+	#minecraft:anvil, minecraft:chipped_anvil, minecraft:damaged_anvil
+	anvil = true
+	#minecraft:grindstone
+	grindstone = true
+	#minecraft:smithing_table
+	smithing_table = true
+	#minecraft:stonecutter
+	stonecutter = true
+	#minecraft:loom
+	loom = true
+	#minecraft:cartography_table
+	cartography_table = true
+	#minecraft:brewing_stand
+	brewing_stand = true
+	#minecraft:crafter
+	crafter = true
+	#minecraft:campfire, minecraft:soul_campfire
+	campfire = true
+	#minecraft:lectern
+	lectern = true
+	#minecraft:beacon
+	beacon = true
+	#minecraft:jukebox
+	jukebox = true
+	#minecraft:chiseled_bookshelf
+	chiseled_bookshelf = true
+
+[compat]
+	#When Hands-On Vanilla or Hands-On Delight is installed, leave alone every station it has turned on
+	#in its own config (handson_vanilla.properties, handson_delight.properties), so Hands-On works them.
+	#Turn a station off there to get the Cinematic scene back for it.
+	handsOnDefers = true
+	#More blocks to leave alone: block ids ("mymod:my_table") or block tags ("#mymod:tables").
+	leaveAlone = []

@@ -23,7 +23,7 @@ particles:0
 reducedDebugInfo:false
 renderClouds:"false"
 renderDistance:9
-simulationDistance:10
+simulationDistance:12
 screenEffectScale:1.0
 soundDevice:""
 autoJump:false
@@ -48,7 +48,7 @@ mouseSensitivity:0.3204225352112676
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","mod/punchy:resourcepacks/punchy","file/pipinha_overrides.zip","file/glow_up-1.0-1.21.zip","file/MobCrates_26.3_v2.4.zip","file/JadeStardewValleyTheme.zip","file/Stardew_plaques v1.0.zip","file/Better_Cats_V0.09.zip","file/DerpWood.zip","file/Create_Style_for_Refined_Storage.zip","moonlight:merged_pack","food_dynamic","generated/fragmentum_layer","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/CreateSophBackpacks.zip","file/EatAnimation Farmer\u0027s Delight\u0027s Compat 1.20-26.x.zip","file/Enhanced Audio Ambience r2.zip","file/Excalibur Sophisticated v1.2.zip","file/Excalibur Tom\u0027s Simple Storage 1.3.zip","file/Excalibur_Create-6 Addon_NeoForge_v2.32.zip","file/Excalibur_Lootr_v1.1.zip","file/Excalibur_Supplementaries_1.0_1.21.1.zip","file/Excalibur_Twigs_0.2_1.20.1.zip","file/Excalibur_V26.3_01.zip","file/Excalibur_Vinery_0.3_1.20.1.zip","file/Fancy Crops v1.3.zip","file/FarnersDelightExcaliburSupport_1.21.1.zip","file/FreshAnimations_v1.10.4.zip","file/SocietyCoins.zip","file/excalibur_ftbsuite.zip","vinery:bushy_leaves","eatinganimations_compat","scholar:colored_books","supplementaries:darker_ropes","file/Fairy Wings Elytra.zip","file/Lopy-Create-Pipez.zip","file/updated_aquaculture-1.1.zip","file/FA+Classic_Horses-v1.5.zip","vanillabackport:freshly_animated","file/Fluid-Foolish-1.0.1.zip"]
+resourcePacks:["vanilla","vanillabackport","pamhc2trees","minecraft","mod_resources","mod/punchy:resourcepacks/punchy","file/pipinha_overrides.zip","file/glow_up-1.0-1.21.zip","file/MobCrates_26.3_v2.4.zip","file/JadeStardewValleyTheme.zip","file/Stardew_plaques v1.0.zip","file/Better_Cats_V0.09.zip","file/DerpWood.zip","file/Create_Style_for_Refined_Storage.zip","moonlight:merged_pack","generated/fragmentum_layer","file/CreateSophBackpacks.zip","file/EatAnimation Farmer\u0027s Delight\u0027s Compat 1.20-26.x.zip","file/Enhanced Audio Ambience r2.zip","file/SocietyCoins.zip","vinery:bushy_leaves","eatinganimations_compat","scholar:colored_books","supplementaries:darker_ropes","file/Fairy Wings Elytra.zip","file/Lopy-Create-Pipez.zip","file/updated_aquaculture-1.1.zip","vanillabackport:freshly_animated","file/Fluid-Foolish-1.0.1.zip","mod/culturaldelights:resourcepacks/supplementaries","file/§l3D§f+Ladders+v1.2(mc-1.21).zip","file/FA+Classic_Horses-v1.5.zip","file/FA-Objects-v2.1.3.zip","file/FreshAnimations_v1.10.4.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -66,7 +66,7 @@ chatHeightFocused:1.0
 chatDelay:0.0
 chatHeightUnfocused:0.4375
 chatScale:1.0
-chatWidth:1.0
+chatWidth:0.4647887323943662
 notificationDisplayTime:1.0
 useNativeTransport:true
 mainHand:"right"
@@ -105,7 +105,7 @@ key_key.command:key.keyboard.slash
 key_key.socialInteractions:key.keyboard.unknown
 key_key.screenshot:key.keyboard.f2
 key_key.togglePerspective:key.keyboard.f5
-key_key.smoothCamera:key.keyboard.unknown
+key_key.smoothCamera:key.keyboard.world.1
 key_key.fullscreen:key.keyboard.f11
 key_key.spectatorOutlines:key.keyboard.unknown
 key_key.swapOffhand:key.keyboard.f
@@ -248,15 +248,16 @@ key_placebo.toggleWings:key.keyboard.keypad.8
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.unknown
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
 key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.z:ALT
-key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.carry.desc:key.keyboard.left.shift
 key_key.hypertube.tube_escape:key.keyboard.left.shift
 key_key.moreoverlays.lightoverlay.desc:key.keyboard.f7
 key_key.moreoverlays.chunkbounds.desc:key.keyboard.f9
+key_key.pipinha_freelook.free_look:key.keyboard.left.alt
 key_keyinfo.copycats.fill_copycat:key.keyboard.left.alt
 key_key.toastcontrol.clear:key.keyboard.j
 key_key.buildinggadgets2.settings_menu:key.keyboard.g
@@ -349,12 +350,12 @@ key_key.spatial-gui.toggle_mouse_free:key.keyboard.left.alt
 key_key.spatial-gui.open_profile_picker:key.keyboard.grave.accent
 key_key.observable.profile:key.keyboard.unknown
 key_key.createrailwaysnavigator.route_overlay_options:key.keyboard.unknown
-key_key.ftbultimine:key.keyboard.grave.accent
-key_ftbultimine.change_shape.next:key.keyboard.up
-key_ftbultimine.change_shape.prev:key.keyboard.down
 key_key.findme.search:key.keyboard.y
 key_key.findme.pull_one:key.keyboard.keypad.0
 key_key.findme.pull_stack:key.keyboard.keypad.1
+key_key.ftbultimine:key.keyboard.grave.accent
+key_ftbultimine.change_shape.next:key.keyboard.up
+key_ftbultimine.change_shape.prev:key.keyboard.down
 key_key.ftbteams.open_gui:key.keyboard.unknown
 key_key.ftbchunks.map:key.keyboard.m
 key_key.ftbchunks.toggle_minimap:key.keyboard.unknown
@@ -404,6 +405,7 @@ key_desc.seasonhud.keybind.options:key.keyboard.unknown
 key_key.smallships.ship_sail:key.keyboard.unknown
 key_key.smallships.cannon_barrel_enter:key.keyboard.f
 key_key.kubejs.kubedex:key.keyboard.unknown
+key_autohidehud.keybindings.revealkey:key.keyboard.r
 key_key.openManual:key.keyboard.f1
 key_key.toolbelt.open:key.keyboard.unknown
 key_key.toolbelt.cycle.left:key.keyboard.unknown
@@ -451,6 +453,15 @@ key_key.botania_corporea_request:key.keyboard.unknown
 key_key.aero_cam_sync.toggle:key.keyboard.unknown
 key_key.aero_cam_sync.open_config:key.keyboard.unknown
 key_key.aero_cam_sync.add_mainhand_item_client:key.keyboard.unknown
+key_key.climbable_ropes.lock_rope_camera:key.keyboard.left.alt
+key_key.let_it_walk.raise:key.keyboard.x
+key_key.let_it_walk.lower:key.keyboard.z
+key_key.let_it_walk.lean:key.keyboard.left.alt
+key_key.let_it_walk.flight:key.keyboard.g
+key_key.let_it_walk.dash:key.keyboard.f
+key_key.let_it_walk.grab:key.keyboard.r
+key_key.let_it_walk.crab:key.keyboard.v
+key_key.let_it_walk.lean_mode:key.keyboard.tab
 key_key.pickup.item:key.keyboard.unknown
 key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
 key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.j

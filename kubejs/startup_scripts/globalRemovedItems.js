@@ -516,6 +516,8 @@ global.removedItems = [
   "unusualfishmod:depth_scythe",
   "unusualfishmod:ripsaw",
   "farm_and_charm:feeding_trough",
+  // Automatic egg farm: eggs only come from tamed birds (petting, Magic Shears).
+  "farm_and_charm:chicken_coop",
   "minecraft:milk_bucket",
   "minecraft:milk",
   "meadow:wooden_milk_bucket",

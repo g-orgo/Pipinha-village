@@ -1,3 +1,6 @@
 {
-  "parent": "society:block/kubejs/ribbit_hut/bottom_front_center"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "society:item/ribbit_hut_item"
+  }
 }

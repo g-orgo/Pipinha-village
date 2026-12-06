@@ -1,3 +1,6 @@
 {
-  "parent": "society:block/kubejs/drinks/ancient_vespertine"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "society:item/drinks/laputa_franc"
+  }
 }

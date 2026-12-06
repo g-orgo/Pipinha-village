@@ -128,6 +128,7 @@ ServerEvents.recipes((e) => {
     "unusualfishmod:ancient_weapon_smithing_template",
     "minecraft:milk_bucket",
     "farm_and_charm:feeding_trough",
+    "farm_and_charm:chicken_coop",
     "farm_and_charm:pitchfork",
     "meadow:wooden_milk_bucket",
     "meadow:wooden_sheep_milk_bucket",

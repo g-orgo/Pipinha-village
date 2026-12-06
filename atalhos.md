@@ -1,7 +1,7 @@
 # Backup das configurações (atalhos + resourcepacks + vídeo/geral)
 
-> Padrão definido pelo dono em 2026-10-26. Gerado em 2026-11-18 a partir de
-> `sunlit_tools/options_canonical.txt` por `sunlit_tools/restore_options.py --md`.
+> Padrão definido pelo dono (última troca em 2026-12-05). Gerado em 2026-12-06 a partir de
+> `tools/pack_tools/options_canonical.txt` por `tools/pack_tools/restore_options.py --md`.
 > Quando o options.txt for resetado por erro, restaurar com `restore_options.py --apply`
 > (jogo fechado). Para mudar o padrão: ajustar no jogo, fechar e rodar `--save` e `--md`.
 
@@ -10,7 +10,7 @@
 - lang: `en_us`
 - guiScale: `3`
 - renderDistance: `9`
-- simulationDistance: `10`
+- simulationDistance: `12`
 - graphicsMode: `1`
 - maxFps: `260`
 - gamma: `0.0`
@@ -21,51 +21,44 @@
 - chatVisibility: `0`
 - mouseSensitivity: `0.3204225352112676`
 
-## Resource packs (41, base em cima, topo embaixo)
+## Resource packs (34, base em cima, topo embaixo)
 
 1. `vanilla`
-2. `mod_resources`
-3. `mod/punchy:resourcepacks/punchy`
-4. `file/pipinha_overrides.zip`
-5. `file/glow_up-1.0-1.21.zip`
-6. `file/MobCrates_26.3_v2.4.zip`
-7. `file/JadeStardewValleyTheme.zip`
-8. `file/Stardew_plaques v1.0.zip`
-9. `file/Better_Cats_V0.09.zip`
-10. `file/DerpWood.zip`
-11. `file/Create_Style_for_Refined_Storage.zip`
-12. `moonlight:merged_pack`
-13. `food_dynamic`
-14. `generated/fragmentum_layer`
-15. `file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip`
-16. `file/CreateSophBackpacks.zip`
-17. `file/EatAnimation Farmer\u0027s Delight\u0027s Compat 1.20-26.x.zip`
-18. `file/Enhanced Audio Ambience r2.zip`
-19. `file/Excalibur Sophisticated v1.2.zip`
-20. `file/Excalibur Tom\u0027s Simple Storage 1.3.zip`
-21. `file/Excalibur_Create-6 Addon_NeoForge_v2.32.zip`
-22. `file/Excalibur_Lootr_v1.1.zip`
-23. `file/Excalibur_Supplementaries_1.0_1.21.1.zip`
-24. `file/Excalibur_Twigs_0.2_1.20.1.zip`
-25. `file/Excalibur_V26.3_01.zip`
-26. `file/Excalibur_Vinery_0.3_1.20.1.zip`
-27. `file/Fancy Crops v1.3.zip`
-28. `file/FarnersDelightExcaliburSupport_1.21.1.zip`
-29. `file/FreshAnimations_v1.10.4.zip`
-30. `file/SocietyCoins.zip`
-31. `file/excalibur_ftbsuite.zip`
-32. `vinery:bushy_leaves`
-33. `eatinganimations_compat`
-34. `scholar:colored_books`
-35. `supplementaries:darker_ropes`
-36. `file/Fairy Wings Elytra.zip`
-37. `file/Lopy-Create-Pipez.zip`
-38. `file/updated_aquaculture-1.1.zip`
-39. `file/FA+Classic_Horses-v1.5.zip`
-40. `vanillabackport:freshly_animated`
-41. `file/Fluid-Foolish-1.0.1.zip`
+2. `vanillabackport`
+3. `pamhc2trees`
+4. `minecraft`
+5. `mod_resources`
+6. `mod/punchy:resourcepacks/punchy`
+7. `file/pipinha_overrides.zip`
+8. `file/glow_up-1.0-1.21.zip`
+9. `file/MobCrates_26.3_v2.4.zip`
+10. `file/JadeStardewValleyTheme.zip`
+11. `file/Stardew_plaques v1.0.zip`
+12. `file/Better_Cats_V0.09.zip`
+13. `file/DerpWood.zip`
+14. `file/Create_Style_for_Refined_Storage.zip`
+15. `moonlight:merged_pack`
+16. `generated/fragmentum_layer`
+17. `file/CreateSophBackpacks.zip`
+18. `file/EatAnimation Farmer\u0027s Delight\u0027s Compat 1.20-26.x.zip`
+19. `file/Enhanced Audio Ambience r2.zip`
+20. `file/SocietyCoins.zip`
+21. `vinery:bushy_leaves`
+22. `eatinganimations_compat`
+23. `scholar:colored_books`
+24. `supplementaries:darker_ropes`
+25. `file/Fairy Wings Elytra.zip`
+26. `file/Lopy-Create-Pipez.zip`
+27. `file/updated_aquaculture-1.1.zip`
+28. `vanillabackport:freshly_animated`
+29. `file/Fluid-Foolish-1.0.1.zip`
+30. `mod/culturaldelights:resourcepacks/supplementaries`
+31. `file/§l3D§f+Ladders+v1.2(mc-1.21).zip`
+32. `file/FA+Classic_Horses-v1.5.zip`
+33. `file/FA-Objects-v2.1.3.zip`
+34. `file/FreshAnimations_v1.10.4.zip`
 
-## key (203 ativos, 99 sem tecla)
+## key (214 ativos, 98 sem tecla)
 
 - attack: **Botão esq. mouse**
 - use: **Botão dir. mouse**
@@ -83,6 +76,7 @@
 - command: **slash**
 - screenshot: **f2**
 - togglePerspective: **f5**
+- smoothCamera: **Tecla World 1**
 - fullscreen: **f11**
 - swapOffhand: **f**
 - advancements: **l**
@@ -149,6 +143,7 @@
 - hypertube tube escape: **Shift esq.**
 - moreoverlays lightoverlay desc: **f7**
 - moreoverlays chunkbounds desc: **f9**
+- pipinha freelook free look: **Alt esq.**
 - toastcontrol clear: **j**
 - buildinggadgets2 settings menu: **g**
 - buildinggadgets2 undo: **u**
@@ -194,10 +189,10 @@
 - curios open desc: **Tab**
 - spatial-gui toggle mouse free: **Alt esq.**
 - spatial-gui open profile picker: **Acento grave**
-- ftbultimine: **Acento grave**
 - findme search: **y**
 - findme pull one: **keypad.0**
 - findme pull stack: **keypad.1**
+- ftbultimine: **Acento grave**
 - ftbchunks map: **m**
 - ftbchunks minimap zoomIn: **equal**
 - ftbchunks minimap zoomOut: **minus**
@@ -258,13 +253,29 @@
 - parcool open setting skilltree: **p + Alt**
 - parcool enable: **p + Control**
 - paraglider paragliderSettings: **p + Control**
+- l2mods up: **Seta cima**
+- l2mods down: **Seta baixo**
+- l2mods left: **Seta esq.**
+- l2mods right: **Seta dir.**
+- l2mods swap: **r**
+- l2mods shift: **Shift esq.**
+- l2mods alt: **Alt esq.**
 - ponder ponder: **w**
+- climbable ropes lock rope camera: **Alt esq.**
+- let it walk raise: **x**
+- let it walk lower: **z**
+- let it walk lean: **Alt esq.**
+- let it walk flight: **g**
+- let it walk dash: **f**
+- let it walk grab: **r**
+- let it walk crab: **v**
+- let it walk lean mode: **Tab**
 - punchy triggerable punchy sword inspect rework: **g**
 - punchy triggerable punchy sword inspect old: **j**
 - punchy moves camera editor: **f7**
 - punchy moves emote menu: **e**
 
-Sem tecla: `playerlist`, `socialInteractions`, `smoothCamera`, `spectatorOutlines`, `saveToolbarActivator`, `loadToolbarActivator`, `modernfix config`, `replaymod settings`, `replaymod marker`, `replaymod positiononlykeyframe`, `replaymod bothkeyframes`, `exposure camera controls`, `refinedstorage focus search bar`, `refinedstorage clear crafting grid matrix to inventory`, `refinedstorage open wireless grid`, `refinedstorage open portable grid`, `refinedstorage open wireless autocrafting monitor`, `togglecleanview`, `shouldersurfing toggle third person front`, `shouldersurfing toggle third person back`, `shouldersurfing toggle camera coupling`, `shouldersurfing toggle x offset presets`, `shouldersurfing toggle y offset presets`, `shouldersurfing toggle z offset presets`, `shouldersurfing enter first person`, `shouldersurfing enter third person front`, `shouldersurfing enter third person back`, `shouldersurfing enter shoulder surfing`, `open muffler gui`, `craftingtweaks rotate`, `craftingtweaks rotate counter clockwise`, `craftingtweaks balance`, `craftingtweaks spread`, `craftingtweaks clear`, `craftingtweaks force clear`, `craftingtweaks compress stack`, `craftingtweaks decompress one`, `craftingtweaks decompress stack`, `craftingtweaks decompress all`, `craftingtweaks refill last`, `craftingtweaks refill last stack`, `craftingtweaks transfer stack`, `trashslot toggle lock`, `sophisticatedbackpacks inventory interaction`, `sophisticatedbackpacks tool swap`, `sophisticatedbackpacks toggle upgrade 3`, `sophisticatedbackpacks toggle upgrade 5`, `sophisticatedbackpacks toggle upgrade 4`, `buildinggadgets2 anchor`, `buildinggadgets2 range`, `jei previousPage`, `jei nextPage`, `jei toggleBookmarkOverlay`, `jei showRecipe2`, `jei showUses2`, `jei transferRecipeGui`, `jei maxTransferRecipeGui`, `jei shareToChat`, `jei toggleCheatMode`, `jei toggleEditMode`, `jei recipeForward`, `jei copy recipe id`, `solonion open food book`, `ok zoomer decrease zoom`, `ok zoomer increase zoom`, `ok zoomer reset zoom`, `spatial-gui open config`, `spatial-gui reload profiles`, `spatial-gui open editor`, `observable profile`, `createrailwaysnavigator route overlay options`, `ftbteams open gui`, `ftbchunks toggle minimap`, `ftbchunks claim manager`, `golemoverhaul netherite golem summon`, `ftbquests quests`, `ftbquests cycle pinned tracker`, `smallships ship sail`, `kubejs kubedex`, `toolbelt open`, `toolbelt cycle left`, `toolbelt cycle right`, `raws visual keybinder switch to preset 1`, `raws visual keybinder switch to preset 2`, `raws visual keybinder switch to preset 3`, `raws visual keybinder switch to preset 4`, `raws visual keybinder switch to preset 5`, `parcool dodge`, `botania corporea request`, `aero cam sync toggle`, `aero cam sync open config`, `aero cam sync add mainhand item client`, `pickup item`, `punchy moves camera toggle v`, `punchy moves free camera`, `punchy moves emote hello`, `punchy moves emote hello b`, `punchy moves emote cool emote`, `punchy moves emote shuuba dance`
+Sem tecla: `playerlist`, `socialInteractions`, `spectatorOutlines`, `saveToolbarActivator`, `loadToolbarActivator`, `modernfix config`, `replaymod settings`, `replaymod marker`, `replaymod positiononlykeyframe`, `replaymod bothkeyframes`, `exposure camera controls`, `refinedstorage focus search bar`, `refinedstorage clear crafting grid matrix to inventory`, `refinedstorage open wireless grid`, `refinedstorage open portable grid`, `refinedstorage open wireless autocrafting monitor`, `togglecleanview`, `shouldersurfing toggle third person front`, `shouldersurfing toggle third person back`, `shouldersurfing toggle camera coupling`, `shouldersurfing toggle x offset presets`, `shouldersurfing toggle y offset presets`, `shouldersurfing toggle z offset presets`, `shouldersurfing enter first person`, `shouldersurfing enter third person front`, `shouldersurfing enter third person back`, `shouldersurfing enter shoulder surfing`, `open muffler gui`, `craftingtweaks rotate`, `craftingtweaks rotate counter clockwise`, `craftingtweaks balance`, `craftingtweaks spread`, `craftingtweaks clear`, `craftingtweaks force clear`, `craftingtweaks compress stack`, `craftingtweaks decompress one`, `craftingtweaks decompress stack`, `craftingtweaks decompress all`, `craftingtweaks refill last`, `craftingtweaks refill last stack`, `craftingtweaks transfer stack`, `trashslot toggle lock`, `sophisticatedbackpacks inventory interaction`, `sophisticatedbackpacks tool swap`, `sophisticatedbackpacks toggle upgrade 5`, `sophisticatedbackpacks toggle upgrade 4`, `sophisticatedbackpacks toggle upgrade 3`, `buildinggadgets2 anchor`, `buildinggadgets2 range`, `jei previousPage`, `jei nextPage`, `jei toggleBookmarkOverlay`, `jei showRecipe2`, `jei showUses2`, `jei transferRecipeGui`, `jei maxTransferRecipeGui`, `jei shareToChat`, `jei toggleCheatMode`, `jei toggleEditMode`, `jei recipeForward`, `jei copy recipe id`, `solonion open food book`, `ok zoomer decrease zoom`, `ok zoomer increase zoom`, `ok zoomer reset zoom`, `spatial-gui open config`, `spatial-gui reload profiles`, `spatial-gui open editor`, `observable profile`, `createrailwaysnavigator route overlay options`, `ftbteams open gui`, `ftbchunks toggle minimap`, `ftbchunks claim manager`, `golemoverhaul netherite golem summon`, `ftbquests quests`, `ftbquests cycle pinned tracker`, `smallships ship sail`, `kubejs kubedex`, `toolbelt open`, `toolbelt cycle left`, `toolbelt cycle right`, `raws visual keybinder switch to preset 1`, `raws visual keybinder switch to preset 2`, `raws visual keybinder switch to preset 3`, `raws visual keybinder switch to preset 4`, `raws visual keybinder switch to preset 5`, `parcool dodge`, `botania corporea request`, `aero cam sync toggle`, `aero cam sync open config`, `aero cam sync add mainhand item client`, `pickup item`, `punchy moves camera toggle v`, `punchy moves free camera`, `punchy moves emote hello`, `punchy moves emote hello b`, `punchy moves emote cool emote`, `punchy moves emote shuuba dance`
 
 ## simplemagnets (0 ativos, 1 sem tecla)
 
@@ -361,6 +372,10 @@ Sem tecla: `copycontainer`, `slottooltips`
 
 Sem tecla: `seasonhud keybind options`
 
+## autohidehud (1 ativos, 0 sem tecla)
+
+- keybindings revealkey: **r**
+
 ## create (5 ativos, 1 sem tecla)
 
 - keyinfo toolmenu: **Alt esq.**
@@ -370,11 +385,3 @@ Sem tecla: `seasonhud keybind options`
 - keyinfo alt modifier: **Alt esq.**
 
 Sem tecla: `keyinfo rotate menu`
-
-## pipinha_freelook (1 ativos, 0 sem tecla)
-
-- Câmera livre (montado): **Alt esq.** (categoria "Pipinha's Village"; segurar em cavalo, camelo ou outra montaria viva; soltar volta seco). O Relics usa a mesma tecla para a lista de habilidades ativas, então lembre disso ao montar com habilidade equipada.
-
-## autohidehud (1 ativos, 0 sem tecla)
-
-- Reveal HUD (mostra a HUD escondida pelo Auto Hide HUD): **r**

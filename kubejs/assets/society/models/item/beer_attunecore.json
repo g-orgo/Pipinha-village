@@ -1,3 +1,6 @@
 {
-  "parent": "society:block/kubejs/drinks/beer_attunecore"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "society:item/drinks/beer_attunecore"
+  }
 }

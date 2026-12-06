@@ -209,6 +209,7 @@ nested_const_check = "NODE_PATH=<acorn> node tools/kjsport/find_nested_const.js 
 - **Scripts de towns movidos uma pasta mais fundo: caminhos e registry continuavam 1.20.1**: os scripts saíram de `sunlit_tools/towns` para `tools/pack_tools/towns`, e a profundidade antiga dos `dirname` fazia o `ROOT` apontar para `tools/`. O `build_registry.py` ainda lia o jar 1.20.1 e o `registry.json` estava sem `redecorate:*`, então o `validate.py` acusava milhares de blocos desconhecidos. Ao mover um script, conferir a profundidade de todos os `dirname` e rodar o `build_registry.py` de novo.
 
 - **npc.py e polish.py não reproduzem mais as partes vila_npc commitadas**: a regeneração perdeu 200 `meadow:pine_shutter`, 108 trilhos, mesas e cadeiras de pinho do meadow e grama baixa, e ganhou 628 `oak_planks`. Nunca regenerar casas de NPC sem antes gerar o diff contra o HEAD.
+- **Dado de mod lido em `custom_data` na 1.21.1**: o Bountiful 8 guarda raridade, objetivos e recompensas do contrato em componentes próprios (`BOUNTY_INFO`, `BOUNTY_OBJS`, `BOUNTY_REWS`), não em `stack.customData`. A XP Mercantil por raridade lia `customData` e caía sempre em comum, sem erro no log. Ler pelo componente: `stack.get(Java.loadClass("io.ejekta.bountiful.content.BountifulContent").INSTANCE.getBOUNTY_INFO())`. Antes de ler NBT de item de mod portado, conferir no jar se ele registrou `DataComponentType` próprio (2026-12-06).
 
 ## Anotações
 

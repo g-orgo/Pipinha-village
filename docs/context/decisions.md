@@ -78,7 +78,7 @@ Exemplo da época: ovo cru 4 para ovo frito 5; Bacon com Ovos 34 para 35 e Arroz
 **Ainda em aberto:** "colheitas que demorem mais para nascer" do Cozinheiro foi lido como bônus maior em plantas de ciclo longo, não como crescimento mais lento; confirmar com o dono.
 
 #### 2026-10-26: Árvore Mercantil, comum a todas as profissões
-- Nova categoria Puffish `society:mercantil` (Noções de Comércio, Pechincha I/II/III, Livro-Caixa em Dia e Balanço Fechado; 6 níveis, limite de 6 pontos). **A portar.**
+- Nova categoria Puffish `society:mercantil` (Noções de Comércio, Pechincha I/II/III, Contratos Rentáveis I/II, antes Livro-Caixa em Dia e Balanço Fechado; 6 níveis, limite de 6 pontos). **A portar.**
 - XP: vender na Caixa de Envio dá ao dono `round(2 * sqrt(valor))`, no máximo 1500 por venda. Não alimenta a Maestria e não recebe o bônus de profissão.
 - Desconto: Pechincha I/II/III = 10/15/25% nas lojas, só nos itens do ofício (grupos em `global.MERCANTIL_GROUPS`, itens em `tools/mercantil_discounts.py`). Os grupos cobrem sementes caras, mudas, fertilizantes, ração, cocho, tesoura, varas, anzóis, minhoca, sementes de uva, sal, açúcar e garrafas, entre outros, de acordo com a profissão.
 - Como: o society_trading não tem preço por jogador, então cada troca ganha 3 cópias com desconto logo depois dela, liberadas por stage (`mercantil_<grupo>_<n>`, mantidos por `global.syncMercantilStages` no login e a cada 100 ticks). A troca original fica intacta, porque o Auto Trader descarta trocas com stage. Quem tem desconto vê o preço normal e o preço com desconto lado a lado.
@@ -127,6 +127,9 @@ A distribuição sai como zip de CurseForge (manifest e overrides), gerado por `
 #### 2026-11-03: XP Mercantil por contratos do Quadro de Recompensas
 Entregar um contrato no quadro também sobe a árvore Mercantil. XP por raridade do papel: comum 40, incomum 60, raro 80, épico 100, lendário 150, em `global.MERCANTIL_BOUNTY_XP`. A entrega só acontece com clique direito no quadro segurando o papel completo e não vencido. O listener em `server_scripts/playerEvents/mercantil.js` dá a XP um tick depois, só se a mão estiver vazia. **A portar.**
 
+
+#### 2026-12-06: Contratos Rentáveis I/II aumentam as recompensas do Quadro
+Os nós `ledger_1`/`ledger_2` da Mercantil (antes Livro-Caixa em Dia e Balanço Fechado, +1 coração cada, termo que o dono não reconhecia) passam a dar o stage `mercantil_ledger_<n>`: +25% e +50% (o II substitui o I) nos itens de recompensa de cada contrato entregue. O bônus sai um tick depois da entrega, lido do componente `BOUNTY_REWS` do papel antes do consumo; fração vira chance de uma unidade a mais (`global.grantMercantilBountyBonus`, `mercantilGlobals.js`). Junto: a raridade do papel para a XP passou a vir do componente `BOUNTY_INFO` (o Bountiful 8 não usa `custom_data`, então a XP caía sempre em comum).
 #### 2026-11-03: dia mais longo via KubeJS, não Better Days
 O Better Days não estava instalado: `config/betterdays-*.toml` eram resíduos. `kubejs/server_scripts/sunlitLongerDay.js` segura o relógio entre os ticks 1300 e 12000. Não desacelerar antes do tick 1300, porque máquinas, caixa de envio e contador de dias usam janelas de `dayTime`. **A portar.**
 

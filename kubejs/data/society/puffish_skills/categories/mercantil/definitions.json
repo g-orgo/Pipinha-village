@@ -108,16 +108,15 @@
     "icon": {
       "type": "item",
       "data": {
-        "item": "minecraft:book"
+        "item": "bountiful:bounty"
       }
     },
     "rewards": [
       {
-        "type": "puffish_skills:attribute",
+        "type": "puffish_skills:command",
         "data": {
-          "attribute": "generic.max_health",
-          "value": 1,
-          "operation": "addition"
+          "unlock_command": "kubejs stages add @s mercantil_ledger_1",
+          "lock_command": "kubejs stages remove @s mercantil_ledger_1"
         }
       }
     ]
@@ -132,16 +131,15 @@
     "icon": {
       "type": "item",
       "data": {
-        "item": "minecraft:writable_book"
+        "item": "bountiful:bounty"
       }
     },
     "rewards": [
       {
-        "type": "puffish_skills:attribute",
+        "type": "puffish_skills:command",
         "data": {
-          "attribute": "generic.max_health",
-          "value": 1,
-          "operation": "addition"
+          "unlock_command": "kubejs stages add @s mercantil_ledger_2",
+          "lock_command": "kubejs stages remove @s mercantil_ledger_2"
         }
       }
     ]

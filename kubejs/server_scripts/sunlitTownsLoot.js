@@ -32,7 +32,7 @@ const sunlitLootBan = (id) => {
       console.warn(`[Sunlit Towns] loot: lista de itens removidos ilegivel: ${err}`);
     }
   }
-  return !!sunlitLootBanned[id] || !$SunlitLootItems.containsKey(new $SunlitLootRL(id));
+  return !!sunlitLootBanned[id] || !$SunlitLootItems.containsKey($SunlitLootRL.parse(id));
 };
 
 // pools filtrados pelo registro real, com o peso acumulado para o sorteio

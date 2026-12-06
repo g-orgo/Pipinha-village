@@ -598,6 +598,7 @@ const handleFeed = (data, day, e) => {
       player.tell(`Increased Affection by: ${totalNewAffection} from feeding`);
     data.ageLastFed = day;
     level.spawnParticles(
+      "minecraft:heart",
       true,
       target.x,
       target.y + 1.5,
@@ -940,6 +941,7 @@ global.handleHusbandryBase = (hand, player, item, target, level, server) => {
           `playsound stardew_fishing:complete block @a ${player.x} ${player.y} ${player.z}`
         );
         level.spawnParticles(
+          "minecraft:heart",
           true,
           target.x,
           target.y + 1.5,

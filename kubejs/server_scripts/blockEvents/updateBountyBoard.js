@@ -37,12 +37,59 @@ const decreeIdsMatch = (stored, ids) => {
   );
 };
 
+// Bounties generated before the native decrees were excluded (kill zombies, mine ores) stay on a
+// board until they expire. Every paper whose objectives come from no pool of the pack's decrees is
+// marked as expired here, so Bountiful removes it on its next upkeep (every second) and the free
+// slot is refilled from the current decrees.
+const $BoardItemStack = Java.loadClass("net.minecraft.world.item.ItemStack");
+const $BoardBountyInfo = Java.loadClass("io.ejekta.bountiful.components.BountyInfo");
+const $BoardContent = Java.loadClass("io.ejekta.bountiful.content.BountifulContent").INSTANCE;
+let boardAllowedObjectives = null;
+
+const boardAllowedObjectiveSet = () => {
+  if (boardAllowedObjectives) return boardAllowedObjectives;
+  boardAllowedObjectives = {};
+  $BoardContent.getDecrees().forEach((decree) => {
+    decree.getAllObjectiveEntries().forEach((entry) => {
+      boardAllowedObjectives[String(entry.getContent())] = true;
+    });
+  });
+  return boardAllowedObjectives;
+};
+
+// Returns how many foreign papers were expired; edits the bounty_inv item tags in place.
+const expireForeignBounties = (level, items) => {
+  let allowed = boardAllowedObjectiveSet();
+  let provider = level.registryAccess();
+  let expired = 0;
+  let index, tag, stack, objs, info, foreign, saved;
+  for (index = 0; index < items.length; index++) {
+    tag = items[index];
+    stack = $BoardItemStack.parseOptional(provider, tag);
+    if (stack.isEmpty() || String(stack.id) !== "bountiful:bounty") continue;
+    objs = stack.get($BoardContent.getBOUNTY_OBJS());
+    info = stack.get($BoardContent.getBOUNTY_INFO());
+    if (!objs || !info) continue;
+    foreign = false;
+    objs.forEach((entry) => {
+      if (!allowed[String(entry.getContent())]) foreign = true;
+    });
+    if (!foreign) continue;
+    stack.set($BoardContent.getBOUNTY_INFO(), new $BoardBountyInfo(info.rarity(), 0, 0, info.timePickedUp(), null, null, info.targetRatio()));
+    saved = stack.save(provider);
+    tag.put("components", saved.get("components"));
+    expired++;
+  }
+  return expired;
+};
+
 BlockEvents.rightClicked("bountiful:bountyboard", (e) => {
   let level = e.level;
   let block = e.block;
   let player = e.player;
   let blockNbt, inv, decrees, ids, index, stack, components, stored, fresh;
   let hasChanged = false;
+  let expiredCount = 0;
   if (!player) return;
   blockNbt = block.getEntityData();
   inv = blockNbt ? blockNbt.decree_inv : null;
@@ -71,6 +118,17 @@ BlockEvents.rightClicked("bountiful:bountyboard", (e) => {
       components[DECREE_DATA_KEY] = { ids: ids };
     }
     hasChanged = true;
+  }
+  if (blockNbt.bounty_inv && blockNbt.bounty_inv.Items) {
+    try {
+      expiredCount = expireForeignBounties(level, blockNbt.bounty_inv.Items);
+    } catch (err) {
+      console.error(`[bountyboard] foreign bounty cleanup failed: ${err}`);
+    }
+    if (expiredCount > 0) {
+      console.info(`[bountyboard] expired ${expiredCount} foreign bounties at ${block.x},${block.y},${block.z}`);
+      hasChanged = true;
+    }
   }
   if (hasChanged) {
     global.setBlockEntityData(block, blockNbt);

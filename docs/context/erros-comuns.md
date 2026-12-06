@@ -82,6 +82,7 @@ nbt_numeric_property_comparison = "comparar `day > data.ageLastFed` usa o wrappe
 
 spawnParticles_missing_particle_id = "spawnParticles(boolean,x,y,z,...) não encontra método no KubeJS 2101"  # primeiro argumento é o id da partícula, depois vem o boolean longDistance
 # caso visto no cocho (2026-11-22): o id `legendarycreatures:wisp_particle` da origem 1.20.1 dependia de mod ausente na 1.21.1; usar `minecraft:heart` e preservar os argumentos restantes
+# caso visto em 2026-12-06: o port tirou a partícula de mod ausente em vez de trocar, e spawnParticles(true, x, ...) sem o tipo lança antes do item.count--; a Ração Cristalizada, o suborno com Moeda de Ouro e a Fruta de Mana falhavam calados. Procurar `spawnParticles(` seguido de `true,`/`false,` na linha de baixo.
 
 quality_food_legacy_nbt = "quality_food:{quality:N} dentro do segundo argumento de Item.of é formato NBT da 1.20.1"  # na 1.21 criar o stack e chamar global.setQualityLevel(stack, N)
 # caso visto nos drops especiais de husbandry (trufa, lã fina etc., 2026-11-22): a afinidade calculava a qualidade, mas o NBT antigo não aplicava o componente Quality Food 2.x

@@ -893,6 +893,8 @@ ServerEvents.tags("block", (e) => {
   ].forEach((item) => {
     e.add("ftbchunks:interact_whitelist", item);
   });
+  // Bountiful does not tag its board for any tool: a wooden board breaks faster with an axe.
+  e.add("minecraft:mineable/axe", "bountiful:bountyboard");
   e.add("society:opens_market", "farmingforblockheads:market");
 
   [

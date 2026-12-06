@@ -49,6 +49,7 @@ global.handleManaFruit = (e) => {
         `playsound minecraft:entity.evoker.cast_spell block @a ${x} ${y} ${z}`
       );
       level.spawnParticles(
+        "minecraft:composter",
         true,
         x,
         y + 0.25,

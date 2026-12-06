@@ -1,8 +1,9 @@
 console.info("[SOCIETY] petModeWheel.js loaded");
 
-// Tamed pet behaviour mode on the mouse wheel. In the world (no screen open) the wheel never
-// changes the hotbar slot; with the crosshair on an owned pet within 5 blocks it cycles its mode.
-// Scroll up goes forward (wander, sit, follow), scroll down goes back. The server side
+// Tamed pet behaviour mode on Shift + mouse wheel: with the crosshair on an owned pet within
+// 5 blocks it cycles its mode and the hotbar does not move; without Shift, or with no pet under
+// the crosshair, the wheel scrolls the hotbar as usual. Scroll up goes forward (wander, sit,
+// follow), scroll down goes back. A right click never changes the mode (petFirstInteraction.js). The server side
 // (server_scripts/entities/petModeWheel.js) checks ownership and distance again and applies it.
 const PET_MODE_CHANNEL = "society.pet_mode_wheel";
 const PET_MODE_RANGE = 5;
@@ -25,6 +26,38 @@ global.isModePet = (pet) => {
 global.isModePetOf = (player, pet) => {
   if (!global.isModePet(pet) || pet.isPassenger() || pet.isVehicle()) return false;
   return String(PET_MODE_TAMEABLE_UTILS.getOwnerUUIDOf(pet)) === String(player.uuid);
+};
+
+// Mode snapshot of an owned pet: Redomesticate command (whitelisted pets) and vanilla sit.
+global.petModeSnapshot = (pet) => ({
+  command: global.checkEntityTag(pet, PET_MODE_WHITELIST) ? Number(pet["redomesticate$getCommand"]()) : -1,
+  sit: pet instanceof PET_MODE_TAMABLE ? !!pet.isOrderedToSit() : null,
+});
+
+// Puts back the mode a right click changed (petFirstInteraction.js), one tick after the click,
+// and clears Redomesticate's "<pet> is ..." action bar line when it did.
+global.petModeKeepAfterClick = (player, pet) => {
+  let before = global.petModeSnapshot(pet);
+  player.server.scheduleInTicks(1, () => {
+    let after = null;
+    let changed = false;
+    try {
+      if (!pet.isAlive()) return;
+      after = global.petModeSnapshot(pet);
+      if (before.command >= 0 && after.command !== before.command) {
+        pet["redomesticate$setCommand"](before.command);
+        changed = true;
+      }
+      if (before.sit !== null && (changed || after.sit !== before.sit)) {
+        pet.setOrderedToSit(before.sit);
+        pet.setInSittingPose(before.sit);
+        changed = changed || after.sit !== before.sit;
+      }
+      if (changed) player.displayClientMessage(Text.empty(), true);
+    } catch (err) {
+      console.error(`[SOCIETY] petModeKeepAfterClick failed: ${err}`);
+    }
+  });
 };
 
 if (Platform.isClientEnvironment()) {
@@ -59,7 +92,7 @@ if (Platform.isClientEnvironment()) {
   };
 
   // LOWEST priority: mods that use the wheel themselves (Create value boxes, backpacks) cancel it
-  // first and this handler is skipped. Otherwise the wheel never changes the hotbar slot in the world.
+  // first and this handler is skipped.
   NativeEvents.onEvent(PET_MODE_PRIORITY.LOWEST, "net.neoforged.neoforge.client.event.InputEvent$MouseScrollingEvent", (e) => {
     let dy = 0;
     let mc = null;
@@ -69,9 +102,11 @@ if (Platform.isClientEnvironment()) {
       if (dy === 0) return;
       mc = Java.loadClass("net.minecraft.client.Minecraft").getInstance();
       if (mc.screen !== null || !mc.player || mc.player.isSpectator()) return;
-      e.setCanceled(true);
+      // Only Shift + wheel on an owned pet changes its mode; anything else scrolls the hotbar.
+      if (!mc.options.keyShift.isDown()) return;
       pet = global.petModeTarget(mc);
       if (!pet) return;
+      e.setCanceled(true);
       mc.player.sendData(PET_MODE_CHANNEL, { uuid: String(pet.uuid), dir: dy > 0 ? "up" : "down" });
     } catch (err) {
       console.error(`[SOCIETY] petModeWheel scroll failed: ${err}`);

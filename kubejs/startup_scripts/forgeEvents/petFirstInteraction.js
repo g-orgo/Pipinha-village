@@ -43,11 +43,16 @@ NativeEvents.onEvent(PET_FIRST_PRIORITY.HIGHEST, ENTITY_INTERACT_EVENT, (e) => {
       return;
     }
     item = player.getItemInHand(eventHand);
-    // An empty-hand click no longer cycles the owned pet's mode (Redomesticate); the mouse wheel does (petModeWheel.js).
+    // A right click never changes the owned pet's mode; only Shift + mouse wheel does (petModeWheel.js).
+    // Empty hand: cancelled, so Redomesticate's own cycle (Mob.interact) never runs.
     if (hand === "MAIN_HAND" && item.isEmpty() && global.isModePetOf(player, target)) {
       e.setCanceled(true);
       e.setCancellationResult(PET_FIRST_RESULT.PASS);
     }
+    // With an item the click must still reach the animal (food, golden treats, dyes...), but an
+    // unused item makes vanilla toggle sit (any TamableAnimal) and Redomesticate cycle the wolf's
+    // command. The mode is saved here and put back one tick later.
+    if (!item.isEmpty() && global.isModePetOf(player, target)) global.petModeKeepAfterClick(player, target);
     taming = global.petTaming ? global.petTaming.onClick(player, target, hand, item, level) : "none";
     if (taming === "refused") {
       e.setCanceled(true);

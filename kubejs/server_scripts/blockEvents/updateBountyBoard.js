@@ -57,8 +57,18 @@ const boardAllowedObjectiveSet = () => {
   return boardAllowedObjectives;
 };
 
-// Returns how many foreign papers were expired; edits the bounty_inv item tags in place.
-const expireForeignBounties = (level, items) => {
+// Daily reset, as in the 1.20.1 pack: the first click on a board each in-game day expires every
+// paper on it, and BOARD_REFILL_DELAY ticks later (after Bountiful's 5 s expiry sweep) the board's
+// "lastUpdated" is moved back so its next upkeep runs the maximum catch-up (21 updates) and fills
+// it again from the current decrees. BOARD_UPDATE_TICKS mirrors updateFrequencySecs (45 s) in
+// config/bountiful/bountiful.json. The day of each board lives in the server's persistent data.
+const BOARD_DAY_KEY = "pipinhaBountyBoardDays";
+const BOARD_UPDATE_TICKS = 45 * 20;
+const BOARD_REFILL_DELAY = 120;
+
+// Returns how many papers were expired (all of them when expireAll, else only the foreign ones);
+// edits the bounty_inv item tags in place.
+const expireForeignBounties = (level, items, expireAll) => {
   let allowed = boardAllowedObjectiveSet();
   let provider = level.registryAccess();
   let expired = 0;
@@ -70,7 +80,7 @@ const expireForeignBounties = (level, items) => {
     objs = stack.get($BoardContent.getBOUNTY_OBJS());
     info = stack.get($BoardContent.getBOUNTY_INFO());
     if (!objs || !info) continue;
-    foreign = false;
+    foreign = !!expireAll;
     objs.forEach((entry) => {
       if (!allowed[String(entry.getContent())]) foreign = true;
     });
@@ -90,6 +100,11 @@ BlockEvents.rightClicked("bountiful:bountyboard", (e) => {
   let blockNbt, inv, decrees, ids, index, stack, components, stored, fresh;
   let hasChanged = false;
   let expiredCount = 0;
+  let server = e.server;
+  let day = 0;
+  let boardKey = "";
+  let boardDays = null;
+  let resetToday = false;
   if (!player) return;
   blockNbt = block.getEntityData();
   inv = blockNbt ? blockNbt.decree_inv : null;
@@ -119,16 +134,35 @@ BlockEvents.rightClicked("bountiful:bountyboard", (e) => {
     }
     hasChanged = true;
   }
+  day = Number(global.getDay(level));
+  boardKey = `${level.dimension}|${block.x},${block.y},${block.z}`;
+  boardDays = server.persistentData.getCompound(BOARD_DAY_KEY);
+  resetToday = Number(boardDays.getInt(boardKey)) !== day;
+  if (resetToday) {
+    boardDays.putInt(boardKey, day);
+    server.persistentData.put(BOARD_DAY_KEY, boardDays);
+  }
   if (blockNbt.bounty_inv && blockNbt.bounty_inv.Items) {
     try {
-      expiredCount = expireForeignBounties(level, blockNbt.bounty_inv.Items);
+      expiredCount = expireForeignBounties(level, blockNbt.bounty_inv.Items, resetToday);
     } catch (err) {
       console.error(`[bountyboard] foreign bounty cleanup failed: ${err}`);
     }
     if (expiredCount > 0) {
-      console.info(`[bountyboard] expired ${expiredCount} foreign bounties at ${block.x},${block.y},${block.z}`);
+      console.info(`[bountyboard] expired ${expiredCount} ${resetToday ? "bounties (daily reset, day " + day + ")" : "foreign bounties"} at ${block.x},${block.y},${block.z}`);
       hasChanged = true;
     }
+  }
+  if (resetToday) {
+    server.scheduleInTicks(BOARD_REFILL_DELAY, () => {
+      let nbt = null;
+      if (String(block.id) !== "bountiful:bountyboard") return;
+      nbt = block.getEntityData();
+      if (!nbt) return;
+      nbt.putLong("lastUpdated", Number(level.getLevelData().getGameTime()) - 21 * BOARD_UPDATE_TICKS);
+      global.setBlockEntityData(block, nbt);
+      console.info(`[bountyboard] refill scheduled at ${block.x},${block.y},${block.z}`);
+    });
   }
   if (hasChanged) {
     global.setBlockEntityData(block, blockNbt);

@@ -153,7 +153,7 @@ const addAdditionalGeodeRoll = (e, geodeStage) => {
       .hasAnyStage(geodeStage)
       .pool((p) => lootPool(p, "society:frozen_geode", 0.1, false));
     e.addBlockModifier(ore)
-      .matchPlayerCustom((p) => global.getSeasonFromLevel(p.level()) === "winter")
+      .matchPlayerCustom((p) => global.getSeasonFromLevel(p.level) === "winter")
       .hasAnyStage(geodeStage)
       .pool((p) => lootPool(p, "society:frozen_geode", 0.1, false));
     e.addBlockModifier(ore)
@@ -179,7 +179,7 @@ LootJS.modifiers((e) => {
       .matchBiome("#c:is_cold")
       .pool((p) => lootPool(p, "society:frozen_geode", 0.1, true));
     e.addBlockModifier(ore)
-      .matchPlayerCustom((p) => global.getSeasonFromLevel(p.level()) === "winter")
+      .matchPlayerCustom((p) => global.getSeasonFromLevel(p.level) === "winter")
       .pool((p) => lootPool(p, "society:frozen_geode", 0.1, true));
     e.addBlockModifier(ore)
       .matchBiome("#c:is_cold")
@@ -264,7 +264,7 @@ LootJS.modifiers((e) => {
       .matchBiome("#c:is_cold")
       .pool((p) => lootPool(p, "society:frozen_geode", 0.1, true));
     e.addBlockModifier(ore)
-      .matchPlayerCustom((p) => global.getSeasonFromLevel(p.level()) === "winter")
+      .matchPlayerCustom((p) => global.getSeasonFromLevel(p.level) === "winter")
       .pool((p) => lootPool(p, "society:frozen_geode", 0.1, true));
     e.addBlockModifier(ore)
       .matchBiome("#c:is_cold")

@@ -58,7 +58,7 @@ global.wouldDrinkFluid = (player, hit) => {
   var Attributes = Java.loadClass("net.minecraft.world.entity.ai.attributes.Attributes");
   var reach = player.getAttributeValue(Attributes.BLOCK_INTERACTION_RANGE) / 2.0;
   if (type === "BLOCK") {
-    if (player.level().getBlockEntity(hit.getBlockPos()) instanceof Java.loadClass("net.minecraft.world.MenuProvider")) return false;
+    if (player.level.getBlockEntity(hit.getBlockPos()) instanceof Java.loadClass("net.minecraft.world.MenuProvider")) return false;
   } else {
     reach = Math.max(3.0, reach);
   }

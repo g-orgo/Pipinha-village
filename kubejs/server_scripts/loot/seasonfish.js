@@ -1,7 +1,7 @@
 console.info("[SOCIETY] seasonFish.js loaded");
 
 const checkSeasonNeptuna = (p, season, needsSkil) =>
-  global.getSeasonFromLevel(p.level()) === season &&
+  global.getSeasonFromLevel(p.level) === season &&
   p.stages.has("mystical_ocean") === needsSkil;
 const convertToLootEntry = (entries, insertNeptuna) => {
   let pool = [];

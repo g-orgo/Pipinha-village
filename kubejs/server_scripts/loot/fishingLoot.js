@@ -49,7 +49,7 @@ LootJS.modifiers((e) => {
     });
   e.addTableModifier(LootType.FISHING)
     .hasAnyStage("frozen_treasure")
-    .matchPlayerCustom((p) => global.getSeasonFromLevel(p.level()) === "winter")
+    .matchPlayerCustom((p) => global.getSeasonFromLevel(p.level) === "winter")
     .pool((p) => {
       p.when((c) => c.randomChance(0.45));
       p.addEntry(LootEntry.of("aquaculture:treasure_chest"));

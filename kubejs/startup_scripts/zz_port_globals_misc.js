@@ -20,7 +20,7 @@ global.autoClaimChunk = (player, block) => {
   if (!global.autoClaimWanted(block)) return;
   const api = $FTBChunksAPI.api();
   if (!api.isManagerLoaded()) return;
-  const dimension = block.level.dimension();
+  const dimension = block.level.dimension;
   const cx = block.pos.x >> 4;
   const cz = block.pos.z >> 4;
   if (api.getManager().getChunk(new $ChunkDimPos(dimension, cx, cz)) != null) return;

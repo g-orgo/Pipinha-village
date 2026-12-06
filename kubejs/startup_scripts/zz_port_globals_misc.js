@@ -837,6 +837,8 @@ global.handleHusbandryBase = (hand, player, item, target, level, server) => {
       let lostProduce = mood < 64 && Math.random() < mood / 64;
       handlePet(name, data, mood, day, peckish, hungry, eventData);
       if (pet) {
+        // Candied Animal Feed works on every pet and tamed animal too (once a day, like on farm animals).
+        if (item.id === "society:candied_animal_feed") handleFeed(data, day, eventData);
         if (global.applyAffectionPerks) {
           try {
             global.applyAffectionPerks(target, player, server);

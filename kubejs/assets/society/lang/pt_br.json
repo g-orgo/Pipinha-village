@@ -1214,5 +1214,8 @@
   "society.profession.already": "Você já é %s.",
   "society.profession.limit": "Limite de profissões atingido (%s). Você já segue: %s.",
   "society.specialty.twins": "Gêmeos! Nasceu um filhote a mais.",
-  "society.cook.first_dish": "Primeiro preparo de %1$s! O prato rendeu §f●§6 %2$s e %3$s de experiência em Culinária."
+  "society.cook.first_dish": "Primeiro preparo de %1$s! O prato rendeu §f●§6 %2$s e %3$s de experiência em Culinária.",
+  "society.pet_mode.wander": "Pet: vagando",
+  "society.pet_mode.sit": "Pet: sentado",
+  "society.pet_mode.follow": "Pet: seguindo"
 }

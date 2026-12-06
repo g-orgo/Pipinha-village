@@ -32,7 +32,7 @@ import mapping as M
 import schematics as SC
 import vanilla_furni as VF
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 DATA = os.path.join(ROOT, 'moonlight-global-datapacks', 'sunlit_towns', 'data', 'sunlit', 'lostcities')
 SRC = os.path.join(ROOT, 'config', 'portable_blueprints', 'world_injection_worn_blueprints')
 FRONTS_JS = os.path.join(ROOT, 'kubejs', 'startup_scripts', 'sunlitTownsNpcFronts.js')
@@ -624,7 +624,7 @@ def main():
               f"{'multi' if i['multis'] else '1 chunk'} tema {i['theme']} frentes {i['fronts']}")
     if write:
         with open(FRONTS_JS, 'w', encoding='utf-8') as f:
-            f.write('// GERADO por sunlit_tools/towns/npc.py (nao editar a mao).\n'
+            f.write('// GERADO por tools/pack_tools/towns/npc.py (nao editar a mao).\n'
                     '// Blueprints de NPC do Portable Blueprints no Lost Cities: por rotacao, tamanho em chunks\n'
                     '// [x, z] e lados com porta para fora (o principal primeiro).\n')
             f.write('global.sunlitNpcFronts = ' + json.dumps(fronts, sort_keys=True) + ';\n')

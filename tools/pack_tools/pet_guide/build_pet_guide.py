@@ -262,6 +262,12 @@ def write_commands(content):
     tags.mkdir(parents=True, exist_ok=True)
     tag = {"replace": False, "values": [{"id": e, "required": False} for e in ids]}
     (tags / "command_whitelist.json").write_text(json.dumps(tag, indent=2) + "\n", encoding="utf-8")
+    # Same exclusion for the pack's mouse-wheel mode (petModeWheel.js): a TamableAnimal mount or musician
+    # outside the whitelist must keep its empty-hand click (riding, taking back the instrument).
+    own = ROOT / "kubejs/data/society/tags/entity_type"
+    own.mkdir(parents=True, exist_ok=True)
+    excl = {"replace": False, "values": [{"id": e, "required": False} for e in sorted(exclude)]}
+    (own / "pet_mode_exclude.json").write_text(json.dumps(excl, indent=2) + "\n", encoding="utf-8")
     return len(ids)
 
 

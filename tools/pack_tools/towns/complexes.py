@@ -256,7 +256,7 @@ def park_rotations(store):
     return made
 
 
-LOTE_JS = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+LOTE_JS = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))),
                        'kubejs', 'startup_scripts', 'sunlitTownsLotes.js')
 
 
@@ -286,7 +286,7 @@ def write_lote_js():
             names.add(f'sunlit:{rel}')
             names.add(rel)
     with open(LOTE_JS, 'w', encoding='utf-8') as f:
-        f.write('// GERADO por sunlit_tools/towns/complexes.py (nao editar a mao).\n'
+        f.write('// GERADO por tools/pack_tools/towns/complexes.py (nao editar a mao).\n'
                 '// Predios que sao so jardim de lote: o sunlitTownsLife.js rebaixa o terreo deles como parque.\n')
         f.write('global.sunlitLoteBuildings = ' + json.dumps({n: True for n in sorted(names)}, sort_keys=True) + ';\n')
     return len(names) // 2

@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "atmospheric:cochineal",
+      "required": false
+    },
+    {
+      "id": "faunaandorchestra:beaver",
+      "required": false
+    },
+    {
+      "id": "faunaandorchestra:emperor_penguin",
+      "required": false
+    },
+    {
+      "id": "faunaandorchestra:lemur",
+      "required": false
+    },
+    {
+      "id": "faunaandorchestra:macaw",
+      "required": false
+    },
+    {
+      "id": "faunaandorchestra:madame_butterfly",
+      "required": false
+    },
+    {
+      "id": "faunaandorchestra:mantis",
+      "required": false
+    },
+    {
+      "id": "faunaandorchestra:penguin",
+      "required": false
+    },
+    {
+      "id": "faunaandorchestra:quirky_frog",
+      "required": false
+    },
+    {
+      "id": "faunaandorchestra:red_panda",
+      "required": false
+    },
+    {
+      "id": "faunaandorchestra:sea_lion",
+      "required": false
+    },
+    {
+      "id": "minecraft:allay",
+      "required": false
+    },
+    {
+      "id": "minecraft:camel",
+      "required": false
+    },
+    {
+      "id": "minecraft:donkey",
+      "required": false
+    },
+    {
+      "id": "minecraft:happy_ghast",
+      "required": false
+    },
+    {
+      "id": "minecraft:horse",
+      "required": false
+    },
+    {
+      "id": "minecraft:llama",
+      "required": false
+    },
+    {
+      "id": "minecraft:mule",
+      "required": false
+    },
+    {
+      "id": "minecraft:nautilus",
+      "required": false
+    },
+    {
+      "id": "minecraft:pig",
+      "required": false
+    },
+    {
+      "id": "minecraft:strider",
+      "required": false
+    },
+    {
+      "id": "wildernature:elephant",
+      "required": false
+    },
+    {
+      "id": "wildernature:giraffe",
+      "required": false
+    },
+    {
+      "id": "windswept:frostbiter",
+      "required": false
+    }
+  ]
+}

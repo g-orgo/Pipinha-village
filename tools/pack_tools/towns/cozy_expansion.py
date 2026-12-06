@@ -13,10 +13,10 @@ Gera 3 predios 16x16 em orientacao unica + 1 parque + 1 multibuilding:
 - multi_porto (1x1): o armazem empacotado para scattered; aparece FORA das
   cidades em bioma de rio/praia (construcoes portuarias perto do rio)
 
-Tambem cria os temas de loot 'cellar' e 'dock' (conditions + loot_tables,
+Tambem cria os temas de loot 'cellar' e 'dock' (conditions + loot_table,
 no mesmo formato que convert.py gera a partir de loot.py).
 
-Uso: python3 sunlit_tools/towns/cozy_expansion.py [--check-only]
+Uso: python3 tools/pack_tools/towns/cozy_expansion.py [--check-only]
 Regras: todo bloco passa por mapping.parse/exists/valid_props antes de
 escrever qualquer arquivo. No final rode validate.py (tem que dar OK).
 """
@@ -30,9 +30,9 @@ import interior as I
 import mix as MIX
 import loot as L
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 DATA = os.path.join(ROOT, 'moonlight-global-datapacks', 'sunlit_towns', 'data', 'sunlit', 'lostcities')
-LTAB = os.path.join(ROOT, 'moonlight-global-datapacks', 'sunlit_towns', 'data', 'sunlit', 'loot_tables', 'chests')
+LTAB = os.path.join(ROOT, 'moonlight-global-datapacks', 'sunlit_towns', 'data', 'sunlit', 'loot_table', 'chests')
 CHECK_ONLY = '--check-only' in sys.argv
 
 # ---------------------------------------------------------------- helpers

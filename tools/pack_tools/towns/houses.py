@@ -8,7 +8,7 @@ Gera 3 predios 16x16 em orientacao unica + registra nos citystyles:
 Tambem liga multis ja vendorizadas e hoje sem uso:
 - multi_farmhouse1, multi_cabin2 (vila)
 
-Uso: python3 sunlit_tools/towns/houses.py [--check-only]
+Uso: python3 tools/pack_tools/towns/houses.py [--check-only]
 Regras: todo bloco passa por mapping.parse/exists/valid_props antes de
 escrever qualquer arquivo. No final rode validate.py (tem que dar OK).
 """
@@ -21,7 +21,7 @@ import mapping as M
 import interior as I
 import mix as MIX
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 DATA = os.path.join(ROOT, 'moonlight-global-datapacks', 'sunlit_towns', 'data', 'sunlit', 'lostcities')
 CHECK_ONLY = '--check-only' in sys.argv
 

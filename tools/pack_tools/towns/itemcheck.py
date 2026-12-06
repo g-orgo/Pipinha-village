@@ -7,9 +7,9 @@ item_icons.json (refeito quando a lista de jars muda).
 import glob, json, os, re, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-INST = os.path.dirname(os.path.dirname(HERE))
+INST = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 MODS = os.path.join(INST, 'mods')
-VANILLA = os.path.join(os.path.dirname(os.path.dirname(INST)), 'Install', 'versions', '1.20.1', '1.20.1.jar')
+VANILLA = os.path.join(os.path.dirname(os.path.dirname(INST)), 'Install', 'versions', '1.21.1', '1.21.1.jar')
 KJS_ASSETS = os.path.join(INST, 'kubejs', 'assets')
 CACHE = os.path.join(HERE, 'item_icons.json')
 

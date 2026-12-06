@@ -30,7 +30,7 @@ MEALS = [('farmersdelight:beef_stew', 4, 1, 2), ('farmersdelight:chicken_soup', 
          ('farm_and_charm:farmers_breakfast', 2, 1, 1), ('farm_and_charm:goulash', 2, 1, 1)]
 BAKERY = [('minecraft:bread', 10, 2, 5), ('bakery:baguette', 6, 1, 3), ('bakery:croissant', 6, 1, 4), ('bakery:braided_bread', 5, 1, 3),
           ('bakery:crusty_bread', 5, 1, 3), ('bakery:bun', 6, 2, 4), ('bakery:waffle', 4, 1, 3),
-          ('bakery:strawberry_cupcake', 4, 1, 3), ('bakery:apple_cupcake', 4, 1, 3), ('bakery:chocolate_cake_slice', 3, 1, 2),
+          ('bakery:strawberry_cupcake', 4, 1, 3), ('bakery:apple_cupcake', 4, 1, 3),
           ('bakery:strawberry_cake_slice', 3, 1, 2), ('bakery:jam_roll', 3, 1, 2), ('bakery:pancake', 3, 1, 3),
           ('farm_and_charm:farmers_bread', 4, 1, 2), ('veggiesdelight:carrot_cake_slice', 3, 1, 2), ('minecraft:pumpkin_pie', 3, 1, 2),
           ('minecraft:cake', 1, 1, 1), ('bakery:rolling_pin', 1, 1, 1), ('bakery:bread_knife', 1, 1, 1)]
@@ -263,7 +263,7 @@ THEMES = {
 # todo tipo (o modpack tem sede: agua purificada, sucos, chas, cafes, vinhos, cervejas e pocoes), coisas para
 # FAZER comida (utensilios e ingredientes crus) e itens aleatorios dos mods.
 LANG_CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lang_items.json')
-MODS = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'mods')
+MODS = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), 'mods')
 
 
 def _lang_ids():
@@ -528,7 +528,7 @@ TEMP_STRINGS = ('legendarysurvivaloverhaul:warm_string', 'legendarysurvivaloverh
 RICH_CHANCE = 0.12  # chance de um bau comum virar rico
 ALWAYS_RICH = ('deposito',)
 
-EXTRA_JS = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+EXTRA_JS = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))),
                         'kubejs', 'server_scripts', 'sunlitTownsLoot.js')
 
 
@@ -568,7 +568,7 @@ def write_extra_js():
            'strings': list(TEMP_STRINGS)}
     save_cache()
     print('loot: pools', {k: len(v) for k, v in pools.items()}, 'descartados', dict(why))
-    js = f"""// GERADO por sunlit_tools/towns/loot.py (nao editar a mao).
+    js = f"""// GERADO por tools/pack_tools/towns/loot.py (nao editar a mao).
 // Baus das cidades Sunlit. O datapack sorteia so os itens do tema do container; aqui cada bau ganha um nivel.
 // Regra do projeto (AGENTS.md): todo bau comum tem 1 drop de mob, 1 comida OU 1 bebida, warm/cold strings,
 // 1 equipamento e 1 material (a pool "machine" so tem ferramenta/componente miudo: nenhuma bancada que
@@ -791,17 +791,17 @@ def loot_table(theme):
 # temas com predio proprio (clutter.SPECIAL_THEMES): so aparecem em um predio do schematics.py
 SPECIAL_THEMES = ('floricultura', 'adega', 'torre_raio', 'laticinio', 'vinicola', 'celeiro_neve', 'cabana_pescador',
                   'alfaiataria', 'seringueiro')
-PACK_DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+PACK_DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))),
                          'moonlight-global-datapacks', 'sunlit_towns', 'data', 'sunlit')
 
 
 def write_theme_files(themes=SPECIAL_THEMES):
-    """condicao (lostcities/conditions) e loot table (loot_tables/chests) de cada tema, no formato do cozy_expansion.py.
+    """condicao (lostcities/conditions) e loot table (loot_table/chests) de cada tema, no formato do cozy_expansion.py.
     Chamado pelo schematics.py depois de gerar os predios."""
     for t in themes:
         with open(os.path.join(PACK_DATA, 'lostcities', 'conditions', t + '.json'), 'w', encoding='utf-8') as f:
             json.dump({'values': [{'factor': 1, 'value': f'sunlit:chests/{t}'}]}, f)
-        with open(os.path.join(PACK_DATA, 'loot_tables', 'chests', t + '.json'), 'w', encoding='utf-8') as f:
+        with open(os.path.join(PACK_DATA, 'loot_table', 'chests', t + '.json'), 'w', encoding='utf-8') as f:
             json.dump(loot_table(t), f)
 
 

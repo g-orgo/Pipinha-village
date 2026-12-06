@@ -43,6 +43,11 @@ NativeEvents.onEvent(PET_FIRST_PRIORITY.HIGHEST, ENTITY_INTERACT_EVENT, (e) => {
       return;
     }
     item = player.getItemInHand(eventHand);
+    // An empty-hand click no longer cycles the owned pet's mode (Redomesticate); the mouse wheel does (petModeWheel.js).
+    if (hand === "MAIN_HAND" && item.isEmpty() && global.isModePetOf(player, target)) {
+      e.setCanceled(true);
+      e.setCancellationResult(PET_FIRST_RESULT.PASS);
+    }
     taming = global.petTaming ? global.petTaming.onClick(player, target, hand, item, level) : "none";
     if (taming === "refused") {
       e.setCanceled(true);

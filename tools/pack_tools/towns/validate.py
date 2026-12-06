@@ -5,9 +5,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mapping as M
 import itemcheck as IC
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 PACK = os.path.join(ROOT, 'moonlight-global-datapacks', 'sunlit_towns', 'data')
 errors = collections.Counter()
+bad_loot_items = set()
 samples = {}
 
 
@@ -72,15 +73,52 @@ for f in glob.glob(os.path.join(PACK, '*', 'lostcities', 'parts', '**', '*.json'
     if miss:
         err('char sem paleta', f'{os.path.basename(f)} {sorted(miss)}')
 
+# buildings reached from scattered defs (directly or through a multibuilding) use the scattered rule
+scattered_refs = set()
+for f in glob.glob(os.path.join(PACK, '*', 'lostcities', 'scattered', '*.json')):
+    s = json.load(open(f))
+    refs = [s[k] for k in ('building',) if k in s] + list(s.get('buildings', []))
+    if 'multibuilding' in s:
+        mb = os.path.join(os.path.dirname(os.path.dirname(f)), 'multibuildings', s['multibuilding'].split(':', 1)[-1] + '.json')
+        if os.path.exists(mb):
+            refs += [b for row in json.load(open(mb))['buildings'] for b in row]
+    scattered_refs.update(r.split(':', 1)[-1] for r in refs)
 for f in glob.glob(os.path.join(PACK, '*', 'lostcities', 'buildings', '**', '*.json'), recursive=True):
     b = json.load(open(f))
     for pr in b.get('parts', []) + b.get('parts2', []):
         if not has(pr['part'], 'parts'):
             err('parte ausente', pr['part'])
+    rel = f.rsplit(os.sep + 'buildings' + os.sep, 1)[1][:-5].replace(os.sep, '/')
+    parts = b.get('parts', [])
+    if rel in scattered_refs:
+        # scattered rule: floors 0..minfloors-1 all generated, no top part, maxfloors == minfloors
+        # coverage per part: "range" a,b -> a..b; "floor" n -> n; ground:true -> 0; cellar:true skipped;
+        # a part with none of these keys has no floor condition, so it is generated on every floor
+        minf = b.get('minfloors', 0) or 0
+        have = set()
+        for p in parts:
+            if p.get('cellar'):
+                continue
+            if 'range' in p:
+                lo, hi = (int(x) for x in p['range'].split(','))
+                have |= set(range(lo, hi + 1))
+            elif 'floor' in p:
+                have.add(p['floor'])
+            elif p.get('ground'):
+                have.add(0)
+            else:
+                have |= set(range(0, minf))
+        for slot in range(0, minf):
+            if slot not in have:
+                err('andar sem parte (scattered)', f'{os.path.basename(f)} floor={slot}')
+        if any(p.get('top') for p in parts):
+            err('scattered com parte top (nunca gerada)', os.path.basename(f))
+        if b.get('maxfloors') != b.get('minfloors'):
+            err('scattered com maxfloors != minfloors', os.path.basename(f))
+        continue
     # predio com floor explicito em todas as partes precisa cobrir 0..maxfloors
     # e ter uma parte top:true (senao o chunk quebra com
     # "Misconfiguration! No part condition matches": floor==floors exige top)
-    parts = b.get('parts', [])
     if parts and all('floor' in p for p in parts) and b.get('mincellars', 0) == 0:
         have = {p['floor'] for p in parts}
         for slot in range(0, (b.get('maxfloors', 0) or 0) + 1):
@@ -127,17 +165,18 @@ for k, v in ws['parts']['highways'].items():
         if not has(x, 'parts'):
             err('rodovia ausente', x)
 
-for f in glob.glob(os.path.join(PACK, 'sunlit', 'loot_tables', '**', '*.json'), recursive=True):
+for f in glob.glob(os.path.join(PACK, 'sunlit', 'loot_table', '**', '*.json'), recursive=True):
     for pool in json.load(open(f))['pools']:
         if not pool['entries']:
             err('loot vazio', f)
         for e in pool['entries']:
             if not M.item_ok(e['name']):
                 err('item de loot invalido', e['name'])
+                bad_loot_items.add(e['name'])
 # CROP_BLACKLIST: no banned crop, fruit, seed or sapling in palettes, parts, buildings, lots or loot.
 # The error names the file (building or loot table) and the block id.
 _crop_scan = [f for f in glob.glob(os.path.join(PACK, '*', 'lostcities', '**', '*.json'), recursive=True)
-              + glob.glob(os.path.join(PACK, 'sunlit', 'loot_tables', '**', '*.json'), recursive=True)]
+              + glob.glob(os.path.join(PACK, 'sunlit', 'loot_table', '**', '*.json'), recursive=True)]
 for f in sorted(set(_crop_scan)):
     _txt = open(f, encoding='utf-8').read()
     for _tok in sorted(set(re.findall(r'"([a-z0-9_.-]+:[a-z0-9_./-]+)', _txt))):
@@ -147,7 +186,7 @@ for f in sorted(set(_crop_scan)):
 for f in glob.glob(os.path.join(PACK, 'sunlit', 'lostcities', 'conditions', '*.json')):
     for v in json.load(open(f))['values']:
         ns, p = v['value'].split(':')
-        if not os.path.exists(os.path.join(PACK, ns, 'loot_tables', p + '.json')):
+        if not os.path.exists(os.path.join(PACK, ns, 'loot_table', p + '.json')):
             err('loot table ausente', v['value'])
 
 # partes de rodovia do proprio Lost Cities (curva, T) usam sunlit:common como paleta
@@ -378,5 +417,7 @@ for _grp in _CA.analyze(_store):
 if errors:
     for k, n in errors.items():
         print(f'ERRO {k}: {n}  ex: {samples[k]}')
+    for it in sorted(bad_loot_items):
+        print(f'  item de loot invalido: {it}')
     sys.exit(1)
 print('OK: nenhum problema encontrado')

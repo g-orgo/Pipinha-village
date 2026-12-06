@@ -8,7 +8,7 @@ aloca (ou reaproveita) um char com o estado novo.
 import glob, json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(os.path.dirname(os.path.dirname(HERE)), 'moonlight-global-datapacks', 'sunlit_towns')
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))), 'moonlight-global-datapacks', 'sunlit_towns')
 LC = os.path.join(OUT, 'data', 'sunlit', 'lostcities')
 
 # chars livres para estados novos: ASCII, Latin-1, grego e cirilico (o Lost Cities le um char Java)

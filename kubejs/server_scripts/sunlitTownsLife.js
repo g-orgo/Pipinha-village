@@ -623,6 +623,56 @@ const townHasFarmland = (level, cx, cz, y) => {
   return false;
 };
 
+// street fountains whose slice 0 is ground (ring or basin meant at street level y71): fonte, canteiro, poco and
+// waystone_rua. postes is not here: its slice 0 holds only the lamp and the bell. box = chunk-local x/z range of
+// the part (the part is a 16x16 grid placed at the chunk origin), so only its footprint goes down, not the street
+const TOWN_FOUNTAIN_DEBUG = true;
+const TOWN_FOUNTAIN_GROUND = [
+  { name: "fonte", box: [5, 10] },
+  { name: "canteiro", box: [6, 9] },
+  { name: "poco", box: [6, 9] },
+  { name: "waystone_rua", box: [6, 9] }
+];
+const townGroundFountain = (ci) => {
+  // fountainType is a BuildingPart: getId() is "sunlit:fountains/<file>", getName() is the json "name"
+  let part = ci.fountainType, id = "", name = "", f = null, i = 0;
+  if (!part) return null;
+  try {
+    id = String(part.getId());
+  } catch (idErr) {
+    id = "";
+  }
+  try {
+    name = String(part.getName());
+  } catch (nameErr) {
+    name = "";
+  }
+  for (i = 0; i < TOWN_FOUNTAIN_GROUND.length; i++) {
+    f = TOWN_FOUNTAIN_GROUND[i];
+    if (id === "sunlit:fountains/" + f.name || name === f.name) return f;
+  }
+  return null;
+};
+const townLowerFountain = (level, cx, cz, ground, box) => {
+  // same column move as parks: the street block at ground is replaced by the part's slice 0, the rest goes down too
+  let moved = 0, failed = 0, x = 0, z = 0, base = null, s0 = null;
+  for (x = box[0]; x <= box[1]; x++) {
+    for (z = box[0]; z <= box[1]; z++) {
+      try {
+        base = new $TownBlockPos((cx << 4) + x, ground, (cz << 4) + z);
+        s0 = base.above();
+        if (!level.getBlockState(s0).isAir()) {
+          townMoveColumn(level, s0, base, TOWN_PARK_H);
+          moved++;
+        }
+      } catch (err) {
+        failed++;
+      }
+    }
+  }
+  return { moved: moved, failed: failed };
+};
+
 const townPopulate = (level, cx, cz) => {
   let lc = global.sunlitLostCities;
   if (!lc) return null;
@@ -634,11 +684,25 @@ const townPopulate = (level, cx, cz) => {
   let ground = info.getRealHeight(ci.getCityLevel());
   let building = ci.getBuildingType();
   let park = !building && ci.parkType && String(ci.streetType) == "PARK" && ci.getStreetSlopeDirection() == null;
+  let fountain = null, fountainRes = null;
   if (park) {
     try {
       townLowerPark(level, cx, cz, ground);
     } catch (sinkErr) {
       console.warn(`[Sunlit Towns] falha ao baixar o parque no chunk ${cx},${cz}: ${sinkErr}`);
+    }
+  } else if (!building && ci.getStreetSlopeDirection() == null) {
+    // fountain on a street chunk: only its footprint goes down, the street around it stays where it is
+    fountain = townGroundFountain(ci);
+    if (fountain) {
+      try {
+        fountainRes = townLowerFountain(level, cx, cz, ground, fountain.box);
+        if (TOWN_FOUNTAIN_DEBUG) console.info(`[Sunlit Towns] fonte rebaixada: chunk=${cx},${cz} streetType=${ci.streetType} fountainType=${ci.fountainType} slope=${ci.getStreetSlopeDirection()} moved=${fountainRes.moved} failed=${fountainRes.failed}`);
+      } catch (fountainErr) {
+        console.warn(`[Sunlit Towns] falha ao baixar a fonte no chunk ${cx},${cz}: ${fountainErr}`);
+      }
+    } else if (TOWN_FOUNTAIN_DEBUG && ci.fountainType) {
+      console.info(`[Sunlit Towns] fonte sem rebaixar: chunk=${cx},${cz} streetType=${ci.streetType} fountainType=${ci.fountainType} slope=${ci.getStreetSlopeDirection()}`);
     }
   }
   // predio que e so jardim de lote (sunlitTownsLotes.js): o terreo dele desce como parque

@@ -4,7 +4,7 @@ Para nao haver colisao de nomes, aborta se o arquivo ja existir no destino."""
 import os, shutil
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(os.path.dirname(os.path.dirname(HERE)), 'moonlight-global-datapacks', 'sunlit_towns')
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))), 'moonlight-global-datapacks', 'sunlit_towns')
 SRC_NS = 'deceased' + 'craft'  # namespace das pecas importadas
 src = os.path.join(OUT, 'data', SRC_NS)
 dst = os.path.join(OUT, 'data', 'sunlit')

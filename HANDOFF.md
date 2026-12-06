@@ -48,3 +48,24 @@ O que já foi feito está em `docs/context/history.md` (uma linha por unidade) e
 - Regen de chunks só em modo `--so-claims-estrito`, sempre com backup zip antes.
 - Tags do pack nunca incluem `#forge:x` quando o jar faz forge -> c (checar com `tools/dataport/tag_cycles.py`).
 - No KubeJS (Rhino 2101), nunca `const` dentro de laço nem nome de topo repetido entre scripts (checar com `tools/kjsport/find_dup_toplevel.js`).
+
+## Em andamento: erros de geração de mapa (2026-12-06)
+
+Save: `saves/Solito solamente`. Backup `saves/Solito solamente backup-antes-erros-geracao-1.21.1-2026-12-06.zip` (verificado) feito com o jogo fechado; consertos de save aplicados em 2026-12-06 (ver itens).
+
+### Itens
+1. Casa cortada -10651 78 8327: `sunlit:multi_cabin1` (scattered), parte `top` não gera no LC 8.4.6. Duas investigacoes por bytecode: logica top/floor igual na 7.5.5 e 8.4.6; paleta do top valida. FEITO. Causa (CFR autorizado pelo dono): Scattered.generateScatteredBuilding do LC 8.4.6 gera andares 0..floors-1 e top = floor >= floors, entao o topo de 37 predios espalhados nunca gerava (parts2 descartado). Datapack: copias `*_scat` por `towns/scattered_floors.py` (originais intactos, usados pelas cidades rural/vila), validate.py com regra de scattered, `--check` e validate OK. Save APLICADO: `retrofit_scattered_tops.py` colocou 21 telhados (a cabana relatada em -666,520/521 incluida); fazendas grandes e villager_1 do save ja tinham telhado. Falta o dono olhar no jogo.
+2. Praça com centro 1 bloco acima -10220 72 8340 (chunk -639,521). Layout `waystone_rua` (parks.py) um nivel acima; 26 no save (`tools/pack_tools/scan_park_raised.py`, novo). Causa: parte do slot fountains em chunk de rua (fountainType), o rebaixamento so roda em PARK (sunlitTownsLife.js:636). Chunks novos FEITO: sunlitTownsLife.js rebaixa fonte/canteiro/poco/waystone_rua em rua (fountainType via getId/getName), log TOWN_FOUNTAIN_DEBUG ligado ate o dono confirmar. Save APLICADO: 26 rebaixadas.
+3. Suportes flutuantes -10210 72 8396: casa de NPC com andar de cima 5 blocos sobre o ar. Desenho do blueprint `blacksmith_basic.bp`. Dono escolheu colunas de tora (npc.py + retrofit no save). Datapack FEITO: `towns/overhang_posts.py` aplicado (so toras nas bordas de balanco >= 3, idempotente, validate OK; bank_r 8-10 por chunk, smith_b 7 por rotacao). Regeracao via npc.py rejeitada (deriva). Save APLICADO: `retrofit_posts.py --base 714c12f02^` (o padrao HEAD da diff vazia depois do commit): 172 colunas em 12 casas.
+4. Textura faltando: `meadow:pine_table` pedia `tablecloth`, que o Foundation 1.1.0 não tem. FEITO: Meadow 1.4.10 -> 1.4.11 (Modrinth, mesmo nome de arquivo do CF; antigo em `backups/`), sem blocos removidos. Falta o dono reiniciar e olhar as mesas.
+5. Torre flutuante -10207 72 8386 (`mvs:azelea_house`): `avoidStructuresAdjacent` agora true em config/ e defaultconfigs/ (script atualizado). Save APLICADO: serverconfig do save com adjacencia; `fix_floating_structures.py fix` escreveu 155 chunks. 4 grandes ficaram para revisao do dono (stonehenge_grassy, wooden_wheat_farm, lilliput_lane, exploration_plant).
+
+6. Pet: modo (passear/esperar/seguir) pela rolagem do mouse olhando o pet, no lugar do clique direito; e erro em petAssistOwner.js#81. FEITO no codigo (petModeWheel.js startup+server, petFirstInteraction.js, tag society:pet_mode_exclude gerada pelo build_pet_guide.py); SyntaxCheck 417/417 OK. Falta teste do dono.
+- Estruturas flutuantes: dono escolheu remover as de dentro da cidade; fix_floating_structures.py remove as de cidade (11), pula 4 para revisao; testado em copia (PASS, bug de referencias corrigido). APLICADO.
+
+- Pipeline towns: caminhos e registry.json da 1.21.1 corrigidos; validate.py OK.
+
+### Depois (jogo fechado)
+- FEITO: backup e os quatro consertos do save.
+- FEITO: telhados no save (21).
+- Commit via commit-operator; history.md e state.md.

@@ -25,6 +25,12 @@ SOFT = ('air', 'cave_air', 'void_air', 'short_grass', 'tall_grass', 'fern', 'lar
 MEANT_TO_FLOAT = {'mvs:floating_islands', 'botania:exploration_island'}
 DIRT = {'Name': (8, 'minecraft:dirt')}
 AIR = {'Name': (8, 'minecraft:air')}
+GRASS = {'Name': (8, 'minecraft:grass_block')}
+TOWN_Y = (70, 71, 72)  # Lost Cities groundLevel 71 (config/lostcities/profiles/sunlit_cozy.json) with the street around it
+NATURAL_GROUND = {'dirt', 'stone', 'sand', 'water', 'gravel', 'coarse_dirt', 'podzol', 'deepslate', 'clay', 'mud',
+                  'rooted_dirt', 'tuff', 'andesite', 'diorite', 'granite'}  # terrain, never street
+TOWN_SHARE = 0.25  # share of the footprint over town ground that makes the structure a town one
+FILL_LIMIT, FILL_COLUMN_LIMIT = 150, 3  # outside towns: more fill than this goes to review
 
 
 class World:
@@ -190,7 +196,7 @@ def measure(w, st):
             while g < 40 and soft(w.get(x, bottom - g - 1, z)):
                 g += 1
             gaps.append((x, z, bottom, g))
-    return gaps, set(cells)
+    return gaps, cells
 
 
 def lower(w, st, gaps, cells, d):
@@ -244,11 +250,97 @@ def poi_rescan(w, cx, cz):
         w.dirty.add((p, i))
 
 
+def ground_at(w, x, z, bottom):
+    """Name and y of the first non-soft block under a column, scanning down from its lowest template block."""
+    y = bottom - 1
+    while y > bottom - 40 and soft(w.get(x, y, z)):
+        y -= 1
+    return w.get(x, y, z)['Name'][1].split(':')[-1], y
+
+
+def classify(w, cells):
+    """'town' when at least TOWN_SHARE of the footprint stands on Lost Cities street ground, else 'outside'."""
+    foot = {}
+    for (x, y, z), n in cells.items():
+        if solid(n):
+            foot[(x, z)] = min(foot.get((x, z), 1 << 20), y)
+    town = sum(ground_at(w, x, z, bottom)[1] in TOWN_Y and ground_at(w, x, z, bottom)[0] not in NATURAL_GROUND
+               for (x, z), bottom in foot.items())
+    share = town / len(foot) if foot else 0.0
+    return ('town' if share >= TOWN_SHARE else 'outside'), share
+
+
+def packed(cx, cz):
+    """ChunkPos.asLong as stored in the 'References' long arrays."""
+    v = (cx & 0xFFFFFFFF) | ((cz & 0xFFFFFFFF) << 32)
+    return v - (1 << 64) if v >= 1 << 63 else v
+
+
+def remove(w, p, i, st, sid, cells):
+    """Town structure: its own template blocks become air, block entities and entities inside its footprint
+    go, and its start and references are dropped so chunks generated later do not place the rest of it."""
+    removed = set()
+    for (x, y, z), n in cells.items():
+        if solid(n) and w.get(x, y, z)['Name'][1].split(':')[-1] == n.split(':')[-1]:
+            removed.add((x, y, z))
+            w.set(x, y, z, AIR)
+    lowest = {}
+    for x, y, z in removed:
+        lowest[(x, z)] = min(y, lowest.get((x, z), 1 << 20))
+    for (x, z), y in lowest.items():  # a natural dirt surface under a removed piece becomes grass
+        if w.get(x, y - 1, z)['Name'][1].split(':')[-1] == 'dirt':
+            w.set(x, y - 1, z, GRASS)
+    rx, rz = map(int, re.findall(r'-?\d+', os.path.basename(p))[:2])
+    start = (rx * 32 + (i & 31), rz * 32 + (i >> 5))
+    ref = packed(*start)
+    foot = {(x >> 4, z >> 4) for x, _, z in cells} | {start}
+    refs_at = set()  # every chunk within the reference radius that names this start
+    for cx in range(start[0] - 10, start[0] + 11):
+        for cz in range(start[1] - 10, start[1] + 11):
+            root = w.chunk('region', cx, cz)[2]
+            if root and ref in root.get('structures', (10, {}))[1].get('References', (10, {}))[1].get(sid, (12, []))[1]:
+                refs_at.add((cx, cz))
+    for cx, cz in sorted(foot | refs_at):
+        rp, ri, root = w.chunk('region', cx, cz)
+        if not root:
+            continue
+        structs = root.get('structures', (10, {}))[1]
+        if (cx, cz) in foot:
+            be = root.get('block_entities', (9, (0, [])))[1][1]
+            keep = [e for e in be if (e['x'][1], e['y'][1], e['z'][1]) not in cells]
+            if len(keep) != len(be):
+                root['block_entities'] = (9, (10, keep) if keep else (0, []))
+            ep, ei, eroot = w.chunk('entities', cx, cz)
+            if eroot:
+                ents = eroot.get('Entities', (9, (0, [])))[1][1]
+                kept = [e for e in ents if tuple(int(v // 1) for v in e['Pos'][1][1]) not in cells]
+                if len(kept) != len(ents):
+                    eroot['Entities'] = (9, (10, kept))
+                    w.dirty.add((ep, ei))
+            if (cx, cz) == (start[0], start[1]):
+                structs.get('starts', (10, {}))[1].pop(sid, None)
+        if (cx, cz) in refs_at:
+            refs = structs.get('References', (10, {}))[1]
+            left = [v for v in refs[sid][1] if v != ref]
+            if left:
+                refs[sid] = (12, left)
+            else:
+                del refs[sid]
+        root.pop('Heightmaps', None)
+        root['isLightOn'] = (1, 0)
+        poi_rescan(w, cx, cz)
+        w.dirty.add((rp, ri))
+
+
 def main():
     save, cmd = sys.argv[1], sys.argv[2]
     near = [int(v) for v in sys.argv[sys.argv.index('--near') + 1].split(',')] if '--near' in sys.argv else None
     dry = cmd == 'scan' or '--dry' in sys.argv
-    if not dry and subprocess.run(['pgrep', '-x', 'java'], capture_output=True).returncode == 0:
+    # --allow-running is only for test copies: a save under the instance's saves/ always needs the game closed.
+    inst_saves = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'saves')
+    is_copy = not os.path.abspath(save).startswith(inst_saves + os.sep)
+    allow_running = '--allow-running' in sys.argv and is_copy
+    if not dry and not allow_running and subprocess.run(['pgrep', '-x', 'java'], capture_output=True).returncode == 0:
         sys.exit('game is running: close it first')
     w, todo, untemplated = World(save), [], set()
     for p, i, sid, st in list(starts(w)):
@@ -265,16 +357,27 @@ def main():
         if len(hanging) < 4 or sum(g > 0 for g in hanging) < len(hanging) / 2:
             continue
         d = hanging[len(hanging) // 5]  # gap shared by 80% of the base: all over the town -> moved down
-        todo.append((p, i, st, gaps, cells, d))
-        print('%-45s at %d,%d,%d  columns %d  gap min/med/max %d/%d/%d  -> down %d, fill %d' % (
-            sid, bb[0], bb[1], bb[2], len(hanging), hanging[0], hanging[len(hanging) // 2], hanging[-1],
-            d, sum(max(0, g - d) for g in hanging)))
+        kind, share = classify(w, cells)
+        fill = sum(max(0, g - d) for _, _, _, g in gaps)
+        tall = max(g - d for _, _, _, g in gaps)
+        if kind == 'town':
+            action = 'remove start, blocks, entities'
+        elif fill > FILL_LIMIT or tall > FILL_COLUMN_LIMIT:
+            kind, action = 'review', 'skip (fill %d, tallest fill column %d)' % (fill, tall)
+        else:
+            action = 'down %d, fill %d' % (d, fill)
+        todo.append((kind, p, i, st, sid, gaps, cells, d))
+        print('%-45s %6d,%d,%6d  %-8s town share %3d%%  %s' % (
+            sid, bb[0], bb[1], bb[2], kind, share * 100, action))
     print('%d floating structures; not measured (no template piece): %s' % (len(todo), ' '.join(sorted(untemplated))))
     if dry:
         return
-    for p, i, st, gaps, cells, d in todo:
-        lower(w, st, gaps, cells, d)
-        w.dirty.add((p, i))
+    for kind, p, i, st, sid, gaps, cells, d in todo:
+        if kind == 'town':
+            remove(w, p, i, st, sid, cells)
+        elif kind == 'outside':
+            lower(w, st, gaps, cells, d)
+            w.dirty.add((p, i))
     print('chunks written:', w.flush())
 
 

@@ -14,7 +14,7 @@ import vila as V
 import schematics as SCH
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(os.path.dirname(HERE))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 JAR = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
     os.path.dirname(ROOT), 'DeceasedCraft - Urban Zombie Apocalypse', 'mods', 'DCTweaks_5.10.14.jar')
 OUT = os.path.join(ROOT, 'moonlight-global-datapacks', 'sunlit_towns')
@@ -669,7 +669,7 @@ def main():
     # condicoes de loot (palette "loot" aponta para condicao) + loot tables tematicas
     for t in sorted(used_themes | set(L.THEMES)):
         write(f'data/sunlit/lostcities/conditions/{t}.json', {'values': [{'factor': 1, 'value': f'sunlit:chests/{t}'}]})
-        write(f'data/sunlit/loot_tables/chests/{t}.json', L.loot_table(t))
+        write(f'data/sunlit/loot_table/chests/{t}.json', L.loot_table(t))
     L.write_extra_js()
 
     for pn, ps in PALS.items():

@@ -375,6 +375,16 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Decisão**: o `build_pet_guide.py` gera `kubejs/data/redomesticate/tags/entity_type/command_whitelist.json` (`replace: false`, entradas opcionais) com todo animal domável do guia menos a lista `command_exclude` do `content.json`: montarias cujo clique de mão vazia é montar (porco, strider, elefante, girafa, frostbiter, cochonilha, náutilo, happy ghast; cavalos, burros, mulas, lhamas e camelos o mod já ignora), o allay e os músicos do Fauna and Orchestra (o clique de mão vazia devolve o instrumento). O sumir/voltar passa a valer para todo mob domado do dono (`TameableUtils.isTamed`/`getOwnerUUIDOf`): da lista de comandos só quem está em seguir (comando 2, quem passeia fica); fora dela, `TamableAnimal` que não está sentado. Nunca entra cavalo, mob com passageiro (a própria montaria), passageiro ou mob na guia. A chave de dados `sunlitHiddenDogs` foi mantida para não perder bichos guardados.
 - **Verificação**: fora do jogo. Bytecode do Redomesticate 2.0.2 (`InteractionHandler`: dono, mão vazia, sem agachar, tipo na tag, não `AbstractHorse` -> `playerSetCommand`; `TamableAnimalMixin` prende o sentar ao comando; `PetCommand` WANDER 0, SIT 1, FOLLOW 2; `MobMixin.redomesticate$getCommand`) e do Fauna and Orchestra 3.1.1 (`MusicalEntity.mobInteract`, mão vazia com instrumento) lidos com `javap`. Sintaxe dos scripts conferida. O carinho do dia (`petFirstInteraction.js`, HIGHEST, cancela) continua sendo o primeiro clique. Falta o dono testar no jogo.
 
+#### 2026-12-06: modo do pet passa do clique com a mão vazia para a roda do mouse (pedido do dono)
+- **Causa**: o clique com a mão vazia num pet domado do dono trocava o modo (seguir, ficar, passear) e rolava a barra de itens quando o dono queria só trocar de modo, com o clique também usado para montar.
+- **Decisão**: rolar a roda com a mira num pet do dono a até 4 blocos, sem tela aberta, troca o modo (cima avança, baixo volta) e não muda o slot da barra. O cliente manda o pedido pelo canal `society.pet_mode_wheel` e o servidor confere dono e distância. O clique com a mão vazia é cancelado só para pets do dono (`kubejs/startup_scripts/forgeEvents/petFirstInteraction.js`), mantendo carinho e corações. Montaria e cavalos não entram.
+- **Verificação**: fora do jogo. Checagem de sintaxe com `node --check`, `find_dup_toplevel.js` sem duplicatas, `find_nested_const.js` sem hits nos arquivos alterados. Falta testar no jogo.
+
+#### 2026-12-06: andar de cima em balanço ganha troncos de apoio, também nas casas já geradas (pedido do dono)
+- **Causa**: casa de vila com andar de cima projetado sobre ar ficava sem apoio visível, e o dono achou feio.
+- **Decisão**: em vez de fechar o térreo, o andar de cima ganha postes de madeira dos suportes nas pontas da borda externa e a cada 3 blocos. `overhang_posts.py` aplica no datapack e `retrofit_posts.py` aplica nos saves, só em célula que era ar ou `*_support`.
+- **Verificação**: fora do jogo. Dry run e cópia do save `Solito solamente`: 60 chunks casados, 12 casas, 172 postes, 0 ambíguos. Segunda execução colocou 0 postes. Conferido que só mudaram células de ar ou `*_support`. Teste no jogo é do dono.
+
 ## Anotações
 
 > Registros de 2026-10-02 a 2026-11-03 foram resumidos. O texto completo continua na 1.20.1 de origem, somente para leitura.

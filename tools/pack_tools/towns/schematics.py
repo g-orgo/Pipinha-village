@@ -27,9 +27,9 @@ import vanilla_furni as VF
 import clutter as CL
 import loot as L
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 DATA = os.path.join(ROOT, 'moonlight-global-datapacks', 'sunlit_towns', 'data', 'sunlit', 'lostcities')
-SRC = os.path.join(ROOT, 'sunlit_tools', 'schematics')
+SRC = os.path.join(ROOT, 'tools', 'pack_tools', 'schematics')
 FLOOR_H = 6
 
 # key, arquivo, janela (x0, z0 no schematic; cw x cl chunks), chao (y do schematic ou None = auto), peso,
@@ -280,7 +280,7 @@ def fronts(g, cel):
 
 def write_fronts():
     with open(FRONTS_JS, 'w', encoding='utf-8') as f:
-        f.write('// GERADO por sunlit_tools/towns/schematics.py (nao editar a mao).\n'
+        f.write('// GERADO por tools/pack_tools/towns/schematics.py (nao editar a mao).\n'
                 '// Casas da vila de schematic: por rotacao, tamanho em chunks [x, z] e lados com porta para fora\n'
                 '// (o principal primeiro). sunlitTownsLostCities.js usa isso para virar a casa para a rua.\n')
         f.write('global.sunlitFronts = ' + json.dumps(FRONTS, sort_keys=True) + ';\n')

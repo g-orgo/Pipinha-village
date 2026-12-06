@@ -385,3 +385,7 @@ Sem tecla: `seasonhud keybind options`
 - keyinfo alt modifier: **Alt esq.**
 
 Sem tecla: `keyinfo rotate menu`
+
+## Pet domado
+
+- Modo do pet (seguir, ficar, passear): **roda do mouse** com a mira no pet do dono, a até 4 blocos. Roda para cima avança, para baixo volta. Não muda o slot da barra. O clique com a mão vazia não troca mais o modo.

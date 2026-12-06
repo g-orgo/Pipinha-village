@@ -64,6 +64,9 @@ def main():
         text = open(f, encoding='utf-8').read()
         new, n = re.subn(r'(?m)^\s*avoidStructures = \[.*\]$', lambda _: line, text)
         assert n == 1 and re.search(r'(?m)^\s*avoidFlattening = true$', new), f
+        # Adjacent chunks too: otherwise the chunks next to a structure start become town and its pieces float.
+        new, n = re.subn(r'(?m)^(\s*)avoidStructuresAdjacent = (true|false)$', r'\1avoidStructuresAdjacent = true', new)
+        assert n == 1, f
         if '--dry' not in sys.argv and new != text:
             open(f, 'w', encoding='utf-8').write(new)
         print(('[dry] ' if '--dry' in sys.argv else '') + ('updated ' if new != text else 'unchanged ') + f)

@@ -1,12 +1,12 @@
 """Le blockstates/modelos de item de todos os jars (mods + vanilla) e grava registry.json:
 {"blocks": {id: {prop: [values]}}, "items": [ids], "loot_tables": [ids]}"""
 import json, zipfile, glob, os, re, sys
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 JARS = sorted(glob.glob(os.path.join(ROOT, 'mods', '*.jar')))
-JARS.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', '..', 'Install', 'versions', '1.20.1', '1.20.1.jar'))
+JARS.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', '..', '..', 'Install', 'versions', '1.21.1', '1.21.1.jar'))
 BS = re.compile(r'^assets/([^/]+)/blockstates/(.+)\.json$')
 IM = re.compile(r'^assets/([^/]+)/models/item/(.+)\.json$')
-LT = re.compile(r'^data/([^/]+)/loot_tables/(.+)\.json$')
+LT = re.compile(r'^data/([^/]+)/loot_table/(.+)\.json$')
 blocks, items, loots = {}, set(), set()
 
 def add_when(props, when):

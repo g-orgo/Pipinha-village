@@ -5,7 +5,7 @@ A base foi convertida uma vez do DCTweaks do DeceasedCraft (modpack ja desinstal
 ## Regenerar
 
 ```sh
-cd sunlit_tools/towns
+cd tools/pack_tools/towns
 python3 build_registry.py   # sempre que mods entrarem/sairem ou mudar globalRemovedItems.js / quark-common.toml
 python3 houses.py           # casas comfy (casafazenda, padariacomfy, oficinacreate)
 python3 cozy_expansion.py   # cozinhas kaleidoscope, adega/vinhedo, porto
@@ -15,9 +15,14 @@ python3 schematics.py       # casas da vila a partir de ../schematics/*.schem|.n
 python3 finalize.py         # unifica tudo no namespace sunlit
 python3 polish.py           # polimento 3D das partes (ver abaixo); --detalhe lista o que mudou
 python3 complexes.py        # lotes tematicos de 3-4 chunks e fazenda 6x6 (depois do polish)
+python3 overhang_posts.py   # troncos de apoio sob andar de cima em balanco (depois do polish e dos complexes)
+python3 scattered_floors.py          # casas soltas (cabin, campsite, farmhouse): copia as _scat com o telhado alcancavel (--check so confere)
 python3 cellar_access.py     # escada ate poroes sem acesso (antes do validate)
 python3 validate.py         # tem que terminar em "OK"
 ```
+
+> `npc.py` nao reproduz mais as partes `vila_npc_*` commitadas: diff antes de regenerar (ver `docs/context/erros-comuns.md`).
+> Casas que ja estao num save: `retrofit_posts.py "saves/<save>" --dry` antes; sem `--dry` so com o jogo fechado.
 
 > O datapack nao e mais apagado: `houses.py` e `cozy_expansion.py` regravam
 > o proprio conteudo (predios, parques, multibuildings, scattered e loot proprio)
@@ -166,11 +171,11 @@ contem "light", `vinery` contem "vine", `candlelight` contem "candle".
 - Vida nas cidades: `kubejs/startup_scripts/sunlitTownsLostCities.js` (fila) + `kubejs/server_scripts/sunlitTownsLife.js` (povoa).
 - Perfil: `config/lostcities/profiles/sunlit_cozy.json` com `worldStyle = sunlit:towns`. Desde 2026-10-03 v4 as faixas
   `cityLevelNHeight` vao de 12 em 12 (78, 90, 102...) com `useAvgHeightmap`: menos degraus de nivel na cidade.
-- Packs antigos ficaram em `sunlit_tools/backup_datapacks_2026-10-02/`.
+- Packs antigos ficaram em `(1.20.1, fora deste projeto) sunlit_tools/backup_datapacks_2026-10-02/`.
 
 ## Casas da vila de schematics (`schematics.py` + `vanilla_furni.py`, 2026-10-03 v5)
 
-As casas da vila (antes geradas em `vila.py`) vem dos schematics em `sunlit_tools/schematics/`
+As casas da vila (antes geradas em `vila.py`) vem dos schematics em `tools/pack_tools/schematics/`
 (.schem Sponge v2/v3 e .nbt de structure block, lidos por `schem.py`). `CASAS` define por casa a
 janela recortada (x0/z0 no schematic, cw x cl chunks) e a altura do chao (fatia 0 = grama/caminho;
 o que fica abaixo sai, buraco no chao vira grama).

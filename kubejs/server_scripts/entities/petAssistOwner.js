@@ -80,10 +80,12 @@ console.info("[SOCIETY] petAssistOwner.js loaded");
     const victim = e.getEntity();
     let sent = 0;
     let victimTamed = false;
+    let source = null;
+    let attacker = null;
     try {
       // Environmental damage (walls, stalagmites) has no source entity, and the call must not throw.
-      const source = e.getSource();
-      const attacker = source && typeof source.getEntity === "function" ? source.getEntity() : null;
+      source = e.getSource();
+      attacker = source && typeof source.getEntity === "function" ? source.getEntity() : null;
       if (!(attacker instanceof PLAYER) || attacker.isSpectator()) return;
       if (!victim || !victim.isAlive() || victim instanceof PLAYER) return;
       // Same exclusions as vanilla Wolf.wantsToAttack (a tamed creeper would blow up the pets).

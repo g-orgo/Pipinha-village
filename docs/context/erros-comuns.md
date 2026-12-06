@@ -15,6 +15,10 @@ const_or_let_in_nested_block = "TypeError: redeclaration of var X"   # vale em i
 const_in_loop = "guarda só o 1º valor"     # const dentro de laço não é recriado a cada volta
 fix = "declarar com let no topo da função e só atribuir dentro do bloco"
 const_nested_with_closure = "const em bloco aninhado falha já na 1ª execução se a função tem closure (arrow ou função interna, inclusive log de debug)"
+global_assign_in_server = "'global' cannot be assigned to in client or server scripts"   # global.x = ... só em startup; em server/client o script inteiro não carrega
+# caso visto: updateBountyBoard.js definia global.bountyDecreesFor; o quadro deixou de seguir a profissão sem ninguém notar (2026-12-06). Usar const local.
+level_dimension_is_id = "level.dimension já é o ResourceLocation (minecraft:overworld)"   # .location() lança "Cannot find function location"; usar String(level.dimension)
+# casos vistos: surfaceHostileSpawns.js (spawn check failed) e catador.js, depois da troca de dimension() por campo (2026-12-06)
 # caso já visto: global.handleBETick (const nbtStage no if do amanhecer) quebrou quando os logs [artisandebug] entraram;
 # nenhuma máquina artesanal avançava ao amanhecer (2026-11-20). Sem closure o mesmo const funcionava.
 # temporal_dead_zone = "let/const usado antes da declaração interrompe o callback"  # Rhino 2101 aplica TDZ; KubeJS 6 podia deixar o port antigo passar

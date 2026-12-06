@@ -998,5 +998,8 @@
   "item.society.onion_seed": "Onion Seed",
   "item.society.sweet_potato_seed": "Sweet Potato Seed",
   "item.society.peanut_seed": "Peanut Seed",
-  "item.society.sparkpod_seed": "Sparkpod Seed"
+  "item.society.sparkpod_seed": "Sparkpod Seed",
+  "society.pet_mode.wander": "Pet: wandering",
+  "society.pet_mode.sit": "Pet: sitting",
+  "society.pet_mode.follow": "Pet: following"
 }

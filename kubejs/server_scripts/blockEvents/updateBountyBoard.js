@@ -17,7 +17,7 @@ const PROFESSION_DECREES = {
   cook: "cooking",
 };
 
-global.bountyDecreesFor = (player, level) => {
+const bountyDecreesFor = (player, level) => {
   let ids = [];
   global.getProfessions(player).forEach((id) => {
     if (PROFESSION_DECREES[id] && ids.indexOf(PROFESSION_DECREES[id]) < 0) {
@@ -48,7 +48,7 @@ BlockEvents.rightClicked("bountiful:bountyboard", (e) => {
   inv = blockNbt ? blockNbt.decree_inv : null;
   if (!inv || !inv.Items) return;
   decrees = inv.Items;
-  ids = global.bountyDecreesFor(player, level);
+  ids = bountyDecreesFor(player, level);
   for (index = 0; index < decrees.length; index++) {
     stack = decrees[index];
     if (String(stack.id) !== "bountiful:decree") continue;

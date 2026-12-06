@@ -83,7 +83,7 @@ NativeEvents.onEvent(Java.loadClass("net.neoforged.neoforge.event.entity.living.
     var id;
     var caveY;
     if (SURFACE_HOSTILE_BLOCKED_TYPES.indexOf(reason) < 0) return;
-    if (String(e.getLevel().getLevel().dimension.location()) !== SURFACE_HOSTILE_DIMENSION) return;
+    if (String(e.getLevel().getLevel().dimension) !== SURFACE_HOSTILE_DIMENSION) return;
     entity = e.getEntity();
     entityType = surfaceHostileEntityType(entity);
     if (String(entityType.getCategory().name()) !== "MONSTER") return;

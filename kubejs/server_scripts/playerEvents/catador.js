@@ -116,7 +116,7 @@ const catadorCheckStructures = (server, player, level, pos) => {
     let start = manager.getStructureWithPieceAt(pos, structure);
     if (!start || !start.isValid()) continue;
     let chunkPos = start.getChunkPos();
-    let key = `${level.dimension.location()}|${registry.getKey(structure)}|${chunkPos.x},${chunkPos.z}`;
+    let key = `${level.dimension}|${registry.getKey(structure)}|${chunkPos.x},${chunkPos.z}`;
     if (known.contains(key)) continue;
     known.putBoolean(key, true);
     added++;

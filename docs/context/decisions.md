@@ -401,3 +401,9 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Como medir**: F3 (linha "Mem", pico depois de uns 10 min andando) e Monitor do Sistema; `/spark heapsummary` para ver o que ocupa o heap.
 - **Reverter**: apagar as duas linhas do ModernFix se aparecer modelo ou textura errada.
 
+#### 2026-12-06: menos RAM fora do heap (pedido do dono)
+- **Sintoma**: o processo do jogo passava de 16 GB. O perfil estava em `-Xmx8064m` (o dono contava com 6 GB), com o G1 sem nenhum ajuste para devolver heap ocioso, e a memória nativa (glibc, mods com código nativo, driver) fica fora do `-Xmx`.
+- **Decisão**: perfil do CurseForge (`minecraftinstance.json`, editado com o app fechado) com 6144 MB e `javaArgsOverride` = `-XX:+UseG1GC -XX:G1PeriodicGCInterval=30000 -XX:MinHeapFreeRatio=10 -XX:MaxHeapFreeRatio=30 -XX:+UseStringDeduplication`: o G1 continua sendo o coletor (o avançado saiu em 2026-10-14) e passa a devolver ao sistema o heap que não usa. Nesta máquina, `flatpak override --user --env=MALLOC_ARENA_MAX=2 com.overwolf.curseforge` limita as arenas do malloc da glibc (com 12 núcleos podem chegar a 96 arenas de 64 MB, memória nativa que o `-Xmx` não controla). Flags conferidas com `java -version` no Java 21.0.13 do CurseForge.
+- **Fora do pack**: a variável do flatpak e o perfil valem só na máquina do dono; o `Modpack.zip` não leva flags de JVM.
+- **Como medir**: memória do processo `java` no Monitor do Sistema e linha "Mem" do F3 depois de uns 10 min andando. Se o heap ficar acima de ~90% com travadas de GC, subir o perfil para 6880.
+- **Reverter**: perfil de volta a 8064 MB sem argumentos de Java; `flatpak override --user --unset-env=MALLOC_ARENA_MAX com.overwolf.curseforge`.

@@ -37,7 +37,7 @@ kubejs = "2101"                        # Rhino 2101; proibido const/let no topo 
 render = ["Sodium", "Iris"]
 menu = "FancyMenu 3.9.1"
 aeronautics = "bundled 1.3.2"          # + aero_cam_sync 1.4.0 + sable 2.0.6
-memoria = 6880                         # minecraftinstance.json, era 8096
+memoria = 6144                         # minecraftinstance.json (2026-12-06, era 8064); G1 devolvendo heap ocioso, ver decisions.md
 ```
 
 ```py title:Ferramentas

@@ -1,0 +1,697 @@
+{
+  "content": {
+    "vinicultura_forks_of_blue": {
+      "type": "minecraft:item",
+      "content": "society:forks_of_blue",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1728
+    },
+    "vinicultura_jo_special_mixture": {
+      "type": "minecraft:item",
+      "content": "vinery:jo_special_mixture",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 4896
+    },
+    "vinicultura_cristel_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:cristel_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1728
+    },
+    "vinicultura_creepers_crush": {
+      "type": "minecraft:item",
+      "content": "vinery:creepers_crush",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1008
+    },
+    "vinicultura_villagers_fright": {
+      "type": "minecraft:item",
+      "content": "vinery:villagers_fright",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1152
+    },
+    "vinicultura_glowing_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:glowing_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 4320
+    },
+    "vinicultura_mead": {
+      "type": "item_tag",
+      "content": "sunlit:compat/mead",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1728
+    },
+    "vinicultura_bottle_mojang_noir": {
+      "type": "minecraft:item",
+      "content": "vinery:bottle_mojang_noir",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1440
+    },
+    "vinicultura_eiswein": {
+      "type": "minecraft:item",
+      "content": "vinery:eiswein",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 5472
+    },
+    "vinicultura_blazewine_pinot": {
+      "type": "minecraft:item",
+      "content": "nethervinery:blazewine_pinot",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 6624
+    },
+    "vinicultura_netherite_nectar": {
+      "type": "minecraft:item",
+      "content": "nethervinery:netherite_nectar",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 13152
+    },
+    "vinicultura_ghastly_grenache": {
+      "type": "minecraft:item",
+      "content": "nethervinery:ghastly_grenache",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1440
+    },
+    "vinicultura_lava_fizz": {
+      "type": "minecraft:item",
+      "content": "nethervinery:lava_fizz",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 2160
+    },
+    "vinicultura_nether_fizz": {
+      "type": "minecraft:item",
+      "content": "nethervinery:nether_fizz",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 3744
+    },
+    "vinicultura_improved_lava_fizz": {
+      "type": "minecraft:item",
+      "content": "nethervinery:improved_lava_fizz",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 2400
+    },
+    "vinicultura_improved_nether_fizz": {
+      "type": "minecraft:item",
+      "content": "nethervinery:improved_nether_fizz",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 4200
+    },
+    "vinicultura_chorus_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:chorus_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1440
+    },
+    "vinicultura_cherry_wine": {
+      "type": "item_tag",
+      "content": "sunlit:compat/cherry_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1296
+    },
+    "vinicultura_magnetic_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:magnetic_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1152
+    },
+    "vinicultura_noir_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:noir_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 4320
+    },
+    "vinicultura_lilitu_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:lilitu_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 5472
+    },
+    "vinicultura_mellohi_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:mellohi_wine",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 13152
+    },
+    "vinicultura_stal_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:stal_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1800
+    },
+    "vinicultura_strad_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:strad_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1008
+    },
+    "vinicultura_solaris_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:solaris_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1728
+    },
+    "vinicultura_bolvar_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:bolvar_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1512
+    },
+    "vinicultura_aegis_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:aegis_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 3168
+    },
+    "vinicultura_clark_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:clark_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1440
+    },
+    "vinicultura_chenet_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:chenet_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 3168
+    },
+    "vinicultura_kelp_cider": {
+      "type": "minecraft:item",
+      "content": "vinery:kelp_cider",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 3780
+    },
+    "vinicultura_apple_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:apple_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1152
+    },
+    "vinicultura_apple_cider": {
+      "type": "item_tag",
+      "content": "sunlit:compat/apple_cider",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 7776
+    },
+    "vinicultura_red_wine": {
+      "type": "item_tag",
+      "content": "sunlit:compat/red_wine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1008
+    },
+    "vinicultura_good_catawba": {
+      "type": "minecraft:item",
+      "content": "society:good_catawba",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1512
+    },
+    "vinicultura_jellie_wine": {
+      "type": "minecraft:item",
+      "content": "vinery:jellie_wine",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 18144
+    },
+    "vinicultura_ancient_vespertine": {
+      "type": "minecraft:item",
+      "content": "society:ancient_vespertine",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 5472
+    },
+    "vinicultura_dewy_star": {
+      "type": "minecraft:item",
+      "content": "society:dewy_star",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 8064
+    },
+    "vinicultura_ancient_cider": {
+      "type": "minecraft:item",
+      "content": "society:ancient_cider",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 10272
+    },
+    "vinicultura_star_coquito": {
+      "type": "minecraft:item",
+      "content": "society:star_coquito",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 18000
+    },
+    "vinicultura_nutty_basil": {
+      "type": "minecraft:item",
+      "content": "society:nutty_basil",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1872
+    },
+    "vinicultura_violet_moon": {
+      "type": "minecraft:item",
+      "content": "society:violet_moon",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 4464
+    },
+    "vinicultura_laputa_franc": {
+      "type": "minecraft:item",
+      "content": "society:laputa_franc",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 10944
+    },
+    "vinicultura_sparkling_le_roy": {
+      "type": "minecraft:item",
+      "content": "society:sparkling_le_roy",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 8616
+    },
+    "vinicultura_mana_king": {
+      "type": "minecraft:item",
+      "content": "society:mana_king",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 9888
+    },
+    "vinicultura_beer_nettle": {
+      "type": "minecraft:item",
+      "content": "brewery:beer_nettle",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 441
+    },
+    "vinicultura_beer_hops": {
+      "type": "minecraft:item",
+      "content": "brewery:beer_hops",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 414
+    },
+    "vinicultura_beer_wheat": {
+      "type": "minecraft:item",
+      "content": "brewery:beer_wheat",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 846
+    },
+    "vinicultura_beer_barley": {
+      "type": "minecraft:item",
+      "content": "brewery:beer_barley",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 378
+    },
+    "vinicultura_beer_oat": {
+      "type": "minecraft:item",
+      "content": "brewery:beer_oat",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 684
+    },
+    "vinicultura_beer_haley": {
+      "type": "minecraft:item",
+      "content": "brewery:beer_haley",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 441
+    },
+    "vinicultura_beer_london": {
+      "type": "minecraft:item",
+      "content": "society:beer_london",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 2700
+    },
+    "vinicultura_beer_attunecore": {
+      "type": "minecraft:item",
+      "content": "society:beer_attunecore",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 954
+    },
+    "vinicultura_whiskey_carrasconlabel": {
+      "type": "minecraft:item",
+      "content": "brewery:whiskey_carrasconlabel",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1035
+    },
+    "vinicultura_whiskey_maggoallan": {
+      "type": "minecraft:item",
+      "content": "brewery:whiskey_maggoallan",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1278
+    },
+    "vinicultura_whiskey_jamesons_malt": {
+      "type": "minecraft:item",
+      "content": "brewery:whiskey_jamesons_malt",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 648
+    },
+    "vinicultura_whiskey_smokey_reverie": {
+      "type": "minecraft:item",
+      "content": "brewery:whiskey_smokey_reverie",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 954
+    },
+    "vinicultura_whiskey_highland_hearth": {
+      "type": "minecraft:item",
+      "content": "brewery:whiskey_highland_hearth",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1116
+    },
+    "vinicultura_whiskey_ak": {
+      "type": "minecraft:item",
+      "content": "brewery:whiskey_ak",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 873
+    },
+    "vinicultura_whiskey_cristelwalker": {
+      "type": "minecraft:item",
+      "content": "brewery:whiskey_cristelwalker",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 792
+    },
+    "vinicultura_whiskey_lilitusinglemalt": {
+      "type": "minecraft:item",
+      "content": "brewery:whiskey_lilitusinglemalt",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 810
+    },
+    "vinicultura_whiskey_jojannik": {
+      "type": "minecraft:item",
+      "content": "brewery:whiskey_jojannik",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 342
+    },
+    "vinicultura_dark_brew": {
+      "type": "minecraft:item",
+      "content": "brewery:dark_brew",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 7290
+    },
+    "vinicultura_starcardi": {
+      "type": "minecraft:item",
+      "content": "society:starcardi",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 2052
+    }
+  }
+}

@@ -813,6 +813,46 @@
 				"max": 4
 			},
 			"unitWorth": 960
+		},
+		"fishing_obj_clawster": {
+			"type": "minecraft:item",
+			"rarity": "COMMON",
+			"content": "crabbersdelight:clawster",
+			"amount": {
+				"min": 1,
+				"max": 16
+			},
+			"unitWorth": 32
+		},
+		"fishing_obj_clam": {
+			"type": "minecraft:item",
+			"rarity": "COMMON",
+			"content": "crabbersdelight:clam",
+			"amount": {
+				"min": 1,
+				"max": 16
+			},
+			"unitWorth": 8
+		},
+		"fishing_obj_shrimp": {
+			"type": "minecraft:item",
+			"rarity": "COMMON",
+			"content": "crabbersdelight:shrimp",
+			"amount": {
+				"min": 1,
+				"max": 16
+			},
+			"unitWorth": 8
+		},
+		"fishing_obj_crab": {
+			"type": "minecraft:item",
+			"rarity": "COMMON",
+			"content": "crabbersdelight:crab",
+			"amount": {
+				"min": 1,
+				"max": 16
+			},
+			"unitWorth": 16
 		}
 	}
 }

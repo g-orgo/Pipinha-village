@@ -388,4 +388,5 @@ Sem tecla: `keyinfo rotate menu`
 
 ## Pet domado
 
-- Modo do pet (seguir, ficar, passear): **roda do mouse** com a mira no pet do dono, a até 4 blocos. Roda para cima avança, para baixo volta. Não muda o slot da barra. O clique com a mão vazia não troca mais o modo.
+- Modo do pet (seguir, ficar, passear): **roda do mouse** com a mira no pet do dono, a até 5 blocos. Roda para cima avança, para baixo volta. O clique com a mão vazia não troca mais o modo.
+- Barra de itens: a roda do mouse não troca mais o slot no mundo, com ou sem pet na mira. Use as teclas **1 a 9**. Em telas (inventário, JEI) e nos atalhos de outros mods com a roda (Create, mochilas) ela segue normal.

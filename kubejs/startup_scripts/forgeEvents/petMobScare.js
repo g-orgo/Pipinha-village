@@ -54,7 +54,8 @@ console.info("[SOCIETY] petMobScare.js loaded");
       if (!pet || !pet.isAlive()) return false;
       if (types.indexOf(String(pet.type)) === -1) return false;
       radius = global.petScareRadius(heartsOf(pet));
-      return pet.distanceTo(mob) <= radius;
+      // Explicit overload: plain distanceTo(entity) is ambiguous in Rhino 2101 (Entity x Vec3).
+      return pet["distanceTo(net.minecraft.world.entity.Entity)"](mob) <= radius;
     } catch (err) {
       if (!predicateErrorLogged) {
         predicateErrorLogged = true;

@@ -1,0 +1,493 @@
+{
+  "content": {
+    "husbandry_obj_milk": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "society:milk",
+      "amount": {
+        "min": 1,
+        "max": 8
+      },
+      "unitWorth": 64
+    },
+    "husbandry_obj_sheep_milk": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "society:sheep_milk",
+      "amount": {
+        "min": 1,
+        "max": 8
+      },
+      "unitWorth": 32
+    },
+    "husbandry_obj_large_milk": {
+      "type": "minecraft:item",
+      "rarity": "UNCOMMON",
+      "content": "society:large_milk",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 256
+    },
+    "husbandry_obj_large_sheep_milk": {
+      "type": "minecraft:item",
+      "rarity": "UNCOMMON",
+      "content": "society:large_sheep_milk",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 128
+    },
+    "husbandry_obj_fine_wool": {
+      "type": "minecraft:item",
+      "rarity": "RARE",
+      "content": "society:fine_wool",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1024
+    },
+    "husbandry_obj_truffle": {
+      "type": "minecraft:item",
+      "rarity": "RARE",
+      "content": "society:truffle",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 2048
+    },
+    "husbandry_merino_wool": {
+      "type": "minecraft:item",
+      "content": "society:merino_wool",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 12288
+    },
+    "husbandry_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 48
+    },
+    "husbandry_duck_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:duck_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 48
+    },
+    "husbandry_goose_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:goose_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 96
+    },
+    "husbandry_turkey_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:turkey_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "husbandry_galliraptor_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:galliraptor_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1200
+    },
+    "husbandry_parrot_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:parrot_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 384
+    },
+    "husbandry_turtle_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:turtle_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 768
+    },
+    "husbandry_sniffer_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:sniffer_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1152
+    },
+    "husbandry_petrified_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:petrified_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1536
+    },
+    "husbandry_supreme_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:supreme_mayonnaise",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 29997
+    },
+    "husbandry_golden_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:golden_mayonnaise",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 18432
+    },
+    "husbandry_dragon_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:dragon_mayonnaise",
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5,
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 18432
+    },
+    "husbandry_large_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:large_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "husbandry_large_duck_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:large_duck_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 288
+    },
+    "husbandry_large_goose_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:large_goose_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 384
+    },
+    "husbandry_large_turkey_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:large_turkey_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 576
+    },
+    "husbandry_large_galliraptor_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:large_galliraptor_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 3600
+    },
+    "husbandry_birt_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:birt_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 72
+    },
+    "husbandry_wraptor_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:wraptor_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 240
+    },
+    "husbandry_springling_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:springling_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 768
+    },
+    "husbandry_penguin_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:penguin_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1152
+    },
+    "husbandry_flamingo_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:flamingo_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1800
+    },
+    "husbandry_cruncher_mayonnaise": {
+      "type": "minecraft:item",
+      "content": "society:cruncher_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 3072
+    },
+    "husbandry_truffle_oil": {
+      "type": "minecraft:item",
+      "content": "society:truffle_oil",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 4608
+    },
+    "husbandry_piece_of_sheep_cheese": {
+      "type": "minecraft:item",
+      "content": "meadow:sheep_cheese_slice",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 36
+    },
+    "husbandry_sheep_cheese_block": {
+      "type": "minecraft:item",
+      "content": "meadow:sheep_cheese_wheel",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 144
+    },
+    "husbandry_piece_of_cheese": {
+      "type": "minecraft:item",
+      "content": "meadow:cheese_slice",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 72
+    },
+    "husbandry_cheese_block": {
+      "type": "minecraft:item",
+      "content": "meadow:cheese_wheel",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 288
+    },
+    "husbandry_piece_of_grain_cheese": {
+      "type": "minecraft:item",
+      "content": "meadow:grain_cheese_slice",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 99
+    },
+    "husbandry_grain_cheese_block": {
+      "type": "minecraft:item",
+      "content": "meadow:grain_cheese_wheel",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 396
+    },
+    "husbandry_piece_of_buffalo_cheese": {
+      "type": "minecraft:item",
+      "content": "meadow:buffalo_cheese_slice",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 288
+    },
+    "husbandry_buffalo_cheese_block": {
+      "type": "minecraft:item",
+      "content": "meadow:buffalo_cheese_wheel",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1152
+    },
+    "husbandry_piece_of_goat_cheese": {
+      "type": "minecraft:item",
+      "content": "meadow:goat_cheese_slice",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 432
+    },
+    "husbandry_goat_cheese_block": {
+      "type": "minecraft:item",
+      "content": "meadow:goat_cheese_wheel",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1728
+    },
+    "husbandry_piece_of_warped_cheese": {
+      "type": "minecraft:item",
+      "content": "meadow:warped_cheese_slice",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 432
+    },
+    "husbandry_warped_cheese_block": {
+      "type": "minecraft:item",
+      "content": "meadow:warped_cheese_wheel",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1728
+    },
+    "husbandry_piece_of_amethyst_cheese": {
+      "type": "minecraft:item",
+      "content": "meadow:amethyst_cheese_slice",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 480
+    },
+    "husbandry_amethyst_cheese_block": {
+      "type": "minecraft:item",
+      "content": "meadow:amethyst_cheese_wheel",
+      "rarity": "COMMON",
+      "weightMult": 1,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1920
+    }
+  }
+}

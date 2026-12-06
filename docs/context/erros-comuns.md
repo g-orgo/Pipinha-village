@@ -26,7 +26,10 @@ ambiguous_overload = "InternalError: The choice of Java method ... is ambiguous"
 fix_overload = 'obj["metodo(tipo.Completo,int,float)"](args)'   # assinatura explícita; classe interna usa $
 # casos já vistos: GuiGraphics.drawString (String/float x Component/int),
 # Font.width (String x FormattedText), Component.Serializer.fromJson (String x JsonElement),
-# FTB Icon.combineWith (Icon x Icon[])
+# FTB Icon.combineWith (Icon x Icon[]),
+# Entity.distanceTo(entidade) (Entity x Vec3): o petModeWheel.js lançava antes do setCanceled, a roda do mouse
+# seguia trocando o slot da hotbar e o modo do pet nunca mudava (2026-12-06); usar
+# ent["distanceTo(net.minecraft.world.entity.Entity)"](outra). Exceção antes de cancelar um evento deixa a ação original passar.
 
 kubejs_string_helpers = ["path", "namespace"]   # "ns:id".path existe no KubeJS, não em JS puro
 no_getClass = "TypeError: Cannot find function getClass"   # o Rhino esconde getClass(); para log use String(obj)

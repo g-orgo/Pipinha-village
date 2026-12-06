@@ -1,6 +1,7 @@
 {
 	"objectives": [
-		"fishing_objs"
+		"fishing_objs",
+		"fishing_obj_catch"
 	],
 	"rewards": [
 		"coin_rews"

@@ -68,7 +68,8 @@ global.handleLongwings = (entity, item) => {
     }
   }
   if (entities.length > 0 && true && chance > 0 && Math.random() <= (chance / 4)) {
-    entities.sort((a, b) => a.distanceToSqr(entity) - b.distanceToSqr(entity));
+    // Explicit overload: plain distanceToSqr(entity) is ambiguous in Rhino 2101 (Entity x Vec3).
+    entities.sort((a, b) => a["distanceToSqr(net.minecraft.world.entity.Entity)"](entity) - b["distanceToSqr(net.minecraft.world.entity.Entity)"](entity));
     let coparent = entities[0];
     let eggs = level.createEntity("minecraft:item");
     let parentVariant = global.nbtStr(entity.getNbt().Variant);

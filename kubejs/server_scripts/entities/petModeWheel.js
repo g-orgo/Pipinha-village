@@ -2,7 +2,8 @@
 // Redomesticate commands: 0 wander, 1 sit, 2 follow. Other TamableAnimals only toggle sit.
 (function () {
   const PET_MODE_CHANNEL = "society.pet_mode_wheel";
-  const PET_MODE_RANGE = 4;
+  // The client picks at 5 blocks from the eyes; entity-to-entity distance can be a bit more.
+  const PET_MODE_RANGE = 6;
   const PET_MODE_COMMANDS = 3;
   const PET_MODE_WHITELIST = "redomesticate:command_whitelist";
   const PET_MODE_LANG = ["society.pet_mode.wander", "society.pet_mode.sit", "society.pet_mode.follow"];
@@ -32,7 +33,7 @@
     pets.forEach((candidate) => {
       if (!pet && String(candidate.uuid) === uuid) pet = candidate;
     });
-    if (!pet || !global.isModePetOf(player, pet) || pet.distanceTo(player) > PET_MODE_RANGE) return;
+    if (!pet || !global.isModePetOf(player, pet) || pet["distanceTo(net.minecraft.world.entity.Entity)"](player) > PET_MODE_RANGE) return;
     // Non-command pets have no wander state: they only toggle between sit (1) and follow (2).
     const next = global.checkEntityTag(pet, PET_MODE_WHITELIST)
       ? (((modeOf(pet) + step) % PET_MODE_COMMANDS) + PET_MODE_COMMANDS) % PET_MODE_COMMANDS

@@ -135,7 +135,7 @@
 	#Prevents entities from taking suffocation damage while riding another entity
 	passenger_no_suffocation = false
 	#Following pets teleport with you instantly when you teleport
-	pets_follow_teleports = true
+	pets_follow_teleports = false
 
 [container_pickup]
 	#Makes oicked up items go straight into a container held in your offhand (like bundle or shulker). Tag amendments:held_pickup_blacklist

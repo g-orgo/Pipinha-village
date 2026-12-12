@@ -6,6 +6,24 @@ const PET_FIRST_RESULT = Java.loadClass("net.minecraft.world.InteractionResult")
 const PET_FIRST_DEBUG = true;
 global.runtime.petFirstInteractionTicks = {};
 let petFirstInteractionErrorLogged = false;
+let carryOnPickupErrorLogged = false;
+
+// Carry On listens to this same event at HIGH and gives up on a cancelled click, and this script
+// cancels the owner's empty-hand clicks (pets, and any animal due its daily petting) at HIGHEST.
+// So the click is offered to Carry On first. It checks everything by itself: carry key held
+// (Shift), both hands empty, distance, size, owner and blacklist. False leaves the click as it was.
+global.carryOnPickup = (player, target) => {
+  if (!Platform.isLoaded("carryon")) return false;
+  try {
+    return !!Java.loadClass("tschipp.carryon.common.carry.PickupHandler").tryPickupEntity(player, target, null);
+  } catch (err) {
+    if (!carryOnPickupErrorLogged) {
+      carryOnPickupErrorLogged = true;
+      console.error(`[SOCIETY] carryOnPickup failed: ${err}`);
+    }
+    return false;
+  }
+};
 
 // Redomesticate may cancel tameable-animal clicks before ItemEvents sees them.
 // Intercept an unpetted pet first, then let the normal animal handler apply affection.
@@ -43,6 +61,12 @@ NativeEvents.onEvent(PET_FIRST_PRIORITY.HIGHEST, ENTITY_INTERACT_EVENT, (e) => {
       return;
     }
     item = player.getItemInHand(eventHand);
+    if (hand === "MAIN_HAND" && item.isEmpty() && global.carryOnPickup(player, target)) {
+      e.setCanceled(true);
+      e.setCancellationResult(PET_FIRST_RESULT.SUCCESS);
+      if (PET_FIRST_DEBUG) console.info(`[SOCIETY] carry-on pickup: player=${player.username} target=${target.type}`);
+      return;
+    }
     // A right click never changes the owned pet's mode; only Shift + mouse wheel does (petModeWheel.js).
     // Empty hand: cancelled, so Redomesticate's own cycle (Mob.interact) never runs.
     if (hand === "MAIN_HAND" && item.isEmpty() && global.isModePetOf(player, target)) {

@@ -42,6 +42,10 @@ no_hashCode = "TypeError: Cannot find function hashCode"   # também escondido; 
 
 nbt_tag_objects = "campo de CompoundTag chega como Tag (StringTag, DoubleTag), não como texto ou número"
 string_tag = ["Map.get(tag) = undefined", 'tag.equals("x") = false', '"" é truthy', 'String(tag) e `${tag}` saem com aspas']
+# caso visto: updateBountyBoard.js comparava String(stack.id) (StringTag cru de NBT) com
+# "bountiful:decree"; as aspas nunca batiam, o decree nativo 'armorer' ficou no quadro (o config
+# exclui bounty_decrees/bountiful/*) e todo refill logava "REWARDs are empty" (2026-12-13).
+# Ler a entrada como ItemStack ($BoardItemStack.parseOptional) ou por global.nbtStr, nunca por String().
 numeric_tag = "nbt.merge({ n: 0 }) grava DoubleTag; Number(DoubleTag) = NaN; tag += 1 vira texto"
 # caso visto: modifyChicken.js somava 1000 ao EggLayTime (virava texto, getInt dava 0) e toda ave selvagem botava ovo a cada 1000 ticks (2026-12-05); usar nbt.getInt/putInt
 fix_nbt = "global.nbtStr(tag) e global.nbtNum(tag) (globalBlockEntityHandlers.js)"   # testado no Rhino 2101 real

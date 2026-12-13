@@ -8,7 +8,6 @@ console.info("[SOCIETY] updateBountyBoard.js loaded");
 // 1.21.1: item stacks inside block entity NBT keep their data under "components"
 // (not "tag"), and Bountiful 8 stores the decree ids in the
 // "bountiful:decree_data" component ({ids: [...]}).
-const DECREE_DATA_KEY = "bountiful:decree_data";
 const PROFESSION_DECREES = {
   farmer: "farming",
   rancher: "husbandry",
@@ -28,23 +27,42 @@ const bountyDecreesFor = (player, level) => {
   return ids;
 };
 
-// True when the stored component already lists exactly these ids.
-const decreeIdsMatch = (stored, ids) => {
-  let text = String(stored);
-  return (
-    text.split('"').length - 1 === ids.length * 2 &&
-    ids.every((id) => text.indexOf(`"${id}"`) >= 0)
-  );
-};
-
 // Bounties generated before the native decrees were excluded (kill zombies, mine ores) stay on a
 // board until they expire. Every paper whose objectives come from no pool of the pack's decrees is
 // marked as expired here, so Bountiful removes it on its next upkeep (every second) and the free
 // slot is refilled from the current decrees.
 const $BoardItemStack = Java.loadClass("net.minecraft.world.item.ItemStack");
 const $BoardBountyInfo = Java.loadClass("io.ejekta.bountiful.components.BountyInfo");
+const $BoardDecreeData = Java.loadClass("io.ejekta.bountiful.components.DecreeData");
+const $BoardIdSet = Java.loadClass("java.util.LinkedHashSet");
 const $BoardContent = Java.loadClass("io.ejekta.bountiful.content.BountifulContent").INSTANCE;
 let boardAllowedObjectives = null;
+
+// Rewrites one decree stack in place and returns true when its ids changed.
+// 1.21.1: String(stack.id) of a raw NBT compound keeps the quotes, so the old check never matched
+// "bountiful:decree" and boards kept the native 'armorer' decree, which config/bountiful excludes.
+// Every refill then failed with "REWARDs are empty" and the board stayed empty (2026-12-13).
+// Read the entry as an ItemStack (like the bounty papers) and set the typed DecreeData component.
+const rewriteDecreeStack = (provider, tag, ids) => {
+  let stack = $BoardItemStack.parseOptional(provider, tag);
+  let stored, storedIds, same, rank, idSet, data, saved;
+  if (stack.isEmpty() || String(stack.id) !== "bountiful:decree") return false;
+  stored = stack.get($BoardContent.getDECREE_DATA());
+  storedIds = stored ? stored.ids() : null;
+  rank = stored ? Number(stored.rank()) : 1;
+  same =
+    storedIds !== null &&
+    storedIds.size() === ids.length &&
+    ids.every((id) => storedIds.contains(id));
+  if (same) return false;
+  idSet = new $BoardIdSet();
+  ids.forEach((id) => idSet.add(id));
+  data = new $BoardDecreeData(idSet, rank);
+  stack.set($BoardContent.getDECREE_DATA(), data);
+  saved = stack.save(provider);
+  tag.put("components", saved.get("components"));
+  return true;
+};
 
 const boardAllowedObjectiveSet = () => {
   if (boardAllowedObjectives) return boardAllowedObjectives;
@@ -97,8 +115,10 @@ BlockEvents.rightClicked("bountiful:bountyboard", (e) => {
   let level = e.level;
   let block = e.block;
   let player = e.player;
-  let blockNbt, inv, decrees, ids, index, stack, components, stored, fresh;
+  let blockNbt, inv, decrees, ids, index;
   let hasChanged = false;
+  let decreesChanged = false;
+  let refresh = false;
   let expiredCount = 0;
   let server = e.server;
   let day = 0;
@@ -112,48 +132,42 @@ BlockEvents.rightClicked("bountiful:bountyboard", (e) => {
   decrees = inv.Items;
   ids = bountyDecreesFor(player, level);
   for (index = 0; index < decrees.length; index++) {
-    stack = decrees[index];
-    if (String(stack.id) !== "bountiful:decree") continue;
-    components = stack.components;
-    if (!components) {
-      // Blank decree (crafted or from a quest): give it the component.
-      fresh = {};
-      fresh[DECREE_DATA_KEY] = { ids: ids };
-      stack.components = fresh;
-      hasChanged = true;
-      continue;
+    try {
+      if (rewriteDecreeStack(level.registryAccess(), decrees[index], ids)) {
+        decreesChanged = true;
+        hasChanged = true;
+      }
+    } catch (err) {
+      console.error(`[bountyboard] decree rewrite failed: ${err}`);
     }
-    stored = components[DECREE_DATA_KEY];
-    if (stored !== undefined && stored !== null && decreeIdsMatch(stored, ids)) continue;
-    // Keep the decree's other fields (rank) when the compound can be edited in place.
-    if (stored !== undefined && stored !== null && typeof stored === "object") {
-      stored.ids = ids;
-    }
-    if (!decreeIdsMatch(components[DECREE_DATA_KEY], ids)) {
-      components[DECREE_DATA_KEY] = { ids: ids };
-    }
-    hasChanged = true;
+  }
+  if (decreesChanged) {
+    console.info(`[bountyboard] decree set to ${ids.join(",")} at ${block.x},${block.y},${block.z}`);
   }
   day = Number(global.getDay(level));
   boardKey = `${level.dimension}|${block.x},${block.y},${block.z}`;
   boardDays = server.persistentData.getCompound(BOARD_DAY_KEY);
   resetToday = Number(boardDays.getInt(boardKey)) !== day;
-  if (resetToday) {
+  // A decree change starts a fresh set of papers right away: the old ones come from the previous
+  // decree (or from the removed native decrees) and would never refill.
+  refresh = resetToday || decreesChanged;
+  if (refresh) {
     boardDays.putInt(boardKey, day);
     server.persistentData.put(BOARD_DAY_KEY, boardDays);
   }
   if (blockNbt.bounty_inv && blockNbt.bounty_inv.Items) {
     try {
-      expiredCount = expireForeignBounties(level, blockNbt.bounty_inv.Items, resetToday);
+      expiredCount = expireForeignBounties(level, blockNbt.bounty_inv.Items, refresh);
     } catch (err) {
       console.error(`[bountyboard] foreign bounty cleanup failed: ${err}`);
     }
     if (expiredCount > 0) {
-      console.info(`[bountyboard] expired ${expiredCount} ${resetToday ? "bounties (daily reset, day " + day + ")" : "foreign bounties"} at ${block.x},${block.y},${block.z}`);
+      let reason = resetToday ? "daily reset" : "decree change";
+      console.info(`[bountyboard] expired ${expiredCount} bounties (${reason}, day ${day}) at ${block.x},${block.y},${block.z}`);
       hasChanged = true;
     }
   }
-  if (resetToday) {
+  if (refresh) {
     server.scheduleInTicks(BOARD_REFILL_DELAY, () => {
       let nbt = null;
       if (String(block.id) !== "bountiful:bountyboard") return;

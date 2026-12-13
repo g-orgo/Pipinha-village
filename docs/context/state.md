@@ -109,6 +109,9 @@ sturdy_farmland = "terra arada -> farmland, aspersores -> ar"
 
 ## Anotações
 
+O que foi feito em 2026-12-13 e ainda não foi visto no jogo?
+> O Quadro de Recompensas volta a gerar contratos: o decreto do quadro era comparado por `String(stack.id)` de NBT (com aspas) e nunca trocava do nativo `armorer`, então o Bountiful gerava papel vazio (`REWARDs are empty` a cada 45 s). Agora o decreto é lido e gravado como `ItemStack` + `DecreeData`, e trocar de decreto renova os papéis na hora. No `Solito solamente` o quadro da base ainda está com `armorer` e `bounty_inv` vazio; o primeiro clique depois desta entrega deve mostrar os contratos e escrever `[bountyboard] decree set to <estação>` no `latest.log`.
+
 O que foi feito em 2026-11-29 e ainda não foi visto no jogo?
 > Sunrise Gardening 1.4 (quebra de planta, colheita no clique e Ultimine sobre solo arado voltam a dropar), waypoints da 1.20.1 de volta no mapa do Solito (10, mais o "Revisitar aqui"), config do LSO da 1.20.1 ativo (correr não aquece mais), as 7 máquinas da Artesã sem a trava da Sala da Caldeira, `dialogshop` com log `[dialogshop]` e nova tentativa, e ModernFix com `dynamic_resources` e `deduplicate_location`.
 > **Ainda em aberto:** o frasco vazio (`minecraft:glass_bottle`) parando em 16: nenhum mod nem config do pack muda o stack dele (jars, configs e save conferidos); o script do pack agora fixa 64 e `kubejs/server_scripts/debug/bottleStackCheck.js` loga `[bottlestack]` no login com o limite real de cada pilha; conferir texturas e modelos estranhos depois do `dynamic_resources`; ler `[dialogshop]` na próxima conversa com a Artesã na Feira do Livro.

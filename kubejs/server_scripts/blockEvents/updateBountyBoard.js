@@ -30,7 +30,6 @@ const bountyDecreesFor = (player, level) => {
   return ids;
 };
 
-const $BoardCompoundTag = Java.loadClass("net.minecraft.nbt.CompoundTag");
 const $BoardListTag = Java.loadClass("net.minecraft.nbt.ListTag");
 const $BoardStringTag = Java.loadClass("net.minecraft.nbt.StringTag");
 const DECREE_DATA_ID = "bountiful:decree_data";
@@ -57,7 +56,8 @@ const writeDecreeIds = (tag, ids) => {
   let components = tag.getCompound("components");
   let data = components.getCompound(DECREE_DATA_ID);
   let list = new $BoardListTag();
-  ids.forEach((id) => list.add($BoardStringTag.valueOf(id)));
+  // ListTag only implements add(int, Tag) (1.21.1): the single-argument add comes from AbstractList.
+  ids.forEach((id, slot) => list.add(slot, $BoardStringTag.valueOf(id)));
   data.put("ids", list);
   components.put(DECREE_DATA_ID, data);
   tag.put("components", components);

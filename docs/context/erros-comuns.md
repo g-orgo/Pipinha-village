@@ -45,7 +45,12 @@ string_tag = ["Map.get(tag) = undefined", 'tag.equals("x") = false', '"" é trut
 # caso visto: updateBountyBoard.js comparava String(stack.id) (StringTag cru de NBT) com
 # "bountiful:decree"; as aspas nunca batiam, o decree nativo 'armorer' ficou no quadro (o config
 # exclui bounty_decrees/bountiful/*) e todo refill logava "REWARDs are empty" (2026-12-13).
-# Ler a entrada como ItemStack ($BoardItemStack.parseOptional) ou por global.nbtStr, nunca por String().
+# Em NBT use tag.getString("id") (sem aspas) ou global.nbtStr, nunca String(tag).
+component_set_json = "ItemStack#set(type, objetoJava) passa pelo JSON do KubeJS: 'Unsure how to convert <obj> to JSON!'"
+# caso visto: gravar DecreeData por stack.set()+stack.save() falhou ("Unsure how to convert
+# 'DecreeData(ids=[cooking], rank=1)' to JSON!") e o quadro seguiu vazio (2026-12-14). Para
+# componente de mod, escrever o NBT direto (components -> "bountiful:decree_data" ->
+# { ids: [StringTag] }) ou passar um objeto JS simples; conferir o formato no save antes.
 numeric_tag = "nbt.merge({ n: 0 }) grava DoubleTag; Number(DoubleTag) = NaN; tag += 1 vira texto"
 # caso visto: modifyChicken.js somava 1000 ao EggLayTime (virava texto, getInt dava 0) e toda ave selvagem botava ovo a cada 1000 ticks (2026-12-05); usar nbt.getInt/putInt
 fix_nbt = "global.nbtStr(tag) e global.nbtNum(tag) (globalBlockEntityHandlers.js)"   # testado no Rhino 2101 real

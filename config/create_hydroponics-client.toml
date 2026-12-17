@@ -1,0 +1,2 @@
+#Debug: show Hydroponics preparation, growth and harvest recipes alongside the complete-process pages.
+showIndividualProcessingRecipes = false

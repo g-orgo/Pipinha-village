@@ -1,0 +1,23 @@
+#Optional substrate production. Each switch affects only Hydroponics recipes.
+#After saving changes, run /reload to apply them. On multiplayer servers the server's settings control recipes.
+[substrateProduction]
+	#Enable Hydroponics production of dirt. Save, then run /reload. Does not disable other mods' recipes or tray use.
+	dirt = true
+	#Enable Hydroponics production of podzol. Save, then run /reload. Does not disable other mods' recipes or tray use.
+	podzol = true
+	#Enable Hydroponics production of mycelium. Save, then run /reload. Does not disable other mods' recipes or tray use.
+	mycelium = true
+	#Enable Hydroponics production of crimson_nylium. Save, then run /reload. Does not disable other mods' recipes or tray use.
+	crimson_nylium = true
+	#Enable Hydroponics production of warped_nylium. Save, then run /reload. Does not disable other mods' recipes or tray use.
+	warped_nylium = true
+	#Enable Hydroponics production of netherrack. Save, then run /reload. Does not disable other mods' recipes or tray use.
+	netherrack = true
+	#Enable Hydroponics production of nether_wart_block. Save, then run /reload. Does not disable other mods' recipes or tray use.
+	nether_wart_block = true
+	#Enable Hydroponics production of warped_wart_block. Save, then run /reload. Does not disable other mods' recipes or tray use.
+	warped_wart_block = true
+	#Enable Hydroponics production of aether_dirt. Save, then run /reload. Does not disable other mods' recipes or tray use.
+	aether_dirt = true
+	#Enable Hydroponics production of quicksoil. Save, then run /reload. Does not disable other mods' recipes or tray use.
+	quicksoil = true

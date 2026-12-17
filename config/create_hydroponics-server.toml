@@ -1,0 +1,4 @@
+#Continuous washing, smoking or Bleeding exposure needed for one Hydroponics growth stage. 20 ticks = 1 second at normal server speed. Does not affect Create's normal fan recipes.
+# Default: 1200
+# Range: 1 ~ 72000
+growthWashingTicks = 1200

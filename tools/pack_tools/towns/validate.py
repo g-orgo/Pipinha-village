@@ -36,6 +36,8 @@ for f in glob.glob(os.path.join(PACK, '*', 'lostcities', 'palettes', '**', '*.js
     for e in json.load(open(f))['palette']:
         chars.add(e['char'])
         states = [e['block']] if 'block' in e else [b['block'] for b in e.get('blocks', [])]
+        if any('farmland' in s for s in states):
+            err('farmland nas cidades (rodar no_farmland.py)', f'{rel} {e["char"]}')
         if e.get('blocks') and sum(b.get('random', 0) for b in e['blocks']) < 128:
             err('lista random com soma < 128', f'{os.path.basename(f)} {e["char"]}')
         for s in states:
@@ -413,6 +415,13 @@ import cellar_access as _CA
 for _grp in _CA.analyze(_store):
     if not _grp['ok']:
         err('porão sem acesso', _grp['label'])
+
+# hortas e vinhedo de 1 chunk nao geram mais (2026-12-16): fora dos sorteios de parque
+import no_farmland as _NF
+for _f in glob.glob(os.path.join(PACK, 'sunlit', 'lostcities', 'citystyles', '*.json')):
+    for _p in json.load(open(_f, encoding='utf-8')).get('selectors', {}).get('parks', []):
+        if _NF.REMOVED_PARK.match(_p.get('value', '')):
+            err('horta de 1 chunk no sorteio de parques (rodar no_farmland.py)', f'{os.path.basename(_f)} {_p["value"]}')
 
 if errors:
     for k, n in errors.items():

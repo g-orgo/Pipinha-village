@@ -2530,6 +2530,18 @@
     },
     {
       "offer": {
+        "id": "aeronautics:levitite",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "librarian_aeronautics_levitite"
+    },
+    {
+      "offer": {
         "id": "aeronautics:adjustable_burner",
         "count": 1
       },

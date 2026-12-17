@@ -59,12 +59,13 @@ vanilla_ou_inutil = ["Trials Chambers Reuploaded",  # trial chambers são vanill
 # Com sucessor/port (2026-11-13): Botania -> Botania Revived (+ Botania Seeds em KubeJS),
 # Re:Deco -> Redecorate, Domestication Innovation -> Redomesticate, Fantasy's Furniture (port).
 # Sturdy Farmland -> Sunrise Gardening (instalado 2026-11-13, mesmos ids sob o namespace sunrisegardening).
+# Radiant Gear -> pipinha_curiosfix (luz de item equipado no Curios pelo Sodium Dynamic Lights, 2026-12-16).
 sem_substituto = ["Dracovita Farm Life", "Little Tractor",
   "Croptania", "Gensokyo Delight", "Quark Delight", "Farmer's Delight Compat",
   "NetherVinery", "Rainbow Oaks Renewed", "Species", "Hamsters Plus Lite", "Legendary Creatures",
   "Sturdy Farmland", "Balloon Box", "Fluid & Foolish", "More Minecarts and Rails",
   "Refined Storage Addons", "Max Enchant X", "Loot Journal", "Quests Additions",
-  "VerdantVibes", "Radiant Gear", "Longwing Nuker", "Online Detector", "..."]  # resto no tsv
+  "VerdantVibes", "Longwing Nuker", "Online Detector", "..."]  # resto no tsv
 ```
 
 ```py title:Fases
@@ -113,7 +114,7 @@ F11_entrega    # 1.21.1 vai para a main + Modpack.zip novo; 1.20.1 numa branch p
 
 ## Estado (2026-11-11)
 
-F0 e F1 prontas: 364 jars no boot limpo de 2026-11-12; hoje são 388 jars em `mods/` (adições de 2026-11-16 a 2026-11-20). Lista em `mods_instalados.tsv`. Conferido sem abrir o
+F0 e F1 prontas: 364 jars no boot limpo de 2026-11-12; hoje são 427 jars em `mods/` (adições de 2026-11-16 a 2026-11-20, a leva de construção/decoração de 2026-12-13/14, o `pipinha_cityspacing` de 2026-12-16 e a leva de geração de mundo de 2026-12-15: BOP, Oh The Biomes We've Gone, YUNG's Better Caves, TerraBlender, CorgiLib e Oh The Trees You'll Grow). Lista em `mods_instalados.tsv`. Conferido sem abrir o
 jogo: todo jar tem `neoforge.mods.toml`, toda dependência obrigatória está presente (incluindo
 as que vêm dentro de outros jars) nenhuma incompatibilidade declarada bate com a versão
 instalada e as faixas de versão das dependências conferem (checker com versionRange desde 2026-11-12).

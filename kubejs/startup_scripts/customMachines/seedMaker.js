@@ -9,6 +9,7 @@ global.seedMakerRecipes = new Map([
   ["herbalbrews:green_tea_leaf", { output: ["6x herbalbrews:tea_blossom"] }],
   ["snowyspirit:ginger", { output: ["6x snowyspirit:ginger_flower"] }],
   ["minecraft:pumpkin", { output: ["6x minecraft:pumpkin_seeds"] }],
+  ["biomeswevegone:pale_pumpkin", { output: ["6x biomeswevegone:pale_pumpkin_seeds"] }],
   ["minecraft:melon_slice", { output: ["6x minecraft:melon_seeds"] }],
   ["minecraft:beetroot", { output: ["6x minecraft:beetroot_seeds"] }],
   ["brewery:hops", { output: ["6x brewery:hop_trellis_seed"] }],

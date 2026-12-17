@@ -7,6 +7,11 @@ Welcome to Pipinha's Village, now on Minecraft 1.21.1! Based on Society: Sunlit 
 
 This version only exists because we wanted Create Aeronautics in the pack, and it did not exist for 1.20.1.
 
+### Dedication
+This pack is dedicated to the Society: Sunlit Valley team. Everything that brings the village to life, from shops and professions to the economy, quests and villagers, was designed and built by them. Our part is the port to Minecraft 1.21.1, adding what makes sense in this version, like Create itself in version 6 and Create Aeronautics.
+
+To make the most of what 1.21.1 brings, try the floating islands map: pick the "Floating Islands" world type when creating a new world and explore the cities in the sky, ideally aboard an airship.
+
 ### New
 + Create Aeronautics: physics-based contraptions, from cars and boats to planes and airships (Simulated, Aeronautics and Offroad)
 + Aeronautics Camera Sync: the camera follows the aircraft you are riding
@@ -25,9 +30,24 @@ This version only exists because we wanted Create Aeronautics in the pack, and i
 + Hostile mobs only spawn below level 50 or in other dimensions, so the overworld surface is calmer
 + Towns with the classic street layout from 1.20.1
 + Tall Dramatic Doors complete in NPC houses and blueprints
++ Terralith: almost 100 new biomes made with vanilla blocks, with their own structures
++ Biomes O' Plenty and Oh The Biomes We've Gone: dozens of new biomes with their own trees, woods, flowers and fruits; the woods and fruits sell and work in the machines like their equivalents
++ YUNG's Better Caves: bigger and more varied caves to explore
++ Chipped and Rechiseled: thousands of decorative block variants, swapped at the chiseling table
++ Create: Hydroponics: hydroponic trays that grow crops with substrates and modular recipes
++ Create: Interiors, Macaw's Furniture and Storage Delight: furniture, kitchen cabinets, drawers and shelves to decorate the houses
++ Kaleidoscopic: building blocks in every dye color
++ Terrain Slabs: slabs of grass, dirt, sand and other terrain blocks
++ Rustling Leaves: leaves falling from trees and leaf piles you can rake
++ Seamless Sleep: sleeping with a smooth animation and a rest screen
++ Punchy! x Tiny Takeover: carry baby mobs in your arms (client-side)
++ Sophisticated Backpacks on contraptions: backpacks work on Create moving structures
++ CreateBetterFps: more performance with Create machines
++ Rare cities: new worlds have one city near the start and the others at least 2,000 blocks apart, with plenty of biomes to explore along the way
 
 ### Changed
 + Minecraft 1.21.1 with NeoForge 21.1.265
++ Iris now comes with the Complementary Reimagined shader on, and Distant Horizons at radius 100
 + Some key binds were renamed (ParCool, Refined Storage, Relics and Punchy): set them again in Controls if needed
 + Worlds from the 1.20.1 edition are converted on a copy, and blocks from mods that did not come along disappear
 

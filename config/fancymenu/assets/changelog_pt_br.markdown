@@ -7,6 +7,11 @@ Bem-vindo à Vila da Pipinha, agora no Minecraft 1.21.1! Baseado no Society: Sun
 
 Esta versão só existe porque queríamos o Create Aeronautics no pack, e ele não existia para 1.20.1.
 
+### Dedicatória
+Este pack é dedicado à equipe do Society: Sunlit Valley. Tudo o que dá vida à vila, das lojas e profissões à economia, às missões e aos moradores, foi pensado e construído por eles. A nossa parte é o port para o Minecraft 1.21.1, com a adição do que faz sentido nesta versão, como o próprio Create na versão 6 e o Create Aeronautics.
+
+Para aproveitar ao máximo o que a 1.21.1 traz, experimente o mapa de ilhas flutuantes: escolha o tipo de mundo "Ilhas Flutuantes" ao criar um mundo novo e explore as cidades no céu, de preferência a bordo de um dirigível.
+
 ### Novidades
 + Create Aeronautics: construções com física, de carros e barcos a aviões e dirigíveis (Simulated, Aeronautics e Offroad)
 + Aeronautics Camera Sync: a câmera acompanha a aeronave em que você está
@@ -25,9 +30,24 @@ Esta versão só existe porque queríamos o Create Aeronautics no pack, e ele n�
 + Mobs hostis só nascem abaixo do nível 50 ou em outras dimensões, então a superfície do overworld fica mais tranquila
 + Cidades com o traçado de ruas clássico da 1.20.1
 + Portas altas do Dramatic Doors completas nas casas de NPC e nos blueprints
++ Terralith: quase 100 biomas novos feitos só com blocos vanilla, com estruturas próprias
++ Biomes O' Plenty e Oh The Biomes We've Gone: dezenas de biomas novos, com árvores, madeiras, flores e frutas próprias; madeiras e frutas vendem e entram nas máquinas como as equivalentes
++ YUNG's Better Caves: cavernas maiores e mais variadas para explorar
++ Chipped e Rechiseled: milhares de variantes decorativas dos blocos, trocadas na bancada de entalhe
++ Create: Hydroponics: bandejas hidropônicas que crescem plantações com substratos e receitas modulares
++ Create: Interiors, Macaw's Furniture e Storage Delight: móveis, armários de cozinha, gavetas e estantes para decorar as casas
++ Kaleidoscopic: blocos de construção em todas as cores dos corantes
++ Terrain Slabs: lajes de grama, terra, areia e outros blocos de terreno
++ Rustling Leaves: folhas caindo das árvores e montes de folhas que dá para varrer
++ Seamless Sleep: dormir com animação suave e uma tela de descanso
++ Punchy! x Tiny Takeover: pegue filhotes de mobs no colo (só no cliente)
++ Sophisticated Backpacks em contraptions: as mochilas funcionam em cima das estruturas do Create
++ CreateBetterFps: mais desempenho com as máquinas do Create
++ Cidades raras: em mundo novo há uma cidade perto do início e as outras ficam a pelo menos 2 mil blocos umas das outras, com muito bioma para explorar no caminho
 
 ### Mudou
 + Minecraft 1.21.1 com NeoForge 21.1.265
++ Iris já vem com o shader Complementary Reimagined ligado, e o Distant Horizons com raio 100
 + Alguns atalhos mudaram de nome (ParCool, Refined Storage, Relics e Punchy): refaça no menu de controles se precisar
 + Mundos da edição 1.20.1 são convertidos numa cópia, e blocos de mods que não vieram somem na conversão
 

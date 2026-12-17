@@ -375,51 +375,11 @@ const townLowerPark = (level, cx, cz, ground, forcedLawn) => {
     global.runtime.sunlitSinkLogged = (global.runtime.sunlitSinkLogged || 0) + 1;
     console.info(`[Sunlit Towns] parque ${cx},${cz}: ${moved} colunas desceram 1 bloco (gramado em y${best}, ground ${ground})`);
   }
-  townRefillGarden(level, cx, cz, best);
   return moved;
 };
 
-// Hortas: terra arada com ar em cima e sem plantacao ganha a cultura vizinha (ou a primeira
-// achada no chunk). Cobre perdas em jogo (colheita, coelho, afundamento, geracao parcial):
-// o jardim volta a encher sozinho, sem regen. So planta o ano todo (o que o datapack ja usa).
-const townRefillGarden = (level, cx, cz, lawn) => {
-  let model = null;
-  for (let y = lawn - 2; y <= lawn + 8 && !model; y++) {
-    for (let x = 0; x < 16 && !model; x++) {
-      for (let z = 0; z < 16 && !model; z++) {
-        let st = level.getBlockState(new $TownBlockPos((cx << 4) + x, y, (cz << 4) + z));
-        let id = String(st.getBlock().getDescriptionId());
-        // 2026-11-10: only all-year crops are copied (conventions.md#hortas): wheat/beetroots are seasonal and
-        // carrots/potatoes are blacklisted, so a leftover one no longer spreads over the whole garden
-        if (/crop$|eggplants|_bush$|grape/.test(id) && !/onion|wild_|wheat|beetroot|carrot|potato/.test(id)) model = st;
-      }
-    }
-  }
-  if (!model) {
-    // chunk sem planta nenhuma: cultura do ano todo (mix.py), uma por horta
-    let ids = ["veggiesdelight:turnip_crop", "veggiesdelight:broccoli_crop", "veggiesdelight:cauliflower_crop", "veggiesdelight:garlic_crop"];
-    let blkRl = $TownRL.parse(ids[Math.floor(townRandom(cx, cz)() * ids.length)]);
-    let blk = $TownBlockReg.containsKey(blkRl) ? $TownBlockReg.get(blkRl) : null;
-    if (!blk || blk.defaultBlockState().isAir()) return 0;
-    model = blk.defaultBlockState();
-  }
-  let refilled = 0;
-  for (let y = lawn - 2; y <= lawn + 8; y++) {
-    for (let x = 0; x < 16; x++) {
-      for (let z = 0; z < 16; z++) {
-        let soil = new $TownBlockPos((cx << 4) + x, y, (cz << 4) + z);
-        if (!String(level.getBlockState(soil).getBlock().getDescriptionId()).endsWith("farmland")) continue;
-        let top = soil.above();
-        if (!level.getBlockState(top).isAir()) continue;
-        try {
-          level.setBlock(top, model, 3);
-          refilled++;
-        } catch (err) {}
-      }
-    }
-  }
-  return refilled;
-};
+// 2026-12-16: towns have no farmland anymore (no_farmland.py): the garden refill that replanted
+// crops on farmland was removed with the gardens.
 
 // Camas, prateleiras, sacos, fogoes...: o Lost Cities grava o estado do bloco mas nao cria o block
 // entity (so cria para os que recebem loot). Cama sem block entity fica INVISIVEL ate um bloco
@@ -612,17 +572,6 @@ const townArmorStands = (level, cx, cz, yMin, yMax, name, rnd) => {
 // predio que e moradia (1 morador por casa; algumas ficam vazias)
 const TOWN_HOME = /vila_|casa|house|cabin|cottage|apartment|condo|home|chale|sobrado|villager|farmhouse|fazenda|padaria|cozinhakaleido|adega/;
 
-// chunk com terra arada no nivel do terreo: horta de lote (o terreo do datapack usa farmland)
-const townHasFarmland = (level, cx, cz, y) => {
-  for (let x = 0; x < 16; x++) {
-    for (let z = 0; z < 16; z++) {
-      let st = level.getBlockState(new $TownBlockPos((cx << 4) + x, y, (cz << 4) + z));
-      if (/farmland$/.test(String(st.getBlock().getDescriptionId()))) return true;
-    }
-  }
-  return false;
-};
-
 // street fountains whose slice 0 is ground (ring or basin meant at street level y71): fonte, canteiro, poco and
 // waystone_rua. postes is not here: its slice 0 holds only the lamp and the bell. box = chunk-local x/z range of
 // the part (the part is a 16x16 grid placed at the chunk origin), so only its footprint goes down, not the street
@@ -754,9 +703,6 @@ const townPopulate = (level, cx, cz) => {
     } catch (asErr) {
       console.warn(`[Sunlit Towns] falha ao criar armor stand no chunk ${cx},${cz}: ${asErr}`);
     }
-    try {
-      townRefillGarden(level, cx, cz, ground);
-    } catch (rfErr) {}
     if (corner) {
       let jobs = TOWN_HOME_JOBS;
       TOWN_JOBS.forEach((pair) => {

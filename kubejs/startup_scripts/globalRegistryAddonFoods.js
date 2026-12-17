@@ -791,6 +791,16 @@ if (!global.trades.has("youkaishomecoming:udumbara_flower")) global.trades.set("
   { item: "kaleidoscope_cookery:rice_panicle", value: 16 },
   { item: "kaleidoscope_cookery:wild_rice", value: 16 },
   { item: "kaleidoscope_cookery:lettuce", value: 24 },
+  // Oh The Biomes We've Gone: priced like society:blueberry, apple, atmospheric:yucca_fruit,
+  // chorus fruit, onion, brown mushroom and pumpkin
+  { item: "biomeswevegone:blueberries", value: 24, fruit: true },
+  { item: "biomeswevegone:green_apple", value: 8, fruit: true },
+  { item: "biomeswevegone:yucca_fruit", value: 8, fruit: true },
+  { item: "biomeswevegone:baobab_fruit", value: 16, fruit: true },
+  { item: "biomeswevegone:soul_fruit", value: 16, fruit: true },
+  { item: "biomeswevegone:oddion_bulb", value: 12 },
+  { item: "biomeswevegone:white_puffball_cap", value: 8 },
+  { item: "biomeswevegone:pale_pumpkin", value: 80 },
 ].forEach((entry) => {
   (entry.fruit ? global.fruits : global.crops).push({ item: entry.item, value: entry.value });
   global.trades.set(entry.item, { value: global.getConfiguredValue(entry.value, "crop"), multiplier: "shippingbin:crop_sell_multiplier" });

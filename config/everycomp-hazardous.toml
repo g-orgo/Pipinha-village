@@ -45,7 +45,7 @@
 	#        "variantvanillablocks"
 	#    ]
 	#
-	blacklist = []
+	blacklist = ["chipped", "rechiseled"]
 
 [other]
 	#Disable all of Supported Mods on EveryCompat's side. This feature is same as Library-Section which do not have any Wood Modules.

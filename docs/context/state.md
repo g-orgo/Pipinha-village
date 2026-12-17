@@ -4,7 +4,7 @@ O que está pronto, em andamento e pendente na migração para a 1.21.1. O plano
 
 ## Alto nível
 
-A migração saiu da fundação e entrou na reta final. A instância 1.21.1 (NeoForge 21.1.265, KubeJS 2101, **364 mods** no boot, **388 jars** hoje) abriu com boot limpo em 2026-11-12, e desde então o trabalho é converter conteúdo: **configs**, **dados**, **scripts KubeJS**, **quests**, **Lost Cities**, **save** e **menu**. A razão do pack existir nesta versão é o **Create Aeronautics**, que não tem versão para 1.20.1; o pacote completo (Aeronautics, Simulated, Offroad), o **Aeronautics Camera Sync** e o **Sable** já estão em `mods/`.
+A migração saiu da fundação e entrou na reta final. A instância 1.21.1 (NeoForge 21.1.265, KubeJS 2101, **485 mods** no Mod List (483 no log de 2026-12-15, mais BOP e Better Caves), **427 jars** hoje) abriu com boot limpo em 2026-11-12, e desde então o trabalho é converter conteúdo: **configs**, **dados**, **scripts KubeJS**, **quests**, **Lost Cities**, **save** e **menu**. A razão do pack existir nesta versão é o **Create Aeronautics**, que não tem versão para 1.20.1; o pacote completo (Aeronautics, Simulated, Offroad), o **Aeronautics Camera Sync** e o **Sable** já estão em `mods/`.
 
 O grosso do código já foi convertido. O port estático do **KubeJS** fechou em 379 de 379 scripts com sintaxe Rhino válida (commit `10f2eb5e`), e os launches seguintes serviram para caçar o que só aparece em execução: formato de receita 1.21, ciclo de tags, loot com LootJS 3.7, ids de mods renomeados, itens do mod `society` que não existem mais. Cada launch gerou um lote de correções e um commit na branch **1.21.1**; desde 2026-11-20 a própria pasta da instância é a worktree.
 
@@ -12,7 +12,15 @@ O **save** "Solito solamente" foi convertido em cópia, com a origem intacta por
 
 Do lado dos mods, o quadro mudou bastante em 2026-11-13. Saíram **Splendid Slimes** e **Splendid Cogs**, sem port. Voltaram **Botania** e **Botania Seeds** (as 16 sementes recriadas em KubeJS). Entraram os sucessores escolhidos pelo dono: **Redecorate** no lugar do Re:Deco, **Redomesticate** no lugar do Domestication Innovation, **Quartz Arsenal** no lugar do Refined Storage Addons, **Youkai's Homecoming**, **Fantasy's Furniture** e **Sunrise Gardening** no lugar do Sturdy Farmland.
 
-Entre 2026-11-16 e 2026-11-20 o dono adicionou mais quatro mods, e a instância está com **388 jars**. **Let it Walk!** traz máquinas que andam para o Create, com pernas, pés e controles de piloto movidos pela física do Sable, e o **Let it Walk: Remote Control** é o controle de mão que pilota esses andadores à distância depois de ligado aos controles de bordo. **Create Waystones Integration** deixa as contraptions do Create carregarem **waystones**: em movimento a pedra recusa teleporte e, ao montar de novo, continua funcionando no lugar novo com o mesmo nome. **FTB Stuff & Things** traz máquinas e blocos pequenos: martelos e auto-martelos, peneiras (sluice), geradores de pedregulho e basalto, blocos comprimidos, ferro fundido, jarros e barris. A lista completa de jars está em `../migracao/mods_instalados.tsv`.
+Entre 2026-11-16 e 2026-11-20 o dono adicionou mais quatro mods, e a instância ficou com **388 jars**. **Let it Walk!** traz máquinas que andam para o Create, com pernas, pés e controles de piloto movidos pela física do Sable, e o **Let it Walk: Remote Control** é o controle de mão que pilota esses andadores à distância depois de ligado aos controles de bordo. **Create Waystones Integration** deixa as contraptions do Create carregarem **waystones**: em movimento a pedra recusa teleporte e, ao montar de novo, continua funcionando no lugar novo com o mesmo nome. **FTB Stuff & Things** traz máquinas e blocos pequenos: martelos e auto-martelos, peneiras (sluice), geradores de pedregulho e basalto, blocos comprimidos, ferro fundido, jarros e barris. A lista completa de jars está em `../migracao/mods_instalados.tsv`.
+
+Em 2026-12-13 e 2026-12-14 o dono trouxe uma leva de **construção e decoração** (14 mods novos, 16 jars com as dependências, **420 jars** hoje): **Chipped** e **Rechiseled** (com `Rechiseled: Chipped` e `Rechiseled: Create`) para variantes de blocos (desde 2026-12-16 o Every Compat não gera mais variantes deles para madeiras de outros mods, ver `decisions.md`), **Create: Hydroponics**, **Create: Interiors**, **Macaw's Furniture**, **Storage Delight**, **Kaleidoscopic** (blocos nas cores dos corantes), **Terrain Slabs**, **Rustling Leaves**, **Seamless Sleep**, **Punchy! x Tiny Takeover** e **Sophisticated Backpacks Create Integration**, mais **Athena** e **JinxedLib** de dependência. Na mesma sessão ele ligou o **Iris com o shader Complementary Reimagined**, subiu o **Distant Horizons para raio 100** e deixou **38 resource packs** ativos; o estado virou o padrão em `options.txt`, `options_canonical.txt`, `packs_canonical.txt` e `atalhos.md` (ver `decisions.md`, 2026-12-14).
+
+Em 2026-12-14 ele também trocou o **Lithosphere** pelo **Terralith 2.6.2**: o jar do Lithosphere foi renomeado para `.jar.disabled` e o Terralith entrou com o Lithostitched 1.8.1 que já estava no pack. O `Solito solamente` foi regenerado no modo estrito (47 chunks preservados, 10.869 apagados; backup `saves/Solito solamente backup-antes-regen-terralith-1.21.1-2026-12-14.zip`) e os chunks mantidos foram convertidos da altura 576 do Lithosphere para os 384 do Terralith (`height_576_to_384.py`), sem perder bloco. O spawn e o resto do mundo agora são Terralith; a base fica nos claims antigos, com costura na borda (ver `decisions.md`, 2026-12-14).
+
+Em 2026-12-16 a base do `Solito solamente` (19 chunks mantidos) subiu **18 blocos** com `tools/pack_tools/shift_kept_chunks.py`: a cidade nova do Lost Cities em volta nasceu nos níveis 2 e 3 por causa do terreno mais alto do Terralith, e a base estava no nível 0. O chão da base agora fica em Y 89 (ver `decisions.md`, 2026-12-16). Falta o dono entrar e olhar as bordas.
+
+Em 2026-12-15 o dono trouxe uma leva de **geração de mundo**: **Biomes O' Plenty**, **Oh The Biomes We've Gone** e **YUNG's Better Caves**, com TerraBlender, CorgiLib e Oh The Trees You'll Grow de dependência (**427 jars**). As madeiras e frutas novas seguem as equivalentes do pack (preço no Shipping Bin, troncos crus, extrator de seiva, tronco de cogumelo, desidratador, conserva, barril de vinho) e as mudas crescem o ano todo; o Every Compat continua sem os módulos do Chipped e do Rechiseled (ver `decisions.md`, 2026-12-16).
 
 ## Baixo nível
 
@@ -26,7 +34,7 @@ F6 = "em andamento"                    # 30 capítulos, ícones restaurados
 F7 = "em andamento"                    # society: VillageLoot, EmbersTextAPI
 F8 = "em andamento"                    # paletas e loot prontos; perfis e estruturas faltam
 F9 = "cópia convertida, validator PASS"# refeita após Botania, Fantasy's Furniture e Sunrise
-F10 = "em parte"                       # packs pesados desligados (2026-12-05); FancyMenu pendente
+F10 = "em parte"                       # packs pesados disponíveis mas não selecionados (2026-12-13); menu já existe, falta fechar a lista
 F11 = "em parte"                       # main virou a 1.21.1 (2026-11-21); Modpack.zip novo pendente
 ```
 
@@ -34,9 +42,12 @@ F11 = "em parte"                       # main virou a 1.21.1 (2026-11-21); Modpa
 minecraft = "1.21.1"
 neoforge = "21.1.265"
 kubejs = "2101"                        # Rhino 2101; proibido const/let no topo de bloco
-render = ["Sodium", "Iris"]
+render = ["Sodium", "Iris"]            # Sodium preso no 0.8.13 até sair o Veil 4.5.3 (decisions.md, 2026-12-13)
+shader = "Complementary Reimagined r5.6.1 + Clrwl 1.0.5"  # ligado no Iris (dono, 2026-12-13)
+distancia = "Distant Horizons LOD 100"  # era 40 (dono, 2026-12-13)
+packs = 38                             # resourcePacks do options.txt (atalhos.md)
 menu = "FancyMenu 3.9.1"
-aeronautics = "bundled 1.3.2"          # + aero_cam_sync 1.4.0 + sable 2.0.6
+aeronautics = "bundled 1.3.3"          # + aero_cam_sync 1.4.0 + sable 2.0.6 + veil 4.3.2 (jarjar do Sable)
 memoria = 6144                         # minecraftinstance.json (2026-12-06, era 8064); G1 devolvendo heap ocioso, ver decisions.md
 ```
 
@@ -93,6 +104,11 @@ sturdy_farmland = "terra arada -> farmland, aspersores -> ar"
 - Renome de namespace de mod exige três passos: pack, `kubejs/assets` e `tools/modcheck/namespace_renames.tsv`.
 - Não rodar `tools/kjsport/mechanical.py` de novo, e rodar `port_data.py` só sabendo que ele recria pastas com os nomes antigos.
 - Loot usa LootJS 3.7: `addTableModifier`, `addTypeModifier`, `addBlockModifier` e `customAction` no lugar de `apply`.
+- Todo baú de loot passa por `loot/chestRulesLoot.js` (básico fora das cidades, moedas, bônus de quem tem metade da árvore de profissão), desde 2026-12-16; aguarda teste do dono.
+- Cidades do Lost Cities sem farmland nem horta desde 2026-12-16 (`towns/no_farmland.py`): vale para chunks gerados depois disso; cidades já geradas nos saves só mudam com o regen. Aguarda teste do dono.
+- Cidades do Lost Cities sem posto de gasolina desde 2026-12-16 (citystyles `vila`, `centro`, `industrial`, `hoteis`): vale para chunks gerados depois disso; postos já gerados nos saves só saem com o regen. Aguarda teste do dono.
+- Cidades do Lost Cities raras desde 2026-12-16 (`pipinha_cityspacing`): mundo novo tem uma cidade perto do 0,0 e as outras a pelo menos 2000 blocos de borda a borda; saves que já existiam ficam com o sorteio antigo.
+- Tipo de mundo Ilhas Flutuantes desde 2026-12-16 (`moonlight-global-datapacks/pipinha_ilhas`, perfil `pipinha_ilhas` do Lost Cities, kit de 3 levitite e 1 Gyroscopic Propeller Bearing, levitite na Artesã). Calibrado só por simulação; aguarda o dono criar um mundo e testar.
 - Script de startup roda duas vezes por sessão, então preço e contador precisam de flag de idempotência.
 - Texto para o jogador é em pt-BR; código e comentário em inglês.
 - Roupa de mod novo ganha valor de temperatura do LSO na mesma entrega (ver [[conventions]], Harmonização).
@@ -103,11 +119,18 @@ sturdy_farmland = "terra arada -> farmland, aspersores -> ar"
 - Todo texto novo (menu, quests, docs) sobre o pack de origem se resume à linha de crédito de rodapé, sem outras menções.
 - Skills do Puffish (2026-11-21): nós espelho dos 25 livros na árvore própria e reaplicação dos comandos das skills no login e no desbloqueio (`skillPerkSync.js`); aguardando o dono testar no jogo.
 - Roupa de mod novo entra nos slots do Curios por regra automática em `harmonizeClothingCurios.js` (2026-11-21); armadura de verdade fica fora.
+- Lanterna (ou qualquer item que dá luz) num slot do Curios ilumina o jogador como se estivesse na mão, pelo `pipinha_curiosfix` com o Sodium Dynamic Lights (2026-12-16); aguardando o dono testar. A partícula de fogo que o dono vê com a lanterna ainda não tem origem conhecida: o rastreador temporário `[CuriosFix/Particles]` registra no `latest.log` quem cria partículas no corpo do jogador.
 - Mob hostil só nasce em caverna ou outra dimensão: `surfaceHostileSpawns.js` barra na superfície do overworld o que vier de patrulha, cerco, estrutura ou mod (2026-11-21).
 - Preços do Create na Artesã (2026-11-26): `tools/artisan_shop/create_prices.py` calcula pela receita sobre 2 vezes o valor de venda, ignorando a trava de netherite só na loja; ao mexer em receita do Create ou dos addons, rodar `--out`, conferir e depois `--write`.
 - Opção de diálogo que abre loja ou seletor usa `dialogshop shop|selector <id>` (2026-11-26), nunca `openshop` direto, porque o fade do `end` do SVDialog fecha a loja.
 
 ## Anotações
+
+O que o dono adicionou em 2026-12-15 e ainda não foi visto no jogo?
+> A leva de geração de mundo. BWG, Oh The Trees, CorgiLib e TerraBlender já carregaram sem erro no log de 2026-12-15; BOP e Better Caves entraram depois. Falta abrir o jogo com os 6, criar um mundo novo e conferir biomas, cavernas, preços das madeiras e frutas novas e o extrator de seiva num pinheiro do BOP/BWG.
+
+O que o dono adicionou em 2026-12-13 e ainda não foi conferido a fundo?
+> A leva de construção e decoração (Chipped, Rechiseled, Create: Hydroponics, Create: Interiors, Macaw's Furniture, Storage Delight, Kaleidoscopic, Terrain Slabs, Rustling Leaves, Seamless Sleep, Punchy! x Tiny Takeover e Sophisticated Backpacks Create Integration) carregou no Mod List da sessão de 2026-12-13, com Athena e JinxedLib de dependência. O `everycomp-entries.toml` já tem as variantes do Chipped, Macaw's, Rechiseled e Storage Delight, e o JEI ordena as categorias novas. Falta o dono conferir no jogo as receitas da bancada de entalhe, as bandejas hidropônicas, os móveis, as folhas caídas e o sono com animação. O shader Complementary Reimagined e o Distant Horizons em 100 também são do dono: se pesar demais, é só baixar no menu do Iris/DH (o padrão em `options_canonical.txt` acompanha). Em 2026-12-14 ele trocou o Lithosphere pelo Terralith; o `Solito solamente` foi regenerado no modo estrito (47 chunks preservados, 10.869 apagados) e os chunks mantidos foram convertidos de 576 para 384 blocos, mas ainda não há log de sessão com o Terralith. Falta o dono entrar no `Solito solamente` para conferir a borda dos claims, as cidades, o spawn novo e se o log não reclama de seção/altura; um mundo de teste limpo também ajuda a ver os biomas.
 
 O que foi feito em 2026-12-13 e ainda não foi visto no jogo?
 > O Quadro de Recompensas volta a gerar contratos. A 1ª tentativa (commit de 2026-12-13) falhou ao gravar o decreto: `ItemStack#set` + `DecreeData` morre no conversor JSON do KubeJS (`Unsure how to convert 'DecreeData(...)' to JSON!`, visto no `kubejs/server.log`), e o quadro seguiu vazio. Agora o componente é escrito direto no NBT (`components -> bountiful:decree_data -> ids`), os papéis vencidos saem da lista do `bounty_inv` e o recuo do `lastUpdated` continua. No `Solito solamente` o quadro da base ainda está com `armorer`; o primeiro clique deve mostrar os contratos e escrever `[bountyboard] decree set to <profissão|estação>` no log.

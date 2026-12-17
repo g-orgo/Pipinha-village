@@ -1,0 +1,16 @@
+{
+ "type": "lithostitched:set_structure_spawn_condition",
+ "structures": {
+  "type": "lithostitched:regex",
+  "pattern": "^(?!minecraft:(stronghold|fortress|bastion_remnant|nether_fossil|ruined_portal_nether|end_city)$).*"
+ },
+ "spawn_condition": {
+  "type": "lithostitched:height_filter",
+  "range_type": "absolute",
+  "heightmap": "WORLD_SURFACE_WG",
+  "permitted_range": {
+   "min_inclusive": -48,
+   "max_inclusive": 512
+  }
+ }
+}

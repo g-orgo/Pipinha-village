@@ -57,6 +57,19 @@ global.mushroomLogRecipes = new Map([
     ["cluttered:red_mushroom_log", { output: ["1x cluttered:fly_agaric"]}], 
     ["cluttered:red_mushroom_cap", { output: ["1x cluttered:fly_agaric"]}], 
     ["cluttered:sycamore_log", { output: ["1x cluttered:blue_roundhead"]}],
+    // Biomes O' Plenty and Oh The Biomes We've Gone, same mushroom as the equivalent species
+    ["biomesoplenty:pine_log", { output: ["2x minecraft:brown_mushroom"]}],
+    ["biomeswevegone:pine_log", { output: ["2x minecraft:brown_mushroom"]}],
+    ["biomesoplenty:maple_log", { output: ["2x minecraft:brown_mushroom"]}],
+    ["biomeswevegone:maple_log", { output: ["2x minecraft:brown_mushroom"]}],
+    ["biomesoplenty:fir_log", { output: ["2x minecraft:red_mushroom"]}],
+    ["biomeswevegone:fir_log", { output: ["2x minecraft:red_mushroom"]}],
+    ["biomesoplenty:palm_log", { output: ["2x minecraft:red_mushroom"]}],
+    ["biomeswevegone:palm_log", { output: ["2x minecraft:red_mushroom"]}],
+    ["biomeswevegone:sakura_log", { output: ["2x minecraft:red_mushroom"]}],
+    ["biomeswevegone:white_mangrove_log", { output: ["2x minecraft:red_mushroom"]}],
+    ["biomeswevegone:aspen_log", { output: ["1x farmersdelight:brown_mushroom_colony"]}],
+    ["biomeswevegone:holly_log", { output: ["3x ribbits:toadstool"]}],
 ]);
 global.dominantMushroomLogBlocks = new Map([
     ["species:alphacene_mushroom_block", { output: ["2x species:alphacene_mushroom"]}], 

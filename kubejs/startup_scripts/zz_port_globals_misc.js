@@ -7,11 +7,13 @@ const $FTBChunksAPI = Java.loadClass("dev.ftb.mods.ftbchunks.api.FTBChunksAPI");
 const $ChunkPos = Java.loadClass("net.minecraft.world.level.ChunkPos");
 const $ChunkDimPos = Java.loadClass("dev.ftb.mods.ftblibrary.math.ChunkDimPos");
 
-const AUTO_CLAIM_SKIP_TAGS = ["minecraft:all_signs", "minecraft:banners"];
+// Sleeping bags are camping gear placed on trips (Comforts BedBlock with a block entity), so they
+// never claim, even though beds and block entities do.
+const AUTO_CLAIM_SKIP_TAGS = ["minecraft:all_signs", "minecraft:banners", "comforts:sleeping_bags"];
 
 global.autoClaimWanted = (block) => {
-  if (block.hasTag("minecraft:beds")) return true;
   if (AUTO_CLAIM_SKIP_TAGS.some((tag) => block.hasTag(tag))) return false;
+  if (block.hasTag("minecraft:beds")) return true;
   return block.getEntity() != null || block.blockState.hasBlockEntity();
 };
 

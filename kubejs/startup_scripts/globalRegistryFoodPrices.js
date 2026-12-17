@@ -27,6 +27,16 @@ const addFoodPrices = (list, attribute, entries) => {
 
 // Crops, ingredients, cooked dishes, drinks and everything else that is edible.
 addFoodPrices(global.crops, "crop", [
+  // Oh The Biomes We've Gone: pies like pumpkin pie, cooked produce like baked potato,
+  // soups like beetroot soup and mushroom stew, juice like grape juice
+  ["biomeswevegone:blueberry_pie", 87],
+  ["biomeswevegone:green_apple_pie", 87],
+  ["biomeswevegone:cooked_yucca_fruit", 24],
+  ["biomeswevegone:cooked_oddion_bulb", 24],
+  ["biomeswevegone:cooked_white_puffball_cap", 16],
+  ["biomeswevegone:allium_oddion_soup", 72],
+  ["biomeswevegone:white_puffball_stew", 16],
+  ["biomeswevegone:aloe_vera_juice", 60],
   ["atmospheric:annoying_orange", 12],
   ["atmospheric:dragon_fruit", 30],
   ["atmospheric:ender_dragon_fruit", 30],

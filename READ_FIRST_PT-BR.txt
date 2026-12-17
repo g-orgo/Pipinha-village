@@ -8,6 +8,9 @@ e ele nao existe para 1.20.1. Ela vem com Create Aeronautics, Aeronautics
 Camera Sync, Create High Seas, Sable, Let it Walk! (maquinas que andam),
 Create Waystones Integration e FTB Stuff & Things.
 
+O overworld usa Terralith, Biomes O' Plenty e Oh The Biomes We've Gone,
+com cavernas do YUNG's Better Caves.
+
 ESTADO: scripts, missoes, lojas e vilas da 1.20.1 ainda estao sendo
 portados por etapas (plano em docs/migracao/PLANO.md).
 

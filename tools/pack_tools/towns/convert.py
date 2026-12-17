@@ -565,7 +565,7 @@ def main():
         B('building_apartmentsmalld', 0.06)
 
     # 1) vila residencial: o grosso das cidades (casas + comercio de bairro + pracas/hortas)
-    build_citystyle('suburb_residential', 'vila', buildings=houses + shops + B('building_gasstation', 0.01),
+    build_citystyle('suburb_residential', 'vila', buildings=houses + shops,
                     multis=MB('multi_residentiale', 0.5) + MB('multi_residentialf', 0.5) + MB('multi_cafe', 0.25) +
                     MB('multi_convenientstore', 0.25) + MB('multi_communitycenter', 0.12) + MB('multi_polyclinic', 0.08) +
                     MB('multi_policestation', 0.06),
@@ -575,9 +575,9 @@ def main():
                      parkchance=0.55, buildingchance=0.12,
                     park_weights={**P.PARK_WEIGHTS, 'vinhedo': 1.8, 'praca': 0.4, 'praca_waystone': 0.5, 'feira': 0.5})
     # 2) centro comercial: lojas, restaurantes, mercado
-    build_citystyle('retail_district', 'centro', buildings=shops + houses[:8] + B('building_gasstation', 0.03),
+    build_citystyle('retail_district', 'centro', buildings=shops + houses[:8],
                     multis=MB('multi_cafe', 0.4) + MB('multi_convenientstore', 0.4) + MB('multi_terraceplaza', 0.25) +
-                    MB('multi_gasstation', 0.15) + MB('multi_hospital', 0.1) + MB('multi_residentiale', 0.2),
+                    MB('multi_hospital', 0.1) + MB('multi_residentiale', 0.2),
                      extra_multis=mixed_multis(0.8), extra_buildings=mixed_pool(0.8),
                      parkchance=0.45, buildingchance=0.26,
                     park_weights={**P.PARK_WEIGHTS, 'praca': 3.0, 'feira': 3.0, 'jardim': 1.5})
@@ -593,15 +593,15 @@ def main():
                     extra_multis=mixed_multis(0.5), extra_buildings=shops[:6] + mixed_pool(0.5), parkchance=0.5)
     # 5) distrito industrial pequeno (oficinas, ferragens, estudios)
     build_citystyle('highrise_office', 'industrial',
-                    buildings=B('building_hardwarestoreie', 0.3) + B('building_hardwarestorece', 0.3) + B('building_gasstation', 0.15) +
+                    buildings=B('building_hardwarestoreie', 0.3) + B('building_hardwarestorece', 0.3) +
                     B('building_office4', 0.1) + B('building_office5', 0.1) + houses[:4],
-                    multis=MB('multi_workshop', 0.8) + MB('multi_gasstation', 0.3),
+                    multis=MB('multi_workshop', 0.8),
                     extra_multis=mixed_multis(0.5), extra_buildings=mixed_pool(0.5, deposito=0.6),
                     parkchance=0.4)
     # 6) hoteis / lazer (raro)
     build_citystyle('highrise_hotel', 'hoteis', multis=MB('multi_gallery', 0.3) + MB('multi_timbertower', 0.2) +
                     MB('multi_sunkenclub', 0.2) + MB('multi_sunkenmonumentpark', 0.3) + MB('multi_casino', 0.1) +
-                    MB('multi_thering', 0.1) + MB('multi_gasstation', 0.2),
+                    MB('multi_thering', 0.1),
                     extra_multis=mixed_multis(0.5), extra_buildings=mixed_pool(0.5), parkchance=0.5)
 
     # 7) zona de fazenda: poucas casas, muitas hortas/pomares/celeiros/currais (mescla de mods)

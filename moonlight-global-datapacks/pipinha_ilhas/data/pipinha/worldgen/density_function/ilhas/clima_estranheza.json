@@ -1,0 +1,43 @@
+{
+ "type": "minecraft:spline",
+ "spline": {
+  "coordinate": {
+   "type": "minecraft:mul",
+   "argument1": 1.0,
+   "argument2": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+     "type": "minecraft:shifted_noise",
+     "noise": "minecraft:ridge",
+     "xz_scale": 0.03,
+     "y_scale": 0.0,
+     "shift_x": "minecraft:shift_x",
+     "shift_y": 0.0,
+     "shift_z": "minecraft:shift_z"
+    }
+   }
+  },
+  "points": [
+   {
+    "location": -1.0,
+    "value": -1.0,
+    "derivative": 0.88
+   },
+   {
+    "location": -0.01,
+    "value": -0.1288,
+    "derivative": 0.88
+   },
+   {
+    "location": 0.01,
+    "value": 0.1288,
+    "derivative": 0.88
+   },
+   {
+    "location": 1.0,
+    "value": 1.0,
+    "derivative": 0.88
+   }
+  ]
+ }
+}

@@ -16,6 +16,7 @@ python3 finalize.py         # unifica tudo no namespace sunlit
 python3 polish.py           # polimento 3D das partes (ver abaixo); --detalhe lista o que mudou
 python3 complexes.py        # lotes tematicos de 3-4 chunks e fazenda 6x6 (depois do polish)
 python3 overhang_posts.py   # troncos de apoio sob andar de cima em balanco (depois do polish e dos complexes)
+python3 no_farmland.py      # sem farmland nas cidades: vira caminho, plantacao some, hortas/vinhedo de 1 chunk saem dos parques (depois dos complexes; --check so confere)
 python3 scattered_floors.py          # casas soltas (cabin, campsite, farmhouse): copia as _scat com o telhado alcancavel (--check so confere)
 python3 cellar_access.py     # escada ate poroes sem acesso (antes do validate)
 python3 validate.py         # tem que terminar em "OK"
@@ -37,6 +38,8 @@ python3 validate.py         # tem que terminar em "OK"
 - `loot.py`: temas de loot e escolha do tema por predio + movel.
 - `enrich.py`: decoracao extra nos cantos dos comodos (Create nas oficinas).
 - `parks.py`: hortas, curral, pomar, praca, feira, jardim, fonte, canteiro, poco, postes.
+- `no_farmland.py`: tira toda farmland do datapack (vira `dirt_path`), troca por ar a plantacao que so fica em farmland e
+  tira as hortas e o vinhedo de 1 chunk dos sorteios de parque dos citystyles. O `validate.py` acusa se sobrar algo.
 - `houses.py`: casa fazenda, padaria e oficina Create (predios 16x16 + wiring da vila/centro).
 - `cozy_expansion.py`: cozinhas kaleidoscope, adega/vinhedo vinery e porto (ver abaixo).
 - `interior.py`: mobilia dos predios de `houses.py`/`cozy_expansion.py`. Aloca os chars da

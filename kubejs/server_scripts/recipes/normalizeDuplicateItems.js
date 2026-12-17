@@ -21,7 +21,7 @@ const SUNLIT_DUPLICATE_GROUPS = {
   "black_tea": ["farmersrespite:black_tea", "youkaishomecoming:black_tea"],
   "black_tea_leaves": ["farmersrespite:black_tea_leaves", "youkaishomecoming:black_tea_leaves"],
   "bloody_mary": ["kaleidoscope_tavern:bloody_mary", "brewinandchewin:bloody_mary"],
-  "blueberry": ["society:blueberry", "hearthandharvest:blueberries"],
+  "blueberry": ["society:blueberry", "hearthandharvest:blueberries", "biomeswevegone:blueberries"],
   "borscht": ["kaleidoscope_cookery:borscht", "youkaishomecoming:borscht"],
   "bread": ["minecraft:bread", "bakery:bread"],
   "butter": ["farm_and_charm:butter", "youkaishomecoming:butter"],

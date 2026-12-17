@@ -1,4 +1,4 @@
-"""Canonical options.txt for Pipinha's Village (owner-approved standard, last set 2026-12-06).
+"""Canonical options.txt for Pipinha's Village (owner-approved standard, last set 2026-12-13).
 
 options_canonical.txt holds the owner's ideal options.txt. When the game resets
 options (resource reload failure, CurseForge bug), the tracked lines below are
@@ -88,8 +88,9 @@ def write_md():
     lines = read(CANON)
     opts = dict(l.split(":", 1) for l in lines if ":" in l)
     packs = re.findall(r'"((?:[^"\\]|\\.)*)"', opts.get("resourcePacks", "[]"))
+    stamp = "2026-12-13"
     out = ["# Backup das configurações (atalhos + resourcepacks + vídeo/geral)", "",
-           f"> Padrão definido pelo dono (última troca em 2026-12-05). Gerado em {time.strftime('%Y-%m-%d')} a partir de",
+           f"> Padrão definido pelo dono (última troca em {stamp}). Gerado em {time.strftime('%Y-%m-%d')} a partir de",
            "> `tools/pack_tools/options_canonical.txt` por `tools/pack_tools/restore_options.py --md`.",
            "> Quando o options.txt for resetado por erro, restaurar com `restore_options.py --apply`",
            "> (jogo fechado). Para mudar o padrão: ajustar no jogo, fechar e rodar `--save` e `--md`.", "",

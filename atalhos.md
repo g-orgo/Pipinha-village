@@ -1,6 +1,6 @@
 # Backup das configurações (atalhos + resourcepacks + vídeo/geral)
 
-> Padrão definido pelo dono (última troca em 2026-12-05). Gerado em 2026-12-06 a partir de
+> Padrão definido pelo dono (última troca em 2026-12-13). Gerado em 2026-12-14 a partir de
 > `tools/pack_tools/options_canonical.txt` por `tools/pack_tools/restore_options.py --md`.
 > Quando o options.txt for resetado por erro, restaurar com `restore_options.py --apply`
 > (jogo fechado). Para mudar o padrão: ajustar no jogo, fechar e rodar `--save` e `--md`.
@@ -21,7 +21,7 @@
 - chatVisibility: `0`
 - mouseSensitivity: `0.3204225352112676`
 
-## Resource packs (34, base em cima, topo embaixo)
+## Resource packs (38, base em cima, topo embaixo)
 
 1. `vanilla`
 2. `vanillabackport`
@@ -57,6 +57,10 @@
 32. `file/FA+Classic_Horses-v1.5.zip`
 33. `file/FA-Objects-v2.1.3.zip`
 34. `file/FreshAnimations_v1.10.4.zip`
+35. `file/Better+Lanterns+v1.2(mc-1.21).zip`
+36. `file/Drigo-3D-Lantern-s-x-Punchy.zip`
+37. `file/farmers-delight-x-punchy-1.0.0.zip`
+38. `scholar:chiseled_bookshelf_colored_books`
 
 ## key (214 ativos, 98 sem tecla)
 
@@ -137,8 +141,8 @@
 - trashslot delete: **delete**
 - trashslot delete all: **delete + Shift**
 - sophisticatedbackpacks open backpack: **b**
-- sophisticatedbackpacks toggle upgrade 2: **x + Alt**
 - sophisticatedbackpacks toggle upgrade 1: **z + Alt**
+- sophisticatedbackpacks toggle upgrade 2: **x + Alt**
 - carry desc: **Shift esq.**
 - hypertube tube escape: **Shift esq.**
 - moreoverlays lightoverlay desc: **f7**
@@ -275,7 +279,7 @@
 - punchy moves camera editor: **f7**
 - punchy moves emote menu: **e**
 
-Sem tecla: `playerlist`, `socialInteractions`, `spectatorOutlines`, `saveToolbarActivator`, `loadToolbarActivator`, `modernfix config`, `replaymod settings`, `replaymod marker`, `replaymod positiononlykeyframe`, `replaymod bothkeyframes`, `exposure camera controls`, `refinedstorage focus search bar`, `refinedstorage clear crafting grid matrix to inventory`, `refinedstorage open wireless grid`, `refinedstorage open portable grid`, `refinedstorage open wireless autocrafting monitor`, `togglecleanview`, `shouldersurfing toggle third person front`, `shouldersurfing toggle third person back`, `shouldersurfing toggle camera coupling`, `shouldersurfing toggle x offset presets`, `shouldersurfing toggle y offset presets`, `shouldersurfing toggle z offset presets`, `shouldersurfing enter first person`, `shouldersurfing enter third person front`, `shouldersurfing enter third person back`, `shouldersurfing enter shoulder surfing`, `open muffler gui`, `craftingtweaks rotate`, `craftingtweaks rotate counter clockwise`, `craftingtweaks balance`, `craftingtweaks spread`, `craftingtweaks clear`, `craftingtweaks force clear`, `craftingtweaks compress stack`, `craftingtweaks decompress one`, `craftingtweaks decompress stack`, `craftingtweaks decompress all`, `craftingtweaks refill last`, `craftingtweaks refill last stack`, `craftingtweaks transfer stack`, `trashslot toggle lock`, `sophisticatedbackpacks inventory interaction`, `sophisticatedbackpacks tool swap`, `sophisticatedbackpacks toggle upgrade 5`, `sophisticatedbackpacks toggle upgrade 4`, `sophisticatedbackpacks toggle upgrade 3`, `buildinggadgets2 anchor`, `buildinggadgets2 range`, `jei previousPage`, `jei nextPage`, `jei toggleBookmarkOverlay`, `jei showRecipe2`, `jei showUses2`, `jei transferRecipeGui`, `jei maxTransferRecipeGui`, `jei shareToChat`, `jei toggleCheatMode`, `jei toggleEditMode`, `jei recipeForward`, `jei copy recipe id`, `solonion open food book`, `ok zoomer decrease zoom`, `ok zoomer increase zoom`, `ok zoomer reset zoom`, `spatial-gui open config`, `spatial-gui reload profiles`, `spatial-gui open editor`, `observable profile`, `createrailwaysnavigator route overlay options`, `ftbteams open gui`, `ftbchunks toggle minimap`, `ftbchunks claim manager`, `golemoverhaul netherite golem summon`, `ftbquests quests`, `ftbquests cycle pinned tracker`, `smallships ship sail`, `kubejs kubedex`, `toolbelt open`, `toolbelt cycle left`, `toolbelt cycle right`, `raws visual keybinder switch to preset 1`, `raws visual keybinder switch to preset 2`, `raws visual keybinder switch to preset 3`, `raws visual keybinder switch to preset 4`, `raws visual keybinder switch to preset 5`, `parcool dodge`, `botania corporea request`, `aero cam sync toggle`, `aero cam sync open config`, `aero cam sync add mainhand item client`, `pickup item`, `punchy moves camera toggle v`, `punchy moves free camera`, `punchy moves emote hello`, `punchy moves emote hello b`, `punchy moves emote cool emote`, `punchy moves emote shuuba dance`
+Sem tecla: `playerlist`, `socialInteractions`, `spectatorOutlines`, `saveToolbarActivator`, `loadToolbarActivator`, `modernfix config`, `replaymod settings`, `replaymod marker`, `replaymod positiononlykeyframe`, `replaymod bothkeyframes`, `exposure camera controls`, `refinedstorage focus search bar`, `refinedstorage clear crafting grid matrix to inventory`, `refinedstorage open wireless grid`, `refinedstorage open portable grid`, `refinedstorage open wireless autocrafting monitor`, `togglecleanview`, `shouldersurfing toggle third person front`, `shouldersurfing toggle third person back`, `shouldersurfing toggle camera coupling`, `shouldersurfing toggle x offset presets`, `shouldersurfing toggle y offset presets`, `shouldersurfing toggle z offset presets`, `shouldersurfing enter first person`, `shouldersurfing enter third person front`, `shouldersurfing enter third person back`, `shouldersurfing enter shoulder surfing`, `open muffler gui`, `craftingtweaks rotate`, `craftingtweaks rotate counter clockwise`, `craftingtweaks balance`, `craftingtweaks spread`, `craftingtweaks clear`, `craftingtweaks force clear`, `craftingtweaks compress stack`, `craftingtweaks decompress one`, `craftingtweaks decompress stack`, `craftingtweaks decompress all`, `craftingtweaks refill last`, `craftingtweaks refill last stack`, `craftingtweaks transfer stack`, `trashslot toggle lock`, `sophisticatedbackpacks inventory interaction`, `sophisticatedbackpacks tool swap`, `sophisticatedbackpacks toggle upgrade 3`, `sophisticatedbackpacks toggle upgrade 4`, `sophisticatedbackpacks toggle upgrade 5`, `buildinggadgets2 anchor`, `buildinggadgets2 range`, `jei previousPage`, `jei nextPage`, `jei toggleBookmarkOverlay`, `jei showRecipe2`, `jei showUses2`, `jei transferRecipeGui`, `jei maxTransferRecipeGui`, `jei shareToChat`, `jei toggleCheatMode`, `jei toggleEditMode`, `jei recipeForward`, `jei copy recipe id`, `solonion open food book`, `ok zoomer decrease zoom`, `ok zoomer increase zoom`, `ok zoomer reset zoom`, `spatial-gui open config`, `spatial-gui reload profiles`, `spatial-gui open editor`, `observable profile`, `createrailwaysnavigator route overlay options`, `ftbteams open gui`, `ftbchunks toggle minimap`, `ftbchunks claim manager`, `golemoverhaul netherite golem summon`, `ftbquests quests`, `ftbquests cycle pinned tracker`, `smallships ship sail`, `kubejs kubedex`, `toolbelt open`, `toolbelt cycle left`, `toolbelt cycle right`, `raws visual keybinder switch to preset 1`, `raws visual keybinder switch to preset 2`, `raws visual keybinder switch to preset 3`, `raws visual keybinder switch to preset 4`, `raws visual keybinder switch to preset 5`, `parcool dodge`, `botania corporea request`, `aero cam sync toggle`, `aero cam sync open config`, `aero cam sync add mainhand item client`, `pickup item`, `punchy moves camera toggle v`, `punchy moves free camera`, `punchy moves emote hello`, `punchy moves emote hello b`, `punchy moves emote cool emote`, `punchy moves emote shuuba dance`
 
 ## simplemagnets (0 ativos, 1 sem tecla)
 
@@ -385,8 +389,3 @@ Sem tecla: `seasonhud keybind options`
 - keyinfo alt modifier: **Alt esq.**
 
 Sem tecla: `keyinfo rotate menu`
-
-## Pet domado
-
-- Modo do pet (seguir, ficar, passear): **roda do mouse** com a mira no pet do dono, a até 5 blocos. Roda para cima avança, para baixo volta. O clique com a mão vazia não troca mais o modo.
-- Barra de itens: a roda do mouse não troca mais o slot no mundo, com ou sem pet na mira. Use as teclas **1 a 9**. Em telas (inventário, JEI) e nos atalhos de outros mods com a roda (Create, mochilas) ela segue normal.

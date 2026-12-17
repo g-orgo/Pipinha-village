@@ -97,6 +97,79 @@ global.tapperRecipes = new Map([
       time: 7,
     },
   ],
+  // Biomes O' Plenty and Oh The Biomes We've Gone, same output as the equivalent species
+  [
+    "biomesoplenty:pine_log",
+    {
+      leaves: ["biomesoplenty:pine_leaves"],
+      output: ["1x society:pine_tar"],
+      fluidOutput: "society:pine_tar",
+      time: 5,
+    },
+  ],
+  [
+    "biomesoplenty:fir_log",
+    {
+      leaves: ["biomesoplenty:fir_leaves"],
+      output: ["1x society:pine_tar"],
+      fluidOutput: "society:pine_tar",
+      time: 5,
+    },
+  ],
+  [
+    "biomeswevegone:pine_log",
+    {
+      leaves: ["biomeswevegone:pine_leaves"],
+      output: ["1x society:pine_tar"],
+      fluidOutput: "society:pine_tar",
+      time: 5,
+    },
+  ],
+  [
+    "biomeswevegone:fir_log",
+    {
+      leaves: ["biomeswevegone:fir_leaves"],
+      output: ["1x society:pine_tar"],
+      fluidOutput: "society:pine_tar",
+      time: 5,
+    },
+  ],
+  [
+    "biomesoplenty:maple_log",
+    {
+      leaves: ["biomesoplenty:red_maple_leaves", "biomesoplenty:orange_maple_leaves", "biomesoplenty:yellow_maple_leaves"],
+      output: ["1x society:maple_syrup"],
+      fluidOutput: "society:maple_syrup",
+      time: 4,
+    },
+  ],
+  [
+    "biomeswevegone:maple_log",
+    {
+      leaves: ["biomeswevegone:maple_leaves", "biomeswevegone:red_maple_leaves", "biomeswevegone:silver_maple_leaves"],
+      output: ["1x society:maple_syrup"],
+      fluidOutput: "society:maple_syrup",
+      time: 4,
+    },
+  ],
+  [
+    "biomesoplenty:willow_log",
+    {
+      leaves: ["biomesoplenty:willow_leaves"],
+      output: ["1x society:mystic_syrup"],
+      fluidOutput: "society:mystic_syrup",
+      time: 7,
+    },
+  ],
+  [
+    "biomeswevegone:willow_log",
+    {
+      leaves: ["biomeswevegone:willow_leaves"],
+      output: ["1x society:mystic_syrup"],
+      fluidOutput: "society:mystic_syrup",
+      time: 7,
+    },
+  ],
 ]);
 
 StartupEvents.registry("block", (event) => {

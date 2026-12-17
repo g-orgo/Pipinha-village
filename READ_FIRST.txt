@@ -8,6 +8,9 @@ pack, and it does not exist for 1.20.1. It comes with Create Aeronautics,
 Aeronautics Camera Sync, Create High Seas, Sable, Let it Walk! (walking
 machines), Create Waystones Integration and FTB Stuff & Things.
 
+The overworld uses Terralith, Biomes O' Plenty and Oh The Biomes We've Gone,
+with caves from YUNG's Better Caves.
+
 STATUS: scripts, quests, shops and towns from 1.20.1 are still being ported
 step by step (plan in docs/migracao/PLANO.md).
 

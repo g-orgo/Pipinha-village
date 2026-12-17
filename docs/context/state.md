@@ -108,7 +108,7 @@ sturdy_farmland = "terra arada -> farmland, aspersores -> ar"
 - Cidades do Lost Cities sem farmland nem horta desde 2026-12-16 (`towns/no_farmland.py`): vale para chunks gerados depois disso; cidades já geradas nos saves só mudam com o regen. Aguarda teste do dono.
 - Cidades do Lost Cities sem posto de gasolina desde 2026-12-16 (citystyles `vila`, `centro`, `industrial`, `hoteis`): vale para chunks gerados depois disso; postos já gerados nos saves só saem com o regen. Aguarda teste do dono.
 - Cidades do Lost Cities raras desde 2026-12-16 (`pipinha_cityspacing`): mundo novo tem uma cidade perto do 0,0 e as outras a pelo menos 2000 blocos de borda a borda; saves que já existiam ficam com o sorteio antigo.
-- Tipo de mundo Ilhas Flutuantes desde 2026-12-16 (`moonlight-global-datapacks/pipinha_ilhas`, perfil `pipinha_ilhas` do Lost Cities, kit de 3 levitite e 1 Gyroscopic Propeller Bearing, levitite na Artesã). Calibrado só por simulação; aguarda o dono criar um mundo e testar.
+- Tipo de mundo Ilhas Flutuantes desde 2026-12-16 (`moonlight-global-datapacks/pipinha_ilhas`, perfil `pipinha_ilhas` do Lost Cities, kit de 3 levitite e 1 Gyroscopic Propeller Bearing, levitite na Artesã). Água desde 2026-12-17: lagos e lagoas (mais em brejo e bioma úmido, nenhum em bioma seco), poças nas cavernas, nascentes que caem pela borda e cascatas do fundo, só no mundo de ilhas. Calibrado só por simulação; aguarda o dono criar um mundo e testar.
 - Script de startup roda duas vezes por sessão, então preço e contador precisam de flag de idempotência.
 - Texto para o jogador é em pt-BR; código e comentário em inglês.
 - Roupa de mod novo ganha valor de temperatura do LSO na mesma entrega (ver [[conventions]], Harmonização).

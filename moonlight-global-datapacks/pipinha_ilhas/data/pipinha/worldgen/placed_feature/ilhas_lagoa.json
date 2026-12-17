@@ -1,0 +1,555 @@
+{
+ "feature": "pipinha:ilhas_lago",
+ "placement": [
+  {
+   "type": "minecraft:rarity_filter",
+   "chance": 10
+  },
+  {
+   "type": "minecraft:in_square"
+  },
+  {
+   "type": "minecraft:height_range",
+   "height": {
+    "type": "minecraft:constant",
+    "value": {
+     "absolute": -64
+    }
+   }
+  },
+  {
+   "type": "minecraft:block_predicate_filter",
+   "predicate": {
+    "type": "minecraft:matching_blocks",
+    "blocks": "minecraft:air"
+   }
+  },
+  {
+   "type": "minecraft:heightmap",
+   "heightmap": "WORLD_SURFACE_WG"
+  },
+  {
+   "type": "minecraft:block_predicate_filter",
+   "predicate": {
+    "type": "minecraft:all_of",
+    "predicates": [
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         0,
+         -2,
+         0
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         0,
+         -1,
+         0
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         0,
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         0,
+         -2,
+         5
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         0,
+         -1,
+         5
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         0,
+         0,
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         0,
+         -2,
+         10
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         0,
+         -1,
+         10
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         0,
+         0,
+         10
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         0,
+         -2,
+         15
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         0,
+         -1,
+         15
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         0,
+         0,
+         15
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         5,
+         -2,
+         0
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         5,
+         -1,
+         0
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         5,
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         5,
+         -2,
+         5
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         5,
+         -1,
+         5
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         5,
+         0,
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         5,
+         -2,
+         10
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         5,
+         -1,
+         10
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         5,
+         0,
+         10
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         5,
+         -2,
+         15
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         5,
+         -1,
+         15
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         5,
+         0,
+         15
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         10,
+         -2,
+         0
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         10,
+         -1,
+         0
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         10,
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         10,
+         -2,
+         5
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         10,
+         -1,
+         5
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         10,
+         0,
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         10,
+         -2,
+         10
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         10,
+         -1,
+         10
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         10,
+         0,
+         10
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         10,
+         -2,
+         15
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         10,
+         -1,
+         15
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         10,
+         0,
+         15
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         15,
+         -2,
+         0
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         15,
+         -1,
+         0
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         15,
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         15,
+         -2,
+         5
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         15,
+         -1,
+         5
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         15,
+         0,
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         15,
+         -2,
+         10
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         15,
+         -1,
+         10
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         15,
+         0,
+         10
+        ]
+       }
+      ]
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         15,
+         -2,
+         15
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         15,
+         -1,
+         15
+        ]
+       },
+       {
+        "type": "minecraft:matching_block_tag",
+        "tag": "pipinha:ilhas_chao",
+        "offset": [
+         15,
+         0,
+         15
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "minecraft:biome"
+  }
+ ]
+}

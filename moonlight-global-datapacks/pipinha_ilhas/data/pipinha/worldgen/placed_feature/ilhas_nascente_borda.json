@@ -1,0 +1,56 @@
+{
+ "feature": "pipinha:ilhas_nascente_borda",
+ "placement": [
+  {
+   "type": "minecraft:count",
+   "count": 4
+  },
+  {
+   "type": "minecraft:in_square"
+  },
+  {
+   "type": "minecraft:height_range",
+   "height": {
+    "type": "minecraft:constant",
+    "value": {
+     "absolute": -64
+    }
+   }
+  },
+  {
+   "type": "minecraft:block_predicate_filter",
+   "predicate": {
+    "type": "minecraft:matching_blocks",
+    "blocks": "minecraft:air"
+   }
+  },
+  {
+   "type": "minecraft:heightmap",
+   "heightmap": "WORLD_SURFACE_WG"
+  },
+  {
+   "type": "minecraft:block_predicate_filter",
+   "predicate": {
+    "type": "minecraft:matching_block_tag",
+    "tag": "pipinha:ilhas_nascente",
+    "offset": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "type": "minecraft:random_offset",
+   "xz_spread": 0,
+   "y_spread": {
+    "type": "minecraft:uniform",
+    "min_inclusive": -12,
+    "max_inclusive": -3
+   }
+  },
+  {
+   "type": "minecraft:biome"
+  }
+ ]
+}

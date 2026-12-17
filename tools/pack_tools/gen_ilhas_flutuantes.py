@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Generates the "Ilhas Flutuantes" world type: the global datapack
 moonlight-global-datapacks/pipinha_ilhas (world preset, noise settings, island density
-functions, structure spawn condition) and the Lost Cities profile pipinha_ilhas.
+functions, structure spawn condition, water features and their biome modifiers) and the
+Lost Cities profile pipinha_ilhas.
 
 The surface rule is copied from the installed Terralith overworld noise settings, so rerun
-this script after updating Terralith. Island shape parameters live in P (ilhas_preview.py
-renders them). Usage: python3 tools/pack_tools/gen_ilhas_flutuantes.py
+this script after updating Terralith. Island shape parameters live in P and water chances in
+W (ilhas_preview.py renders the shape and, with --agua, simulates the surface lakes). Usage: python3 tools/pack_tools/gen_ilhas_flutuantes.py
 """
 import glob, json, os, zipfile
 
@@ -203,8 +204,108 @@ def main():
         'structures': {'type': 'lithostitched:regex', 'pattern': SKIP_RE},
         'spawn_condition': {'type': 'lithostitched:height_filter', 'range_type': 'absolute',
                             'heightmap': 'WORLD_SURFACE_WG', 'permitted_range': {'min_inclusive': -48, 'max_inclusive': 512}}})
+    write_water()
     write_lc_profile()
     print('written', PACK)
+
+
+# Water: lakes, cave pools and springs as features. Aquifers stay off: they fill every empty
+# block under their level, so the void under and around the islands would flood. Every
+# placement starts with ISLAND_ONLY (y -64 is bedrock in any other overworld and void here),
+# so the biome modifiers, valid for every world, only act in this world type. LakeFeature
+# aborts when its rim below the water line is not solid, so a lake never opens to the void.
+# W: chance 1/N per chunk (lakes, cave pools, cascades) or attempts per chunk (springs).
+W = dict(LAGO=16, LAGO_N=3, LAGOA=10, UMIDA=3, CAVERNA=4, BORDA=4, CASCATA=2)
+GRID = (0, 5, 10, 15)  # lake footprint is origin..origin+15: ground checked on a 4x4 grid
+ISLAND_ONLY = [{'type': 'minecraft:height_range', 'height': {'type': 'minecraft:constant', 'value': {'absolute': -64}}},
+               {'type': 'minecraft:block_predicate_filter', 'predicate': {'type': 'minecraft:matching_blocks', 'blocks': 'minecraft:air'}}]
+OPEN = ['minecraft:air', 'minecraft:cave_air', 'minecraft:void_air']
+TAGS = {  # natural ground: Lost Cities streets, roofs and village paths are left out
+    'ilhas_chao': ['#minecraft:dirt', '#minecraft:sand', 'minecraft:gravel', 'minecraft:clay', 'minecraft:snow_block'],
+    'ilhas_rocha': ['#minecraft:base_stone_overworld', '#minecraft:dirt', 'minecraft:gravel', 'minecraft:clay',
+                    'minecraft:calcite', 'minecraft:dripstone_block', 'minecraft:smooth_basalt'],
+    'ilhas_nascente': ['#pipinha:ilhas_rocha', '#minecraft:sand', 'minecraft:sandstone', 'minecraft:red_sandstone',
+                       '#minecraft:terracotta', 'minecraft:snow_block', 'minecraft:powder_snow', 'minecraft:packed_ice'],
+}
+
+
+def pf(name, step):
+    return {'type': 'minecraft:' + name, **step}
+
+
+def ground(tag, pts, dys):
+    """Every point has the tag at one of the dy offsets: flat, natural ground (no city)."""
+    return {'type': 'minecraft:all_of', 'predicates': [{'type': 'minecraft:any_of', 'predicates': [
+        {'type': 'minecraft:matching_block_tag', 'tag': 'pipinha:' + tag, 'offset': [dx, dy, dz]} for dy in dys]}
+        for dx, dz in pts]}
+
+
+def at(blocks, dy):
+    return {'type': 'minecraft:matching_blocks', 'blocks': blocks, 'offset': [0, dy, 0]}
+
+
+def water_features():
+    uni = lambda lo, hi: {'type': 'minecraft:uniform', 'min_inclusive': lo, 'max_inclusive': hi}
+    abs_uni = lambda lo, hi: {'type': 'minecraft:uniform', 'min_inclusive': {'absolute': lo}, 'max_inclusive': {'absolute': hi}}
+    filt = lambda p: pf('block_predicate_filter', {'predicate': p})
+    surface = [pf('heightmap', {'heightmap': 'WORLD_SURFACE_WG'}),
+               filt(ground('ilhas_chao', [(x, z) for x in GRID for z in GRID], (-2, -1, 0))), pf('biome', {})]
+    head = lambda n: [pf('rarity_filter', {'chance': n}), pf('in_square', {})] + ISLAND_ONLY
+    scan = lambda d, steps: pf('environment_scan', {
+        'direction_of_search': d, 'max_steps': steps, 'allowed_search_condition': {'type': 'minecraft:matching_blocks', 'blocks': OPEN},
+        'target_condition': {'type': 'minecraft:not', 'predicate': {'type': 'minecraft:matching_blocks', 'blocks': OPEN}}})
+    spring = lambda below: {'type': 'minecraft:spring_feature', 'config': {
+        'state': {'Name': 'minecraft:water', 'Properties': {'falling': 'true'}}, 'requires_block_below': below,
+        'rock_count': 4, 'hole_count': 1, 'valid_blocks': '#pipinha:ilhas_nascente'}}
+    configured = {
+        'ilhas_lago': {'type': 'minecraft:lake', 'config': {
+            'fluid': {'type': 'minecraft:simple_state_provider', 'state': {'Name': 'minecraft:water', 'Properties': {'level': '0'}}},
+            'barrier': {'type': 'minecraft:simple_state_provider', 'state': {'Name': 'minecraft:air'}}}},
+        'ilhas_nascente_borda': spring(True), 'ilhas_cascata': spring(False)}
+    placed = {
+        # Lake: 3 overlapping blobs (up to ~24 blocks); pond: one blob; wet biomes get extra ponds.
+        'ilhas_lago': ('ilhas_lago', head(W['LAGO']) + [pf('count', {'count': W['LAGO_N']}),
+                       pf('random_offset', {'xz_spread': uni(-8, 0), 'y_spread': 0})] + surface),
+        'ilhas_lagoa': ('ilhas_lago', head(W['LAGOA']) + surface),
+        'ilhas_lagoa_umida': ('ilhas_lago', head(W['UMIDA']) + surface),
+        # Cave pool: from a cave, down to its floor, at least 6 blocks under the island surface.
+        'ilhas_lago_caverna': ('ilhas_lago', head(W['CAVERNA']) + [
+            pf('height_range', {'height': abs_uni(-40, 150)}), scan('down', 32),
+            pf('surface_relative_threshold_filter', {'heightmap': 'OCEAN_FLOOR_WG', 'max_inclusive': -6}),
+            filt(ground('ilhas_rocha', [(0, 0), (15, 0), (0, 15), (15, 15), (8, 8)], (-2, -1, 0, 1, 2))), pf('biome', {})]),
+        # Spring 3 to 12 blocks under natural ground with one open side: the underside slope at
+        # the island rim and steep mountain sides (caves start 12 blocks down). Water runs out
+        # and falls over the edge.
+        'ilhas_nascente_borda': ('ilhas_nascente_borda', [pf('count', {'count': W['BORDA']}), pf('in_square', {})] + ISLAND_ONLY + [
+            pf('heightmap', {'heightmap': 'WORLD_SURFACE_WG'}), filt({'type': 'minecraft:matching_block_tag', 'tag': 'pipinha:ilhas_nascente', 'offset': [0, -1, 0]}),
+            pf('random_offset', {'xz_spread': 0, 'y_spread': uni(-12, -3)}), pf('biome', {})]),
+        # Cascade: up from the void to the island bottom; open only below, void 20 blocks down.
+        'ilhas_cascata': ('ilhas_cascata', head(W['CASCATA']) + [
+            pf('height_range', {'height': abs_uni(-50, 140)}), scan('up', 24),
+            filt({'type': 'minecraft:all_of', 'predicates': [at(OPEN, -10), at(OPEN, -20)]}), pf('biome', {})]),
+    }
+    return configured, placed
+
+
+def write_water():
+    for k, v in TAGS.items():
+        write(f'data/pipinha/tags/block/{k}.json', {'replace': False, 'values': v})
+    configured, placed = water_features()
+    for k, v in configured.items():
+        write(f'data/pipinha/worldgen/configured_feature/{k}.json', v)
+    for k, (feat, placement) in placed.items():
+        write(f'data/pipinha/worldgen/placed_feature/{k}.json', {'feature': 'pipinha:' + feat, 'placement': placement})
+    mod = lambda biomes, feats, step: {'type': 'neoforge:add_features', 'biomes': biomes,
+                                       'features': ['pipinha:' + f for f in feats], 'step': step}
+    write('data/pipinha/neoforge/biome_modifier/ilhas_agua_lagos.json', mod(
+        {'type': 'neoforge:and', 'values': ['#minecraft:is_overworld', {'type': 'neoforge:not', 'value': '#c:is_dry/overworld'}]},
+        ['ilhas_lago', 'ilhas_lagoa'], 'lakes'))
+    write('data/pipinha/neoforge/biome_modifier/ilhas_agua_brejo.json', mod(
+        {'type': 'neoforge:and', 'values': ['#minecraft:is_overworld', {'type': 'neoforge:or', 'values': ['#c:is_swamp', '#c:is_wet/overworld']},
+                                            {'type': 'neoforge:not', 'value': '#c:is_dry/overworld'}]}, ['ilhas_lagoa_umida'], 'lakes'))
+    write('data/pipinha/neoforge/biome_modifier/ilhas_agua_cavernas.json', mod('#minecraft:is_overworld', ['ilhas_lago_caverna'], 'lakes'))
+    write('data/pipinha/neoforge/biome_modifier/ilhas_agua_nascentes.json', mod(
+        '#minecraft:is_overworld', ['ilhas_nascente_borda', 'ilhas_cascata'], 'fluid_springs'))
 
 
 def write_lc_profile():

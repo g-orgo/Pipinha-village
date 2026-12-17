@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  "#pipinha:ilhas_rocha",
+  "#minecraft:sand",
+  "minecraft:sandstone",
+  "minecraft:red_sandstone",
+  "#minecraft:terracotta",
+  "minecraft:snow_block",
+  "minecraft:powder_snow",
+  "minecraft:packed_ice"
+ ]
+}

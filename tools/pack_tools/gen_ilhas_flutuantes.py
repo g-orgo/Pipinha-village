@@ -240,6 +240,17 @@ def ground(tag, pts, dys):
         for dx, dz in pts]}
 
 
+def check_offsets(node):
+    """The game refuses to open ANY world when a predicate offset is beyond 16 blocks."""
+    if isinstance(node, dict):
+        if any(abs(v) > 16 for v in node.get('offset', [])):
+            raise ValueError(f'block predicate offset beyond 16 blocks: {node}')
+        node = list(node.values())
+    if isinstance(node, list):
+        for child in node:
+            check_offsets(child)
+
+
 def at(blocks, dy):
     return {'type': 'minecraft:matching_blocks', 'blocks': blocks, 'offset': [0, dy, 0]}
 
@@ -248,6 +259,7 @@ def water_features():
     uni = lambda lo, hi: {'type': 'minecraft:uniform', 'min_inclusive': lo, 'max_inclusive': hi}
     abs_uni = lambda lo, hi: {'type': 'minecraft:uniform', 'min_inclusive': {'absolute': lo}, 'max_inclusive': {'absolute': hi}}
     filt = lambda p: pf('block_predicate_filter', {'predicate': p})
+    shift = lambda dy: pf('random_offset', {'xz_spread': 0, 'y_spread': dy})
     surface = [pf('heightmap', {'heightmap': 'WORLD_SURFACE_WG'}),
                filt(ground('ilhas_chao', [(x, z) for x in GRID for z in GRID], (-2, -1, 0))), pf('biome', {})]
     head = lambda n: [pf('rarity_filter', {'chance': n}), pf('in_square', {})] + ISLAND_ONLY
@@ -280,9 +292,10 @@ def water_features():
             pf('heightmap', {'heightmap': 'WORLD_SURFACE_WG'}), filt({'type': 'minecraft:matching_block_tag', 'tag': 'pipinha:ilhas_nascente', 'offset': [0, -1, 0]}),
             pf('random_offset', {'xz_spread': 0, 'y_spread': uni(-12, -3)}), pf('biome', {})]),
         # Cascade: up from the void to the island bottom; open only below, void 20 blocks down.
+        # Predicate offsets are capped at 16 blocks, so the check moves 10 down and back.
         'ilhas_cascata': ('ilhas_cascata', head(W['CASCATA']) + [
             pf('height_range', {'height': abs_uni(-50, 140)}), scan('up', 24),
-            filt({'type': 'minecraft:all_of', 'predicates': [at(OPEN, -10), at(OPEN, -20)]}), pf('biome', {})]),
+            shift(-10), filt({'type': 'minecraft:all_of', 'predicates': [at(OPEN, 0), at(OPEN, -10)]}), shift(10), pf('biome', {})]),
     }
     return configured, placed
 
@@ -294,6 +307,7 @@ def write_water():
     for k, v in configured.items():
         write(f'data/pipinha/worldgen/configured_feature/{k}.json', v)
     for k, (feat, placement) in placed.items():
+        check_offsets(placement)
         write(f'data/pipinha/worldgen/placed_feature/{k}.json', {'feature': 'pipinha:' + feat, 'placement': placement})
     mod = lambda biomes, feats, step: {'type': 'neoforge:add_features', 'biomes': biomes,
                                        'features': ['pipinha:' + f for f in feats], 'step': step}

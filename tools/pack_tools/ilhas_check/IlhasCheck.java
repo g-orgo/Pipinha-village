@@ -25,8 +25,12 @@ public class IlhasCheck {
         return new DensityFunction.SinglePointContext(x, y, z);
     }
 
+    static boolean started;
+
     @SuppressWarnings({"unchecked", "rawtypes"})
-    public static void main(String[] a) throws Exception {
+    static void start() throws Exception {
+        if (started) return;
+        started = true;
         SharedConstants.tryDetectVersion();
         String base = "dev.worldgen.lithostitched.impl.worldgen.densityfunction.";
         Bootstrap.bootStrap();
@@ -40,17 +44,26 @@ public class IlhasCheck {
                 (MapCodec) f.get(null), RegistrationInfo.BUILT_IN);
         }
         reg.freeze();
-        long seed = Long.parseLong(a[1]);
+    }
+
+    /** Registries of the datapack for a world seed (Lithostitched keeps the seed in a static field). */
+    static RegistryAccess load(String pack, long seed) throws Exception {
+        start();
         Class.forName("dev.worldgen.lithostitched.impl.LithostitchedInternalHooks").getField("WORLD_SEED").setLong(null, seed);
 
         PackResources vanilla = ServerPacksSource.createVanillaPackSource();
-        PackResources mine = new PathPackResources(new PackLocationInfo("ilhas", Component.literal("ilhas"), PackSource.DEFAULT, Optional.empty()), Path.of(a[0]));
+        PackResources mine = new PathPackResources(new PackLocationInfo("ilhas", Component.literal("ilhas"), PackSource.DEFAULT, Optional.empty()), Path.of(pack));
         var rm = new MultiPackResourceManager(PackType.SERVER_DATA, List.of(vanilla, mine));
         RegistryAccess builtin = RegistryAccess.fromRegistryOfRegistries(BuiltInRegistries.REGISTRY);
-        var access = RegistryDataLoader.load(rm, builtin, List.of(
+        return RegistryDataLoader.load(rm, builtin, List.of(
             new RegistryDataLoader.RegistryData<>(Registries.NOISE, NormalNoise(), false),
             new RegistryDataLoader.RegistryData<>(Registries.DENSITY_FUNCTION, DensityFunction.DIRECT_CODEC, false),
             new RegistryDataLoader.RegistryData<>(Registries.NOISE_SETTINGS, NoiseGeneratorSettings.DIRECT_CODEC, false)));
+    }
+
+    public static void main(String[] a) throws Exception {
+        long seed = Long.parseLong(a[1]);
+        RegistryAccess access = load(a[0], seed);
         var settings = access.registryOrThrow(Registries.NOISE_SETTINGS).get(ResourceLocation.parse("pipinha:ilhas_flutuantes"));
         System.out.println("LOADED noise_settings pipinha:ilhas_flutuantes");
         RandomState rs = RandomState.create(settings, access.lookupOrThrow(Registries.NOISE), seed);

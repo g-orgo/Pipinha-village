@@ -679,7 +679,7 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
   - Overworld: abaixo de y -120, volta em y 320. End: abaixo de y -56, volta em y 256. Lost City: abaixo de y -56, volta em y 256.
   - Nether e Skull Cavern têm teto: o jogador vai para o piso seguro mais alto embaixo do teto (nunca lava ou magma), procurando até 32 blocos em volta.
   - A bordo (em pé, sentado ou na escada) de contraption que mantém a altura: fica nela, sem dano, em qualquer altura. Se ela afunda a mais de 2 blocos por segundo durante 2 s abaixo do gatilho, só o jogador sai.
-  - Montado em outra coisa (cavalo, barco, carrinho): o jogador desce e volta sozinho; a montaria continua caindo.
+  - Montado em outra coisa (cavalo, barco, carrinho): a montaria volta junto, ver "montaria e animal domado voltam do vazio" abaixo.
   - Voando no criativo e espectador: não são movidos nem feridos. `/kill` continua funcionando.
   - Sobre vazio puro o jogador cai de novo e volta de novo, sem dano, até alcançar terra, igual à referência.
 - **Barco**: resolvido no mesmo dia, ver "mar do vazio segura as contraptions" abaixo.
@@ -713,3 +713,49 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Barco perdido do dono**: save não editado. Se ele ainda existir no save, sobe sozinho até y -70 quando a coluna dele for carregada.
 - **Verificação**: bytecode (Simulated 1.3.3, Sable 2.0.6), os dois arquivos lidos pelo codec real do mod fora do jogo e a queda simulada com as fórmulas do bytecode. Nada foi visto no jogo.
 - **Reverter**: apagar `kubejs/data/pipinha/end_sea/`.
+
+#### 2026-12-19: papéis escritos no formato da 1.21.1 (pedido do dono)
+
+- **Causa**: o papel não abria em branco, ele nem era criado. `Item.of(id, '{nbt}')` lança erro no KubeJS 2101 (`Cannot convert ... to int`, log de 2026-12-19 às 12:54) e a exceção parava o que vinha depois: lentidão da primeira morte, primeiro teleporte da Caverna da Caveira e pagamento da caixa de envio com dívida.
+- **O que a tela lê** (bytecode do Candlelight 2.1.16, `SignedPaperGui`): só o primeiro item de `custom_data.text`, como componente em JSON, em 14 linhas de 114 px, sem botão de página. `custom_data.title` e `custom_data.author` são texto puro para o mod.
+- **Formato**: `getNotePaperItem` recebe componentes. Texto em `custom_data.text`, título em `custom_name` e autor em `lore` (com a chave `book.byAuthor` do Minecraft), para os três saírem no idioma de quem lê.
+- **Textos**: encurtados os que passavam de 14 linhas (em pt-BR a linha da dívida ficava cortada); `:coin:`, que dependia do Emojiful, virou `§f●§r`; o hospital e o aviso do servidor usam o nome Pipinha's Village também em chinês e coreano; em chinês o recibo de quitação trocava o valor pago pelo total.
+- **Papéis antigos**: nenhum papel escrito nos saves atuais (varridos em leitura: jogadores, dados e regiões). Recibo perdido não é entregue de novo.
+- **Em aberto**: `global.multiplayerSharestones` (desligado) entrega `waystones:white_sharestone`, que não existe no Waystones da 1.21.1. O aviso agora sai antes da pedra, mas ligar a opção exige escolher outra cor e ajustar o texto.
+- **Reverter**: voltar pelo git `globalTextTranslationUtils.js` e os chamadores juntos (a função mudou de textos para componentes).
+
+#### 2026-12-19: montaria e animal domado voltam do vazio (pedido do dono)
+- **Pedido**: "Salvar também cavalos e outras montarias que caem no void?" Resposta do dono: "Sim!".
+- **Montaria**: quem cai montado volta ao topo da mesma coluna ainda montado, com todos os passageiros (outro jogador, animal), sem dano no pouso. Vale para qualquer criatura montada, bote e carrinho de qualquer mod (inclusive os navios do Small Ships), automóvel, trenó e carroças do Farm & Charm. Carroça puxada pelo cavalo ou pelo jogador vem junto. Cadeira, assento do Create e contraption nunca são movidos.
+- **Montaria largada no ar**: se o jogador desmonta na queda, a montaria segue acompanhada até pousar e também é salva.
+- **Animal domado sozinho**: volta quando o vazio tenta feri-lo pela primeira vez (`min_y - 64`). O aviso vem do evento de dano, então não há busca de entidades por tick. Ele não sabe planar até uma ilha, por isso vai para o chão seguro mais próximo (32 blocos, só chunks carregados); sem chão, vai para o dono, se ele estiver em pé na mesma dimensão; senão, topo da coluna. Domado que cai perto do jogador volta junto com ele.
+- **Continuam caindo**: itens, mobs selvagens e veículo vazio que ninguém montava na queda.
+- **Como**: `Entity.teleportTo(x, y, z)` na mesma dimensão move a própria entidade com os passageiros sentados, então não há cópia nem duplicação. Cavalo e bote guiados são movidos pelo cliente, que precisa do `ClientboundMoveVehiclePacket` (ver [[erros-comuns]]). O bote quebra em queda de mais de 3 blocos e some em `min_y - 64`: a `fallDistance` fica bem negativa até pousar, a velocidade zera a cada volta e o gatilho antecipa quando ele vem rápido.
+- **Teto**: no Nether e na Skull Cavern o piso precisa ter altura para a montaria e o cavaleiro, fora de parede.
+- **Verificação**: bytecode, assinaturas conferidas nos jars reais e os dois scripts no Rhino do pack com stubs (82 casos, incluídos os 32 anteriores). Nada foi visto no jogo.
+- **Reverter**: voltar pelo git `voidFall.js` e `voidFallGuard.js` juntos.
+
+#### 2026-12-19: ofertas sem lucro na revenda e itens removidos nas lojas (pedido do dono)
+
+- **Pedido**: tirar das lojas a estação do Fantasy's Furniture e a semente de morango, e corrigir as ofertas que dão lucro na revenda.
+- **Estação do Fantasy's Furniture**: saiu do catálogo. As receitas dos móveis já ficam na workbench do Refurbished Furniture, vendida no Ferreiro.
+- **Semente de morango**: ficou na loja. `farm_and_charm:strawberry_seeds` é a única semente de morango da 1.21.1 e estava em `globalRemovedItems.js` por herança da 1.20.1, onde o pack registrava a própria `strawberry_seed`. Saiu da lista de removidos, e o Seed Maker, as tags, a estação e o tooltip passaram a usar o id que existe. A receita de morango em semente na mão continua removida.
+- **Critério de lucro**: menor preço entre moeda física e conta, contra a venda no melhor caso (valor final, x1,08 na estação, x1,15 colheita, x1,8 artesanal, x1,5 gema, x2 aventura, x1,25 metal do Create). Item de loja não tem qualidade. Escambo compara os valores sem bônus.
+- **Corrigido**: 25 ofertas base. Farinha de osso x16 de 64 para 864, sela de 128 para 576, garrafa e tigela x8 de 4 para 60, sal alpino x8 de 128 para 180, 7 sementes do mercado (de 4 ou 6 para 6 a 12), 2 pad thai de 1 para 9 rubis no Trader. Cenoura, trigo, batata-doce e as 8 uvas só tiveram a moeda física acertada, porque a conta já seguia a regra. Catálogo moderno da Bruxa: conta de 262144 para 786432, igual às 3 moedas antigas pedidas em mão.
+- **Pechincha**: o desconto para no valor da melhor revenda. Na Pechincha III o item vendável fica de 12% a 24% mais barato, não 25%. O texto da habilidade não mudou.
+- **Sem mudança**: feno x1 e trigo x16 da loja de ração davam aviso falso; só a cópia da Pechincha III subiu.
+- **Em aberto**: farinha de osso vende a 36 e osso a 5, então 1 osso vira 108. O valor de venda não foi mexido. Se ele cair, o preço da loja pode cair junto.
+- **Verificação**: valores iguais aos do Rhino do pack nos 3798 itens, e os 206 reajustes batem com o log da última sessão. `check_shops.py` com 0 avisos e 0 erros. Nada foi visto no jogo.
+- **Reverter**: voltar pelo git os JSON de `society_trading/shops/`.
+
+#### 2026-12-19: cidades raras também nas Ilhas Flutuantes (pedido do dono)
+
+- **Pedido**: "Deixar as cidades raras também nas Ilhas Flutuantes?" Resposta do dono: "Sim."
+- **Regra**: a mesma do mundo padrão: no máximo uma cidade por célula de 3200 blocos, pelo menos 2000 entre bordas, uma sempre na célula do 0,0 e 75% de chance nas outras. A cidade das ilhas é menor que a do mundo padrão, então a célula daria 3040 blocos; a chave `islandCellBlocks=3200` do `config/pipinha_cityspacing.properties` mantém os 3200 e alarga a área onde o centro pode cair.
+- **Só em ilha de verdade**: os pontos da célula são testados em ordem sorteada pela seed até achar um em que pelo menos 80% do círculo da cidade está em terra, com altura que o Lost Cities aceita. Se nenhum chegar a isso, fica o melhor, com no mínimo 12 chunks (`IslandCities.java`). O resultado fica guardado por célula enquanto o servidor roda.
+- **Saves**: chave nova `islands` em `data/pipinha_cityspacing.properties`, gravada só na criação do mundo. O save de ilhas do dono tem `enabled=true` sem `islands`, então segue com o sorteio antigo. Não ligar a chave num save jogado: corta cidade na borda dos chunks gerados.
+- **Rodovias**: o planejador não vê cidades nas ilhas, porque o perfil `pipinha_ilhas` não gera rodovia.
+- **Bilhete inicial**: `CityLocator` e `startingKit.js` não mudaram; eles perguntam ao Lost Cities, que já responde pela regra do save.
+- **Barco inicial**: a cidade só ocupa chunk com terra nos cantos e o barco só para onde há vazio; o `islandStartBoat.js` ainda confere os blocos reais antes de montar.
+- **Verificação**: `ilhas_check/cities.sh` com o terreno real do datapack e o código do mod. 24 seeds, 216 células: 160 cidades, nenhuma célula sorteada ficou sem cidade, de 17 a 113 chunks (mediana 65), menor vão entre bordas de 2188 blocos, centro vizinho a 2985 na mediana. 200 seeds só no 0,0: cidade em todas, a 343 blocos do barco na mediana e 852 no máximo, nenhuma sobre o barco. Escolher um centro leva 0,25 s na mediana e até 2,1 s, uma vez por célula e fora do jogo. Nada foi visto no jogo.
+- **Reverter**: em mundo novo, `islands=false` no arquivo do save antes de gerar chunks; no pack, voltar `custom-mods/pipinha_cityspacing` e o jar pelo git.

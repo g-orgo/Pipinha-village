@@ -48,7 +48,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuante
 + Punchy! x Tiny Takeover: pegue filhotes de mobs no colo (só no cliente)
 + Sophisticated Backpacks em contraptions: as mochilas funcionam em cima das estruturas do Create
 + CreateBetterFps: mais desempenho com as máquinas do Create
-+ Cidades raras: em mundo novo há uma cidade perto do início e as outras ficam a pelo menos 2 mil blocos umas das outras, com muito bioma para explorar no caminho
++ Cidades raras: em mundo novo, inclusive nas Ilhas Flutuantes, há uma cidade perto do início e as outras ficam a pelo menos 2 mil blocos umas das outras, com muito bioma para explorar no caminho
 + Sounds: sons novos para ações do dia a dia e sons do vanilla melhorados, com opções de configuração
 + Escadas penduradas: escadas podem ficar presas à escada de cima, mesmo sem parede atrás
 + Bilhete inicial: você começa com um bilhete que diz onde fica a cidade mais próxima

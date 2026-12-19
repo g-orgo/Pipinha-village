@@ -22,6 +22,7 @@ public abstract class CityMixin {
         if (provider.getWorld() != null && City.getPredefinedCity(provider.getWorld(), coord) != null) {
             return;
         }
-        cir.setReturnValue(CitySpacing.isCityCenter(provider.getSeed(), coord.chunkX(), coord.chunkZ(), profile));
+        cir.setReturnValue(profile.isFloating() ? CitySpacing.isIslandCityCenter(coord, provider)
+                : CitySpacing.isCityCenter(provider.getSeed(), coord.chunkX(), coord.chunkZ(), profile));
     }
 }

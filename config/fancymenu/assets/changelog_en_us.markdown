@@ -48,7 +48,7 @@ To make the most of what 1.21.1 brings, play on the floating islands map: the "F
 + Punchy! x Tiny Takeover: carry baby mobs in your arms (client-side)
 + Sophisticated Backpacks on contraptions: backpacks work on Create moving structures
 + CreateBetterFps: more performance with Create machines
-+ Rare cities: new worlds have one city near the start and the others at least 2,000 blocks apart, with plenty of biomes to explore along the way
++ Rare cities: new worlds, Floating Islands included, have one city near the start and the others at least 2,000 blocks apart, with plenty of biomes to explore along the way
 + Sounds: new sound effects for everyday actions and improved vanilla sounds, configurable
 + Hanging ladders: ladders can hang without a wall behind them, attached to the ladder above
 + Starting note: you begin with a note that tells you where the nearest town is

@@ -29,7 +29,9 @@ public abstract class ApproximateCityPotentialMixin {
     @Inject(method = "isCityCenter(II)Z", at = @At("HEAD"), cancellable = true)
     private void pipinha$spacedCityCenter(int chunkX, int chunkZ, CallbackInfoReturnable<Boolean> cir) {
         if (CitySpacing.applies(this.pipinha$profile)) {
-            cir.setReturnValue(CitySpacing.isCityCenter(this.pipinha$seed, chunkX, chunkZ, this.pipinha$profile));
+            // The islands profile never builds highways (gen_ilhas_flutuantes.py), so its planner sees no city there
+            // instead of looking for land in cells far from any player.
+            cir.setReturnValue(!this.pipinha$profile.isFloating() && CitySpacing.isCityCenter(this.pipinha$seed, chunkX, chunkZ, this.pipinha$profile));
         }
     }
 }

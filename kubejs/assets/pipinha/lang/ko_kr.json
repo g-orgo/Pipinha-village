@@ -1,3 +1,6 @@
 {
-  "generator.pipinha.ilhas_flutuantes": "떠 있는 섬"
+  "generator.pipinha.ilhas_flutuantes": "떠 있는 섬",
+  "pipinha.city_note.title": "당신에게 온 쪽지",
+  "pipinha.city_note.text": "안녕하세요! 정말 오랜만이에요...\n\n이곳으로 저를 만나러 오세요:\n\nX: %s\nY: %s\nZ: %s",
+  "pipinha.city_note.no_city": "안녕하세요! 정말 오랜만이에요...\n\n마을로 저를 만나러 오세요. 다만 근처에 마을이 없어서 길을 알려드릴 수가 없네요.\n\n세상을 둘러보며 불빛을 찾아보세요."
 }

@@ -1,3 +1,6 @@
 {
-  "generator.pipinha.ilhas_flutuantes": "Floating Islands"
+  "generator.pipinha.ilhas_flutuantes": "Floating Islands",
+  "pipinha.city_note.title": "A Note for You",
+  "pipinha.city_note.text": "Hello! It's been so long...\n\nCome meet me at:\n\nX: %s\nY: %s\nZ: %s",
+  "pipinha.city_note.no_city": "Hello! It's been so long...\n\nCome meet me in town. I just can't tell you the way: there is none nearby.\n\nTravel around and watch for the lights."
 }

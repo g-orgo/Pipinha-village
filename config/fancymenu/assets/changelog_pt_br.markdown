@@ -51,6 +51,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuante
 + Cidades raras: em mundo novo há uma cidade perto do início e as outras ficam a pelo menos 2 mil blocos umas das outras, com muito bioma para explorar no caminho
 + Sounds: sons novos para ações do dia a dia e sons do vanilla melhorados, com opções de configuração
 + Escadas penduradas: escadas podem ficar presas à escada de cima, mesmo sem parede atrás
++ Bilhete inicial: você começa com um bilhete que diz onde fica a cidade mais próxima
 
 ### Mudou
 + Minecraft 1.21.1 com NeoForge 21.1.265
@@ -58,6 +59,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuante
 + Alguns atalhos mudaram de nome (ParCool, Refined Storage, Relics e Punchy): refaça no menu de controles se precisar
 + Mundos da edição 1.20.1 são convertidos numa cópia, e blocos de mods que não vieram somem na conversão
 + Lista de itens (EMI com JEI): carrega sem parar com erro e volta a mostrar as receitas do Chipped
++ A picareta e o machado do começo agora são de pedra
 
 ### Saiu
 - Splendid Slimes e Create: Splendid Cogs, junto com as missões, ofertas e receitas ligadas a eles

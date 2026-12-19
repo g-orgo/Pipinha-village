@@ -1,3 +1,6 @@
 {
-  "generator.pipinha.ilhas_flutuantes": "浮空岛"
+  "generator.pipinha.ilhas_flutuantes": "浮空岛",
+  "pipinha.city_note.title": "给你的便条",
+  "pipinha.city_note.text": "你好！好久不见……\n\n来这里和我见面吧：\n\nX: %s\nY: %s\nZ: %s",
+  "pipinha.city_note.no_city": "你好！好久不见……\n\n来镇上和我见面吧。只是附近没有城镇，我没法告诉你路线。\n\n四处走走，留意远处的灯火。"
 }

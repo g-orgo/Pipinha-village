@@ -51,6 +51,7 @@ To make the most of what 1.21.1 brings, play on the floating islands map: the "F
 + Rare cities: new worlds have one city near the start and the others at least 2,000 blocks apart, with plenty of biomes to explore along the way
 + Sounds: new sound effects for everyday actions and improved vanilla sounds, configurable
 + Hanging ladders: ladders can hang without a wall behind them, attached to the ladder above
++ Starting note: you begin with a note that tells you where the nearest town is
 
 ### Changed
 + Minecraft 1.21.1 with NeoForge 21.1.265
@@ -58,6 +59,7 @@ To make the most of what 1.21.1 brings, play on the floating islands map: the "F
 + Some key binds were renamed (ParCool, Refined Storage, Relics and Punchy): set them again in Controls if needed
 + Worlds from the 1.20.1 edition are converted on a copy, and blocks from mods that did not come along disappear
 + Item list (EMI with JEI): it loads without stopping on an error and shows the Chipped recipes again
++ The starting pickaxe and axe are now made of stone
 
 ### Removed
 - Splendid Slimes and Create: Splendid Cogs, along with their quests, offers and recipes

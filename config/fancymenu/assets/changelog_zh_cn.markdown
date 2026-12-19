@@ -33,12 +33,14 @@
 + YUNG's Better Caves：更大、更多样的洞穴等你探索
 + Sounds：为日常操作带来新音效，并改进原版声音，可配置
 + 悬挂梯子：梯子后面没有墙也能挂住，连接在上方的梯子上
++ 初始便条：开局时你会带着一张便条，上面写着最近城镇的位置
 
 ### 变更
 + 基于 NeoForge 21.1.265 的 Minecraft 1.21.1
 + 部分按键绑定改了名字（ParCool、Refined Storage、Relics 和 Punchy）：如有需要请在控制设置中重新设置
 + 1.20.1 版的世界需在副本中转换，未随迁的模组方块会消失
 + 物品列表（EMI 配合 JEI）：加载时不再因错误中断，并重新显示 Chipped 配方
++ 开局的镐和斧现在是石制的
 
 ### 移除
 - Splendid Slimes 和 Create: Splendid Cogs，以及相关的任务、商品和配方

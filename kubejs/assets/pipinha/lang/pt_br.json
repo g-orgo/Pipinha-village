@@ -1,3 +1,6 @@
 {
-  "generator.pipinha.ilhas_flutuantes": "Ilhas Flutuantes"
+  "generator.pipinha.ilhas_flutuantes": "Ilhas Flutuantes",
+  "pipinha.city_note.title": "Bilhete para você",
+  "pipinha.city_note.text": "Olá! Quanto tempo...\n\nVenha ao meu encontro em:\n\nX: %s\nY: %s\nZ: %s",
+  "pipinha.city_note.no_city": "Olá! Quanto tempo...\n\nVenha ao meu encontro na cidade. Só não sei dizer o caminho: não há nenhuma por perto.\n\nAnde pelo mundo e fique de olho nas luzes."
 }

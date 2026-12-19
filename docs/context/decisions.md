@@ -773,3 +773,12 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Colheita em área**: não virou talento do Fazendeiro porque já existe para todos (enxadas e FTB Ultimine). Por isso o talento é semear em área.
 - **Como reverter**: para tirar um efeito, voltar a tabela correspondente ao neutro (multiplicador 1 ou chance 0). Nenhum conteúdo depende desses valores para abrir.
 - **Ainda em aberto**: o dono precisa testar no jogo. Os valores vieram dos arquivos, não de sessão jogada.
+
+#### 2026-12-19: barco inicial acima das ilhas e 20 oak wood no começo (pedido do dono)
+
+- **Pedido**: começar com 20 oak wood nas Ilhas Flutuantes, regenerar o save `Floating Islands` e subir o jogador e o barco, que estavam muito baixos.
+- **Altura** (`islandStartBoat.js`): a quilha fica 8 blocos acima do ponto mais alto amostrado em 240 blocos em volta (grade de 48), entre y 60 e 140. Antes seguia só a borda da ilha. No save do dono o convés vai de y 71 para y 131.
+- **Madeira** (`startingKit.js`): `20x minecraft:oak_wood` só no tipo `pipinha:ilhas_flutuantes`, uma vez por jogador, junto do kit.
+- **Save**: overworld apagado, seed e spawn mantidos, `islands=true` em `pipinha_cityspacing.properties` (cidades raras, sem corte porque nenhum chunk antigo ficou). O barco antigo tinha caído no vazio (y -2626) e era igual ao modelo; o script monta outro na próxima entrada.
+- **Verificação**: os dois scripts no Rhino do pack com o relevo lido do save; NBT relido. Nada foi visto no jogo.
+- **Reverter**: os dois scripts pelo git; o save pelo zip `Floating Islands backup-antes-regen-1.21.1-2026-12-19.zip`.

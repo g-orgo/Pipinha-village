@@ -37,6 +37,14 @@ const START_BOAT_DECK = [8, 9, 13];
 const START_BOAT_VOID_Y = -48;
 // Empty blocks kept between the boat and the island.
 const START_BOAT_MARGIN = 12;
+// The keel floats this far above the highest ground around the boat, so the player sees
+// the islands from above (2026-12-19, owner request: the deck used to be under the hills).
+const START_BOAT_CLEARANCE = 8;
+const START_BOAT_VIEW_RADIUS = 240;
+const START_BOAT_VIEW_STEP = 48;
+// Keel limits. The islands end at y 150: up to there the air pressure is normal for airships.
+const START_BOAT_MIN_Y = 60;
+const START_BOAT_MAX_Y = 140;
 
 const startBoatIsIslands = (server) => {
   let generator = server.overworld().getChunkSource().getGenerator();
@@ -85,33 +93,36 @@ const startBoatChunksAreVoid = (level, x, z) => {
   return true;
 };
 
-// Nearest void around the spawn, as the lowest corner of the boat. The deck stays a
-// little above the island edge seen from that side.
+// Height of the keel: above the highest ground around x z (generator heights, no chunk loaded).
+const startBoatKeelY = (level, x, z) => {
+  let top = START_BOAT_MIN_Y;
+  let dx = 0;
+  let dz = 0;
+  for (dx = -START_BOAT_VIEW_RADIUS; dx <= START_BOAT_VIEW_RADIUS; dx += START_BOAT_VIEW_STEP) {
+    for (dz = -START_BOAT_VIEW_RADIUS; dz <= START_BOAT_VIEW_RADIUS; dz += START_BOAT_VIEW_STEP) {
+      top = Math.max(top, startBoatNoiseHeight(level, x + dx, z + dz));
+    }
+  }
+  return Math.min(START_BOAT_MAX_Y, top + START_BOAT_CLEARANCE);
+};
+
+// Nearest void around the spawn, as the lowest corner of the boat.
 const startBoatFindPlace = (level, spawn) => {
   let dist = 0;
   let dir = 0;
   let x = 0;
   let z = 0;
-  let y = 0;
-  let edge = [];
   let corner = null;
-  for (dir = 0; dir < 16; dir++) edge[dir] = spawn.getY();
   for (dist = 16; dist <= 1200; dist += 16) {
     for (dir = 0; dir < 16; dir++) {
       x = Math.floor(spawn.getX() + dist * Math.cos((dir * Math.PI) / 8));
       z = Math.floor(spawn.getZ() + dist * Math.sin((dir * Math.PI) / 8));
-      y = startBoatNoiseHeight(level, x, z);
-      if (y > START_BOAT_VOID_Y) {
-        edge[dir] = y;
-        continue;
-      }
+      if (startBoatNoiseHeight(level, x, z) > START_BOAT_VOID_Y) continue;
       if (!startBoatNoiseIsVoid(level, x, z)) continue;
-      corner = [
-        Math.floor(x - START_BOAT_SIZE[0] / 2),
-        Math.max(60, Math.min(150, edge[dir])) - 5,
-        Math.floor(z - START_BOAT_SIZE[2] / 2),
-      ];
-      if (startBoatChunksAreVoid(level, corner[0], corner[2])) return corner;
+      corner = [Math.floor(x - START_BOAT_SIZE[0] / 2), 0, Math.floor(z - START_BOAT_SIZE[2] / 2)];
+      if (!startBoatChunksAreVoid(level, corner[0], corner[2])) continue;
+      corner[1] = startBoatKeelY(level, x, z);
+      return corner;
     }
   }
   return null;

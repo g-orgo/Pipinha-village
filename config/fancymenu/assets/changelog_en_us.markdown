@@ -19,7 +19,7 @@ To make the most of what 1.21.1 brings, play on the floating islands map: the "F
 + Sable: moving block structures with physics
 + Let it Walk!: walking machines for Create, with legs driven by Sable physics, plus a remote control to pilot them from afar
 + Skybound Anchor: a block that keeps your airship level, with no rotation or fuel; sold by the Artisan and already in the Floating Islands starting boat
-+ Starting boat: in Floating Islands you start on the deck of a ready-made airship, parked over the void
++ Starting boat: in Floating Islands you start on the deck of a ready-made airship, parked over the void and above the islands around it, with 20 oak wood in your inventory
 + "Your Airship" chapter in the quest book: from the first takeoff to the autopilot
 + Create Aeronautics: FTB Chunks: a claim block protects your airship and shows it on the map
 + Create: Components and Additions: brass gearbox, basin and chain drives, plus inverted clutch and gearshift

@@ -19,7 +19,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuante
 + Sable: estruturas de blocos que se movem com física
 + Let it Walk!: máquinas que andam no Create, com pernas movidas pela física do Sable, e um controle remoto para pilotar de longe
 + Âncora Celeste: um bloco que mantém o dirigível nivelado, sem gastar rotação nem combustível; vende na Artesã e já vem no barco inicial das Ilhas Flutuantes
-+ Barco inicial: em Ilhas Flutuantes você começa no convés de um barco voador pronto, parado sobre o vazio
++ Barco inicial: em Ilhas Flutuantes você começa no convés de um barco voador pronto, parado sobre o vazio e acima das ilhas em volta, com 20 madeiras de carvalho na mochila
 + Capítulo "Seu Barco Voador" no livro de missões: da primeira decolagem ao piloto automático
 + Create Aeronautics: FTB Chunks: um bloco de claim protege o seu dirigível e o mostra no mapa
 + Create: Components and Additions: caixa de engrenagens, bacia e correntes de latão, com embreagem e inversor invertidos

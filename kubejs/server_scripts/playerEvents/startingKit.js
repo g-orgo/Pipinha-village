@@ -17,6 +17,10 @@ const START_KIT_ITEMS = [
   "3x minecraft:bread",
   "legendarysurvivaloverhaul:canteen",
 ];
+// Only in Ilhas Flutuantes worlds (owner request): there is no tree within reach of the boat.
+// Given even when the kit stays in the bonus chest, which does not have it.
+const START_KIT_ISLANDS_SETTINGS = "pipinha:ilhas_flutuantes";
+const START_KIT_ISLANDS_ITEM = "20x minecraft:oak_wood";
 const START_KIT_BONUS_TABLE = "spawn_bonus_chest";
 
 // Looks for an unopened bonus chest in the chunks around the player (Lootr keeps the table name too).
@@ -40,6 +44,14 @@ const startKitHasBonusChest = (player, server) => {
     }
   }
   return found;
+};
+
+const startKitIsIslands = (server) => {
+  let generator = server.overworld().getChunkSource().getGenerator();
+  let key = null;
+  if (!generator.generatorSettings) return false;
+  key = generator.generatorSettings().unwrapKey();
+  return key.isPresent() && String(key.get().location()) === START_KIT_ISLANDS_SETTINGS;
 };
 
 // [x, y, z] of a street of the nearest city, or null.
@@ -68,6 +80,7 @@ const startKitNote = (city) => {
 const startKitGive = (player, server) => {
   let city = null;
   let chest = false;
+  let wood = false;
   if (!player.stages.has(START_KIT_PENDING_STAGE)) return;
   try {
     city = startKitFindCity(player, server);
@@ -89,10 +102,18 @@ const startKitGive = (player, server) => {
       }
     });
   }
+  try {
+    if (startKitIsIslands(server)) {
+      player.give(Item.of(START_KIT_ISLANDS_ITEM));
+      wood = true;
+    }
+  } catch (err) {
+    console.error(`[startkit] islands wood failed: ${err}`);
+  }
   player.give(startKitNote(city));
   console.info(
     `[startkit] ${player.username} at ${Math.floor(player.x)} ${Math.floor(player.y)} ${Math.floor(player.z)}: ` +
-      `kit ${chest ? "left in the bonus chest" : "given"}, city note ${city ? city.join(" ") : "without coordinates"}`
+      `kit ${chest ? "left in the bonus chest" : "given"}, islands wood ${wood ? "given" : "no"}, city note ${city ? city.join(" ") : "without coordinates"}`
   );
 };
 

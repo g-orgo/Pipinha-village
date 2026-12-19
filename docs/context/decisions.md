@@ -782,3 +782,13 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Save**: overworld apagado, seed e spawn mantidos, `islands=true` em `pipinha_cityspacing.properties` (cidades raras, sem corte porque nenhum chunk antigo ficou). O barco antigo tinha caído no vazio (y -2626) e era igual ao modelo; o script monta outro na próxima entrada.
 - **Verificação**: os dois scripts no Rhino do pack com o relevo lido do save; NBT relido. Nada foi visto no jogo.
 - **Reverter**: os dois scripts pelo git; o save pelo zip `Floating Islands backup-antes-regen-1.21.1-2026-12-19.zip`.
+
+#### 2026-12-19: /home, Ultimine fora das plantas, árvore sem pedaço flutuante e queda no vazio sem XP (pedido do dono)
+
+- **Pedido**: nenhum pedaço de árvore flutuando; Ultimine sem efeito em árvores e plantações, porque há vantagens que dependem disso; `/sethome` e `/home` num local ou estrutura Sable; instruções no Welcome sobre o `/home` e sobre o vazio não matar; queda no vazio sem pontos de parkour (uma queda dava 1000).
+- **Árvore** (`treeLeftovers.js`): o TreeChop espalha os cortes pelos troncos vizinhos e o Falling Trees derruba só do primeiro tronco inteiro para cima. O script lê a árvore antes da queda e quebra, com drops, o que sobrar 1 tick depois. O toco abaixo do corte fica.
+- **Ultimine** (`tags/ultimineNoPlants.js`): tag de exclusão montada por regra. Arar, aplainar terra e minerar em área continuam. Tronco usado em construção também fica fora do Ultimine, porque é o mesmo bloco.
+- **Casa** (`homeCommand.js`): uma por jogador, sem custo nem espera, com os tracking points do próprio Sable.
+- **XP** (`voidFall.js`): a estatística de distância é dada antes de qualquer evento cancelável, então a distância fica negativa até o pouso. A rolagem do ParCool não acontece nesse pouso.
+- **Verificação**: `run_home.sh` (Rhino do pack com as classes reais do Minecraft e do Sable) e `run_void_fall.sh`, sem falhas. Nada foi visto no jogo.
+- **Reverter**: apagar os três scripts novos e voltar `voidFall.js`, o Welcome e o changelog pelo git.

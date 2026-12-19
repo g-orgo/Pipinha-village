@@ -21,6 +21,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuante
 + Âncora Celeste: um bloco que mantém o dirigível nivelado, sem gastar rotação nem combustível; vende na Artesã e já vem no barco inicial das Ilhas Flutuantes
 + Barco inicial: em Ilhas Flutuantes você começa no convés de um barco voador pronto, parado sobre o vazio e acima das ilhas em volta, com 20 madeiras de carvalho na mochila
 + Capítulo "Seu Barco Voador" no livro de missões: da primeira decolagem ao piloto automático
++ /sethome e /home: marque sua casa no chão ou em cima de um barco voador e volte para ela de qualquer lugar
 + Create Aeronautics: FTB Chunks: um bloco de claim protege o seu dirigível e o mostra no mapa
 + Create: Components and Additions: caixa de engrenagens, bacia e correntes de latão, com embreagem e inversor invertidos
 + Create Waystones Integration: waystones viajam em contraptions do Create e voltam a funcionar onde pararem
@@ -54,6 +55,8 @@ Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuante
 + Bilhete inicial: você começa com um bilhete que diz onde fica a cidade mais próxima
 
 ### Mudou
++ FTB Ultimine: não funciona mais em árvores nem em plantações
++ Árvores: nenhum pedaço de tronco fica flutuando depois do corte
 + Minecraft 1.21.1 com NeoForge 21.1.265
 + Iris já vem com o shader Complementary Reimagined ligado, e o Distant Horizons com raio 100
 + Alguns atalhos mudaram de nome (ParCool, Refined Storage, Relics e Punchy): refaça no menu de controles se precisar

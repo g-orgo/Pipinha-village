@@ -527,34 +527,92 @@
       "size": 2.0
     }
   ],
-  "welcome": {
-    "id": "120280F520EC62E2",
-    "task": "4502ADD7A0A8D746",
-    "title": {
-      "en": "Your Starting Boat",
-      "pt": "O Barco Inicial"
+  "welcome": [
+    {
+      "id": "120280F520EC62E2",
+      "task": "4502ADD7A0A8D746",
+      "title": {
+        "en": "Your Starting Boat",
+        "pt": "O Barco Inicial"
+      },
+      "subtitle": {
+        "en": "Do not take it apart!",
+        "pt": "Não desmonte ele!"
+      },
+      "task_title": {
+        "en": "Got it!",
+        "pt": "Entendi!"
+      },
+      "lines": {
+        "en": [
+          "In a &6Floating Islands&r world you start on the deck of an airship. It is ready to fly: the &6Your Airship&r chapter explains how.",
+          "&c&lDo not change the structure of this boat.&r Do not take out, swap or move its blocks. When you want something better, &abuild a new boat&r and keep this one as it is.",
+          "&6Create Aeronautics&r takes time to learn, and one wrong block is enough for a boat to tip over, fall or lose its engine. It is very easy to end up without a vehicle.",
+          "In Floating Islands that is the end of the line: between one island and the next there is only void, and &cthere is no way to play without a boat&r."
+        ],
+        "pt": [
+          "Num mundo de &6Ilhas Flutuantes&r você começa no convés de um barco voador. Ele está pronto para voar: o capítulo &6Seu Barco Voador&r explica como.",
+          "&c&lNão altere a estrutura deste barco.&r Não tire, troque nem mude blocos de lugar. Quando quiser algo melhor, &aconstrua um barco novo&r e guarde este como está.",
+          "O &6Create Aeronautics&r leva tempo para aprender, e um bloco errado basta para o barco tombar, cair ou perder o motor. É muito fácil ficar sem veículo.",
+          "Nas Ilhas Flutuantes isso é o fim da linha: entre uma ilha e outra só existe vazio, e &cnão há como jogar sem um barco&r."
+        ]
+      }
     },
-    "subtitle": {
-      "en": "Do not take it apart!",
-      "pt": "Não desmonte ele!"
+    {
+      "id": "3B7E15D94C2A6F08",
+      "task": "5D20A8F1637BC94E",
+      "title": {
+        "en": "The Way Home",
+        "pt": "O Caminho de Casa"
+      },
+      "subtitle": {
+        "en": "/sethome and /home",
+        "pt": "/sethome e /home"
+      },
+      "task_title": {
+        "en": "Got it!",
+        "pt": "Entendi!"
+      },
+      "lines": {
+        "en": [
+          "Open the chat and type &6/sethome&r to mark the place where you are standing as your home. From then on, &6/home&r brings you back to it from anywhere.",
+          "It also works on a &6boat or airship&r: the home stays on it, even after it flies away. Each player has one home, and using &6/sethome&r again changes the place.",
+          "&aDo this right at the start.&r In &6Floating Islands&r your first trip will most likely be a jump from the boat to the nearest island. Use &6/sethome&r on the deck before you jump, and &6/home&r takes you back to the boat."
+        ],
+        "pt": [
+          "Abra o chat e digite &6/sethome&r para marcar como casa o lugar onde você está. Daí em diante, &6/home&r traz você de volta de onde estiver.",
+          "Também funciona em cima de um &6barco ou estrutura voadora&r: a casa fica nele, mesmo depois que ele sair voando. Cada jogador tem uma casa, e usar &6/sethome&r de novo troca o lugar.",
+          "&aFaça isso logo no começo.&r Nas &6Ilhas Flutuantes&r, a sua primeira viagem muito provavelmente vai ser se jogar do barco para a ilha mais próxima. Use &6/sethome&r no convés antes de pular, e &6/home&r leva você de volta ao barco."
+        ]
+      }
     },
-    "task_title": {
-      "en": "Got it!",
-      "pt": "Entendi!"
-    },
-    "lines": {
-      "en": [
-        "In a &6Floating Islands&r world you start on the deck of an airship. It is ready to fly: the &6Your Airship&r chapter explains how.",
-        "&c&lDo not change the structure of this boat.&r Do not take out, swap or move its blocks. When you want something better, &abuild a new boat&r and keep this one as it is.",
-        "&6Create Aeronautics&r takes time to learn, and one wrong block is enough for a boat to tip over, fall or lose its engine. It is very easy to end up without a vehicle.",
-        "In Floating Islands that is the end of the line: between one island and the next there is only void, and &cthere is no way to play without a boat&r."
-      ],
-      "pt": [
-        "Num mundo de &6Ilhas Flutuantes&r você começa no convés de um barco voador. Ele está pronto para voar: o capítulo &6Seu Barco Voador&r explica como.",
-        "&c&lNão altere a estrutura deste barco.&r Não tire, troque nem mude blocos de lugar. Quando quiser algo melhor, &aconstrua um barco novo&r e guarde este como está.",
-        "O &6Create Aeronautics&r leva tempo para aprender, e um bloco errado basta para o barco tombar, cair ou perder o motor. É muito fácil ficar sem veículo.",
-        "Nas Ilhas Flutuantes isso é o fim da linha: entre uma ilha e outra só existe vazio, e &cnão há como jogar sem um barco&r."
-      ]
+    {
+      "id": "61C9F40B8E5D3A72",
+      "task": "2F84B6D07A19CE53",
+      "title": {
+        "en": "Falling Into the Void",
+        "pt": "Cair no Vazio"
+      },
+      "subtitle": {
+        "en": "You do not die",
+        "pt": "Você não morre"
+      },
+      "task_title": {
+        "en": "Got it!",
+        "pt": "Entendi!"
+      },
+      "lines": {
+        "en": [
+          "&aThrowing yourself into the void does not kill you&r, and you lose nothing. Below the world you come back at the top of the sky, over the same spot, and fall again.",
+          "That landing does not hurt, whatever the height. Steer while you fall to land on an island, or use &6/home&r to go back.",
+          "&cOnly the void is safe.&r A normal fall, from the boat straight down to an island, still hurts and can kill."
+        ],
+        "pt": [
+          "&aSe jogar no vazio não mata você&r, e você não perde nada. Abaixo do mundo você volta no alto do céu, em cima do mesmo ponto, e cai de novo.",
+          "Esse pouso não machuca, de qualquer altura. Vá se guiando durante a queda para pousar numa ilha, ou use &6/home&r para voltar.",
+          "&cSó o vazio é seguro.&r Uma queda comum, do barco direto para uma ilha, ainda machuca e pode matar."
+        ]
+      }
     }
-  }
+  ]
 }

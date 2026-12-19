@@ -23,6 +23,7 @@ console.info("[SOCIETY] voidFall.js loaded");
 //
 // It runs in the server tick, not in the player tick: after the player tick the connection
 // puts the player back at the position of the start of the tick, undoing the teleport.
+// The fall after a rescue counts no distance: no parkour XP and no ParCool roll on that landing.
 // Log tag: [voidfall].
 const VOID_FALL_TAG = "pipinhaVoidFall";
 const VOID_FALL_DEPTH = 56;
@@ -237,6 +238,7 @@ const voidFallProtectPlayer = (player) => {
   player.persistentData.putBoolean(VOID_FALL_TAG, true);
   player.setOnGround(false);
   voidFallSoften(player);
+  player.fallDistance = VOID_FALL_NO_FALL;
   state.lastAboard = -1000;
   state.sinking = 0;
   state.landed = 0;
@@ -431,8 +433,14 @@ const voidFallCheckLanding = (player, state) => {
     || (riding && !voidFallHeld[String(player.getRootVehicle().uuid)])
     || player.onClimbable() || player.getAbilities().flying;
   state.landed = landed ? state.landed + 1 : 0;
-  if (state.landed < VOID_FALL_LANDED_TICKS) return;
+  if (state.landed < VOID_FALL_LANDED_TICKS) {
+    // No distance is counted, so the landing gives no parkour XP (stat fall_one_cm, see
+    // puffish_skills/categories/parkour/experience.json). Slow falling zeroes it, hence each tick.
+    player.fallDistance = VOID_FALL_NO_FALL;
+    return;
+  }
   state.landed = 0;
+  player.resetFallDistance();
   player.persistentData.remove(VOID_FALL_TAG);
 };
 

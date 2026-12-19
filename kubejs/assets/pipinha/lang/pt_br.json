@@ -2,5 +2,12 @@
   "generator.pipinha.ilhas_flutuantes": "Ilhas Flutuantes",
   "pipinha.city_note.title": "Bilhete para você",
   "pipinha.city_note.text": "Olá! Quanto tempo...\n\nVenha ao meu encontro em:\n\nX: %s\nY: %s\nZ: %s",
-  "pipinha.city_note.no_city": "Olá! Quanto tempo...\n\nVenha ao meu encontro na cidade. Só não sei dizer o caminho: não há nenhuma por perto.\n\nAnde pelo mundo e fique de olho nas luzes."
+  "pipinha.city_note.no_city": "Olá! Quanto tempo...\n\nVenha ao meu encontro na cidade. Só não sei dizer o caminho: não há nenhuma por perto.\n\nAnde pelo mundo e fique de olho nas luzes.",
+  "pipinha.home.set": "Casa definida aqui. Use /home para voltar.",
+  "pipinha.home.set_ship": "Casa definida nesta estrutura. O /home segue ela aonde ela for.",
+  "pipinha.home.none": "Você ainda não tem uma casa. Use /sethome onde quiser voltar.",
+  "pipinha.home.lost": "Não deu para achar a sua casa. Use /sethome para escolher outro lugar.",
+  "pipinha.home.not_standing": "Fique de pé no chão ou num convés para definir a sua casa.",
+  "pipinha.home.welcome": "Lar, doce lar.",
+  "pipinha.home.error": "Algo deu errado com a sua casa. Tente de novo."
 }

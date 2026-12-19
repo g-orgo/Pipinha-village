@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Builds the "Seu Barco Voador" FTB Quests chapter and the texts of the starting boat quest of the
-Welcome chapter from content.json. Idempotent; shares the writers of ../pet_guide/build_pet_guide.py.
+"""Builds the "Seu Barco Voador" FTB Quests chapter and the texts of three quests of the Welcome
+chapter (starting boat, /home and void) from content.json. Idempotent; shares the writers of ../pet_guide/build_pet_guide.py.
 The texts live only in content.json: an edit made straight in the lang files is lost on the next run.
 Run from anywhere: python3 -I tools/pack_tools/airship_guide/build_airship_guide.py
 """
@@ -29,8 +29,9 @@ def check(content):
     if bad or dup:
         sys.exit("invalid ids: %s, duplicated ids: %s" % (bad, sorted(dup)))
     welcome = (guide.QUESTS / "chapters/welcome.snbt").read_text(encoding="utf-8")
-    if content["welcome"]["id"] not in welcome or content["welcome"]["task"] not in welcome:
-        sys.exit("starting boat quest missing in welcome.snbt")
+    for quest in content["welcome"]:
+        if quest["id"] not in welcome or quest["task"] not in welcome:
+            sys.exit("quest %s missing in welcome.snbt" % quest["id"])
 
 
 def add_texts(prefix, quest, tasks, loc, snbt):
@@ -98,10 +99,10 @@ def main():
     (guide.QUESTS / "chapters" / (chapter["filename"] + ".snbt")).write_text(text, encoding="utf-8")
     write_lang(prefix, loc, snbt)
 
-    welcome = content["welcome"]
-    loc, snbt = {lang: {} for lang in LANGS}, {}
-    add_texts("ftbquests.chapter.welcome.", welcome, [(welcome["task"], welcome["task_title"])], loc, snbt)
-    write_lang("ftbquests.chapter.welcome.quest%s." % welcome["id"], loc, snbt)
+    for welcome in content["welcome"]:
+        loc, snbt = {lang: {} for lang in LANGS}, {}
+        add_texts("ftbquests.chapter.welcome.", welcome, [(welcome["task"], welcome["task_title"])], loc, snbt)
+        write_lang("ftbquests.chapter.welcome.quest%s." % welcome["id"], loc, snbt)
     print("quests: %d, order changed: %s" % (len(quests), guide.set_order() or "none"))
 
 

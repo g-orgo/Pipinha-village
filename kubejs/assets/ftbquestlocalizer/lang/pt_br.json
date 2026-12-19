@@ -2492,5 +2492,17 @@
   "ftbquests.chapter.welcome.quest120280F520EC62E2.description1": "Num mundo de &6Ilhas Flutuantes&r você começa no convés de um barco voador. Ele está pronto para voar: o capítulo &6Seu Barco Voador&r explica como.",
   "ftbquests.chapter.welcome.quest120280F520EC62E2.description2": "&c&lNão altere a estrutura deste barco.&r Não tire, troque nem mude blocos de lugar. Quando quiser algo melhor, &aconstrua um barco novo&r e guarde este como está.",
   "ftbquests.chapter.welcome.quest120280F520EC62E2.description3": "O &6Create Aeronautics&r leva tempo para aprender, e um bloco errado basta para o barco tombar, cair ou perder o motor. É muito fácil ficar sem veículo.",
-  "ftbquests.chapter.welcome.quest120280F520EC62E2.description4": "Nas Ilhas Flutuantes isso é o fim da linha: entre uma ilha e outra só existe vazio, e &cnão há como jogar sem um barco&r."
+  "ftbquests.chapter.welcome.quest120280F520EC62E2.description4": "Nas Ilhas Flutuantes isso é o fim da linha: entre uma ilha e outra só existe vazio, e &cnão há como jogar sem um barco&r.",
+  "ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.title": "O Caminho de Casa",
+  "ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.subtitle": "/sethome e /home",
+  "ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.task.5D20A8F1637BC94E.title": "Entendi!",
+  "ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description1": "Abra o chat e digite &6/sethome&r para marcar como casa o lugar onde você está. Daí em diante, &6/home&r traz você de volta de onde estiver.",
+  "ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description2": "Também funciona em cima de um &6barco ou estrutura voadora&r: a casa fica nele, mesmo depois que ele sair voando. Cada jogador tem uma casa, e usar &6/sethome&r de novo troca o lugar.",
+  "ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description3": "&aFaça isso logo no começo.&r Nas &6Ilhas Flutuantes&r, a sua primeira viagem muito provavelmente vai ser se jogar do barco para a ilha mais próxima. Use &6/sethome&r no convés antes de pular, e &6/home&r leva você de volta ao barco.",
+  "ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.title": "Cair no Vazio",
+  "ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.subtitle": "Você não morre",
+  "ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.task.2F84B6D07A19CE53.title": "Entendi!",
+  "ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description1": "&aSe jogar no vazio não mata você&r, e você não perde nada. Abaixo do mundo você volta no alto do céu, em cima do mesmo ponto, e cai de novo.",
+  "ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description2": "Esse pouso não machuca, de qualquer altura. Vá se guiando durante a queda para pousar numa ilha, ou use &6/home&r para voltar.",
+  "ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description3": "&cSó o vazio é seguro.&r Uma queda comum, do barco direto para uma ilha, ainda machuca e pode matar."
 }

@@ -2,5 +2,12 @@
   "generator.pipinha.ilhas_flutuantes": "浮空岛",
   "pipinha.city_note.title": "给你的便条",
   "pipinha.city_note.text": "你好！好久不见……\n\n来这里和我见面吧：\n\nX: %s\nY: %s\nZ: %s",
-  "pipinha.city_note.no_city": "你好！好久不见……\n\n来镇上和我见面吧。只是附近没有城镇，我没法告诉你路线。\n\n四处走走，留意远处的灯火。"
+  "pipinha.city_note.no_city": "你好！好久不见……\n\n来镇上和我见面吧。只是附近没有城镇，我没法告诉你路线。\n\n四处走走，留意远处的灯火。",
+  "pipinha.home.set": "已将此处设为家。使用 /home 返回。",
+  "pipinha.home.set_ship": "已将家设在此结构上。无论它去哪里，/home 都会跟随。",
+  "pipinha.home.none": "你还没有家。在想要返回的地方使用 /sethome。",
+  "pipinha.home.lost": "找不到你的家。使用 /sethome 选择其他地方。",
+  "pipinha.home.not_standing": "请站在地面或甲板上再设置家。",
+  "pipinha.home.welcome": "家，甜蜜的家。",
+  "pipinha.home.error": "你的家出了点问题，请再试一次。"
 }

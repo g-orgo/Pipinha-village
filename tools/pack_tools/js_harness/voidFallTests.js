@@ -12,9 +12,10 @@
   check('slow falling and fall distance reset', p.effects[0] === 'minecraft:slow_falling' && p.reset === 1);
   tick([p], 5); check('no second teleport up there', p.tps === 1 && p.safe());
   check('landing does no damage', !damaged(p, 'fall') && landingMultiplier(p) === 0);
+  p.fallDistance = 0; tick([p]); check('no fall distance is counted after a rescue (no parkour XP)', p.fallDistance < -1000);
   check('other damage still works while falling', damaged(p, 'mob') && damaged(p, 'generic_kill'));
   p.y = 80; p.ground = true; tick([p], 4); check('still protected right after landing', p.safe());
-  tick([p], 1); check('protection ends after landing', !p.safe() && damaged(p, 'fall') && landingMultiplier(p) === 1);
+  tick([p], 1); check('fall distance back to normal after landing', p.fallDistance === 0); check('protection ends after landing', !p.safe() && damaged(p, 'fall') && landingMultiplier(p) === 1);
   p.ground = false; p.y = -130; tick([p]); check('falls again: sent up again', p.tps === 2 && p.y === 320);
 
   check('void damage below the world blocked', (p.y = -200, !damaged(p, 'out_of_world')));

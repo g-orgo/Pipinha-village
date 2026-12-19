@@ -2424,5 +2424,17 @@
   "ftbquests.chapter.welcome.quest120280F520EC62E2.description1": "In a &6Floating Islands&r world you start on the deck of an airship. It is ready to fly: the &6Your Airship&r chapter explains how.",
   "ftbquests.chapter.welcome.quest120280F520EC62E2.description2": "&c&lDo not change the structure of this boat.&r Do not take out, swap or move its blocks. When you want something better, &abuild a new boat&r and keep this one as it is.",
   "ftbquests.chapter.welcome.quest120280F520EC62E2.description3": "&6Create Aeronautics&r takes time to learn, and one wrong block is enough for a boat to tip over, fall or lose its engine. It is very easy to end up without a vehicle.",
-  "ftbquests.chapter.welcome.quest120280F520EC62E2.description4": "In Floating Islands that is the end of the line: between one island and the next there is only void, and &cthere is no way to play without a boat&r."
+  "ftbquests.chapter.welcome.quest120280F520EC62E2.description4": "In Floating Islands that is the end of the line: between one island and the next there is only void, and &cthere is no way to play without a boat&r.",
+  "ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.title": "The Way Home",
+  "ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.subtitle": "/sethome and /home",
+  "ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.task.5D20A8F1637BC94E.title": "Got it!",
+  "ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description1": "Open the chat and type &6/sethome&r to mark the place where you are standing as your home. From then on, &6/home&r brings you back to it from anywhere.",
+  "ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description2": "It also works on a &6boat or airship&r: the home stays on it, even after it flies away. Each player has one home, and using &6/sethome&r again changes the place.",
+  "ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description3": "&aDo this right at the start.&r In &6Floating Islands&r your first trip will most likely be a jump from the boat to the nearest island. Use &6/sethome&r on the deck before you jump, and &6/home&r takes you back to the boat.",
+  "ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.title": "Falling Into the Void",
+  "ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.subtitle": "You do not die",
+  "ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.task.2F84B6D07A19CE53.title": "Got it!",
+  "ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description1": "&aThrowing yourself into the void does not kill you&r, and you lose nothing. Below the world you come back at the top of the sky, over the same spot, and fall again.",
+  "ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description2": "That landing does not hurt, whatever the height. Steer while you fall to land on an island, or use &6/home&r to go back.",
+  "ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description3": "&cOnly the void is safe.&r A normal fall, from the boat straight down to an island, still hurts and can kill."
 }

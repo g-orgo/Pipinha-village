@@ -4097,4 +4097,24 @@
 	quest.120280F520EC62E2.quest_subtitle: "{ftbquests.chapter.welcome.quest120280F520EC62E2.subtitle}"
 	quest.120280F520EC62E2.title: "{ftbquests.chapter.welcome.quest120280F520EC62E2.title}"
 	task.4502ADD7A0A8D746.title: "{ftbquests.chapter.welcome.quest120280F520EC62E2.task.4502ADD7A0A8D746.title}"
+	quest.3B7E15D94C2A6F08.quest_desc: [
+		"{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description1}"
+		""
+		"{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description2}"
+		""
+		"{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description3}"
+	]
+	quest.3B7E15D94C2A6F08.quest_subtitle: "{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.subtitle}"
+	quest.3B7E15D94C2A6F08.title: "{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.title}"
+	task.5D20A8F1637BC94E.title: "{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.task.5D20A8F1637BC94E.title}"
+	quest.61C9F40B8E5D3A72.quest_desc: [
+		"{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description1}"
+		""
+		"{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description2}"
+		""
+		"{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description3}"
+	]
+	quest.61C9F40B8E5D3A72.quest_subtitle: "{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.subtitle}"
+	quest.61C9F40B8E5D3A72.title: "{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.title}"
+	task.2F84B6D07A19CE53.title: "{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.task.2F84B6D07A19CE53.title}"
 }

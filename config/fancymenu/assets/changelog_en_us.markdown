@@ -21,6 +21,7 @@ To make the most of what 1.21.1 brings, play on the floating islands map: the "F
 + Skybound Anchor: a block that keeps your airship level, with no rotation or fuel; sold by the Artisan and already in the Floating Islands starting boat
 + Starting boat: in Floating Islands you start on the deck of a ready-made airship, parked over the void and above the islands around it, with 20 oak wood in your inventory
 + "Your Airship" chapter in the quest book: from the first takeoff to the autopilot
++ /sethome and /home: mark your home on the ground or on an airship and come back to it from anywhere
 + Create Aeronautics: FTB Chunks: a claim block protects your airship and shows it on the map
 + Create: Components and Additions: brass gearbox, basin and chain drives, plus inverted clutch and gearshift
 + Create Waystones Integration: waystones ride along on Create contraptions and work again wherever they stop
@@ -54,6 +55,8 @@ To make the most of what 1.21.1 brings, play on the floating islands map: the "F
 + Starting note: you begin with a note that tells you where the nearest town is
 
 ### Changed
++ FTB Ultimine: no longer works on trees or crops
++ Trees: no piece of the trunk stays floating after you cut one down
 + Minecraft 1.21.1 with NeoForge 21.1.265
 + Iris now comes with the Complementary Reimagined shader on, and Distant Horizons at radius 100
 + Some key binds were renamed (ParCool, Refined Storage, Relics and Punchy): set them again in Controls if needed

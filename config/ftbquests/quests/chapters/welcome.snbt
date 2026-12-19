@@ -12,6 +12,32 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["120280F520EC62E2"]
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "3B7E15D94C2A6F08"
+			tasks: [{
+				id: "5D20A8F1637BC94E"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["120280F520EC62E2"]
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "61C9F40B8E5D3A72"
+			tasks: [{
+				id: "2F84B6D07A19CE53"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
 			dependencies: ["2B6877708A709B5C"]
 			icon: {
 				id: "simulated:steering_wheel"

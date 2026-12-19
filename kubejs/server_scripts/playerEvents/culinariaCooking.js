@@ -14,6 +14,13 @@ const CULINARIA_DOUBLE_CHANCE = 1 / 50;
 
 const culinariaPotSnapshots = {};
 
+// Extra dishes carry the cook's signature, like the ones taken from the pot.
+const giveExtraDish = (player, itemId, count) => {
+  let dish = Item.of(itemId, count);
+  global.signProduct(player, "cook", dish);
+  player.give(dish);
+};
+
 const countHeld = (player, menu, stack) => {
   let count = player.getInventory().countItem(stack.getItem());
   let carried = menu.getCarried();
@@ -50,15 +57,15 @@ PlayerEvents.tick((e) => {
         let held = countHeld(player, menu, Item.of(last.itemId));
         if (held - last.held >= taken) {
           if (player.stages.has("culinaria_extra") && Math.random() < CULINARIA_EXTRA_CHANCE) {
-            player.give(Item.of(last.itemId, 1));
+            giveExtraDish(player, last.itemId, 1);
           }
           if (player.stages.has("culinaria_double") && Math.random() < CULINARIA_DOUBLE_CHANCE) {
-            player.give(Item.of(last.itemId, taken));
+            giveExtraDish(player, last.itemId, taken);
           }
           // Cooking Specialty perk: one more dish from the pot.
           try {
             if (!player.isFake() && global.rollSpecialty(player, "culinaria", "dish_extra")) {
-              player.give(Item.of(last.itemId, 1));
+              giveExtraDish(player, last.itemId, 1);
             }
           } catch (err) {
             console.error(`[specialty] dish perk failed: ${err}`);

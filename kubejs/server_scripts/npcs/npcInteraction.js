@@ -56,6 +56,16 @@ const openNpcShop = (server, player, shopId) => {
     if (!opened) console.error(`[npcInteraction] shop ${shopId} did not open, see "shops" errors in logs/latest.log`);
 };
 
+// Profession hooks never break the click: an error is logged and counts as "nothing to do".
+const townCall = (label, fn) => {
+    try {
+        return fn();
+    } catch (err) {
+        console.error(`[professions] ${label} failed: ${err}`);
+        return null;
+    }
+};
+
 const handleNpc = (e, npcId, level, server, target, player, item) => {
     if (!dialogLengths[npcId]) {
         console.warn(`[npcInteraction] click ignored: ${npcId} is not a known NPC`);
@@ -63,9 +73,16 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
     }
     let day = global.getDay(level);
     let interactionCommandResult = -1;
+    let professionDialog;
+    let chatGain;
     if (!player.persistentData.npcData) player.persistentData.npcData = {}
     let npcData = player.persistentData.npcData[npcId];
     npcInteractionDebug(`handle player=${player.username} npc=${npcId} day=${day} data=${!!npcData} friendship=${npcData ? global.nbtNum(npcData.friendship) : "new"} item=${item.id}`);
+    // Personal orders (startup_scripts/professions/townOrders.js): delivering or giving up ends the click.
+    if (npcData && npcId !== "wise_oak" && townCall("order click", () => global.townOrderClick(player, server, npcId, npcData, item, day))) {
+        e.cancel();
+        return;
+    }
     if (!npcData) {
         if (!player.stages.has(`invited_${npcId}`)) {
             player.stages.add(`invited_${npcId}`)
@@ -145,6 +162,7 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
                         break;
                 }
 
+                friendshipModification = global.townFriendship(player, npcId, friendshipModification);
                 npcData.friendship = global.nbtNum(npcData.friendship) + friendshipModification;
                 npcData.dayLastGifted = day
                 global.grantMercantilNpcXp(server, player, global.MERCANTIL_GIFT_XP[giftValue]);
@@ -185,16 +203,19 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
                 let hearts = Math.max(0, Math.min(5, Math.floor(global.nbtNum(npcData.friendship) / 100)));
                 dialogNumber = Math.floor(Math.random() * (dialogLengths[npcId].chatterLengths[hearts]));
 
-                interactionCommandResult = global.showDialog(server, player, `${npcId}_chatter_friendship${hearts}_${dialogNumber}`);
+                professionDialog = townCall("profession line", () => global.townProfessionDialog(player, npcId, hearts));
+                interactionCommandResult = global.showDialog(server, player, professionDialog || `${npcId}_chatter_friendship${hearts}_${dialogNumber}`);
                 npcInteractionDebug(`chatter command player=${player.username} npc=${npcId} result=${interactionCommandResult}`);
                 npcData.dayLastChatted = day
-                if (global.nbtNum(npcData.friendship) + 5 > 500) {
+                chatGain = global.townFriendship(player, npcId, 5);
+                if (global.nbtNum(npcData.friendship) + chatGain > 500) {
                     npcData.friendship = 500
                 } else {
                     if (npcId === "wise_oak") npcData.friendship = global.nbtNum(npcData.friendship) + 15
-                    npcData.friendship = global.nbtNum(npcData.friendship) + 5
+                    npcData.friendship = global.nbtNum(npcData.friendship) + chatGain
 
                 }
+                townCall("order offer", () => global.townOrderOffer(player, npcId, day));
             } else {
                 if (npcId === "carpenter") {
                     global.showDialog(server, player, `carpenter_choice_dialog_need_to_buy`);

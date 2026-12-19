@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_fisher_4": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "aquaculture:boulti",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 128,
+      "weightMult": 9
+    }
+  }
+}

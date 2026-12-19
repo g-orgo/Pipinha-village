@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_fisher_1": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "aquaculture:carp",
+      "amount": {
+        "min": 5,
+        "max": 20
+      },
+      "unitWorth": 40,
+      "weightMult": 9
+    }
+  }
+}

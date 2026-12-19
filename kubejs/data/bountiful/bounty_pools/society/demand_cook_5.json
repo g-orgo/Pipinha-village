@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_cook_5": {
+      "type": "minecraft:item",
+      "content": "bakery:grilled_bacon_sandwich",
+      "rarity": "COMMON",
+      "weightMult": 15,
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 504
+    }
+  }
+}

@@ -39,6 +39,7 @@ O que já foi feito está em `docs/context/history.md` (uma linha por unidade) e
 ### Testes no jogo sem retorno do dono (conferir se já foram vistos)
 
 - Carinho e HUD do animal; botão 5 e F5 (câmera); cena do terminal do Tom's; ticks das máquinas; Face Note (botão direito com a nota na mão); nomes dos NPCs na loja; ícones coloridos de moeda no tooltip; orientação dos móveis; casa cortada a oeste e sudoeste da cama (-10227 78 8339); plantação do Solito; ParCool (guarda de queda e breakfall); entrada no mundo sem modo seguro (Iron's e Tanuki); deerfix e skinfix (sessão com a Mojang fora); FOV da corrida rápida; enxada em área.
+- Profissões que mudam o jogo (2026-12-19): talentos, assinatura, demanda da semana, encomendas e chapéus. O log usa o prefixo `[professions]`.
 
 ## Cuidados que seguem valendo
 

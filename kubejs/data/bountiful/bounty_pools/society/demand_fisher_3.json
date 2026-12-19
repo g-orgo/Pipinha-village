@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_fisher_3": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "aquaculture:gar",
+      "amount": {
+        "min": 2,
+        "max": 9
+      },
+      "unitWorth": 88,
+      "weightMult": 9
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+	"id": "fisher_profession_farmer_1",
+	"title": "fisher profession greeting: farmer 1",
+	"description": "dialog.npc.fisher.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.fisher.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.fisher.profession_farmer_1"
+				}
+			],
+			"portraits": [
+				{
+					"path": "fisher.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			]
+		}
+	]
+}

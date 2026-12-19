@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_winemaker_3": {
+      "type": "minecraft:item",
+      "content": "nethervinery:ghastly_grenache",
+      "rarity": "COMMON",
+      "weightMult": 9,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1440
+    }
+  }
+}

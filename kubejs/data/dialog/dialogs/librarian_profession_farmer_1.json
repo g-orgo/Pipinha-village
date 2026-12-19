@@ -1,0 +1,27 @@
+{
+	"id": "librarian_profession_farmer_1",
+	"title": "librarian profession greeting: farmer 1",
+	"description": "dialog.npc.librarian.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.librarian.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.librarian.profession_farmer_1"
+				}
+			],
+			"portraits": [
+				{
+					"path": "librarian.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			]
+		}
+	]
+}

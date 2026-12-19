@@ -1,0 +1,27 @@
+{
+	"id": "blacksmith_profession_farmer_0",
+	"title": "blacksmith profession greeting: farmer 0",
+	"description": "dialog.npc.blacksmith.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.blacksmith.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.blacksmith.profession_farmer_0"
+				}
+			],
+			"portraits": [
+				{
+					"path": "blacksmith.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			]
+		}
+	]
+}

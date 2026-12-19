@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_farmer_2": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "society:pickled_bellpepper",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 96,
+      "weightMult": 4
+    }
+  }
+}

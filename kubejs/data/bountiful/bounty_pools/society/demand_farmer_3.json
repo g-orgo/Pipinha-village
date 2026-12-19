@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_farmer_3": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "society:pickled_eggplant",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 126,
+      "weightMult": 4
+    }
+  }
+}

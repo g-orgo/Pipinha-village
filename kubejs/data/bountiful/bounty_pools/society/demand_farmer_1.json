@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_farmer_1": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "society:pickled_carrot",
+      "amount": {
+        "min": 3,
+        "max": 12
+      },
+      "unitWorth": 69,
+      "weightMult": 4
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_farmer_4": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "society:pickled_cauliflower",
+      "amount": {
+        "min": 1,
+        "max": 6
+      },
+      "unitWorth": 144,
+      "weightMult": 4
+    }
+  }
+}

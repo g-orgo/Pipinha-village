@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_rancher_1": {
+      "type": "minecraft:item",
+      "content": "meadow:grain_cheese_slice",
+      "rarity": "COMMON",
+      "weightMult": 7,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 99
+    }
+  }
+}

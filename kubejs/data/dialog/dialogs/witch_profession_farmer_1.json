@@ -1,0 +1,27 @@
+{
+	"id": "witch_profession_farmer_1",
+	"title": "witch profession greeting: farmer 1",
+	"description": "dialog.npc.witch.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.witch.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.witch.profession_farmer_1"
+				}
+			],
+			"portraits": [
+				{
+					"path": "witch.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			]
+		}
+	]
+}

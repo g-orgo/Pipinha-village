@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_cook_3": {
+      "type": "minecraft:item",
+      "content": "minecraft:cooked_rabbit",
+      "rarity": "COMMON",
+      "weightMult": 15,
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 288
+    }
+  }
+}

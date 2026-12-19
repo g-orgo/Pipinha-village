@@ -1,0 +1,27 @@
+{
+	"id": "shepherd_profession_farmer_1",
+	"title": "shepherd profession greeting: farmer 1",
+	"description": "dialog.npc.shepherd.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.shepherd.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.shepherd.profession_farmer_1"
+				}
+			],
+			"portraits": [
+				{
+					"path": "shepherd.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			]
+		}
+	]
+}

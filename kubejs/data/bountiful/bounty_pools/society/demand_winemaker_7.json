@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_winemaker_7": {
+      "type": "minecraft:item",
+      "content": "vinery:noir_wine",
+      "rarity": "COMMON",
+      "weightMult": 9,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 4320
+    }
+  }
+}

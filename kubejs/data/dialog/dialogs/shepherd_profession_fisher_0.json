@@ -1,0 +1,27 @@
+{
+	"id": "shepherd_profession_fisher_0",
+	"title": "shepherd profession greeting: fisher 0",
+	"description": "dialog.npc.shepherd.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.shepherd.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.shepherd.profession_fisher_0"
+				}
+			],
+			"portraits": [
+				{
+					"path": "shepherd.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			]
+		}
+	]
+}

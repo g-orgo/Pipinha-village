@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_fisher_8": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "aquaculture:pacific_halibut",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 400,
+      "weightMult": 9
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+	"id": "market_profession_winemaker_1",
+	"title": "market profession greeting: winemaker 1",
+	"description": "dialog.npc.market.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.market.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.market.profession_winemaker_1"
+				}
+			],
+			"portraits": [
+				{
+					"path": "market.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			]
+		}
+	]
+}

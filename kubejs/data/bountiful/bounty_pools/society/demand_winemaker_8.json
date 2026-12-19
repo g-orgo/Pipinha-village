@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_winemaker_8": {
+      "type": "minecraft:item",
+      "content": "vinery:lilitu_wine",
+      "rarity": "COMMON",
+      "weightMult": 9,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 5472
+    }
+  }
+}

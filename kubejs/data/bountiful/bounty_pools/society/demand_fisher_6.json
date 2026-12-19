@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_fisher_6": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "unusualfishmod:raw_triple_twirl_pleco",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 208,
+      "weightMult": 9
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_winemaker_4": {
+      "type": "minecraft:item",
+      "content": "vinery:bolvar_wine",
+      "rarity": "COMMON",
+      "weightMult": 9,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1512
+    }
+  }
+}

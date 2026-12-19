@@ -1,0 +1,425 @@
+{
+	"banker": {
+		"farmer": {
+			"en_us": ["Another harvest, another request for credit. Show me the numbers first.", "Productive fields are the only collateral I trust. Keep them that way and we can talk."],
+			"pt_br": ["Mais uma colheita, mais um pedido de crédito. Mostre os números antes de tudo.", "Campos produtivos são a única garantia que me convence. Mantenha-os assim e conversaremos."],
+			"fr_fr": ["Encore une récolte, encore une demande de crédit. Montrez-moi d'abord vos chiffres.", "Des champs productifs sont la seule garantie qui me convainc. Gardez-les ainsi et nous pourrons parler."],
+			"es_es": ["Otra cosecha, otra petición de crédito. Enséñame primero los números.", "Los campos productivos son la única garantía que me convence. Mantenlos así y hablaremos."],
+			"ko_kr": ["또 수확 얘기군요, 또 대출 요청이고요. 먼저 숫자부터 보여주세요.", "생산성 좋은 밭만이 제가 믿는 담보입니다. 그렇게 유지하신다면 이야기해 보죠."],
+			"zh_cn": ["又是收成，又是贷款申请。先把数字拿给我看。", "只有高产的田地才是我信得过的担保。保持下去，我们再谈。"],
+			"th_th": ["อีกหนึ่งการเก็บเกี่ยว อีกหนึ่งคำขอสินเชื่อ แสดงตัวเลขให้ฉันดูก่อน", "ผืนนาที่ให้ผลผลิตดีคือหลักประกันเดียวที่ฉันเชื่อถือ รักษามันไว้แล้วเราค่อยคุยกัน"]
+		},
+		"rancher": {
+			"en_us": ["Livestock loses value faster than people think. I hope your herd is worth its feed.", "Animals are a liability until they are sold. Do not waste my time with sentiment."],
+			"pt_br": ["Gado perde valor mais rápido do que as pessoas imaginam. Espero que o rebanho compense a ração.", "Animais são um passivo até serem vendidos. Não me faça perder tempo com sentimentalismo."],
+			"fr_fr": ["Le bétail se déprécie plus vite qu'on ne le croit. Espérons que le troupeau vaille sa nourriture.", "Un animal est un passif tant qu'il n'est pas vendu. Ne me faites pas perdre mon temps avec des sentiments."],
+			"es_es": ["El ganado pierde valor más rápido de lo que la gente cree. Espero que el rebaño valga lo que come.", "Un animal es un pasivo hasta que se vende. No me hagas perder el tiempo con sentimentalismos."],
+			"ko_kr": ["가축은 사람들이 생각하는 것보다 빨리 가치가 떨어집니다. 사료값만큼은 하길 바라죠.", "팔리기 전까지 동물은 부채일 뿐입니다. 감상으로 제 시간을 낭비하지 마세요."],
+			"zh_cn": ["牲畜贬值的速度比人们想象的快。希望你的畜群值得它们吃的饲料。", "在卖出之前，动物只是负债。别拿感情浪费我的时间。"],
+			"th_th": ["สัตว์เลี้ยงลดมูลค่าเร็วกว่าที่คนคิด หวังว่าฝูงของคุณจะคุ้มกับอาหารที่กิน", "สัตว์เป็นภาระจนกว่าจะขายได้ อย่าเสียเวลาฉันด้วยความรู้สึกเลย"]
+		},
+		"fisher": {
+			"en_us": ["Fishing is a gamble against the tide. I prefer assets that do not swim away.", "Your catch is noted, though I expect it to be sold, not admired."],
+			"pt_br": ["Pescar é apostar contra a maré. Prefiro bens que não saiam nadando.", "Sua pesca foi anotada, embora eu espere que seja vendida e não admirada."],
+			"fr_fr": ["La pêche est un pari contre la marée. Je préfère les biens qui ne s'enfuient pas à la nage.", "Votre prise est notée, même si j'attends qu'elle soit vendue et non admirée."],
+			"es_es": ["Pescar es apostar contra la marea. Prefiero los bienes que no se escapan nadando.", "Tu pesca queda anotada, aunque espero que se venda y no que se admire."],
+			"ko_kr": ["낚시는 조수와 벌이는 도박이죠. 헤엄쳐 달아나지 않는 자산이 더 좋습니다.", "잡으신 물고기는 기록해 두겠습니다. 감상용이 아니라 판매용이었으면 합니다."],
+			"zh_cn": ["钓鱼就是和潮水打赌。我更喜欢不会游走的资产。", "你的渔获已经记下了，不过我希望它是用来卖的，而不是用来欣赏的。"],
+			"th_th": ["การตกปลาคือการเดิมพันกับกระแสน้ำ ฉันชอบทรัพย์สินที่ไม่ว่ายหนีไปไหน", "บันทึกปลาที่คุณจับได้แล้ว แต่หวังว่ามันจะถูกขาย ไม่ใช่เอาไปชื่นชม"]
+		},
+		"winemaker": {
+			"en_us": ["Wine ages, and so do the debts that come with it. Keep your accounts in order.", "Vineyards are patient investments. Patience is not one of my virtues."],
+			"pt_br": ["O vinho envelhece, e as dívidas que o acompanham também. Mantenha suas contas em ordem.", "Vinhedos são investimentos pacientes. Paciência não é uma das minhas virtudes."],
+			"fr_fr": ["Le vin vieillit, et les dettes qui vont avec aussi. Gardez vos comptes en ordre.", "Les vignobles sont des investissements patients. La patience n'est pas ma qualité première."],
+			"es_es": ["El vino envejece, y las deudas que lo acompañan también. Mantén tus cuentas en orden.", "Los viñedos son inversiones pacientes. La paciencia no es mi fuerte."],
+			"ko_kr": ["와인은 숙성되고, 그에 딸린 빚도 함께 숙성됩니다. 장부는 깔끔하게 정리해 두세요.", "포도밭은 인내가 필요한 투자입니다. 저는 인내심으로 유명하지 않죠."],
+			"zh_cn": ["葡萄酒会陈化，附带的债务也会。请把账目理清楚。", "葡萄园是需要耐心的投资，而我并不以耐心著称。"],
+			"th_th": ["ไวน์ยิ่งเก็บยิ่งเข้มข้น หนี้ที่ตามมาก็เช่นกัน จัดบัญชีให้เรียบร้อยไว้", "ไร่องุ่นคือการลงทุนที่ต้องใจเย็น แต่ฉันไม่ค่อยมีความใจเย็นนักหรอก"]
+		},
+		"cook": {
+			"en_us": ["Recipes only earn a profit when the ingredients are bought wisely. Mind your costs.", "A kitchen is a business with open flames. Keep it orderly, or I will hear about it."],
+			"pt_br": ["Receitas só dão lucro quando os ingredientes são comprados com sabedoria. Cuide dos custos.", "Uma cozinha é um negócio com fogo aberto. Mantenha-a organizada, ou ouvirei reclamações."],
+			"fr_fr": ["Les recettes ne rapportent que si les ingrédients sont achetés avec sagesse. Surveillez vos coûts.", "Une cuisine est une entreprise avec des flammes nues. Gardez-la en ordre, sinon j'en entendrai parler."],
+			"es_es": ["Las recetas solo dan ganancias si los ingredientes se compran con sensatez. Cuida tus costos.", "Una cocina es un negocio con llamas abiertas. Mantenla ordenada, o me enteraré."],
+			"ko_kr": ["재료를 현명하게 사야 요리로 이익이 남습니다. 비용을 잘 살피세요.", "주방은 불을 다루는 사업장입니다. 정돈해 두세요, 안 그러면 소문이 들립니다."],
+			"zh_cn": ["只有明智地采购食材，菜谱才能赚钱。注意你的成本。", "厨房是一门带着明火的生意。保持整洁，否则我会听到风声。"],
+			"th_th": ["สูตรอาหารจะทำกำไรได้ก็ต่อเมื่อซื้อวัตถุดิบอย่างฉลาด ดูแลต้นทุนให้ดี", "ครัวคือธุรกิจที่มีเปลวไฟ รักษาความเป็นระเบียบไว้ ไม่งั้นฉันจะได้ยินเรื่องแน่"]
+		}
+	},
+	"blacksmith": {
+		"farmer": {
+			"en_us": ["Good tools make good harvests, so bring me your hoe whenever it dulls.", "A farmer's hands need a sharp blade and a sturdy handle. I can help with both."],
+			"pt_br": ["Boas ferramentas fazem boas colheitas, então traga sua enxada sempre que ela cegar.", "Mãos de agricultor precisam de lâmina afiada e cabo firme. Posso ajudar com os dois."],
+			"fr_fr": ["De bons outils font de bonnes récoltes, alors apportez-moi votre houe dès qu'elle s'émousse.", "Les mains d'un fermier ont besoin d'une lame affûtée et d'un manche solide. Je peux aider pour les deux."],
+			"es_es": ["Buenas herramientas dan buenas cosechas, así que tráeme tu azada cuando pierda filo.", "Las manos de un granjero necesitan un filo afilado y un mango firme. Puedo ayudar con ambos."],
+			"ko_kr": ["좋은 도구가 좋은 수확을 만들죠. 호미가 무뎌지면 언제든 가져오세요.", "농부의 손에는 날카로운 날과 튼튼한 자루가 필요합니다. 둘 다 도와드릴 수 있어요."],
+			"zh_cn": ["好工具才有好收成，锄头钝了就拿来给我吧。", "农夫的手需要锋利的刃和结实的柄，这两样我都能帮你搞定。"],
+			"th_th": ["เครื่องมือดีทำให้การเก็บเกี่ยวดี ถ้าจอบของคุณทื่อเมื่อไหร่ เอามาให้ฉันได้เลย", "มือของชาวไร่ต้องใช้ใบมีดคมและด้ามที่แข็งแรง ฉันช่วยได้ทั้งสองอย่าง"]
+		},
+		"rancher": {
+			"en_us": ["Loose animals mean weak fences, and weak fences mean lost sleep. Good iron fixes both.", "Bring me your gate hinges if they squeak. I love that kind of challenge."],
+			"pt_br": ["Animais soltos significam cercas fracas, e cercas fracas significam noites sem dormir. Ferro bom resolve os dois.", "Traga as dobradiças do portão se rangerem. Adoro esse tipo de desafio."],
+			"fr_fr": ["Des animaux échappés signifient des clôtures faibles, et des clôtures faibles font perdre le sommeil. Du bon fer règle les deux.", "Apportez-moi les gonds de votre portail s'ils grincent, j'adore ce genre de défi."],
+			"es_es": ["Animales sueltos significan cercas débiles, y cercas débiles significan noches en vela. El buen hierro arregla las dos cosas.", "Tráeme las bisagras de la puerta si chirrían, me encanta ese tipo de reto."],
+			"ko_kr": ["동물이 빠져나간다는 건 울타리가 약하다는 뜻이고, 그러면 밤잠을 설치게 되죠. 좋은 쇠로 둘 다 해결됩니다.", "경첩이 삐걱거리면 가져오세요. 그런 도전은 언제나 반가워요."],
+			"zh_cn": ["牲口跑出来说明栅栏太弱，栅栏太弱就得熬夜。好铁能同时解决这两件事。", "门轴要是吱吱响，就拿来给我吧，我很乐意接这种挑战。"],
+			"th_th": ["สัตว์หลุดออกมาหมายความว่ารั้วอ่อน และรั้วอ่อนทำให้นอนไม่หลับ เหล็กดีแก้ได้ทั้งสองอย่าง", "ถ้าบานพับประตูเอาแต่ส่งเสียงเอี๊ยด เอามาให้ฉันได้เลย ฉันชอบความท้าทายแบบนั้น"]
+		},
+		"fisher": {
+			"en_us": ["A fishing rod is only as good as its hook, and I forge a very good hook.", "Every metal has its own rhythm under the hammer. Fish have one too, if you listen."],
+			"pt_br": ["Uma vara de pesca vale o tanto que o anzol vale, e eu faço anzóis muito bons.", "Cada metal tem seu próprio ritmo sob o martelo. Os peixes também têm, se você prestar atenção."],
+			"fr_fr": ["Une canne ne vaut que par son hameçon, et je forge de très bons hameçons.", "Chaque métal a son rythme sous le marteau. Les poissons aussi, si on écoute bien."],
+			"es_es": ["Una caña vale lo que vale su anzuelo, y yo fabrico anzuelos muy buenos.", "Cada metal tiene su ritmo bajo el martillo. Los peces también, si sabes escuchar."],
+			"ko_kr": ["낚싯대는 바늘이 좋아야 쓸모가 있죠. 저는 아주 좋은 바늘을 벼립니다.", "망치 아래의 금속마다 저마다의 리듬이 있어요. 잘 들어보면 물고기에게도 리듬이 있죠."],
+			"zh_cn": ["鱼竿好不好全看鱼钩，而我能打出非常好的鱼钩。", "每种金属在锤下都有自己的节奏。仔细听的话，鱼也有它们的节奏。"],
+			"th_th": ["คันเบ็ดจะดีแค่ไหนก็ขึ้นอยู่กับเบ็ด และฉันตีเบ็ดได้ดีมาก", "โลหะทุกชนิดมีจังหวะของมันใต้ค้อน ปลาก็มีเหมือนกัน ถ้าตั้งใจฟัง"]
+		},
+		"winemaker": {
+			"en_us": ["Wine needs good barrels, and good barrels need good hoops. Bring me your broken ones.", "Vines grow slowly, but a sharp pruning knife makes the work go faster."],
+			"pt_br": ["Vinho pede bons barris, e bons barris pedem bons aros. Traga os seus quebrados.", "Videiras crescem devagar, mas uma tesoura de poda afiada deixa o trabalho mais rápido."],
+			"fr_fr": ["Le vin a besoin de bons fûts, et les bons fûts ont besoin de bons cerclages. Apportez-moi les cassés.", "Les vignes poussent lentement, mais un sécateur bien aiguisé accélère le travail."],
+			"es_es": ["El vino necesita buenos barriles, y los buenos barriles necesitan buenos aros. Tráeme los rotos.", "Las vides crecen despacio, pero una podadera afilada acelera el trabajo."],
+			"ko_kr": ["와인에는 좋은 통이 필요하고, 좋은 통에는 좋은 테가 필요합니다. 부서진 건 가져오세요.", "포도나무는 천천히 자라지만, 날카로운 전정 가위가 있으면 일이 빨라집니다."],
+			"zh_cn": ["酿酒需要好酒桶，好酒桶又需要好箍。坏了的拿来给我吧。", "葡萄藤长得慢，但锋利的修枝剪能让活儿快些。"],
+			"th_th": ["ไวน์ต้องใช้ถังดีๆ และถังดีต้องใช้ห่วงดีๆ เอาถังที่พังมาให้ฉันได้เลย", "เถาองุ่นโตช้า แต่กรรไกรตัดแต่งที่คมจะทำให้งานเร็วขึ้น"]
+		},
+		"cook": {
+			"en_us": ["A good cleaver is the cook's best friend. Bring me yours when it needs an edge.", "Heat is a tool like any other. Keep your pans well made and your food will follow."],
+			"pt_br": ["Um bom cutelo é o melhor amigo do cozinheiro. Traga o seu quando precisar de fio.", "O calor é uma ferramenta como qualquer outra. Frigideiras bem feitas fazem a comida render."],
+			"fr_fr": ["Un bon couperet est le meilleur ami du cuisinier. Apportez le vôtre quand il a besoin d'un fil.", "La chaleur est un outil comme un autre. Des poêles bien faites rendent la cuisine meilleure."],
+			"es_es": ["Un buen cuchillo de carnicero es el mejor amigo del cocinero. Tráeme el tuyo cuando necesite filo.", "El calor es una herramienta como cualquier otra. Sartenes bien hechas hacen buena la comida."],
+			"ko_kr": ["좋은 식칼은 요리사의 가장 좋은 친구죠. 날이 무뎌지면 가져오세요.", "불도 다른 도구와 다를 게 없어요. 좋은 팬을 쓰면 음식도 따라옵니다."],
+			"zh_cn": ["好菜刀是厨师最好的朋友。刃口钝了就拿来给我。", "火和其他工具一样也是工具。锅做得好，菜自然也好。"],
+			"th_th": ["มีดดีๆ คือเพื่อนที่ดีที่สุดของพ่อครัว ถ้าคมเริ่มทื่อก็เอามาให้ฉัน", "ไฟก็เป็นเครื่องมือเหมือนกัน กระทะที่ทำดีๆ ทำให้อาหารอร่อยตามไปด้วย"]
+		}
+	},
+	"carpenter": {
+		"farmer": {
+			"en_us": ["Hey, a new barn will keep your harvest dry. Tell me where you want it.", "Good planks keep the rain off your crops. Let me know when the storehouse needs work."],
+			"pt_br": ["Ei, um celeiro novo vai manter sua colheita seca. Me diga onde você quer.", "Boas tábuas mantêm a chuva longe da plantação. Me avise quando o depósito precisar de conserto."],
+			"fr_fr": ["Hé, une nouvelle grange gardera votre récolte au sec. Dites-moi où vous la voulez.", "De bonnes planches protègent vos cultures de la pluie. Dites-moi quand le grenier a besoin de réparations."],
+			"es_es": ["Oye, un granero nuevo mantendrá tu cosecha seca. Dime dónde lo quieres.", "Buenas tablas mantienen la lluvia lejos de tus cultivos. Avísame cuando el almacén necesite arreglos."],
+			"ko_kr": ["이봐요, 새 헛간이 있으면 수확물이 젖지 않아요. 어디에 세울지 알려주세요.", "좋은 널빤지는 빗물로부터 작물을 지켜줘요. 창고에 손볼 데가 생기면 말해 주세요."],
+			"zh_cn": ["嘿，新谷仓能让收成保持干燥。告诉我想建在哪儿。", "好木板能让雨水远离庄稼。仓库需要修的时候告诉我。"],
+			"th_th": ["เฮ้ ยุ้งฉางใหม่จะช่วยให้ผลผลิตของคุณแห้ง บอกฉันว่าอยากได้ตรงไหน", "กระดานดีๆ ช่วยกันฝนไม่ให้ถึงพืชผล ถ้าโรงเก็บของต้องซ่อม บอกฉันได้เลย"]
+		},
+		"rancher": {
+			"en_us": ["A pen should be built for the animal, not for the builder. I can do both.", "Stalls and troughs are my favorite jobs. Tell me what your herd needs."],
+			"pt_br": ["Um cercado deve ser feito para o animal, não para quem constrói. Consigo fazer as duas coisas.", "Baias e cochos são meus trabalhos favoritos. Me diga do que seu rebanho precisa."],
+			"fr_fr": ["Un enclos doit être conçu pour l'animal, pas pour le constructeur. Je sais faire les deux.", "Les stalles et les abreuvoirs sont mes travaux préférés. Dites-moi ce dont votre troupeau a besoin."],
+			"es_es": ["Un corral debe construirse para el animal, no para el constructor. Puedo hacer las dos cosas.", "Los establos y los bebederos son mis trabajos favoritos. Dime qué necesita tu rebaño."],
+			"ko_kr": ["울타리는 짓는 사람이 아니라 동물을 위해 만들어야 해요. 둘 다 잘 맞출 수 있어요.", "마구간과 여물통이 제가 제일 좋아하는 일이에요. 가축에게 뭐가 필요한지 알려주세요."],
+			"zh_cn": ["围栏应该为动物而建，而不是为建造的人。这两点我都能做到。", "马厩和食槽是我最喜欢的活儿。告诉我你的畜群需要什么。"],
+			"th_th": ["คอกควรสร้างให้สัตว์ ไม่ใช่ให้คนสร้าง ฉันทำได้ทั้งสองอย่าง", "คอกม้าและรางอาหารเป็นงานที่ฉันชอบที่สุด บอกมาว่าฝูงของคุณต้องการอะไร"]
+		},
+		"fisher": {
+			"en_us": ["A dock that stays dry is a dock that lasts. Want me to look at yours?", "The water always wins in the end, so build the pier with that in mind."],
+			"pt_br": ["Um píer que fica seco é um píer que dura. Quer que eu dê uma olhada no seu?", "A água sempre vence no fim, então construa o cais pensando nisso."],
+			"fr_fr": ["Un ponton qui reste sec dure longtemps. Voulez-vous que je jette un œil au vôtre ?", "L'eau gagne toujours à la fin, alors construisez le quai en gardant cela à l'esprit."],
+			"es_es": ["Un muelle que se mantiene seco es un muelle que dura. ¿Quieres que mire el tuyo?", "El agua siempre gana al final, así que construye el muelle pensando en eso."],
+			"ko_kr": ["마르게 유지되는 부두가 오래 갑니다. 제가 한번 봐드릴까요?", "결국 물이 이기니까, 그걸 생각하며 부두를 지으세요."],
+			"zh_cn": ["不被水淹的码头才经久耐用。要不要我帮你看看你的？", "最后总是水赢，所以建码头时要把这点记在心里。"],
+			"th_th": ["ท่าเรือที่แห้งอยู่เสมอคือท่าเรือที่ทนทาน อยากให้ฉันดูของคุณไหม", "สุดท้ายน้ำก็เป็นฝ่ายชนะเสมอ ดังนั้นสร้างท่าเทียบเรือโดยคิดเรื่องนี้ไว้ด้วย"]
+		},
+		"winemaker": {
+			"en_us": ["A cellar needs to stay cool and dark. I know how to build one that does.", "Trellises hold the vines up, and a good trellis outlasts a dozen harvests."],
+			"pt_br": ["Uma adega precisa ficar fresca e escura. Sei construir uma que fique.", "Treliças sustentam as videiras, e uma boa treliça dura mais que uma dúzia de colheitas."],
+			"fr_fr": ["Une cave doit rester fraîche et sombre. Je sais en construire une comme ça.", "Les treillages soutiennent les vignes, et un bon treillage dure plus d'une douzaine de récoltes."],
+			"es_es": ["Una bodega tiene que mantenerse fresca y oscura. Sé construir una así.", "Los enrejados sostienen las vides, y un buen enrejado dura más de una docena de cosechas."],
+			"ko_kr": ["저장고는 서늘하고 어두워야 해요. 그런 저장고를 지을 줄 알아요.", "덩굴을 받치는 격자는 좋은 것이면 열 번의 수확도 버텨요."],
+			"zh_cn": ["酒窖要保持阴凉和黑暗。我知道怎么建一个这样的。", "葡萄架支撑着藤蔓，好的葡萄架能用过十几次收获。"],
+			"th_th": ["ห้องใต้ดินสำหรับไวน์ต้องเย็นและมืด ฉันรู้วิธีสร้างแบบนั้น", "ค้างรับเถาองุ่นช่วยพยุงเถา ค้างดีๆ ใช้ได้เป็นสิบฤดูเก็บเกี่ยว"]
+		},
+		"cook": {
+			"en_us": ["A kitchen counter should be built for your hands, not for mine. Tell me your height.", "Good shelves keep the spices dry and the pantry tidy. Want a new one?"],
+			"pt_br": ["Uma bancada deve ser feita para as suas mãos, não para as minhas. Me diga sua altura.", "Boas prateleiras mantêm os temperos secos e a despensa organizada. Quer uma nova?"],
+			"fr_fr": ["Un plan de travail doit être fait pour vos mains, pas pour les miennes. Dites-moi votre taille.", "De bonnes étagères gardent les épices au sec et le garde-manger en ordre. Vous en voulez une nouvelle ?"],
+			"es_es": ["Una encimera debe hacerse para tus manos, no para las mías. Dime tu altura.", "Buenas estanterías mantienen las especias secas y la despensa ordenada. ¿Quieres una nueva?"],
+			"ko_kr": ["조리대는 제 손이 아니라 요리하는 분의 손에 맞춰야 해요. 키를 알려주세요.", "좋은 선반은 향신료를 건조하게 지키고 식료품실을 정돈해 줘요. 새로 하나 만들까요?"],
+			"zh_cn": ["操作台应该按做饭的人来建，而不是按我的手。告诉我你的身高。", "好的架子能让香料保持干燥，储藏室也整齐。要不要换个新的？"],
+			"th_th": ["เคาน์เตอร์ครัวควรสร้างให้มือของคุณ ไม่ใช่มือของฉัน บอกความสูงของคุณมาหน่อย", "ชั้นวางดีๆ ช่วยให้เครื่องเทศแห้งและตู้กับข้าวเป็นระเบียบ อยากได้อันใหม่ไหม"]
+		}
+	},
+	"fisher": {
+		"farmer": {
+			"en_us": ["Do you ever wonder if the seeds mind the rain? I think they like it, a little.", "The soil and the water are always talking. You just have to hush and listen."],
+			"pt_br": ["Será que as sementes se importam com a chuva? Acho que gostam um pouquinho.", "A terra e a água estão sempre conversando. Basta ficar quieto e ouvir."],
+			"fr_fr": ["Vous êtes-vous déjà demandé si les graines aiment la pluie ? Je crois qu'elles l'aiment un peu.", "La terre et l'eau se parlent sans arrêt. Il suffit de se taire et d'écouter."],
+			"es_es": ["¿Alguna vez te preguntaste si las semillas se molestan con la lluvia? Creo que les gusta un poco.", "La tierra y el agua siempre están hablando. Solo hay que callarse y escuchar."],
+			"ko_kr": ["씨앗도 비를 싫어할까요? 조금은 좋아하는 것 같아요.", "흙과 물은 늘 이야기를 나누고 있어요. 조용히 귀 기울이기만 하면 돼요."],
+			"zh_cn": ["你有没有想过，种子会不会讨厌下雨？我觉得它们多少有点喜欢。", "土地和水一直在说话。你只需要安静下来听。"],
+			"th_th": ["เคยสงสัยไหมว่าเมล็ดพันธุ์ไม่ชอบฝนหรือเปล่า ฉันว่ามันชอบนิดหน่อยนะ", "ดินกับน้ำคุยกันอยู่ตลอด แค่เงียบแล้วฟังก็พอ"]
+		},
+		"rancher": {
+			"en_us": ["Animals and water have a lot in common. Both need space and both are never still.", "I like the way a calm animal breathes, the same way a calm fish moves."],
+			"pt_br": ["Animais e água têm muito em comum. Os dois precisam de espaço e nunca estão parados.", "Gosto do jeito que um animal calmo respira, do mesmo jeito que um peixe calmo se move."],
+			"fr_fr": ["Les animaux et l'eau ont beaucoup en commun. Les deux ont besoin d'espace et ne restent jamais immobiles.", "J'aime la façon dont un animal calme respire, comme un poisson calme se déplace."],
+			"es_es": ["Los animales y el agua tienen mucho en común. Ambos necesitan espacio y nunca están quietos.", "Me gusta cómo respira un animal tranquilo, igual que se mueve un pez tranquilo."],
+			"ko_kr": ["동물과 물은 닮은 점이 많아요. 둘 다 공간이 필요하고 가만히 있는 법이 없죠.", "차분한 동물이 숨 쉬는 모습이 좋아요. 차분한 물고기가 헤엄치는 모습과 똑같아요."],
+			"zh_cn": ["动物和水有很多共同点。它们都需要空间，也从不停息。", "我喜欢安静的动物呼吸的样子，就像安静的鱼游动的样子。"],
+			"th_th": ["สัตว์กับน้ำมีอะไรคล้ายกันมาก ทั้งคู่ต้องการพื้นที่และไม่เคยหยุดนิ่ง", "ฉันชอบดูสัตว์ที่สงบหายใจ เหมือนกับปลาที่สงบว่ายน้ำ"]
+		},
+		"fisher": {
+			"en_us": ["Sneep snorp... Sneep snorp... The sound of a good catch is the best song I know.", "Out on the water, the line tells you everything before the fish does."],
+			"pt_br": ["Sneep snorp... Sneep snorp... O som de uma boa pesca é a melhor música que conheço.", "No meio da água, a linha conta tudo antes do peixe."],
+			"fr_fr": ["Sneep snorp... Sneep snorp... Le bruit d'une bonne prise est la plus belle chanson que je connaisse.", "En pleine eau, la ligne vous dit tout avant le poisson."],
+			"es_es": ["Sneep snorp... Sneep snorp... El sonido de una buena pesca es la mejor canción que conozco.", "En el agua, el sedal te cuenta todo antes que el pez."],
+			"ko_kr": ["스니프 스노프... 스니프 스노프... 좋은 입질 소리는 제가 아는 가장 좋은 노래예요.", "물 위에서는 물고기보다 낚싯줄이 먼저 모든 걸 알려줘요."],
+			"zh_cn": ["嘶普 嗦普……嘶普 嗦普……好鱼上钩的声音是我知道的最美的歌。", "在水面上，鱼线会先于鱼告诉你一切。"],
+			"th_th": ["สเนป สนอร์ป... สเนป สนอร์ป... เสียงปลาติดเบ็ดคือเพลงที่ไพเราะที่สุดที่ฉันรู้จัก", "กลางทะเลสาบ สายเบ็ดจะบอกทุกอย่างก่อนที่ปลาจะบอก"]
+		},
+		"winemaker": {
+			"en_us": ["Grapes and fish both need the right water. I wonder which of them is more fussy.", "A river and a vineyard both smell of the season. I like to sit between them."],
+			"pt_br": ["Uvas e peixes precisam da água certa. Fico imaginando qual dos dois é mais exigente.", "Rio e vinhedo têm cheiro de estação. Gosto de ficar entre os dois."],
+			"fr_fr": ["Raisins et poissons ont besoin de la bonne eau. Je me demande lequel est le plus difficile.", "Une rivière et un vignoble sentent tous deux la saison. J'aime rester entre les deux."],
+			"es_es": ["Las uvas y los peces necesitan el agua adecuada. Me pregunto cuál de los dos es más exigente.", "Un río y un viñedo huelen a la estación. Me gusta quedarme entre ambos."],
+			"ko_kr": ["포도와 물고기 모두 알맞은 물이 필요하죠. 둘 중 어느 쪽이 더 까다로울지 궁금해요.", "강과 포도밭은 둘 다 계절 냄새가 나요. 저는 그 사이에 앉아 있는 게 좋아요."],
+			"zh_cn": ["葡萄和鱼都需要合适的水。我好奇它们俩谁更挑剔。", "河流和葡萄园都带着季节的气味。我喜欢坐在它们中间。"],
+			"th_th": ["องุ่นและปลาต่างต้องการน้ำที่เหมาะสม ฉันสงสัยว่าอันไหนจู้จี้กว่ากัน", "แม่น้ำกับไร่องุ่นต่างมีกลิ่นของฤดูกาล ฉันชอบนั่งอยู่ตรงกลางระหว่างสองอย่างนี้"]
+		},
+		"cook": {
+			"en_us": ["Fresh catch on the grill is my favorite kind of supper. Simple and honest.", "A good fish needs very little. Salt, heat, and a little patience."],
+			"pt_br": ["Peixe fresco na brasa é meu jantar favorito. Simples e honesto.", "Um bom peixe precisa de muito pouco. Sal, calor e um pouco de paciência."],
+			"fr_fr": ["Une prise fraîche sur le gril, c'est mon dîner préféré. Simple et honnête.", "Un bon poisson demande très peu. Du sel, de la chaleur et un peu de patience."],
+			"es_es": ["Una pesca fresca a la parrilla es mi cena favorita. Simple y honesta.", "Un buen pescado necesita muy poco. Sal, calor y un poco de paciencia."],
+			"ko_kr": ["갓 잡은 생선을 석쇠에 굽는 게 제일 좋아하는 저녁이에요. 단순하고 정직하죠.", "좋은 생선은 거의 아무것도 필요 없어요. 소금, 불, 그리고 약간의 인내심이면 충분해요."],
+			"zh_cn": ["新鲜的鱼放在烤架上，是我最喜欢的晚餐。简单又实在。", "好鱼几乎不需要什么。盐、火，再加一点耐心就够了。"],
+			"th_th": ["ปลาสดย่างบนเตาคือมื้อเย็นที่ฉันชอบที่สุด เรียบง่ายและตรงไปตรงมา", "ปลาดีแทบไม่ต้องการอะไรมาก มีเกลือ ไฟ และความอดทนนิดหน่อยก็พอ"]
+		}
+	},
+	"librarian": {
+		"farmer": {
+			"en_us": ["Your harvest ledgers are a mess, and I say that with love. Bring them and we will sort them out.", "A good farmer keeps good records. Each seed you plant should have a line in a book."],
+			"pt_br": ["Seus registros de colheita estão uma bagunça, e digo isso com carinho. Traga e organizamos.", "Um bom agricultor mantém bons registros. Cada semente plantada deveria ter uma linha num livro."],
+			"fr_fr": ["Vos registres de récolte sont un désordre, je le dis avec affection. Apportez-les et nous les trierons.", "Un bon fermier tient de bons registres. Chaque semence plantée mérite une ligne dans un carnet."],
+			"es_es": ["Tus registros de cosecha están hechos un desastre, y lo digo con cariño. Tráelos y los ordenamos.", "Un buen granjero lleva buenos registros. Cada semilla plantada debería tener una línea en un libro."],
+			"ko_kr": ["수확 장부가 엉망이에요, 애정을 담아 하는 말이에요. 가져오면 같이 정리해요.", "좋은 농부는 기록도 잘해요. 심은 씨앗마다 책에 한 줄씩 남겨 두면 좋아요."],
+			"zh_cn": ["你的收成账本乱得很，我是带着善意说的。拿来吧，我们一起整理。", "好农夫会做好记录。每一颗种下的种子，都该在书里有一行记载。"],
+			"th_th": ["สมุดบันทึกการเก็บเกี่ยวของคุณยุ่งเหยิงมาก พูดด้วยความหวังดีนะ เอามาแล้วเราจัดเรียงกัน", "ชาวไร่ที่ดีบันทึกข้อมูลดี เมล็ดพันธุ์ทุกเมล็ดที่ปลูกควรมีบรรทัดหนึ่งในสมุด"]
+		},
+		"rancher": {
+			"en_us": ["Keep a list of your animals, their names, and their birthdays. You will thank me later.", "A well-kept herd record prevents a lot of lost sheep."],
+			"pt_br": ["Mantenha uma lista dos seus animais, com nomes e datas de nascimento. Você vai me agradecer depois.", "Um registro bem cuidado do rebanho evita muitas ovelhas perdidas."],
+			"fr_fr": ["Tenez une liste de vos animaux, avec leurs noms et leurs dates de naissance. Vous me remercierez plus tard.", "Un registre de troupeau bien tenu évite bien des moutons égarés."],
+			"es_es": ["Lleva una lista de tus animales, con sus nombres y fechas de nacimiento. Me lo agradecerás después.", "Un registro del rebaño bien llevado evita muchas ovejas perdidas."],
+			"ko_kr": ["가축의 이름과 생일을 목록으로 적어 두세요. 나중에 고마워하실 거예요.", "잘 정리된 가축 기록은 잃어버리는 양을 많이 줄여줘요."],
+			"zh_cn": ["把你的动物、名字和生日列个清单。以后你会感谢我的。", "整理好的畜群记录能避免很多走失的羊。"],
+			"th_th": ["จดรายชื่อสัตว์ของคุณ พร้อมชื่อและวันเกิด คุณจะขอบคุณฉันทีหลัง", "บันทึกฝูงที่จัดการดีช่วยป้องกันแกะหายไปได้เยอะ"]
+		},
+		"fisher": {
+			"en_us": ["Every fish deserves a proper record. Species, size, and where you caught it.", "Did you know some books are about the sea? I can point you to a few."],
+			"pt_br": ["Todo peixe merece um registro direito. Espécie, tamanho e onde foi pescado.", "Sabia que alguns livros falam do mar? Posso indicar alguns."],
+			"fr_fr": ["Chaque poisson mérite un registre en bonne et due forme. Espèce, taille et lieu de pêche.", "Saviez-vous que certains livres parlent de la mer ? Je peux vous en indiquer quelques-uns."],
+			"es_es": ["Cada pez merece un registro como es debido. Especie, tamaño y dónde lo pescaste.", "¿Sabías que algunos libros hablan del mar? Puedo recomendarte algunos."],
+			"ko_kr": ["물고기도 제대로 된 기록을 받을 자격이 있어요. 종류, 크기, 잡은 장소를 적어 두세요.", "바다에 관한 책도 있다는 거 아세요? 몇 권 추천해 드릴 수 있어요."],
+			"zh_cn": ["每条鱼都值得一份正式的记录。品种、大小，还有在哪里钓到的。", "你知道有些书是讲海洋的吗？我可以给你推荐几本。"],
+			"th_th": ["ปลาทุกตัวควรมีบันทึกที่ถูกต้อง ชนิด ขนาด และที่ที่จับได้", "รู้ไหมว่ามีหนังสือเกี่ยวกับทะเลด้วย ฉันแนะนำให้ได้หลายเล่ม"]
+		},
+		"winemaker": {
+			"en_us": ["A vintage is a story, and stories belong on the shelves. Keep your notes.", "Quiet, cool, and dry. That is how I keep the books, and how a cellar should be too."],
+			"pt_br": ["Uma safra é uma história, e histórias pertencem às estantes. Guarde suas anotações.", "Silêncio, frescor e secura. É assim que cuido dos livros, e é assim que uma adega deveria ser."],
+			"fr_fr": ["Un millésime est une histoire, et les histoires ont leur place sur les étagères. Gardez vos notes.", "Calme, frais et sec. C'est ainsi que je garde mes livres, et c'est ainsi que doit être une cave."],
+			"es_es": ["Una cosecha es una historia, y las historias pertenecen a los estantes. Guarda tus notas.", "Silencio, frescor y sequedad. Así cuido mis libros, y así debería ser una bodega."],
+			"ko_kr": ["빈티지도 하나의 이야기예요. 이야기는 책장에 있어야 하죠. 메모를 잘 보관하세요.", "조용하고 서늘하고 건조하게. 제가 책을 보관하는 방식이고, 저장고도 그래야 해요."],
+			"zh_cn": ["每个年份都是一个故事，而故事应该放在书架上。把你的笔记留好。", "安静、阴凉、干燥。我保存书籍就是这样，酒窖也应当如此。"],
+			"th_th": ["ปีที่ผลิตไวน์คือเรื่องราวหนึ่ง และเรื่องราวควรอยู่บนชั้นหนังสือ เก็บบันทึกของคุณไว้ให้ดี", "เงียบ เย็น และแห้ง นั่นคือวิธีที่ฉันดูแลหนังสือ และห้องใต้ดินก็ควรเป็นแบบนั้น"]
+		},
+		"cook": {
+			"en_us": ["A recipe written down is a recipe that survives. Write yours before it fades.", "Keep your pantry labeled. I can tell you where everything is with just a glance."],
+			"pt_br": ["Uma receita anotada é uma receita que sobrevive. Escreva a sua antes que ela se perca.", "Mantenha a despensa etiquetada. Eu consigo dizer onde está cada coisa só de olhar."],
+			"fr_fr": ["Une recette écrite est une recette qui survit. Écrivez la vôtre avant qu'elle ne s'efface.", "Étiquetez votre garde-manger. Je sais où est chaque chose rien qu'en jetant un coup d'œil."],
+			"es_es": ["Una receta escrita es una receta que sobrevive. Escribe la tuya antes de que se pierda.", "Etiqueta tu despensa. Puedo decirte dónde está cada cosa con solo mirar."],
+			"ko_kr": ["적어 둔 레시피는 살아남아요. 흐려지기 전에 자신의 레시피를 적어 두세요.", "식료품실에 라벨을 붙여 두세요. 한눈에 어디에 뭐가 있는지 알 수 있게요."],
+			"zh_cn": ["写下来的菜谱才能流传下去。趁它还没模糊之前，把你的写下来。", "给储藏室贴上标签。我一眼就能说出每样东西在哪儿。"],
+			"th_th": ["สูตรที่เขียนไว้คือสูตรที่อยู่รอด เขียนของคุณไว้ก่อนที่มันจะเลือนหาย", "ติดป้ายกำกับในตู้กับข้าวของคุณไว้ ฉันดูแค่แวบเดียวก็บอกได้ว่าของแต่ละอย่างอยู่ที่ไหน"]
+		}
+	},
+	"market": {
+		"farmer": {
+			"en_us": ["Every crop has a price, and every price has a story. Yours is looking good this season.", "Come by when the stalls are busy. A good farmer sells well, and I like to see that."],
+			"pt_br": ["Toda colheita tem um preço, e todo preço tem uma história. A sua está com boa cara nesta estação.", "Passe por aqui quando as barracas estiverem cheias. Um bom agricultor vende bem, e gosto de ver isso."],
+			"fr_fr": ["Chaque récolte a un prix, et chaque prix a une histoire. La vôtre a bonne mine cette saison.", "Passez quand les étals sont animés. Un bon fermier vend bien, et j'aime voir ça."],
+			"es_es": ["Cada cosecha tiene un precio, y cada precio tiene una historia. La tuya pinta muy bien esta temporada.", "Pásate cuando los puestos estén llenos. Un buen granjero vende bien, y me gusta verlo."],
+			"ko_kr": ["모든 작물에는 값이 있고, 모든 값에는 사연이 있죠. 이번 시즌 당신 작물이 좋아 보이네요.", "가판대가 붐빌 때 들르세요. 잘 파는 농부를 보는 건 즐거운 일이에요."],
+			"zh_cn": ["每种作物都有价格，每个价格背后都有故事。这个季节你的收成看起来很不错。", "摊位忙的时候过来看看。好农夫卖得好，我喜欢看到这样的情形。"],
+			"th_th": ["ทุกพืชผลมีราคา และทุกราคามีเรื่องราว ผลผลิตของคุณดูดีในฤดูนี้", "แวะมาตอนแผงคึกคัก ชาวไร่ที่ดีขายได้ดี และฉันชอบเห็นแบบนั้น"]
+		},
+		"rancher": {
+			"en_us": ["A fine animal sells itself, but a good story sells it twice. Keep your herd well fed.", "Wool, milk, and meat all find a buyer here. Bring me whatever your animals give."],
+			"pt_br": ["Um bom animal se vende sozinho, mas uma boa história o vende duas vezes. Mantenha o rebanho bem alimentado.", "Lã, leite e carne encontram comprador aqui. Traga o que seus animais derem."],
+			"fr_fr": ["Un bel animal se vend tout seul, mais une bonne histoire le vend deux fois. Gardez votre troupeau bien nourri.", "La laine, le lait et la viande trouvent tous preneur ici. Apportez ce que vos animaux donnent."],
+			"es_es": ["Un buen animal se vende solo, pero una buena historia lo vende dos veces. Mantén tu rebaño bien alimentado.", "La lana, la leche y la carne encuentran comprador aquí. Trae lo que den tus animales."],
+			"ko_kr": ["좋은 가축은 저절로 팔리지만, 좋은 이야기는 두 번 팔아줘요. 가축은 잘 먹여 주세요.", "양털, 우유, 고기 모두 여기서 임자를 만나요. 가축이 주는 건 뭐든 가져오세요."],
+			"zh_cn": ["好牲口自己就能卖出去，而好故事能让它卖两次。让畜群吃饱。", "羊毛、牛奶、肉在这里都能找到买家。你的动物产出什么就拿来吧。"],
+			"th_th": ["สัตว์ดีขายตัวเองได้ แต่เรื่องเล่าดีขายมันได้สองครั้ง เลี้ยงฝูงให้อิ่มเสมอ", "ขนแกะ นม และเนื้อ ที่นี่มีคนซื้อหมด เอาอะไรก็ได้ที่สัตว์ของคุณให้มา"]
+		},
+		"fisher": {
+			"en_us": ["Fresh fish is the quickest sale in the market. Bring me the best of your catch.", "Some people sell fish. Others sell the story of the fish. I prefer the second."],
+			"pt_br": ["Peixe fresco é a venda mais rápida do mercado. Traga o melhor da sua pesca.", "Tem gente que vende peixe. Outros vendem a história do peixe. Eu prefiro a segunda."],
+			"fr_fr": ["Le poisson frais est la vente la plus rapide du marché. Apportez le meilleur de votre prise.", "Certains vendent du poisson. D'autres vendent l'histoire du poisson. Je préfère la seconde."],
+			"es_es": ["El pescado fresco es la venta más rápida del mercado. Trae lo mejor de tu pesca.", "Hay quien vende pescado. Otros venden la historia del pescado. Yo prefiero lo segundo."],
+			"ko_kr": ["신선한 생선은 시장에서 가장 빨리 팔리는 물건이에요. 잡은 것 중 가장 좋은 걸 가져오세요.", "생선을 파는 사람은 많아요. 생선 이야기를 파는 사람도 있죠. 저는 후자가 더 좋아요."],
+			"zh_cn": ["新鲜的鱼是市场上卖得最快的东西。把你渔获里最好的带来。", "有人卖鱼，有人卖鱼的故事。我更喜欢后者。"],
+			"th_th": ["ปลาสดคือของที่ขายเร็วที่สุดในตลาด เอาปลาที่ดีที่สุดที่จับได้มาให้ฉัน", "มีคนขายปลา และมีคนขายเรื่องราวของปลา ฉันชอบแบบหลังมากกว่า"]
+		},
+		"winemaker": {
+			"en_us": ["A bottle of good wine is a conversation starter. Yours could start a few tonight.", "Customers come for the grapes and stay for the glass. Let us put your vintage on the counter."],
+			"pt_br": ["Uma boa garrafa de vinho puxa conversa. A sua pode puxar várias esta noite.", "Os clientes vêm pelas uvas e ficam pela taça. Vamos colocar sua safra no balcão."],
+			"fr_fr": ["Une bonne bouteille de vin lance la conversation. La vôtre pourrait en lancer plusieurs ce soir.", "Les clients viennent pour les raisins et restent pour le verre. Mettons votre millésime au comptoir."],
+			"es_es": ["Una buena botella de vino inicia conversaciones. La tuya podría iniciar varias esta noche.", "Los clientes vienen por las uvas y se quedan por la copa. Pongamos tu cosecha en el mostrador."],
+			"ko_kr": ["좋은 와인 한 병은 대화를 시작하게 해요. 당신의 와인은 오늘 밤 여러 대화를 시작할 수 있겠어요.", "손님은 포도를 보러 왔다가 잔에 머물러요. 당신의 빈티지를 카운터에 올려 봐요."],
+			"zh_cn": ["一瓶好酒能引出话题。你的酒今晚可能会引出好几段对话。", "客人为葡萄而来，因为一杯酒而留下。把你的年份酒摆上柜台吧。"],
+			"th_th": ["ไวน์ดีหนึ่งขวดเป็นจุดเริ่มต้นของบทสนทนา ไวน์ของคุณอาจเริ่มได้หลายบทสนทนาคืนนี้", "ลูกค้ามาเพราะองุ่นและอยู่ต่อเพราะแก้ว เอาไวน์รุ่นของคุณมาวางบนเคาน์เตอร์เถอะ"]
+		},
+		"cook": {
+			"en_us": ["A hot meal sells better than anything in this market. Your cooking deserves a stall.", "Good food travels by word of mouth. I can help you spread the word."],
+			"pt_br": ["Uma refeição quente vende melhor do que qualquer coisa deste mercado. Sua comida merece uma barraca.", "Boa comida se espalha de boca em boca. Posso ajudar você a espalhar a notícia."],
+			"fr_fr": ["Un plat chaud se vend mieux que tout le reste de ce marché. Votre cuisine mérite un étal.", "La bonne cuisine se répand de bouche à oreille. Je peux vous aider à faire passer le mot."],
+			"es_es": ["Una comida caliente vende mejor que cualquier cosa de este mercado. Tu cocina merece un puesto.", "La buena comida se difunde de boca en boca. Puedo ayudarte a correr la voz."],
+			"ko_kr": ["이 시장에서 따뜻한 음식만큼 잘 팔리는 건 없어요. 당신의 요리에는 가판대가 어울려요.", "맛있는 음식은 입소문을 타고 퍼지죠. 소문 내는 걸 제가 도와드릴 수 있어요."],
+			"zh_cn": ["在这个市场里，一顿热饭卖得比什么都好。你的厨艺值得一个摊位。", "好吃的东西靠口耳相传。我可以帮你把名声传出去。"],
+			"th_th": ["อาหารร้อนๆ ขายดีกว่าทุกอย่างในตลาดนี้ ฝีมือทำอาหารของคุณสมควรมีแผงขาย", "อาหารอร่อยกระจายไปด้วยการบอกต่อ ฉันช่วยกระจายข่าวให้ได้"]
+		}
+	},
+	"shepherd": {
+		"farmer": {
+			"en_us": ["Your crops are growing so nicely! Did you talk to them today? They do love it.", "A field full of green makes me smile. Keep up the good work, friend."],
+			"pt_br": ["Sua plantação está crescendo tão bonita! Você conversou com ela hoje? Elas adoram.", "Um campo cheio de verde me faz sorrir. Continue assim, amigo."],
+			"fr_fr": ["Vos cultures poussent si bien ! Vous leur avez parlé aujourd'hui ? Elles adorent ça.", "Un champ plein de vert me fait sourire. Continuez comme ça, mon ami."],
+			"es_es": ["¡Tus cultivos crecen tan bien! ¿Les hablaste hoy? Les encanta.", "Un campo lleno de verde me saca una sonrisa. Sigue así, amigo."],
+			"ko_kr": ["작물이 정말 잘 자라고 있어요! 오늘 작물에게 말을 걸어 줬나요? 좋아한답니다.", "초록으로 가득한 밭을 보면 웃음이 나요. 계속 그렇게 잘하세요, 친구."],
+			"zh_cn": ["你的庄稼长得真好！今天有没有跟它们说说话？它们可喜欢了。", "满眼的绿色让我忍不住笑。继续加油，朋友。"],
+			"th_th": ["พืชผลของคุณโตดีจริงๆ วันนี้คุยกับมันบ้างไหม มันชอบมากเลยนะ", "ทุ่งที่เขียวขจีทำให้ฉันยิ้ม สู้ต่อไปนะเพื่อน"]
+		},
+		"rancher": {
+			"en_us": ["Your animals are lucky to have you. Give them a good name, they will remember it.", "I can always tell when a flock is happy. The lambs run in circles."],
+			"pt_br": ["Seus animais têm sorte de ter você. Dê a eles um bom nome, eles vão lembrar.", "Sempre sei quando um rebanho está feliz. Os cordeiros correm em círculos."],
+			"fr_fr": ["Vos animaux ont de la chance de vous avoir. Donnez-leur un bon nom, ils s'en souviendront.", "Je reconnais toujours un troupeau heureux. Les agneaux tournent en rond."],
+			"es_es": ["Tus animales tienen suerte de tenerte. Ponles un buen nombre, lo recordarán.", "Siempre sé cuándo un rebaño está feliz. Los corderos corren en círculos."],
+			"ko_kr": ["당신이 있어서 가축들이 행복하겠어요. 좋은 이름을 지어 주면 기억할 거예요.", "무리가 행복한지는 금방 알 수 있어요. 어린 양들이 빙글빙글 뛰어다니거든요."],
+			"zh_cn": ["有你照顾，你的动物真幸运。给它们取个好名字，它们会记住的。", "我总能看出羊群是否快乐。小羊会绕着圈跑。"],
+			"th_th": ["สัตว์ของคุณโชคดีที่มีคุณดูแล ตั้งชื่อดีๆ ให้มัน มันจะจำได้", "ฉันดูออกเสมอว่าฝูงมีความสุขไหม ลูกแกะจะวิ่งเป็นวงกลม"]
+		},
+		"fisher": {
+			"en_us": ["Even the fish deserve a little kindness. Put them back if they are very small.", "The river is a friend to many. Take only what you need from it."],
+			"pt_br": ["Até os peixes merecem um pouco de carinho. Devolva os bem pequenos.", "O rio é amigo de muita gente. Leve só o que você precisa dele."],
+			"fr_fr": ["Même les poissons méritent un peu de gentillesse. Remettez à l'eau les très petits.", "La rivière est l'amie de beaucoup. Ne prenez que ce dont vous avez besoin."],
+			"es_es": ["Hasta los peces merecen un poco de amabilidad. Devuelve los muy pequeños.", "El río es amigo de muchos. Toma solo lo que necesites de él."],
+			"ko_kr": ["물고기에게도 약간의 친절은 필요하죠. 아주 작은 건 다시 놓아주세요.", "강은 많은 이들의 친구예요. 필요한 만큼만 가져가세요."],
+			"zh_cn": ["就连鱼也值得一点善待。太小的话，就放它回去吧。", "河流是许多人的朋友。只从它那里拿你需要的。"],
+			"th_th": ["แม้แต่ปลาก็สมควรได้รับความเมตตาเล็กน้อย ตัวที่เล็กมากก็ปล่อยกลับลงน้ำเถอะ", "แม่น้ำเป็นเพื่อนของหลายคน เอาไปเท่าที่จำเป็นเท่านั้น"]
+		},
+		"winemaker": {
+			"en_us": ["Vines like a gentle hand and a little song. Try it, you might be surprised.", "A slow grape is a happy grape. Let the sun take its time with them."],
+			"pt_br": ["Videiras gostam de mão leve e de uma cantoria baixinha. Experimente, você pode se surpreender.", "Uva que amadurece devagar fica feliz. Deixe o sol cuidar delas no seu tempo."],
+			"fr_fr": ["Les vignes aiment une main douce et une petite chanson. Essayez, vous pourriez être surpris.", "Un raisin qui mûrit lentement est un raisin heureux. Laissez le soleil prendre son temps."],
+			"es_es": ["Las vides aman una mano suave y una cancioncilla. Pruébalo, quizá te sorprenda.", "Una uva que madura despacio es una uva feliz. Deja que el sol se tome su tiempo."],
+			"ko_kr": ["포도나무는 부드러운 손과 작은 노래를 좋아해요. 한번 해보세요, 놀라실지도 몰라요.", "천천히 익는 포도가 행복한 포도예요. 햇살이 천천히 돌보게 두세요."],
+			"zh_cn": ["葡萄藤喜欢轻柔的手和一点小曲。试试看，你可能会惊讶的。", "慢慢成熟的葡萄才是快乐的葡萄。让阳光慢慢陪它们。"],
+			"th_th": ["เถาองุ่นชอบมือที่อ่อนโยนและเพลงเบาๆ ลองดูสิ คุณอาจแปลกใจ", "องุ่นที่สุกช้าคือองุ่นที่มีความสุข ปล่อยให้แสงแดดค่อยๆ ดูแลมัน"]
+		},
+		"cook": {
+			"en_us": ["Cooking for others is the best way to show you care. Make something warm today.", "A little honey in the stew never hurt anybody. Your kitchen smells lovely."],
+			"pt_br": ["Cozinhar para os outros é a melhor forma de mostrar carinho. Faça algo quentinho hoje.", "Um pouco de mel no ensopado nunca fez mal a ninguém. Sua cozinha tem um cheiro gostoso."],
+			"fr_fr": ["Cuisiner pour les autres est la meilleure façon de montrer qu'on tient à eux. Préparez quelque chose de chaud aujourd'hui.", "Un peu de miel dans le ragoût n'a jamais fait de mal à personne. Votre cuisine sent très bon."],
+			"es_es": ["Cocinar para otros es la mejor forma de demostrar cariño. Haz algo caliente hoy.", "Un poco de miel en el guiso nunca hizo daño a nadie. Tu cocina huele muy bien."],
+			"ko_kr": ["다른 사람을 위해 요리하는 게 마음을 전하는 가장 좋은 방법이에요. 오늘은 따뜻한 음식을 만들어 보세요.", "스튜에 꿀을 조금 넣는다고 해가 되진 않아요. 주방에서 좋은 냄새가 나네요."],
+			"zh_cn": ["为别人做饭是表达关心的最好方式。今天做点热乎的吧。", "炖菜里放一点蜂蜜从来伤不了谁。你的厨房闻起来真香。"],
+			"th_th": ["การทำอาหารให้คนอื่นเป็นวิธีที่ดีที่สุดในการแสดงความห่วงใย วันนี้ทำอะไรร้อนๆ สักอย่างสิ", "น้ำผึ้งนิดหน่อยในแกงไม่เคยทำร้ายใคร ครัวของคุณหอมน่ารักมาก"]
+		}
+	},
+	"trader": {
+		"farmer": {
+			"en_us": ["I'll trade you my best seeds for your best crop. Deal? Deal!", "Some things are worth more than money, and a good harvest is one of them."],
+			"pt_br": ["Troco minhas melhores sementes pela sua melhor colheita. Fechado? Fechado!", "Algumas coisas valem mais que dinheiro, e uma boa colheita é uma delas."],
+			"fr_fr": ["Je vous échange mes meilleures graines contre votre meilleure récolte. Marché conclu ? Conclu !", "Certaines choses valent plus que l'argent, et une bonne récolte en fait partie."],
+			"es_es": ["Te cambio mis mejores semillas por tu mejor cosecha. ¿Trato? ¡Trato!", "Algunas cosas valen más que el dinero, y una buena cosecha es una de ellas."],
+			"ko_kr": ["당신의 최고 작물과 제 최고 씨앗을 맞바꿉시다. 좋아요? 좋아요!", "돈보다 값진 것도 있죠. 좋은 수확도 그중 하나예요."],
+			"zh_cn": ["我拿我最好的种子换你最好的庄稼。成交？成交！", "有些东西比钱更值钱，好收成就是其中之一。"],
+			"th_th": ["ฉันจะแลกเมล็ดพันธุ์ที่ดีที่สุดของฉันกับพืชผลที่ดีที่สุดของคุณ ตกลงไหม ตกลง!", "บางอย่างมีค่ามากกว่าเงิน และการเก็บเกี่ยวที่ดีก็เป็นหนึ่งในนั้น"]
+		},
+		"rancher": {
+			"en_us": ["A healthy animal is worth more than a pile of coins. Bring me your best and let us talk.", "I can barter a fine saddle for a fine sheep. The numbers are up to you."],
+			"pt_br": ["Um animal saudável vale mais que uma pilha de moedas. Traga o seu melhor e conversamos.", "Posso trocar uma bela sela por uma bela ovelha. Os números ficam com você."],
+			"fr_fr": ["Un animal en bonne santé vaut plus qu'un tas de pièces. Apportez le meilleur et discutons.", "Je peux troquer une belle selle contre un beau mouton. Les chiffres, c'est vous qui les choisissez."],
+			"es_es": ["Un animal sano vale más que un montón de monedas. Trae lo mejor que tengas y hablemos.", "Puedo cambiar una buena silla por una buena oveja. Los números los pones tú."],
+			"ko_kr": ["건강한 가축은 동전 더미보다 값져요. 가장 좋은 놈을 데려와서 이야기해 봐요.", "좋은 안장과 좋은 양을 맞바꿀 수 있어요. 가격은 당신이 정하세요."],
+			"zh_cn": ["健康的牲口比一堆硬币更值钱。把你最好的带来，我们谈谈。", "我可以用一副好马鞍换你一只好羊。价格由你来定。"],
+			"th_th": ["สัตว์ที่แข็งแรงมีค่ามากกว่ากองเหรียญ เอาตัวที่ดีที่สุดมาแล้วเราคุยกัน", "ฉันแลกอานม้าดีๆ กับแกะดีๆ ได้ ตัวเลขนั้นคุณเป็นคนตัดสิน"]
+		},
+		"fisher": {
+			"en_us": ["A fish trade is a fine trade. You bring a catch, I bring a story, and we both leave happy.", "Some of the best deals in town start with a fishing rod on the counter."],
+			"pt_br": ["Troca de peixe é uma troca boa. Você traz a pesca, eu trago uma história, e os dois saem felizes.", "Alguns dos melhores negócios da cidade começam com uma vara de pesca no balcão."],
+			"fr_fr": ["Un échange de poisson est un bon échange. Vous apportez une prise, j'apporte une histoire, et on repart tous les deux contents.", "Certaines des meilleures affaires de la ville commencent avec une canne sur le comptoir."],
+			"es_es": ["Un trueque de pescado es buen trueque. Tú traes la pesca, yo traigo una historia, y los dos salimos contentos.", "Algunos de los mejores tratos del pueblo empiezan con una caña sobre el mostrador."],
+			"ko_kr": ["생선 물물교환은 좋은 거래예요. 당신은 잡은 걸 가져오고, 저는 이야기를 가져오고, 둘 다 기분 좋게 가요.", "마을의 좋은 거래 중 몇몇은 카운터 위의 낚싯대에서 시작하죠."],
+			"zh_cn": ["用鱼来交易是笔好买卖。你带渔获来，我带故事来，两个人都开心地走。", "镇上不少好交易，都是从柜台上的一根鱼竿开始的。"],
+			"th_th": ["การแลกปลาคือการค้าที่ดี คุณเอาปลามา ฉันเอาเรื่องเล่ามา แล้วเราจะกลับไปด้วยความสุขทั้งคู่", "ดีลดีๆ หลายอันในเมืองเริ่มจากคันเบ็ดวางอยู่บนเคาน์เตอร์"]
+		},
+		"winemaker": {
+			"en_us": ["A bottle of wine is a currency all its own. Show me yours and I'll show you mine.", "Good wine and good company, I trade for both. Name your price."],
+			"pt_br": ["Uma garrafa de vinho é uma moeda própria. Mostre a sua que eu mostro a minha.", "Bom vinho e boa companhia, eu troco por os dois. Diga seu preço."],
+			"fr_fr": ["Une bouteille de vin est une monnaie à part entière. Montrez-moi la vôtre et je vous montrerai la mienne.", "Bon vin et bonne compagnie, j'échange les deux. Fixez votre prix."],
+			"es_es": ["Una botella de vino es una moneda en sí misma. Enséñame la tuya y te enseño la mía.", "Buen vino y buena compañía, cambio las dos cosas. Pon tu precio."],
+			"ko_kr": ["와인 한 병은 그 자체로 화폐 같은 거예요. 당신 것을 보여주면 제 것도 보여드릴게요.", "좋은 와인과 좋은 동행, 둘 다 거래합니다. 가격을 말씀해 보세요."],
+			"zh_cn": ["一瓶酒本身就是一种货币。你给我看你的，我也给你看我的。", "好酒和好伴，我两样都换。你开个价吧。"],
+			"th_th": ["ไวน์หนึ่งขวดเป็นสกุลเงินในตัวมันเอง คุณให้ดูของคุณ ฉันจะให้ดูของฉัน", "ไวน์ดีและเพื่อนดี ฉันแลกได้ทั้งสองอย่าง บอกราคาของคุณมาเลย"]
+		},
+		"cook": {
+			"en_us": ["A warm meal is worth more than gold to a hungry traveler. Let's trade.", "Your recipes are worth something. Let me see if I can make them worth more."],
+			"pt_br": ["Uma refeição quente vale mais que ouro para um viajante com fome. Vamos trocar.", "Suas receitas valem alguma coisa. Deixe ver se consigo fazer elas valerem mais."],
+			"fr_fr": ["Un repas chaud vaut plus que l'or pour un voyageur affamé. Faisons un échange.", "Vos recettes valent quelque chose. Laissez-moi voir si je peux les faire valoir davantage."],
+			"es_es": ["Una comida caliente vale más que el oro para un viajero hambriento. Hagamos un trato.", "Tus recetas valen algo. Déjame ver si puedo hacer que valgan más."],
+			"ko_kr": ["배고픈 여행자에게는 따뜻한 한 끼가 금보다 값져요. 거래해 봐요.", "당신의 레시피에는 가치가 있어요. 그 가치를 더 키울 수 있을지 봐 드릴게요."],
+			"zh_cn": ["对饥饿的旅人来说，一顿热饭比金子还值钱。来换一笔吧。", "你的菜谱是有价值的。让我看看能不能让它们更值钱。"],
+			"th_th": ["สำหรับนักเดินทางที่หิว อาหารร้อนมีค่ามากกว่าทองคำ มาแลกกันเถอะ", "สูตรของคุณมีค่าอยู่แล้ว ขอดูก่อนว่าฉันทำให้มันมีค่ามากกว่านี้ได้หรือเปล่า"]
+		}
+	},
+	"witch": {
+		"farmer": {
+			"en_us": ["Oh, a farmer. The soil listens to you, dear, but only if you whisper.", "Plant something under the moon and see what grows. I always do."],
+			"pt_br": ["Ah, um agricultor. A terra escuta você, querido, mas só se você sussurrar.", "Plante algo sob a lua e veja o que nasce. Eu sempre faço isso."],
+			"fr_fr": ["Oh, un fermier. La terre vous écoute, mon cher, mais seulement si vous chuchotez.", "Plantez quelque chose sous la lune et voyez ce qui pousse. Je le fais toujours."],
+			"es_es": ["Ay, un granjero. La tierra te escucha, querido, pero solo si susurras.", "Planta algo bajo la luna y mira qué crece. Yo siempre lo hago."],
+			"ko_kr": ["아, 농부시군요. 흙은 속삭이는 목소리에만 귀를 기울여요.", "달빛 아래에 뭔가 심어 보고 무엇이 자라나 지켜보세요. 저는 늘 그렇게 해요."],
+			"zh_cn": ["哦，一个农夫。亲爱的，土地只会听你低声细语。", "在月光下种点什么，看看会长出什么来。我一直都这么做。"],
+			"th_th": ["โอ้ ชาวไร่ ดินจะฟังคุณนะที่รัก แต่ต้องกระซิบเท่านั้น", "ลองปลูกอะไรสักอย่างใต้แสงจันทร์แล้วดูว่ามันจะขึ้นอะไร ฉันทำแบบนี้เสมอ"]
+		},
+		"rancher": {
+			"en_us": ["Animals always know more than they let on. Be kind to them and they will tell you things.", "Did you name your flock? Names have power, and mine have plenty of it."],
+			"pt_br": ["Os animais sempre sabem mais do que demonstram. Seja gentil e eles vão lhe contar coisas.", "Você deu nome ao seu rebanho? Nomes têm poder, e os meus têm muito."],
+			"fr_fr": ["Les animaux en savent toujours plus qu'ils ne le laissent paraître. Soyez gentil, ils vous diront des choses.", "Avez-vous donné un nom à votre troupeau ? Les noms ont du pouvoir, et les miens en ont beaucoup."],
+			"es_es": ["Los animales siempre saben más de lo que dejan ver. Sé amable y te contarán cosas.", "¿Le pusiste nombre a tu rebaño? Los nombres tienen poder, y los míos tienen mucho."],
+			"ko_kr": ["동물은 드러내는 것보다 늘 많이 알고 있어요. 친절하게 대하면 이야기를 들려줄 거예요.", "무리에 이름을 붙여 주셨나요? 이름에는 힘이 있고, 제 것들은 힘이 아주 많답니다."],
+			"zh_cn": ["动物总是比它们表现出来的知道得多。对它们好，它们会告诉你一些事。", "你给你的羊群取名字了吗？名字是有力量的，我的名字可有不少力量。"],
+			"th_th": ["สัตว์รู้มากกว่าที่แสดงออกเสมอ ปฏิบัติดีกับมัน มันจะบอกเรื่องราวให้คุณฟัง", "คุณตั้งชื่อให้ฝูงของคุณหรือยัง ชื่อมีพลัง และชื่อของฉันมีพลังมากมาย"]
+		},
+		"fisher": {
+			"en_us": ["Fishermen always have the most interesting luck. Be careful what you hook, dear.", "The water keeps secrets better than any cauldron. Ask it nicely."],
+			"pt_br": ["Pescadores sempre têm a sorte mais interessante. Cuidado com o que você fisga, querido.", "A água guarda segredos melhor que qualquer caldeirão. Peça com educação."],
+			"fr_fr": ["Les pêcheurs ont toujours la chance la plus intéressante. Faites attention à ce que vous accrochez, mon cher.", "L'eau garde les secrets mieux que n'importe quel chaudron. Demandez-le gentiment."],
+			"es_es": ["Los pescadores siempre tienen la suerte más interesante. Cuidado con lo que enganches, querido.", "El agua guarda secretos mejor que cualquier caldero. Pídelo con amabilidad."],
+			"ko_kr": ["낚시꾼의 행운은 늘 제일 흥미로워요. 무엇을 낚아 올릴지 조심하세요.", "물은 어떤 가마솥보다도 비밀을 잘 지켜요. 정중하게 물어보세요."],
+			"zh_cn": ["钓鱼的人总有最有意思的运气。亲爱的，钩上挂的东西要小心。", "水保守秘密比任何大锅都强。好好地问它吧。"],
+			"th_th": ["นักตกปลามักมีโชคที่น่าสนใจที่สุด ระวังด้วยนะว่าจะตกอะไรขึ้นมา", "น้ำเก็บความลับได้ดีกว่าหม้อใดๆ ถามมันดีๆ สิ"]
+		},
+		"winemaker": {
+			"en_us": ["Grapes and a little moonlight make a fine wine, and a finer curse. Be careful with it.", "A cellar is a good place to keep secrets. Yours must be quite full of them."],
+			"pt_br": ["Uvas e um pouco de luar fazem um vinho bom, e uma maldição ainda melhor. Cuidado com ele.", "Uma adega é um bom lugar para guardar segredos. A sua deve estar cheia deles."],
+			"fr_fr": ["Des raisins et un peu de clair de lune font un bon vin, et une malédiction encore meilleure. Faites attention.", "Une cave est un bon endroit pour garder des secrets. La vôtre doit en être pleine."],
+			"es_es": ["Uvas y un poco de luz de luna hacen buen vino, y una maldición aún mejor. Ten cuidado.", "Una bodega es buen lugar para guardar secretos. La tuya debe estar llena de ellos."],
+			"ko_kr": ["포도와 달빛이 조금 있으면 좋은 와인이 되고, 더 좋은 저주도 됩니다. 조심하세요.", "저장고는 비밀을 간직하기 좋은 곳이죠. 당신의 저장고도 비밀로 가득하겠어요."],
+			"zh_cn": ["葡萄加一点月光，能酿出好酒，也能酿出更好的诅咒。小心点。", "酒窖是藏秘密的好地方。你的酒窖里应该装满了秘密。"],
+			"th_th": ["องุ่นกับแสงจันทร์นิดหน่อยทำไวน์ดีได้ และทำคำสาปที่ดียิ่งกว่า ระวังด้วยนะ", "ห้องใต้ดินเป็นที่เก็บความลับที่ดี ของคุณคงเต็มไปด้วยความลับแน่"]
+		},
+		"cook": {
+			"en_us": ["A cook who stirs with intention makes the best potions. Mind your ladle, dear.", "Everything in a kitchen is a spell if you mean it. Are you meaning it?"],
+			"pt_br": ["Um cozinheiro que mexe com intenção faz as melhores poções. Cuide da concha, querido.", "Tudo numa cozinha é um feitiço se você quiser que seja. Você está querendo?"],
+			"fr_fr": ["Un cuisinier qui remue avec intention fait les meilleures potions. Surveillez votre louche, mon cher.", "Tout dans une cuisine est un sortilège si vous le voulez. Le voulez-vous ?"],
+			"es_es": ["Un cocinero que remueve con intención hace las mejores pociones. Cuida el cucharón, querido.", "Todo en una cocina es un hechizo si lo quieres. ¿Lo quieres?"],
+			"ko_kr": ["의도를 담아 젓는 요리사가 최고의 물약을 만들어요. 국자 조심하세요.", "마음을 담으면 주방의 모든 것이 주문이 돼요. 마음을 담고 계신가요?"],
+			"zh_cn": ["用心搅拌的厨师能做出最好的药水。亲爱的，注意你的勺子。", "只要你真心想，厨房里的每样东西都能成为咒语。你是真心的吗？"],
+			"th_th": ["พ่อครัวที่คนด้วยความตั้งใจทำยาวิเศษได้ดีที่สุด ระวังทัพพีด้วยนะที่รัก", "ทุกอย่างในครัวคือคาถาถ้าคุณตั้งใจ คุณตั้งใจอยู่หรือเปล่า"]
+		}
+	}
+}

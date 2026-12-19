@@ -1,0 +1,27 @@
+{
+	"id": "blacksmith_profession_winemaker_1",
+	"title": "blacksmith profession greeting: winemaker 1",
+	"description": "dialog.npc.blacksmith.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.blacksmith.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.blacksmith.profession_winemaker_1"
+				}
+			],
+			"portraits": [
+				{
+					"path": "blacksmith.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			]
+		}
+	]
+}

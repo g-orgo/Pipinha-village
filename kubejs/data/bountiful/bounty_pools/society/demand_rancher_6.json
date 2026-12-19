@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_rancher_6": {
+      "type": "minecraft:item",
+      "content": "meadow:buffalo_cheese_wheel",
+      "rarity": "COMMON",
+      "weightMult": 7,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 1152
+    }
+  }
+}

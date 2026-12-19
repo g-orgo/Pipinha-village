@@ -268,6 +268,9 @@ global.processShippingBinInventory = (
       itemValue = calculateQualityValue(trade.value, quality, doubleQuality, slotItem.id);
       itemValue = Math.round(itemValue * global.getVariationMultiplier(slotNbt, slotStack));
       itemValue = Math.round(itemValue * global.getSeasonalMultiplier(Item.of(slotItem), binSeason));
+      itemValue = Math.round(itemValue * global.signatureMultiplier(slotStack));
+      let demandFactor = typeof global.weeklyDemandMultiplier === "function" ? global.weeklyDemandMultiplier(String(slotItem.id), stages, global.shippingBinLevel) : 1;
+      itemValue = Math.round(itemValue * (typeof demandFactor === "number" ? demandFactor : 1));
       if (
         stages.toString().includes("bluegill_meridian") &&
         slotItem.id == "aquaculture:bluegill"
@@ -567,7 +570,7 @@ global.cacheShippingBin = (entity) => {
     "the_quality_of_the_earth",
     "the_metamorphosize",
     "industrial_miner"
-  ];
+  ].concat(global.professionIds.map((id) => global.professionStage(id)));
   let binPlayer;
   level.getServer().players.forEach((p) => {
     if (p.getUuid().toString() === global.nbtStr(block.getEntityData().data.owner)) {

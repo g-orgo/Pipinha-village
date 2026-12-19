@@ -2022,6 +2022,8 @@
 		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F61.description3}"
 		""
 		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F61.description4}"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F61.description5}"
 	]
 	quest.5B1F0A3C7D2E4F61.quest_subtitle: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F61.subtitle}"
 	quest.5B1F0A3C7D2E4F61.title: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F61.title}"
@@ -2033,6 +2035,8 @@
 		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F62.description3}"
 		""
 		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F62.description4}"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F62.description5}"
 	]
 	quest.5B1F0A3C7D2E4F62.quest_subtitle: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F62.subtitle}"
 	quest.5B1F0A3C7D2E4F62.title: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F62.title}"
@@ -2044,6 +2048,8 @@
 		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F63.description3}"
 		""
 		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F63.description4}"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F63.description5}"
 	]
 	quest.5B1F0A3C7D2E4F63.quest_subtitle: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F63.subtitle}"
 	quest.5B1F0A3C7D2E4F63.title: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F63.title}"
@@ -2055,6 +2061,8 @@
 		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F64.description3}"
 		""
 		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F64.description4}"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F64.description5}"
 	]
 	quest.5B1F0A3C7D2E4F64.quest_subtitle: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F64.subtitle}"
 	quest.5B1F0A3C7D2E4F64.title: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F64.title}"
@@ -2066,6 +2074,8 @@
 		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F65.description3}"
 		""
 		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F65.description4}"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F65.description5}"
 	]
 	quest.5B1F0A3C7D2E4F65.quest_subtitle: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F65.subtitle}"
 	quest.5B1F0A3C7D2E4F65.title: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F65.title}"

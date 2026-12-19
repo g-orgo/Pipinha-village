@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_winemaker_5": {
+      "type": "minecraft:item",
+      "content": "society:starcardi",
+      "rarity": "COMMON",
+      "weightMult": 9,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 2052
+    }
+  }
+}

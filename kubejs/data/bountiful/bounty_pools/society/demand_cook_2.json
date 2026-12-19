@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_cook_2": {
+      "type": "minecraft:item",
+      "content": "crabbersdelight:coral_crunch",
+      "rarity": "COMMON",
+      "weightMult": 15,
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 201
+    }
+  }
+}

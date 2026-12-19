@@ -1,0 +1,27 @@
+{
+	"id": "librarian_profession_winemaker_0",
+	"title": "librarian profession greeting: winemaker 0",
+	"description": "dialog.npc.librarian.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.librarian.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.librarian.profession_winemaker_0"
+				}
+			],
+			"portraits": [
+				{
+					"path": "librarian.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			]
+		}
+	]
+}

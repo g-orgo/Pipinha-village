@@ -169,6 +169,10 @@ global.runtime["JadeArtisanMachineClientCallback"] = (
       .message(null)
       .translate(Vec2(-2, -1))
   );
+  // Winemaker talent: the mark comes from the server data (talentsWinemaker.js).
+  if (global.winemakerIsMarked(accessor.getBlock(), nbt)) {
+    tooltip.add(Component.translatable("society.profession.jade.vintner"));
+  }
 };
 
 global.runtime["JadeSocietyCropClientCallback"] = (

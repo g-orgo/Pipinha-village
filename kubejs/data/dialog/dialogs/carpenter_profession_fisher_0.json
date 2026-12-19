@@ -1,0 +1,27 @@
+{
+	"id": "carpenter_profession_fisher_0",
+	"title": "carpenter profession greeting: fisher 0",
+	"description": "dialog.npc.carpenter.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.carpenter.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.carpenter.profession_fisher_0"
+				}
+			],
+			"portraits": [
+				{
+					"path": "carpenter.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			]
+		}
+	]
+}

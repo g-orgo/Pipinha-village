@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_rancher_4": {
+      "type": "minecraft:item",
+      "content": "meadow:goat_cheese_slice",
+      "rarity": "COMMON",
+      "weightMult": 7,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 432
+    }
+  }
+}

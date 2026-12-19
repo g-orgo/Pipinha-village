@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_rancher_3": {
+      "type": "minecraft:item",
+      "content": "society:large_duck_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 7,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 288
+    }
+  }
+}

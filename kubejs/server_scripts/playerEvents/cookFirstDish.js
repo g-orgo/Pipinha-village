@@ -219,7 +219,10 @@ PlayerEvents.tick((e) => {
     if (!pay) return;
     Object.keys(current).forEach((id) => {
       let crafted = current[id] - (last[id] || 0);
-      if (crafted > 0) cookFdReward(player, id);
+      if (crafted > 0) {
+        cookFdReward(player, id);
+        global.signTaken(player, "cook", id, crafted);
+      }
     });
     Object.keys(xpCurrent).forEach((id) => {
       let crafted = xpCurrent[id] - (lastXp[id] || 0);
@@ -272,7 +275,10 @@ BlockEvents.rightClicked((e) => {
         });
         if (changed) player.persistentData.put(COOK_FD_DEPOSIT_KEY, deposited);
         Object.keys(after).forEach((id) => {
-          if (after[id] > (before[id] || 0) && !deposited.contains(id)) cookFdReward(player, id);
+          if (after[id] > (before[id] || 0) && !deposited.contains(id)) {
+            cookFdReward(player, id);
+            global.signTaken(player, "cook", id, after[id] - (before[id] || 0));
+          }
         });
       } catch (err) {
         console.error(`[cook first dish] station check failed: ${err}`);

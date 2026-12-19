@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_fisher_2": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "aquaculture:pink_salmon",
+      "amount": {
+        "min": 3,
+        "max": 12
+      },
+      "unitWorth": 64,
+      "weightMult": 9
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+	"id": "trader_profession_winemaker_0",
+	"title": "trader profession greeting: winemaker 0",
+	"description": "dialog.npc.trader.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.trader.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.trader.profession_winemaker_0"
+				}
+			],
+			"portraits": [
+				{
+					"path": "trader.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			]
+		}
+	]
+}

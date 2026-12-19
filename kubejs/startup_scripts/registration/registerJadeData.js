@@ -14,7 +14,7 @@ const registerKey = (blockEntity, tag, key) => {
   }
 };
 JadeEvents.onCommonRegistration((e) => {
-  const artisanMachineNbtKeys = ["stage", "recipe"];
+  const artisanMachineNbtKeys = ["stage", "recipe", "vintnerTier"];
   e.blockDataProvider("society:artisan_machine_jade", $BlockEntity).setCallback(
     (tag, accessor) => {
       const { blockEntity } = accessor;

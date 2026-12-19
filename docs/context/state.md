@@ -125,6 +125,7 @@ sturdy_farmland = "terra arada -> farmland, aspersores -> ar"
 - Mob hostil só nasce em caverna ou outra dimensão: `surfaceHostileSpawns.js` barra na superfície do overworld o que vier de patrulha, cerco, estrutura ou mod (2026-11-21).
 - Preços do Create na Artesã (2026-11-26): `tools/artisan_shop/create_prices.py` calcula pela receita sobre 2 vezes o valor de venda, ignorando a trava de netherite só na loja; ao mexer em receita do Create ou dos addons, rodar `--out`, conferir e depois `--write`.
 - Opção de diálogo que abre loja ou seletor usa `dialogshop shop|selector <id>` (2026-11-26), nunca `openshop` direto, porque o fade do `end` do SVDialog fecha a loja.
+- Profissões que mudam o jogo (2026-12-19): implementado, aguarda teste do dono.
 
 ## Anotações
 

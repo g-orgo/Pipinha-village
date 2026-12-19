@@ -509,6 +509,20 @@ const handlePet = (name, data, mood, day, peckish, hungry, e) => {
   }
 };
 
+// Petting only, for an animal next to the one the player petted (rancher talent). Hungry or cramped
+// animals are skipped: petting them costs affection. Paper stands for "no item": an empty hand would
+// also open the status text of every animal.
+global.petNeighbour = (target, player, level, server) => {
+  let day = global.getDay(level);
+  let data = target.persistentData;
+  if (data.getInt("ageLastPet") >= day || day - data.getInt("ageLastFed") > 1) return false;
+  if (!global.getAnimalIsNotCramped(target, 1.1)) return false;
+  let name = target.customName ? target.customName : global.getTranslatedEntityName(String(target.type));
+  let mood = global.getOrFetchMood(level, target, day, player, false, true);
+  handlePet(name, data, mood, day, false, false, { player: player, item: Item.of("minecraft:paper"), target: target, level: level, server: server });
+  return true;
+};
+
 const handleMilk = (name, data, day, hungry, e) => {
   let { player, item, target, level, server } = e;
   if (player.cooldowns.isOnCooldown(item)) return;

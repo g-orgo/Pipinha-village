@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_rancher_2": {
+      "type": "minecraft:item",
+      "content": "society:turkey_mayonnaise",
+      "rarity": "COMMON",
+      "weightMult": 7,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 192
+    }
+  }
+}

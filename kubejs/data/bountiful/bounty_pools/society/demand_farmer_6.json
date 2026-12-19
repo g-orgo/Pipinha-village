@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_farmer_6": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "society:onion_preserves",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 244,
+      "weightMult": 4
+    }
+  }
+}

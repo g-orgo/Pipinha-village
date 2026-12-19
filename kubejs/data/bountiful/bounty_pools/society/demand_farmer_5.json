@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_farmer_5": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "society:melon_preserves",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 199,
+      "weightMult": 4
+    }
+  }
+}

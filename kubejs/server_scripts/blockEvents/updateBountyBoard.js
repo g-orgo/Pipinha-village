@@ -27,6 +27,11 @@ const bountyDecreesFor = (player, level) => {
     }
   });
   if (ids.length === 0) ids.push(global.getSeasonFromLevel(level));
+  // Demand of the week (startup_scripts/professions/demand.js): the id changes once a week, so the
+  // "decree changed" path below refreshes the board on the first click of the new week.
+  let trades = global.getProfessions(player);
+  if (trades.length === 0) trades = [global.weeklyDemandOpenTrade(level)];
+  trades.forEach((id) => ids.push(global.weeklyDemandDecree(level, id)));
   return ids;
 };
 

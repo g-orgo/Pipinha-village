@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_cook_1": {
+      "type": "minecraft:item",
+      "content": "bakery:strawberry_cupcake",
+      "rarity": "COMMON",
+      "weightMult": 15,
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 144
+    }
+  }
+}

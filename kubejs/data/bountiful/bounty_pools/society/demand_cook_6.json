@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_cook_6": {
+      "type": "minecraft:item",
+      "content": "candlelight:roastbeef_with_glazed_carrots",
+      "rarity": "COMMON",
+      "weightMult": 15,
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 648
+    }
+  }
+}

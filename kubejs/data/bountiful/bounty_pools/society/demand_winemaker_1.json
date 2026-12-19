@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_winemaker_1": {
+      "type": "minecraft:item",
+      "content": "brewery:whiskey_smokey_reverie",
+      "rarity": "COMMON",
+      "weightMult": 9,
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 954
+    }
+  }
+}

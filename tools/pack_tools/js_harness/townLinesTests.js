@@ -1,0 +1,31 @@
+// Cases for global.townProfessionDialog (townLines.js is loaded before this file).
+var dialog = global.townProfessionDialog;
+var farmer = makePlayer(["farmer"], false);
+
+check("null player returns null", dialog(null, "banker", 3) === null);
+check("fake player returns null", dialog(makePlayer(["farmer"], true), "banker", 3) === null);
+check("player without profession returns null", dialog(makePlayer([], false), "banker", 3) === null);
+check("unknown npc returns null", dialog(farmer, "nobody", 3) === null);
+check("wise_oak returns null", dialog(farmer, "wise_oak", 3) === null);
+check("profession not in table returns null", dialog(makePlayer(["unknown"], false), "banker", 3) === null);
+
+__rolls = [0.5];
+check("65% branch (roll 0.5) returns null", dialog(farmer, "banker", 3) === null);
+__rolls = [0.349, 0.0, 0.0];
+check("roll just under 0.35 returns a line", dialog(farmer, "banker", 3) === "banker_profession_farmer_0");
+__rolls = [0.1, 0.0, 0.1];
+check("single profession picks farmer, n 0", dialog(farmer, "banker", 0) === "banker_profession_farmer_0");
+__rolls = [0.1, 0.9, 0.6];
+var two = makePlayer(["farmer", "cook"], false);
+check("two professions pick cook with n 1", dialog(two, "banker", 5) === "banker_profession_cook_1");
+__rolls = [0.1, 0.0, 0.1];
+check("n is 0 for low roll", dialog(two, "banker", 5) === "banker_profession_farmer_0");
+__rolls = [0.1, 0.0, 0.1];
+var wrong = dialog(makePlayer(["farmer"], false), "librarian", 2);
+check("npc id is used in the returned id", wrong === "librarian_profession_farmer_0");
+
+var before = LOGS.length;
+var broken = { profs: ["farmer"], isFake: function () { throw new Error("boom"); } };
+check("error path returns null", dialog(broken, "banker", 3) === null);
+check("error path logs an error", LOGS.length > before && LOGS[LOGS.length - 1].indexOf("town line failed") >= 0);
+__rolls = [];

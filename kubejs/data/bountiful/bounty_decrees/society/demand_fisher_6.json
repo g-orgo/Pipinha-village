@@ -1,0 +1,8 @@
+{
+  "objectives": [
+    "demand_fisher_6"
+  ],
+  "rewards": [
+    "coin_rews"
+  ]
+}

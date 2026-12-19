@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_cook_4": {
+      "type": "minecraft:item",
+      "content": "veggiesdelight:broccoli_salad",
+      "rarity": "COMMON",
+      "weightMult": 15,
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 384
+    }
+  }
+}

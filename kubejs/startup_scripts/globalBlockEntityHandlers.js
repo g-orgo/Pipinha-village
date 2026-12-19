@@ -311,6 +311,7 @@ global.artisanHarvest = (
       if (global.nbtNum(nbt.data.quality) > 0) {
         nbt.merge({ data: { stage: 0, recipe: "", quality: 0 } });
       }
+      global.winemakerClearMark(nbt);
       global.setBlockEntityData(block, nbt)
       newProperties.working = false;
       newProperties.mature = false;
@@ -367,6 +368,7 @@ global.artisanInsert = (
     server.runCommandSilent(
       `playsound ${stockSound} block @a ${block.x} ${block.y} ${block.z}`
     );
+    global.winemakerMarkInsert(nbt, player, global.nbtStr(nbt.data.recipe) === "");
     if (!(hasTag && recipe === undefined))
       nbt.merge({ data: { recipe: item.id } });
     newProperties.working = false;
@@ -697,6 +699,8 @@ global.handleBETick = (entity, recipes, stageCount, halveTime, forced) => {
   let recipe;
   let resolvedStage;
   let nbtStage;
+  let matureCut;
+  let extraStages;
   let newProperties;
 
   if (
@@ -715,15 +719,18 @@ global.handleBETick = (entity, recipes, stageCount, halveTime, forced) => {
 
     nbtStage = global.nbtNum(nbt.data.stage);
     if (halveTime && blockProperties.get("upgraded").toLowerCase() == "true") {
-      mature = Number(nbtStage) >= resolvedStage / 2 - 1;
+      matureCut = resolvedStage / 2;
     } else {
-      mature = Number(nbtStage) >= resolvedStage - 1;
+      matureCut = resolvedStage;
     }
+    // Same maturity as before (stage + 1 >= matureCut) plus the winemaker extra stage, if any.
+    extraStages = global.winemakerExtraStage(block, nbt, nbtStage, matureCut);
+    mature = nbtStage + 1 + extraStages >= matureCut;
 
     newProperties = level.getBlock(block.pos).getProperties();
     newProperties.mature = mature;
     if (mature) newProperties.working = false;
-    increaseDataStage(block);
+    increaseDataStage(block, 1 + extraStages);
     block.set(block.id, newProperties);
     global.artisanDebug(() => `dawn tick ${block.id} at ${block.x} ${block.y} ${block.z} after: ${global.artisanDebugState(level, block)} days=${resolvedStage}`);
   }

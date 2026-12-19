@@ -12,6 +12,8 @@ BlockEvents.rightClicked(
       "minecraft:copper_hoe",
       "minecraft:iron_hoe",
       "mapperbase:steel_hoe",
+      "oreganized:silver_hoe",
+      "oreganized:electrum_hoe",
       "minecraft:golden_hoe",
       "minecraft:diamond_hoe",
       "botania:manasteel_hoe",

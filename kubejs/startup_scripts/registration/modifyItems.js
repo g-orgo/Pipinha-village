@@ -194,6 +194,13 @@ ItemEvents.modification((event) => {
       });
     });
   });
+  // Silver is the iron tier sibling: same speed as iron. The mining level comes from the
+  // oreganized:incorrect_for_silver_tool block tag (kubejs/data).
+  ["pickaxe", "axe", "shovel", "hoe"].forEach((type) => {
+    e.modify(`oreganized:silver_${type}`, (item) => {
+      setMiningSpeed(item, () => 6);
+    });
+  });
   const goldHammers = [
     "justhammers:gold_reinforced_impact_hammer",
     "justhammers:gold_hammer",

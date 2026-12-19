@@ -11,7 +11,7 @@ const PIPINHA_CLOTHING_CURIOS_DEBUG = true;
 const PIPINHA_CLOTHING_CURIOS_SLOTS = { head: "curios:head", chest: "curios:body", feet: "curios:feet" };
 
 // Whole namespaces whose wearables are armor or functional gear, not clothing.
-const PIPINHA_ARMOR_NAMESPACES = ["minecraft", "botania", "create", "aquaculture", "mapperbase", "geckojs"];
+const PIPINHA_ARMOR_NAMESPACES = ["minecraft", "botania", "create", "aquaculture", "mapperbase", "oreganized", "geckojs"];
 
 // Single armor pieces or functional gear inside clothing mods (regex over the item id).
 const PIPINHA_ARMOR_ITEM_PATTERNS = [

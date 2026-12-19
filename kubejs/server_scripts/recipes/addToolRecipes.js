@@ -261,4 +261,84 @@ ServerEvents.recipes((e) => {
       `society:tools/rehooked_${hook[0]}_smithing`
     );
   });
+  // Materials and tools added by the 1.21.1 mods.
+  // Copper sits between stone/leather and iron, silver is the iron tier sibling and
+  // steel is the gold tier sibling. Electrum (diamond tier -> electrum) ships with Oreganized.
+  const templates = {
+    stone: "numismatics:cog",
+    iron: "society:iron_upgrade_smithing_template",
+    gold: "society:gold_upgrade_smithing_template",
+    diamond: "society:diamond_upgrade_smithing_template",
+    netherite: "minecraft:netherite_upgrade_smithing_template",
+  };
+  const upgradeSiblingMaterials = (type, baseItem) => {
+    e.smithing(`minecraft:copper_${type}`, templates.stone, baseItem, "minecraft:copper_ingot");
+    e.smithing(`minecraft:iron_${type}`, templates.iron, `minecraft:copper_${type}`, "minecraft:iron_ingot");
+  };
+  const upgradeSilverAndSteel = (type, previousItems) => {
+    previousItems.forEach((previous) => {
+      e.smithing(`oreganized:silver_${type}`, templates.iron, previous, "oreganized:silver_ingot");
+    });
+    [`minecraft:iron_${type}`, `oreganized:silver_${type}`].forEach((previous) => {
+      e.smithing(`mapperbase:steel_${type}`, templates.gold, previous, "mapperbase:steel_ingot");
+    });
+    e.smithing(`minecraft:golden_${type}`, templates.gold, `oreganized:silver_${type}`, "minecraft:gold_ingot");
+    e.smithing(`minecraft:diamond_${type}`, templates.diamond, `mapperbase:steel_${type}`, "minecraft:diamond");
+  };
+  toolTypes.forEach((type) => {
+    upgradeSiblingMaterials(type, `minecraft:stone_${type}`);
+    upgradeSilverAndSteel(type, [`minecraft:stone_${type}`, `minecraft:copper_${type}`]);
+  });
+  armorTypes.forEach((type) => {
+    upgradeSiblingMaterials(type, `minecraft:leather_${type}`);
+    upgradeSilverAndSteel(type, [`minecraft:chainmail_${type}`, `minecraft:copper_${type}`]);
+  });
+  upgradeTool("spear", "minecraft");
+  upgradeSiblingMaterials("spear", "minecraft:stone_spear");
+  e.smithing("mapperbase:steel_horse_armor", templates.gold, "minecraft:iron_horse_armor", "mapperbase:steel_ingot");
+  e.smithing("minecraft:diamond_horse_armor", templates.diamond, "mapperbase:steel_horse_armor", "minecraft:diamond");
+  e.smithing(
+    "mapperbase:reinforced_flatter_hammer",
+    templates.gold,
+    "mapperbase:flatter_hammer",
+    "mapperbase:steel_ingot"
+  );
+  // The machete has no base tool in the pack, so it continues from the electrum knife
+  e.smithing(
+    "oreganized:electrum_machete",
+    "oreganized:electrum_upgrade_smithing_template",
+    "oreganized:electrum_knife",
+    "oreganized:electrum_ingot"
+  );
+  // Tool lines that only had bench recipes: [tier, material] in upgrade order
+  const upgradeLine = (idOf, baseTier, steps) => {
+    let previous = baseTier;
+    steps.forEach((step) => {
+      e.smithing(idOf(step[0]), templates[step[0]], idOf(previous), step[1]);
+      previous = step[0];
+    });
+  };
+  // Iron is the base tier here; the netherite upgrade ships with the mod
+  upgradeLine((tier) => `kaleidoscope_cookery:${tier}_kitchen_knife`, "iron", [
+    ["gold", "minecraft:gold_ingot"],
+    ["diamond", "minecraft:diamond"],
+  ]);
+  upgradeLine((tier) => `ftbstuff:${tier}_hammer`, "stone", [
+    ["iron", "minecraft:iron_ingot"],
+    ["gold", "minecraft:gold_ingot"],
+    ["diamond", "minecraft:diamond"],
+    ["netherite", "minecraft:netherite_ingot"],
+  ]);
+  e.smithing(
+    "botania:manasteel_shears",
+    "society:botanical_tribute",
+    "minecraft:shears",
+    "botania:manasteel_ingot"
+  );
+  e.smithing(
+    "botania:elementium_shears",
+    "society:botanical_tribute",
+    "botania:manasteel_shears",
+    "botania:elementium_ingot"
+  );
 });

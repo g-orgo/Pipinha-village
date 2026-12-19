@@ -2,41 +2,33 @@ console.info("[SOCIETY] addHammerRecipes.js loaded");
 
 ServerEvents.recipes((e) => {
   const materials = ["stone", "iron", "gold", "diamond", "netherite"];
-  const cores = ["", "impact"];
+  const cores = ["", "impact_"];
+
+  // Only the stone hammer is made at the bench
+  e.shaped("justhammers:stone_hammer", ["BcB", "BsB", " s "], {
+    B: "minecraft:stone",
+    s: "minecraft:stick",
+    c: "justhammers:small_core",
+  });
 
   materials.forEach((material, materialIndex) => {
-    // Base hammer recipes
-    e.shaped(`justhammers:${material}_hammer`, ["BcB", "BsB", " s "], {
-      B: material == "stone" ? "minecraft:stone" : `minecraft:${material}_block`,
-      s: "minecraft:stick",
-      c: "justhammers:small_core",
-    });
-    // Base upgrade material
-    if (material !== "netherite") {
-      e.shaped(`justhammers:${materials[materialIndex + 1]}_hammer`, [" B ", "BhB", " B "], {
-        B: `minecraft:${materials[materialIndex + 1]}_block`,
-        h: `justhammers:${material}_hammer`,
+    // Material upgrades happen at the smithing table, for each core
+    if (materialIndex > 0) {
+      cores.forEach((core) => {
+        e.smithing(
+          `justhammers:${material}_${core}hammer`,
+          material === "netherite"
+            ? "minecraft:netherite_upgrade_smithing_template"
+            : `society:${material}_upgrade_smithing_template`,
+          `justhammers:${materials[materialIndex - 1]}_${core}hammer`,
+          `minecraft:${material}_block`
+        );
       });
     }
-    cores.forEach((core, coreIndex) => {
-      if (coreIndex > 0 && material !== "netherite") {
-        // Upgrading materials at each core
-        e.shaped(
-          `justhammers:${materials[materialIndex + 1]}_${core}_hammer`,
-          [" B ", "BhB", " B "],
-          {
-            B: `minecraft:${materials[materialIndex + 1]}_block`,
-            h: `justhammers:${material}_${core}_hammer`,
-          }
-        );
-      }
-      if (coreIndex > 0) {
-        // Upgrading core recipes
-        e.shapeless(`justhammers:${material}_${core}_hammer`, [
-          `justhammers:${material}_hammer`,
-          `justhammers:${core}_core`,
-        ]);
-      }
-    });
+    // Core upgrade
+    e.shapeless(`justhammers:${material}_impact_hammer`, [
+      `justhammers:${material}_hammer`,
+      "justhammers:impact_core",
+    ]);
   });
 });

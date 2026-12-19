@@ -8,13 +8,15 @@ const hoeTiers = new Map([
   ["minecraft:stone_hoe", 0.2],
   ["minecraft:copper_hoe", 0.2],
   ["minecraft:iron_hoe", 0.5],
-  ["mapperbase:steel_hoe", 0.5],
+  ["oreganized:silver_hoe", 0.5],
   ["minecraft:golden_hoe", 1],
+  ["mapperbase:steel_hoe", 1],
   ["minecraft:diamond_hoe", 2],
   ["botania:manasteel_hoe", 2],
   ["minecraft:netherite_hoe", 3],
   ["aquaculture:neptunium_hoe", 3],
   ["botania:elementium_hoe", 3],
+  ["oreganized:electrum_hoe", 3],
 ]);
 
 const hoeFarmland = new Map([

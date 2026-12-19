@@ -650,3 +650,13 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Menu inicial**: changelog do FancyMenu nos 4 idiomas, em Novidades (Sounds e escadas penduradas) e em Mudou (lista de itens). mru e emifix não aparecem pelo nome.
 - **Verificação**: presença do YACL em `mods/` e contagens conferidas; o TSV e as docs batem com a pasta; mixins do `pipinha_emifix` conferidos no bytecode; barco e escadas simulados no Rhino do pack sem falhas. Nada testado no jogo ainda. Para o dono olhar: a lista do EMI abre com as receitas do Chipped sem erro; a escada de baixo do barco fica no lugar ao ser colocado; o Sounds carrega com os sons novos.
 - **Reverter**: tirar do `mods/` o Sounds, o mru e o `pipinha_emifix` (com o protocolo de mods); apagar `kubejs/data/quark/tags/block/ladders.json`; voltar `islandStartBoat.js` e `removeBrokenViewerRecipes.js` pelo git.
+
+#### 2026-12-19: materiais novos da 1.21.1 entram na árvore de melhorias (pedido do dono)
+- **Pedido**: aço, chumbo e afins aparecem em baús, mas não estavam na progressão da smithing table; nenhuma ferramenta ou material deve ficar de fora.
+- **Causa**: o `addToolRecipes.js` veio da 1.20.1. Cobre e lanças (VanillaBackport, receitas geradas em código) e aço (Mapper Base) saíam prontos da bancada, e a prata (Oreganized) só existia em baú.
+- **Decisão**: cobre entre pedra e ferro (opcional), prata par do ferro, aço par do ouro (a armadura de aço soma 17 pontos e a de ouro do pack 17,5). Sem template novo: os de ferro e ouro servem aos dois materiais e a dica do item diz isso em 6 idiomas. Prata passa a minerar como ferro (tag `oreganized:incorrect_for_silver_tool` e velocidade 6; de fábrica era nível de pedra). Martelos, lanças, facas de cozinha e tesouras da Botania sobem na smithing table; o martelo do Just Hammers pede 1 bloco do material em vez de 4.
+- **Enxadas**: prata e electrum entram no `hoeAoe.js` (faziam farmland comum), e a de aço passa ao alcance da de ouro.
+- **Curios**: armadura do Oreganized deixa de contar como roupa.
+- **Fora**: facas de filé do Aquaculture (já removidas do pack em `globalRemovedItems.js`) e escudo de electrum (o Oreganized só o libera com o mod shieldexp).
+- **Verificação**: scripts rodados no Node com evento simulado (203 melhorias, sem entrada repetida) e ids conferidos nos jars. Nada foi visto no jogo.
+- **Reverter**: pelo git.

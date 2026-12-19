@@ -3,7 +3,7 @@
   "name": {"translate": "shop.society_trading.witch"},
   "texture": "dialog:textures/portraits/witch",
   "stage_required": "invited_witch",
-  "villager_profession": "weaponsmith",
+  "villager_profession": "cleric",
   "jei_catalyst": {
     "id": "society:villager",
     "components": {
@@ -129,7 +129,7 @@
         "id": "numismatics:sun",
         "count": 64
       },
-      "numismatics_cost": 262144,
+      "numismatics_cost": 524288,
       "trade_id": "witch_elytra_wing_for_sun"
     },
     {
@@ -157,7 +157,7 @@
         "id": "numismatics:sun",
         "count": 3
       },
-      "numismatics_cost": 1536,
+      "numismatics_cost": 12288,
       "trade_id": "witch_goddess_statue_for_sun"
     },
     {

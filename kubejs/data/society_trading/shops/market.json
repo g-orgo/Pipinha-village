@@ -627,7 +627,7 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:cog",
+        "id": "numismatics:spur",
         "count": 4
       },
       "numismatics_cost": 4,
@@ -745,7 +745,7 @@
       },
       "request": {
         "id": "numismatics:sun",
-        "count": 4096
+        "count": 1
       },
       "second_request": {
         "id": "society:prismatic_shard",

@@ -426,7 +426,7 @@
         "id": "numismatics:sprocket",
         "count": 1
       },
-      "numismatics_cost": 16,
+      "numismatics_cost": 336,
       "trade_id": "fisherman_light_hook_for_cog_and_sprocket"
     },
     {
@@ -442,7 +442,7 @@
         "id": "numismatics:sprocket",
         "count": 1
       },
-      "numismatics_cost": 14,
+      "numismatics_cost": 302,
       "trade_id": "fisherman_light_hook_for_cog_and_sprocket_mercantil_1",
       "stage_required": "mercantil_fishing_1",
       "stage_removed": "mercantil_fishing_2",
@@ -461,7 +461,7 @@
         "id": "numismatics:sprocket",
         "count": 1
       },
-      "numismatics_cost": 14,
+      "numismatics_cost": 286,
       "trade_id": "fisherman_light_hook_for_cog_and_sprocket_mercantil_2",
       "stage_required": "mercantil_fishing_2",
       "stage_removed": "mercantil_fishing_3",
@@ -480,7 +480,7 @@
         "id": "numismatics:sprocket",
         "count": 1
       },
-      "numismatics_cost": 12,
+      "numismatics_cost": 252,
       "trade_id": "fisherman_light_hook_for_cog_and_sprocket_mercantil_3",
       "stage_required": "mercantil_fishing_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"

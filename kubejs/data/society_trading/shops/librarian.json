@@ -49,7 +49,7 @@
         "id": "numismatics:sun",
         "count": 2
       },
-      "numismatics_cost": 1024,
+      "numismatics_cost": 8192,
       "trade_id": "labeling_tool_tag_for_sun"
     },
     {
@@ -277,7 +277,7 @@
         "id": "numismatics:sun",
         "count": 4
       },
-      "numismatics_cost": 2048,
+      "numismatics_cost": 16384,
       "trade_id": "librarian_external_storage_for_sun"
     },
     {

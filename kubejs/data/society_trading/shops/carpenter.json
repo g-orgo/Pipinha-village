@@ -11,6 +11,7 @@
       "minecraft:custom_model_data": 3
     }
   },
+  "villager_profession": "carpenter",
   "selector_weight": -96,
   "trades": [
     {
@@ -411,6 +412,1086 @@
     },
     {
       "offer": {
+        "id": "minecraft:stone",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 1
+      },
+      "numismatics_cost": 8,
+      "trade_id": "carpenter_catalog_minecraft_stone"
+    },
+    {
+      "offer": {
+        "id": "minecraft:andesite",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 1
+      },
+      "numismatics_cost": 8,
+      "trade_id": "carpenter_catalog_minecraft_andesite"
+    },
+    {
+      "offer": {
+        "id": "minecraft:diorite",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 1
+      },
+      "numismatics_cost": 8,
+      "trade_id": "carpenter_catalog_minecraft_diorite"
+    },
+    {
+      "offer": {
+        "id": "minecraft:granite",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 1
+      },
+      "numismatics_cost": 8,
+      "trade_id": "carpenter_catalog_minecraft_granite"
+    },
+    {
+      "offer": {
+        "id": "minecraft:tuff",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 1
+      },
+      "numismatics_cost": 8,
+      "trade_id": "carpenter_catalog_minecraft_tuff"
+    },
+    {
+      "offer": {
+        "id": "minecraft:calcite",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 1
+      },
+      "numismatics_cost": 8,
+      "trade_id": "carpenter_catalog_minecraft_calcite"
+    },
+    {
+      "offer": {
+        "id": "minecraft:dripstone_block",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 1
+      },
+      "numismatics_cost": 8,
+      "trade_id": "carpenter_catalog_minecraft_dripstone_block"
+    },
+    {
+      "offer": {
+        "id": "minecraft:sand",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 1
+      },
+      "numismatics_cost": 8,
+      "trade_id": "carpenter_catalog_minecraft_sand"
+    },
+    {
+      "offer": {
+        "id": "minecraft:red_sand",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 1
+      },
+      "numismatics_cost": 8,
+      "trade_id": "carpenter_catalog_minecraft_red_sand"
+    },
+    {
+      "offer": {
+        "id": "quark:jasper",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_quark_jasper"
+    },
+    {
+      "offer": {
+        "id": "quark:limestone",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_quark_limestone"
+    },
+    {
+      "offer": {
+        "id": "quark:shale",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_quark_shale"
+    },
+    {
+      "offer": {
+        "id": "quark:permafrost",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_quark_permafrost"
+    },
+    {
+      "offer": {
+        "id": "windswept:arkose",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_windswept_arkose"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:dolerite",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_atmospheric_dolerite"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:ivory_travertine",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_atmospheric_ivory_travertine"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:peach_travertine",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_atmospheric_peach_travertine"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:persimmon_travertine",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_atmospheric_persimmon_travertine"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:saffron_travertine",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_atmospheric_saffron_travertine"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:dacite",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_biomeswevegone_dacite"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:white_dacite",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_biomeswevegone_white_dacite"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:red_rock",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_biomeswevegone_red_rock"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:rocky_stone",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_biomeswevegone_rocky_stone"
+    },
+    {
+      "offer": {
+        "id": "youkaishomecoming:darkstone",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_youkaishomecoming_darkstone"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:arid_sand",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_atmospheric_arid_sand"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:red_arid_sand",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_atmospheric_red_arid_sand"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:white_sand",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_biomesoplenty_white_sand"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:orange_sand",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_biomesoplenty_orange_sand"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:black_sand",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_biomesoplenty_black_sand"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:white_sand",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_biomeswevegone_white_sand"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:black_sand",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_biomeswevegone_black_sand"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:pink_sand",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_biomeswevegone_pink_sand"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:blue_sand",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_biomeswevegone_blue_sand"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:purple_sand",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_biomeswevegone_purple_sand"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:windswept_sand",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_catalog_biomeswevegone_windswept_sand"
+    },
+    {
+      "offer": {
+        "id": "create:asurine",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_create_asurine"
+    },
+    {
+      "offer": {
+        "id": "create:crimsite",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_create_crimsite"
+    },
+    {
+      "offer": {
+        "id": "create:ochrum",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_create_ochrum"
+    },
+    {
+      "offer": {
+        "id": "create:veridium",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_create_veridium"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:marble",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_embellishcraft_marble"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:slate",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_embellishcraft_slate"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:gneiss",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_embellishcraft_gneiss"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:jade",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_embellishcraft_jade"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:larvikite",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_embellishcraft_larvikite"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:basalt",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_embellishcraft_basalt"
+    },
+    {
+      "offer": {
+        "id": "cluttered:raw_marble",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "carpenter_catalog_cluttered_raw_marble"
+    },
+    {
+      "offer": {
+        "id": "cluttered:raw_chalcedony",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "carpenter_catalog_cluttered_raw_chalcedony"
+    },
+    {
+      "offer": {
+        "id": "cluttered:deep_raw_chalcedony",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "carpenter_catalog_cluttered_deep_raw_chalcedony"
+    },
+    {
+      "offer": {
+        "id": "quark:thatch",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 2
+      },
+      "numismatics_cost": 32,
+      "trade_id": "carpenter_catalog_quark_thatch"
+    },
+    {
+      "offer": {
+        "id": "twigs:bamboo_thatch",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 2
+      },
+      "numismatics_cost": 32,
+      "trade_id": "carpenter_catalog_twigs_bamboo_thatch"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:cattail_thatch",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 2
+      },
+      "numismatics_cost": 32,
+      "trade_id": "carpenter_catalog_biomeswevegone_cattail_thatch"
+    },
+    {
+      "offer": {
+        "id": "twigs:gravel_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 2
+      },
+      "numismatics_cost": 32,
+      "trade_id": "carpenter_catalog_twigs_gravel_bricks"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:checker_block",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 2
+      },
+      "numismatics_cost": 32,
+      "trade_id": "carpenter_catalog_supplementaries_checker_block"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:arid_glass",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 2
+      },
+      "numismatics_cost": 32,
+      "trade_id": "carpenter_catalog_atmospheric_arid_glass"
+    },
+    {
+      "offer": {
+        "id": "clayworks:terracotta_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_clayworks_terracotta_bricks"
+    },
+    {
+      "offer": {
+        "id": "quark:shingles",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_quark_shingles"
+    },
+    {
+      "offer": {
+        "id": "twigs:silt_shingles",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_twigs_silt_shingles"
+    },
+    {
+      "offer": {
+        "id": "windswept:pinecone_shingles",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_windswept_pinecone_shingles"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:terracotta_rooftiles",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_embellishcraft_terracotta_rooftiles"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:concrete_tiles",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_embellishcraft_concrete_tiles"
+    },
+    {
+      "offer": {
+        "id": "meadow:ornate_glass_window",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_meadow_ornate_glass_window"
+    },
+    {
+      "offer": {
+        "id": "meadow:artisan_glass_window",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_meadow_artisan_glass_window"
+    },
+    {
+      "offer": {
+        "id": "buildersdelight:laboratory_1",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_buildersdelight_laboratory_1"
+    },
+    {
+      "offer": {
+        "id": "youkaishomecoming:sikkui",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_youkaishomecoming_sikkui"
+    },
+    {
+      "offer": {
+        "id": "youkaishomecoming:brown_sikkui",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_youkaishomecoming_brown_sikkui"
+    },
+    {
+      "offer": {
+        "id": "youkaishomecoming:light_yellow_sikkui",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_youkaishomecoming_light_yellow_sikkui"
+    },
+    {
+      "offer": {
+        "id": "windswept:snow_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_windswept_snow_bricks"
+    },
+    {
+      "offer": {
+        "id": "windswept:packed_ice_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_windswept_packed_ice_bricks"
+    },
+    {
+      "offer": {
+        "id": "autumnity:snail_shell_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_autumnity_snail_shell_bricks"
+    },
+    {
+      "offer": {
+        "id": "buzzier_bees:honeycomb_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_buzzier_bees_honeycomb_bricks"
+    },
+    {
+      "offer": {
+        "id": "cluttered:wicker_block",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_catalog_cluttered_wicker_block"
+    },
+    {
+      "offer": {
+        "id": "createdeco:blue_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_createdeco_blue_bricks"
+    },
+    {
+      "offer": {
+        "id": "createdeco:dean_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_createdeco_dean_bricks"
+    },
+    {
+      "offer": {
+        "id": "createdeco:dusk_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_createdeco_dusk_bricks"
+    },
+    {
+      "offer": {
+        "id": "createdeco:pearl_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_createdeco_pearl_bricks"
+    },
+    {
+      "offer": {
+        "id": "createdeco:scarlet_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_createdeco_scarlet_bricks"
+    },
+    {
+      "offer": {
+        "id": "createdeco:umber_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_createdeco_umber_bricks"
+    },
+    {
+      "offer": {
+        "id": "createdeco:verdant_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_createdeco_verdant_bricks"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:old_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_embellishcraft_old_bricks"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:dark_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_embellishcraft_dark_bricks"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:weared_bricks",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_embellishcraft_weared_bricks"
+    },
+    {
+      "offer": {
+        "id": "quark:framed_glass",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_catalog_quark_framed_glass"
+    },
+    {
+      "offer": {
+        "id": "buildersdelight:industrial_1",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_catalog_buildersdelight_industrial_1"
+    },
+    {
+      "offer": {
+        "id": "create:industrial_iron_block",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_catalog_create_industrial_iron_block"
+    },
+    {
+      "offer": {
+        "id": "create:weathered_iron_block",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_catalog_create_weathered_iron_block"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:iron_beam",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_catalog_embellishcraft_iron_beam"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:rusty_plate",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_catalog_embellishcraft_rusty_plate"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:dark_metal_floor",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_catalog_embellishcraft_dark_metal_floor"
+    },
+    {
+      "offer": {
+        "id": "embellishcraft:light_metal_floor",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_catalog_embellishcraft_light_metal_floor"
+    },
+    {
+      "offer": {
+        "id": "railways:riveted_locometal",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_catalog_railways_riveted_locometal"
+    },
+    {
+      "offer": {
         "id": "minecraft:prismarine",
         "count": 8
       },
@@ -427,7 +1508,7 @@
         "count": 8
       },
       "request": {
-        "id": "numismatics:spur",
+        "id": "numismatics:cog",
         "count": 6
       },
       "numismatics_cost": 384,
@@ -556,6 +1637,846 @@
       "unlock_description": "jei.society_trading.entered_skull_cavern",
       "numismatics_cost": 2048,
       "trade_id": "carpenter_myalite_crystal"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:brimstone",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "stage_required": "entered_nether",
+      "unlock_description": "jei.society_trading.entered_nether",
+      "trade_id": "carpenter_catalog_biomesoplenty_brimstone"
+    },
+    {
+      "offer": {
+        "id": "quark:duskbound_block",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "stage_required": "entered_skull_cavern",
+      "unlock_description": "jei.society_trading.entered_skull_cavern",
+      "trade_id": "carpenter_catalog_quark_duskbound_block"
+    },
+    {
+      "offer": {
+        "id": "autumnity:maple_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_autumnity_maple_log"
+    },
+    {
+      "offer": {
+        "id": "quark:blossom_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_quark_blossom_log"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:dead_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomesoplenty_dead_log"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:fir_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomesoplenty_fir_log"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:jacaranda_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomesoplenty_jacaranda_log"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:mahogany_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomesoplenty_mahogany_log"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:maple_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomesoplenty_maple_log"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:palm_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomesoplenty_palm_log"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:pine_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomesoplenty_pine_log"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:redwood_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomesoplenty_redwood_log"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:willow_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomesoplenty_willow_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:aspen_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_aspen_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:baobab_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_baobab_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:cika_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_cika_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:cypress_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_cypress_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:ebony_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_ebony_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:fir_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_fir_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:florus_stem",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_florus_stem"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:holly_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_holly_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:ironwood_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_ironwood_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:jacaranda_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_jacaranda_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:mahogany_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_mahogany_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:maple_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_maple_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:palm_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_palm_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:pine_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_pine_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:rainbow_eucalyptus_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_rainbow_eucalyptus_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:redwood_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_redwood_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:sakura_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_sakura_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:skyris_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_skyris_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:white_mangrove_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_white_mangrove_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:willow_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_willow_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:witch_hazel_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_witch_hazel_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:zelkova_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_biomeswevegone_zelkova_log"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:aspen_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_atmospheric_aspen_log"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:kousa_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_atmospheric_kousa_log"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:laurel_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_atmospheric_laurel_log"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:morado_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_atmospheric_morado_log"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:rosewood_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_atmospheric_rosewood_log"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:yucca_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_atmospheric_yucca_log"
+    },
+    {
+      "offer": {
+        "id": "windswept:chestnut_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_windswept_chestnut_log"
+    },
+    {
+      "offer": {
+        "id": "windswept:holly_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_windswept_holly_log"
+    },
+    {
+      "offer": {
+        "id": "windswept:pine_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_windswept_pine_log"
+    },
+    {
+      "offer": {
+        "id": "meadow:pine_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_meadow_pine_log"
+    },
+    {
+      "offer": {
+        "id": "vinery:dark_cherry_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 5
+      },
+      "numismatics_cost": 40,
+      "trade_id": "carpenter_catalog_vinery_dark_cherry_log"
+    },
+    {
+      "offer": {
+        "id": "quark:azalea_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_quark_azalea_log"
+    },
+    {
+      "offer": {
+        "id": "beachparty:palm_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_beachparty_palm_log"
+    },
+    {
+      "offer": {
+        "id": "crabbersdelight:palm_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_crabbersdelight_palm_log"
+    },
+    {
+      "offer": {
+        "id": "cluttered:crabapple_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_cluttered_crabapple_log"
+    },
+    {
+      "offer": {
+        "id": "cluttered:fluorescent_maple_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_cluttered_fluorescent_maple_log"
+    },
+    {
+      "offer": {
+        "id": "cluttered:poplar_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_cluttered_poplar_log"
+    },
+    {
+      "offer": {
+        "id": "cluttered:sycamore_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_cluttered_sycamore_log"
+    },
+    {
+      "offer": {
+        "id": "cluttered:willow_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_cluttered_willow_log"
+    },
+    {
+      "offer": {
+        "id": "cluttered:blue_mushroom_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_cluttered_blue_mushroom_log"
+    },
+    {
+      "offer": {
+        "id": "cluttered:red_mushroom_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "carpenter_catalog_cluttered_red_mushroom_log"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:magic_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_biomesoplenty_magic_log"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:umbran_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_biomesoplenty_umbran_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:spirit_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_biomeswevegone_spirit_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:blue_enchanted_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_biomeswevegone_blue_enchanted_log"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:green_enchanted_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_biomeswevegone_green_enchanted_log"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:grimwood_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_atmospheric_grimwood_log"
+    },
+    {
+      "offer": {
+        "id": "quark:ancient_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_quark_ancient_log"
+    },
+    {
+      "offer": {
+        "id": "minecraft:pale_oak_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "carpenter_catalog_minecraft_pale_oak_log"
+    },
+    {
+      "offer": {
+        "id": "betterarcheology:rotten_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 192,
+      "trade_id": "carpenter_catalog_betterarcheology_rotten_log"
+    },
+    {
+      "offer": {
+        "id": "minecraft:crimson_stem",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 192,
+      "stage_required": "entered_nether",
+      "unlock_description": "jei.society_trading.entered_nether",
+      "trade_id": "carpenter_catalog_minecraft_crimson_stem"
+    },
+    {
+      "offer": {
+        "id": "minecraft:warped_stem",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 192,
+      "stage_required": "entered_nether",
+      "unlock_description": "jei.society_trading.entered_nether",
+      "trade_id": "carpenter_catalog_minecraft_warped_stem"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:hellbark_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 192,
+      "stage_required": "entered_nether",
+      "unlock_description": "jei.society_trading.entered_nether",
+      "trade_id": "carpenter_catalog_biomesoplenty_hellbark_log"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:empyreal_log",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 192,
+      "stage_required": "entered_skull_cavern",
+      "unlock_description": "jei.society_trading.entered_skull_cavern",
+      "trade_id": "carpenter_catalog_biomesoplenty_empyreal_log"
     },
     {
       "offer": {
@@ -9487,6 +11408,1644 @@
           },
           "numismatics_cost": 4096,
           "trade_id": "carpenter_cluttered_spool_of_thread_yellow"
+        }
+      ]
+    },
+    {
+      "random_style": "per_day",
+      "rolled_count": 6,
+      "trades": [
+        {
+          "offer": {
+            "id": "kaleidoscopic:white_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_white_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:light_gray_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_light_gray_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:gray_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_gray_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:black_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_black_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:brown_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_brown_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:red_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_red_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:orange_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_orange_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:yellow_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_yellow_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:lime_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_lime_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:green_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_green_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:cyan_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_cyan_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:light_blue_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_light_blue_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:blue_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_blue_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:purple_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_purple_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:magenta_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_magenta_rock"
+        },
+        {
+          "offer": {
+            "id": "kaleidoscopic:pink_rock",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_kaleidoscopic_pink_rock"
+        },
+        {
+          "offer": {
+            "id": "quark:white_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_white_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:light_gray_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_light_gray_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:gray_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_gray_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:black_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_black_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:brown_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_brown_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:red_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_red_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:orange_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_orange_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:yellow_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_yellow_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:lime_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_lime_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:green_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_green_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:cyan_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_cyan_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:light_blue_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_light_blue_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:blue_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_blue_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:purple_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_purple_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:magenta_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_magenta_shingles"
+        },
+        {
+          "offer": {
+            "id": "quark:pink_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_quark_pink_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:white_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_white_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:light_gray_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_light_gray_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:gray_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_gray_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:black_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_black_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:brown_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_brown_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:red_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_red_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:orange_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_orange_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:yellow_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_yellow_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:lime_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_lime_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:green_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_green_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:cyan_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_cyan_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:light_blue_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_light_blue_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:blue_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_blue_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:purple_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_purple_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:magenta_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_magenta_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "twigs:pink_silt_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_twigs_pink_silt_shingles"
+        },
+        {
+          "offer": {
+            "id": "clayworks:white_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_white_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:light_gray_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_light_gray_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:gray_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_gray_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:black_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_black_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:brown_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_brown_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:red_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_red_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:orange_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_orange_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:yellow_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_yellow_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:lime_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_lime_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:green_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_green_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:cyan_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_cyan_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:light_blue_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_light_blue_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:blue_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_blue_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:purple_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_purple_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:magenta_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_magenta_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "clayworks:pink_terracotta_bricks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_clayworks_pink_terracotta_bricks"
+        },
+        {
+          "offer": {
+            "id": "windswept:white_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_white_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:light_gray_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_light_gray_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:gray_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_gray_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:black_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_black_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:brown_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_brown_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:red_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_red_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:orange_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_orange_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:yellow_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_yellow_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:lime_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_lime_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:green_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_green_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:cyan_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_cyan_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:light_blue_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_light_blue_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:blue_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_blue_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:purple_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_purple_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:magenta_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_magenta_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "windswept:pink_pinecone_shingles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_windswept_pink_pinecone_shingles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:white_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_white_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:light_gray_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_light_gray_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:gray_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_gray_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:black_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_black_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:brown_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_brown_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:red_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_red_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:orange_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_orange_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:yellow_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_yellow_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:lime_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_lime_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:green_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_green_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:cyan_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_cyan_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:light_blue_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_light_blue_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:blue_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_blue_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:purple_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_purple_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:magenta_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_magenta_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:pink_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_pink_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:skyblue_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_skyblue_tiles"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:yellow_grey_tiles",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_embellishcraft_yellow_grey_tiles"
+        },
+        {
+          "offer": {
+            "id": "oreganized:white_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_white_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:light_gray_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_light_gray_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:gray_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_gray_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:black_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_black_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:brown_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_brown_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:red_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_red_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:orange_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_orange_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:yellow_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_yellow_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:lime_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_lime_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:green_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_green_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:cyan_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_cyan_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:light_blue_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_light_blue_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:blue_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_blue_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:purple_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_purple_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:magenta_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_magenta_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "oreganized:pink_crystal_glass",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 2
+          },
+          "numismatics_cost": 128,
+          "trade_id": "carpenter_catalog_oreganized_pink_crystal_glass"
+        },
+        {
+          "offer": {
+            "id": "quark:red_corundum",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 6
+          },
+          "numismatics_cost": 384,
+          "trade_id": "carpenter_catalog_quark_red_corundum"
+        },
+        {
+          "offer": {
+            "id": "quark:orange_corundum",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 6
+          },
+          "numismatics_cost": 384,
+          "trade_id": "carpenter_catalog_quark_orange_corundum"
+        },
+        {
+          "offer": {
+            "id": "quark:yellow_corundum",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 6
+          },
+          "numismatics_cost": 384,
+          "trade_id": "carpenter_catalog_quark_yellow_corundum"
+        },
+        {
+          "offer": {
+            "id": "quark:green_corundum",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 6
+          },
+          "numismatics_cost": 384,
+          "trade_id": "carpenter_catalog_quark_green_corundum"
+        },
+        {
+          "offer": {
+            "id": "quark:blue_corundum",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 6
+          },
+          "numismatics_cost": 384,
+          "trade_id": "carpenter_catalog_quark_blue_corundum"
+        },
+        {
+          "offer": {
+            "id": "quark:indigo_corundum",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 6
+          },
+          "numismatics_cost": 384,
+          "trade_id": "carpenter_catalog_quark_indigo_corundum"
+        },
+        {
+          "offer": {
+            "id": "quark:violet_corundum",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 6
+          },
+          "numismatics_cost": 384,
+          "trade_id": "carpenter_catalog_quark_violet_corundum"
+        },
+        {
+          "offer": {
+            "id": "quark:white_corundum",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 6
+          },
+          "numismatics_cost": 384,
+          "trade_id": "carpenter_catalog_quark_white_corundum"
+        },
+        {
+          "offer": {
+            "id": "quark:black_corundum",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 6
+          },
+          "numismatics_cost": 384,
+          "trade_id": "carpenter_catalog_quark_black_corundum"
+        },
+        {
+          "offer": {
+            "id": "cluttered:tiles_green",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_cluttered_tiles_green"
+        },
+        {
+          "offer": {
+            "id": "cluttered:tiles_pink",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_cluttered_tiles_pink"
+        },
+        {
+          "offer": {
+            "id": "cluttered:tiles_purple",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_cluttered_tiles_purple"
+        },
+        {
+          "offer": {
+            "id": "cluttered:tiles_yellow",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_cluttered_tiles_yellow"
+        },
+        {
+          "offer": {
+            "id": "cluttered:tiles_kitchen",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_cluttered_tiles_kitchen"
+        },
+        {
+          "offer": {
+            "id": "cluttered:tiles_iridescent",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_cluttered_tiles_iridescent"
+        },
+        {
+          "offer": {
+            "id": "cluttered:subway_tiles_green",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_cluttered_subway_tiles_green"
+        },
+        {
+          "offer": {
+            "id": "cluttered:subway_tiles_pink",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_cluttered_subway_tiles_pink"
+        },
+        {
+          "offer": {
+            "id": "cluttered:subway_tiles_purple",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_cluttered_subway_tiles_purple"
+        },
+        {
+          "offer": {
+            "id": "cluttered:subway_tiles_yellow",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_cluttered_subway_tiles_yellow"
+        },
+        {
+          "offer": {
+            "id": "cluttered:x_tile_blue",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_cluttered_x_tile_blue"
+        },
+        {
+          "offer": {
+            "id": "cluttered:x_tile_gray",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_cluttered_x_tile_gray"
+        },
+        {
+          "offer": {
+            "id": "cluttered:x_tile_terracotta",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_catalog_cluttered_x_tile_terracotta"
         }
       ]
     }

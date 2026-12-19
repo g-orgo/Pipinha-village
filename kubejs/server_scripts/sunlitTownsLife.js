@@ -9,12 +9,12 @@ const $TownBlocks = Java.loadClass("net.minecraft.world.level.block.Blocks");
 // profissao por tipo de predio (nome do predio DC); nivel 2 para nao perderem o emprego
 // 2026-10-18 (pedido do dono): so profissoes que abrem loja do Sunlit (society_trading,
 // villager_profession em kubejs/data/society_trading/shops): cartographer=banker,
-// toolsmith=blacksmith, fisherman=fisher, weaponsmith=librarian/witch, farmer=market,
-// shepherd=shepherd, fletcher=trader
+// toolsmith=blacksmith, fisherman=fisher, weaponsmith=librarian, cleric=witch, farmer=market,
+// shepherd=shepherd, fletcher=trader (2026-12-19: uma profissao so abre uma loja)
 const TOWN_JOBS = [
   [/fastfood|cafe|restaurant|sushi|convenient|foodtruck/, ["FARMER", "FISHERMAN"]],
   [/office|bank|school|gallery|filmworks|courtyard/, ["CARTOGRAPHER", "WEAPONSMITH"]],
-  [/hospital|polyclinic/, ["WEAPONSMITH"]],
+  [/hospital|polyclinic/, ["CLERIC"]],
   [/hardware|workshop|gasstation/, ["TOOLSMITH", "FLETCHER"]],
   [/clothstore/, ["SHEPHERD", "FLETCHER"]],
   [/flowershop|farmhouse/, ["FARMER"]],
@@ -22,7 +22,7 @@ const TOWN_JOBS = [
   [/hotel|casino|thering|sunken/, ["CARTOGRAPHER", "FLETCHER"]],
   [/pescador|armazemporto/, ["FISHERMAN"]],
   [/alfaiate/, ["SHEPHERD"]],
-  [/herbanario|herva|erva|casadecha|sobradocha/, ["WEAPONSMITH", "FARMER"]],
+  [/herbanario|herva|erva|casadecha|sobradocha/, ["CLERIC", "FARMER"]],
   [/queij|taverninha|chaletaverna|adegavinho/, ["FARMER", "SHEPHERD"]],
   [/deposito/, ["TOOLSMITH", "FLETCHER"]],
 ];

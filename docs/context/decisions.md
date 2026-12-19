@@ -660,3 +660,13 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Fora**: facas de filé do Aquaculture (já removidas do pack em `globalRemovedItems.js`) e escudo de electrum (o Oreganized só o libera com o mod shieldexp).
 - **Verificação**: scripts rodados no Node com evento simulado (203 melhorias, sem entrada repetida) e ids conferidos nos jars. Nada foi visto no jogo.
 - **Reverter**: pelo git.
+
+#### 2026-12-19: Carpinteiro vende os blocos de construção dos mods (pedido do dono)
+- **Pedido**: a loja do Carpinteiro existe para dar blocos de construção, e centenas de blocos dos mods não estavam nela.
+- **Decisão**: dois grupos, em lotes de 8. Matéria-prima (pedras, areias, alvenaria, metal e toras, 159 ofertas) fica sempre à venda. Acabamento colorido (136 opções) entra em vitrine de 6 por dia, no mesmo mecanismo dos móveis.
+- **Preço**: de 1 bevel (pedra comum) a 1 crown (chapas e vigas de metal). Bloco com valor de venda custa pelo menos 1,5 vez esse valor. Nether e End seguem as travas que a loja já usava.
+- **Fora**: variantes cortadas do bloco base (Chipped, Rechiseled, Builder's Delight, Create), lajes, escadas e muros, blocos do Botania, concretos coloridos e envelopes do Aeronautics.
+- **Script**: `tools/pack_tools/carpenter_catalog.py` (`--write` grava) só mexe nas ofertas `carpenter_catalog_*`.
+- **Profissões**: hospital e herbanário geram `cleric` (bruxa) em vez de `weaponsmith` (bibliotecária). Villagers que já existem mantêm a profissão.
+- **Verificação**: ids, preços e diálogos conferidos pelo `check_shops.py`. Nada foi visto no jogo.
+- **Reverter**: pelo git.

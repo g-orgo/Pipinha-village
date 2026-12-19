@@ -5,7 +5,7 @@
   "jei_catalyst": {
     "id": "brewery:beer_hops"
   },
-  "villager_profession": "beach_guy",
+  "villager_profession": "sandymerchant",
   "selector_weight": 1,
   "trades": [
     {

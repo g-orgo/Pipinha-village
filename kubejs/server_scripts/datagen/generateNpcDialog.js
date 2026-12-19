@@ -76,7 +76,7 @@ const generateDialogEntries = (npcId, dialogType, dialogIndex, dialogLines, port
           },
           target: "end",
           command: [
-            "dialogshop selector building_shop"
+            "dialogshop selector town_building_shop"
           ]
         }]
       } else if (npcId !== "wise_oak") {

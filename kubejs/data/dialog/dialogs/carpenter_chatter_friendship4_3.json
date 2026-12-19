@@ -56,7 +56,7 @@
 					},
 					"target": "end",
 					"command": [
-						"dialogshop selector building_shop"
+						"dialogshop selector town_building_shop"
 					]
 				}
 			]

@@ -1,0 +1,226 @@
+#!/usr/bin/env python3
+"""Light validator for the NPC shops: run it after touching shops, selectors, dialogs or mods.
+
+  python3 -I tools/pack_tools/check_shops.py            # errors and warnings, exit code 1 on errors
+  python3 -I tools/pack_tools/check_shops.py --weak     # also lists ids whose registration is only presumed
+
+It does not open the game. An item counts as registered when a loot table, recipe or tag of an installed
+jar cites it and the last session (logs/latest.log) did not complain about it; a model or blockstate alone
+is only weak evidence, and a lang key is none (see "shop_unknown_item" in docs/context/erros-comuns.md).
+"""
+import collections
+import io
+import json
+import re
+import sys
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+KJS = ROOT / "kubejs"
+SHOPS = KJS / "data/society_trading/shops"
+SELECTORS = KJS / "data/society_trading/selectors"
+DIALOGS = KJS / "data/dialog/dialogs"
+CLIENT_JAR = ROOT.parents[1] / "Install/versions/1.21.1/1.21.1.jar"
+COINS = {"numismatics:spur": 1, "numismatics:bevel": 8, "numismatics:sprocket": 16, "numismatics:cog": 64,
+         "numismatics:crown": 512, "numismatics:sun": 4096}
+VANILLA_PROFESSIONS = {"armorer", "butcher", "cartographer", "cleric", "farmer", "fisherman", "fletcher",
+                       "leatherworker", "librarian", "mason", "shepherd", "toolsmith", "weaponsmith"}
+ID_RE = re.compile(r'"#?([a-z0-9_.-]+:[a-z0-9_/.-]+)"')
+UNKNOWN_RE = re.compile(r"Unknown registry key in minecraft:(?:item|block): '([^']+)'")
+PRICE_RE = re.compile(r'item:\s*["\']([a-z0-9_.-]+:[a-z0-9_/]+)["\'],\s*value:\s*([\d.]+)')
+errors, warnings = [], []
+
+
+def scan_jars():
+    strong, weak, textures, professions, mods = set(), set(), set(), set(VANILLA_PROFESSIONS), set()
+
+    def scan(jar):
+        for name in jar.namelist():
+            if name.startswith("META-INF/jarjar/") and name.endswith(".jar"):
+                with zipfile.ZipFile(io.BytesIO(jar.read(name))) as inner:
+                    scan(inner)
+                continue
+            parts = name.split("/")
+            if len(parts) < 4:
+                continue
+            if parts[0] == "assets":
+                mods.add(parts[1])
+                if name.endswith(".png"):
+                    textures.add(f"{parts[1]}:{'/'.join(parts[2:])[:-4]}")
+                    if name.startswith(f"assets/{parts[1]}/textures/entity/villager/profession/"):
+                        professions.add(parts[-1][:-4])
+                elif name.endswith(".json") and parts[2] == "blockstates":
+                    weak.add(f"{parts[1]}:{'/'.join(parts[3:])[:-5]}")
+                elif name.endswith(".json") and parts[2:4] == ["models", "item"]:
+                    weak.add(f"{parts[1]}:{'/'.join(parts[4:])[:-5]}")
+            elif parts[0] == "data" and name.endswith(".json") and (
+                    parts[2] in ("loot_table", "recipe") or parts[2:4] == ["tags", "item"]):
+                strong.update(ID_RE.findall(jar.read(name).decode("utf-8", "ignore")))
+
+    for path in [*sorted((ROOT / "mods").glob("*.jar")), CLIENT_JAR]:
+        with zipfile.ZipFile(path) as jar:
+            scan(jar)
+    return strong, weak, textures, professions, mods
+
+
+def load(folder):
+    out = {}
+    for path in sorted(folder.glob("*.json")):
+        try:
+            out[path.stem] = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errors.append(f"{path.relative_to(ROOT)}: invalid JSON ({exc})")
+    return out
+
+
+def trades_of(shop):
+    yield from shop.get("trades", [])
+    for group in shop.get("random_sets", []):
+        yield from group["trades"]
+
+
+def check_dialogs(shops, selectors):
+    ids = set()
+    for path in DIALOGS.rglob("*.json"):
+        try:
+            dialog = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errors.append(f"{path.relative_to(ROOT)}: invalid JSON ({exc})")
+            continue
+        ids.add(dialog["id"])
+        entries = {e["id"] for e in dialog["entries"]}
+        for entry in dialog["entries"]:
+            commands = [(c, False) for c in entry.get("command") or []]
+            for option in entry.get("options") or []:
+                commands += [(c, True) for c in option.get("command") or []]
+                if option.get("target") not in entries:
+                    errors.append(f"dialog {dialog['id']}: option target {option.get('target')} does not exist")
+            for command, is_option in commands:
+                words = command.split()
+                if words[0] in ("openshop", "openselector"):
+                    known = shops if words[0] == "openshop" else selectors
+                    if is_option:
+                        errors.append(f"dialog {dialog['id']}: an option must use dialogshop, not {words[0]}")
+                elif words[0] == "dialogshop":
+                    known = shops if words[1] == "shop" else selectors
+                else:
+                    continue
+                if words[-1] not in known:
+                    errors.append(f"dialog {dialog['id']}: '{command}' opens something that does not exist")
+    source = (KJS / "server_scripts/npcs/npcInteraction.js").read_text(encoding="utf-8")
+    table = re.findall(r"^\s*(\w+): \{ chatterLengths: \[([^\]]+)\], giftResponseLengths: \{([^}]+)\}", source, re.M)
+    if not table:
+        errors.append("npcInteraction.js: dialogLengths table not found")
+    for npc, chatter, gifts in table:
+        wanted = [f"{npc}_intro"]
+        for heart, count in enumerate(chatter.split(",")):
+            wanted += [f"{npc}_chatter_friendship{heart}_{i}" for i in range(int(float(count)))]
+        for gift, count in re.findall(r"(\w+): ([\d.]+)", gifts):
+            wanted += [f"{npc}_gift_{gift}_{i}" for i in range(int(float(count)))]
+        errors.extend(f"npcInteraction.js: dialog {w} does not exist" for w in wanted if w not in ids)
+        if npc not in shops:
+            errors.append(f"npcInteraction.js: NPC {npc} has no shop")
+
+
+def main():
+    strong, weak, textures, professions, mods = scan_jars()
+    log_path = ROOT / "logs/latest.log"
+    log = log_path.read_text(encoding="utf-8", errors="ignore") if log_path.exists() else ""
+    unknown = set(UNKNOWN_RE.findall(log))
+    startup = "\n".join(p.read_text(encoding="utf-8") for p in (KJS / "startup_scripts").rglob("*.js"))
+    removed = set(re.findall(r'["\']([a-z0-9_.-]+:[a-z0-9_/.-]+)["\']',
+                             (KJS / "startup_scripts/globalRemovedItems.js").read_text(encoding="utf-8")))
+    prices = {i: float(v) for i, v in PRICE_RE.findall(startup)}
+    textures |= {f"{p.relative_to(KJS / 'assets').parts[0]}:"
+                 f"{'/'.join(p.relative_to(KJS / 'assets').parts[1:])[:-4]}"
+                 for p in (KJS / "assets").rglob("*.png")}
+    weak |= {f"{p.relative_to(KJS / 'assets').parts[0]}:{p.stem}"
+             for p in (KJS / "assets").glob("*/models/item/*.json")}
+    # KubeJS items created from a template: `society:${type}_wallpaper` and the like.
+    templates = [re.compile("[a-z0-9_]+".join(re.escape(part) for part in re.split(r"\$\{[^}]*\}", text)))
+                 for text in set(re.findall(r"`(society:[^`]*\$\{[^`]*)`", startup))]
+    shops, selectors = load(SHOPS), load(SELECTORS)
+    presumed, seen, by_profession = set(), {}, collections.defaultdict(list)
+    cheap = collections.defaultdict(list)
+
+    def item(where, stack, what):
+        item_id = stack.get("id")
+        if item_id in unknown:
+            errors.append(f"{where}: {what} {item_id} is not registered (logs/latest.log)")
+        elif item_id in strong:
+            pass
+        elif item_id in weak or item_id.split(":")[1] in startup or any(t.fullmatch(item_id) for t in templates):
+            presumed.add(item_id)
+        else:
+            errors.append(f"{where}: {what} {item_id} not found in any installed mod")
+        for key in ("custom_name", "item_name"):
+            text = stack.get("components", {}).get(f"minecraft:{key}")
+            if text is not None and not isinstance(text, str):
+                errors.append(f"{where}: {what} {item_id} has {key} as an object, it must be a JSON string")
+
+    for stem, shop in shops.items():
+        if shop.get("shop_id") != stem:
+            errors.append(f"{stem}: shop_id {shop.get('shop_id')} differs from the file name used by openshop")
+        if not isinstance(shop.get("name"), dict):
+            errors.append(f"{stem}: name must be an object ({{\"translate\": ...}})")
+        if shop.get("texture") not in textures:
+            errors.append(f"{stem}: texture {shop.get('texture')} does not exist")
+        if shop.get("villager_profession"):
+            by_profession[shop["villager_profession"]].append(stem)
+        if shop.get("entity") and shop["entity"].split(":")[0] not in mods:
+            warnings.append(f"{stem}: entity {shop['entity']} belongs to a mod that is not installed")
+        for offer in trades_of(shop):
+            where = offer.get("trade_id") or f"{stem} {offer['offer'].get('id')}"
+            if offer.get("trade_id"):
+                if offer["trade_id"] in seen:
+                    errors.append(f"trade_id {offer['trade_id']} repeated in {seen[offer['trade_id']]} and {stem}")
+                seen[offer["trade_id"]] = stem
+            item(where, offer["offer"], "offer")
+            requests = [offer[k] for k in ("request", "second_request") if k in offer]
+            for request in requests:
+                item(where, request, "request")
+                if request.get("count", 1) > 64:
+                    errors.append(f"{where}: asks for {request['count']} of {request['id']}, over one stack")
+            if offer["offer"].get("id") in removed:
+                (errors if stem == "carpenter" else warnings).append(f"{where}: sells an item the pack removed or hides")
+            cost = offer.get("numismatics_cost")
+            if cost and all(r["id"] in COINS for r in requests):
+                coins = sum(COINS[r["id"]] * r.get("count", 1) for r in requests)
+                if not 0.5 < cost / coins < 2:
+                    errors.append(f"{where}: coins are worth {coins} but numismatics_cost is {cost}")
+                resale = prices.get(offer["offer"].get("id"), 0) * offer["offer"].get("count", 1)
+                if resale > min(cost, coins) and "_mercantil_" not in where:
+                    cheap[stem].append(f"{offer['offer']['id']} {min(cost, coins)}->{resale:g}")
+
+    for name, selector in selectors.items():
+        errors.extend(f"selector {name}: shop {s} does not exist" for s in selector["shop_ids"] if s not in shops)
+    for profession, owners in by_profession.items():
+        if profession not in professions:
+            errors.append(f"{owners}: villager profession {profession} does not exist in the installed mods")
+        if len(owners) > 1:
+            errors.append(f"profession {profession} is shared by {owners}: only one of them ever opens")
+    check_dialogs(shops, selectors)
+    for stem, offers in cheap.items():
+        # The list value of crops is rebalanced by globalPriceBalance.js, so only the carpenter is strict.
+        (errors if stem == "carpenter" else warnings).append(
+            f"{stem}: {len(offers)} offers cost less than the listed sell value: {', '.join(offers[:4])}")
+
+    registered = re.findall(r"Registered (\d+) shops", log)
+    active = sum(1 for s in shops.values() if not s.get("neoforge:conditions"))
+    if registered and int(registered[-1]) < active:
+        errors.append(f"last session registered {registered[-1]} shops, expected at least {active}")
+
+    if "--weak" in sys.argv[1:]:
+        print("presumed ids:", " ".join(sorted(presumed)))
+    for line in warnings:
+        print("WARN ", line)
+    for line in errors:
+        print("ERROR", line)
+    print(f"{len(shops)} shops, {len(seen)} trades, {len(presumed)} ids only presumed, "
+          f"{len(warnings)} warnings, {len(errors)} errors")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

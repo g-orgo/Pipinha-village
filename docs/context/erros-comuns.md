@@ -81,6 +81,10 @@ shop_unknown_item = '"Unknown registry key in minecraft:item"'   # uma oferta in
 entity_interact_canceled_before_kubejs = "ItemEvents.entityInteracted pode não receber PlayerInteractEvent.EntityInteract cancelado antes por outro mod"  # interceptar separadamente cada fluxo que precisa preceder o mod
 # casos vistos na migração 1.20.1 -> 1.21.1 (2026-11-22): carinho diário em pet usa petFirstInteraction.js; Milk Pail/Magic Shears de husbandry usam husbandryTools.js. Confirmar pelo log [SOCIETY] pet-first / husbandry-tool
 
+shop_villager_profession = "a loja abre pelo VillagerProfession.name(); profissão sem loja cai na fala de gnomo do gnomeInteraction.js"  # cada profissão em uma loja só: com duas, uma nunca abre
+# casos vistos (2026-12-19): villager "carpenter" do Sawmill não tinha loja; barkeeper usava beach_guy (na 1.21.1 é sandymerchant); librarian e witch dividiam weaponsmith (witch virou cleric). O gnomeInteraction.js cancelava o clique de todo villager e agora deixa passar quem tem loja. Conferir pelos logs [villagerShop], [npcInteraction] e [dialogshop]
+shop_price_mismatch = "request (moeda física) e numismatics_cost (conta) são preços separados na mesma oferta"  # ao mudar um, mudar o outro e as cópias _mercantil_; tools/pack_tools/check_shops.py acusa diferença de 2x ou mais
+
 missing_kubejs_rollChestLoot = "Utils.rollChestLoot foi removido no KubeJS 2101"  # obter a LootTable do servidor, criar LootParams com entidade/contexto e chamar getRandomItems
 # caso visto no port da Magic Shears (2026-11-22): `globalAnimalHandlers.js` ainda chamava a API da 1.20.1, abortando antes de produzir qualquer drop
 id_interface_not_factory = "ID é interface/helper de tipos, não uma fábrica Java instanciável em runtime"  # para criar ResourceLocation, usar ResourceLocation.parse(id)

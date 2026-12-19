@@ -48,7 +48,19 @@ const getNpcKey = (customName) => {
 }
 const npcIds = ["easy_npc:humanoid", "easy_npc:humanoid_slim"];
 
+// runCommandSilent returns nothing, so the menu the server has open tells whether the shop really opened.
+const openNpcShop = (server, player, shopId) => {
+    server.runCommandSilent(`openshop ${player.username} ${shopId}`);
+    const opened = player.containerMenu != null && player.containerMenu !== player.inventoryMenu;
+    npcInteractionDebug(`openshop player=${player.username} shop=${shopId} opened=${opened}`);
+    if (!opened) console.error(`[npcInteraction] shop ${shopId} did not open, see "shops" errors in logs/latest.log`);
+};
+
 const handleNpc = (e, npcId, level, server, target, player, item) => {
+    if (!dialogLengths[npcId]) {
+        console.warn(`[npcInteraction] click ignored: ${npcId} is not a known NPC`);
+        return;
+    }
     let day = global.getDay(level);
     let interactionCommandResult = -1;
     if (!player.persistentData.npcData) player.persistentData.npcData = {}
@@ -58,12 +70,14 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
         if (!player.stages.has(`invited_${npcId}`)) {
             player.stages.add(`invited_${npcId}`)
         }
+        // Someone else placed this NPC: introduce it now instead of wasting the first click.
         player.persistentData.npcData[npcId] = {
-            friendship: -1,
+            friendship: 5,
             dayLastChatted: -1,
             dayLastGifted: -4,
             maxGifted: false
         }
+        global.showDialog(server, player, `${npcId}_intro`);
     } else if (global.nbtNum(npcData.friendship) == -1) {
         npcData.friendship = 5
         global.showDialog(server, player, `${npcId}_intro`);
@@ -167,7 +181,8 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
             }
         } else {
             if (global.compareDay(day, global.nbtNum(npcData.dayLastChatted), 1)) {
-                let hearts = Math.floor(global.nbtNum(npcData.friendship) / 100);
+                // Gifts can push friendship below 0 or past 599, and there are only dialogs for 0 to 5 hearts.
+                let hearts = Math.max(0, Math.min(5, Math.floor(global.nbtNum(npcData.friendship) / 100)));
                 dialogNumber = Math.floor(Math.random() * (dialogLengths[npcId].chatterLengths[hearts]));
 
                 interactionCommandResult = global.showDialog(server, player, `${npcId}_chatter_friendship${hearts}_${dialogNumber}`);
@@ -189,12 +204,10 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
                     npcInteractionDebug(`book fair dialog result=${interactionCommandResult}`);
                 } else if (npcId === "wise_oak") {
                     if (global.nbtNum(npcData.friendship) >= 500) {
-                        server.runCommandSilent(`openshop ${player.username} wise_oak`)
+                        openNpcShop(server, player, "wise_oak")
                     }
                 } else {
-                    npcInteractionDebug(`shop branch player=${player.username} shop=${npcId} day=${day}`);
-                    interactionCommandResult = server.runCommandSilent(`openshop ${player.username} ${npcId}`)
-                    npcInteractionDebug(`shop command result=${interactionCommandResult}`);
+                    openNpcShop(server, player, npcId)
                 }
             }
         }

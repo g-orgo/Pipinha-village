@@ -11,7 +11,7 @@
     {
       "request": {
         "id": "numismatics:cog",
-        "count": 1
+        "count": 4
       },
       "offer": {
         "id": "vinery:red_grape_seeds",
@@ -23,7 +23,11 @@
     {
       "request": {
         "id": "numismatics:cog",
-        "count": 1
+        "count": 3
+      },
+      "second_request": {
+        "id": "numismatics:bevel",
+        "count": 4
       },
       "offer": {
         "id": "vinery:red_grape_seeds",
@@ -38,7 +42,11 @@
     {
       "request": {
         "id": "numismatics:cog",
-        "count": 1
+        "count": 3
+      },
+      "second_request": {
+        "id": "numismatics:bevel",
+        "count": 3
       },
       "offer": {
         "id": "vinery:red_grape_seeds",
@@ -53,7 +61,7 @@
     {
       "request": {
         "id": "numismatics:cog",
-        "count": 1
+        "count": 3
       },
       "offer": {
         "id": "vinery:red_grape_seeds",
@@ -67,7 +75,7 @@
     {
       "request": {
         "id": "numismatics:cog",
-        "count": 1
+        "count": 4
       },
       "offer": {
         "id": "vinery:white_grape_seeds",
@@ -79,7 +87,11 @@
     {
       "request": {
         "id": "numismatics:cog",
-        "count": 1
+        "count": 3
+      },
+      "second_request": {
+        "id": "numismatics:bevel",
+        "count": 4
       },
       "offer": {
         "id": "vinery:white_grape_seeds",
@@ -94,7 +106,11 @@
     {
       "request": {
         "id": "numismatics:cog",
-        "count": 1
+        "count": 3
+      },
+      "second_request": {
+        "id": "numismatics:bevel",
+        "count": 3
       },
       "offer": {
         "id": "vinery:white_grape_seeds",
@@ -109,7 +125,7 @@
     {
       "request": {
         "id": "numismatics:cog",
-        "count": 1
+        "count": 3
       },
       "offer": {
         "id": "vinery:white_grape_seeds",

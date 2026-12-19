@@ -670,3 +670,18 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Profissões**: hospital e herbanário geram `cleric` (bruxa) em vez de `weaponsmith` (bibliotecária). Villagers que já existem mantêm a profissão.
 - **Verificação**: ids, preços e diálogos conferidos pelo `check_shops.py`. Nada foi visto no jogo.
 - **Reverter**: pelo git.
+
+#### 2026-12-19: cair no vazio não mata, o jogador volta ao topo (pedido do dono)
+- **Pedido**: o dono perdeu o barco inicial e morreu no vazio. O jogador não deve tomar dano nem morrer por isso, e sim ir para o ponto mais alto, como no FTB Skies 2 Aero.
+- **O que se achou**: o vazio fere abaixo de `min_y - 64` (y -128 no overworld, y -64 no End e na Lost City), 4 de dano por golpe. O Sable não tem altura mínima: só apaga a contraption abaixo de y -10000 (`sub_level_remove_min`). Quem segura contraption no vazio é o "mar" do Simulated (`data/<ns>/end_sea`), que de fábrica só existe no End (perto de y -41) e no Aether. No overworld não há piso: no save `Floating Islands` o barco estava em y -2626, descendo 9,6 blocos por segundo, e a última morte do dono foi em y -271.
+- **Referência**: o FTB Skies 2 Aero 1.19.0 usa o mod Forgiving Void 21.1.7 (volta em y 320 na mesma coluna, gatilho 40 blocos abaixo do mundo, 5 de dano na queda, 3 s de queda lenta) e um `end_sea` no overworld em y -50 para as contraptions.
+- **Decisão**: script próprio em vez do mod, porque ele tira o jogador de cima de contraption parada e deixa o jogador imune a tudo, inclusive ao `/kill`, até pousar. O gatilho é `min_y - 56`, antes do dano. O destino é o teto de construção na mesma coluna, com 3 s de queda lenta e pouso sem dano.
+  - Overworld: abaixo de y -120, volta em y 320. End: abaixo de y -56, volta em y 256. Lost City: abaixo de y -56, volta em y 256.
+  - Nether e Skull Cavern têm teto: o jogador vai para o piso seguro mais alto embaixo do teto (nunca lava ou magma), procurando até 32 blocos em volta.
+  - A bordo (em pé, sentado ou na escada) de contraption que mantém a altura: fica nela, sem dano, em qualquer altura. Se ela afunda a mais de 2 blocos por segundo durante 2 s abaixo do gatilho, só o jogador sai.
+  - Montado em outra coisa (cavalo, barco, carrinho): o jogador desce e volta sozinho; a montaria continua caindo.
+  - Voando no criativo e espectador: não são movidos nem feridos. `/kill` continua funcionando.
+  - Sobre vazio puro o jogador cai de novo e volta de novo, sem dano, até alcançar terra, igual à referência.
+- **Barco**: continua se perdendo. Proposta aberta, sem aplicar: um `end_sea` para o overworld faria toda contraption parar perto de y -51, como na referência.
+- **Verificação**: bytecode (Minecraft, NeoForge, Sable, Simulated), save e log do dono só lidos, e os dois scripts no Rhino do pack com stubs (32 casos). Nada foi visto no jogo.
+- **Reverter**: apagar `voidFall.js` e `voidFallGuard.js`.

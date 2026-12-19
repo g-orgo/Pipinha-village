@@ -7,6 +7,9 @@
 It does not open the game. An item counts as registered when a loot table, recipe or tag of an installed
 jar cites it and the last session (logs/latest.log) did not complain about it; a model or blockstate alone
 is only weak evidence, and a lang key is none (see "shop_unknown_item" in docs/context/erros-comuns.md).
+
+No offer, discounted copies included, may cost less than the best sale of its item: final value after the
+rebalance, season bonus and best skill multiplier (shop_prices.py, needs node). Barters compare plain values.
 """
 import collections
 import io
@@ -16,19 +19,19 @@ import sys
 import zipfile
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from shop_prices import SellValues, coin_value
+
 ROOT = Path(__file__).resolve().parents[2]
 KJS = ROOT / "kubejs"
 SHOPS = KJS / "data/society_trading/shops"
 SELECTORS = KJS / "data/society_trading/selectors"
 DIALOGS = KJS / "data/dialog/dialogs"
 CLIENT_JAR = ROOT.parents[1] / "Install/versions/1.21.1/1.21.1.jar"
-COINS = {"numismatics:spur": 1, "numismatics:bevel": 8, "numismatics:sprocket": 16, "numismatics:cog": 64,
-         "numismatics:crown": 512, "numismatics:sun": 4096}
 VANILLA_PROFESSIONS = {"armorer", "butcher", "cartographer", "cleric", "farmer", "fisherman", "fletcher",
                        "leatherworker", "librarian", "mason", "shepherd", "toolsmith", "weaponsmith"}
 ID_RE = re.compile(r'"#?([a-z0-9_.-]+:[a-z0-9_/.-]+)"')
 UNKNOWN_RE = re.compile(r"Unknown registry key in minecraft:(?:item|block): '([^']+)'")
-PRICE_RE = re.compile(r'item:\s*["\']([a-z0-9_.-]+:[a-z0-9_/]+)["\'],\s*value:\s*([\d.]+)')
 errors, warnings = [], []
 
 
@@ -131,7 +134,11 @@ def main():
     startup = "\n".join(p.read_text(encoding="utf-8") for p in (KJS / "startup_scripts").rglob("*.js"))
     removed = set(re.findall(r'["\']([a-z0-9_.-]+:[a-z0-9_/.-]+)["\']',
                              (KJS / "startup_scripts/globalRemovedItems.js").read_text(encoding="utf-8")))
-    prices = {i: float(v) for i, v in PRICE_RE.findall(startup)}
+    try:
+        values = SellValues()
+    except (OSError, RuntimeError, ValueError) as exc:
+        values = None
+        errors.append(f"sell values not read, resale profit not checked: {exc}")
     textures |= {f"{p.relative_to(KJS / 'assets').parts[0]}:"
                  f"{'/'.join(p.relative_to(KJS / 'assets').parts[1:])[:-4]}"
                  for p in (KJS / "assets").rglob("*.png")}
@@ -184,14 +191,19 @@ def main():
                     errors.append(f"{where}: asks for {request['count']} of {request['id']}, over one stack")
             if offer["offer"].get("id") in removed:
                 (errors if stem == "carpenter" else warnings).append(f"{where}: sells an item the pack removed or hides")
-            cost = offer.get("numismatics_cost")
-            if cost and all(r["id"] in COINS for r in requests):
-                coins = sum(COINS[r["id"]] * r.get("count", 1) for r in requests)
-                if not 0.5 < cost / coins < 2:
-                    errors.append(f"{where}: coins are worth {coins} but numismatics_cost is {cost}")
-                resale = prices.get(offer["offer"].get("id"), 0) * offer["offer"].get("count", 1)
-                if resale > min(cost, coins) and "_mercantil_" not in where:
-                    cheap[stem].append(f"{offer['offer']['id']} {min(cost, coins)}->{resale:g}")
+            cost, coins = offer.get("numismatics_cost"), coin_value(requests)
+            if cost and coins and not 0.5 < cost / coins < 2:
+                errors.append(f"{where}: coins are worth {coins} but numismatics_cost is {cost}")
+            if values is None:
+                continue
+            sold, count = offer["offer"].get("id"), offer["offer"].get("count", 1)
+            if coins is None:
+                paid = sum(coin_value([r]) or values.base(r["id"], r.get("count", 1)) for r in requests)
+                resale = values.base(sold, count)
+            else:
+                paid, resale = min(cost or coins, coins), values.best_resale(sold, count)
+            if resale > paid:
+                cheap[stem].append(f"{where} {paid}->{resale}")
 
     for name, selector in selectors.items():
         errors.extend(f"selector {name}: shop {s} does not exist" for s in selector["shop_ids"] if s not in shops)
@@ -202,9 +214,7 @@ def main():
             errors.append(f"profession {profession} is shared by {owners}: only one of them ever opens")
     check_dialogs(shops, selectors)
     for stem, offers in cheap.items():
-        # The list value of crops is rebalanced by globalPriceBalance.js, so only the carpenter is strict.
-        (errors if stem == "carpenter" else warnings).append(
-            f"{stem}: {len(offers)} offers cost less than the listed sell value: {', '.join(offers[:4])}")
+        errors.append(f"{stem}: {len(offers)} offers cost less than the best sale value: {', '.join(offers[:4])}")
 
     registered = re.findall(r"Registered (\d+) shops", log)
     active = sum(1 for s in shops.values() if not s.get("neoforge:conditions"))

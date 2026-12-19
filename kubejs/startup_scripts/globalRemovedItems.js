@@ -884,7 +884,6 @@ global.removedItems = [
   // Trofers
   "fantasyfurniture:furniture_station",
   "brewery:hops_seeds",
-  "farm_and_charm:strawberry_seeds",
   "pamhc2trees:orangeitem",
   "farm_and_charm:water_sprinkler",
   "atmospheric:dragon_fruit_crate",

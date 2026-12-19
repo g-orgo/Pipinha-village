@@ -115,7 +115,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 72,
+      "numismatics_cost": 74,
       "trade_id": "bait_shop_minnow_x4_mercantil_3",
       "stage_required": "mercantil_fishing_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -171,7 +171,7 @@
         "id": "numismatics:cog",
         "count": 3
       },
-      "numismatics_cost": 153,
+      "numismatics_cost": 157,
       "trade_id": "bait_shop_leech_x1_mercantil_3",
       "stage_required": "mercantil_fishing_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"

@@ -5,37 +5,34 @@ Shops: grocer, bait_shop, farm_coop, feed_store, vintner. Each one is gated by
 its profession stage and has no entity or villager profession.
 
 Pricing: sellable goods use cost = ceil(1.5 * sell_value * count), where
-sell_value comes from the price audit dump ("trades"[item]["v"]). Items with a
-FIXED price use that price. The request coin is the largest coin whose value
-is <= cost, with count = round(cost / coin).
+sell_value is the final one (sell_values.js, needs node). Items with a FIXED price
+use that price, so FIXED is only for goods the shipping bin does not buy. The coin
+request is never worth less than the cost (coin_request in shop_prices.py).
 
 Run from the instance root. Order matters: run this generator first, then
 mercantil_discounts.py, because the generator rewrites the base shop files and
 mercantil_discounts.py adds the discounted copies on top of them:
-  python3 sunlit_tools/profession_contacts.py [--dump PATH] [--ids]
-  python3 sunlit_tools/mercantil_discounts.py
+  python3 tools/pack_tools/profession_contacts.py [--ids]
+  python3 tools/pack_tools/mercantil_discounts.py
 --ids prints the trade_id lists to paste into GROUPS in mercantil_discounts.py.
 Idempotent: the shop files are rebuilt from scratch on every run.
 """
 import argparse
 import json
-import math
 import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from shop_prices import SellValues, coin_request
+
 SHOPS = Path("kubejs/data/society_trading/shops")
-DEFAULT_DUMP = "/home/Orgo/.claude/jobs/7cb7e8be/tmp/audit/dump.json"
 SEASONS = {
     "Sp": ["early_spring", "mid_spring", "late_spring"],
     "Su": ["early_summer", "mid_summer", "late_summer"],
     "Au": ["early_autumn", "mid_autumn", "late_autumn"],
     "Wi": ["early_winter", "mid_winter", "late_winter"],
 }
-COINS = [
-    ("numismatics:sun", 4096), ("numismatics:crown", 512), ("numismatics:cog", 64),
-    ("numismatics:sprocket", 16), ("numismatics:bevel", 8), ("numismatics:spur", 1),
-]
 # Entry: (item, count, season code or None for all year, fixed cost or None for value-priced).
 ALL = None
 SHOP_SPECS = {
@@ -79,16 +76,16 @@ SHOP_SPECS = {
     },
     "farm_coop": {
         "name": "shop.society_trading.farm_coop",
-        "texture": "dew_drop_farmland_growth:textures/item/weak_fertilizer",
-        "jei": "dew_drop_farmland_growth:weak_fertilizer",
+        "texture": "sunrisegardening:textures/item/weak_fertilizer",
+        "jei": "sunrisegardening:weak_fertilizer",
         "stage": "profession_farmer",
         "entries": [
-            ("dew_drop_farmland_growth:weak_fertilizer", 8, ALL, 512),
-            ("dew_drop_farmland_growth:low_quality_fertilizer", 8, ALL, 512),
-            ("dew_drop_farmland_growth:hydrating_fertilizer", 8, ALL, 256),
-            ("dew_drop_farmland_growth:strong_fertilizer", 1, ALL, 192),
-            ("dew_drop_farmland_growth:deluxe_hydrating_fertilizer", 1, ALL, 512),
-            ("minecraft:bone_meal", 16, ALL, 64),
+            ("sunrisegardening:weak_fertilizer", 8, ALL, 512),
+            ("sunrisegardening:low_quality_fertilizer", 8, ALL, 512),
+            ("sunrisegardening:hydrating_fertilizer", 8, ALL, 256),
+            ("sunrisegardening:strong_fertilizer", 1, ALL, 192),
+            ("sunrisegardening:deluxe_hydrating_fertilizer", 1, ALL, 512),
+            ("minecraft:bone_meal", 16, ALL, None),
         ],
     },
     "feed_store": {
@@ -123,13 +120,6 @@ SHOP_SPECS = {
 }
 
 
-def coin_request(cost):
-    for item, value in COINS:
-        if cost >= value:
-            return {"item": item, "count": round(cost / value)}
-    raise ValueError(f"cost {cost} is below the smallest coin")
-
-
 def seasons_for(code):
     return [s for pair in re.findall(r"..", code) for s in SEASONS[pair]]
 
@@ -138,13 +128,13 @@ def build_trades(shop_id, entries, values):
     trades = []
     for item, count, code, fixed in entries:
         if fixed is None:
-            if item not in values:
-                sys.exit(f"missing sell value for {item} in the audit dump")
-            cost = math.ceil(1.5 * values[item] * count)
+            if not values.base(item):
+                sys.exit(f"missing sell value for {item}")
+            cost = values.price(item, count)
         else:
             cost = fixed
         trade = {
-            "offer": {"item": item, "count": count},
+            "offer": {"id": item, "count": count},
             "request": coin_request(cost),
             "numismatics_cost": cost,
         }
@@ -160,20 +150,17 @@ def build_trades(shop_id, entries, values):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--dump", default=DEFAULT_DUMP)
     parser.add_argument("--ids", action="store_true", help="print trade_id lists for GROUPS")
     args = parser.parse_args()
 
-    dump = json.loads(Path(args.dump).read_text(encoding="utf-8"))["trades"]
-    values = {item: rec["v"] for item, rec in dump.items() if "v" in rec}
-
+    values = SellValues()
     for shop_id, spec in SHOP_SPECS.items():
         trades = build_trades(shop_id, spec["entries"], values)
         shop = {
             "shop_id": shop_id,
-            "name": spec["name"],
+            "name": {"translate": spec["name"]},
             "texture": spec["texture"],
-            "jei_catalyst": {"item": spec["jei"]},
+            "jei_catalyst": {"id": spec["jei"]},
             "stage_required": spec["stage"],
             "selector_weight": -94,
             "trades": trades,

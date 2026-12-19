@@ -89,7 +89,7 @@ ServerEvents.tags("item", (e) => {
     "candlelight:mozzarella",
     "quark:rope",
     "brewery:hops_seeds",
-    "farm_and_charm:strawberry_seed",
+    "farm_and_charm:strawberry_seeds",
     "pamhc2trees:orangeitem",
     "veggiesdelight:dandelion_leaf",
     "pamhc2trees:gooseberry_sapling",
@@ -337,7 +337,7 @@ ServerEvents.tags("item", (e) => {
   e.add("farm_and_charm:water_bottles", "herbalbrews:water_cup");
   e.add("c:water_bottles", "herbalbrews:water_cup");
   e.add("forge:food/raw_pasta", "farm_and_charm:raw_pasta");
-  e.add("c:seeds", "farm_and_charm:strawberry_seed");
+  e.add("c:seeds", "farm_and_charm:strawberry_seeds");
   e.add("forge:salad_ingredients", "farm_and_charm:lettuce");
   e.add("c:grains/corn", "farm_and_charm:corn");
   e.add("candlelight:butter", "farm_and_charm:butter");

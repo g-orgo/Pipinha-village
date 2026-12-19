@@ -287,9 +287,9 @@
       },
       "request": {
         "id": "numismatics:cog",
-        "count": 2
+        "count": 9
       },
-      "numismatics_cost": 128,
+      "numismatics_cost": 576,
       "trade_id": "leatherworker_saddle_for_cog"
     },
     {

@@ -59,7 +59,7 @@
         "id": "numismatics:sprocket",
         "count": 3
       },
-      "numismatics_cost": 36,
+      "numismatics_cost": 37,
       "trade_id": "grocer_egg_x8_mercantil_3",
       "stage_required": "mercantil_kitchen_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -115,7 +115,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 72,
+      "numismatics_cost": 74,
       "trade_id": "grocer_milk_x4_mercantil_3",
       "stage_required": "mercantil_kitchen_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -171,7 +171,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 90,
+      "numismatics_cost": 92,
       "trade_id": "grocer_flour_x4_mercantil_3",
       "stage_required": "mercantil_kitchen_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -227,7 +227,7 @@
         "id": "numismatics:sprocket",
         "count": 4
       },
-      "numismatics_cost": 45,
+      "numismatics_cost": 46,
       "trade_id": "grocer_rice_x8_mercantil_3",
       "stage_required": "mercantil_kitchen_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -283,7 +283,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 108,
+      "numismatics_cost": 111,
       "trade_id": "grocer_butter_x2_mercantil_3",
       "stage_required": "mercantil_kitchen_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -339,7 +339,7 @@
         "id": "numismatics:sprocket",
         "count": 3
       },
-      "numismatics_cost": 36,
+      "numismatics_cost": 37,
       "trade_id": "grocer_beef_x2_mercantil_3",
       "stage_required": "mercantil_kitchen_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -395,7 +395,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 72,
+      "numismatics_cost": 74,
       "trade_id": "grocer_porkchop_x2_mercantil_3",
       "stage_required": "mercantil_kitchen_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -451,7 +451,7 @@
         "id": "numismatics:sprocket",
         "count": 2
       },
-      "numismatics_cost": 18,
+      "numismatics_cost": 19,
       "trade_id": "grocer_chicken_x2_mercantil_3",
       "stage_required": "mercantil_kitchen_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -507,7 +507,7 @@
         "id": "numismatics:sprocket",
         "count": 3
       },
-      "numismatics_cost": 36,
+      "numismatics_cost": 37,
       "trade_id": "grocer_mutton_x2_mercantil_3",
       "stage_required": "mercantil_kitchen_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -563,7 +563,7 @@
         "id": "numismatics:sprocket",
         "count": 3
       },
-      "numismatics_cost": 36,
+      "numismatics_cost": 37,
       "trade_id": "grocer_cod_x2_mercantil_3",
       "stage_required": "mercantil_kitchen_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -652,7 +652,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 72,
+      "numismatics_cost": 74,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -734,7 +734,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 108,
+      "numismatics_cost": 120,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -810,7 +810,7 @@
         "id": "numismatics:sprocket",
         "count": 2
       },
-      "numismatics_cost": 27,
+      "numismatics_cost": 28,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -866,7 +866,7 @@
         "id": "numismatics:sprocket",
         "count": 3
       },
-      "numismatics_cost": 41,
+      "numismatics_cost": 42,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -886,7 +886,7 @@
         "id": "numismatics:sprocket",
         "count": 3
       },
-      "numismatics_cost": 36,
+      "numismatics_cost": 42,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -962,7 +962,7 @@
         "id": "numismatics:cog",
         "count": 3
       },
-      "numismatics_cost": 144,
+      "numismatics_cost": 161,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -1038,7 +1038,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 72,
+      "numismatics_cost": 79,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -1054,8 +1054,8 @@
         "count": 4
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 1
+        "id": "numismatics:sprocket",
+        "count": 6
       },
       "numismatics_cost": 90,
       "seasons_required": [
@@ -1074,8 +1074,8 @@
         "count": 4
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 1
+        "id": "numismatics:sprocket",
+        "count": 6
       },
       "numismatics_cost": 81,
       "seasons_required": [
@@ -1097,8 +1097,8 @@
         "count": 4
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 1
+        "id": "numismatics:sprocket",
+        "count": 6
       },
       "numismatics_cost": 77,
       "seasons_required": [
@@ -1120,10 +1120,10 @@
         "count": 4
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 1
+        "id": "numismatics:sprocket",
+        "count": 6
       },
-      "numismatics_cost": 68,
+      "numismatics_cost": 74,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -1202,7 +1202,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 72,
+      "numismatics_cost": 79,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -1278,7 +1278,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 81,
+      "numismatics_cost": 88,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -1354,7 +1354,7 @@
         "id": "numismatics:cog",
         "count": 4
       },
-      "numismatics_cost": 216,
+      "numismatics_cost": 240,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -1410,7 +1410,7 @@
         "id": "numismatics:sprocket",
         "count": 3
       },
-      "numismatics_cost": 41,
+      "numismatics_cost": 42,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -1430,7 +1430,7 @@
         "id": "numismatics:sprocket",
         "count": 3
       },
-      "numismatics_cost": 36,
+      "numismatics_cost": 42,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -1446,8 +1446,8 @@
         "count": 4
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 1
+        "id": "numismatics:sprocket",
+        "count": 6
       },
       "numismatics_cost": 90,
       "seasons_required": [
@@ -1466,8 +1466,8 @@
         "count": 4
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 1
+        "id": "numismatics:sprocket",
+        "count": 6
       },
       "numismatics_cost": 81,
       "seasons_required": [
@@ -1489,8 +1489,8 @@
         "count": 4
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 1
+        "id": "numismatics:sprocket",
+        "count": 6
       },
       "numismatics_cost": 77,
       "seasons_required": [
@@ -1512,10 +1512,10 @@
         "count": 4
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 1
+        "id": "numismatics:sprocket",
+        "count": 6
       },
-      "numismatics_cost": 68,
+      "numismatics_cost": 74,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -1594,7 +1594,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 95,
+      "numismatics_cost": 106,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -1670,7 +1670,7 @@
         "id": "numismatics:cog",
         "count": 1
       },
-      "numismatics_cost": 54,
+      "numismatics_cost": 56,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -1755,7 +1755,7 @@
         "id": "numismatics:sprocket",
         "count": 3
       },
-      "numismatics_cost": 41,
+      "numismatics_cost": 42,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -1834,7 +1834,7 @@
         "id": "numismatics:cog",
         "count": 1
       },
-      "numismatics_cost": 54,
+      "numismatics_cost": 60,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -1910,7 +1910,7 @@
         "id": "numismatics:cog",
         "count": 3
       },
-      "numismatics_cost": 126,
+      "numismatics_cost": 138,
       "seasons_required": [
         "early_autumn",
         "mid_autumn",
@@ -1986,7 +1986,7 @@
         "id": "numismatics:sprocket",
         "count": 2
       },
-      "numismatics_cost": 27,
+      "numismatics_cost": 28,
       "seasons_required": [
         "early_autumn",
         "mid_autumn",
@@ -2071,7 +2071,7 @@
         "id": "numismatics:sprocket",
         "count": 3
       },
-      "numismatics_cost": 36,
+      "numismatics_cost": 37,
       "seasons_required": [
         "early_autumn",
         "mid_autumn",
@@ -2150,7 +2150,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 72,
+      "numismatics_cost": 79,
       "seasons_required": [
         "early_autumn",
         "mid_autumn",
@@ -2226,7 +2226,7 @@
         "id": "numismatics:cog",
         "count": 1
       },
-      "numismatics_cost": 60,
+      "numismatics_cost": 61,
       "seasons_required": [
         "early_autumn",
         "mid_autumn",
@@ -2311,7 +2311,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 106,
+      "numismatics_cost": 118,
       "seasons_required": [
         "early_autumn",
         "mid_autumn",
@@ -2330,8 +2330,8 @@
         "count": 4
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 1
+        "id": "numismatics:sprocket",
+        "count": 5
       },
       "numismatics_cost": 78,
       "seasons_required": [
@@ -2347,8 +2347,8 @@
         "count": 4
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 1
+        "id": "numismatics:sprocket",
+        "count": 5
       },
       "numismatics_cost": 70,
       "seasons_required": [
@@ -2367,8 +2367,8 @@
         "count": 4
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 1
+        "id": "numismatics:sprocket",
+        "count": 5
       },
       "numismatics_cost": 66,
       "seasons_required": [
@@ -2387,10 +2387,10 @@
         "count": 4
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 1
+        "id": "numismatics:sprocket",
+        "count": 5
       },
-      "numismatics_cost": 59,
+      "numismatics_cost": 65,
       "seasons_required": [
         "early_autumn",
         "mid_autumn",
@@ -2466,7 +2466,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 72,
+      "numismatics_cost": 79,
       "seasons_required": [
         "early_winter",
         "mid_winter",

@@ -295,9 +295,9 @@
       },
       "request": {
         "id": "numismatics:cog",
-        "count": 1
+        "count": 14
       },
-      "numismatics_cost": 64,
+      "numismatics_cost": 864,
       "trade_id": "farm_coop_bone_meal_x16"
     },
     {
@@ -307,9 +307,9 @@
       },
       "request": {
         "id": "numismatics:cog",
-        "count": 1
+        "count": 14
       },
-      "numismatics_cost": 58,
+      "numismatics_cost": 778,
       "trade_id": "farm_coop_bone_meal_x16_mercantil_1",
       "stage_required": "mercantil_farming_1",
       "stage_removed": "mercantil_farming_2",
@@ -322,9 +322,9 @@
       },
       "request": {
         "id": "numismatics:cog",
-        "count": 1
+        "count": 14
       },
-      "numismatics_cost": 54,
+      "numismatics_cost": 734,
       "trade_id": "farm_coop_bone_meal_x16_mercantil_2",
       "stage_required": "mercantil_farming_2",
       "stage_removed": "mercantil_farming_3",
@@ -337,9 +337,9 @@
       },
       "request": {
         "id": "numismatics:cog",
-        "count": 1
+        "count": 14
       },
-      "numismatics_cost": 48,
+      "numismatics_cost": 663,
       "trade_id": "farm_coop_bone_meal_x16_mercantil_3",
       "stage_required": "mercantil_farming_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"

@@ -24,9 +24,9 @@
       },
       "request": {
         "id": "numismatics:spur",
-        "count": 4
+        "count": 11
       },
-      "numismatics_cost": 4,
+      "numismatics_cost": 11,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -48,9 +48,9 @@
       },
       "request": {
         "id": "numismatics:spur",
-        "count": 6
+        "count": 12
       },
-      "numismatics_cost": 6,
+      "numismatics_cost": 12,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -102,9 +102,9 @@
       },
       "request": {
         "id": "numismatics:spur",
-        "count": 6
+        "count": 12
       },
-      "numismatics_cost": 6,
+      "numismatics_cost": 12,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -120,9 +120,9 @@
       },
       "request": {
         "id": "numismatics:spur",
-        "count": 4
+        "count": 11
       },
-      "numismatics_cost": 4,
+      "numismatics_cost": 11,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -433,10 +433,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:spur",
-        "count": 4
+        "id": "numismatics:bevel",
+        "count": 1
       },
-      "numismatics_cost": 4,
+      "numismatics_cost": 8,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -452,9 +452,9 @@
       },
       "request": {
         "id": "numismatics:spur",
-        "count": 4
+        "count": 6
       },
-      "numismatics_cost": 4,
+      "numismatics_cost": 6,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -726,10 +726,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:spur",
-        "count": 4
+        "id": "numismatics:bevel",
+        "count": 1
       },
-      "numismatics_cost": 4,
+      "numismatics_cost": 8,
       "seasons_required": [
         "early_winter",
         "mid_winter",
@@ -1915,9 +1915,9 @@
       },
       "request": {
         "id": "numismatics:cog",
-        "count": 2
+        "count": 3
       },
-      "numismatics_cost": 128,
+      "numismatics_cost": 180,
       "trade_id": "meadow:farmer_alpine_salt_for_cog"
     },
     {
@@ -1927,9 +1927,9 @@
       },
       "request": {
         "id": "numismatics:cog",
-        "count": 2
+        "count": 3
       },
-      "numismatics_cost": 115,
+      "numismatics_cost": 162,
       "trade_id": "meadow:farmer_alpine_salt_for_cog_mercantil_1",
       "stage_required": "mercantil_kitchen_1",
       "stage_removed": "mercantil_kitchen_2",
@@ -1942,9 +1942,9 @@
       },
       "request": {
         "id": "numismatics:cog",
-        "count": 2
+        "count": 3
       },
-      "numismatics_cost": 109,
+      "numismatics_cost": 153,
       "trade_id": "meadow:farmer_alpine_salt_for_cog_mercantil_2",
       "stage_required": "mercantil_kitchen_2",
       "stage_removed": "mercantil_kitchen_3",
@@ -1957,9 +1957,9 @@
       },
       "request": {
         "id": "numismatics:cog",
-        "count": 2
+        "count": 3
       },
-      "numismatics_cost": 96,
+      "numismatics_cost": 138,
       "trade_id": "meadow:farmer_alpine_salt_for_cog_mercantil_3",
       "stage_required": "mercantil_kitchen_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -2026,10 +2026,10 @@
         "count": 8
       },
       "request": {
-        "id": "numismatics:spur",
-        "count": 4
+        "id": "numismatics:cog",
+        "count": 1
       },
-      "numismatics_cost": 4,
+      "numismatics_cost": 60,
       "trade_id": "minecraft:farmer_glass_bottle_for_spur"
     },
     {
@@ -2118,10 +2118,10 @@
         "count": 8
       },
       "request": {
-        "id": "numismatics:spur",
-        "count": 4
+        "id": "numismatics:cog",
+        "count": 1
       },
-      "numismatics_cost": 4,
+      "numismatics_cost": 60,
       "trade_id": "minecraft_farmer_bowl_for_spur"
     },
     {

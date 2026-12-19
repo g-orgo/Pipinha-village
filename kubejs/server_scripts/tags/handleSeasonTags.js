@@ -91,7 +91,7 @@ const springCrops = [
   "farm_and_charm:onion",
   "farm_and_charm:strawberry",
   "farm_and_charm:strawberry_crop",
-  "farm_and_charm:strawberry_seed",
+  "farm_and_charm:strawberry_seeds",
   "farm_and_charm:lettuce",
   "farm_and_charm:lettuce_seeds",
   "herbalbrews:coffee_beans",

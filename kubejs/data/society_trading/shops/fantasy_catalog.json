@@ -1967,18 +1967,6 @@
     },
     {
       "offer": {
-        "id": "fantasyfurniture:furniture_station",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:crown",
-        "count": 6
-      },
-      "numismatics_cost": 3072,
-      "trade_id": "fantasy_purchasing_fantasyfurniture_furniture_station"
-    },
-    {
-      "offer": {
         "id": "fantasyfurniture:decorations/royal_chalices",
         "count": 1
       },

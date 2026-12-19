@@ -8,13 +8,19 @@ Visibility (see kubejs/startup_scripts/professions/mercantilGlobals.js):
   stage_required mercantil_<group>_<tier>, stage_removed mercantil_<group>_<tier+1>;
   originals with stage_override <s> get stage_override mercantil_<group>_<tier>_<s>.
 
-Idempotent: old copies are dropped and rebuilt. Run from the instance root:
-  python3 sunlit_tools/mercantil_discounts.py [--check]
+A discounted copy never costs less than the best sale of its item (shop_prices.py), so a sellable good
+may get less than the full Haggle percentage. Run it again after changing a price or a sell value.
+
+Idempotent: old copies are dropped and rebuilt. Run from the instance root (needs node):
+  python3 tools/pack_tools/mercantil_discounts.py [--check]
 """
 import json
 import re
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from shop_prices import SellValues, coin_value
 
 SHOPS = Path("kubejs/data/society_trading/shops")
 # Keep in sync with global.MERCANTIL_DISCOUNTS and MERCANTIL_OVERRIDE_STAGES.
@@ -30,7 +36,7 @@ GROUPS = {
             "market_flax_seeds", "market_bellpepper_seeds", "market_cranberry_seed",
             "market_lychee_sapling", "market_banana_sapling", "market_peach_sapling",
             "market_dark_cherry_sapling", "market_palm_sapling", "market_apple_tree_sapling",
-            "market_rice", "market_cactus", "market_sugar_cane", "market_glass_cactus",
+            "market_rice", "market_cactus", "market_sugar_cane",
             "minecraft:farmer_hydrating_fertilizer_for_sprocket",
             "minecraft:farmer_low_quality_fertilizer_for_cog",
             "minecraft:farmer_weak_fertilizer_for_cog",
@@ -83,7 +89,6 @@ GROUPS = {
             "wandering_winemaker_taiga_grape_seeds_red", "wandering_winemaker_taiga_grape_seeds_white",
             "wandering_winemaker_savanna_grape_seeds_red", "wandering_winemaker_savanna_grape_seeds_white",
             "wandering_winemaker_jungle_grape_seeds_red", "wandering_winemaker_jungle_grape_seeds_white",
-            "wandering_winemaker_crimson_grape_seeds", "wandering_winemaker_warped_grape_seeds",
         ],
         "vintner": [
             "vintner_red_grape_seeds_x1", "vintner_white_grape_seeds_x1",
@@ -99,7 +104,7 @@ GROUPS = {
     "kitchen": {
         "market": [
             "minecraft:farmer_sugar_for_sprocket", "minecraft:farmer_glass_bottle_for_sprocket",
-            "meadow:farmer_alpine_salt_for_cog", "farmer_cooking_guide_for_sun",
+            "meadow:farmer_alpine_salt_for_cog",
         ],
         "barkeeper": [
             "barkeeper_lunchbag_for_cog", "barkeeper_lunchbox_for_sun",
@@ -123,15 +128,33 @@ GROUPS = {
 BLOCKING_KEYS = ("stage_required", "stage_removed", "limit")
 
 
-def variants(trade, group):
+def stacks(trade):
+    return [trade[key] for key in ("request", "second_request") if key in trade]
+
+
+def keep_discounted_coins(copy, old, full_price, floor):
+    """A copy whose coins were also discounted by hand keeps them while they still match its account price."""
+    coins = coin_value(stacks(old)) if old else None
+    if coins is None or not floor <= coins < full_price or abs(coins - copy["numismatics_cost"]) > copy["numismatics_cost"] * 0.1:
+        return
+    for key in ("request", "second_request"):
+        copy.pop(key, None)
+        if key in old:
+            copy[key] = old[key]
+
+
+def variants(trade, group, values, old_copies):
     out = []
     cost = trade["numismatics_cost"]
+    offer = trade["offer"]
+    floor = min(cost, values.best_resale(offer["id"], offer.get("count", 1)))
     override = trade.get("stage_override")
     for index, discount in enumerate(DISCOUNTS):
         tier = index + 1
         v = json.loads(json.dumps(trade))
-        v["numismatics_cost"] = max(1, int(cost * (1 - discount) + 0.5))
+        v["numismatics_cost"] = max(1, floor, int(cost * (1 - discount) + 0.5))
         v["trade_id"] = f"{trade['trade_id']}_mercantil_{tier}"
+        keep_discounted_coins(v, old_copies.get(v["trade_id"]), coin_value(stacks(trade)) or 0, floor)
         v["stage_required"] = f"mercantil_{group}_{tier}"
         if tier < len(DISCOUNTS):
             v["stage_removed"] = f"mercantil_{group}_{tier + 1}"
@@ -157,7 +180,7 @@ def render(obj, indent, compact):
     return "{\n" + ",\n".join(lines) + "\n" + indent + "}"
 
 
-def process(shop, targets):
+def process(shop, targets, values):
     path = SHOPS / f"{shop}.json"
     text = path.read_text(encoding="utf-8")
     start = text.index('"trades"')
@@ -175,6 +198,7 @@ def process(shop, targets):
     array_end = pos
     first = text.index("{", text.index("[", start))
     indent = text[text.rindex("\n", 0, first) + 1:first]
+    old_copies = {obj["trade_id"]: obj for _, obj in elements if VARIANT_RE.search(obj.get("trade_id", ""))}
     found = set()
     pieces = []
     added = 0
@@ -192,7 +216,7 @@ def process(shop, targets):
             if obj.get("stage_override") and obj["stage_override"] not in OVERRIDE_STAGES:
                 raise SystemExit(f"{shop}/{trade_id}: unknown stage_override {obj['stage_override']}")
             compact = '"offer": {\n' not in raw
-            for v in variants(obj, group):
+            for v in variants(obj, group, values, old_copies):
                 pieces.append(render(v, indent, compact))
                 added += 1
     missing = set(targets) - found
@@ -213,10 +237,11 @@ def main():
             for trade_id in ids:
                 per_shop.setdefault(shop, {})[trade_id] = group
     changed = []
+    values = SellValues()
     for shop, targets in sorted(per_shop.items()):
-        path, old, new, added = process(shop, targets)
+        path, old, new, added = process(shop, targets, values)
         print(f"{shop}: {len(targets)} trades, {added} discounted copies")
-        if new != old:
+        if json.loads(new) != json.loads(old):  # key order alone is not a change
             changed.append(path)
             if not check:
                 path.write_text(new, encoding="utf-8")

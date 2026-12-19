@@ -16,7 +16,7 @@ global.seedMakerRecipes = new Map([
   ["farm_and_charm:lettuce", { output: ["6x farm_and_charm:lettuce_seeds"] }],
   ["supplementaries:flax", { output: ["6x supplementaries:flax_seeds"] }],
   ["society:eggplant", { output: ["6x society:eggplant_seed"] }],
-  ["farm_and_charm:strawberry", { output: ["6x farm_and_charm:strawberry_seed"] }],
+  ["farm_and_charm:strawberry", { output: ["6x farm_and_charm:strawberry_seeds"] }],
   ["farm_and_charm:oat", { output: ["6x farm_and_charm:oat_seeds"] }],
   ["farm_and_charm:barley", { output: ["6x farm_and_charm:barley_seeds"] }],
   ["nethervinery:crimson_grape", { output: ["6x nethervinery:crimson_grape_seeds"] }],

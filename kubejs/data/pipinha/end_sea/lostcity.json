@@ -1,0 +1,7 @@
+{
+  "dimension": "lostcities:lostcity",
+  "priority": 1,
+  "start_y": -6,
+  "depth_gradient": 0.25,
+  "drag": 1.0
+}

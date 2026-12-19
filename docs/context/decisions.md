@@ -682,7 +682,7 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
   - Montado em outra coisa (cavalo, barco, carrinho): o jogador desce e volta sozinho; a montaria continua caindo.
   - Voando no criativo e espectador: não são movidos nem feridos. `/kill` continua funcionando.
   - Sobre vazio puro o jogador cai de novo e volta de novo, sem dano, até alcançar terra, igual à referência.
-- **Barco**: continua se perdendo. Proposta aberta, sem aplicar: um `end_sea` para o overworld faria toda contraption parar perto de y -51, como na referência.
+- **Barco**: resolvido no mesmo dia, ver "mar do vazio segura as contraptions" abaixo.
 - **Verificação**: bytecode (Minecraft, NeoForge, Sable, Simulated), save e log do dono só lidos, e os dois scripts no Rhino do pack com stubs (32 casos). Nada foi visto no jogo.
 - **Reverter**: apagar `voidFall.js` e `voidFallGuard.js`.
 
@@ -697,3 +697,19 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Item**: `candlelight:note_paper_written`, o papel que o pack já usa em recibos e avisos. Tem cara de bilhete, abre numa tela própria e aceita texto traduzível, então cada jogador lê no idioma dele.
 - **Verificação**: busca rodada fora do jogo com as classes reais (Minecraft, `pipinha_cityspacing`) e 8 seeds e mapas: de 5 a 390 ms, com JVM fria. Comparada com os saves do dono, só leitura: blocos de rua aparecem só em chunk previsto como cidade (0 de 226 fora no `Floating Islands`, 0 de 41 no `Solito solamente`), e as ruas ficam em y 71 + 6 por nível. Scripts rodados no Rhino do pack (8 casos) e o item lido pelo leitor real do KubeJS nos 4 idiomas. Nada foi visto no jogo.
 - **Reverter**: apagar `startingKit.js` e `CityLocator.java` (recompilar com `build.sh`), e voltar `addQuestbook.js` e `spawn_bonus_chest.json` pelo git.
+
+#### 2026-12-19: mar do vazio segura as contraptions (pedido do dono)
+- **Pedido**: ter uma altura mínima em que o barco flutua sem se perder no vazio, como no FTB Skies 2 Aero.
+- **O que se achou**: o dono estava certo, o mínimo não existia no overworld. A contraption só para de cair quando o Sable a apaga, abaixo de y -10000 (`ServerSubLevel.tick`, `sub_level_remove_min`). O Simulated já tem o recurso pronto por dado (`data/<ns>/end_sea/*.json`), mas de fábrica só cobre o End e o Aether.
+- **Referência**: o FTB Skies 2 Aero resolve com um `end_sea` no overworld em y -50. O mecanismo é o mesmo aqui, com valores nossos.
+- **Decisão**: dois arquivos em `kubejs/data/pipinha/end_sea/`, sem script e sem mod.
+  - Overworld: `start_y` -66, para perto de y -70. Lost City (perfil `biosphere`, esferas no vazio): `start_y` -6, para perto de y -10. A altura é a do centro de massa.
+  - O End continua no valor do mod (perto de y -41). Nether e Skull Cavern têm bedrock no fundo e ficam sem mar.
+  - `start_y` fica abaixo do `min_y`, e não em -50: no mundo normal as cavernas vão até y -64, e um mar em -50 empurraria para cima contraption dentro delas.
+  - `depth_gradient` 0,25 em vez de 1: com 1, uma contraption que já está muito fundo é arremessada (da y -2626 do barco do dono até cerca de y 18000). Com 0,25 ela sobe e para em y -70.
+- **Com o resgate do jogador**: uma queda na velocidade máxima (122 blocos por segundo) desce até cerca de y -91 no overworld e y -31 na Lost City, acima do gatilho do `voidFall.js` (-120 e -56) e do dano (-128 e -64). Quem está a bordo fica a bordo.
+- **Subir de novo**: o mar só empurra para cima e freia. Sustentação acima do peso tira o barco dele. A pressão do ar embaixo do mundo é a do fundo do mundo, então hélice e balão funcionam. Desmontar ali é recusado pelo Physics Assembler (fora do mundo), sem perder blocos.
+- **Custo**: no servidor, só conta nas contraptions que estão dentro do mar. No cliente, o Simulated passa a desenhar a cada quadro a sombra do mar (1024 x 1024, 10 passadas de desfoque) em todo mundo overworld e na Lost City, como já faz no End.
+- **Barco perdido do dono**: save não editado. Se ele ainda existir no save, sobe sozinho até y -70 quando a coluna dele for carregada.
+- **Verificação**: bytecode (Simulated 1.3.3, Sable 2.0.6), os dois arquivos lidos pelo codec real do mod fora do jogo e a queda simulada com as fórmulas do bytecode. Nada foi visto no jogo.
+- **Reverter**: apagar `kubejs/data/pipinha/end_sea/`.

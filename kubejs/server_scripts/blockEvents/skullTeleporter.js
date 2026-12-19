@@ -22,9 +22,9 @@ BlockEvents.rightClicked("society:skull_cavern_teleporter", (e) => {
         player.tell(Text.translatable("society.skull_cavern.intro").gold());
         player.tell(Text.translatable("society.new_villager.message").green());
         player.give(Item.of("gag:escape_rope"));
-        let noteTitle = global.translatableWithFallback("society.skull_cavern.intro.note.title", "A Warning").getString();
-        let noteAuthor = global.translatableWithFallback("society.skull_cavern.intro.note.author", "someone...").getString();
-        let noteText = Text.translatable("society.skull_cavern.intro.note").toJson();
+        let noteTitle = Text.translatable("society.skull_cavern.intro.note.title");
+        let noteAuthor = Text.translatable("society.skull_cavern.intro.note.author");
+        let noteText = Text.translatable("society.skull_cavern.intro.note");
         player.give(
           global.getNotePaperItem(noteAuthor, noteText, noteTitle)
         );

@@ -56,14 +56,20 @@ global.getTranslatedTextWithColorCode = (colorCode, key) => {
     }
 }
 
+// Component JSON ready to go between single quotes in SNBT.
+const noteJsonToSnbt = (json) => String(json).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+
+// Written note paper of Candlelight. Takes 3 text components (not strings), so each player reads
+// the paper in their own language. The screen of the mod reads only the first entry of
+// custom_data.text, as component JSON, and draws 14 lines of 114 px: check new texts with
+// tools/pack_tools/js_harness/run_note_papers.sh. custom_data.title and custom_data.author are
+// plain strings to the mod, so the title goes in custom_name and the author in lore.
 global.getNotePaperItem = (author, text, title) => {
-    // I want to check argument type and process it,
-    // but I'm not sure how does instanceof work in runtime.
-    // So, This method takes 3 strings.
+    const name = noteJsonToSnbt(`{"text":"","italic":false,"extra":[${title.toJson()}]}`);
+    const byAuthor = noteJsonToSnbt(`{"translate":"book.byAuthor","with":[${author.toJson()}],"color":"gray","italic":false}`);
     return Item.of(
-            "candlelight:note_paper_written",
-            `{author:"${author}",text:['${text}'],title:"${title}"}`
-          )
+        `candlelight:note_paper_written[minecraft:custom_name='${name}',minecraft:lore=['${byAuthor}'],minecraft:custom_data={text:['${noteJsonToSnbt(text.toJson())}']}]`
+    );
 }
 
 global.getEmbersTextAPICommand = (target, design, duration, text) => {

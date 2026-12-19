@@ -5,9 +5,9 @@ CommonAddedEvents.playerRespawn((e) => {
   if (global.enableDeathDebt) {
     if (!player.stages.has("first_death")) {
       player.stages.add("first_death");
-      let noteTitle = global.translatableWithFallback("society.hospital_receipt.first_death.title", "Hospital Note").getString();
-      let noteAuthor = global.translatableWithFallback("society.hospital_receipt.author", "Pipinha's Village Hospital").getString();
-      let noteText = Text.translatable("society.hospital_receipt.first_death").toJson();
+      let noteTitle = Text.translatable("society.hospital_receipt.first_death.title");
+      let noteAuthor = Text.translatable("society.hospital_receipt.author");
+      let noteText = Text.translatable("society.hospital_receipt.first_death");
       player.give(
         global.getNotePaperItem(noteAuthor, noteText, noteTitle)
       );

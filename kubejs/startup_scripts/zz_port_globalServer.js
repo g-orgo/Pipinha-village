@@ -319,18 +319,18 @@ global.handleFee = (server, player, reason) => {
     }
     let formattedAmountToDeduct = global.formatPrice(amountToDeduct);
     let formattedCurrentDebt = global.formatPrice(!currentDebt ? amountToDeduct : global.nbtNum(server.persistentData.debts[foundIndex].amount));
-    let noteTitle = global.translatableWithFallback("society.hospital_receipt.title", "Hospital Receipt").getString();
-    let noteAuthor = global.translatableWithFallback("society.hospital_receipt.author", "Pipinha's Village Hospital").getString();
-    let noteText = Text.translatable("society.hospital_receipt.debt", `${formattedAmountToDeduct}`, `${formattedCurrentDebt}`).toJson();
+    let noteTitle = Text.translatable("society.hospital_receipt.title");
+    let noteAuthor = Text.translatable("society.hospital_receipt.author");
+    let noteText = Text.translatable("society.hospital_receipt.debt", `${formattedAmountToDeduct}`, `${formattedCurrentDebt}`);
     player.give(
       global.getNotePaperItem(noteAuthor, noteText, noteTitle)
     );
   } else {
     account.setBalance(balance - amountToDeduct);
     let formattedAmountToDeduct = global.formatPrice(amountToDeduct);
-    let noteTitle = global.translatableWithFallback("society.hospital_receipt.title", "Hospital Receipt").getString();
-    let noteAuthor = global.translatableWithFallback("society.hospital_receipt.author", "Pipinha's Village Hospital").getString();
-    let noteText = Text.translatable("society.hospital_receipt.fee_taked", `${formattedAmountToDeduct}`).toJson();
+    let noteTitle = Text.translatable("society.hospital_receipt.title");
+    let noteAuthor = Text.translatable("society.hospital_receipt.author");
+    let noteText = Text.translatable("society.hospital_receipt.fee_taked", `${formattedAmountToDeduct}`);
     player.give(
       global.getNotePaperItem(noteAuthor, noteText, noteTitle)
     );

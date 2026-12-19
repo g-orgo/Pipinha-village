@@ -29,16 +29,15 @@ PlayerEvents.loggedIn((e) => {
     if (!sunlitHasQuestBook(player)) player.give("ftbquests:book");
     player.stages.add("pipinha_start_kit_pending");
     if (global.multiplayerSharestones) {
-      player.give("waystones:white_sharestone");
       player.give(
-        Item.of(
-          global.getNotePaperItem(
-            global.translatableWithFallback("society.starting_item_sharestone.author", "Society").getString(),
-            Text.translatable("society.starting_item_sharestone.text").toJson(),
-            global.translatableWithFallback("society.starting_item_sharestone.title", "Server Welcome").getString(),
-          )
+        global.getNotePaperItem(
+          Text.translatable("society.starting_item_sharestone.author"),
+          Text.translatable("society.starting_item_sharestone.text"),
+          Text.translatable("society.starting_item_sharestone.title")
         )
       );
+      // The Waystones of 1.21.1 has no white sharestone: this throws, so it goes after the notice.
+      player.give("waystones:white_sharestone");
     }
   }
 });

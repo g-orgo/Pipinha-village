@@ -388,20 +388,20 @@ global.handleShippingBinDebt = (
     }
   }
   if (debtPaid > 0) {
-    let receiptAuthor = global.translatableWithFallback("society.hospital_receipt.author", "Pipinha's Village Hospital").getString();
+    let receiptAuthor = Text.translatable("society.hospital_receipt.author");
     let receiptText = Text.translatable(
       "society.shipping_bin.debt_paid_note",
       player.username,
       global.formatPrice(debtPaid.toFixed()),
       global.formatPrice(totalDebt.toFixed())
-    ).toJson();
-    let receiptTitle = global.translatableWithFallback("society.shipping_bin.debt_paid_note.title", "Debt Payment Receipt").getString();
+    );
+    let receiptTitle = Text.translatable("society.shipping_bin.debt_paid_note.title");
     receipt = global.getNotePaperItem(receiptAuthor, receiptText, receiptTitle);
     if (extenalOutput) {
       block.popItemFromFace(receipt, block.properties.get("facing"));
     } else {
       for (let j = 0; j < inventory.slots; j++) {
-        if (inventory.getStackInSlot(j) === Item.of("minecraft:air")) {
+        if (inventory.getStackInSlot(j).isEmpty()) {
           inventory.insertItem(j, receipt, false);
           break;
         }

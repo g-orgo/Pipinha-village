@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:flat_cache",
+ "argument": {
+  "type": "lithostitched:cellular",
+  "grid_dimensions": {
+   "horizontal": 900,
+   "vertical": 0
+  },
+  "jitter": 0.62,
+  "return_type": "cell_value",
+  "salt": 730127
+ }
+}

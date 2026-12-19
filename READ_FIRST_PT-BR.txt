@@ -6,7 +6,8 @@ Modpack de fazenda, comercio e vida na cidade. Baseado no Society: Sunlit Valley
 Esta edicao 1.21.1 so existe porque queriamos o Create Aeronautics no pack,
 e ele nao existe para 1.20.1. Ela vem com Create Aeronautics, Aeronautics
 Camera Sync, Create High Seas, Sable, Let it Walk! (maquinas que andam),
-Create Waystones Integration e FTB Stuff & Things.
+Create Waystones Integration, FTB Stuff & Things e a Ancora Celeste, bloco
+proprio do pack que mantem o dirigivel nivelado.
 
 O overworld usa Terralith, Biomes O' Plenty e Oh The Biomes We've Gone,
 com cavernas do YUNG's Better Caves.

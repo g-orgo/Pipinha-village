@@ -22,8 +22,8 @@ narrator:0
 particles:0
 reducedDebugInfo:false
 renderClouds:"false"
-renderDistance:9
-simulationDistance:12
+renderDistance:3
+simulationDistance:5
 screenEffectScale:1.0
 soundDevice:""
 autoJump:false
@@ -48,7 +48,7 @@ mouseSensitivity:0.3204225352112676
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","vanillabackport","pamhc2trees","minecraft","mod_resources","mod/punchy:resourcepacks/punchy","file/pipinha_overrides.zip","file/glow_up-1.0-1.21.zip","file/MobCrates_26.3_v2.4.zip","file/JadeStardewValleyTheme.zip","file/Stardew_plaques v1.0.zip","file/Better_Cats_V0.09.zip","file/DerpWood.zip","file/Create_Style_for_Refined_Storage.zip","moonlight:merged_pack","generated/fragmentum_layer","file/CreateSophBackpacks.zip","file/EatAnimation Farmer\u0027s Delight\u0027s Compat 1.20-26.x.zip","file/Enhanced Audio Ambience r2.zip","file/SocietyCoins.zip","vinery:bushy_leaves","eatinganimations_compat","scholar:colored_books","supplementaries:darker_ropes","file/Fairy Wings Elytra.zip","file/Lopy-Create-Pipez.zip","file/updated_aquaculture-1.1.zip","vanillabackport:freshly_animated","file/Fluid-Foolish-1.0.1.zip","mod/culturaldelights:resourcepacks/supplementaries","file/§l3D§f+Ladders+v1.2(mc-1.21).zip","file/FA+Classic_Horses-v1.5.zip","file/FA-Objects-v2.1.3.zip","file/FreshAnimations_v1.10.4.zip","file/Better+Lanterns+v1.2(mc-1.21).zip","file/Drigo-3D-Lantern-s-x-Punchy.zip","file/farmers-delight-x-punchy-1.0.0.zip","scholar:chiseled_bookshelf_colored_books"]
+resourcePacks:["vanilla","biomeswevegone","biomesoplenty","vanillabackport","pamhc2trees","minecraft","mod_resources","mod/punchy:resourcepacks/punchy","file/pipinha_overrides.zip","file/glow_up-1.0-1.21.zip","file/MobCrates_26.3_v2.4.zip","file/JadeStardewValleyTheme.zip","file/Stardew_plaques v1.0.zip","file/Better_Cats_V0.09.zip","file/DerpWood.zip","file/Create_Style_for_Refined_Storage.zip","moonlight:merged_pack","generated/fragmentum_layer","file/CreateSophBackpacks.zip","file/EatAnimation Farmer\u0027s Delight\u0027s Compat 1.20-26.x.zip","file/Enhanced Audio Ambience r2.zip","file/SocietyCoins.zip","vinery:bushy_leaves","eatinganimations_compat","scholar:colored_books","supplementaries:darker_ropes","file/Fairy Wings Elytra.zip","file/Lopy-Create-Pipez.zip","file/updated_aquaculture-1.1.zip","vanillabackport:freshly_animated","file/Fluid-Foolish-1.0.1.zip","mod/culturaldelights:resourcepacks/supplementaries","file/FA+Classic_Horses-v1.5.zip","file/FA-Objects-v2.1.3.zip","file/FreshAnimations_v1.10.4.zip","file/Better+Lanterns+v1.2(mc-1.21).zip","file/Drigo-3D-Lantern-s-x-Punchy.zip","file/farmers-delight-x-punchy-1.0.0.zip","scholar:chiseled_bookshelf_colored_books","file/Overgrown Flowery Hotbar.zip","file/HyperPunchy-v2.8.zip","file/RAYs_3D_Ladders_v2.5.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -248,11 +248,11 @@ key_placebo.toggleWings:key.keyboard.keypad.8
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.unknown
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.z:ALT
-key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
-key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
+key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.z:ALT
 key_key.carry.desc:key.keyboard.left.shift
 key_key.hypertube.tube_escape:key.keyboard.left.shift
 key_key.moreoverlays.lightoverlay.desc:key.keyboard.f7
@@ -463,6 +463,7 @@ key_key.let_it_walk.grab:key.keyboard.r
 key_key.let_it_walk.crab:key.keyboard.v
 key_key.let_it_walk.lean_mode:key.keyboard.tab
 key_key.pickup.item:key.keyboard.unknown
+key_key.punchy.triggerable.hyperpunchy_map_look:key.keyboard.g
 key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
 key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.j
 key_key.punchy_moves.camera_toggle_v:key.keyboard.unknown

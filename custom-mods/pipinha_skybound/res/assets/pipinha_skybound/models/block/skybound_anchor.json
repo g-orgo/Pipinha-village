@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "pipinha_skybound:block/skybound_anchor_top",
+    "side": "pipinha_skybound:block/skybound_anchor_side"
+  }
+}

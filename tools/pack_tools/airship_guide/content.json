@@ -1,0 +1,560 @@
+{
+  "chapter": {
+    "id": "3C166D8FCD6D9E53",
+    "filename": "airship",
+    "icon": "simulated:steering_wheel",
+    "title": {
+      "en": "Your Airship",
+      "pt": "Seu Barco Voador"
+    },
+    "subtitle": {
+      "en": "From the first takeoff to the autopilot",
+      "pt": "Da primeira decolagem ao piloto automático"
+    }
+  },
+  "quests": [
+    {
+      "key": "intro",
+      "id": "1A3FE281E3344D60",
+      "icon": "simulated:steering_wheel",
+      "x": 0,
+      "y": 0,
+      "deps": [],
+      "title": {
+        "en": "All Aboard",
+        "pt": "Todos a Bordo"
+      },
+      "subtitle": {
+        "en": "The sky is the road",
+        "pt": "O céu é a estrada"
+      },
+      "tasks": [
+        {
+          "id": "34EF98978F7FE848",
+          "title": {
+            "en": "Got it!",
+            "pt": "Entendi!"
+          }
+        }
+      ],
+      "rewards": [],
+      "lines": {
+        "en": [
+          "In a &6Floating Islands&r world you start on the deck of a ready-made airship, parked over the void. This chapter teaches you to fly it and, step by step, to build better ones.",
+          "The boat stands still like any building until you &6assemble&r it. That means you can look around, read and prepare everything without hurry.",
+          "&c&lDo not change the starting boat.&r Learn with it, and try your ideas on a &6new boat&r.",
+          "Playing in another type of world? There is no starting boat there, but everything from \"Your Own Boat\" on works the same. The &6Artisan&r sells many of the parts."
+        ],
+        "pt": [
+          "Num mundo de &6Ilhas Flutuantes&r você começa no convés de um barco voador pronto, parado sobre o vazio. Este capítulo ensina a pilotar e, passo a passo, a construir barcos melhores.",
+          "O barco fica parado como uma construção qualquer até você &6montar&r ele. Ou seja: dá para olhar, ler e preparar tudo com calma.",
+          "&c&lNão altere o barco inicial.&r Aprenda com ele e teste suas ideias num &6barco novo&r.",
+          "Está jogando em outro tipo de mundo? Lá não tem barco inicial, mas tudo a partir de \"Seu Próprio Barco\" funciona igual. A &6Artesã&r vende boa parte das peças."
+        ]
+      },
+      "size": 2.0
+    },
+    {
+      "key": "takeoff",
+      "id": "6B4CB39CBABE4ECE",
+      "icon": "simulated:physics_assembler",
+      "x": 2.5,
+      "y": 0,
+      "deps": [
+        "intro"
+      ],
+      "title": {
+        "en": "First Takeoff",
+        "pt": "Primeira Decolagem"
+      },
+      "subtitle": {
+        "en": "Fuel, lever and hot air",
+        "pt": "Combustível, alavanca e ar quente"
+      },
+      "tasks": [
+        {
+          "id": "550EA6712632D378",
+          "title": {
+            "en": "Got it!",
+            "pt": "Entendi!"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "608986BC7D278236",
+          "item": "minecraft:charcoal",
+          "count": 16
+        }
+      ],
+      "lines": {
+        "en": [
+          "1. Climb the ladder and put fuel in the &6Portable Engine&r, at the back of the upper platform. Anything that burns in a furnace works, and this quest gives you some charcoal.",
+          "2. On the deck, hold right click on the &6Physics Assembler&r and pull its lever. From then on the boat is loose: it has weight, it moves and it sways.",
+          "3. The &6Throttle Lever&r next to the &6Hot Air Burner&r controls the hot air. Right click and drag: more signal goes up, less goes down.",
+          "4. The common lever next to the wheel connects the engine to the propeller. On, the boat goes forward; off, it loses speed.",
+          "To park for good, stop next to an island and use the Physics Assembler again. Far from any block the boat refuses to disassemble."
+        ],
+        "pt": [
+          "1. Suba a escada e ponha combustível no &6Portable Engine&r, no fundo da plataforma de cima. Serve qualquer coisa que queime na fornalha, e esta missão dá um pouco de carvão vegetal.",
+          "2. No convés, segure o botão direito no &6Physics Assembler&r e puxe a alavanca dele. A partir daí o barco está solto: tem peso, anda e balança.",
+          "3. A &6Throttle Lever&r ao lado do &6Hot Air Burner&r controla o ar quente. Segure o botão direito e arraste: mais sinal sobe, menos sinal desce.",
+          "4. A alavanca comum ao lado do timão liga o motor à hélice. Ligada, o barco vai para a frente; desligada, ele perde velocidade.",
+          "Para estacionar de vez, pare ao lado de uma ilha e use o Physics Assembler de novo. Longe de qualquer bloco o barco se recusa a desmontar."
+        ]
+      }
+    },
+    {
+      "key": "wheel",
+      "id": "7DBB40FA0AF5DF82",
+      "icon": "simulated:steering_wheel",
+      "x": 5,
+      "y": 0,
+      "deps": [
+        "takeoff"
+      ],
+      "title": {
+        "en": "At the Helm",
+        "pt": "No Timão"
+      },
+      "subtitle": {
+        "en": "Hold and turn",
+        "pt": "Segure e gire"
+      },
+      "tasks": [
+        {
+          "id": "34696287615BF49E",
+          "title": {
+            "en": "Got it!",
+            "pt": "Entendi!"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "156A832D48BFC5BA",
+          "item": "numismatics:cog",
+          "count": 1
+        }
+      ],
+      "lines": {
+        "en": [
+          "Hold right click on the &6Steering Wheel&r and move the mouse to turn it. Sneaking makes it turn in steps of 45 degrees.",
+          "The boat answers slowly and keeps drifting after you let go. Turn a little, wait, and only then correct.",
+          "The rudder needs air passing by it, so the boat turns better while moving.",
+          "The &6Skybound Anchor&r in the hull keeps the boat level, and the &6Levitite&r helps it stay afloat. Without them it may tip over."
+        ],
+        "pt": [
+          "Segure o botão direito no &6Steering Wheel&r e mova o mouse para girar. Agachado, ele gira de 45 em 45 graus.",
+          "O barco responde devagar e continua deslizando depois que você solta. Vire um pouco, espere e só então corrija.",
+          "O leme precisa de ar passando por ele, então o barco vira melhor em movimento.",
+          "A &6Âncora Celeste&r no casco mantém o barco nivelado, e a &6Levitite&r ajuda ele a não cair. Sem elas, ele pode tombar."
+        ]
+      }
+    },
+    {
+      "key": "goggles",
+      "id": "1054CB999456CCF0",
+      "icon": "create:goggles",
+      "x": 5,
+      "y": -2.5,
+      "deps": [
+        "wheel"
+      ],
+      "title": {
+        "en": "Engineer's Eyes",
+        "pt": "Olhos de Engenheiro"
+      },
+      "subtitle": {
+        "en": "See what the boat feels",
+        "pt": "Veja o que o barco sente"
+      },
+      "tasks": [
+        {
+          "id": "5CB374662733F5D4",
+          "item": "create:goggles"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7D238B9C279FA7C3",
+          "item": "numismatics:cog",
+          "count": 1
+        }
+      ],
+      "lines": {
+        "en": [
+          "Wearing &6Engineer's Goggles&r you can read the boat: how long the engine fuel lasts, how much a propeller pushes, the air pressure and the exact altitude.",
+          "The higher you go, the thinner the air: balloons lift less and propellers push less. That is why every boat has a height where it stops climbing."
+        ],
+        "pt": [
+          "Com os &6Óculos de Engenheiro&r você lê o barco: quanto dura o combustível do motor, quanto a hélice empurra, a pressão do ar e a altitude exata.",
+          "Quanto mais alto, mais fino é o ar: o balão sustenta menos e a hélice empurra menos. Por isso todo barco tem uma altura em que para de subir."
+        ]
+      }
+    },
+    {
+      "key": "own",
+      "id": "2D793334BF97DB15",
+      "icon": "simulated:honey_glue",
+      "x": 7.5,
+      "y": 0,
+      "deps": [
+        "wheel"
+      ],
+      "title": {
+        "en": "Your Own Boat",
+        "pt": "Seu Próprio Barco"
+      },
+      "subtitle": {
+        "en": "The starting one is your insurance",
+        "pt": "O inicial é o seu seguro"
+      },
+      "tasks": [
+        {
+          "id": "6C4F753276D80C98",
+          "item": "simulated:physics_assembler"
+        },
+        {
+          "id": "1FBA5F3F0A04E605",
+          "item": "simulated:honey_glue"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "623D4B2A9482D3EB",
+          "item": "numismatics:bevel",
+          "count": 2
+        }
+      ],
+      "lines": {
+        "en": [
+          "Time for a second boat. With it you can make mistakes: if it falls into the void, the first one still takes you home.",
+          "Build next to an island. Select all of it with &6Honey Glue&r (one click on each corner), place a &6Physics Assembler&r touching the hull and pull the lever. Whatever is out of the glue stays behind.",
+          "The basic recipe: a closed balloon of &6Hot Air Envelope&r with a &6Hot Air Burner&r under it, an engine, a propeller and something to steer. Add a &6Skybound Anchor&r to keep it level.",
+          "Start small and light. Test near the ground, and only then cross the void."
+        ],
+        "pt": [
+          "Hora do segundo barco. Com ele você pode errar: se cair no vazio, o primeiro ainda leva você para casa.",
+          "Construa ao lado de uma ilha. Selecione ele inteiro com &6Honey Glue&r (um clique em cada canto), encoste um &6Physics Assembler&r no casco e puxe a alavanca. O que ficar fora da cola fica para trás.",
+          "A receita básica: um balão fechado de &6Hot Air Envelope&r com um &6Hot Air Burner&r embaixo, um motor, uma hélice e algo para virar. Ponha uma &6Âncora Celeste&r para manter nivelado.",
+          "Comece pequeno e leve. Teste perto do chão e só depois atravesse o vazio."
+        ]
+      },
+      "size": 1.5
+    },
+    {
+      "key": "propellers",
+      "id": "007C4A4A05C279ED",
+      "icon": "aeronautics:propeller_bearing",
+      "x": 10,
+      "y": 0,
+      "deps": [
+        "own"
+      ],
+      "title": {
+        "en": "More Thrust",
+        "pt": "Mais Empuxo"
+      },
+      "subtitle": {
+        "en": "Propellers that push",
+        "pt": "Hélices que empurram"
+      },
+      "tasks": [
+        {
+          "id": "1B8A71E632F3A00C",
+          "item": "aeronautics:propeller_bearing"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "3492D94EF94AB99B",
+          "item": "numismatics:bevel",
+          "count": 2
+        }
+      ],
+      "lines": {
+        "en": [
+          "A &6Propeller Bearing&r spins what is attached to its front. With at least 2 sails there, it becomes a propeller and pushes the boat.",
+          "More sails push better, and one more &6Portable Engine&r gives it the strength to spin. Reversing the rotation, or using a &6Wrench&r on the bearing, reverses the push.",
+          "Put the propellers in line with the center of the boat. One only on the side makes it spin, which is exactly what the next quest uses."
+        ],
+        "pt": [
+          "O &6Propeller Bearing&r gira o que estiver preso na frente dele. Com pelo menos 2 velas ali, vira uma hélice e empurra o barco.",
+          "Mais velas empurram melhor, e mais um &6Portable Engine&r dá força para girar. Inverter a rotação, ou usar a &6Chave-inglesa&r no bearing, inverte o empurrão.",
+          "Ponha as hélices alinhadas com o centro do barco. Uma só na lateral faz ele rodar, e é justamente isso que a próxima missão usa."
+        ]
+      }
+    },
+    {
+      "key": "boosters",
+      "id": "1A536A624CDB9EF3",
+      "icon": "create:redstone_link",
+      "x": 12.5,
+      "y": 0,
+      "deps": [
+        "propellers"
+      ],
+      "title": {
+        "en": "Side Boosters",
+        "pt": "Propulsores Laterais"
+      },
+      "subtitle": {
+        "en": "The secret in the hull",
+        "pt": "O segredo do casco"
+      },
+      "tasks": [
+        {
+          "id": "57D4902672E14333",
+          "item": "create:redstone_link"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "56B22394D2B429DB",
+          "item": "numismatics:bevel",
+          "count": 3
+        }
+      ],
+      "lines": {
+        "en": [
+          "The starting boat has a secret: &6inside the hull&r there is a ready mechanism that follows the wheel and sends a signal by &6Redstone Link&r, one for each side of the turn.",
+          "For one side, the frequency is &61 Oak Planks in the red slot&r, with the second slot empty.",
+          "For the other side, it is &61 Oak Planks in the blue slot&r, with the other slot empty.",
+          "To get a boost in the curves, place a side propeller with its engine and, between them, an &6Inverted Clutch&r. Next to the clutch goes a &6Redstone Link&r set to receive with one of those frequencies: the propeller only pushes when the wheel turns to that side.",
+          "Turn the wheel and watch which link lights up before choosing the side of each propeller. The frequency of &61 Lantern in the red slot&r is already used by the engine lever.",
+          "On the starting boat, only add parts outside the hull and take nothing out. Better yet, copy the mechanism to your new boat."
+        ],
+        "pt": [
+          "O barco inicial tem um segredo: &6dentro do casco&r há um mecanismo pronto que acompanha o timão e manda sinal por &6Redstone Link&r, um para cada lado da curva.",
+          "Para um lado, a combinação é &61 Tábua de Carvalho no vermelho&r, sem nada no segundo slot.",
+          "Para o outro lado, é &61 Tábua de Carvalho no azul&r, sem nada no outro slot.",
+          "Para ter um impulso nas curvas, ponha uma hélice lateral com o motor dela e, entre os dois, uma &6Inverted Clutch&r. Encostado na embreagem vai um &6Redstone Link&r em modo receptor com uma dessas combinações: a hélice só empurra quando o timão vira para aquele lado.",
+          "Gire o timão e veja qual link acende antes de escolher o lado de cada hélice. A combinação de &61 Lanterna no vermelho&r já é da alavanca do motor.",
+          "No barco inicial, só acrescente peças por fora do casco e não tire nada. Melhor ainda: copie o mecanismo para o seu barco novo."
+        ]
+      },
+      "size": 1.5
+    },
+    {
+      "key": "altitude",
+      "id": "5AFB032F4009F7F1",
+      "icon": "simulated:altitude_sensor",
+      "x": 10,
+      "y": 2.5,
+      "deps": [
+        "propellers"
+      ],
+      "title": {
+        "en": "How High Are We?",
+        "pt": "Que Altura É Essa?"
+      },
+      "subtitle": {
+        "en": "The altitude gauge",
+        "pt": "O medidor de altura"
+      },
+      "tasks": [
+        {
+          "id": "1B81DD3412DB07AE",
+          "item": "simulated:altitude_sensor"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "14591C69DF20CEC2",
+          "item": "numismatics:bevel",
+          "count": 2
+        }
+      ],
+      "lines": {
+        "en": [
+          "The &6Altitude Sensor&r shows the height of the boat and turns it into a redstone signal. Put one next to the wheel.",
+          "In its screen you choose the minimum and the maximum altitude: the signal grows between the two. It can also work the other way around, getting weaker as you climb.",
+          "With the goggles on, it also shows the exact altitude and the air pressure."
+        ],
+        "pt": [
+          "O &6Altitude Sensor&r mostra a altura do barco e transforma ela em sinal de redstone. Ponha um ao lado do timão.",
+          "Na tela dele você escolhe a altitude mínima e a máxima: o sinal cresce entre as duas. Ele também pode funcionar ao contrário, enfraquecendo conforme você sobe.",
+          "Com os óculos, ele mostra ainda a altitude exata e a pressão do ar."
+        ]
+      }
+    },
+    {
+      "key": "hold",
+      "id": "3648901C2C4BC350",
+      "icon": "aeronautics:adjustable_burner",
+      "x": 12.5,
+      "y": 2.5,
+      "deps": [
+        "altitude"
+      ],
+      "title": {
+        "en": "Steady Altitude",
+        "pt": "Altitude Constante"
+      },
+      "subtitle": {
+        "en": "Half an autopilot",
+        "pt": "Meio piloto automático"
+      },
+      "tasks": [
+        {
+          "id": "7C1BA19E063DFB3E",
+          "item": "aeronautics:adjustable_burner"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "67B3C591E70A3B7A",
+          "item": "numismatics:bevel",
+          "count": 3
+        }
+      ],
+      "lines": {
+        "en": [
+          "Now let the boat take care of its own height. Place the &6Altitude Sensor&r touching the &6Hot Air Burner&r, in the place of the manual lever.",
+          "Set the sensor to &6get weaker as it climbs&r, with the minimum a little below the height you want and the maximum a little above.",
+          "If the boat drops, the signal grows and the burner heats more. If it climbs too much, the signal weakens and it comes down. It settles by itself in the middle.",
+          "Swinging up and down too much? Widen the distance between the minimum and the maximum."
+        ],
+        "pt": [
+          "Agora deixe o barco cuidar da própria altura. Ponha o &6Altitude Sensor&r encostado no &6Hot Air Burner&r, no lugar da alavanca manual.",
+          "Configure o sensor para &6enfraquecer conforme sobe&r, com a mínima um pouco abaixo da altura que você quer e a máxima um pouco acima.",
+          "Se o barco cai, o sinal cresce e o queimador esquenta mais. Se sobe demais, o sinal enfraquece e ele desce. Ele se acerta sozinho no meio.",
+          "Está subindo e descendo demais? Aumente a distância entre a mínima e a máxima."
+        ]
+      }
+    },
+    {
+      "key": "navigation",
+      "id": "3C1098C6EE7B276C",
+      "icon": "simulated:navigation_table",
+      "x": 15,
+      "y": 0,
+      "deps": [
+        "boosters"
+      ],
+      "title": {
+        "en": "Pointing the Way",
+        "pt": "Apontando o Caminho"
+      },
+      "subtitle": {
+        "en": "A table that knows the destination",
+        "pt": "Uma mesa que sabe o destino"
+      },
+      "tasks": [
+        {
+          "id": "618040A62370BFB7",
+          "item": "simulated:navigation_table"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "50CEC5A84B88D2A3",
+          "item": "numismatics:bevel",
+          "count": 4
+        }
+      ],
+      "lines": {
+        "en": [
+          "Place a &6Navigation Table&r on the boat and give it something that knows the way: a &6Compass&r, a compass linked to a &6Lodestone&r or a map.",
+          "The table emits redstone toward the destination. If it is to the left, the signal comes out of the left side; the more it is to that side, the stronger the signal.",
+          "A Lodestone at home and another in each city, with a linked compass for each, become your flight routes."
+        ],
+        "pt": [
+          "Ponha uma &6Navigation Table&r no barco e dê a ela algo que saiba o caminho: uma &6Bússola&r, uma bússola ligada a uma &6Magnetita&r (Lodestone) ou um mapa.",
+          "A mesa emite redstone na direção do destino. Se ele está à esquerda, o sinal sai pelo lado esquerdo; quanto mais para aquele lado, mais forte.",
+          "Uma Magnetita em casa e outra em cada cidade, com uma bússola ligada a cada uma, viram as suas rotas de voo."
+        ]
+      }
+    },
+    {
+      "key": "autopilot",
+      "id": "294F7F4305312611",
+      "icon": "aeronautics:aviators_goggles",
+      "x": 17.5,
+      "y": 1.25,
+      "deps": [
+        "navigation",
+        "hold"
+      ],
+      "title": {
+        "en": "Autopilot",
+        "pt": "Piloto Automático"
+      },
+      "subtitle": {
+        "en": "Let go of the wheel",
+        "pt": "Solte o timão"
+      },
+      "tasks": [
+        {
+          "id": "4C2B36CB1888B92A",
+          "item": "simulated:navigation_table"
+        },
+        {
+          "id": "36D5BD5017CE74EA",
+          "item": "simulated:altitude_sensor"
+        },
+        {
+          "id": "14903B3C7D389E8B",
+          "item": "create:redstone_link"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "072EB14B1D1DA057",
+          "item": "numismatics:crown",
+          "count": 1
+        }
+      ],
+      "lines": {
+        "en": [
+          "The last step joins everything you have learned. Do it on your &6new boat&r, with the wheel centered.",
+          "&6Height&r: the Altitude Sensor controls the Hot Air Burner, as in \"Steady Altitude\". Choose a height above every island on the way, because the autopilot does not dodge anything.",
+          "&6Direction&r: place a &6Redstone Link&r in transmitter mode on the left side of the Navigation Table and another on the right side. Each one uses the frequency of the side propeller that turns the boat to that same side.",
+          "&6Speed&r: turn on the main propeller. While the destination is to one side, the propeller of that side corrects the course. When the bow points to it, the two sides go quiet and the boat goes straight.",
+          "Is it turning away from the destination? Swap the two frequencies. Is it zigzagging? Use fewer sails on the side propellers.",
+          "It does not brake on arrival either: turn off the main propeller before getting there, and check the fuel before leaving. Good trip, captain!"
+        ],
+        "pt": [
+          "O último passo junta tudo o que você aprendeu. Faça no seu &6barco novo&r, com o timão centralizado.",
+          "&6Altura&r: o Altitude Sensor controla o Hot Air Burner, como em \"Altitude Constante\". Escolha uma altura acima de todas as ilhas do caminho, porque o piloto automático não desvia de nada.",
+          "&6Direção&r: ponha um &6Redstone Link&r em modo transmissor no lado esquerdo da Navigation Table e outro no lado direito. Cada um usa a combinação da hélice lateral que vira o barco para aquele mesmo lado.",
+          "&6Velocidade&r: ligue a hélice principal. Enquanto o destino está para um lado, a hélice daquele lado corrige o rumo. Quando a proa aponta para ele, os dois lados se calam e o barco segue reto.",
+          "Está virando para longe do destino? Troque as duas combinações. Está ziguezagueando? Use menos velas nas hélices laterais.",
+          "Ele também não freia na chegada: desligue a hélice principal antes, e confira o combustível antes de sair. Boa viagem, capitão!"
+        ]
+      },
+      "size": 2.0
+    }
+  ],
+  "welcome": {
+    "id": "120280F520EC62E2",
+    "task": "4502ADD7A0A8D746",
+    "title": {
+      "en": "Your Starting Boat",
+      "pt": "O Barco Inicial"
+    },
+    "subtitle": {
+      "en": "Do not take it apart!",
+      "pt": "Não desmonte ele!"
+    },
+    "task_title": {
+      "en": "Got it!",
+      "pt": "Entendi!"
+    },
+    "lines": {
+      "en": [
+        "In a &6Floating Islands&r world you start on the deck of an airship. It is ready to fly: the &6Your Airship&r chapter explains how.",
+        "&c&lDo not change the structure of this boat.&r Do not take out, swap or move its blocks. When you want something better, &abuild a new boat&r and keep this one as it is.",
+        "&6Create Aeronautics&r takes time to learn, and one wrong block is enough for a boat to tip over, fall or lose its engine. It is very easy to end up without a vehicle.",
+        "In Floating Islands that is the end of the line: between one island and the next there is only void, and &cthere is no way to play without a boat&r."
+      ],
+      "pt": [
+        "Num mundo de &6Ilhas Flutuantes&r você começa no convés de um barco voador. Ele está pronto para voar: o capítulo &6Seu Barco Voador&r explica como.",
+        "&c&lNão altere a estrutura deste barco.&r Não tire, troque nem mude blocos de lugar. Quando quiser algo melhor, &aconstrua um barco novo&r e guarde este como está.",
+        "O &6Create Aeronautics&r leva tempo para aprender, e um bloco errado basta para o barco tombar, cair ou perder o motor. É muito fácil ficar sem veículo.",
+        "Nas Ilhas Flutuantes isso é o fim da linha: entre uma ilha e outra só existe vazio, e &cnão há como jogar sem um barco&r."
+      ]
+    }
+  }
+}

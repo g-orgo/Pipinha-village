@@ -9,7 +9,7 @@ and the entity tags they use), writes the tag of the mobs tamed by petting (cont
 item taming of those mobs, writes the Redomesticate command whitelist (every tameable mob of the
 guide minus content.json "command_exclude": an empty-hand click of the owner cycles follow, stay and
 wander), and sets the order of the Tutorial group so the chapter comes before
-"I - Getting Started".
+"I - Getting Started" (the airship chapter, ../airship_guide, sits between them).
 Chapter texts live only in content.json: an edit made straight in the lang files is lost on the next run.
 Run from anywhere: python3 -I tools/pack_tools/pet_guide/build_pet_guide.py
 Print fresh ids for new boxes: python3 -I tools/pack_tools/pet_guide/build_pet_guide.py --new-ids 4
@@ -26,8 +26,8 @@ QUESTS = ROOT / "config/ftbquests/quests"
 LOCALIZER = ROOT / "kubejs/assets/ftbquestlocalizer/lang"
 JS = ROOT / "kubejs/server_scripts/entities/petGuideQuests.js"
 GROUP = "457DCF55318282CA"  # Tutorial
-ORDER = ["companheiros", "getting_started", "ii__building_up_the_farm", "iii__advanced_farming",
-         "iv__prismatic_farming", "ivi__mechanical_farming", "profissoes", "botania"]
+ORDER = ["companheiros", "airship", "getting_started", "ii__building_up_the_farm",
+         "iii__advanced_farming", "iv__prismatic_farming", "ivi__mechanical_farming", "profissoes", "botania"]
 COINS = {"crown": {"en": "Crowns", "pt": "Moedas de Ouro"},
          "ancient": {"en": "Ancient Coins", "pt": "Moedas Antigas"}}
 EGG_LINE = {"en": "Spawn egg: crafting table with &6{m}&r, 4 &6{c}&r, 3 Bone Blocks and an egg.",

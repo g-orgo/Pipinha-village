@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:flat_cache",
+ "argument": {
+  "type": "minecraft:spline",
+  "spline": {
+   "coordinate": "pipinha:ilhas/sorteio",
+   "points": [
+    {
+     "location": 0.0,
+     "value": 60,
+     "derivative": 1083.3333333333335
+    },
+    {
+     "location": 0.12,
+     "value": 190,
+     "derivative": 181.8181818181818
+    },
+    {
+     "location": 1.0,
+     "value": 350,
+     "derivative": 181.8181818181818
+    }
+   ]
+  }
+ }
+}

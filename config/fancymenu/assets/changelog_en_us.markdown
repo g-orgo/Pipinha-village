@@ -10,7 +10,7 @@ This version only exists because we wanted Create Aeronautics in the pack, and i
 ### Dedication
 This pack is dedicated to the Society: Sunlit Valley team. Everything that brings the village to life, from shops and professions to the economy, quests and villagers, was designed and built by them. Our part is the port to Minecraft 1.21.1, adding what makes sense in this version, like Create itself in version 6 and Create Aeronautics.
 
-To make the most of what 1.21.1 brings, try the floating islands map: pick the "Floating Islands" world type when creating a new world and explore the cities in the sky, ideally aboard an airship.
+To make the most of what 1.21.1 brings, play on the floating islands map: the "Floating Islands" world type is now the default when creating a world. You start aboard an airship and explore the cities in the sky with it.
 
 ### New
 + Create Aeronautics: physics-based contraptions, from cars and boats to planes and airships (Simulated, Aeronautics and Offroad)
@@ -18,6 +18,11 @@ To make the most of what 1.21.1 brings, try the floating islands map: pick the "
 + Create High Seas: physics contraptions float on water and can flood inside
 + Sable: moving block structures with physics
 + Let it Walk!: walking machines for Create, with legs driven by Sable physics, plus a remote control to pilot them from afar
++ Skybound Anchor: a block that keeps your airship level, with no rotation or fuel; sold by the Artisan and already in the Floating Islands starting boat
++ Starting boat: in Floating Islands you start on the deck of a ready-made airship, parked over the void
++ "Your Airship" chapter in the quest book: from the first takeoff to the autopilot
++ Create Aeronautics: FTB Chunks: a claim block protects your airship and shows it on the map
++ Create: Components and Additions: brass gearbox, basin and chain drives, plus inverted clutch and gearshift
 + Create Waystones Integration: waystones ride along on Create contraptions and work again wherever they stop
 + FTB Stuff & Things: hammers, sluices, cobblestone generators, compressed blocks and other small machines
 + Create 6 with its addons updated
@@ -44,12 +49,15 @@ To make the most of what 1.21.1 brings, try the floating islands map: pick the "
 + Sophisticated Backpacks on contraptions: backpacks work on Create moving structures
 + CreateBetterFps: more performance with Create machines
 + Rare cities: new worlds have one city near the start and the others at least 2,000 blocks apart, with plenty of biomes to explore along the way
++ Sounds: new sound effects for everyday actions and improved vanilla sounds, configurable
++ Hanging ladders: ladders can hang without a wall behind them, attached to the ladder above
 
 ### Changed
 + Minecraft 1.21.1 with NeoForge 21.1.265
 + Iris now comes with the Complementary Reimagined shader on, and Distant Horizons at radius 100
 + Some key binds were renamed (ParCool, Refined Storage, Relics and Punchy): set them again in Controls if needed
 + Worlds from the 1.20.1 edition are converted on a copy, and blocks from mods that did not come along disappear
++ Item list (EMI with JEI): it loads without stopping on an error and shows the Chipped recipes again
 
 ### Removed
 - Splendid Slimes and Create: Splendid Cogs, along with their quests, offers and recipes

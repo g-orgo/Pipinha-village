@@ -10,7 +10,7 @@ Esta versão só existe porque queríamos o Create Aeronautics no pack, e ele n�
 ### Dedicatória
 Este pack é dedicado à equipe do Society: Sunlit Valley. Tudo o que dá vida à vila, das lojas e profissões à economia, às missões e aos moradores, foi pensado e construído por eles. A nossa parte é o port para o Minecraft 1.21.1, com a adição do que faz sentido nesta versão, como o próprio Create na versão 6 e o Create Aeronautics.
 
-Para aproveitar ao máximo o que a 1.21.1 traz, experimente o mapa de ilhas flutuantes: escolha o tipo de mundo "Ilhas Flutuantes" ao criar um mundo novo e explore as cidades no céu, de preferência a bordo de um dirigível.
+Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuantes: o tipo de mundo "Ilhas Flutuantes" agora é o padrão ao criar um mundo. Você começa a bordo de um barco voador e explora as cidades no céu com ele.
 
 ### Novidades
 + Create Aeronautics: construções com física, de carros e barcos a aviões e dirigíveis (Simulated, Aeronautics e Offroad)
@@ -18,6 +18,11 @@ Para aproveitar ao máximo o que a 1.21.1 traz, experimente o mapa de ilhas flut
 + Create High Seas: construções com física flutuam na água e podem alagar por dentro
 + Sable: estruturas de blocos que se movem com física
 + Let it Walk!: máquinas que andam no Create, com pernas movidas pela física do Sable, e um controle remoto para pilotar de longe
++ Âncora Celeste: um bloco que mantém o dirigível nivelado, sem gastar rotação nem combustível; vende na Artesã e já vem no barco inicial das Ilhas Flutuantes
++ Barco inicial: em Ilhas Flutuantes você começa no convés de um barco voador pronto, parado sobre o vazio
++ Capítulo "Seu Barco Voador" no livro de missões: da primeira decolagem ao piloto automático
++ Create Aeronautics: FTB Chunks: um bloco de claim protege o seu dirigível e o mostra no mapa
++ Create: Components and Additions: caixa de engrenagens, bacia e correntes de latão, com embreagem e inversor invertidos
 + Create Waystones Integration: waystones viajam em contraptions do Create e voltam a funcionar onde pararem
 + FTB Stuff & Things: martelos, peneiras, geradores de pedregulho, blocos comprimidos e outras maquininhas
 + Create 6 com os addons atualizados
@@ -44,12 +49,15 @@ Para aproveitar ao máximo o que a 1.21.1 traz, experimente o mapa de ilhas flut
 + Sophisticated Backpacks em contraptions: as mochilas funcionam em cima das estruturas do Create
 + CreateBetterFps: mais desempenho com as máquinas do Create
 + Cidades raras: em mundo novo há uma cidade perto do início e as outras ficam a pelo menos 2 mil blocos umas das outras, com muito bioma para explorar no caminho
++ Sounds: sons novos para ações do dia a dia e sons do vanilla melhorados, com opções de configuração
++ Escadas penduradas: escadas podem ficar presas à escada de cima, mesmo sem parede atrás
 
 ### Mudou
 + Minecraft 1.21.1 com NeoForge 21.1.265
 + Iris já vem com o shader Complementary Reimagined ligado, e o Distant Horizons com raio 100
 + Alguns atalhos mudaram de nome (ParCool, Refined Storage, Relics e Punchy): refaça no menu de controles se precisar
 + Mundos da edição 1.20.1 são convertidos numa cópia, e blocos de mods que não vieram somem na conversão
++ Lista de itens (EMI com JEI): carrega sem parar com erro e volta a mostrar as receitas do Chipped
 
 ### Saiu
 - Splendid Slimes e Create: Splendid Cogs, junto com as missões, ofertas e receitas ligadas a eles

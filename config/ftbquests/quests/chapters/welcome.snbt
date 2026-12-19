@@ -12,6 +12,20 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["2B6877708A709B5C"]
+			icon: {
+				id: "simulated:steering_wheel"
+			}
+			id: "120280F520EC62E2"
+			size: 1.5d
+			tasks: [{
+				id: "4502ADD7A0A8D746"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
 			icon: {
 				id: "betterarcheology:growth_totem"
 			}

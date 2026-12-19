@@ -2530,6 +2530,18 @@
     },
     {
       "offer": {
+        "id": "pipinha_skybound:skybound_anchor",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 5
+      },
+      "numismatics_cost": 2560,
+      "trade_id": "librarian_pipinha_skybound_skybound_anchor"
+    },
+    {
+      "offer": {
         "id": "aeronautics:levitite",
         "count": 1
       },

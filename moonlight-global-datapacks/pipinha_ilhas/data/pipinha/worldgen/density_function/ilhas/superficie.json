@@ -53,8 +53,8 @@
        "type": "minecraft:clamp",
        "input": {
         "type": "minecraft:mul",
-        "argument1": 3.0,
-        "argument2": "pipinha:ilhas/termo_gigante"
+        "argument1": 0.0058823529411764705,
+        "argument2": "pipinha:ilhas/mascara"
        },
        "min": 0.0,
        "max": 1.0

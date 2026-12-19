@@ -1,19 +1,26 @@
 {
- "type": "minecraft:clamp",
- "input": {
-  "type": "minecraft:add",
-  "argument1": 0.35,
-  "argument2": {
-   "type": "minecraft:mul",
-   "argument1": 0.45,
-   "argument2": {
-    "type": "minecraft:noise",
-    "noise": "pipinha:ilhas_continente",
-    "xz_scale": 1.0,
-    "y_scale": 0.0
-   }
+ "type": "minecraft:flat_cache",
+ "argument": {
+  "type": "minecraft:spline",
+  "spline": {
+   "coordinate": "pipinha:ilhas/mascara",
+   "points": [
+    {
+     "location": -400.0,
+     "value": 0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": -30.0,
+     "value": 0.34,
+     "derivative": 0.0
+    },
+    {
+     "location": 30.0,
+     "value": 0.56,
+     "derivative": 0.0
+    }
+   ]
   }
- },
- "min": -0.05,
- "max": 1.0
+ }
 }

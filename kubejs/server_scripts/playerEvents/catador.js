@@ -113,7 +113,7 @@ const catadorCheckStructures = (server, player, level, pos) => {
   let it = found.keySet().iterator();
   while (it.hasNext()) {
     let structure = it.next();
-    let start = manager.getStructureWithPieceAt(pos, structure);
+    let start = manager["getStructureWithPieceAt(net.minecraft.core.BlockPos,net.minecraft.world.level.levelgen.structure.Structure)"](pos, structure);
     if (!start || !start.isValid()) continue;
     let chunkPos = start.getChunkPos();
     let key = `${level.dimension}|${registry.getKey(structure)}|${chunkPos.x},${chunkPos.z}`;

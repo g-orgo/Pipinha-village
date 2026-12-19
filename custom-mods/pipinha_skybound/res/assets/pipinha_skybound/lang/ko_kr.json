@@ -1,0 +1,6 @@
+{
+  "block.pipinha_skybound.skybound_anchor": "하늘 닻",
+  "tooltip.pipinha_skybound.skybound_anchor.line1": "비행선에 설치하면 수평을 유지합니다",
+  "tooltip.pipinha_skybound.skybound_anchor.line2": "앞뒤와 좌우 기울어짐을 막고, 방향 전환은 자유롭습니다",
+  "tooltip.pipinha_skybound.skybound_anchor.line3": "회전력, 스트레스, 연료가 필요 없습니다. 비행선 하나에 하나면 충분합니다"
+}

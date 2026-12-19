@@ -4,9 +4,11 @@ moonlight-global-datapacks/pipinha_ilhas (world preset, noise settings, island d
 functions, structure spawn condition, water features and their biome modifiers) and the
 Lost Cities profile pipinha_ilhas.
 
-The surface rule is copied from the installed Terralith overworld noise settings, so rerun
-this script after updating Terralith. Island shape parameters live in P and water chances in
-W (ilhas_preview.py renders the shape and, with --agua, simulates the surface lakes). Usage: python3 tools/pack_tools/gen_ilhas_flutuantes.py
+Needs Lithostitched (cellular, axis and floor density functions). The surface rule is copied
+from the installed Terralith overworld noise settings, so rerun this script after updating
+Terralith. Island layout parameters live in P, climates in TEMP/HUMID/EROS_WEIRD and water
+chances in W. Check the result with ilhas_check/run.sh (real Minecraft codecs, no game).
+Usage: python3 tools/pack_tools/gen_ilhas_flutuantes.py
 """
 import glob, json, os, zipfile
 
@@ -18,25 +20,26 @@ SKIP_RE = '^(?!minecraft:(stronghold|fortress|bastion_remnant|nether_fossil|ruin
 
 # noise id -> (firstOctave, amplitudes)
 NOISES = {
-    'gigantes': (-9, [1.0, 0.5, 0.25]), 'medias': (-7, [1.0, 0.5, 0.25]),
-    'ilhotas': (-5, [1.0, 0.5]), 'regiao': (-10, [1.0, 0.5]), 'altitude': (-8, [1.0, 0.5]),
+    'contorno': (-8, [1.0, 0.6, 0.35, 0.2]), 'altitude': (-8, [1.0, 0.5]),
     'relevo': (-7, [1.0, 0.6, 0.35, 0.2]), 'fundo': (-5, [1.0, 0.6, 0.3]),
-    'rocha': (-6, [1.0, 0.5, 0.25]), 'continente': (-10, [1.0, 0.5]),
+    'rocha': (-6, [1.0, 0.5, 0.25]),
 }
-# Island mask: term = noise - threshold (+ region weight); edge = 1/width of the shore ramp.
-P = dict(TG=0.20, KG=0.25, EG=3.0, TM=0.38, EM=5.0, TS=0.50, KS=0.30, ES=8.0, EA=5.0,
-         DG=90, DM=45, DS=16, BASE=84, ALT=26, HILL=10, MOUNT=34,
-         CLIMATE=0.3, EROS=0.3, WEIRD=0.12, WAMP=1.0, CH=0.6)
-# Biome borders of the installed parameter lists (Terralith + vanilla bands used by TerraBlender
-# regions): the island mask is cut by a void channel of half width DELTA around each one, so an
-# island sits inside one climate cell (one biome, two where a TerraBlender region edge crosses it).
-BORDERS = {
-    'temperatura': ([-0.727, -0.45, -0.155, 0.2, 0.55, 0.77], 0.015),
-    'umidade': ([-0.585, -0.35, -0.1, 0.1, 0.3, 0.565], 0.015),
-    'erosao': ([-0.78, -0.375, -0.223, 0.05, 0.4, 0.565], 0.015),
-    'estranheza': ([-0.933, -0.767, -0.567, -0.4, -0.267, -0.19, 0.19, 0.267, 0.4, 0.567, 0.767, 0.933], 0.013),
-    'continente': ([0.3, 0.62], 0.015),
-}
+# Layout: one island per cell of a jittered grid (lithostitched:cellular), every length in blocks.
+# CELL/JIT: grid size and how far a centre strays. Radius grows from R0 to R1 over the first SMALL
+# share of the cells (the few small islands) and from R1 to R2 over the rest. WARP bends the outline
+# (share of the radius), GAP is the void kept between neighbours, SHORE the coast ramp, BOWL_W the
+# distance from the coast where the underside reaches full depth (D0..D0+D1).
+P = dict(CELL=900, JIT=0.62, R0=60, R1=190, R2=350, SMALL=0.12, WARP=0.5, GAP=130, GAPN=40,
+         SHORE=35, BOWL_W=170, D0=50, D1=55, BASE=84, ALT=26, HILL=10, MOUNT=34)
+SALT_CELL, SALT_SEED = 730127, 730128
+# One climate per island. Temperature and humidity levels come from the grid position (5x5 pattern,
+# shifted by the world seed): neighbours always differ in both and a pair only repeats 5 cells away.
+# The other values are drawn per island; the pairs below avoid the bare rock peaks of Terralith.
+TEMP = [-0.6, -0.3, 0.02, 0.37, 0.66]
+HUMID = [-0.47, -0.22, 0.0, 0.2, 0.43]
+EXTREME = 1.4  # half of the islands sit at the far end of their band (rare Terralith variants)
+EROS_WEIRD = [(-0.3, -0.33), (-0.09, -0.33), (-0.09, 0.33), (-0.3, 0.48), (0.25, -0.33),
+              (0.25, 0.33), (0.48, 0.33), (-0.5, 0.33), (0.7, -0.15), (-0.09, 0.15)]
 
 
 def nz(name, xz=1.0, y=0.0):
@@ -48,6 +51,8 @@ def op(t, a, b):
 
 
 def clamp(x, lo, hi):
+    if isinstance(x, str):  # the clamp input codec takes no reference by name
+        x = op('add', 0.0, x)
     return {'type': 'minecraft:clamp', 'input': x, 'min': lo, 'max': hi}
 
 
@@ -60,75 +65,116 @@ def spline(coord, pts):
         {'location': l, 'value': v, 'derivative': d} for l, v, d in pts]}}
 
 
-def shifted(noise, xz):
-    return {'type': 'minecraft:flat_cache', 'argument': {
-        'type': 'minecraft:shifted_noise', 'noise': noise, 'xz_scale': xz, 'y_scale': 0.0,
-        'shift_x': 'minecraft:shift_x', 'shift_y': 0.0, 'shift_z': 'minecraft:shift_z'}}
-
-
 def df(name):
     return 'pipinha:ilhas/' + name
 
 
 Y = {'type': 'minecraft:y_clamped_gradient', 'from_y': -64, 'to_y': 320, 'from_value': -64.0, 'to_value': 320.0}
 BOWL = [(0.0, 0.0, 2.5), (0.3, 0.62, 1.0), (1.0, 1.0, 0.15)]  # underside profile: round bowl, not a cone
-AWAY = 0.12  # weirdness kept off 0: no river valleys cutting the islands
-WEIRD_PTS = [(-1.0, -1.0, 1 - AWAY), (-0.01, -AWAY - 0.01 * (1 - AWAY), 1 - AWAY),
-             (0.01, AWAY + 0.01 * (1 - AWAY), 1 - AWAY), (1.0, 1.0, 1 - AWAY)]
+# Continentalness by distance from the coast: inland everywhere, highest on land. It only guides the
+# world spawn search (see spawn_target in main), the biome does not change along the ramp.
+CONT_PTS = [(-400.0, 0.05, 0.0), (-30.0, 0.34, 0.0), (30.0, 0.56, 0.0)]
+
+SPAWN = [{'temperature': [-2.0, 2.0], 'humidity': [-2.0, 2.0], 'continentalness': [0.555, 2.0], 'erosion': [-2.0, 2.0],
+          'weirdness': [-2.0, 2.0], 'depth': 0.0, 'offset': 0.0}]
 
 
-def weird_value(raw):
-    """Python twin of the weirdness spline (used by ilhas_preview.py)."""
-    w = max(-1.0, min(1.0, raw * P['WAMP']))
-    return (AWAY + (1 - AWAY) * abs(w)) * (1 if w >= 0 else -1)
+def add(*xs):
+    out = xs[0]
+    for x in xs[1:]:
+        out = op('add', out, x)
+    return out
 
 
-def climate():
-    k, e, w = 0.25 * P['CLIMATE'], 0.25 * P['EROS'], 0.25 * P['WEIRD']
-    return {'temperatura': shifted('minecraft:temperature', k), 'umidade': shifted('minecraft:vegetation', k),
-            'erosao': shifted('minecraft:erosion', e),
-            'estranheza': spline(op('mul', P['WAMP'], shifted('minecraft:ridge', w)), WEIRD_PTS),
-            'continente': clamp(op('add', 0.35, op('mul', 0.45, nz('pipinha:ilhas_continente'))), -0.05, 1.0)}
+def floor(x):
+    return {'type': 'lithostitched:floor', 'argument': x}
 
 
-def channel(name):
-    """1 on a biome border of this climate value, 0 farther than DELTA from every border."""
-    borders, d = BORDERS[name]
-    pts = [(-1.5, 0.0, 0.0)]
-    for b in borders:
-        pts += [(b - d, 0.0, 0.0), (b, 1.0, 0.0), (b + d, 0.0, 0.0)]
-    return spline(df('clima_' + name), pts + [(1.5, 0.0, 0.0)])
+def wrap(x, n):
+    """Non-negative remainder of an integer valued function."""
+    return op('add', x, op('mul', -float(n), floor(op('mul', 1.0 / n, op('add', 0.5, x)))))
+
+
+def cell(ret, condition=None):
+    out = {'type': 'lithostitched:cellular', 'grid_dimensions': {'horizontal': P['CELL'], 'vertical': 0},
+           'jitter': P['JIT'], 'return_type': ret, 'salt': SALT_CELL}
+    if condition:
+        out['condition'] = condition
+    return out
+
+
+def world_value():
+    """Random value of the world seed: one cell so large that every reachable block is in it."""
+    return {'type': 'lithostitched:cellular', 'grid_dimensions': {'horizontal': 100000000, 'vertical': 0},
+            'jitter': 0.001, 'return_type': 'cell_value', 'salt': SALT_SEED}
+
+
+def level(kx, kz, shift):
+    """Level 0..4 of the island: (kx * cell x + kz * cell z + shift) mod 5, read at the island centre.
+    The cellular function only tells whether a condition holds at the centre, so it is read bit by bit."""
+    # Density function constants only go up to 1e6, so the clamp comes after the scaling.
+    index = lambda axis: floor(clamp(op('mul', 1.0 / P['CELL'], op('add', 0.5, {'type': 'lithostitched:axis', 'axis': axis})), -1e5, 1e5))
+    lev = wrap(add(op('mul', float(kx), index('x')), op('mul', float(kz), index('z')), shift), 5)
+    bits = []
+    for b in range(3):
+        bit = wrap(floor(op('mul', 0.5 ** b, op('add', 0.01, lev))), 2)
+        on = {'type': 'minecraft:range_choice', 'input': cell('cell_value', {
+            'function': bit, 'range': {'min_inclusive': 0.5, 'max_inclusive': 1.5}, 'fallback_value': -1.0}),
+            'min_inclusive': -0.5, 'max_exclusive': 2.0, 'when_in_range': float(2 ** b), 'when_out_of_range': 0.0}
+        bits.append(on)
+    return add(*bits)
+
+
+def pick(index, values):
+    """values[index] for an integer valued function (a spline reads the index only once)."""
+    return spline(index, [(float(i), v, 0.0) for i, v in enumerate(values)])
+
+
+def digit(k, n):
+    """Independent draw 0..n-1 of the island, taken from the low digits of its random value."""
+    x = op('mul', float(k), df('sorteio'))
+    return floor(op('mul', float(n), op('add', x, op('mul', -1.0, floor(x)))))
+
+
+def flat(x):
+    return {'type': 'minecraft:flat_cache', 'argument': x}
 
 
 def functions():
     n = lambda k: nz('pipinha:ilhas_' + k)
-    f = {
-        'termo_gigante': c2d(op('add', n('gigantes'), op('add', -P['TG'], op('mul', P['KG'], n('regiao'))))),
-        'termo_media': c2d(op('add', n('medias'), -P['TM'])),
-        'termo_ilhota': c2d(op('add', n('ilhotas'), op('add', -P['TS'], op('mul', -P['KS'], n('regiao'))))),
-    }
-    for k, v in climate().items():
-        f['clima_' + k] = v
-    pen = channel('temperatura')
-    for k in ('umidade', 'erosao', 'estranheza', 'continente'):
-        pen = op('add', pen, channel(k))
-    f['mascara'] = c2d(op('add', op('max', df('termo_gigante'), op('max', df('termo_media'), df('termo_ilhota'))),
-                          op('mul', -P['CH'], pen)))
-    t = lambda term, e: clamp(op('mul', e, df(term)), 0.0, 1.0)
-    f['interior'] = c2d(clamp(op('mul', P['EA'], df('mascara')), 0.0, 1.0))
-    thick = op('max', op('mul', P['DG'], spline(t('termo_gigante', P['EG']), BOWL)),
-               op('max', op('mul', P['DM'], spline(t('termo_media', P['EM']), BOWL)),
-                  op('mul', P['DS'], spline(t('termo_ilhota', P['ES']), BOWL))))
-    f['espessura'] = c2d(op('mul', thick, op('add', 1.0, op('mul', 0.35, n('fundo')))))
+    v = df('sorteio')
+    f = {'sorteio': flat(cell('cell_value'))}
+    s5 = op('mul', 5.0, world_value())
+    extreme = lambda k: op('add', 1.0, op('mul', EXTREME - 1.0, digit(k, 2)))
+    f['clima_temperatura'] = flat(op('mul', pick(level(1, 2, floor(s5)), TEMP), extreme(37)))
+    f['clima_umidade'] = flat(op('mul', pick(level(2, 1, floor(op('mul', 25.0, world_value()))), HUMID), extreme(101)))
+    f['clima_erosao'] = flat(pick(digit(64, len(EROS_WEIRD)), [e for e, _ in EROS_WEIRD]))
+    f['clima_estranheza'] = flat(pick(digit(64, len(EROS_WEIRD)), [w for _, w in EROS_WEIRD]))
+    small, large = (P['R1'] - P['R0']) / P['SMALL'], (P['R2'] - P['R1']) / (1 - P['SMALL'])
+    f['raio'] = flat(spline(v, [(0.0, P['R0'], small), (P['SMALL'], P['R1'], large), (1.0, P['R2'], large)]))
+    # Distance to the coast in blocks: > 0 on the island, < 0 over the void.
+    own = op('add', op('mul', df('raio'), op('add', 1.0, op('mul', P['WARP'], n('contorno')))),
+             op('mul', -1.0, clamp(cell('distance_1'), 0.0, 3000.0)))
+    border = add(-P['GAP'] / 2, op('mul', 0.5, clamp(cell('distance_2_sub'), 0.0, 3000.0)),
+                 op('mul', P['GAPN'], clamp(n('contorno'), -1.0, 0.0)))
+    f['mascara'] = c2d(op('min', own, border))
+    f['clima_continente'] = flat(spline(df('mascara'), CONT_PTS))
+    t = lambda width: clamp(op('mul', 1.0 / width, df('mascara')), 0.0, 1.0)
+    f['interior'] = c2d(t(P['SHORE']))
+    f['espessura'] = c2d(op('mul', op('mul', op('add', P['D0'], op('mul', P['D1'], v)), spline(t(P['BOWL_W']), BOWL)),
+                            op('add', 1.0, op('mul', 0.35, n('fundo')))))
     hills = op('add', op('mul', P['HILL'], n('relevo')),
-               op('mul', op('mul', P['MOUNT'], op('max', n('relevo'), 0.0)), t('termo_gigante', P['EG'])))
+               op('mul', op('mul', P['MOUNT'], op('max', n('relevo'), 0.0)), t(P['BOWL_W'])))
     f['superficie'] = c2d(op('add', op('add', P['BASE'], op('mul', P['ALT'], n('altitude'))),
                              op('add', op('mul', df('interior'), hills), op('mul', -5.0, op('add', 1.0, op('mul', -1.0, df('interior')))))))
     # Solid between the bottom (surface - thickness) and the surface; 8 blocks per density unit.
     top = op('add', df('superficie'), op('mul', -1.0, Y))
     bottom = op('add', Y, op('add', df('espessura'), op('mul', -1.0, df('superficie'))))
-    base = op('add', op('mul', 0.125, op('min', top, bottom)), op('mul', 4.0, op('min', df('mascara'), 0.0)))
+    base = op('add', op('mul', 0.125, op('min', top, bottom)), op('mul', 0.1, clamp(df('mascara'), -40.0, 0.0)))
     f['terreno_base'] = op('min', base, op('mul', 0.125, op('add', Y, 56.0)))  # nothing below y -56
+    # Preliminary surface for the surface rules, defined over the void too: a chunk corner over the
+    # void without one makes the game skip grass, sand and snow there and the shore stays bare stone.
+    f['superficie_previa'] = op('mul', 0.125, top)
     f['terreno'] = {'type': 'minecraft:cache_once', 'argument': op('add', df('terreno_base'), op(
         'mul', op('mul', 0.3, nz('pipinha:ilhas_rocha', 1.0, 1.0)), df('interior')))}
     return f
@@ -154,7 +200,7 @@ def router():
         # Biome depth is 0 at the island surface and grows downwards (cave biomes inside islands).
         'depth': op('add', {'type': 'minecraft:y_clamped_gradient', 'from_y': -64, 'to_y': 320, 'from_value': 1.5, 'to_value': -1.5},
                     op('add', -1.0, op('mul', 1 / 128, df('superficie')))),
-        'initial_density_without_jaggedness': df('terreno_base'), 'final_density': final,
+        'initial_density_without_jaggedness': df('superficie_previa'), 'final_density': final,
         'vein_toggle': vein('vein_toggle'), 'vein_ridged': vein('vein_ridged'), 'vein_gap': vein('vein_gap'),
     }
 
@@ -177,6 +223,9 @@ def main():
     ter = terralith_json('noise_settings/overworld.json')
     write('pack.mcmeta', {'pack': {'pack_format': 48, 'description':
           "Pipinha's Village: tipo de mundo Ilhas Flutuantes (ilhas no vazio com biomas, cavernas e cidades)"}})
+    for old in ('noise', 'density_function/ilhas'):  # drop files of shapes that no longer exist
+        for path in glob.glob(os.path.join(PACK, 'data/pipinha/worldgen', old, '*.json')):
+            os.remove(path)
     for k, (octave, amps) in NOISES.items():
         write(f'data/pipinha/worldgen/noise/ilhas_{k}.json', {'firstOctave': octave, 'amplitudes': amps})
     for k, v in functions().items():
@@ -186,7 +235,7 @@ def main():
         'legacy_random_source': False, 'default_block': {'Name': 'minecraft:stone'},
         'default_fluid': {'Name': 'minecraft:water', 'Properties': {'level': '0'}},
         'noise': {'min_y': -64, 'height': 384, 'size_horizontal': 1, 'size_vertical': 2},
-        'noise_router': router(), 'spawn_target': ter['spawn_target'], 'surface_rule': ter['surface_rule']})
+        'noise_router': router(), 'spawn_target': SPAWN, 'surface_rule': ter['surface_rule']})
     vanilla = lambda dim, gen: {'type': 'minecraft:' + dim, 'generator': gen}
     write('data/pipinha/worldgen/world_preset/ilhas_flutuantes.json', {'dimensions': {
         'minecraft:overworld': vanilla('overworld', {'type': 'minecraft:noise', 'settings': ID,
@@ -328,10 +377,14 @@ def write_lc_profile():
     lc, cities = prof['lostcity'], prof['cities']
     lc.update({'landscapeType': 'floating', 'description': 'Pipinha: cidades raras nas ilhas flutuantes',
                'icon': 'textures/gui/icon_floating.png', 'highwaySupports': False, 'bridgeSupports': False,
-               'highwayHubMinimumPotential': 2.0, 'scatteredChanceMultiplier': 1.0, 'spawnCheckRadius': 400,
+               'highwayHubMinimumPotential': 1.0, 'highwayMinimumRouteLength': 4096, 'scatteredChanceMultiplier': 1.0, 'spawnCheckRadius': 400,
                'spawnCheckAttempts': 20000, 'spawnRadiusIncrease': 200, 'seaLevel': -1})
     cities.update({'cityChance': 0.0006, 'cityMinRadius': 60, 'cityMaxRadius': 140, 'cityAvoidVoid': True})
     prof['public'] = True
+    # No highways: routes never exceed ~1.42 x highwayMaximumHubDistance, below the 4096 minimum length.
+    # Lost Cities does not clamp the profile and crashes on world creation when a value is out of range.
+    assert 0 <= lc['highwayHubMinimumPotential'] <= 1 and 0 <= lc['highwayMinimumRouteLength'] <= 4096
+    assert lc['highwayMaximumHubDistance'] * 1.5 < lc['highwayMinimumRouteLength']
     with open(os.path.join(LC_DIR, 'pipinha_ilhas.json'), 'w', encoding='utf-8') as fh:
         json.dump(prof, fh, indent=1, ensure_ascii=False)
         fh.write('\n')

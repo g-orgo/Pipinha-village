@@ -28,6 +28,10 @@
 !/AGENTS.md
 !/CLAUDE.md
 !/HANDOFF.md
+# Source of the Floating Islands starting boat (tools/pack_tools/build_start_boat.py).
+!/schematics/
+/schematics/*
+!/schematics/barco_inicial.nbt
 
 # Tool artifacts, same rules as the zip builder.
 __pycache__/

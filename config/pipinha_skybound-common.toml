@@ -1,0 +1,13 @@
+[skybound_anchor]
+	#How hard the ship is pulled back to level. Higher rights it faster.
+	# Default: 16.0
+	# Range: 0.0 ~ 200.0
+	stiffness = 16.0
+	#How much the wobble is braked. 2 * sqrt(stiffness) stops it without overshoot.
+	# Default: 8.0
+	# Range: 0.0 ~ 40.0
+	damping = 8.0
+	#Limit of the righting acceleration in rad/s^2, the same for light and heavy ships.
+	# Default: 5.0
+	# Range: 0.0 ~ 100.0
+	max_acceleration = 5.0

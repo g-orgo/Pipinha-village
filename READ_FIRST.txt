@@ -6,7 +6,8 @@ Farming, trading and town life modpack. Based on Society: Sunlit Valley.
 This 1.21.1 edition only exists because we wanted Create Aeronautics in the
 pack, and it does not exist for 1.20.1. It comes with Create Aeronautics,
 Aeronautics Camera Sync, Create High Seas, Sable, Let it Walk! (walking
-machines), Create Waystones Integration and FTB Stuff & Things.
+machines), Create Waystones Integration, FTB Stuff & Things and the pack's
+own Skybound Anchor, a block that keeps airships level.
 
 The overworld uses Terralith, Biomes O' Plenty and Oh The Biomes We've Gone,
 with caves from YUNG's Better Caves.

@@ -10,7 +10,7 @@
 ### 献词
 谨以此整合包献给 Society: Sunlit Valley 团队。让村庄充满生机的一切，从商店、职业到经济、任务和村民，都由他们设计和打造。我们所做的是将其移植到 Minecraft 1.21.1，并加入适合这个版本的内容，例如 Create 6 本身和 Create Aeronautics。
 
-想充分体验 1.21.1 带来的内容，请试试浮空岛地图：创建新世界时选择“浮空岛”世界类型，最好乘坐飞艇去探索天空中的城市。
+想充分体验 1.21.1 带来的内容，请试试浮空岛地图：创建新世界时，“浮空岛”现在是默认的世界类型。你将从一艘飞艇上出发，探索天空中的城市。
 
 ### 新内容
 + Create Aeronautics：基于物理的装置，从汽车、船只到飞机和飞艇（Simulated、Aeronautics 和 Offroad）
@@ -18,6 +18,11 @@
 + Create High Seas：物理装置可以漂浮在水上，内部也会进水
 + Sable：带物理效果的移动方块结构
 + Let it Walk!：Create 的步行机器，腿部由 Sable 物理驱动，还有可远程驾驶的遥控器
++ 天空之锚：无需转速或燃料即可让飞艇保持水平的方块；工匠商店有售，浮空岛的初始飞艇上也已装好
++ 初始飞艇：在浮空岛中，你会从一艘停在虚空之上的现成飞艇的甲板开始
++ 任务书新章节“Your Airship”：从首次起飞到自动驾驶
++ Create Aeronautics: FTB Chunks：用领地方块保护你的飞艇，并在地图上显示
++ Create: Components and Additions：黄铜齿轮箱、工作盆和链式传动箱，以及反相离合器和反相换向齿轮箱
 + Create Waystones Integration：传送石可以随 Create 装置移动，停下后在新位置继续使用
 + FTB Stuff & Things：锤子、筛矿槽、圆石生成器、压缩方块等小机器
 + Create 6 及其更新后的附属模组
@@ -26,11 +31,14 @@
 + 稀有城市：新世界在出生点附近有一座城市，其他城市彼此相距至少 2000 格，途中有大量生物群系可以探索
 + Biomes O' Plenty 和 Oh The Biomes We've Gone：数十个新生物群系，带有独特的树木、木材、花朵和水果；木材和水果可以像同类物品一样出售，也能用于机器
 + YUNG's Better Caves：更大、更多样的洞穴等你探索
++ Sounds：为日常操作带来新音效，并改进原版声音，可配置
++ 悬挂梯子：梯子后面没有墙也能挂住，连接在上方的梯子上
 
 ### 变更
 + 基于 NeoForge 21.1.265 的 Minecraft 1.21.1
 + 部分按键绑定改了名字（ParCool、Refined Storage、Relics 和 Punchy）：如有需要请在控制设置中重新设置
 + 1.20.1 版的世界需在副本中转换，未随迁的模组方块会消失
++ 物品列表（EMI 配合 JEI）：加载时不再因错误中断，并重新显示 Chipped 配方
 
 ### 移除
 - Splendid Slimes 和 Create: Splendid Cogs，以及相关的任务、商品和配方

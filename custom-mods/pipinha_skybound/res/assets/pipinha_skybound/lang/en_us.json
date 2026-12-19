@@ -1,0 +1,6 @@
+{
+  "block.pipinha_skybound.skybound_anchor": "Skybound Anchor",
+  "tooltip.pipinha_skybound.skybound_anchor.line1": "Place it on an airship to keep it level",
+  "tooltip.pipinha_skybound.skybound_anchor.line2": "Stops pitch and roll, turning stays free",
+  "tooltip.pipinha_skybound.skybound_anchor.line3": "Needs no rotation, stress or fuel. One per ship is enough"
+}

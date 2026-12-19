@@ -1,0 +1,6 @@
+{
+  "selector": "pipinha_skybound:skybound_anchor",
+  "properties": {
+    "sable:mass": 2.0
+  }
+}

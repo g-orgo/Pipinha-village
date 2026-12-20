@@ -1,0 +1,20 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.cinematictoms.mixin.ship",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SessionsShipMixin"
+  ],
+  "client": [
+    "CameraRigShipMixin",
+    "EntityPositionAccessor",
+    "MainCameraAccessor",
+    "PickingShipMixin",
+    "SceneRendererShipMixin",
+    "SceneShipMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

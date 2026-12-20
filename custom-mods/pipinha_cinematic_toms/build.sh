@@ -29,6 +29,10 @@ CP="$CP:/opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.ja
 CP="$CP:$(docker exec "$NAME" sh -c 'find /opt/libs -name "*.jar" | grep -v -e /minecraftforge/ -e 1.20.1 | tr "\n" ":"')"
 CP="$CP:$(docker exec "$NAME" sh -c 'find /mods -maxdepth 1 -name "*.jar" | tr "\n" ":"')"
 
+# Sable keeps its companion API (poses) in a nested jar.
+docker exec "$NAME" sh -c 'mkdir -p /tmp/sable && cd /tmp/sable && jar xf "$(ls /mods/sable-neoforge*.jar | head -n 1)" META-INF/jarjar'
+CP="$CP:$(docker exec "$NAME" sh -c 'find /tmp/sable -name "*.jar" | tr "\n" ":"')"
+
 docker exec "$NAME" sh -c "mkdir -p /src/${OUT_DIR:-out}/classes && \
   find /src/src -name '*.java' > /src/${OUT_DIR:-out}/sources.txt && \
   javac --release 21 -proc:none -nowarn -Xmaxerrs 1000 -encoding UTF-8 -cp '$CP' -d /src/${OUT_DIR:-out}/classes @/src/${OUT_DIR:-out}/sources.txt"

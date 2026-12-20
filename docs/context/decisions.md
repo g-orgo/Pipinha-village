@@ -801,4 +801,14 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Faro de Tesouro** (`catador.js`): a moeda por estrutura saiu. Agora, ao abrir um baú de loot pela primeira vez, 25% (50% no nível II) de chance de a pilha mais valiosa vir em dobro. Equipamento e relíquia não empilham e ficam fora.
 - **Claim automático** (`autoClaimChunk.js`): nada de claim com o jogador a bordo de uma contraption do Sable, nem para bloco colocado nela.
 - **Verificação**: `run_auto_claim.sh` e `run_catador_loot.sh` no Rhino do pack; `questport/integrity.py`; build do addon. Nada foi visto no jogo.
-- **Em aberto**: a cena do Cinematic a bordo de contraption.
+- **Resolvido depois**: a cena do Cinematic a bordo de contraption, no registro "cena do Cinematic a bordo e o texto do barco inicial".
+
+#### 2026-12-19: cena do Cinematic a bordo e o texto do barco inicial (pedido do dono)
+- **Pedido**: a cinematic da crafting table e do crafting terminal também em cima do barco; os textos não proíbem mais mexer no barco inicial, só desaconselham mudanças drásticas, e contam que ele não está completo.
+- **Causa da cena não rodar**: o bloco de uma contraption do Sable fica a uns 20 milhões de blocos dali, e o Cinematic mede tudo entre o bloco e o jogador.
+- **Cena a bordo** (`custom-mods/pipinha_cinematic_toms`, pacotes `ship` e `mixin.ship`): cada entrada do Cinematic (`Scene`, `CameraRig`, `Picking`, `SceneRenderer`) roda com o jogador e a câmera trazidos para o espaço da contraption, só nos campos e só durante a chamada; a pose final da câmera e o desenho voltam para o mundo com a inclinação do barco. No servidor, a distância do `Sessions` usa a posição visível do bloco. Vale para todas as estações do Cinematic. Fora de contraption o código original segue igual.
+  - O Aeronautics Camera Sync inclina a câmera depois do Cinematic; durante a cena a bordo ele é suspenso pela API dele, para a inclinação não contar duas vezes.
+  - O log `[CinematicShip]` mostra cada tentativa a bordo, com a fase ou o motivo da recusa.
+- **Barco inicial**: a caixa do Welcome passa a apresentar o primeiro desafio, melhorar o movimento horizontal com os Redstone Links do casco, com as combinações (1 Tábua de Carvalho no vermelho ou no azul; 1 Lanterna no vermelho é da alavanca do motor). "Propulsores Laterais" virou a conclusão do desafio e aponta para lá.
+- **Verificação**: addon compilado contra os jars do pack; ida e volta da câmera em 20 mil poses com as classes do jar e erro desprezível; alvos dos mixins conferidos no bytecode; combinações lidas em `barco_inicial.nbt`; ids e chaves das quests conferidos. Nada foi visto no jogo.
+- **Reverter**: tirar `pipinha_cinematic_toms.ship.mixins.json` do `neoforge.mods.toml` do addon e rodar o `build.sh`; os textos voltam pelo git (`airship_guide/content.json`) com o gerador.

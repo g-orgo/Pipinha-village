@@ -22,6 +22,10 @@ config = "pipinha_cinematic_toms.emi.mixins.json"
 [[mixins]]
 config = "pipinha_cinematic_toms.spatial.mixins.json"
 
+# Scenes aboard Sable contraptions (optional).
+[[mixins]]
+config = "pipinha_cinematic_toms.ship.mixins.json"
+
 [[dependencies.pipinha_cinematic_toms]]
 modId = "neoforge"
 type = "required"
@@ -77,3 +81,10 @@ type = "optional"
 versionRange = "[1.11.1,)"
 ordering = "AFTER"
 side = "CLIENT"
+
+[[dependencies.pipinha_cinematic_toms]]
+modId = "sable"
+type = "optional"
+versionRange = "[2.0.6,)"
+ordering = "AFTER"
+side = "BOTH"

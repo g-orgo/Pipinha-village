@@ -42,13 +42,13 @@
         "en": [
           "In a &6Floating Islands&r world you start on the deck of a ready-made airship, parked over the void. This chapter teaches you to fly it and, step by step, to build better ones.",
           "The boat stands still like any building until you &6assemble&r it. That means you can look around, read and prepare everything without hurry.",
-          "&c&lDo not change the starting boat.&r Learn with it, and try your ideas on a &6new boat&r.",
+          "&6You can improve the starting boat&r, just avoid drastic changes. It is not finished: the first challenge, better horizontal movement, is in &6Your Starting Boat&r, in the Welcome chapter.",
           "Playing in another type of world? There is no starting boat there, but everything from \"Your Own Boat\" on works the same. The &6Artisan&r sells many of the parts."
         ],
         "pt": [
           "Num mundo de &6Ilhas Flutuantes&r você começa no convés de um barco voador pronto, parado sobre o vazio. Este capítulo ensina a pilotar e, passo a passo, a construir barcos melhores.",
           "O barco fica parado como uma construção qualquer até você &6montar&r ele. Ou seja: dá para olhar, ler e preparar tudo com calma.",
-          "&c&lNão altere o barco inicial.&r Aprenda com ele e teste suas ideias num &6barco novo&r.",
+          "&6Você pode melhorar o barco inicial&r, só evite mudanças drásticas. Ele não está completo: o primeiro desafio, melhorar o movimento horizontal, está em &6O Barco Inicial&r, no capítulo Welcome.",
           "Está jogando em outro tipo de mundo? Lá não tem barco inicial, mas tudo a partir de \"Seu Próprio Barco\" funciona igual. A &6Artesã&r vende boa parte das peças."
         ]
       },
@@ -300,8 +300,8 @@
         "pt": "Propulsores Laterais"
       },
       "subtitle": {
-        "en": "The secret in the hull",
-        "pt": "O segredo do casco"
+        "en": "The first challenge",
+        "pt": "O primeiro desafio"
       },
       "tasks": [
         {
@@ -318,20 +318,14 @@
       ],
       "lines": {
         "en": [
-          "The starting boat has a secret: &6inside the hull&r there is a ready mechanism that follows the wheel and sends a signal by &6Redstone Link&r, one for each side of the turn.",
-          "For one side, the frequency is &61 Oak Planks in the red slot&r, with the second slot empty.",
-          "For the other side, it is &61 Oak Planks in the blue slot&r, with the other slot empty.",
-          "To get a boost in the curves, place a side propeller with its engine and, between them, an &6Inverted Clutch&r. Next to the clutch goes a &6Redstone Link&r set to receive with one of those frequencies: the propeller only pushes when the wheel turns to that side.",
-          "Turn the wheel and watch which link lights up before choosing the side of each propeller. The frequency of &61 Lantern in the red slot&r is already used by the engine lever.",
-          "On the starting boat, only add parts outside the hull and take nothing out. Better yet, copy the mechanism to your new boat."
+          "Time to finish the first challenge of the starting boat: a propeller on each side, pushing only when the wheel turns that way.",
+          "The step by step and the &6combinations of the Redstone Links&r are in &6Your Starting Boat&r, in the Welcome chapter.",
+          "Want the same on your new boat? Copy the mechanism inside the hull, and use other combinations so that one boat does not answer to the wheel of the other."
         ],
         "pt": [
-          "O barco inicial tem um segredo: &6dentro do casco&r há um mecanismo pronto que acompanha o timão e manda sinal por &6Redstone Link&r, um para cada lado da curva.",
-          "Para um lado, a combinação é &61 Tábua de Carvalho no vermelho&r, sem nada no segundo slot.",
-          "Para o outro lado, é &61 Tábua de Carvalho no azul&r, sem nada no outro slot.",
-          "Para ter um impulso nas curvas, ponha uma hélice lateral com o motor dela e, entre os dois, uma &6Inverted Clutch&r. Encostado na embreagem vai um &6Redstone Link&r em modo receptor com uma dessas combinações: a hélice só empurra quando o timão vira para aquele lado.",
-          "Gire o timão e veja qual link acende antes de escolher o lado de cada hélice. A combinação de &61 Lanterna no vermelho&r já é da alavanca do motor.",
-          "No barco inicial, só acrescente peças por fora do casco e não tire nada. Melhor ainda: copie o mecanismo para o seu barco novo."
+          "Hora de concluir o primeiro desafio do barco inicial: uma hélice de cada lado, que só empurra quando o timão vira para lá.",
+          "O passo a passo e as &6combinações dos Redstone Links&r estão em &6O Barco Inicial&r, no capítulo Welcome.",
+          "Quer o mesmo no seu barco novo? Copie o mecanismo de dentro do casco e use outras combinações, para um barco não responder ao timão do outro."
         ]
       },
       "size": 1.5
@@ -536,8 +530,8 @@
         "pt": "O Barco Inicial"
       },
       "subtitle": {
-        "en": "Do not take it apart!",
-        "pt": "Não desmonte ele!"
+        "en": "It flies, but it is not finished",
+        "pt": "Ele voa, mas não está completo"
       },
       "task_title": {
         "en": "Got it!",
@@ -546,15 +540,21 @@
       "lines": {
         "en": [
           "In a &6Floating Islands&r world you start on the deck of an airship. It is ready to fly: the &6Your Airship&r chapter explains how.",
-          "&c&lDo not change the structure of this boat.&r Do not take out, swap or move its blocks. When you want something better, &abuild a new boat&r and keep this one as it is.",
-          "&6Create Aeronautics&r takes time to learn, and one wrong block is enough for a boat to tip over, fall or lose its engine. It is very easy to end up without a vehicle.",
-          "In Floating Islands that is the end of the line: between one island and the next there is only void, and &cthere is no way to play without a boat&r."
+          "&6The boat is not finished.&r It goes up, down and forward, but it turns slowly. Your first challenge is to improve its &ahorizontal movement&r, using the &6Redstone Links&r that are already there.",
+          "They are &6inside the hull&r, below the wheel. When you turn it, the mechanism sends a signal through one of two links, one for each side of the turn.",
+          "The combinations: one side is &61 Oak Planks in the red slot&r, with the blue one empty. The other side is &61 Oak Planks in the blue slot&r, with the red one empty.",
+          "On each side of the boat, place a &6propeller&r with its own engine and, between the two, an &6Inverted Clutch&r. Next to the clutch goes a &6Redstone Link&r set to receive, with the combination of that side: the propeller only pushes when the wheel turns that way.",
+          "Turn the wheel and watch which link lights up before choosing the side of each propeller. The combination of &61 Lantern in the red slot&r is already taken: it is the engine lever.",
+          "&e&lAvoid drastic changes.&r Adding parts on the outside is fine. Taking apart the hull, the balloon, the engine or the mechanism can make the boat tip over or fall, and in Floating Islands there is only void between one island and the next. For bigger ideas, &abuild a second boat&r."
         ],
         "pt": [
           "Num mundo de &6Ilhas Flutuantes&r você começa no convés de um barco voador. Ele está pronto para voar: o capítulo &6Seu Barco Voador&r explica como.",
-          "&c&lNão altere a estrutura deste barco.&r Não tire, troque nem mude blocos de lugar. Quando quiser algo melhor, &aconstrua um barco novo&r e guarde este como está.",
-          "O &6Create Aeronautics&r leva tempo para aprender, e um bloco errado basta para o barco tombar, cair ou perder o motor. É muito fácil ficar sem veículo.",
-          "Nas Ilhas Flutuantes isso é o fim da linha: entre uma ilha e outra só existe vazio, e &cnão há como jogar sem um barco&r."
+          "&6O barco não está completo.&r Ele sobe, desce e vai para a frente, mas vira devagar. Seu primeiro desafio é melhorar o &amovimento horizontal&r dele, usando os &6Redstone Links&r que já estão lá.",
+          "Eles ficam &6dentro do casco&r, embaixo do timão. Quando você gira o timão, o mecanismo manda sinal por um de dois links, um para cada lado da curva.",
+          "As combinações: um lado é &61 Tábua de Carvalho no vermelho&r, com o azul vazio. O outro lado é &61 Tábua de Carvalho no azul&r, com o vermelho vazio.",
+          "Em cada lado do barco, ponha uma &6hélice&r com o motor dela e, entre os dois, uma &6Inverted Clutch&r. Encostado na embreagem vai um &6Redstone Link&r em modo receptor, com a combinação daquele lado: a hélice só empurra quando o timão vira para lá.",
+          "Gire o timão e veja qual link acende antes de escolher o lado de cada hélice. A combinação de &61 Lanterna no vermelho&r já está em uso: é a da alavanca do motor.",
+          "&e&lEvite mudanças drásticas.&r Acrescentar peças por fora é tranquilo. Já desmontar o casco, o balão, o motor ou o mecanismo pode fazer o barco tombar ou cair, e nas Ilhas Flutuantes só existe vazio entre uma ilha e outra. Para ideias maiores, &aconstrua um segundo barco&r."
         ]
       }
     },

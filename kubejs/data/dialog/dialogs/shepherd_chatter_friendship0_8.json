@@ -22,7 +22,7 @@
 					"brightness": 1
 				}
 			],
-			"command": [
+			"commands": [
 				"openshop @p shepherd"
 			]
 		}

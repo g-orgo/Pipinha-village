@@ -93,10 +93,18 @@ def check_dialogs(shops, selectors):
             continue
         ids.add(dialog["id"])
         entries = {e["id"] for e in dialog["entries"]}
+        # SVDialog 1.6 reads "commands" and silently ignores any other key, so the shop never opens.
+        for part in [p for e in dialog["entries"] for p in [e, *(e.get("options") or [])]]:
+            if "command" in part:
+                errors.append(f"dialog {dialog['id']}: key 'command' is ignored by SVDialog 1.6, use 'commands'")
+        if "_chatter_" in dialog["id"] and not dialog["id"].startswith(("wise_oak_", "gnome_")):
+            last = [e for e in dialog["entries"] if e.get("text")][-1]
+            if not last.get("commands") and not any(o.get("commands") for o in last.get("options") or []):
+                errors.append(f"dialog {dialog['id']}: daily chatter ends without opening a shop")
         for entry in dialog["entries"]:
-            commands = [(c, False) for c in entry.get("command") or []]
+            commands = [(c, False) for c in entry.get("commands") or []]
             for option in entry.get("options") or []:
-                commands += [(c, True) for c in option.get("command") or []]
+                commands += [(c, True) for c in option.get("commands") or []]
                 if option.get("target") not in entries:
                     errors.append(f"dialog {dialog['id']}: option target {option.get('target')} does not exist")
             for command, is_option in commands:

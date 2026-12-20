@@ -28,7 +28,7 @@
 						"translate": "dialog.npc.carpenter.purchase_supplies"
 					},
 					"target": "end",
-					"command": [
+					"commands": [
 						"dialogshop shop carpenter"
 					]
 				},
@@ -37,7 +37,7 @@
 						"translate": "dialog.npc.carpenter.invite_villagers"
 					},
 					"target": "end",
-					"command": [
+					"commands": [
 						"dialogshop shop invitations"
 					]
 				},
@@ -46,7 +46,7 @@
 						"translate": "dialog.npc.carpenter.build_farm"
 					},
 					"target": "end",
-					"command": [
+					"commands": [
 						"dialogshop selector building_shop"
 					]
 				},
@@ -55,7 +55,7 @@
 						"translate": "dialog.npc.carpenter.build_village"
 					},
 					"target": "end",
-					"command": [
+					"commands": [
 						"dialogshop selector town_building_shop"
 					]
 				}

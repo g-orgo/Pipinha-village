@@ -16,7 +16,7 @@
 						"translate": "dialog.npc.blueprints.dialog.prompt.option_0"
 					},
 					"target": "end",
-					"command": [
+					"commands": [
 						"dialogshop selector building_shop"
 					]
 				},
@@ -25,7 +25,7 @@
 						"translate": "dialog.npc.blueprints.dialog.prompt.option_1"
 					},
 					"target": "end",
-					"command": [
+					"commands": [
 						"dialogshop selector town_building_shop"
 					]
 				}

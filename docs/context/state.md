@@ -124,7 +124,7 @@ sturdy_farmland = "terra arada -> farmland, aspersores -> ar"
 - Lanterna (ou qualquer item que dá luz) num slot do Curios ilumina o jogador como se estivesse na mão, pelo `pipinha_curiosfix` com o Sodium Dynamic Lights (2026-12-16); aguardando o dono testar. A partícula de fogo que o dono vê com a lanterna ainda não tem origem conhecida: o rastreador temporário `[CuriosFix/Particles]` registra no `latest.log` quem cria partículas no corpo do jogador.
 - Mob hostil só nasce em caverna ou outra dimensão: `surfaceHostileSpawns.js` barra na superfície do overworld o que vier de patrulha, cerco, estrutura ou mod (2026-11-21).
 - Preços do Create na Artesã (2026-11-26): `tools/artisan_shop/create_prices.py` calcula pela receita sobre 2 vezes o valor de venda, ignorando a trava de netherite só na loja; ao mexer em receita do Create ou dos addons, rodar `--out`, conferir e depois `--write`.
-- Opção de diálogo que abre loja ou seletor usa `dialogshop shop|selector <id>` (2026-11-26), nunca `openshop` direto, porque o fade do `end` do SVDialog fecha a loja.
+- Opção de diálogo que abre loja ou seletor usa `dialogshop shop|selector <id>` (2026-11-26), nunca `openshop` direto, porque o fade do `end` do SVDialog fecha a loja. A chave no JSON é `commands` (SVDialog 1.6); `command` é ignorada.
 - Profissões que mudam o jogo (2026-12-19): implementado, aguarda teste do dono.
 
 ## Anotações

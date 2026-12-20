@@ -32,7 +32,8 @@ const generateDialogEntries = (npcId, dialogType, dialogIndex, dialogLines, port
             translate: optionKey
           },
           target: option.target || "end",
-          command: Array.isArray(option.command) ? option.command : [option.command]
+          // SVDialog 1.6 reads "commands"; the 1.20.1 key "command" is silently ignored.
+          commands: Array.isArray(option.command) ? option.command : [option.command]
         };
       });
     }
@@ -48,7 +49,7 @@ const generateDialogEntries = (npcId, dialogType, dialogIndex, dialogLines, port
             translate: "dialog.npc.carpenter.purchase_supplies"
           },
           target: "end",
-          command: [
+          commands: [
             "dialogshop shop carpenter"
           ]
         },
@@ -57,7 +58,7 @@ const generateDialogEntries = (npcId, dialogType, dialogIndex, dialogLines, port
             translate: "dialog.npc.carpenter.invite_villagers"
           },
           target: "end",
-          command: [
+          commands: [
             "dialogshop shop invitations"
           ]
         },
@@ -66,7 +67,7 @@ const generateDialogEntries = (npcId, dialogType, dialogIndex, dialogLines, port
             translate: "dialog.npc.carpenter.build_farm"
           },
           target: "end",
-          command: [
+          commands: [
             "dialogshop selector building_shop"
           ]
         },
@@ -75,12 +76,12 @@ const generateDialogEntries = (npcId, dialogType, dialogIndex, dialogLines, port
             translate: "dialog.npc.carpenter.build_village"
           },
           target: "end",
-          command: [
+          commands: [
             "dialogshop selector town_building_shop"
           ]
         }]
       } else if (npcId !== "wise_oak") {
-        queuedEntry.command = [`openshop @p ${npcId}`]
+        queuedEntry.commands = [`openshop @p ${npcId}`]
       }
     }
     entries.push(queuedEntry);

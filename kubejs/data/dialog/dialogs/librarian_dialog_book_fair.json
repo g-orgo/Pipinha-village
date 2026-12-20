@@ -27,7 +27,7 @@
 						"translate": "dialog.npc.librarian.dialog.book_fair.option_0"
 					},
 					"target": "end",
-					"command": [
+					"commands": [
 						"dialogshop shop librarian"
 					]
 				},
@@ -36,7 +36,7 @@
 						"translate": "dialog.npc.librarian.dialog.book_fair.option_1"
 					},
 					"target": "end",
-					"command": [
+					"commands": [
 						"dialogshop shop book_fair"
 					]
 				}

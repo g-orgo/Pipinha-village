@@ -107,7 +107,7 @@ function fill(p, name, level, y) {
     p.tps++; p.x = x; p.y = yy; p.z = z;
     seat(p);
   };
-  p['setDeltaMovement(double,double,double)'] = function (x, yy) { p.speed = yy; };
+  p.setMotion = function (x, yy) { p.speed = yy; };
   return p;
 }
 function seat(p) { p.riders.forEach(function (r) { r.x = p.x; r.y = p.y + 1; r.z = p.z; seat(r); }); }

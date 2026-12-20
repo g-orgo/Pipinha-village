@@ -63,6 +63,7 @@ function makeServer(levels) {
   return {
     levels: levels, data: data, queue: [],
     getAllLevels: function () { return levels; },
+    scheduleInTicks: function (t, f) { f(); },
     persistentData: {
       contains: function (k) { return data[k] !== undefined; }, getString: function (k) { return data[k]; },
       putString: function (k, v) { data[k] = String(v); },
@@ -81,7 +82,8 @@ function makePlayer(server, level, x, y, z) {
   p['teleportTo(net.minecraft.server.level.ServerLevel,double,double,double,float,float)'] = function (l, a, b, c, yaw) {
     p.level = l; p.x = a; p.y = b; p.z = c; p.yaw = yaw;
   };
-  p['setDeltaMovement(double,double,double)'] = function () {};
+  // KubeJS name of setDeltaMovement(x, y, z); the Java name does not exist for scripts.
+  p.setMotion = function () { p.stopped = true; };
   p['sable$freezeTo'] = function (id, anchor) { p.frozen = { id: String(id), y: anchor.y() }; };
   p.connection = {};
   p.connection['send(net.minecraft.network.protocol.Packet)'] = function (packet) { p.sent++; p.packet = String(packet); };

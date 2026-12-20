@@ -86,6 +86,17 @@ const homeHold = (player, ship, anchor) => {
   player.connection["send(net.minecraft.network.protocol.Packet)"](new Payload(new Freeze(ship, anchor)));
 };
 
+// Logs where the player is against the home once the hold is over (it ends in 160 ticks at most).
+const homeReport = (player, level, point) => {
+  player.server.scheduleInTicks(200, () => {
+    let place = homePoints(level).take(Java.loadClass("java.util.UUID").fromString(point), false);
+    let ship = Java.loadClass("dev.ryanhcode.sable.Sable").HELPER.getTrackingOrVehicleSubLevel(player);
+    let at = place ? place.position() : null;
+    let off = at ? [player.x - at.x(), player.y - at.y(), player.z - at.z()].map((n) => n.toFixed(1)).join(" ") : "no place";
+    console.info(`[home] ${player.username} 10 s later: offset ${off}, aboard ${ship ? String(ship.getUniqueId()) : "none"}`);
+  });
+};
+
 const homeGo = (player) => {
   let Vector3d = Java.loadClass("org.joml.Vector3d");
   let home = homeRead(player);
@@ -111,9 +122,13 @@ const homeGo = (player) => {
   player["teleportTo(net.minecraft.server.level.ServerLevel,double,double,double,float,float)"](
     level, at.x(), at.y() + lift, at.z(), home.yaw, home.pitch
   );
-  player["setDeltaMovement(double,double,double)"](0, 0, 0);
+  // KubeJS renames setDeltaMovement(x, y, z) to setMotion: the old name fails here, before the hold.
+  player.setMotion(0, 0, 0);
   player.resetFallDistance();
-  if (place.subLevelId()) homeHold(player, place.subLevelId(), new Vector3d(local.x(), local.y() + lift, local.z()));
+  if (place.subLevelId()) {
+    homeHold(player, place.subLevelId(), new Vector3d(local.x(), local.y() + lift, local.z()));
+    homeReport(player, level, home.point);
+  }
   homeTell(player, "welcome", "green");
   console.info(`[home] ${player.username} -> ${home.dimension} ${Math.round(at.x())} ${Math.round(at.y())} ${Math.round(at.z())}, structure ${place.subLevelId() ? String(place.subLevelId()) : "none"}`);
   return 1;

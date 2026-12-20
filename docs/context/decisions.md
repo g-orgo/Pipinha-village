@@ -830,3 +830,12 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Diagnóstico**: o log `[CinematicExit]` mostra a posição das mãos em relação aos olhos e se a saída nova foi usada.
 - **Verificação**: addon compilado e movimento simulado com as contas do Cinematic. Nada foi visto no jogo.
 - **Reverter**: tirar `HandsMixin` de `pipinha_cinematic_toms.mixins.json` e o redirect de `SceneShipMixin`, e rodar o `build.sh`.
+
+#### 2026-12-19: /home preso à contraption e folhas só com tesoura (relato do dono)
+- **Relato**: o `/home` às vezes deixava o jogador embaixo da contraption, e quebrar folha sem tesoura soltava a folha.
+- **Causa do /home**: o comando teleportava e falhava logo depois em `setDeltaMovement` (o KubeJS chama de `setMotion`), antes de prender o jogador à contraption enquanto ela carrega. A volta do vazio montado (`voidFall.js`) tinha a mesma chamada.
+- **Causa das folhas**: as tabelas do pack vieram da 1.20.1 com o predicado antigo, que a 1.21 lê como "qualquer ferramenta". Atingia também os minérios de irídio, sparkstone e chumbo, blocos de folha de chá, sal e slush (caíam inteiros sem Toque Suave), flores vanilla (não caíam) e plantas selvagens.
+- **Decisão**: 59 arquivos de `kubejs/data` convertidos por `tools/dataport/fix_loot_tool_predicates.py`. Onde a tabela pedia só a tesoura vanilla agora vale `#c:tools/shear`, que inclui a tesoura mágica e as da Botania.
+- **Diagnóstico**: `[home] ... 10 s later` mostra a distância até a casa e se o jogador está a bordo.
+- **Verificação**: predicados lidos pelo codec do Minecraft (mão vazia e picareta comum recusadas, Toque Suave aceito), `run_home.sh` e `run_void_fall.sh` sem falhas. Nada foi visto no jogo.
+- **Ainda em aberto:** 67 tabelas dentro de jars de terceiros têm o mesmo predicado antigo (43 do Pam's HarvestCraft 2 Trees, vidros e minério alpino do Meadow, Etcetera, Beach Party e outros). Não foram alteradas.

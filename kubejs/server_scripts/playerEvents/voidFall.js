@@ -253,7 +253,8 @@ const voidFallMove = (entity, target) => {
   let id = String(entity.uuid);
   let stack = voidFallStack(entity);
   entity["teleportTo(double,double,double)"](target[0], target[1], target[2]);
-  entity["setDeltaMovement(double,double,double)"](0, 0, 0);
+  // KubeJS renames setDeltaMovement(x, y, z) to setMotion.
+  entity.setMotion(0, 0, 0);
   // Sends the zero speed to the clients, so a boat does not get faster on each fall.
   entity.hurtMarked = true;
   entity.setOnGround(false);

@@ -1,43 +1,36 @@
 {
   "type": "minecraft:block",
-  "pools":
-  [
+  "pools": [
     {
       "rolls": 1,
-      "entries":
-      [
+      "entries": [
         {
           "type": "minecraft:item",
           "name": "pamhc2trees:pamorange"
         }
       ],
-      "conditions":
-      [
+      "conditions": [
         {
           "condition": "minecraft:match_tool",
-          "predicate":
-          {
-            "tag": "forge:shears"
+          "predicate": {
+            "items": "#c:tools/shear"
           }
         }
       ]
     },
     {
       "rolls": 1,
-      "entries":
-      [
+      "entries": [
         {
           "type": "minecraft:item",
           "name": "atmospheric:orange"
         }
       ],
-      "conditions":
-      [
+      "conditions": [
         {
           "condition": "minecraft:block_state_property",
           "block": "pamhc2trees:pamorange",
-          "properties":
-          {
+          "properties": {
             "age": "7"
           }
         }

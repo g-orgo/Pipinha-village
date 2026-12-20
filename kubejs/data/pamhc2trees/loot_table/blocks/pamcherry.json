@@ -1,44 +1,37 @@
 {
   "type": "minecraft:block",
-  "pools":
-  [
+  "pools": [
     {
       "rolls": 1,
-      "entries":
-      [
+      "entries": [
         {
           "type": "minecraft:item",
           "name": "pamhc2trees:pamcherry"
         }
       ],
-      "conditions":
-      [
+      "conditions": [
         {
           "condition": "minecraft:match_tool",
-          "predicate":
-          {
-            "tag": "forge:shears"
+          "predicate": {
+            "items": "#c:tools/shear"
           }
         }
       ]
     },
     {
       "rolls": 4,
-      "entries":
-      [
+      "entries": [
         {
           "type": "minecraft:item",
           "name": "vinery:cherry",
           "weight": 1
         }
       ],
-      "conditions":
-      [
+      "conditions": [
         {
           "condition": "minecraft:block_state_property",
           "block": "pamhc2trees:pamcherry",
-          "properties":
-          {
+          "properties": {
             "age": "7"
           }
         }

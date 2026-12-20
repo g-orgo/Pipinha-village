@@ -161,6 +161,12 @@ public final class ShipScene {
         return true;
     }
 
+    /** Distance from the player to a point of the station, brought into the plot when needed. */
+    public static double distance(Vec3 player, Vec3 point) {
+        Pose3dc ship = shipFor(stationPos());
+        return (ship == null ? player : ship.transformPositionInverse(player)).distanceTo(point);
+    }
+
     /** The scene's camera pose in the world, or null when the scene is not aboard a contraption. */
     public static CameraRig.Pose camera(Vec3 pos, float yaw, float pitch) {
         Pose3dc ship = shipFor(stationPos());

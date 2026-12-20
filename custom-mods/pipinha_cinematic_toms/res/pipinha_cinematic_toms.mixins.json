@@ -9,6 +9,7 @@
   ],
   "client": [
     "CinematicEventsMixin",
+    "HandsMixin",
     "SceneAccessor",
     "SceneScreenAccessor",
     "SceneScreenMixin"

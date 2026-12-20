@@ -821,3 +821,12 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Barco inicial**: a caixa do Welcome passa a apresentar o primeiro desafio, melhorar o movimento horizontal com os Redstone Links do casco, com as combinações (1 Tábua de Carvalho no vermelho ou no azul; 1 Lanterna no vermelho é da alavanca do motor). "Propulsores Laterais" virou a conclusão do desafio e aponta para lá.
 - **Verificação**: addon compilado contra os jars do pack; ida e volta da câmera em 20 mil poses com as classes do jar e erro desprezível; alvos dos mixins conferidos no bytecode; combinações lidas em `barco_inicial.nbt`; ids e chaves das quests conferidos. Nada foi visto no jogo.
 - **Reverter**: tirar `pipinha_cinematic_toms.ship.mixins.json` do `neoforge.mods.toml` do addon e rodar o `build.sh`; os textos voltam pelo git (`airship_guide/content.json`) com o gerador.
+
+#### 2026-12-19: saída da cena do terminal e o preencher do EMI a bordo (relato do dono)
+- **Relato**: ao sair do crafting terminal os braços ficavam altos, como se o jogador estivesse abaixo dele; e mandar os itens da receita para a grade fechava a cena.
+- **Causa do fechar**: ao voltar da página de receita, `SceneScreen.init` chama `Scene.consulted`, que mede a distância do jogador ao bloco (`stillAt`) fora das entradas convertidas pelo `ShipScene`. No barco isso dava uns 20 milhões de blocos e a cena saía. Valia para todas as estações a bordo.
+- **Causa dos braços**: no terminal a câmera da cena fica a 1,35 do centro do bloco e o jogador a 0,95. Na saída a câmera avança até os olhos e as mãos, paradas a 0,80, ficavam quase no rosto. Não depende do barco.
+- **Decisão**: redirect em `Scene.stillAt` usa `ShipScene.distance`; `HandsMixin` faz as mãos descerem antes de a câmera andar, só quando elas estão a menos de 0,4 à frente e menos de 0,45 abaixo dos olhos. As mesas mantêm a saída original.
+- **Diagnóstico**: o log `[CinematicExit]` mostra a posição das mãos em relação aos olhos e se a saída nova foi usada.
+- **Verificação**: addon compilado e movimento simulado com as contas do Cinematic. Nada foi visto no jogo.
+- **Reverter**: tirar `HandsMixin` de `pipinha_cinematic_toms.mixins.json` e o redirect de `SceneShipMixin`, e rodar o `build.sh`.

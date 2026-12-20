@@ -25,6 +25,50 @@ const getBoundNpc = (level, block, boundNpc) => {
   return foundNpc;
 };
 
+// A home placed on a Sable contraption lives in the contraption's plot, about 20 million blocks
+// away from where it is seen. The NPC must spawn and be searched at the visible (world) position.
+const homeWorldPos = (level, block) => {
+  let pos = { x: block.x, y: block.y, z: block.z, ship: false };
+  let sable;
+  let world;
+  try {
+    sable = Java.loadClass("dev.ryanhcode.sable.Sable").HELPER;
+    if (sable["getContaining(net.minecraft.world.level.Level,net.minecraft.core.Vec3i)"](level, block.pos)) {
+      world = sable["projectOutOfSubLevel(net.minecraft.world.level.Level,net.minecraft.core.Position)"](
+        level,
+        Java.loadClass("net.minecraft.world.phys.Vec3").atBottomCenterOf(block.pos)
+      );
+      pos = { x: world.x(), y: world.y(), z: world.z(), ship: true };
+    }
+  } catch (err) {
+    console.warn(`[villagerHome] world position failed: ${err}`);
+  }
+  return pos;
+};
+
+// NPCs whose home was taken down while they were in an unloaded chunk (left behind by a moving
+// contraption, for example). They are removed as soon as they load again, so the home can always
+// be picked up without duplicating the villager.
+const EVICTED_KEY = "pipinhaEvictedHomeNpcs";
+const evictHomeNpc = (server, uuid) => {
+  let evicted = server.persistentData.getCompound(EVICTED_KEY);
+  evicted.putBoolean(uuid, true);
+  server.persistentData.put(EVICTED_KEY, evicted);
+};
+["easy_npc:humanoid", "easy_npc:humanoid_slim"].forEach((npcType) => {
+  EntityEvents.spawned(npcType, (e) => {
+    const entity = e.entity;
+    const server = e.level.server;
+    let evicted = server.persistentData.getCompound(EVICTED_KEY);
+    let uuid = entity.getUuid().toString();
+    if (!evicted.contains(uuid)) return;
+    evicted.remove(uuid);
+    server.persistentData.put(EVICTED_KEY, evicted);
+    console.info(`[villagerHome] removed evicted npc ${uuid}`);
+    server.scheduleInTicks(1, () => entity.discard());
+  });
+});
+
 BlockEvents.placed("society:villager_home", (e) => {
   const { player, block, level, server } = e;
   if (player.isFake()) e.cancel();
@@ -32,7 +76,7 @@ BlockEvents.placed("society:villager_home", (e) => {
   const homeCustom = player.getHeldItem("main_hand").get(Java.loadClass("net.minecraft.core.component.DataComponents").CUSTOM_DATA);
   const homeNbt = homeCustom ? homeCustom.copyTag() : null;
   let nbt = block.getEntityData();
-  const { x, y, z } = block;
+  const { x, y, z } = homeWorldPos(level, block);
   if (homeNbt) {
     let villagerType = String(homeNbt.getString("type"));
     let day = global.getDay(level);
@@ -51,7 +95,7 @@ BlockEvents.placed("society:villager_home", (e) => {
     if (!npcData.dayLastPlaced) npcData.dayLastPlaced = -10
     if (day > global.nbtNum(npcData.dayLastPlaced) + 10 || global.nbtNum(npcData.dayLastPlaced) - day > 1) {
       let nearbyNPCs = level
-        .getEntitiesWithin(AABB.ofBlock(block).inflate(4))
+        .getEntitiesWithin(AABB.of(x - 4, y - 4, z - 4, x + 4, y + 4, z + 4))
         .filter((entityType) => entityType.type === "easy_npc:humanoid" || entityType.type === "easy_npc:humanoid_slim");
 
       if (player && nearbyNPCs.length == 0) {
@@ -61,7 +105,7 @@ BlockEvents.placed("society:villager_home", (e) => {
           )}.npc.nbt ${x} ${y + 0.25} ${z}`
         );
         nearbyNPCs = level
-          .getEntitiesWithin(AABB.ofBlock(block).inflate(2))
+          .getEntitiesWithin(AABB.of(x - 2, y - 2, z - 2, x + 2, y + 2, z + 2))
           .filter((entityType) => entityType.type === "easy_npc:humanoid" || entityType.type === "easy_npc:humanoid_slim");
 
         level.spawnParticles(
@@ -129,6 +173,9 @@ BlockEvents.broken("society:villager_home", (e) => {
     return;
   }
 
+  // Unbound home (never received a villager): breaks normally, nothing to move out.
+  if (type === "" || placer === "" || boundNpc === "") return;
+
   let foundNpc = getBoundNpc(level, block, boundNpc);
   if (foundNpc != -1) {
     foundNpc.setRemoved("unloaded_to_chunk");
@@ -144,24 +191,23 @@ BlockEvents.broken("society:villager_home", (e) => {
       20,
       0.05
     );
-    server.runCommandSilent(
-      `playsound windswept:block.pinecone.note block @a ${player.x} ${player.y} ${player.z}`
-    );
-    player.tell(
-      Text.translatable(
-        "society.villager_home.moved_out",
-        Text.translatable(`dialog.npc.${type}.name`).gold()
-      )
-    );
-    block.popItem(Item.of(`${block.id}[minecraft:custom_data={type:"${type}"}]`));
-    player.persistentData.npcData[type].dayLastPlaced = -10
   } else {
-    if (!(type === "" || placer === "" || boundNpc === "")) {
-      if (!player.isCreative()) {
-        e.cancel();
-      } else {
-        player.tell("Unbound villager to home! If the villager still exists, run /easy_npc delete @e")
-      }
-    }
+    // The villager is not loaded (left behind by a moving contraption, or far away): it is
+    // removed when its chunk loads again, instead of locking the home in place.
+    evictHomeNpc(server, boundNpc);
+    console.info(`[villagerHome] ${player.username} took down ${type} home, npc ${boundNpc} not loaded, evicted`);
+  }
+  server.runCommandSilent(
+    `playsound windswept:block.pinecone.note block @a ${player.x} ${player.y} ${player.z}`
+  );
+  player.tell(
+    Text.translatable(
+      "society.villager_home.moved_out",
+      Text.translatable(`dialog.npc.${type}.name`).gold()
+    )
+  );
+  block.popItem(Item.of(`${block.id}[minecraft:custom_data={type:"${type}"}]`));
+  if (player.persistentData.npcData && player.persistentData.npcData[type]) {
+    player.persistentData.npcData[type].dayLastPlaced = -10;
   }
 });

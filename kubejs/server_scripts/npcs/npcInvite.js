@@ -7,9 +7,11 @@ ItemEvents.rightClicked("society:invitation", (e) => {
   const inviteCustom = player.getHeldItem("main_hand").get(Java.loadClass("net.minecraft.core.component.DataComponents").CUSTOM_DATA);
   const inviteData = inviteCustom ? inviteCustom.copyTag() : null;
 
+  let baseId = "";
+
   if (inviteData && inviteData.contains("type")) {
-    let id = inviteData.getString("type");
-    let baseId = id.substring(8, id.length);
+    // getString returns a Java String, whose length is a method: convert before slicing "society:".
+    baseId = String(inviteData.getString("type")).split(":").pop();
     server.scheduleInTicks(0, () => {
       server.scheduleInTicks(1, () => {
         player.give(Item.of(`society:villager_home[minecraft:custom_data={type:"${baseId}"}]`))

@@ -200,7 +200,7 @@ public class ItemDataHarness {
             : registries.lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(ResourceKey.create(Registries.ENCHANTMENT, ResourceLocation.parse(from.toString()))));
         Context cx = factory.enter();
         Scriptable scope = cx.initStandardObjects();
-        Map<String, Class<?>> api = Map.of("Item", ItemApi.class, "BlockEntitySim", BlockEntitySim.class, "JavaQuality", Quality.class, "Probe", Probe.class, "JavaMap", java.util.LinkedHashMap.class);
+        Map<String, Class<?>> api = Map.of("Item", ItemApi.class, "BlockEntitySim", BlockEntitySim.class, "JavaQuality", Quality.class, "Probe", Probe.class, "JavaMap", java.util.LinkedHashMap.class, "DataComponents", DataComponents.class);
         for (var entry : api.entrySet()) ScriptableObject.putProperty(scope, entry.getKey(), new NativeJavaClass(cx, scope, entry.getValue()), cx);
         for (String path : List.of(args)) {
             if (!path.endsWith(".js")) continue;

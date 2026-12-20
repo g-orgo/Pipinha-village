@@ -34,7 +34,7 @@ BlockEvents.placed("society:villager_home", (e) => {
   let nbt = block.getEntityData();
   const { x, y, z } = block;
   if (homeNbt) {
-    let villagerType = homeNbt.getString("type");
+    let villagerType = String(homeNbt.getString("type"));
     let day = global.getDay(level);
     if (!player.persistentData.npcData) player.persistentData.npcData = {}
     let npcData = player.persistentData.npcData[villagerType];

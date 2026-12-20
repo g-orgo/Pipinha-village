@@ -115,6 +115,8 @@ fix_item_of_nbt_string = "Item.of(`mod:item[minecraft:custom_data={...}]`)"   # 
 nbt_tag_cru = "nbt.data.x devolve a Tag, não o valor: Number(tag) é NaN, tag < 3, tag + 1, Map.get(tag) e `${tag}` falham calados; só tag == valor funciona"
 fix_nbt_tag_cru = "global.nbtNum / nbtStr / nbtBool, data.getInt / getString, ou global.readFishPond(data) e global.readPlushie(data)"
 # caso visto em 2026-12-19: o lago de peixes não aceitava peixe nem nascia população, porque type === "" nunca era verdade
+java_string_length = "getString(...) devolve String Java: .length é função, e id.substring(8, id.length) lança 'Cannot convert Function to int'"   # converter com String(...) antes de fatiar
+# caso visto em 2026-12-20: npcInvite.js, nenhum convite de morador funcionava (Carpinteiro e os outros 8). Testar: tools/pack_tools/js_harness/run_invite.sh [ref do git]
 java_string_path = "`.path` de id lido do NBT (getString) sai vazio no Rhino 2101, mas `.namespace` funciona; usar String(id).path"
 qualidade_recusada = "global.setQualityLevel não faz nada em item que não é comida nem está na tag quality_food:material_whitelist"   # as pelúcias entraram na tag em 2026-12-19
 enchant_stack = "enchantStack e enchantmentTags não existem no KubeJS 2101; usar item.enchant(id, nível)"

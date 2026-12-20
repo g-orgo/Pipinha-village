@@ -150,3 +150,4 @@ Log append-only das unidades concluídas na 1.21.1. Cada linha é uma unidade. O
 - 2026-12-19: addon `pipinha_cinematic_toms`: preencher receita pelo EMI não fecha mais a cena a bordo, e as mãos descem antes de a câmera andar na saída do terminal (log `[CinematicExit]`). Aguarda teste do dono no jogo.
 - 2026-12-19: `/home` volta a prender o jogador à contraption (`setMotion`) e 59 tabelas de loot da 1.20 convertidas: folhas só com tesoura ou Toque Suave, minérios do pack e flores com o drop certo. Aguarda teste do dono no jogo.
 - 2026-12-19: claim automático só para camas, Create, inventários e máquinas; mobília e decoração não marcam mais o chunk. Aguarda teste do dono no jogo.
+- 2026-12-20: convites de moradores (Carpinteiro e os outros 8) voltam a entregar a casa do morador: o `npcInvite.js` fatiava uma String Java pelo `.length`. Teste novo `tools/pack_tools/js_harness/run_invite.sh`. Aguarda teste do dono no jogo.

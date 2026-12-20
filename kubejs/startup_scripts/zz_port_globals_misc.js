@@ -7,19 +7,51 @@ const $FTBChunksAPI = Java.loadClass("dev.ftb.mods.ftbchunks.api.FTBChunksAPI");
 const $ChunkPos = Java.loadClass("net.minecraft.world.level.ChunkPos");
 const $ChunkDimPos = Java.loadClass("dev.ftb.mods.ftblibrary.math.ChunkDimPos");
 
-// Sleeping bags are camping gear placed on trips (Comforts BedBlock with a block entity), so they
-// never claim, even though beds and block entities do.
-const AUTO_CLAIM_SKIP_TAGS = ["minecraft:all_signs", "minecraft:banners", "comforts:sleeping_bags"];
+const $AutoClaimCreate = Java.loadClass("com.simibubi.create.foundation.blockEntity.SyncedBlockEntity");
+const $AutoClaimCopycat = Java.loadClass("com.simibubi.create.content.decoration.copycat.CopycatBlockEntity");
 
-global.autoClaimWanted = (block) => {
-  if (AUTO_CLAIM_SKIP_TAGS.some((tag) => block.hasTag(tag))) return false;
-  if (block.hasTag("minecraft:beds")) return true;
-  return block.getEntity() != null || block.blockState.hasBlockEntity();
+// Only what is worth protecting claims (2026-12-19, owner request): beds, Create and its addons,
+// blocks with a real inventory, and the machine and storage mods below. In this pack most
+// furniture, lamps, clocks, statues and plates have a block entity too, so having one is not enough.
+// Sleeping bags are camping gear placed on trips (Comforts BedBlock), so they never claim.
+const AUTO_CLAIM_SKIP_TAGS = ["minecraft:all_signs", "minecraft:banners", "comforts:sleeping_bags"];
+const AUTO_CLAIM_SKIP_BLOCKS = ["society:mana_fruit_crop"];
+// Copycats are building blocks, even though they come from Create.
+const AUTO_CLAIM_SKIP_MODS = ["copycats"];
+// Machines, pipes and one-slot storage whose block entity has no inventory to measure.
+const AUTO_CLAIM_MODS = [
+  "society", "shippingbin", "functionalstorage", "refinedstorage", "refinedstorage_quartz_arsenal", "toms_storage", "pipez",
+  "ftbstuff", "waystones", "bonsaitrees4", "pipinha_skybound",
+  // Aeronautics addons with a few blocks that do not extend the block entity of Create.
+  "simulated", "let_it_walk", "create_hypertube", "simulatedcoasters",
+];
+// Chests, barrels, hoppers, furnaces and traps have 3 slots or more; plates, pedestals, jukeboxes
+// and decorated pots have 1 or 2.
+const AUTO_CLAIM_MIN_SLOTS = 3;
+
+const autoClaimSlots = (block) => {
+  const inventory = block.getInventory(null);
+  return inventory ? Number(inventory.getSlots()) : 0;
+};
+
+// Why this block claims its chunk, or null when it does not.
+global.autoClaimReason = (block) => {
+  const id = String(block.id);
+  const mod = id.split(":")[0];
+  if (AUTO_CLAIM_SKIP_TAGS.some((tag) => block.hasTag(tag))) return null;
+  if (AUTO_CLAIM_SKIP_BLOCKS.includes(id) || AUTO_CLAIM_SKIP_MODS.includes(mod)) return null;
+  if (block.hasTag("minecraft:beds")) return "bed";
+  const entity = block.getEntity();
+  if (!entity || entity instanceof $AutoClaimCopycat) return null;
+  if (entity instanceof $AutoClaimCreate) return "create";
+  if (AUTO_CLAIM_MODS.includes(mod)) return "machine";
+  return autoClaimSlots(block) >= AUTO_CLAIM_MIN_SLOTS ? "inventory" : null;
 };
 
 global.autoClaimChunk = (player, block) => {
   if (!player || player.isFake() || player.level.isClientSide()) return;
-  if (!global.autoClaimWanted(block)) return;
+  const reason = global.autoClaimReason(block);
+  if (!reason) return;
   const api = $FTBChunksAPI.api();
   if (!api.isManagerLoaded()) return;
   const dimension = block.level.dimension;
@@ -28,6 +60,7 @@ global.autoClaimChunk = (player, block) => {
   if (api.getManager().getChunk(new $ChunkDimPos(dimension, cx, cz)) != null) return;
   const result = api.claimAsPlayer(player, dimension, new $ChunkPos(cx, cz), false);
   if (result.isSuccess()) {
+    console.info(`[autoclaim] ${cx}, ${cz} claimed by ${block.id} (${reason})`);
     player.setStatusMessage(Text.translatable("sunlit_claims.auto_claimed", `${cx}, ${cz}`).green());
   }
 };

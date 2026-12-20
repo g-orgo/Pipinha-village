@@ -839,3 +839,10 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Diagnóstico**: `[home] ... 10 s later` mostra a distância até a casa e se o jogador está a bordo.
 - **Verificação**: predicados lidos pelo codec do Minecraft (mão vazia e picareta comum recusadas, Toque Suave aceito), `run_home.sh` e `run_void_fall.sh` sem falhas. Nada foi visto no jogo.
 - **Ainda em aberto:** 67 tabelas dentro de jars de terceiros têm o mesmo predicado antigo (43 do Pam's HarvestCraft 2 Trees, vidros e minério alpino do Meadow, Etcetera, Beach Party e outros). Não foram alteradas.
+
+#### 2026-12-19: claim automático só para o que é sensível (relato do dono)
+- **Relato**: quase tudo que o dono colocava fazia claim do chunk; só cama, Create, baú e afins deveriam fazer.
+- **Causa**: a regra era "tem block entity", e neste pack mobília, luminárias, relógios, estátuas e pratos de dezenas de mods têm um.
+- **Decisão**: lista do que faz claim, em `global.autoClaimReason`: cama, Create e addons (menos copycats), inventário de 3 espaços ou mais, e mods de máquina ou armazenamento. Chunks já marcados continuam marcados.
+- **Diagnóstico**: cada claim grava no log `[autoclaim] x, z claimed by <bloco> (<motivo>)`.
+- **Verificação**: `run_auto_claim.sh` sem falhas, com 13 casos novos. Nada foi visto no jogo.

@@ -387,6 +387,8 @@
 		""
 		"{ftbquests.chapter.welcome.quest1375AE2ECAC8C147.description5}"
 		"{ftbquests.chapter.welcome.quest1375AE2ECAC8C147.description6}"
+		""
+		"{ftbquests.chapter.welcome.quest1375AE2ECAC8C147.description7}"
 	]
 	quest.1375AE2ECAC8C147.title: "{ftbquests.chapter.welcome.quest1375AE2ECAC8C147.title}"
 	quest.137994A312B7CAEB.quest_desc: [
@@ -551,7 +553,6 @@
 	]
 	quest.1AADE5D96B701A97.title: "{ftbquests.chapter.ii__building_up_the_farm.quest1AADE5D96B701A97.title}"
 	quest.1B4C5FEECCEE1392.title: "{ftbquests.chapter.relics.quest1B4C5FEECCEE1392.title}"
-	quest.1B614E9E38B45BD0.title: "{ftbquests.chapter.armor_weapons__tools.quest1B614E9E38B45BD0.title}"
 	quest.1B75D6174593D5E5.title: "{ftbquests.chapter.minerals.quest1B75D6174593D5E5.title}"
 	quest.1BA73EA72B471270.quest_desc: [
 		"{ftbquests.chapter.armor_weapons__tools.quest1BA73EA72B471270.description1}"
@@ -925,11 +926,6 @@
 		"{ftbquests.chapter.ii__building_up_the_farm.quest2C3FD9E2DA520620.description2}"
 	]
 	quest.2C3FD9E2DA520620.title: "{ftbquests.chapter.ii__building_up_the_farm.quest2C3FD9E2DA520620.title}"
-	quest.2C4862DD33189878.quest_desc: [
-		"{ftbquests.chapter.iv__prismatic_farming.quest2C4862DD33189878.description1}"
-		""
-		"{ftbquests.chapter.iv__prismatic_farming.quest2C4862DD33189878.description2}"
-	]
 	quest.2D553026BFCB2CF0.quest_desc: [
 		"{ftbquests.chapter.transportation.quest2D553026BFCB2CF0.description1}"
 		""
@@ -1428,6 +1424,13 @@
 	quest.43591809C1D493F5.quest_desc: ["{ftbquests.chapter.pantry.quest43591809C1D493F5.description1}"]
 	quest.43591809C1D493F5.title: "{ftbquests.chapter.pantry.quest43591809C1D493F5.title}"
 	quest.43C52E202277C5AA.title: "{ftbquests.chapter.armor_weapons__tools.quest43C52E202277C5AA.title}"
+	quest.2C0B9E41D7A35F16.quest_desc: [
+		"{ftbquests.chapter.armor_weapons__tools.quest2C0B9E41D7A35F16.description1}"
+		""
+		"{ftbquests.chapter.armor_weapons__tools.quest2C0B9E41D7A35F16.description2}"
+	]
+	quest.2C0B9E41D7A35F16.title: "{ftbquests.chapter.armor_weapons__tools.quest2C0B9E41D7A35F16.title}"
+	task.3D1CAF52E8B46027.title: "{ftbquests.chapter.armor_weapons__tools.quest2C0B9E41D7A35F16.task.title}"
 	quest.44256671D7500BEA.quest_desc: ["{ftbquests.chapter.banners.quest44256671D7500BEA.description1}"]
 	quest.44256671D7500BEA.title: "{ftbquests.chapter.banners.quest44256671D7500BEA.title}"
 	quest.449B0ECBBD4E743D.quest_desc: ["{ftbquests.chapter.crops.quest449B0ECBBD4E743D.description1}"]
@@ -1512,6 +1515,8 @@
 		"{ftbquests.chapter.getting_started.quest459BA5CC983CFAB9.description10}"
 		""
 		"{ftbquests.chapter.getting_started.quest459BA5CC983CFAB9.description11}"
+		""
+		"{ftbquests.chapter.getting_started.quest459BA5CC983CFAB9.description12}"
 	]
 	quest.459BA5CC983CFAB9.title: "{ftbquests.chapter.getting_started.quest459BA5CC983CFAB9.title}"
 	quest.45D9A962F73792EA.quest_desc: [
@@ -2142,14 +2147,6 @@
 		"{ftbquests.chapter.ii__building_up_the_farm.quest5FBE3685CF008A5A.description5}"
 	]
 	quest.5FBE3685CF008A5A.title: "{ftbquests.chapter.ii__building_up_the_farm.quest5FBE3685CF008A5A.title}"
-	quest.5FDA526D348C8A0F.quest_desc: [
-		"{ftbquests.chapter.welcome.quest5FDA526D348C8A0F.description1}"
-		""
-		"{ftbquests.chapter.welcome.quest5FDA526D348C8A0F.description2}"
-		""
-		"{ftbquests.chapter.welcome.quest5FDA526D348C8A0F.description3}"
-	]
-	quest.5FDA526D348C8A0F.title: "{ftbquests.chapter.welcome.quest5FDA526D348C8A0F.title}"
 	quest.5FEA1AC9BA13CC63.quest_desc: [
 		"{ftbquests.chapter.creatures.quest5FEA1AC9BA13CC63.description1}"
 		""
@@ -2934,7 +2931,6 @@
 	task.25DB1CDB57426FE9.title: "{ftbquests.chapter.ii__building_up_the_farm.questA39B0C0A77E57B0.task.2727805727690354665.title}"
 	task.261A61CC96B6691E.title: "{ftbquests.chapter.perfection.quest67F85F959DBBE0BD.task.2745614454165498142.title}"
 	task.2712211EC08C9471.title: "{ftbquests.chapter.armor_weapons__tools.quest11207C347FC407E1.task.2815349133023155313.title}"
-	task.278FC13CCE8B9572.title: "{ftbquests.chapter.welcome.quest5FDA526D348C8A0F.task.2850709556056266098.title}"
 	task.281897C014D14C4C.title: "{ftbquests.chapter.getting_started.quest382DC5EBB8C7C19E.task.2889226012196949068.title}"
 	task.29D8E1DA592B300E.title: "{ftbquests.chapter.botania.quest42DA09B2A18E2ED1.task.3015408278439669774.title}"
 	task.2B09ED928759E57E.title: "{ftbquests.chapter.perfection.quest1F88FD241787720B.task.3101271032013120894.title}"
@@ -3074,7 +3070,6 @@
 	task.77941199A5AAA562.title: "{ftbquests.chapter.getting_started.quest66D159252C70D5F2.task.8616531338673694050.title}"
 	task.787836F003705C9D.title: "{ftbquests.chapter.getting_started.quest28029230D7FD63D6.task.8680748686234377373.title}"
 	task.7955512261482571675.title: "{ftbquests.chapter.botania.quest44C80D7C3D2B11E8.task.7955512261482571675.title}"
-	task.7972CE0709D02D49.title: "{ftbquests.chapter.armor_weapons__tools.quest1B614E9E38B45BD0.task.8751283555559025993.title}"
 	task.7A14BED1889FDFC6.title: "{ftbquests.chapter.crafts_room.quest403045A4DA7A770.task.8796865779311042502.title}"
 	task.7A3A17A854FF5FAB.title: "{ftbquests.chapter.welcome.quest18490F31FFAB134E.task.8807378033024393131.title}"
 	task.7BA4C34E2910EBC5.title: "{ftbquests.chapter.minerals.quest378EF12075D01F1C.task.8909460703309523909.title}"

@@ -35,7 +35,7 @@
 			id: "21FD7614E314BA14"
 			tasks: [{
 				id: "7D036618EBB21410"
-				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:chainmail_helmet)item(minecraft:chainmail_chestplate)item(minecraft:chainmail_leggings)item(minecraft:chainmail_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:chainmail_helmet)item(minecraft:chainmail_chestplate)item(minecraft:chainmail_leggings)item(minecraft:chainmail_boots)item(minecraft:copper_helmet)item(minecraft:copper_chestplate)item(minecraft:copper_leggings)item(minecraft:copper_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -6.0d
@@ -49,7 +49,7 @@
 			id: "7A5974D470C5AA9C"
 			tasks: [{
 				id: "6E8880D4D8EB4DF5"
-				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:golden_helmet)item(minecraft:golden_chestplate)item(minecraft:golden_leggings)item(minecraft:golden_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:golden_helmet)item(minecraft:golden_chestplate)item(minecraft:golden_leggings)item(minecraft:golden_boots)item(mapperbase:steel_helmet)item(mapperbase:steel_chestplate)item(mapperbase:steel_leggings)item(mapperbase:steel_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -63,7 +63,7 @@
 			id: "0ACB2E342421B74E"
 			tasks: [{
 				id: "487C30F04C7295E0"
-				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:iron_helmet)item(minecraft:iron_chestplate)item(minecraft:iron_leggings)item(minecraft:iron_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:iron_helmet)item(minecraft:iron_chestplate)item(minecraft:iron_leggings)item(minecraft:iron_boots)item(oreganized:silver_helmet)item(oreganized:silver_chestplate)item(oreganized:silver_leggings)item(oreganized:silver_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -114,26 +114,26 @@
 		{
 			dependencies: ["617AC2E80908BFD7"]
 			icon: {
-				id: "minecraft:wooden_pickaxe"
-			}
-			id: "1B614E9E38B45BD0"
-			tasks: [{
-				id: "7972CE0709D02D49"
-				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:wooden_shovel)item(minecraft:wooden_pickaxe)item(minecraft:wooden_axe)item(minecraft:wooden_hoe)item(minecraft:wooden_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -8.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["1B614E9E38B45BD0"]
-			icon: {
 				id: "minecraft:stone_pickaxe"
 			}
 			id: "43C52E202277C5AA"
 			tasks: [{
 				id: "0E5D7529339C2A99"
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:stone_shovel)item(minecraft:stone_pickaxe)item(minecraft:stone_axe)item(minecraft:stone_hoe)item(minecraft:stone_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["43C52E202277C5AA"]
+			icon: {
+				id: "minecraft:copper_pickaxe"
+			}
+			id: "2C0B9E41D7A35F16"
+			tasks: [{
+				id: "3D1CAF52E8B46027"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:copper_shovel)item(minecraft:copper_pickaxe)item(minecraft:copper_axe)item(minecraft:copper_hoe)item(minecraft:copper_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -6.0d
@@ -147,21 +147,25 @@
 			id: "32FE1F4EF913EADA"
 			tasks: [{
 				id: "4D916A97F18FCE61"
-				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:golden_shovel)item(minecraft:golden_pickaxe)item(minecraft:golden_axe)item(minecraft:golden_hoe)item(minecraft:golden_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:golden_shovel)item(minecraft:golden_pickaxe)item(minecraft:golden_axe)item(minecraft:golden_hoe)item(minecraft:golden_sword)item(mapperbase:steel_shovel)item(mapperbase:steel_pickaxe)item(mapperbase:steel_axe)item(mapperbase:steel_hoe)item(mapperbase:steel_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -2.0d
 			y: -0.5d
 		}
 		{
-			dependencies: ["43C52E202277C5AA"]
+			dependencies: [
+				"43C52E202277C5AA"
+				"2C0B9E41D7A35F16"
+			]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "minecraft:iron_pickaxe"
 			}
 			id: "08241E18191275AE"
 			tasks: [{
 				id: "18CE25FAB2D5E7FE"
-				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:iron_shovel)item(minecraft:iron_pickaxe)item(minecraft:iron_axe)item(minecraft:iron_hoe)item(minecraft:iron_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:iron_shovel)item(minecraft:iron_pickaxe)item(minecraft:iron_axe)item(minecraft:iron_hoe)item(minecraft:iron_sword)item(oreganized:silver_shovel)item(oreganized:silver_pickaxe)item(oreganized:silver_axe)item(oreganized:silver_hoe)item(oreganized:silver_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -254,7 +258,7 @@
 			size: 2.0d
 			tasks: [{
 				icon: {
-					id: "minecraft:wooden_pickaxe"
+					id: "minecraft:stone_pickaxe"
 				}
 				id: "531DADCAC7BBB3D6"
 				stat: "minecraft:play_time"

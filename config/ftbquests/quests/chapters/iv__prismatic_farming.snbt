@@ -1230,28 +1230,6 @@
 			y: 11.0d
 		}
 		{
-			dependencies: ["2F83B8F22344FAD7"]
-			id: "2C4862DD33189878"
-			invisible: true
-			optional: true
-			rewards: [{
-				count: 3
-				id: "5644B1652E87A67C"
-				item: {
-					count: 1
-					id: "society:candied_animal_feed"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "1BE642114ED51C84"
-				item: { count: 1, id: "society:auto_petter" }
-				type: "item"
-			}]
-			x: -3.0d
-			y: 20.0d
-		}
-		{
 			dependencies: ["63F8C52D082BBCB3"]
 			id: "4CCA31DA0B782830"
 			tasks: [{

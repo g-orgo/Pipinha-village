@@ -792,3 +792,13 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **XP** (`voidFall.js`): a estatística de distância é dada antes de qualquer evento cancelável, então a distância fica negativa até o pouso. A rolagem do ParCool não acontece nesse pouso.
 - **Verificação**: `run_home.sh` (Rhino do pack com as classes reais do Minecraft e do Sable) e `run_void_fall.sh`, sem falhas. Nada foi visto no jogo.
 - **Reverter**: apagar os três scripts novos e voltar `voidFall.js`, o Welcome e o changelog pelo git.
+
+#### 2026-12-19: Spatial GUI quando a cena não roda, missões atualizadas, Faro de Tesouro no loot e claim fora das contraptions (pedido do dono)
+
+- **Causa da falta de cena**: a bancada e o terminal estavam num barco do Aeronautics. O bloco de uma contraption do Sable vive num plot a 20 milhões de blocos, e o Cinematic mede a distância até lá (`no scene ... the work is out of reach: 28964433 away` no `latest.log`). Em terra a cena não muda.
+- **Spatial GUI**: a regra de 2026-12-05 (telas das estações em `disabledScreens`) deixava a tela plana quando a cena não rodava. `disabledScreens` ficou vazio, e o `SpatialGuiMixin` do `pipinha_cinematic_toms` recusa essas telas só enquanto há cena (`Scene.phase`). **Estação nova no Cinematic** entra na lista do mixin, não mais no config.
+- **Missões**: saíram "Prefer FTB Chunks?" (o mapa já é o único), Wood Tools, Auto-Petter (item removido) e três relíquias que o Relics 0.10.7.8 não registra (`horse_flute`, `arrow_quiver`, `spatial_sign`) e travavam o troféu. Gengibre e vaca lanosa deixaram de ser `ftbquests:missing_item`. O Chunky deu lugar ao `/neoforge generate`. A linha de equipamento começa na Pedra, ganha o Cobre (opcional) e aceita Prata e Aço. O texto das outras línguas que ficou velho foi apagado e cai no inglês.
+- **Faro de Tesouro** (`catador.js`): a moeda por estrutura saiu. Agora, ao abrir um baú de loot pela primeira vez, 25% (50% no nível II) de chance de a pilha mais valiosa vir em dobro. Equipamento e relíquia não empilham e ficam fora.
+- **Claim automático** (`autoClaimChunk.js`): nada de claim com o jogador a bordo de uma contraption do Sable, nem para bloco colocado nela.
+- **Verificação**: `run_auto_claim.sh` e `run_catador_loot.sh` no Rhino do pack; `questport/integrity.py`; build do addon. Nada foi visto no jogo.
+- **Em aberto**: a cena do Cinematic a bordo de contraption.

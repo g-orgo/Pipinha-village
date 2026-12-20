@@ -55,10 +55,10 @@
 			]
 			tasks: [{
 				icon: {
-					id: "minecraft:wooden_pickaxe"
+					id: "minecraft:stone_pickaxe"
 				}
 				id: "1802EEEEFC77234B"
-				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:wooden_pickaxe)item(minecraft:wooden_shovel)item(minecraft:wooden_axe)item(minecraft:wooden_hoe)item(minecraft:wooden_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:stone_pickaxe)item(minecraft:stone_shovel)item(minecraft:stone_axe)item(minecraft:stone_hoe)item(minecraft:stone_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -155,6 +155,9 @@
 		}
 		{
 			dependencies: ["1A4FD076999BF29F"]
+			icon: {
+				id: "sophisticatedbackpacks:iron_backpack"
+			}
 			id: "679F77E46148B5D1"
 			rewards: [{
 				id: "1A308C9DE2822BA5"
@@ -166,7 +169,7 @@
 			}]
 			tasks: [{
 				id: "3F0D74D09682750A"
-				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:iron_backpack)item(sophisticatedbackpacks:gold_backpack)item(sophisticatedbackpacks:diamond_backpack)item(sophisticatedbackpacks:netherite_backpack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 13.0d

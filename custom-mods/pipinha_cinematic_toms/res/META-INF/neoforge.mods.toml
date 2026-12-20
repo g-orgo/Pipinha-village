@@ -18,6 +18,10 @@ config = "pipinha_cinematic_toms.mixins.json"
 [[mixins]]
 config = "pipinha_cinematic_toms.emi.mixins.json"
 
+# Spatial GUI is optional too.
+[[mixins]]
+config = "pipinha_cinematic_toms.spatial.mixins.json"
+
 [[dependencies.pipinha_cinematic_toms]]
 modId = "neoforge"
 type = "required"
@@ -64,5 +68,12 @@ side = "CLIENT"
 modId = "trashslot"
 type = "optional"
 versionRange = "[21.1.11,)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.pipinha_cinematic_toms]]
+modId = "spatial_gui"
+type = "optional"
+versionRange = "[1.11.1,)"
 ordering = "AFTER"
 side = "CLIENT"

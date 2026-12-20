@@ -296,8 +296,8 @@
   "society_skills.catador.rummage_3": "Rummage III",
   "society_skills.catador.rummage_3.description": "When you open a loot chest for the first time, §e50%%§7 chance to find an extra portion of one of its items.",
   "society_skills.catador.keen_nose_1": "Treasure Nose",
-  "society_skills.catador.keen_nose_1.description": "Every new structure you discover is worth §e1 Bevel§7 (8 spurs).",
+  "society_skills.catador.keen_nose_1.description": "When you open a loot chest for the first time, §e25%%§7 chance for its most valuable stack to come doubled.",
   "society_skills.catador.keen_nose_2": "Sharp Nose",
-  "society_skills.catador.keen_nose_2.description": "Every new structure you discover is worth §e1 more Bevel§7 (8 spurs).",
+  "society_skills.catador.keen_nose_2.description": "When you open a loot chest for the first time, §e50%%§7 chance for its most valuable stack to come doubled.",
   "society_skills.book_mirror.extra": "Learned from a book."
 }

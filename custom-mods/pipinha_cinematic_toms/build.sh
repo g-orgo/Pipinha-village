@@ -36,6 +36,8 @@ docker exec "$NAME" sh -c "mkdir -p /src/${OUT_DIR:-out}/classes && \
 docker exec "$NAME" sh -c "cd /src/${OUT_DIR:-out}/classes && jar --create --file /src/${OUT_DIR:-out}/$JAR_NAME \
   --no-manifest . && cd /src/res && jar --update --file /src/${OUT_DIR:-out}/$JAR_NAME ."
 
-cp "$MOD_DIR/${OUT_DIR:-out}/$JAR_NAME" "$INST/mods/$JAR_NAME"
+# Swap the file instead of writing over it: an open game keeps reading the old jar.
+cp "$MOD_DIR/${OUT_DIR:-out}/$JAR_NAME" "$INST/mods/$JAR_NAME.new"
+mv -f "$INST/mods/$JAR_NAME.new" "$INST/mods/$JAR_NAME"
 docker exec "$NAME" rm -rf /src/${OUT_DIR:-out}
 echo "built $INST/mods/$JAR_NAME"

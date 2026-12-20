@@ -371,32 +371,6 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["1375AE2ECAC8C147"]
-			icon: {
-				id: "supplementaries:slice_map"
-			}
-			id: "5FDA526D348C8A0F"
-			rewards: [{
-				command: "/kjs stages add @p ftbchunks_mapping"
-				exclude_from_claim_all: true
-				icon: {
-					id: "supplementaries:slice_map"
-				}
-				id: "757BB197D52F88E4"
-				ignore_reward_blocking: true
-				permission_level: 2
-				silent: true
-				team_reward: false
-				type: "command"
-			}]
-			tasks: [{
-				id: "278FC13CCE8B9572"
-				type: "checkmark"
-			}]
-			x: 2.5d
-			y: -2.5d
-		}
-		{
 			dependencies: ["2B6877708A709B5C"]
 			icon: {
 				id: "society:magnifying_glass"

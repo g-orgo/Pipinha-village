@@ -44,9 +44,9 @@
   "society_skills.catador.rummage_3": "Garimpo III",
   "society_skills.catador.rummage_3.description": "Ao abrir um baú de loot pela primeira vez, §e50%%§7 de chance de achar uma porção extra de um dos itens dele.",
   "society_skills.catador.keen_nose_1": "Faro de Tesouro",
-  "society_skills.catador.keen_nose_1.description": "Cada estrutura nova que você descobre rende §e1 Bevel§7 (8 spurs).",
+  "society_skills.catador.keen_nose_1.description": "Ao abrir um baú de loot pela primeira vez, §e25%%§7 de chance de o item mais valioso dele vir em dobro.",
   "society_skills.catador.keen_nose_2": "Faro Apurado",
-  "society_skills.catador.keen_nose_2.description": "Cada estrutura nova que você descobre rende mais §e1 Bevel§7 (8 spurs).",
+  "society_skills.catador.keen_nose_2.description": "Ao abrir um baú de loot pela primeira vez, §e50%%§7 de chance de o item mais valioso dele vir em dobro.",
   "society_skills.mining.industrial_miner": "Minerador Industrial",
   "society_skills.mining.industrial_miner.description": "Minérios processados pelo Create (triturados, pepitas, lingotes e blocos de ferro, ouro, cobre e zinco) vendem por +25%%.",
   "society_skills.book_mirror.extra": "Aprendido com um livro."

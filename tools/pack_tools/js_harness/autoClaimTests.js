@@ -23,8 +23,13 @@ var API = {
     return { isSuccess: function () { return true; } };
   },
 };
+// Sable: ABOARD is the player's contraption; blocks past x 20000000 are on one.
+var ABOARD = null;
+var SABLE = { getTrackingOrVehicleSubLevel: function () { return ABOARD; } };
+SABLE['getContaining(net.minecraft.world.level.Level,net.minecraft.core.Vec3i)'] = function (level, pos) { return pos.x > 20000000 ? {} : null; };
 var Java = {
   loadClass: function (name) {
+    if (name === 'dev.ryanhcode.sable.Sable') return { HELPER: SABLE };
     if (name.indexOf('FTBChunksAPI') >= 0) return { api: function () { return API; } };
     if (name.indexOf('ChunkDimPos') >= 0) return function (dim, x, z) { this.key = dim + ':' + x + ',' + z; };
     return function (x, z) { this.x = x; this.z = z; };
@@ -42,7 +47,7 @@ function player(fake) {
 }
 function block(tags, hasBe, x, z) {
   return {
-    level: { dimension: function () { return 'minecraft:overworld'; } },
+    level: { dimension: 'minecraft:overworld' },
     pos: { x: x, z: z },
     hasTag: function (t) { return tags.indexOf(t) >= 0; },
     getEntity: function () { return hasBe ? {} : null; },
@@ -72,4 +77,12 @@ function runTests() {
   CLAIMED['minecraft:overworld:60,60'] = 'other';
   place(player(false), block([], true, 960, 960));
   check('chunk of another team: no claim call, no message', CALLS.length === 2 && STATUS.length === 2);
+  ABOARD = {};
+  place(player(false), block([], true, 1500, 1500));
+  check('aboard a contraption: chest on land does not claim', CALLS.length === 2);
+  ABOARD = null;
+  place(player(false), block([], true, 20481035, 20481029));
+  check('block placed on a contraption from outside does not claim', CALLS.length === 2);
+  place(player(false), block([], true, 1500, 1500));
+  check('back on land it claims again', CALLS.length === 3 && RESULT === 0);
 }

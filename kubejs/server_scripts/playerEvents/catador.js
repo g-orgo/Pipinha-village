@@ -14,7 +14,8 @@ console.info("[SOCIETY] catador.js loaded");
 // Perks (stages from the tree nodes):
 //   catador_rummage_<1..3>   chance of an extra portion of one item when a loot
 //                            container is opened for the first time;
-//   catador_keen_nose_<1|2>  coins for each new structure, one bevel per node.
+//   catador_keen_nose_<1|2>  better loot: chance of doubling the most valuable stack of a loot
+//                            container opened for the first time (owner request, 2026-12-19).
 
 const CATADOR_TREE = "catador";
 const CATADOR_CHECK_TICKS = 40;
@@ -22,7 +23,7 @@ const CATADOR_NEW_CHUNK_TICKS = 2400;
 const CATADOR_CHUNK_XP = 3;
 const CATADOR_STRUCTURE_XP = 50;
 const CATADOR_RUMMAGE_CHANCE = [0.2, 0.35, 0.5];
-const CATADOR_KEEN_NOSE_COIN = "numismatics:bevel";
+const CATADOR_KEEN_NOSE_CHANCE = [0.25, 0.5];
 const $CatadorResourceLocation = Java.loadClass("net.minecraft.resources.ResourceLocation");
 const CATADOR_LOOTED_STAT = $CatadorResourceLocation.fromNamespaceAndPath("lootr", "looted_stat");
 const CATADOR_LOOTED_KEY = "catadorLooted";
@@ -30,11 +31,18 @@ const CATADOR_STRUCTURES_KEY = "catadorStructures";
 const CATADOR_PLAYER_SLOTS = 36;
 const $CatadorRegistries = Java.loadClass("net.minecraft.core.registries.Registries");
 
-const catadorRummageChance = (player) => {
-  for (let tier = CATADOR_RUMMAGE_CHANCE.length; tier > 0; tier--) {
-    if (player.stages.has(`catador_rummage_${tier}`)) return CATADOR_RUMMAGE_CHANCE[tier - 1];
+const catadorPerkChance = (player, perk, chances) => {
+  for (let tier = chances.length; tier > 0; tier--) {
+    if (player.stages.has(`catador_${perk}_${tier}`)) return chances[tier - 1];
   }
   return 0;
+};
+
+// Sell value of the whole stack; 0 for items the pack does not price.
+const catadorStackValue = (stack) => {
+  let trade = global.trades.get(String(stack.id));
+  let value = trade ? Number(trade.value) : 0;
+  return isNaN(value) ? 0 : value * stack.getCount();
 };
 
 // The custom stat registry looks values up by identity, so a new ResourceLocation equal to the
@@ -47,26 +55,50 @@ const catadorLootedCount = (player) => {
   return id ? player.stats.get(id) : 0;
 };
 
-// Extra portion: copies half (rounded up) of a random stack of the container
-// into an empty slot of it, or into the player's inventory when it is full.
-const catadorRummage = (player, menu) => {
+// Container slots with and without items, without the player's own slots.
+const catadorLootSlots = (menu) => {
+  let found = { filled: [], empty: [] };
   let size = menu.slots.size() - CATADOR_PLAYER_SLOTS;
-  if (size <= 0) return;
-  let filled = [];
-  let empty = [];
   for (let i = 0; i < size; i++) {
     let slot = menu.slots.get(i);
-    if (slot.hasItem()) filled.push(slot);
-    else empty.push(slot);
+    if (slot.hasItem()) found.filled.push(slot);
+    else found.empty.push(slot);
   }
-  if (filled.length === 0) return;
-  let source = filled[Math.floor(Math.random() * filled.length)].getItem();
+  return found;
+};
+
+// Puts count more of the item into an empty slot of the container, or into the player's
+// inventory when it is full.
+const catadorAddLoot = (player, menu, slots, source, count) => {
   let bonus = source.copy();
-  bonus.setCount(Math.max(1, Math.ceil(source.getCount() / 2)));
-  let target = empty.find((slot) => slot.mayPlace(bonus));
+  bonus.setCount(count);
+  let target = slots.empty.find((slot) => slot.mayPlace(bonus));
   if (target) target.set(bonus);
   else player.give(bonus);
   menu.broadcastChanges();
+};
+
+// Extra portion: half (rounded up) of a random stack.
+const catadorRummage = (player, menu) => {
+  let slots = catadorLootSlots(menu);
+  if (slots.filled.length === 0) return;
+  let source = slots.filled[Math.floor(Math.random() * slots.filled.length)].getItem();
+  catadorAddLoot(player, menu, slots, source, Math.max(1, Math.ceil(source.getCount() / 2)));
+};
+
+// Better loot: doubles the most valuable stack. Gear and relics do not stack, so they are skipped.
+const catadorKeenNose = (player, menu) => {
+  let slots = catadorLootSlots(menu);
+  let best = null;
+  let bestValue = 0;
+  slots.filled.forEach((slot) => {
+    let stack = slot.getItem();
+    let value = stack.getMaxStackSize() > 1 ? catadorStackValue(stack) : 0;
+    if (value <= bestValue) return;
+    best = stack;
+    bestValue = value;
+  });
+  if (best) catadorAddLoot(player, menu, slots, best, best.getCount());
 };
 
 PlayerEvents.loggedIn((e) => {
@@ -88,10 +120,14 @@ PlayerEvents.inventoryOpened((e) => {
     let known = player.persistentData.getInt(CATADOR_LOOTED_KEY);
     if (looted <= known) return;
     player.persistentData.putInt(CATADOR_LOOTED_KEY, looted);
-    let chance = catadorRummageChance(player);
-    if (chance > 0 && Math.random() < chance) catadorRummage(player, e.inventoryContainer);
+    if (Math.random() < catadorPerkChance(player, "keen_nose", CATADOR_KEEN_NOSE_CHANCE)) {
+      catadorKeenNose(player, e.inventoryContainer);
+    }
+    if (Math.random() < catadorPerkChance(player, "rummage", CATADOR_RUMMAGE_CHANCE)) {
+      catadorRummage(player, e.inventoryContainer);
+    }
   } catch (err) {
-    console.error(`[catador] rummage failed: ${err}`);
+    console.error(`[catador] loot perk failed: ${err}`);
   }
 });
 
@@ -124,10 +160,6 @@ const catadorCheckStructures = (server, player, level, pos) => {
   if (added === 0) return;
   player.persistentData.put(CATADOR_STRUCTURES_KEY, known);
   global.giveExperience(server, player, CATADOR_TREE, CATADOR_STRUCTURE_XP * added, true);
-  let coins = 0;
-  if (player.stages.has("catador_keen_nose_1")) coins++;
-  if (player.stages.has("catador_keen_nose_2")) coins++;
-  if (coins > 0) player.give(Item.of(CATADOR_KEEN_NOSE_COIN, coins * added));
 };
 
 PlayerEvents.tick((e) => {

@@ -14,7 +14,7 @@ global.runFishPondBasket = (fishPondBasket, fishPondPos, player) => {
   let newProperties = fishPond.getProperties();
   let nbt = fishPond.getEntityData();
   let recycleSparkstone;
-  const { type, max_population, population } = nbt.data;
+  const { type, max_population, population } = global.readFishPond(nbt.data);
   if (global.inventoryHasItems(inventory, "society:sparkstone", 1) != 1) return;
   recycleSparkstone = global.checkSparkstoneRecyclers(level, block);
   if (

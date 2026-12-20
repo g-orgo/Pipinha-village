@@ -1,5 +1,11 @@
 console.info("[SOCIETY] smokeTubasmokeStick.js loaded");
 
+// The edition lives in minecraft:custom_data, where the click handler reads it back.
+const endlessEntranaStick = (edition) =>
+  Item.of(
+    `society:tubasmoke_stick[minecraft:custom_name='${Text.translatable("society.endless_entrana", Text.of(`${edition}`).bold()).bold().italic(false).toJson()}',minecraft:custom_data={edition:${edition}}]`
+  );
+
 const endlessEntranaTemplate =
   '{anchor:"BOTTOM_CENTER",background:1,wrap:220,align:"BOTTOM_CENTER",color:"#00AAAA",offsetY:-60}';
 
@@ -43,12 +49,7 @@ ItemEvents.rightClicked("society:tubasmoke_stick", (e) => {
       global.getEmbersTextAPICommand(player.username, endlessEntranaTemplate, 120, Text.translatable("society.endless_entrana.text.1").toJson())
     );
     server.scheduleInTicks(1, () => {
-      player.give(
-        Item.of(
-          "society:tubasmoke_stick",
-          `{edition:1,display:{Name:'${Text.translatable("society.endless_entrana", Text.of("1").bold()).bold().italic(false).toJson()}'}}`
-        )
-      );
+      player.give(endlessEntranaStick(1));
     });
   }
   const edition = global.getItemCustomTag(item).getInt("edition");
@@ -126,12 +127,7 @@ ItemEvents.rightClicked("society:tubasmoke_stick", (e) => {
     }
     if (giveNew) {
       server.scheduleInTicks(1, () => {
-        player.give(
-          Item.of(
-            "society:tubasmoke_stick",
-            `[custom_name='${Text.translatable("society.endless_entrana", Text.of((edition + 1).toFixed()).bold()).bold().italic(false).toJson()}',custom_data={edition:${edition + 1}}]`
-          )
-        );
+        player.give(endlessEntranaStick((edition + 1).toFixed()));
       });
     }
   }

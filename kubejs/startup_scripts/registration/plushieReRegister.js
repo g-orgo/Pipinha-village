@@ -4,14 +4,14 @@ global.plushieRightClick = (click) => {
   const { item, block, player, level, server, hand } = click;
   const { x, y, z } = block;
   let nbt = block.getEntityData();
-  const { type, quest_id, affection, animal } = nbt.data;
+  const { type, quest_id, affection, animal } = global.readPlushie(nbt.data);
 
   if (player.isFake()) return;
   if (hand == "OFF_HAND") return;
   if (hand == "MAIN_HAND") {
-    if (!Number(type)) {
+    if (!type) {
       global.plushieTraits.forEach((trait, index) => {
-        if (trait.trait.equals(type)) {
+        if (trait.trait === global.nbtStr(nbt.data.type)) {
           nbt.merge({
             data: {
               type: index,
@@ -51,7 +51,7 @@ global.plushieRightClick = (click) => {
         if (questList.length < 12) questOffset = 2;
         if (questList.length > 36) questOffset = 6;
         let questItem =
-          questList[affection * questOffset + Number(quest_id) - 1];
+          questList[affection * questOffset + quest_id - 1];
         let questName = Item.of(questItem).displayName;
         if (item && item == questItem) {
           if (!player.isCreative()) item.count--;

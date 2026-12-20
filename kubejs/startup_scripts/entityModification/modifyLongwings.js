@@ -30,6 +30,18 @@ global.getLongwingFromEgg = (parent, coparent) => {
   return global.longwings[child].variant;
 };
 
+// Eggs of two longwings. The data is read back in caterpillarBox.js and in the egg tooltip.
+global.makeCaterpillarEggs = (parentNbt, coparentNbt) => {
+  const parent = global.nbtStr(parentNbt.Variant);
+  const coparent = global.nbtStr(coparentNbt.Variant);
+  const child = global.getLongwingFromEgg(parent, coparent);
+  const sizes = global.nbtNum(parentNbt.size) + global.nbtNum(coparentNbt.size);
+  const size = Math.max(0.25, Math.round(((sizes + Math.random()) / 2) * 100) / 100);
+  return Item.of(
+    `society:caterpillar_eggs[minecraft:custom_data={parent:"${parent}",coparent:"${coparent}",child:"${child}",size:${size}}]`
+  );
+};
+
 global.handleLongwings = (entity, item) => {
   const { level } = entity;
   const entities = level
@@ -72,11 +84,7 @@ global.handleLongwings = (entity, item) => {
     entities.sort((a, b) => a["distanceToSqr(net.minecraft.world.entity.Entity)"](entity) - b["distanceToSqr(net.minecraft.world.entity.Entity)"](entity));
     let coparent = entities[0];
     let eggs = level.createEntity("minecraft:item");
-    let parentVariant = global.nbtStr(entity.getNbt().Variant);
-    let coparentVariant = global.nbtStr(coparent.getNbt().Variant)
-    eggs.item = Item.of(
-      "1x society:caterpillar_eggs",
-      `{parent:"${parentVariant}",coparent:"${coparentVariant}",child:"${global.getLongwingFromEgg(parentVariant, coparentVariant)}",size:${Math.max(0.25, Math.round((((global.nbtNum(entity.getNbt().size) + global.nbtNum(coparent.getNbt().size)) + Math.random()) / 2) * 100) / 100)}}`);
+    eggs.item = global.makeCaterpillarEggs(entity.getNbt(), coparent.getNbt());
     if (Math.random() <= 0.001) {
       eggs.item = Item.of("society:the_metamorphosize")
     }

@@ -62,15 +62,12 @@ BlockEvents.broken(global.artisanMachineIds, (e) => {
 
 BlockEvents.broken("society:fish_pond", (e) => {
   const { block } = e;
-  const nbt = block.getEntityData();
-  const fishType = global.nbtStr(nbt.data.type);
-  if (fishType !== "") {
+  const pond = global.readFishPond(block.getEntityData().data);
+  if (pond.type !== "") {
+    // Read back in placeNbtMachine.js and in the pond tooltip.
     block.popItem(
       Item.of(
-        "society:fish_pond",
-        `{type:"${fishType}",population:${global.nbtNum(nbt.data.population)},max_population:${global.nbtNum(
-          nbt.data.max_population
-        )},quest:${block.properties.get("quest")},quest_id:${global.nbtNum(nbt.data.quest_id)}}`
+        `society:fish_pond[minecraft:custom_data={type:"${pond.type}",population:${pond.population},max_population:${pond.max_population},non_native_fish:${pond.non_native_fish},quest:${block.properties.get("quest")},quest_id:${pond.quest_id}}]`
       )
     );
   } else {
@@ -83,7 +80,7 @@ BlockEvents.broken("society:fish_pond", (e) => {
 
 BlockEvents.broken("society:prize_machine", (e) => {
   const nbt = e.block.getEntityData();
-  e.block.popItem(Item.of("society:prize_machine", `{prize:${global.nbtNum(nbt.data.prize)}}`));
+  e.block.popItem(Item.of(`society:prize_machine[minecraft:custom_data={prize:${global.nbtNum(nbt.data.prize)}}]`));
 });
 
 BlockEvents.broken("society:coin_leaderboard", (e) => {

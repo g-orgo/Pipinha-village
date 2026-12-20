@@ -8,13 +8,16 @@ global.translatableWithFallback = (key, fallback) => {
     return $TranslationComponent["translatableWithFallback(java.lang.String,java.lang.String)"](String(key), String(fallback));
 }
 
+// Ids read from NBT are Java strings, and .path is empty on them in Rhino 2101: String() first.
 global.getTranslatedEntityName = (entity_id, fallback) => {
-    return global.translatableWithFallback(`entity.${entity_id.namespace}.${entity_id.path}`, fallback)
+    const id = String(entity_id);
+    return global.translatableWithFallback(`entity.${id.namespace}.${id.path}`, fallback)
 }
 
 global.getTranslatedItemName = (item_id, fallback) => {
-    const prefix = Item.of(item_id).block ? "block" : "item";
-    return global.translatableWithFallback(`${prefix}.${item_id.namespace}.${item_id.path}`, fallback)
+    const id = String(item_id);
+    const prefix = Item.of(id).block ? "block" : "item";
+    return global.translatableWithFallback(`${prefix}.${id.namespace}.${id.path}`, fallback)
 }
 
 global.getTranslatedTextWithColorCode = (colorCode, key) => {

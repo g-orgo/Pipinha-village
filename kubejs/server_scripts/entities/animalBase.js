@@ -29,7 +29,9 @@ BlockEvents.rightClicked(global.plushies, (e) => {
   if (!nbt) return;
   let { animal } = nbt.data;
   if (!animal) return;
-  let animalName = animal.name ? Text.of(animal.name) : global.getTranslatedEntityName(String(animal.type));
+  let animalName = animal.contains("name")
+    ? Text.of(global.nbtStr(animal.name))
+    : global.getTranslatedEntityName(global.nbtStr(animal.type));
   if (item === "minecraft:air") {
     checkAnimal(
       player,
@@ -52,7 +54,7 @@ BlockEvents.rightClicked(global.plushies, (e) => {
   if (
     player.stages.has("clockwork") &&
     item === "create:precision_mechanism" &&
-    !animal.clockwork
+    !global.nbtBool(animal.clockwork)
   ) {
     nbt.merge({
       data: {
@@ -69,7 +71,7 @@ BlockEvents.rightClicked(global.plushies, (e) => {
       "minecraft:block.vault.activate",
       "supplementaries:bomb_explosion"
     );
-    if (animal.bff) {
+    if (global.nbtBool(animal.bff)) {
       nbt.merge({
         data: {
           animal: {
@@ -90,7 +92,7 @@ BlockEvents.rightClicked(global.plushies, (e) => {
   if (
     player.stages.has("husbandry_mastery") &&
     item === "society:animal_cracker" &&
-    !animal.animalCracker
+    !global.nbtBool(animal.animalCracker)
   ) {
     nbt.merge({
       data: {
@@ -114,7 +116,7 @@ BlockEvents.rightClicked(global.plushies, (e) => {
   if (
     player.stages.has("bff") &&
     item === "society:friendship_necklace" &&
-    !animal.bff
+    !global.nbtBool(animal.bff)
   ) {
     nbt.merge({
       data: {
@@ -130,7 +132,7 @@ BlockEvents.rightClicked(global.plushies, (e) => {
       block,
       "buzzier_bees:buttercup_bloom"
     );
-    if (animal.clockwork) {
+    if (global.nbtBool(animal.clockwork)) {
       nbt.merge({
         data: {
           animal: {

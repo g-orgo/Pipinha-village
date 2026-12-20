@@ -15,8 +15,8 @@ global.handleFishInsertion = (clickEvent) => {
   const { item, block, player, level, server } = clickEvent;
   const { facing, upgraded } = global.getPondProperties(block);
   let nbt = block.getEntityData();
-  const { type, population, max_population, non_native_fish } = nbt.data;
-  if (type.equals("") && global.fishPondDefinitions.has(`${item.id}`)) {
+  const { type, population, max_population, non_native_fish } = global.readFishPond(nbt.data);
+  if (type === "" && global.fishPondDefinitions.has(`${item.id}`)) {
     successParticles(level, block);
     block.set(block.id, {
       facing: facing,
@@ -36,7 +36,7 @@ global.handleFishInsertion = (clickEvent) => {
     });
     global.setBlockEntityData(block, nbt)
     if (!player.isCreative()) item.count--;
-  } else if (type == item && population < max_population) {
+  } else if (type !== "" && type === String(item.id) && population < max_population) {
     server.runCommandSilent(
       `playsound minecraft:entity.player.splash block @a ${block.x} ${block.y} ${block.z}`
     );
@@ -67,7 +67,7 @@ global.handleQuestSubmission = (type, clickEvent) => {
   const { item, block, player, level } = clickEvent;
   const { facing, valid, mature, upgraded } = global.getPondProperties(block);
   let nbt = block.getEntityData();
-  const { max_population, quest_id } = nbt.data;
+  const { max_population, quest_id } = global.readFishPond(nbt.data);
   const questContent = getRequestedItems(type, Number(max_population))[
     quest_id
   ];
@@ -132,7 +132,7 @@ global.handleFishPondRightClick = (clickEvent) => {
   if (hand == "OFF_HAND") return;
   if (hand == "MAIN_HAND") {
     let nbt = block.getEntityData();
-    const { type, population, quest_id } = nbt.data;
+    const { type, population } = global.readFishPond(nbt.data);
     if (upgraded === false && item === "society:sea_biscut") {
       if (!player.isCreative()) item.count--;
       level.spawnParticles(
@@ -163,7 +163,7 @@ global.handleFishPondRightClick = (clickEvent) => {
       if (mature === "true") {
         global.handleFishHarvest(block, player, server, false, player.stages);
       }
-      if (!type.equals("") && population == "0") {
+      if (type !== "" && population === 0) {
         if (item && item.hasTag("c:tools/fishing_rods")) {
           block.set(block.id, {
             facing: facing,
@@ -181,6 +181,7 @@ global.handleFishPondRightClick = (clickEvent) => {
               non_native_fish: 0,
             },
           });
+          global.setBlockEntityData(block, nbt)
         } else {
           player.tell(
             Text.translatable("block.society.fish_pond.fishing_rod").red()

@@ -126,7 +126,7 @@ BlockEvents.rightClicked("society:fish_pond", (e) => {
   if (hand == "OFF_HAND") return;
   if (!player.isCrouching()) {
     let { type, population, max_population, quest_id } =
-      block.getEntityData().data;
+      global.readFishPond(block.getEntityData().data);
     e.server.scheduleInTicks(1, () => {
       const properties = block.getProperties();
       const mature = properties.get("mature").toLowerCase();
@@ -134,14 +134,14 @@ BlockEvents.rightClicked("society:fish_pond", (e) => {
       const quest = properties.get("quest").toLowerCase();
 
       if (mature == "false") {
-        if (!type.equals("")) {
+        if (type !== "") {
           sendFishPondMessage(e, type, population, max_population);
         } else if (!(item && item.hasTag("minecraft:fishes"))) {
           player.tell(
             Text.translatable("block.society.fish_pond.pond_is_empty").gray()
           );
         }
-        if (!type.equals("") && item && item.hasTag("minecraft:fishes")) {
+        if (type !== "" && item && item.hasTag("minecraft:fishes")) {
           if (type !== item.id)
             player.tell(
               Text.translatable("block.society.fish_pond.cross_type_fish").red()

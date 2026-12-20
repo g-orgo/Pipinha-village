@@ -17,10 +17,10 @@ ItemEvents.entityInteracted((e) => {
     }
     if (!plushie.hasTag("society:plushies")) {
       errorString = "society.husbandry.sunlit_crystal.not_plushie";
-    } else if (Number(plushieNbt.get("affection")) < 4) {
+    } else if (plushieNbt.getInt("affection") < 4) {
       errorString =
         "society.husbandry.sunlit_crystal.not_enough_plushie_affection";
-    } else if (plushieNbt.get("animal")) {
+    } else if (plushieNbt.contains("animal")) {
       errorString = "society.husbandry.sunlit_crystal.has_animal";
     }
     if (errorString) {
@@ -45,6 +45,7 @@ ItemEvents.entityInteracted((e) => {
           animalNbt
         )
       );
+      global.setQualityLevel(newPlushie, global.getQualityLevel(plushie));
       player.give(newPlushie);
       plushie.shrink(1);
       server.runCommandSilent(

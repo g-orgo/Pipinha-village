@@ -12,7 +12,7 @@ const fixedStackSize = (itemStack) => {
 LootJS.modifiers((e) => {
   const slimeOk = Item.exists("splendid_slimes:slime_heart");
   const slimeHeart = (kind) =>
-    Item.of("splendid_slimes:slime_heart", `{slime:{id:"splendid_slimes:${kind}"}}`);
+    Item.of(`splendid_slimes:slime_heart[minecraft:custom_data={slime:{id:"splendid_slimes:${kind}"}}]`);
 
   // Entities
   e.addTableModifier("rottencreatures:entities/zap")

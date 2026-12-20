@@ -10,7 +10,7 @@ BlockEvents.placed("society:prize_machine", (e) => {
     let nbt = e.block.getEntityData();
     nbt.merge({
       data: {
-        prize: Number(prizeNbt.get("prize")),
+        prize: prizeNbt.getInt("prize"),
       },
     });
     global.setBlockEntityData(e.block, nbt)
@@ -35,10 +35,11 @@ BlockEvents.placed("society:fish_pond", (e) => {
     let nbt = block.getEntityData();
     nbt.merge({
       data: {
-        type: pondNbt.get("type"),
-        quest_id: Number(pondNbt.get("quest_id")),
-        population: Number(pondNbt.get("population")),
-        max_population: Number(pondNbt.get("max_population")),
+        type: pondNbt.getString("type"),
+        quest_id: pondNbt.getInt("quest_id"),
+        population: pondNbt.getInt("population"),
+        max_population: pondNbt.getInt("max_population"),
+        non_native_fish: pondNbt.getInt("non_native_fish"),
       },
     });
     global.setBlockEntityData(block, nbt)

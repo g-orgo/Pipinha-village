@@ -5,10 +5,11 @@ let $BlockEntity = Java.loadClass(
 const registerKey = (blockEntity, tag, key) => {
   if (blockEntity.data != null) {
     if (blockEntity.data[key] != null && !Number.isNaN(blockEntity.data[key])) {
-      if (typeof blockEntity.data[key] == Number) {
-        tag.putInt(key, blockEntity.data[key]);
+      // Fields are NBT tags: a number kept as DoubleTag would reach the client as the text "3.0d".
+      if (blockEntity.data[key].getAsDouble) {
+        tag.putInt(key, global.nbtNum(blockEntity.data[key]));
       } else {
-        tag.putString(key, blockEntity.data[key]);
+        tag.putString(key, global.nbtStr(blockEntity.data[key]));
       }
     }
   }

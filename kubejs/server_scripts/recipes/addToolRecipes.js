@@ -9,7 +9,10 @@ const copyManasteelDataToTerrasteel = (event) => {
     for (i = 0; i < event.grid.size(); i++) {
       input = event.grid.getItem(i);
       if (String(input.id).indexOf("botania:manasteel_") === 0) {
-        event.item = event.item.withNBT(input.nbt);
+        // Enchantments, name, lore, repair cost and damage are data components in 1.21.1.
+        event.item["applyComponents(net.minecraft.core.component.DataComponentPatch)"](
+          input.getComponentsPatch()
+        );
         break;
       }
     }

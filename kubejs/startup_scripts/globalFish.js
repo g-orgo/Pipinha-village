@@ -213,6 +213,15 @@ global.getFishFromRoe = (roe) => {
   );
 };
 
+// Pond block entity fields as plain values: raw NBT tags fail Map.get, .equals, < and + in Rhino 2101.
+global.readFishPond = (data) => ({
+  type: global.nbtStr(data.type),
+  quest_id: global.nbtNum(data.quest_id),
+  population: global.nbtNum(data.population),
+  max_population: global.nbtNum(data.max_population),
+  non_native_fish: global.nbtNum(data.non_native_fish),
+});
+
 global.getPondProperties = (block) => {
   const properties = block.getProperties();
   return {
@@ -231,7 +240,7 @@ global.getPondProperties = (block) => {
 global.handleFishHarvest = (block, player, server, basket, stages) => {
   const { facing, valid, upgraded, quest } = global.getPondProperties(block);
   let nbt = block.getEntityData();
-  const { quest_id, type, population, max_population } = nbt.data;
+  const { type, population, max_population } = global.readFishPond(nbt.data);
   const fish = global.fishPondDefinitions.get(type);
   let additionalMaxRoe = 0;
   let harvestOutputs = [];
@@ -301,7 +310,7 @@ global.handleFishHarvest = (block, player, server, basket, stages) => {
  */
 global.handleFishExtraction = (block, player, server, stages) => {
   let nbt = block.getEntityData();
-  const { type, population, non_native_fish } = nbt.data;
+  const { type, population, non_native_fish } = global.readFishPond(nbt.data);
   let naturalPopulation = population - non_native_fish;
   let result;
   let resultCount =
@@ -440,19 +449,22 @@ global.handleFishPondTick = (tickEvent) => {
   const { facing, valid, mature, upgraded, quest } = global.getPondProperties(
     level.getBlock(block.pos),
   );
-  const { type, population, max_population, non_native_fish } = nbt.data;
-  if (type == 0) {
+  const { type, population, max_population, non_native_fish } = global.readFishPond(nbt.data);
+  if (type === "") return;
+  if (type === "0") {
     let defaultNbt = block.getEntityData();
     defaultNbt.merge({ data: { type: "" } });
     global.setBlockEntityData(block, defaultNbt);
     return;
   }
-  if (!String(type).includes(":")) {
+  if (!type.includes(":")) {
     global.convertPondFromLegacy(block);
     return;
   }
   const fish = global.fishPondDefinitions.get(type);
-  if (!type.equals("") && tickEvent.tick % 20 === 0) {
+  // A fish that left the pack has no definition: keep its data and do nothing.
+  if (!fish) return;
+  if (tickEvent.tick % 20 === 0) {
     block.set(block.id, {
       facing: facing,
       valid: global.validatePond(block, level, fish.lava),
@@ -465,7 +477,7 @@ global.handleFishPondTick = (tickEvent) => {
     morningModulo >= fishPondProgTime &&
     morningModulo < fishPondProgTime + fishPondTickRate
   ) {
-    if (!type.equals("") && valid === "true") {
+    if (valid === "true") {
       if (Number(population) > 1) {
         level.spawnParticles(
           "supplementaries:suds",

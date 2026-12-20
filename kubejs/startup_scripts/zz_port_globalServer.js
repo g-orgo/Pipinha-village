@@ -380,7 +380,9 @@ global.getPlushieItemNbt = (currentNbt, type, customName, animalData, animalNbt)
   newNbt.animal.type = type;
   // Aggressive with the conditionals here since invalid nbt will definitely crash the game
   if (customName) {
-    newNbt.animal.name = String(Component.of(customName).getString());
+    newNbt.animal.name = typeof customName.getString === "function"
+      ? String(customName.getString())
+      : global.nbtStr(customName);
   }
   if (animalData.ageLastDroppedSpecial) {
     newNbt.animal.ageLastDroppedSpecial = animalData.ageLastDroppedSpecial;
@@ -391,16 +393,16 @@ global.getPlushieItemNbt = (currentNbt, type, customName, animalData, animalNbt)
   if (animalData.ageLastMagicHarvested) {
     newNbt.animal.ageLastMagicHarvested = animalData.ageLastMagicHarvested;
   }
-  if (animalData.clockwork) {
+  if (global.nbtBool(animalData.clockwork)) {
     newNbt.animal.clockwork = true;
   }
-  if (animalData.bribed) {
+  if (global.nbtBool(animalData.bribed)) {
     newNbt.animal.bribed = true;
   }
-  if (animalData.bff) {
+  if (global.nbtBool(animalData.bff)) {
     newNbt.animal.bff = true;
   }
-  if (animalData.animalCracker) {
+  if (global.nbtBool(animalData.animalCracker)) {
     newNbt.animal.animalCracker = true;
   }
   if (animalNbt.Variant) {
@@ -420,16 +422,16 @@ global.setPlushieExtractedPD = (animal, data) => {
   if (ageLastMagicHarvested) {
     animal.persistentData.ageLastMagicHarvested = ageLastMagicHarvested;
   }
-  if (clockwork) {
+  if (global.nbtBool(clockwork)) {
     animal.persistentData.clockwork = true;
   }
-  if (bribed) {
+  if (global.nbtBool(bribed)) {
     animal.persistentData.bribed = true;
   }
-  if (bff) {
+  if (global.nbtBool(bff)) {
     animal.persistentData.bff = true;
   }
-  if (animalCracker) {
+  if (global.nbtBool(animalCracker)) {
     animal.persistentData.animalCracker = true;
   }
 };

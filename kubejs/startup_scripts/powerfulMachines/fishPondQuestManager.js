@@ -15,7 +15,7 @@ global.handleManagerQuestSubmission = (entity, fishPondPos, attachedPlayer, dela
       return;
     }
 
-    const { type: fishType, max_population, quest_id } = nbt.data;
+    const { type: fishType, max_population, quest_id } = global.readFishPond(nbt.data);
     const { facing, valid, mature, upgraded, quest } =
       global.getPondProperties(fishPond);
 
@@ -95,7 +95,7 @@ global.getQuestItems = (block, level) => {
 
         if (!nbt || !nbt.data) continue;
 
-        let { type: fishType, max_population, quest_id } = nbt.data;
+        let { type: fishType, max_population, quest_id } = global.readFishPond(nbt.data);
         let { quest } = global.getPondProperties(scanBlock);
 
         if (quest === "true" && global.fishPondDefinitions.get(`${fishType}`)) {

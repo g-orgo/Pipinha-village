@@ -98,7 +98,7 @@ ItemEvents.dynamicTooltips("pipinha:villager_invitation", (e) => {
         insertTooltipLines(e, 1,
             Text.translatable(
                 "block.society.fish_pond.fish.type",
-                `${data.get("type")}`
+                `${data.getString("type")}`
             ).aqua()
         );
         insertTooltipLines(e, 2,
@@ -142,8 +142,8 @@ ItemEvents.dynamicTooltips("pipinha:fish_pond", (e) => {
         insertTooltipLines(e, 2,
             Text.translatable(
                 "block.society.fish_pond.fish.population",
-                `${data.get("population")}`,
-                `${data.get("max_population")}`
+                `${data.getInt("population")}`,
+                `${data.getInt("max_population")}`
             ).aqua()
         );
     } else {

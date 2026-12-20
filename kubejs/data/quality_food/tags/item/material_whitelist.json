@@ -103,6 +103,10 @@
       "id": "minecraft:rabbit_foot",
       "required": false
     },
+    {
+      "id": "#society:plushies",
+      "required": false
+    },
     "brewinandchewin:beer",
     "brewinandchewin:bloody_mary",
     "brewinandchewin:dread_nog",

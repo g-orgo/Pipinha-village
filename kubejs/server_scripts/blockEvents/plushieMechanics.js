@@ -6,13 +6,13 @@ BlockEvents.placed(global.plushies, (e) => {
   if (item.id !== e.block.id) item = e.player.getHeldItem("off_hand");
   if (item.id !== e.block.id) return;
   plushieNbt = item.customData;
-  if (plushieNbt) {
+  if (plushieNbt && plushieNbt.contains("type")) {
     let nbt = e.block.getEntityData();
     nbt.merge({
       data: {
-        type: plushieNbt.get("type"),
-        quest_id: plushieNbt.get("quest_id"),
-        affection: plushieNbt.get("affection"),
+        type: plushieNbt.getInt("type"),
+        quest_id: plushieNbt.getInt("quest_id"),
+        affection: plushieNbt.getInt("affection"),
         quality: global.getQualityLevel(item),
       },
     });
@@ -29,24 +29,9 @@ BlockEvents.placed(global.plushies, (e) => {
 });
 
 const breakPlushie = (block, wandReset) => {
-  let nbt = block.getEntityData();
-  const { type, quest_id, affection, quality, animal } = nbt.data;
-  let baseItem = global.makePlushieItem(
-    block.id,
-    quality,
-    `{type:${type},quest_id:${quest_id},affection:${affection}}`
+  block.popItem(
+    global.plushieItemFromBlock(block.id, block.getEntityData().data, !wandReset)
   );
-  if (wandReset) {
-    block.popItem(baseItem);
-  } else {
-    block.popItem(
-      animal && !animal.isEmpty()
-        ? global.withPlushieAnimal(block.id, baseItem, animal, animal.name)
-        : baseItem
-
-    );
-
-  }
 }
 
 BlockEvents.broken(global.plushies, (e) => {
@@ -57,19 +42,11 @@ BlockEvents.broken("whimsy_deco:sunlit_singing_frog", (e) => {
   const { block, server } = e;
   const { x, y, z } = block;
   let nbt = block.getEntityData();
-  const { type, quest_id, affection, quality, animal } = nbt.data;
-  let baseItem = global.makePlushieItem(
-    "whimsy_deco:adv_singing_frog_plushie",
-    quality,
-    `{type:${type},quest_id:${quest_id},affection:${affection}}`
-  );
   server.runCommandSilent(
     `execute positioned ${x} ${y} ${z} run stopsound @e[type=player,distance=..4] block`
   );
   block.popItem(
-    animal
-      ? global.withPlushieAnimal(block.id, baseItem, animal, animal.customName)
-      : baseItem
+    global.plushieItemFromBlock("whimsy_deco:adv_singing_frog_plushie", nbt.data, true)
   );
 });
 
@@ -104,12 +81,12 @@ BlockEvents.rightClicked(global.plushies, (e) => {
   if (hand == "MAIN_HAND" && item.id.equals("society:plushie_wand")) {
     let nbt = block.getEntityData();
     const { animal } = nbt.data;
-    if (animal && animal.type) {
-      let newAnimal = player.level.createEntity(`${animal.type}`);
+    if (animal && animal.contains("type")) {
+      let newAnimal = player.level.createEntity(global.nbtStr(animal.type));
       newAnimal.setX(block.getX());
       newAnimal.setY(block.getY() + 1);
       newAnimal.setZ(block.getZ());
-      if (animal.name) newAnimal.customName = animal.name
+      if (animal.contains("name")) newAnimal.customName = global.nbtStr(animal.name)
       if (animal.Variant) {
         let variantNBT = newAnimal.getNbt();
         variantNBT.Variant = animal.Variant;

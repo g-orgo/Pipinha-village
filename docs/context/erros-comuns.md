@@ -109,8 +109,16 @@ item_of_nbt_string = "Item.of(id, '{nbt}') lança 'Cannot convert {...} to int':
 fix_item_of_nbt_string = "Item.of(`mod:item[minecraft:custom_data={...}]`)"   # e conferir no bytecode o componente que o mod lê na 1.21.1
 # caso visto no log de 2026-12-19: global.getNotePaperItem. Nenhum recibo do hospital saía, a lentidão da primeira morte não era aplicada, o primeiro
 # clique no teleporter da Caverna da Caveira não teleportava e a caixa de envio inteligente perdia os itens vendidos quando havia dívida.
-# mesmo padrão ainda sem correção (2026-12-19): customBlockEntityBroken.js (lago de peixes e máquina de prêmios), havestHandling.js (Fruta de Mana),
-# plushieCapsule.js, plushieDebug.js, smokeTubasmokeStick.js, generalLoot.js (slime_heart) e modifyLongwings.js (caterpillar_eggs)
+# corrigido em 2026-12-19 também no lago de peixes, máquina de prêmios, Fruta de Mana, cápsula e pelúcias, Endless Entrana, slime_heart, ovos de longwing e terrasteel (item.withNBT/item.nbt não existem)
+# testar item com dados: tools/pack_tools/js_harness/run_item_data.sh [ref do git]   # quebra, recoloca e confere cada leitor, com NBT e ItemStack reais
+
+nbt_tag_cru = "nbt.data.x devolve a Tag, não o valor: Number(tag) é NaN, tag < 3, tag + 1, Map.get(tag) e `${tag}` falham calados; só tag == valor funciona"
+fix_nbt_tag_cru = "global.nbtNum / nbtStr / nbtBool, data.getInt / getString, ou global.readFishPond(data) e global.readPlushie(data)"
+# caso visto em 2026-12-19: o lago de peixes não aceitava peixe nem nascia população, porque type === "" nunca era verdade
+java_string_path = "`.path` de id lido do NBT (getString) sai vazio no Rhino 2101, mas `.namespace` funciona; usar String(id).path"
+qualidade_recusada = "global.setQualityLevel não faz nada em item que não é comida nem está na tag quality_food:material_whitelist"   # as pelúcias entraram na tag em 2026-12-19
+enchant_stack = "enchantStack e enchantmentTags não existem no KubeJS 2101; usar item.enchant(id, nível)"
+puffish_nbt = "condição `nbt` do puffish_skills:test só olha custom_data; encantamento vai em `predicates` (minecraft:enchantments)"
 
 global_readonly = "'global' cannot be assigned to in client or server scripts"   # global.x = ... fora de startup; o script inteiro para ali
 fix_global = "global.runtime.x = ... (startup_scripts/000_port_runtime.js)"   # só startup grava no topo do global

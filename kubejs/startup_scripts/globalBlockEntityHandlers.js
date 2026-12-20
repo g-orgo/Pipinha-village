@@ -151,14 +151,15 @@ let increaseDataStage = (block, count) => {
   global.setBlockEntityData(block, nbt)
 };
 
+// The input can be a raw NBT tag: Number(tag) is NaN in Rhino 2101.
 let increaseStage = (input, count) => {
-  let num = Number(input);
+  let num = global.nbtNum(input);
   num += count || 1;
   return num;
 };
 
 let decreaseStage = (input) => {
-  let num = Number(input);
+  let num = global.nbtNum(input);
   num -= 1;
   return num;
 };

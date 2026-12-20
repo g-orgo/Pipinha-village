@@ -760,6 +760,15 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Verificação**: `ilhas_check/cities.sh` com o terreno real do datapack e o código do mod. 24 seeds, 216 células: 160 cidades, nenhuma célula sorteada ficou sem cidade, de 17 a 113 chunks (mediana 65), menor vão entre bordas de 2188 blocos, centro vizinho a 2985 na mediana. 200 seeds só no 0,0: cidade em todas, a 343 blocos do barco na mediana e 852 no máximo, nenhuma sobre o barco. Escolher um centro leva 0,25 s na mediana e até 2,1 s, uma vez por célula e fora do jogo. Nada foi visto no jogo.
 - **Reverter**: em mundo novo, `islands=false` no arquivo do save antes de gerar chunks; no pack, voltar `custom-mods/pipinha_cityspacing` e o jar pelo git.
 
+#### 2026-12-19: itens com dados no formato de componentes (continuação dos recibos)
+
+- **Onde fica o dado**: em `minecraft:custom_data`, com os mesmos nomes de campo da 1.20.1. A qualidade fica no componente do Quality Food. O item já gravado continua sendo lido.
+- **Lago de peixes**: o item guarda também `non_native_fish`, que a 1.20.1 perdia ao quebrar. Sem ele, peixe colocado à mão contaria como nascido no lago.
+- **Pelúcias**: `#society:plushies` entrou em `quality_food:material_whitelist`; fora dela o mod recusa a qualidade. O sapo cantor solta a pelúcia com os dados, o animal e o nome.
+- **Toque Suave**: a condição das categorias mining e mastery passou de `nbt` para `predicates`, e volta a barrar a experiência do minério.
+- **Verificação**: `js_harness/run_item_data.sh` no Rhino do pack. Blocos, jogador e nível são simulados, e a regra de qualidade do Quality Food é imitada. `slime_heart` não foi executado, porque Splendid Slimes não está instalado. Nada foi visto no jogo.
+- **Em aberto**: os 22 arquivos de `kubejs/data/trofers/trofers/` usam o formato de item da 1.20 (`item`/`nbt`), e o Trofers 8.0.1 pede `id`/`components`. Não foram alterados.
+
 #### 2026-12-19: profissões que mudam o jogo (pedido do dono)
 
 - **Pedido**: o dono quer que a profissão mude algo de verdade, sem virar barreira de conteúdo. Pediu sugestões de como o sistema pode influenciar o jogo e mandou implementar todas. O pack é pensado para jogar sozinho ou em dupla, e o talento cresce junto com a árvore.

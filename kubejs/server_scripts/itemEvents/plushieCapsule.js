@@ -24,12 +24,13 @@ ItemEvents.rightClicked("society:plushie_capsule", (e) => {
   reward.x = player.x;
   reward.y = player.y;
   reward.z = player.z;
-  reward.item = Item.of(
-    `${red ? 2 : 1}x ${drop}`,
-    `{quality_food:{quality:${quality}},type:${type},quest_id:${quest},affection:${
-      women ? 2 : 0
-    }}`
+  const plushie = global.makePlushieItem(
+    drop,
+    quality,
+    `{type:${type},quest_id:${quest},affection:${women ? 2 : 0}}`
   );
+  plushie.count = red ? 2 : 1;
+  reward.item = plushie;
   reward.spawn();
   server.runCommandSilent(
     `playsound stardew_fishing:complete block @a ${player.x} ${player.y} ${player.z}`

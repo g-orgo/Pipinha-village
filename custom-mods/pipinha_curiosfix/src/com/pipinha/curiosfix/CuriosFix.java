@@ -1,6 +1,7 @@
 package com.pipinha.curiosfix;
 
 import com.pipinha.curiosfix.client.CuriosDynamicLight;
+import com.pipinha.curiosfix.client.QuarkButtonsOnTop;
 import com.pipinha.curiosfix.client.TrashSlotCompat;
 import com.pipinha.curiosfix.client.TrashSlotDiagnostics;
 import net.neoforged.neoforge.common.NeoForge;
@@ -26,6 +27,9 @@ public class CuriosFix {
             event.enqueueWork(TrashSlotCompat::register);
             // Temporary: remove with TrashSlotDiagnostics after the owner's test.
             NeoForge.EVENT_BUS.register(TrashSlotDiagnostics.class);
+        }
+        if (ModList.get().isLoaded("quark")) {
+            NeoForge.EVENT_BUS.register(QuarkButtonsOnTop.class);
         }
         // Sodium Dynamic Lights classes are only loaded when it is present.
         if (ModList.get().isLoaded("sodiumdynamiclights")) {

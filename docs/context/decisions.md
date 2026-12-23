@@ -1024,3 +1024,12 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Harmonização**: o Every Compat já cobre as madeiras do Unusual Furniture. Os móveis novos não entraram em loja nem na lista do Sound Physics.
 - **Verificação**: `tools/modcheck` (faixas de versão e mixins) e `logs/latest.log` da sessão de 2026-12-23 01:23, com os dez carregados. Erros no log: a loot table `decocraft:blocks/picnic_basket` não é lida (a cesta quebrada não deve cair), e o Veil não recompila o shader `kjgrass:kj_grass`.
 - **Reverter**: tirar o `.disabled` dos que saíram, desativar os que entraram e desfazer as linhas de lista, contagem e menu.
+
+#### 2026-12-23: botões do Quark nos baús, crash do spawner e hostis criados por blocos
+
+- **Pedido**: os botões de arrumar e puxar itens não aparecem nos baús com o resource pack ativo; o jogo crashou ao quebrar um spawner; com os hostis desligados, o ovo de aranha das cavernas ainda solta aranha (o ovo fica, a aranha não).
+- **Botões**: o Immersive Interfaces desenha a arte do baú como uma letra gigante no título, e o título é pintado depois dos botões. O `pipinha_curiosfix` redesenha os ícones do Quark logo depois do título (`QuarkButtonsOnTop`, `QuarkInventoryButtonMixin`). Vale para todo recipiente com arte no título. Nenhum resource pack nem `options.txt` mudou.
+- **Crash**: o spawner quebrado acionou uma armadilha de poção da mina, e o Sunrise Gardening 1.4 lia o mundo pelo dono da poção, que não existe quando ela sai de um ejetor. O `pipinha_lostcityfix` usa a própria poção no lugar (`SunriseSplashOwnerMixin`).
+- **Hostis desligados** (`hostileSpawnToggle.js`): mob hostil que entra no mundo sem tipo de spawn (criado direto por bloco ou item: ovo de aranha, pedra infestada, vaso de saque, urna, endermite da pérola) é barrado; o bloco quebra normalmente. Também passam a ser barrados trial spawner, cerco e spawn por gatilho. Continuam chefes, raid, ovo de spawn, comando, conversão, mob nomeado ou persistente. `/summon` com NBT também não tem tipo de spawn e é barrado.
+- **Verificação**: fora do jogo. Build, alvos dos mixins no bytecode, `tools/modcheck`, sintaxe no Rhino 2101 e a regra simulada com 19 casos falsos. Falta ver no jogo; os logs `[CuriosFix/Quark]` e `[hostileSpawnToggle] blocked` marcam a primeira ocorrência.
+- **Reverter**: tirar os blocos `[[mixins]]` do `quark` e do `sunrise` nos dois mods (e o registro do `QuarkButtonsOnTop`) e recompilar; desfazer o commit no script.

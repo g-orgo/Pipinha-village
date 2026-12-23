@@ -10,8 +10,14 @@
 // The setting lives in server.persistentData (HOSTILE_TOGGLE_KEY, missing =
 // mobs spawn). When it is on, every MONSTER category mob is cancelled for the
 // spawn reasons in HOSTILE_TOGGLE_BLOCKED_TYPES (natural, chunk generation,
-// spawners, structures, patrols, reinforcements, jockeys, summons). Spawn eggs,
-// commands, buckets, dispensers, conversions and raids stay allowed.
+// spawners, structures, patrols, reinforcements, jockeys, summons) and in
+// HOSTILE_TOGGLE_SCRIPTED_TYPES (trial spawners, sieges, triggered spawns), where
+// bosses and raids are kept. Spawn eggs, commands, buckets, dispensers, conversions
+// and raids stay allowed.
+// Blocks and items that create the mob directly never fire FinalizeSpawnEvent (spider
+// egg, infested stone, loot vase, urn, ender pearl endermite): those mobs reach the
+// world with no spawn type and are dropped in EntityJoinLevelEvent. The block itself
+// breaks as usual. /summon with NBT also has no spawn type, so it is dropped too.
 // Turning it on also clears the hostile mobs already in the world, like Peaceful:
 // the loaded ones at once, the ones in unloaded chunks when those chunks load.
 // Named, leashed and persistent mobs (raids included) and bosses are kept.
@@ -35,11 +41,13 @@ var HOSTILE_TOGGLE_BLOCKED_TYPES = [
   "JOCKEY",
   "MOB_SUMMONED",
 ];
+var HOSTILE_TOGGLE_SCRIPTED_TYPES = ["TRIAL_SPAWNER", "TRIGGERED", "EVENT"];
 var HOSTILE_TOGGLE_KEEP_TYPES = [
   "minecraft:wither",
   "minecraft:ender_dragon",
   "minecraft:elder_guardian",
   "minecraft:warden",
+  "botania:doppleganger",
 ];
 var HOSTILE_TOGGLE_OPTIONS_SCREEN = "net.minecraft.client.gui.screens.options.OptionsScreen";
 var HOSTILE_TOGGLE_CREATE_SCREEN = "net.minecraft.client.gui.screens.worldselection.CreateWorldScreen";
@@ -50,6 +58,7 @@ var HOSTILE_TOGGLE_SIZE = 20;
 var hostileToggleSpawnFailed = false;
 var hostileToggleUiFailed = false;
 var hostileToggleJoinFailed = false;
+var hostileToggleDirectLogged = {};
 var hostileToggleCreate = null;
 
 global.isHostileSpawnsOff = function (server) {
@@ -76,6 +85,34 @@ function hostileToggleRemovable(entity) {
   if (entity.isPersistenceRequired() || entity.requiresCustomPersistence()) return false;
   if (entity.hasCustomName() || entity.isLeashed()) return false;
   return true;
+}
+
+// Bosses (keep list) and raid members survive the scripted spawn types.
+function hostileToggleBossOrRaid(entity) {
+  var id = String(entity.getType());
+  if (HOSTILE_TOGGLE_KEEP_TYPES.indexOf(id) >= 0) return true;
+  if (typeof entity.getCurrentRaid === "function" && entity.getCurrentRaid() != null) return true;
+  return false;
+}
+
+// Hostile (Enemy) mob that entered the world without finalizeSpawn, so with no spawn type.
+// A villager turned by a zombie also joins like this: it is kept, or the villager would vanish.
+function hostileToggleCreatedDirectly(entity) {
+  if (!(entity instanceof Java.loadClass("net.minecraft.world.entity.Mob"))) return false;
+  if (!(entity instanceof Java.loadClass("net.minecraft.world.entity.monster.Enemy"))) return false;
+  if (String(entity.getType()) === "minecraft:zombie_villager") return false;
+  if (typeof entity.getSpawnType !== "function") {
+    if (!hostileToggleDirectLogged.missing) console.error("[hostileSpawnToggle] getSpawnType is not visible to scripts");
+    hostileToggleDirectLogged.missing = true;
+    return false;
+  }
+  return entity.getSpawnType() == null;
+}
+
+function hostileToggleLogDirect(id) {
+  if (hostileToggleDirectLogged[id]) return;
+  hostileToggleDirectLogged[id] = true;
+  console.info("[hostileSpawnToggle] blocked " + id + " created by a block or item (first occurrence)");
 }
 
 global.removeHostileMobs = function (server) {
@@ -110,7 +147,10 @@ NativeEvents.onEvent(Java.loadClass("net.neoforged.neoforge.event.entity.living.
   try {
     var entity = e.getEntity();
     if (hostileToggleCategory(entity.getType()) !== "MONSTER") return;
-    if (HOSTILE_TOGGLE_BLOCKED_TYPES.indexOf(String(e.getSpawnType().name())) < 0) return;
+    var reason = String(e.getSpawnType().name());
+    var scripted = HOSTILE_TOGGLE_SCRIPTED_TYPES.indexOf(reason) >= 0;
+    if (!scripted && HOSTILE_TOGGLE_BLOCKED_TYPES.indexOf(reason) < 0) return;
+    if (scripted && hostileToggleBossOrRaid(entity)) return;
     if (global.isHostileSpawnsOff(entity.getServer())) e.setSpawnCancelled(true);
   } catch (err) {
     hostileToggleSpawnFailed = true;
@@ -119,14 +159,18 @@ NativeEvents.onEvent(Java.loadClass("net.neoforged.neoforge.event.entity.living.
 });
 
 // Hostile mobs saved in chunks that were unloaded when spawns went off: dropped as they load.
+// New mobs with no spawn type were created directly by a block or item: dropped too.
 NativeEvents.onEvent(Java.loadClass("net.neoforged.neoforge.event.entity.EntityJoinLevelEvent"), (e) => {
   if (hostileToggleJoinFailed) return;
   try {
-    if (!e.loadedFromDisk()) return;
     var level = e.getLevel();
     if (level.isClientSide()) return;
     if (!global.isHostileSpawnsOff(level.getServer())) return;
-    if (hostileToggleRemovable(e.getEntity())) e.setCanceled(true);
+    var entity = e.getEntity();
+    if (!e.loadedFromDisk() && !hostileToggleCreatedDirectly(entity)) return;
+    if (!hostileToggleRemovable(entity)) return;
+    e.setCanceled(true);
+    if (!e.loadedFromDisk()) hostileToggleLogDirect(String(entity.getType()));
   } catch (err) {
     hostileToggleJoinFailed = true;
     console.error("[hostileSpawnToggle] loaded mob check failed: " + err);

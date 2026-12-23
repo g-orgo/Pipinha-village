@@ -185,3 +185,4 @@ Log append-only das unidades concluídas na 1.21.1. Cada linha é uma unidade. O
 - 2026-12-23: cavaleiro sentado na montaria e parado quando ela para (pose base e limite de velocidade no `make_riding.py`). Aguarda teste do dono.
 - 2026-12-23: moldura laranja do botão dos replays refeita: o FancyMenu apagava o fundo a cada frame, agora ela entra no `RenderWidgetEvent$Pre` (`replayViewerButton.js`). Testada no Rhino do pack com botões simulados; aguarda teste do dono.
 - 2026-12-23: erros do KubeJS da sessão das 02:59 corrigidos: waystones de bioma, conserto na bigorna por receita, talento de cozinheiro, dica de pesca, adoção de pet e 5 receitas (Market e haunting). Testado no Rhino do pack; aguarda teste do dono.
+- 2026-12-23: `hyper_experience_bottle` (não existe mais na 1.21.1) trocado pela Moeda de Irídio (`numismatics:sun`) no chapéu `simplehats:fakefire` (5 moedas no total) e no pedido de população 7 do lago de peixes (4 moedas). Aguarda teste do dono.

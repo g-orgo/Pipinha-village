@@ -148,39 +148,31 @@ ServerEvents.recipes((e) => {
   ].forEach((item) => {
     createSewingRecipe("farmersdelight:cooking_pot", item);
   });
+  // Materials that no longer exist in the pack. The lists also set sell prices and the hat order, so they stay as is.
+  const HAT_COIN = "numismatics:sun";
+  const HAT_INPUT_REPLACEMENTS = {
+    "create_enchantment_industry:hyper_experience_bottle": HAT_COIN,
+  };
   const createHatSewingRecipe = (index, materials, coinCount, result) => {
-    const hatInput = index >= materials.length ? materials[index % materials.length].item : materials[index].item;
+    const listedInput = materials[index % materials.length].item;
+    const hatInput = HAT_INPUT_REPLACEMENTS[listedInput] || listedInput;
     const hatId = `simplehats:${result}`;
     if (!Item.exists(hatId) || !Item.exists(hatInput)) {
       console.warn("[SOCIETY] sewing hat " + hatId + " skipped, missing " + hatInput);
       return;
     }
 
+    // When the material is the coin itself, it goes into the coin stack instead of a second one.
+    const coinIsInput = hatInput === HAT_COIN;
+    const hatMaterials = [
+      { count: 1, ingredient: { item: "society:canvas" } },
+      { count: coinIsInput ? coinCount + 1 : coinCount, ingredient: { item: HAT_COIN } },
+    ];
+    if (!coinIsInput) hatMaterials.push({ count: 1, ingredient: { item: hatInput } });
+
     e.custom({
       type: "sewingkit:sewing",
-      materials: [
-        {
-          count: 1,
-          ingredient: {
-            item: "society:canvas",
-          },
-        },
-        {
-          count: coinCount,
-          ingredient: {
-            item: "numismatics:sun",
-          },
-        },
-        {
-          count: 1,
-          ingredient: {
-            item:
-              index >= materials.length
-                ? materials[index % materials.length].item
-                : materials[index].item,
-          },
-        },
-      ],
+      materials: hatMaterials,
       result: {
         id: `simplehats:${result}`,
         count: 1,

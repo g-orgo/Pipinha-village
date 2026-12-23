@@ -546,7 +546,7 @@ global.fishPondDefinitions = new Map([
           population: 7,
           requestedItems: [
             {
-              item: "create_enchantment_industry:hyper_experience_bottle",
+              item: "numismatics:sun",
               count: 4,
             },
             { item: "relics:relic_experience_bottle", count: 4 },

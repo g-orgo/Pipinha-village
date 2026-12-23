@@ -46,7 +46,7 @@ console.info("[SOCIETY] petTaming.js loaded");
       target.tame(player);
     } else {
       target["redomesticate$setTame"](true);
-      target["redomesticate$setTameOwnerUUID"](player.getUUID());
+      target["redomesticate$setTameOwnerUUID"](player.uuid);
       target["redomesticate$setCommand"](COMMAND_WANDER);
       if (target instanceof FOX) target.setSitting(false);
       target.setPersistenceRequired();

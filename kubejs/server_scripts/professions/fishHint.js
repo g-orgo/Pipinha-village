@@ -9,15 +9,13 @@ const FISH_HINT_WATERS = [
   ["Ocean", ["minecraft:is_ocean", "minecraft:is_beach"]],
   ["River", ["minecraft:is_river"]],
 ];
-const $HintTagKey = Java.loadClass("net.minecraft.tags.TagKey");
-const $HintRegistries = Java.loadClass("net.minecraft.core.registries.Registries");
 const $HintLocation = Java.loadClass("net.minecraft.resources.ResourceLocation");
 const fishHintLast = {};
 
 const fishHintList = (level, pos) => {
   let biome = level.getBiome(pos);
-  let water = FISH_HINT_WATERS.find((entry) => entry[1].some((tag) =>
-    biome["is(net.minecraft.tags.TagKey)"]($HintTagKey.create($HintRegistries.BIOME, $HintLocation.parse(tag)))));
+  // Holder.is(TagKey) is hidden from scripts by KubeJS 7; isTag(id) is its replacement.
+  let water = FISH_HINT_WATERS.find((entry) => entry[1].some((tag) => biome.isTag($HintLocation.parse(tag))));
   let night = Number(level.getDayTime()) % 24000 >= 13000;
   let rain = level.isRaining();
   let seen = {};

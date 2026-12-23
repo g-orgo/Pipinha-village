@@ -69,7 +69,8 @@ const repairMainIngredient = (recipe, resultId) => {
   let bestScore = 0;
   let i, items, first, id, score;
   for (i = 0; i < list.size(); i++) {
-    items = list.get(i).getItems();
+    // Ingredient.getItems() is hidden from scripts by KubeJS 7; stackArray is its replacement.
+    items = list.get(i).stackArray;
     if (!items.length) continue;
     first = items[0];
     id = repairItemId(first);

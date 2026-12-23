@@ -91,6 +91,8 @@ const SUNLIT_EQUIVALENT_GROUPS = [
 );
 
 const SUNLIT_EQUIVALENT_OUTPUT_KEYS = ["result", "results", "output", "outputs"];
+// Load conditions name items too ("neoforge:item_exists"), but they are not inputs: never counted or rewritten.
+const SUNLIT_EQUIVALENT_CONDITION_KEYS = ["neoforge:conditions", "fabric:load_conditions"];
 // Keys that are not food inputs when counting the distinct inputs of a dish.
 const SUNLIT_NOT_DISH_INPUT_KEYS = ["tool", "container"];
 
@@ -104,6 +106,7 @@ const sunlitDistinctInputs = (node, acc) => {
   if (typeof node.item === "string") acc[node.item] = true;
   if (typeof node.tag === "string") acc["#" + node.tag] = true;
   Object.keys(node).forEach((key) => {
+    if (SUNLIT_EQUIVALENT_CONDITION_KEYS.indexOf(key) >= 0) return;
     if (SUNLIT_EQUIVALENT_OUTPUT_KEYS.indexOf(key) >= 0 || SUNLIT_NOT_DISH_INPUT_KEYS.indexOf(key) >= 0) return;
     sunlitDistinctInputs(node[key], acc);
   });
@@ -130,7 +133,7 @@ const sunlitRewriteEquivalentInputs = (node, group) => {
     return true;
   }
   Object.keys(node).forEach((key) => {
-    if (SUNLIT_EQUIVALENT_OUTPUT_KEYS.indexOf(key) >= 0) return;
+    if (SUNLIT_EQUIVALENT_OUTPUT_KEYS.indexOf(key) >= 0 || SUNLIT_EQUIVALENT_CONDITION_KEYS.indexOf(key) >= 0) return;
     if (sunlitRewriteEquivalentInputs(node[key], group)) changed = true;
   });
   return changed;

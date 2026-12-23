@@ -22,7 +22,7 @@ const cookMealBonus = (entity, stack) => {
 };
 
 global.cookMealStart = (entity, stack) => {
-  let key = String(entity.getUUID());
+  let key = String(entity.uuid);
   let bonus = cookMealBonus(entity, stack);
   let before = {};
   delete cookMeals[key];
@@ -34,7 +34,7 @@ global.cookMealStart = (entity, stack) => {
 };
 
 global.cookMealFinish = (entity) => {
-  let key = String(entity.getUUID());
+  let key = String(entity.uuid);
   let meal = cookMeals[key];
   let longer = [];
   delete cookMeals[key];

@@ -182,3 +182,6 @@ Log append-only das unidades concluídas na 1.21.1. Cada linha é uma unidade. O
 - 2026-12-23: ícone de propaganda do Essential (Decocraft) escondido por `config/essential-mod-partner/config.json`, e botão dos replays com a moldura laranja dos vizinhos (`replayViewerButton.js`). Aguarda teste do dono.
 - 2026-12-23: moedas acima da de ouro voltam ao desenho redondo: o `pipinha_overrides.zip` carregava por cima do `SocietyCoins.zip` com as quadradas antigas. Aguarda teste do dono.
 - 2026-12-23: protocolo de mods da troca do dono: entram 10 (Decocraft, Unusual Furniture, Too Many Paintings, KJ Foliage e outros) e saem 6 (Cinematic Interactions, Hands-On e `pipinha_cinematic_toms`), 438 jars; ver `decisions.md`.
+- 2026-12-23: cavaleiro sentado na montaria e parado quando ela para (pose base e limite de velocidade no `make_riding.py`). Aguarda teste do dono.
+- 2026-12-23: moldura laranja do botão dos replays refeita: o FancyMenu apagava o fundo a cada frame, agora ela entra no `RenderWidgetEvent$Pre` (`replayViewerButton.js`). Testada no Rhino do pack com botões simulados; aguarda teste do dono.
+- 2026-12-23: erros do KubeJS da sessão das 02:59 corrigidos: waystones de bioma, conserto na bigorna por receita, talento de cozinheiro, dica de pesca, adoção de pet e 5 receitas (Market e haunting). Testado no Rhino do pack; aguarda teste do dono.

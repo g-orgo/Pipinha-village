@@ -68,7 +68,7 @@ function World() {
   this.getBlockState = function (p) { var b = w.raw(p); return { age: b.age, block: b.id === "minecraft:wheat" ? WHEAT : new Block(b.id), isAir: function () { return b.id === "minecraft:air"; } }; };
   this.getEntitiesWithin = function (box) { return w.animals.filter(function (a) { return Math.abs(a.x - box.x) <= box.r; }); };
   this.isRaining = function () { return w.rain; }; this.getDayTime = function () { return w.time; }; this.isClientSide = function () { return false; };
-  this.getBiome = function () { return { "is(net.minecraft.tags.TagKey)": function (t) { return t === w.biome; } }; };
+  this.getBiome = function () { return { isTag: function (t) { return t === w.biome; } }; };
   this.getLevelData = function () { return { getGameTime: function () { return 0; } }; }; this.spawnParticles = function () {};
 }
 var DROPS = [], KEY = false, MOIST = {};
@@ -80,7 +80,7 @@ function Player(level, stages, fake) {
   this.persistentData = new Tag(); this.inv = []; this.cursor = new Stack("minecraft:air", 0); this.told = []; this.bar = []; this.effects = [];
   this.stages = { has: function (s) { return set[s] === true; }, add: function (s) { set[s] = true; }, toString: function () { return Object.keys(set).filter(function (k) { return set[k]; }).join(","); } };
   this.isFake = function () { return fake === true; }; this.isPlayer = function () { return true; }; this.isCrouching = function () { return p.crouch; }; this.isCreative = function () { return false; };
-  this.getUUID = function () { return p.uuid; }; this.getMainHandItem = function () { return p.inv[0] || p.cursor; }; this.getItemInHand = this.getMainHandItem;
+  this.getMainHandItem = function () { return p.inv[0] || p.cursor; }; this.getItemInHand = this.getMainHandItem;
   this.getInventory = function () { return { getContainerSize: function () { return p.inv.length; }, getItem: function (i) { return p.inv[i]; } }; };
   this.containerMenu = { getCarried: function () { return p.cursor; } }; this.tell = function (t) { p.told.push(t.key || t); }; this.setStatusMessage = function (t) { p.bar.push(t); };
   this.give = function (s) { s = Item.of(s); var i; for (i = 0; i < p.inv.length; i++) if (!p.inv[i].isEmpty() && same(p.inv[i], s)) { p.inv[i].count += s.count; return; } p.inv.push(s); };

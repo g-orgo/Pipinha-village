@@ -37,8 +37,9 @@ function bwsWarn(key, msg) {
   console.warn("[biomeWaystones] " + k + ": " + String(msg));
 }
 
+// Tested with holder.isTag(id): KubeJS 7 hides Holder.is(TagKey) from scripts.
 function bwsBiomeTag(id) {
-  return $BwsTagKey.create($BwsRegistries.BIOME, $BwsRL.parse(id));
+  return $BwsRL.parse(id);
 }
 
 function bwsStyleRule(ids, style) {
@@ -71,7 +72,7 @@ const BWS_STYLE_RULES = bwsBuildStyleRules();
 function bwsHolderHasAny(holder, tags) {
   let i = 0;
   for (i = 0; i < tags.length; i++) {
-    if (holder.is(tags[i])) return true;
+    if (holder.isTag(tags[i])) return true;
   }
   return false;
 }
@@ -132,7 +133,7 @@ function bwsOpenFor(st, wl) {
   let fluid = st.getFluidState();
   if (st.isAir()) return true;
   if (fluid.isEmpty()) return st.canBeReplaced();
-  return wl && fluid.is($BwsFluidTags.WATER);
+  return wl && fluid["is(net.minecraft.tags.TagKey)"]($BwsFluidTags.WATER);
 }
 
 // Checks one candidate y for column (x, z): ground below, two free blocks, open neighbors, pieces, strict ground.
@@ -153,8 +154,8 @@ function bwsCheckAt(level, x, y, z, wl, opts) {
   ground = new $BwsBlockPos(x, y - 1, z);
   gs = level.getBlockState(ground);
   if (!gs["isFaceSturdy(net.minecraft.world.level.BlockGetter,net.minecraft.core.BlockPos,net.minecraft.core.Direction)"](level, ground, $BwsDirection.UP)) return false;
-  if (gs.is(BWS_TAG_LOGS) || gs.is(BWS_TAG_LEAVES)) return false;
-  if (opts.nether && gs.getFluidState().is($BwsFluidTags.LAVA)) return false;
+  if (gs["is(net.minecraft.tags.TagKey)"](BWS_TAG_LOGS) || gs["is(net.minecraft.tags.TagKey)"](BWS_TAG_LEAVES)) return false;
+  if (opts.nether && gs.getFluidState()["is(net.minecraft.tags.TagKey)"]($BwsFluidTags.LAVA)) return false;
   pos = new $BwsBlockPos(x, y, z);
   up = pos.above();
   if (!bwsOpenFor(level.getBlockState(pos), wl)) return false;
@@ -197,7 +198,7 @@ function bwsSpotColumn(level, x, z, opts) {
   gs = level.getBlockState(ground);
   fluid = gs.getFluidState();
   if (!fluid.isEmpty()) {
-    if (!(opts.ocean && fluid.is($BwsFluidTags.WATER))) return null;
+    if (!(opts.ocean && fluid["is(net.minecraft.tags.TagKey)"]($BwsFluidTags.WATER))) return null;
     wl = true;
     y = level.getHeight(BWS_HM_OCEAN, x, z);
   }

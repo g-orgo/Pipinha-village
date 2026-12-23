@@ -19,15 +19,14 @@ const BWS_STORE = "pipinhaBiomeWaystones";
 const BWS_TOWN_LIST = "sunlitWaystones";
 const BWS_DIRS = [[1, 0], [-1, 0], [0, 1], [0, -1]];
 
-const $BwsRTagKey = Java.loadClass("net.minecraft.tags.TagKey");
-const $BwsRRegistries = Java.loadClass("net.minecraft.core.registries.Registries");
 const $BwsRRL = Java.loadClass("net.minecraft.resources.ResourceLocation");
 const $BwsChunkPos = Java.loadClass("net.minecraft.world.level.ChunkPos");
 const $BwsCompoundTag = Java.loadClass("net.minecraft.nbt.CompoundTag");
 const $BwsHashMap = Java.loadClass("java.util.HashMap");
 const $BwsRandomSpread = Java.loadClass("net.minecraft.world.level.levelgen.structure.placement.RandomSpreadStructurePlacement");
 
-const bwsTagKey = (name) => $BwsRTagKey.create($BwsRRegistries.BIOME, $BwsRRL.parse(name));
+// Holder.is(TagKey) is hidden from scripts by KubeJS 7: biome tags are plain ids, tested with holder.isTag(id).
+const bwsBiomeTagId = (name) => $BwsRRL.parse(name);
 
 // Java List/Iterable to JS array (Java.from is not guaranteed in KubeJS Rhino)
 const bwsArr = (it) => {
@@ -35,13 +34,13 @@ const bwsArr = (it) => {
   it.forEach((x) => out.push(x));
   return out;
 };
-const BWS_TAG_OCEAN = bwsTagKey("c:is_ocean");
+const BWS_TAG_OCEAN = bwsBiomeTagId("c:is_ocean");
 const BWS_EXCLUDE_TAGS = [
-  bwsTagKey("c:is_river"),
-  bwsTagKey("c:is_beach"),
-  bwsTagKey("c:is_stony_shores"),
-  bwsTagKey("c:is_underground"),
-  bwsTagKey("c:is_cave"),
+  bwsBiomeTagId("c:is_river"),
+  bwsBiomeTagId("c:is_beach"),
+  bwsBiomeTagId("c:is_stony_shores"),
+  bwsBiomeTagId("c:is_underground"),
+  bwsBiomeTagId("c:is_cave"),
 ];
 
 // In-memory state: top-level lets (never global.x).
@@ -85,7 +84,7 @@ const bwsIsExcluded = (holder, id) => {
   let i = 0;
   if (id === "minecraft:the_void") return true;
   for (i = 0; i < BWS_EXCLUDE_TAGS.length; i++) {
-    if (holder.is(BWS_EXCLUDE_TAGS[i])) return true;
+    if (holder.isTag(BWS_EXCLUDE_TAGS[i])) return true;
   }
   return false;
 };
@@ -250,7 +249,7 @@ const bwsFinishFlood = () => {
     tile: f.tile,
     list: f.queue,
     cells: cells,
-    ocean: f.holder.is(BWS_TAG_OCEAN) ? true : false,
+    ocean: f.holder.isTag(BWS_TAG_OCEAN) ? true : false,
     nether: f.dim === "minecraft:the_nether",
     ranked: [],
     center: null,

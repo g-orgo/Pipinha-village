@@ -184,7 +184,7 @@ time_call = "overworld.getLevelData().getGameTime()"   # getGameTime() não exis
 - Itens de mesma origem são unificados: canônico Kaleidoscope, depois Farmer's Delight, depois `society:`, depois addons do FD, depois o resto. Item que o pack remove nunca é canônico. Toda comida e bebida com gêmeo em outro mod converte, mesmo sem Kaleidoscope (mirtilo vira `society:blueberry`); só sementes e flores ficam apenas na tag. Mod novo com comida entra no mapa na mesma entrega, e missão, bounty e cardápio sempre pedem o canônico (2026-12-22).
 - Botões de mouse do JEI ficam sem tecla. Os lookups de receita e uso ficam só em R e U.
 
-- Cavaleiro anima na montaria pelo Punchy Moves: regras `passenger_state` em `kubejs/assets/punchy_moves/compat/pipinha_riding.json` e clipes em `kubejs/assets/punchy_moves/animations/pipinha_riding.animation.json`, gerados por `tools/pack_tools/riding_animations/make_riding.py` (nunca editar o JSON à mão). Montaria nova de mod entra numa das três listas do script (cavalos, altas e pequenas). Barco, carrinho, assento e contraption ficam fora.
+- Cavaleiro anima na montaria pelo Punchy Moves: regras `passenger_state` em `kubejs/assets/punchy_moves/compat/pipinha_riding.json` e clipes em `kubejs/assets/punchy_moves/animations/pipinha_riding.animation.json`, gerados por `tools/pack_tools/riding_animations/make_riding.py` (nunca editar o JSON à mão). Montaria nova de mod entra numa das três listas do script (cavalos, altas e pequenas). Toda regra leva `pose` sentada (sem ela o cavaleiro fica de pé) e `speed_threshold` de 0,122 ou mais (abaixo disso ele se mexe parado). Barco, carrinho, assento e contraption ficam fora.
 
 #### Mods fora do pack
 

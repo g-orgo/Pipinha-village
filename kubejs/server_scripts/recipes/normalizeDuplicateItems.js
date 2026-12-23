@@ -165,7 +165,17 @@ Object.keys(SUNLIT_DUPLICATE_GROUPS).forEach((group) => {
   });
 });
 const SUNLIT_DUP_OUTPUT_KEYS = ["result", "results", "output", "outputs"];
+// Load conditions name items too ("neoforge:item_exists"), but only accept an item id: never rewritten.
+const SUNLIT_DUP_CONDITION_KEYS = ["neoforge:conditions", "fabric:load_conditions"];
 const sunlitDupKnown = (id) => !!SUNLIT_DUP_MEMBER_TAG[id] || !!global.canonicalItems[id];
+
+// Create reads a compound that holds only a tag as a fluid ingredient ("more fluid inputs (1) than
+// supported"), so a compound with a single tag becomes the tag itself.
+const sunlitUnwrapSingleTag = (node) => {
+  if (node === null || typeof node !== "object" || node.type !== "neoforge:compound") return node;
+  let options = node.ingredients || node.children;
+  return Array.isArray(options) && options.length === 1 && options[0].tag ? options[0] : node;
+};
 
 // Rewrites a parsed recipe JSON in place: an input naming a group member becomes the compat tag,
 // an output naming a duplicate becomes its canonical item. Returns true when something changed.
@@ -173,8 +183,10 @@ const sunlitRewriteDuplicates = (node, inOutput) => {
   let changed = false;
   if (node === null || typeof node !== "object") return false;
   if (Array.isArray(node)) {
-    node.forEach((child) => {
-      if (sunlitRewriteDuplicates(child, inOutput)) changed = true;
+    node.forEach((child, index) => {
+      if (!sunlitRewriteDuplicates(child, inOutput)) return;
+      node[index] = sunlitUnwrapSingleTag(child);
+      changed = true;
     });
     return changed;
   }
@@ -192,6 +204,7 @@ const sunlitRewriteDuplicates = (node, inOutput) => {
     return true;
   }
   Object.keys(node).forEach((key) => {
+    if (SUNLIT_DUP_CONDITION_KEYS.indexOf(key) >= 0) return;
     if (sunlitRewriteDuplicates(node[key], inOutput || SUNLIT_DUP_OUTPUT_KEYS.indexOf(key) >= 0)) changed = true;
   });
   return changed;

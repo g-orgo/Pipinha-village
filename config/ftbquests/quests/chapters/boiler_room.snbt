@@ -79,14 +79,21 @@
 				id: "supplementaries:present_purple"
 			}
 			id: "3889A9F0A1CF45FF"
-			rewards: [{
-				id: "4897B3F9C4577A1D"
-				item: {
-					count: 1
-					id: "extractinator:extractinator"
+			rewards: [
+				{
+					id: "4897B3F9C4577A1D"
+					item: {
+						count: 1
+						id: "extractinator:extractinator"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "3EA0314837EC1C3E"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [
 				{
@@ -118,15 +125,27 @@
 				id: "supplementaries:present_light_blue"
 			}
 			id: "52A3D52D6251EDB6"
-			rewards: [{
-				count: 5
-				id: "13E35DB7EB1B7401"
-				item: {
-					count: 1
-					id: "society:omni_geode"
+			rewards: [
+				{
+					count: 5
+					id: "13E35DB7EB1B7401"
+					item: {
+						count: 1
+						id: "society:omni_geode"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "4DBCB189D15B6F51"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "7F3DBCD7760B26DC"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [
 				{
@@ -153,14 +172,26 @@
 				id: "supplementaries:present_blue"
 			}
 			id: "0B45A918213371FA"
-			rewards: [{
-				id: "6E3C4F2F04BA9298"
-				item: {
-					count: 1
-					id: "society:relic_trove"
+			rewards: [
+				{
+					id: "6E3C4F2F04BA9298"
+					item: {
+						count: 1
+						id: "society:relic_trove"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "429BCCEB40D28B40"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "0D59D5F4AA62CF11"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [
 				{
@@ -202,106 +233,118 @@
 				id: "supplementaries:present_red"
 			}
 			id: "0F606FEB98D44C0F"
-			rewards: [{
-				id: "496273F8A86D642D"
-				item: {
-					components: {
-						"relics:data": {
-							abilities: {
+			rewards: [
+				{
+					id: "496273F8A86D642D"
+					item: {
+						components: {
+							"relics:data": {
 								abilities: {
-									phlebotomy: {
-										extender: {
-											cooldown: 0
-											cooldownCap: 0
-											ticking: 0b
-										}
-										lock: {
-											breaks: 0
-										}
-										points: 0
-										research: {
-											links: { }
-											researched: 0b
-										}
-										stats: {
-											attack_speed: {
-												initialValue: 0.00559d
+									abilities: {
+										phlebotomy: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
 											}
-											heal: {
-												initialValue: 1.5E-4d
+											lock: {
+												breaks: 0
 											}
-											movement_speed: {
-												initialValue: 0.01872d
+											points: 0
+											research: {
+												links: { }
+												researched: 0b
 											}
-										}
-									}
-									rage: {
-										extender: {
-											cooldown: 0
-											cooldownCap: 0
-											ticking: 0b
-										}
-										lock: {
-											breaks: 5
-										}
-										points: 0
-										research: {
-											links: { }
-											researched: 0b
-										}
-										stats: {
-											dealt_damage: {
-												initialValue: 0.04448d
-											}
-											duration: {
-												initialValue: 3.41799d
-											}
-											incoming_damage: {
-												initialValue: 0.03824d
+											stats: {
+												attack_speed: {
+													initialValue: 0.00559d
+												}
+												heal: {
+													initialValue: 1.5E-4d
+												}
+												movement_speed: {
+													initialValue: 0.01872d
+												}
 											}
 										}
-									}
-									spurt: {
-										extender: {
-											cooldown: 0
-											cooldownCap: 0
-											ticking: 0b
-										}
-										lock: {
-											breaks: 0
-										}
-										points: 0
-										research: {
-											links: { }
-											researched: 0b
-										}
-										stats: {
-											cooldown: {
-												initialValue: 16.64147d
+										rage: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
 											}
-											damage: {
-												initialValue: 0.17663d
+											lock: {
+												breaks: 5
 											}
-											distance: {
-												initialValue: 3.15077d
+											points: 0
+											research: {
+												links: { }
+												researched: 0b
+											}
+											stats: {
+												dealt_damage: {
+													initialValue: 0.04448d
+												}
+												duration: {
+													initialValue: 3.41799d
+												}
+												incoming_damage: {
+													initialValue: 0.03824d
+												}
+											}
+										}
+										spurt: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 0
+											}
+											points: 0
+											research: {
+												links: { }
+												researched: 0b
+											}
+											stats: {
+												cooldown: {
+													initialValue: 16.64147d
+												}
+												damage: {
+													initialValue: 0.17663d
+												}
+												distance: {
+													initialValue: 3.15077d
+												}
 											}
 										}
 									}
 								}
-							}
-							leveling: {
-								experience: 0
-								level: 0
-								luck: 0
-								points: 0
+								leveling: {
+									experience: 0
+									level: 0
+									luck: 0
+									points: 0
+								}
 							}
 						}
+						count: 1
+						id: "relics:rage_glove"
 					}
-					count: 1
-					id: "relics:rage_glove"
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "48BAC688C950212A"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "35A4699D2805074C"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [
 				{

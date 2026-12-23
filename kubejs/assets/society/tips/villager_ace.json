@@ -1,6 +1,18 @@
 {
   "type": "tipsmod:simple",
   "text": {
-    "translate": "society_tips.tip.villager_ace"
+    "text": "",
+    "extra": [
+      {
+        "text": "\ue000",
+        "font": "society:npc_faces"
+      },
+      {
+        "text": " "
+      },
+      {
+        "translate": "society_tips.tip.villager_ace"
+      }
+    ]
   }
 }

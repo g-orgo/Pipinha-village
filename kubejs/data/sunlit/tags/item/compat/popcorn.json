@@ -8,6 +8,10 @@
     {
       "id": "hauntedharvest:popcorn",
       "required": false
+    },
+    {
+      "id": "hearthandharvest:popcorn",
+      "required": false
     }
   ]
 }

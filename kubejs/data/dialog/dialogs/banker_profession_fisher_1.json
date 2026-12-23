@@ -21,6 +21,9 @@
 					"position": "INLINE",
 					"brightness": 1
 				}
+			],
+			"commands": [
+				"openshop @p banker"
 			]
 		}
 	]

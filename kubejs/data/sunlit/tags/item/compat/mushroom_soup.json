@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "candlelight:mushroom_soup",
+      "required": false
+    },
+    {
+      "id": "youkaishomecoming:mushroom_soup",
+      "required": false
+    }
+  ]
+}

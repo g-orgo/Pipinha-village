@@ -1,0 +1,65 @@
+{
+ "format_version": 2,
+ "defaults": {
+  "animations": {
+   "passenger_state": [
+    {
+     "entities": [
+      "minecraft:horse",
+      "minecraft:donkey",
+      "minecraft:mule",
+      "minecraft:skeleton_horse",
+      "minecraft:zombie_horse"
+     ],
+     "idle": "pipinha_ride_idle",
+     "moving": "pipinha_ride_gallop",
+     "speed_threshold": 0.1,
+     "dynamics": {
+      "bank_degrees": 10,
+      "bank_sensitivity": 1.2,
+      "vertical_tilt_degrees": 8,
+      "vertical_sensitivity": 4,
+      "response": 5
+     }
+    },
+    {
+     "entities": [
+      "minecraft:camel",
+      "minecraft:llama",
+      "minecraft:trader_llama",
+      "wildernature:elephant",
+      "wildernature:giraffe"
+     ],
+     "idle": "pipinha_ride_idle",
+     "moving": "pipinha_ride_sway",
+     "speed_threshold": 0.05,
+     "dynamics": {
+      "bank_degrees": 6,
+      "bank_sensitivity": 1.2,
+      "vertical_tilt_degrees": 5,
+      "vertical_sensitivity": 4,
+      "response": 5
+     }
+    },
+    {
+     "entities": [
+      "minecraft:pig",
+      "minecraft:strider",
+      "windswept:frostbiter",
+      "atmospheric:cochineal"
+     ],
+     "idle": "pipinha_ride_idle",
+     "moving": "pipinha_ride_trot",
+     "speed_threshold": 0.05,
+     "dynamics": {
+      "bank_degrees": 6,
+      "bank_sensitivity": 1.2,
+      "vertical_tilt_degrees": 6,
+      "vertical_sensitivity": 4,
+      "response": 5
+     }
+    }
+   ]
+  }
+ }
+}

@@ -44,8 +44,8 @@
 				id: "550EA6712632D378"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: 0.0d
+			x: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6B4CB39CBABE4ECE"]
@@ -65,8 +65,8 @@
 				id: "34696287615BF49E"
 				type: "checkmark"
 			}]
-			x: 5.0d
-			y: 0.0d
+			x: 2.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["7DBB40FA0AF5DF82"]
@@ -74,14 +74,21 @@
 				id: "create:goggles"
 			}
 			id: "1054CB999456CCF0"
-			rewards: [{
-				id: "7D238B9C279FA7C3"
-				item: {
-					count: 1
-					id: "numismatics:cog"
+			rewards: [
+				{
+					id: "7D238B9C279FA7C3"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "7356C36E88992B6B"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "5CB374662733F5D4"
 				item: { count: 1, id: "create:goggles" }
@@ -91,21 +98,154 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["7DBB40FA0AF5DF82"]
+			dependencies: ["1A3FE281E3344D60"]
 			icon: {
-				id: "simulated:honey_glue"
+				id: "minecraft:ladder"
 			}
-			id: "2D793334BF97DB15"
+			id: "113AAC3F15C0558D"
 			rewards: [{
-				count: 2
-				id: "623D4B2A9482D3EB"
+				id: "66F2EFDB65452868"
 				item: {
 					count: 1
 					id: "numismatics:bevel"
 				}
 				type: "item"
 			}]
+			tasks: [{
+				id: "6E6C7FC78612C70A"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["113AAC3F15C0558D"]
+			icon: {
+				id: "create:redstone_link"
+			}
+			id: "1A536A624CDB9EF3"
+			rewards: [
+				{
+					count: 3
+					id: "56B22394D2B429DB"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "521E327653B721A3"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "11086540E640A6D0"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			size: 1.5d
+			tasks: [{
+				id: "57D4902672E14333"
+				item: { count: 1, id: "create:redstone_link" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A536A624CDB9EF3"]
+			icon: {
+				id: "bonsaitrees4:bonsaipot"
+			}
+			id: "6DD63159C8FEADA2"
+			rewards: [{
+				id: "75FDF8A3611CD469"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "21746E124E111B75"
+				item: { count: 1, id: "bonsaitrees4:bonsaipot" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DD63159C8FEADA2"]
+			icon: {
+				id: "aeronautics:adjustable_burner"
+			}
+			id: "542F82177060FBA2"
+			rewards: [{
+				id: "7C41822198BA3F39"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "120F5615681A051B"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["542F82177060FBA2"]
+			icon: {
+				id: "simulated:rope_connector"
+			}
+			id: "33E65AC107E76B5D"
+			rewards: [{
+				id: "2AB3C6EB299E9C13"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7A66DDB86700CB30"
+				type: "checkmark"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["33E65AC107E76B5D"]
+			icon: {
+				id: "simulated:honey_glue"
+			}
+			id: "2D793334BF97DB15"
+			rewards: [
+				{
+					count: 2
+					id: "623D4B2A9482D3EB"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "572A7DB29B2D15DA"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "6F91687204823F77"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
+			size: 2.0d
 			tasks: [
 				{
 					id: "6C4F753276D80C98"
@@ -118,7 +258,7 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
@@ -127,46 +267,34 @@
 				id: "aeronautics:propeller_bearing"
 			}
 			id: "007C4A4A05C279ED"
-			rewards: [{
-				count: 2
-				id: "3492D94EF94AB99B"
-				item: {
-					count: 1
-					id: "numismatics:bevel"
+			rewards: [
+				{
+					count: 2
+					id: "3492D94EF94AB99B"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "0741983C1F0A679E"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "0F51FF8BE22BCA29"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "1B8A71E632F3A00C"
 				item: { count: 1, id: "aeronautics:propeller_bearing" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["007C4A4A05C279ED"]
-			icon: {
-				id: "create:redstone_link"
-			}
-			id: "1A536A624CDB9EF3"
-			rewards: [{
-				count: 3
-				id: "56B22394D2B429DB"
-				item: {
-					count: 1
-					id: "numismatics:bevel"
-				}
-				type: "item"
-			}]
-			size: 1.5d
-			tasks: [{
-				id: "57D4902672E14333"
-				item: { count: 1, id: "create:redstone_link" }
-				type: "item"
-			}]
-			x: 12.5d
-			y: 0.0d
+			x: 15.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["007C4A4A05C279ED"]
@@ -174,21 +302,28 @@
 				id: "simulated:altitude_sensor"
 			}
 			id: "5AFB032F4009F7F1"
-			rewards: [{
-				count: 2
-				id: "14591C69DF20CEC2"
-				item: {
-					count: 1
-					id: "numismatics:bevel"
+			rewards: [
+				{
+					count: 2
+					id: "14591C69DF20CEC2"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "77ADAC32688C68D1"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "1B81DD3412DB07AE"
 				item: { count: 1, id: "simulated:altitude_sensor" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 12.5d
 			y: 2.5d
 		}
 		{
@@ -197,25 +332,32 @@
 				id: "aeronautics:adjustable_burner"
 			}
 			id: "3648901C2C4BC350"
-			rewards: [{
-				count: 3
-				id: "67B3C591E70A3B7A"
-				item: {
-					count: 1
-					id: "numismatics:bevel"
+			rewards: [
+				{
+					count: 3
+					id: "67B3C591E70A3B7A"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "13A822F3264BF6C4"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "7C1BA19E063DFB3E"
 				item: { count: 1, id: "aeronautics:adjustable_burner" }
 				type: "item"
 			}]
-			x: 12.5d
+			x: 10.0d
 			y: 2.5d
 		}
 		{
-			dependencies: ["1A536A624CDB9EF3"]
+			dependencies: ["007C4A4A05C279ED"]
 			icon: {
 				id: "simulated:navigation_table"
 			}
@@ -234,8 +376,8 @@
 				item: { count: 1, id: "simulated:navigation_table" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 0.0d
+			x: 12.5d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -246,14 +388,21 @@
 				id: "aeronautics:aviators_goggles"
 			}
 			id: "294F7F4305312611"
-			rewards: [{
-				id: "072EB14B1D1DA057"
-				item: {
-					count: 1
-					id: "numismatics:crown"
+			rewards: [
+				{
+					id: "072EB14B1D1DA057"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "7610EFEDB7A79D29"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			size: 2.0d
 			tasks: [
 				{
@@ -272,8 +421,8 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
-			y: 1.25d
+			x: 10.0d
+			y: 5.0d
 		}
 	]
 }

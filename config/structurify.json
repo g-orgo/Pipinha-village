@@ -489,6 +489,22 @@
   ],
   "structure_sets": [
     {
+      "name": "minecraft:villages",
+      "placement_attempts": 9
+    },
+    {
+      "name": "biomeswevegone:villages",
+      "placement_attempts": 9
+    },
+    {
+      "name": "windswept:frozen_villages",
+      "placement_attempts": 9
+    },
+    {
+      "name": "terralith:rare_village",
+      "placement_attempts": 9
+    },
+    {
       "name": "beautify:botanist_house_snowy",
       "salt": 1994267089,
       "frequency": 0.13,

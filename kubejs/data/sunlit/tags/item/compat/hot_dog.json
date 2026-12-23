@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "culturaldelights:hot_dog",
+      "required": false
+    },
+    {
+      "id": "hearthandharvest:hot_dog",
+      "required": false
+    }
+  ]
+}

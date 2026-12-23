@@ -20,6 +20,10 @@
     {
       "id": "youkaishomecoming:mead",
       "required": false
+    },
+    {
+      "id": "culturaldelights:mead",
+      "required": false
     }
   ]
 }

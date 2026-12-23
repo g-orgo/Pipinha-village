@@ -18,6 +18,7 @@ python3 complexes.py        # lotes tematicos de 3-4 chunks e fazenda 6x6 (depoi
 python3 overhang_posts.py   # troncos de apoio sob andar de cima em balanco (depois do polish e dos complexes)
 python3 no_farmland.py      # sem farmland nas cidades: vira caminho, plantacao some, hortas/vinhedo de 1 chunk saem dos parques (depois dos complexes; --check so confere)
 python3 scattered_floors.py          # casas soltas (cabin, campsite, farmhouse): copia as _scat com o telhado alcancavel (--check so confere)
+python3 countryside.py       # campo quase vazio: so casas soltas de 1 chunk no scattered, nada de grupos (depois dos complexes e do cozy_expansion; --check so confere)
 python3 cellar_access.py     # escada ate poroes sem acesso (antes do validate)
 python3 validate.py         # tem que terminar em "OK"
 ```

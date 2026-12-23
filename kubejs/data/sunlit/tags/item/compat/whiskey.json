@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "kaleidoscope_tavern:whiskey",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:whiskey",
+      "required": false
+    }
+  ]
+}

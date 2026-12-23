@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "vintagedelight:meat_pizza_slice",
+      "required": false
+    },
+    {
+      "id": "hearthandharvest:meat_pizza_slice",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:meatlovers_pizza_slice",
+      "required": false
+    }
+  ]
+}

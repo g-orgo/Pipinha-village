@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pamhc2trees:chestnutitem",
+      "required": false
+    },
+    {
+      "id": "windswept:chestnuts",
+      "required": false
+    }
+  ]
+}

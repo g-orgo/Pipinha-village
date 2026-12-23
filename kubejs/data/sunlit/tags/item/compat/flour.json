@@ -16,6 +16,10 @@
     {
       "id": "refurbished_furniture:wheat_flour",
       "required": false
+    },
+    {
+      "id": "hearthandharvest:flour",
+      "required": false
     }
   ]
 }

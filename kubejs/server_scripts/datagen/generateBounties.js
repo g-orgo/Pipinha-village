@@ -134,7 +134,7 @@
 //   ]);
 //   createSeasonalDecree("winter", [
 //     "pamhc2trees:dragonfruititem",
-//     "pamhc2trees:cinnamonitem",
+//     "culturaldelights:cinnamon",
 //     "society:frozen_tear",
 //     "aquaculture:blackfish",
 //     "aquaculture:atlantic_cod",
@@ -145,7 +145,7 @@
 //     "aquaculture:pink_salmon",
 //     "aquaculture:brown_trout",
 //     "aquaculture:pollock",
-//     "culturaldelights:ginger",
+//     "snowyspirit:ginger",
 //     "unusualfishmod:raw_triple_twirl_pleco",
 //     "aquaculture:perch",
 //     "farm_and_charm:barley",

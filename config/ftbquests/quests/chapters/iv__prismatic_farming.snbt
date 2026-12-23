@@ -15,14 +15,26 @@
 		{
 			dependencies: ["2F83B8F22344FAD7"]
 			id: "146475549DD7BF4A"
-			rewards: [{
-				id: "16FA21060F818568"
-				item: {
-					count: 1
-					id: "minecraft:dragon_egg"
+			rewards: [
+				{
+					id: "16FA21060F818568"
+					item: {
+						count: 1
+						id: "minecraft:dragon_egg"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "7B0C6075625497CC"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "257DAB2BFEF512E3"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			size: 1.5d
 			tasks: [{
 				biome: "society:umbra_barrens"
@@ -54,6 +66,11 @@
 						id: "minecraft:ominous_bottle"
 					}
 					type: "item"
+				}
+				{
+					id: "25CFE5FFF59A3645"
+					table_id: 5512012573742825763L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -89,14 +106,26 @@
 		{
 			dependencies: ["3FA607115DB107D9"]
 			id: "4564673A6912E917"
-			rewards: [{
-				id: "034A85215B26EE9D"
-				item: {
-					count: 1
-					id: "minecraft:netherite_scrap"
+			rewards: [
+				{
+					id: "034A85215B26EE9D"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "1BB0B02EB2B31531"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "2EB06F6DD19C673B"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "65C1369C4D45E546"
 				item: { count: 1, id: "minecraft:netherite_scrap" }
@@ -129,15 +158,27 @@
 		}
 		{
 			id: "6412C4FB8294A6E2"
-			rewards: [{
-				count: 16
-				id: "3F51F04ABA052D79"
-				item: {
-					count: 1
-					id: "snowyspirit:glow_lights_prismatic"
+			rewards: [
+				{
+					count: 16
+					id: "3F51F04ABA052D79"
+					item: {
+						count: 1
+						id: "snowyspirit:glow_lights_prismatic"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "56C8E2A4F90C3C58"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "101D5747A6EE2B21"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			size: 1.5d
 			tasks: [{
 				id: "69082C0613DBB6E6"
@@ -200,15 +241,27 @@
 		{
 			dependencies: ["6A94BB4CB99D814E"]
 			id: "115795B60C6CA0ED"
-			rewards: [{
-				count: 4
-				id: "45D17A044792C909"
-				item: {
-					count: 1
-					id: "betterarcheology:bomb"
+			rewards: [
+				{
+					count: 4
+					id: "45D17A044792C909"
+					item: {
+						count: 1
+						id: "betterarcheology:bomb"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "1C51C95701076685"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "0DA16A6CE19C4078"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "45C48ED92B2075B0"
 				item: { count: 1, id: "society:omni_geode" }
@@ -236,14 +289,26 @@
 		}
 		{
 			id: "7B26713E5E4E25CB"
-			rewards: [{
-				id: "7A27688C970441D2"
-				item: {
-					count: 1
-					id: "numismatics:crown"
+			rewards: [
+				{
+					id: "7A27688C970441D2"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "1B5343A580D5E0A4"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "031127B9D943374B"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			size: 1.5d
 			tasks: [{
 				id: "2872389F0A2BEB89"
@@ -256,14 +321,26 @@
 		{
 			dependencies: ["7B26713E5E4E25CB"]
 			id: "42B424793E1E91D3"
-			rewards: [{
-				id: "43ED0EB0377903E0"
-				item: {
-					count: 1
-					id: "society:sparkstone"
+			rewards: [
+				{
+					id: "43ED0EB0377903E0"
+					item: {
+						count: 1
+						id: "society:sparkstone"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "2FDB2E35ADBE34B2"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "7DF562EC41DB498F"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "20CA021C8F42B190"
 				item: { count: 1, id: "society:fish_pond_basket" }
@@ -306,15 +383,27 @@
 		{
 			dependencies: ["7B26713E5E4E25CB"]
 			id: "4D1F2652FD9DEF69"
-			rewards: [{
-				count: 8
-				id: "166F86F1B96C8759"
-				item: {
-					count: 1
-					id: "society:sparkstone"
+			rewards: [
+				{
+					count: 8
+					id: "166F86F1B96C8759"
+					item: {
+						count: 1
+						id: "society:sparkstone"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "5A0DF54A7A1A192C"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "3CD48AFDED62E521"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "4B6C4C3AEC3F8F2D"
 				item: { count: 1, id: "society:auto_grabber" }
@@ -328,6 +417,18 @@
 				id: "society:skull_cavern_teleporter"
 			}
 			id: "5A369FC904BCF5EE"
+			rewards: [
+				{
+					id: "7C4F02FCD86E11F8"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "0078CA27E0550E3E"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			size: 1.5d
 			tasks: [{
 				dimension: "society:skull_cavern"
@@ -343,15 +444,27 @@
 		{
 			dependencies: ["0DC68C5CF6D82372"]
 			id: "3C61AB99F40B709F"
-			rewards: [{
-				count: 4
-				id: "0FFE1A6FD3B741BB"
-				item: {
-					count: 1
-					id: "candlelight:harvest_plate"
+			rewards: [
+				{
+					count: 4
+					id: "0FFE1A6FD3B741BB"
+					item: {
+						count: 1
+						id: "candlelight:harvest_plate"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "4660FA399CE059A9"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "47CDE51253176BED"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "7A9B2BB9B94A06CB"
 				item: { count: 1, id: "oreganized:raw_lead" }
@@ -363,14 +476,26 @@
 		{
 			dependencies: ["5A369FC904BCF5EE"]
 			id: "6A94BB4CB99D814E"
-			rewards: [{
-				id: "66841DEAD5EDBE16"
-				item: {
-					count: 1
-					id: "numismatics:crown"
+			rewards: [
+				{
+					id: "66841DEAD5EDBE16"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "1CE4ED470B24BC9D"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "20EC30800FA25A34"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "41E4A7710122FD0C"
 				stage: "quest_broke_stone_boulder"
@@ -382,15 +507,22 @@
 		{
 			dependencies: ["6A94BB4CB99D814E"]
 			id: "0DC68C5CF6D82372"
-			rewards: [{
-				count: 2
-				id: "522C17343C0A45AB"
-				item: {
-					count: 1
-					id: "numismatics:crown"
+			rewards: [
+				{
+					count: 2
+					id: "522C17343C0A45AB"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "5AC207EFAD546C9E"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "6EF00A20A9462000"
 				stage: "quest_broke_ice_boulder"
@@ -402,14 +534,21 @@
 		{
 			dependencies: ["0DC68C5CF6D82372"]
 			id: "3FA607115DB107D9"
-			rewards: [{
-				id: "55976A2122FF8914"
-				item: {
-					count: 1
-					id: "numismatics:sun"
+			rewards: [
+				{
+					id: "55976A2122FF8914"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "5B11D7F77D27C06B"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "27B7C7049FF1F53D"
 				stage: "quest_broke_sandstone_boulder"
@@ -425,15 +564,27 @@
 			}
 			id: "2F83B8F22344FAD7"
 			min_required_dependencies: 1
-			rewards: [{
-				count: 2
-				id: "3282B024758E1B42"
-				item: {
-					count: 1
-					id: "numismatics:sun"
+			rewards: [
+				{
+					count: 2
+					id: "3282B024758E1B42"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "663EFF704CB0FFF0"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "332DB4B6745A055D"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "4239A35022824728"
@@ -474,14 +625,26 @@
 		{
 			dependencies: ["3FA607115DB107D9"]
 			id: "4A96DC00D7D0CAD6"
-			rewards: [{
-				id: "5B09A9E60F4AD7DA"
-				item: {
-					count: 1
-					id: "numismatics:sun"
+			rewards: [
+				{
+					id: "5B09A9E60F4AD7DA"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "3150E282B07C53AC"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "592DA70A991D29F3"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "688B05AFD742D910"
 				item: { count: 1, id: "oreganized:raw_silver" }
@@ -493,6 +656,18 @@
 		{
 			dependencies: ["4564673A6912E917"]
 			id: "38AC25E172172654"
+			rewards: [
+				{
+					id: "0001F3F038A56F85"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "2A6D5DE9109C3A91"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "127ADEE09CA25855"
 				item: { count: 1, id: "minecraft:netherite_ingot" }
@@ -507,15 +682,27 @@
 				"38AC25E172172654"
 			]
 			id: "4092A4464F986217"
-			rewards: [{
-				count: 16
-				id: "55E860F5FB918453"
-				item: {
-					count: 1
-					id: "meadow:rennet"
+			rewards: [
+				{
+					count: 16
+					id: "55E860F5FB918453"
+					item: {
+						count: 1
+						id: "meadow:rennet"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "0C728D72BADC96B8"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "203C2BB8A1802A25"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "249CCE95116AE9B8"
 				item: { count: 1, id: "meadow:cheese_form" }
@@ -531,14 +718,21 @@
 			}
 			id: "5558DB4DE54C890D"
 			min_required_dependencies: 1
-			rewards: [{
-				id: "46175F1CF1C87A2E"
-				item: {
-					count: 1
-					id: "society:seed_maker"
+			rewards: [
+				{
+					id: "46175F1CF1C87A2E"
+					item: {
+						count: 1
+						id: "society:seed_maker"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "1D917ADE48AE0BAC"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "6062C4A31D0BC480"
@@ -557,14 +751,26 @@
 		{
 			dependencies: ["5558DB4DE54C890D"]
 			id: "72CCDB6B078E8908"
-			rewards: [{
-				id: "724608884B0BFC47"
-				item: {
-					count: 1
-					id: "society:ancient_fruit_seed"
+			rewards: [
+				{
+					id: "724608884B0BFC47"
+					item: {
+						count: 1
+						id: "society:ancient_fruit_seed"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "489FBEA522F77894"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "344B81641DD39BC2"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "499FB1276ABDD43C"
 				item: { count: 1, id: "society:ancient_fruit" }
@@ -609,15 +815,22 @@
 				id: "society:growth_obelisk"
 			}
 			id: "003782D1F1A74349"
-			rewards: [{
-				count: 4
-				id: "790571F89800F098"
-				item: {
-					count: 1
-					id: "society:spark_gro"
+			rewards: [
+				{
+					count: 4
+					id: "790571F89800F098"
+					item: {
+						count: 1
+						id: "society:spark_gro"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "428DC5D62F39B9DF"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "3359F8B677711ADC"
@@ -636,14 +849,26 @@
 		{
 			dependencies: ["4A96DC00D7D0CAD6"]
 			id: "63F8C52D082BBCB3"
-			rewards: [{
-				id: "22565FBE1DC78158"
-				item: {
-					count: 1
-					id: "society:artifact_trove"
+			rewards: [
+				{
+					id: "22565FBE1DC78158"
+					item: {
+						count: 1
+						id: "society:artifact_trove"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "7A7BC87871A5D070"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "248A02CDB5E85D72"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "51DEE1103CE40AB2"
 				item: { count: 1, id: "society:magic_bulb" }
@@ -655,14 +880,26 @@
 		{
 			dependencies: ["3C61AB99F40B709F"]
 			id: "53C771625381F8F8"
-			rewards: [{
-				id: "648E24CF711DD824"
-				item: {
-					count: 1
-					id: "society:ribbit_gadget"
+			rewards: [
+				{
+					id: "648E24CF711DD824"
+					item: {
+						count: 1
+						id: "society:ribbit_gadget"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "27579017BD80444D"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "25443E1C7C36A019"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "1B94672A2238F6EC"
 				item: { count: 1, id: "create:railway_casing" }
@@ -732,7 +969,7 @@
 			}]
 			tasks: [{
 				id: "6F925B01C27987B2"
-				item: { components: { "ftbfiltersystem:filter": "or(item(vinery:white_grapejuice)item(kaleidoscope_tavern:grape_juice)item(vinery:apple_juice))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(vinery:white_grapejuice)item(vinery:red_grapejuice)item(legendarysurvivaloverhaul:apple_juice))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -7.5d
@@ -741,15 +978,22 @@
 		{
 			dependencies: ["4A96DC00D7D0CAD6"]
 			id: "038D4A6A3CA1C015"
-			rewards: [{
-				count: 8
-				id: "61BD13A2B1C52924"
-				item: {
-					count: 1
-					id: "vintagedelight:cucumber_seeds"
+			rewards: [
+				{
+					count: 8
+					id: "61BD13A2B1C52924"
+					item: {
+						count: 1
+						id: "vintagedelight:cucumber_seeds"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "6C1D47DAEE87D3E5"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "43B657F11F0AAEA9"
 				item: { count: 1, id: "society:pickling_can" }
@@ -762,15 +1006,27 @@
 			dependencies: ["25677844C218103A"]
 			hide_until_deps_complete: true
 			id: "21671DA370EA7A37"
-			rewards: [{
-				count: 3
-				id: "39F51536A4154B47"
-				item: {
-					count: 1
-					id: "society:furniture_box"
+			rewards: [
+				{
+					count: 3
+					id: "39F51536A4154B47"
+					item: {
+						count: 1
+						id: "society:furniture_box"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "2439C5E36333CB1E"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "44133F0AEAEAE89B"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			size: 1.5d
 			tasks: [{
 				icon: {
@@ -789,14 +1045,26 @@
 				id: "society:needle_bobber"
 			}
 			id: "785F3754068D5C2D"
-			rewards: [{
-				id: "3CF7E830E51BAB65"
-				item: {
-					count: 1
-					id: "society:river_jelly"
+			rewards: [
+				{
+					id: "3CF7E830E51BAB65"
+					item: {
+						count: 1
+						id: "society:river_jelly"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "6EE6047A335BDF7D"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "6F542942CF44A0EA"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "5102E21B6D44F962"
 				item: { components: { "ftbfiltersystem:filter": "or(item(society:needle_bobber)item(society:net_bobber))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -809,15 +1077,27 @@
 			dependencies: ["25677844C218103A"]
 			hide_until_deps_complete: true
 			id: "3979B0AD660A33D2"
-			rewards: [{
-				count: 3
-				id: "7007FA81A1833E20"
-				item: {
-					count: 1
-					id: "society:furniture_box"
+			rewards: [
+				{
+					count: 3
+					id: "7007FA81A1833E20"
+					item: {
+						count: 1
+						id: "society:furniture_box"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "7EE5064417481D7E"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "206125C0979604FA"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			size: 1.5d
 			tasks: [{
 				icon: {
@@ -833,15 +1113,27 @@
 		{
 			dependencies: ["21671DA370EA7A37"]
 			id: "1DCBAC91CE9AAD60"
-			rewards: [{
-				count: 4
-				id: "6968D75B40D5CA6C"
-				item: {
-					count: 1
-					id: "society:neptuna_roe"
+			rewards: [
+				{
+					count: 4
+					id: "6968D75B40D5CA6C"
+					item: {
+						count: 1
+						id: "society:neptuna_roe"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "7C47993F9533B154"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "3B3B141B6CFFB544"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "441B5FDB7DFE9725"
 				item: { count: 1, id: "society:roe_recycler" }
@@ -854,15 +1146,27 @@
 			dependencies: ["25677844C218103A"]
 			hide_until_deps_complete: true
 			id: "76A60EE6F3E0FF72"
-			rewards: [{
-				count: 3
-				id: "6BD0845771266214"
-				item: {
-					count: 1
-					id: "society:furniture_box"
+			rewards: [
+				{
+					count: 3
+					id: "6BD0845771266214"
+					item: {
+						count: 1
+						id: "society:furniture_box"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "1F27A14C70F10AF6"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "19B13E384DDCDA43"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			size: 1.5d
 			tasks: [{
 				icon: {
@@ -915,6 +1219,16 @@
 					}
 					type: "item"
 				}
+				{
+					id: "25D84D8E8AB5D97A"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "5B36BE7A8A9EB3D7"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
 			]
 			tasks: [{
 				id: "41FDA43ADEA36D5B"
@@ -928,15 +1242,27 @@
 			dependencies: ["25677844C218103A"]
 			hide_until_deps_complete: true
 			id: "40845F4C88AD03CB"
-			rewards: [{
-				count: 3
-				id: "1074DD0BB4922E18"
-				item: {
-					count: 1
-					id: "society:furniture_box"
+			rewards: [
+				{
+					count: 3
+					id: "1074DD0BB4922E18"
+					item: {
+						count: 1
+						id: "society:furniture_box"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "7AA430FB63CF5CCC"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "1B0255E0ECC74938"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			size: 1.5d
 			tasks: [{
 				icon: {
@@ -953,15 +1279,27 @@
 			dependencies: ["25677844C218103A"]
 			hide_until_deps_complete: true
 			id: "3C12A8CA17EACA0B"
-			rewards: [{
-				count: 3
-				id: "0CF6E309829FC8C6"
-				item: {
-					count: 1
-					id: "society:furniture_box"
+			rewards: [
+				{
+					count: 3
+					id: "0CF6E309829FC8C6"
+					item: {
+						count: 1
+						id: "society:furniture_box"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "543609BFE90F90CE"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "402F2640C4F9110E"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			size: 1.5d
 			tasks: [{
 				icon: {
@@ -1019,14 +1357,26 @@
 		{
 			dependencies: ["40845F4C88AD03CB"]
 			id: "76672EF7299492DF"
-			rewards: [{
-				id: "039F60D5EE60F51E"
-				item: {
-					count: 1
-					id: "society:sparkpod_seed"
+			rewards: [
+				{
+					id: "039F60D5EE60F51E"
+					item: {
+						count: 1
+						id: "society:sparkpod_seed"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "16E00350BF0C6181"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "128E821F2808DBB0"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "3211101688780CC5"
 				item: { count: 1, id: "society:sparkpod_seed" }
@@ -1038,15 +1388,27 @@
 		{
 			dependencies: ["3C12A8CA17EACA0B"]
 			id: "642F0375D7805A1B"
-			rewards: [{
-				count: 4
-				id: "79143B01F669F7C5"
-				item: {
-					count: 1
-					id: "oreganized:raw_silver"
+			rewards: [
+				{
+					count: 4
+					id: "79143B01F669F7C5"
+					item: {
+						count: 1
+						id: "oreganized:raw_silver"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "7722E796D17EABBD"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "53D48134C44C8CF8"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "21411FD800D50B90"
 				item: { count: 1, id: "society:recycled_core" }
@@ -1061,14 +1423,26 @@
 				id: "cluttered:willow_sapling"
 			}
 			id: "458EC4BFA0C47FCB"
-			rewards: [{
-				id: "5FB77FCF4E2CC6AF"
-				item: {
-					count: 1
-					id: "society:treasure_totem"
+			rewards: [
+				{
+					id: "5FB77FCF4E2CC6AF"
+					item: {
+						count: 1
+						id: "society:treasure_totem"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "38E6403A28238AD3"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "2DB8AB26A53FD29C"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "5E5F0F37070C1C9A"
@@ -1111,6 +1485,16 @@
 					}
 					type: "item"
 				}
+				{
+					id: "679F2E66C1CF303E"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "00B06A3943996914"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
 			]
 			tasks: [{
 				id: "4A45494A3132F91A"
@@ -1123,15 +1507,27 @@
 		{
 			dependencies: ["4A96DC00D7D0CAD6"]
 			id: "3042AA873F9B60C5"
-			rewards: [{
-				count: 32
-				id: "585E6170FCE21E54"
-				item: {
-					count: 1
-					id: "classicpipes:routing_pipe"
+			rewards: [
+				{
+					count: 32
+					id: "585E6170FCE21E54"
+					item: {
+						count: 1
+						id: "classicpipes:routing_pipe"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "7CAC12D73CBE4743"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "2A9AFE1A7AD83CD8"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "0D06C14464DC35FC"
 				item: { count: 1, id: "classicpipes:routing_pipe" }
@@ -1175,14 +1571,26 @@
 		{
 			dependencies: ["6412C4FB8294A6E2"]
 			id: "1301B3E1ABF40A99"
-			rewards: [{
-				id: "1A51A9DFBA64A40A"
-				item: {
-					count: 1
-					id: "cluttered:armchair_starry"
+			rewards: [
+				{
+					id: "1A51A9DFBA64A40A"
+					item: {
+						count: 1
+						id: "cluttered:armchair_starry"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "785FA36774D427D4"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "33D343164477918A"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "088F51D7832072C9"
 				item: { count: 1, id: "pamhc2trees:starfruit_sapling" }
@@ -1194,14 +1602,26 @@
 		{
 			dependencies: ["6412C4FB8294A6E2"]
 			id: "1CA5AF97F26ABC00"
-			rewards: [{
-				id: "210A1BD2E97E89C1"
-				item: {
-					count: 1
-					id: "numismatics:sun"
+			rewards: [
+				{
+					id: "210A1BD2E97E89C1"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "3872215C72C29D4E"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "568DA8C813151BE9"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "6DFADFB2FF71B6D0"
 				item: { count: 1, id: "society:galaxy_sword" }
@@ -1213,14 +1633,21 @@
 		{
 			dependencies: ["6412C4FB8294A6E2"]
 			id: "766BAE4A5160FD13"
-			rewards: [{
-				id: "6011BACED1AEE25C"
-				item: {
-					count: 1
-					id: "refinedstorage:4k_storage_block"
+			rewards: [
+				{
+					id: "6011BACED1AEE25C"
+					item: {
+						count: 1
+						id: "refinedstorage:4k_storage_block"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "5B1589F40F66215B"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "73F4780E83795D2B"
 				item: { count: 1, id: "rsinfinitybooster:dimension_card" }
@@ -1232,6 +1659,11 @@
 		{
 			dependencies: ["63F8C52D082BBCB3"]
 			id: "4CCA31DA0B782830"
+			rewards: [{
+				id: "3271349207637907"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			tasks: [{
 				id: "777E8C982C73B22B"
 				item: { count: 1, id: "society:drum_cornucopia" }
@@ -1243,6 +1675,18 @@
 		{
 			dependencies: ["63F8C52D082BBCB3"]
 			id: "73D3DF7A58D2112A"
+			rewards: [
+				{
+					id: "334B8F6A4A98E12F"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "75A58342F0EE50AC"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "084DC2042C9DBB51"
 				item: { count: 1, id: "society:fish_pond_manager" }
@@ -1296,14 +1740,21 @@
 		{
 			dependencies: ["38AC25E172172654"]
 			id: "6635A53C7AF81CB3"
-			rewards: [{
-				id: "494951B9286CC669"
-				item: {
-					count: 1
-					id: "minecraft:netherite_ingot"
+			rewards: [
+				{
+					id: "494951B9286CC669"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "32AFFB4055D53550"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "58304EBAF06978FC"
 				item: { count: 1, id: "sunrisegardening:netherite_sprinkler" }
@@ -1315,14 +1766,26 @@
 		{
 			dependencies: ["0E4EA6B5E8E6361C"]
 			id: "52A790F80019F520"
-			rewards: [{
-				id: "0FFE0D3F83EB0BCD"
-				item: {
-					count: 1
-					id: "society:bonefish_bait"
+			rewards: [
+				{
+					id: "0FFE0D3F83EB0BCD"
+					item: {
+						count: 1
+						id: "society:bonefish_bait"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "0764AD04FE208F9C"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "2161CD965C8773A3"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "7A255EE6EF6BBB75"
 				item: { count: 1, id: "sunrisegardening:hyper_fertilizer" }
@@ -1334,6 +1797,18 @@
 		{
 			dependencies: ["0E13E56F342F243F"]
 			id: "35A8A8F8898AE3E5"
+			rewards: [
+				{
+					id: "680C880D13409D4A"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "46FF95D0B45619DC"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "747623C805336417"
 				item: { count: 1, id: "sunrisegardening:pristine_quality_fertilizer" }
@@ -1345,15 +1820,22 @@
 		{
 			dependencies: ["7B26713E5E4E25CB"]
 			id: "33BD4404990D4D89"
-			rewards: [{
-				count: 2
-				id: "280FC65D6624C825"
-				item: {
-					count: 1
-					id: "sunrisegardening:garden_pot"
+			rewards: [
+				{
+					count: 2
+					id: "280FC65D6624C825"
+					item: {
+						count: 1
+						id: "sunrisegardening:garden_pot"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "7492CF8B1E6C9FD9"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "0F3C5B69FBD0192F"
 				item: { count: 1, id: "sunrisegardening:garden_pot" }

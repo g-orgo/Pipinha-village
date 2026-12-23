@@ -1,0 +1,23 @@
+{
+	id: "4C7E9A3B5F6D8123"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{
+			id: "5046CE416B218007"
+			item: {
+				count: 1
+				id: "simplehats:hatbag_common"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "2558121AA45F1B77"
+			item: {
+				count: 1
+				id: "simplehats:hatbag_uncommon"
+			}
+			weight: 4.0f
+		}
+	]
+}

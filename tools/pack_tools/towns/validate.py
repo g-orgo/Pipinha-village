@@ -236,16 +236,6 @@ for _f in glob.glob(os.path.join(PACK, 'sunlit', 'lostcities', 'buildings', '**'
     if _fl and _fl not in common:
         err('filler fora da paleta do estilo', f'{os.path.relpath(_f, PACK)}: {_fl!r}')
 
-# no maximo 3 containers com loot por parte/andar (polish.rule_loot_cap, 2026-10-09)
-for _name, (_path, _part) in _store.parts.items():
-    if re.match(r'sunlit:(parks|fountains)/', _name):
-        continue
-    _g = LP.Grid(_store, _name, _part)
-    _n = sum(1 for _y in range(_g.H) for _z in range(_g.Z) for _x in range(_g.X)
-             if (_g.entry(_y, _z, _x) or {}).get('loot') and len(_g.opts(_y, _z, _x)) == 1)
-    if _n > 3:
-        err('loot demais no andar (max 3)', f'{_name}: {_n}')
-
 # cebola so na loja (regra do modpack): nada de cebola plantada, em saco ou em caixote nas cidades
 for _f in glob.glob(os.path.join(PACK, '*', 'lostcities', 'palettes', '**', '*.json'), recursive=True):
     for _e in json.load(open(_f, encoding='utf-8')).get('palette', []):

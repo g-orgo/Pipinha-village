@@ -5,6 +5,7 @@ The texts live only in content.json: an edit made straight in the lang files is 
 Run from anywhere: python3 -I tools/pack_tools/airship_guide/build_airship_guide.py
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -55,12 +56,22 @@ def add_texts(prefix, quest, tasks, loc, snbt):
     snbt["quest.%s.quest_desc" % quest["id"]] = "[\n%s\n\t]" % '\n\t\t""\n'.join('\t\t"%s"' % r for r in refs)
 
 
-def quest_snbt(quest, ids):
+def existing_rewards(text):
+    """Reward block of each quest already in the chapter; other tools edit them after this one."""
+    blocks = {}
+    for match in re.finditer(r'^\t\t\tid: "([0-9A-F]{16})"\n(\t\t\trewards: \[.*?^\t\t\t\}?\])$', text, re.M | re.S):
+        blocks[match.group(1)] = match.group(2)
+    return blocks
+
+
+def quest_snbt(quest, ids, kept):
     out = ["\t\t{"]
     if quest["deps"]:
         out.append("\t\t\tdependencies: [%s]" % ", ".join('"%s"' % ids[d] for d in quest["deps"]))
     out += ['\t\t\ticon: { id: "%s" }' % quest["icon"], '\t\t\tid: "%s"' % quest["id"]]
-    if quest["rewards"]:
+    if quest["id"] in kept:
+        out.append(kept[quest["id"]])
+    elif quest["rewards"]:
         rewards = ['\t\t\t\t{ count: %d, id: "%s", item: { count: 1, id: "%s" }, type: "item" }'
                    % (r["count"], r["id"], r["item"]) for r in quest["rewards"]]
         out.append("\t\t\trewards: [\n%s\n\t\t\t]" % "\n".join(rewards))
@@ -91,19 +102,26 @@ def main():
     for quest in quests:
         add_texts(prefix, quest, [(t["id"], t["title"]) for t in quest["tasks"] if "title" in t], loc, snbt)
     ids = {quest["key"]: quest["id"] for quest in quests}
+    path = guide.QUESTS / "chapters" / (chapter["filename"] + ".snbt")
+    old = path.read_text(encoding="utf-8") if path.exists() else ""
+    kept = existing_rewards(old)
+    index = re.search(r"^\torder_index: (\d+)$", old, re.M)
     text = ('{\n\tautofocus_id: "%s"\n\tdefault_hide_dependency_lines: false\n\tdefault_quest_shape: ""\n'
             '\tfilename: "%s"\n\tgroup: "%s"\n\ticon: {\n\t\tid: "%s"\n\t}\n\tid: "%s"\n\timages: [ ]\n'
-            '\torder_index: 0\n\tquest_links: [ ]\n\tquests: [\n%s\n\t]\n}\n'
+            '\torder_index: %s\n\tquest_links: [ ]\n\tquests: [\n%s\n\t]\n}\n'
             % (quests[0]["id"], chapter["filename"], guide.GROUP, chapter["icon"], chapter["id"],
-               "\n".join(quest_snbt(q, ids) for q in quests)))
-    (guide.QUESTS / "chapters" / (chapter["filename"] + ".snbt")).write_text(text, encoding="utf-8")
+               index.group(1) if index else "0",
+               "\n".join(quest_snbt(q, ids, kept) for q in quests)))
+    path.write_text(text, encoding="utf-8")
     write_lang(prefix, loc, snbt)
 
     for welcome in content["welcome"]:
         loc, snbt = {lang: {} for lang in LANGS}, {}
         add_texts("ftbquests.chapter.welcome.", welcome, [(welcome["task"], welcome["task_title"])], loc, snbt)
         write_lang("ftbquests.chapter.welcome.quest%s." % welcome["id"], loc, snbt)
-    print("quests: %d, order changed: %s" % (len(quests), guide.set_order() or "none"))
+    # The chapter order is only set when the chapter is new, so later reorders survive.
+    changed = "kept" if old else guide.set_order() or "none"
+    print("quests: %d, rewards kept: %d, order changed: %s" % (len(quests), len(kept), changed))
 
 
 if __name__ == "__main__":

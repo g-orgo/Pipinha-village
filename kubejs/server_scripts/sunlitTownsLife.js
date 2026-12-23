@@ -944,18 +944,18 @@ ServerEvents.tick((e) => {
           console.warn(`[Sunlit Towns] falha ao criar block entities no chunk ${x},${z}: ${beErr}`);
         }
         if (span.length >= 3) {
-          // predio (tem nome): geladeira com as costas na parede e no maximo
-          // 2-3 baus com loot por andar (regra 2026-10-09)
+          // predio (tem nome): geladeira com as costas na parede
           try {
             townFixFridges(level, x, z, span[0] - 7, span[1] + 2);
           } catch (frErr) {
             console.warn(`[Sunlit Towns] falha ao girar geladeiras no chunk ${x},${z}: ${frErr}`);
           }
-          try {
-            townCapLoot(level, x, z, span[0] - 7, span[1] + 2, ((g) => (y) => (y < g ? -1 : Math.floor((y - g) / 6)))(span[0]));
-          } catch (lootErr) {
-            console.warn(`[Sunlit Towns] falha ao limitar loot no chunk ${x},${z}: ${lootErr}`);
-          }
+        }
+        // todo container gerado tem loot (2026-12-22, sem limite por andar): os vazios ganham tabela pelo contexto
+        try {
+          pipinhaFillContainers(level, x, z);
+        } catch (lootErr) {
+          console.warn(`[Sunlit Towns] falha ao encher containers vazios no chunk ${x},${z}: ${lootErr}`);
         }
         try {
           townFixSeats(level, x, z, span[0] - 1, span[1] + 1);
@@ -987,7 +987,6 @@ ServerEvents.tick((e) => {
 // vez (visto em memoria) e o tick conserta com orcamento pequeno. Idempotente: chunk
 // novo ja vem certo do datapack e o conserto nao acha nada.
 const TOWN_FRIDGE = /refurbished_furniture\.(light|dark)_(fridge|freezer)$/;
-const TOWN_LOOTBOX = /chest|barrel|fridge|freezer|cabinet|drawer|crate|cooler|basket|sack|shulker|dresser|desk|bookcase|basin|sink|toilet|jar|coffer/;
 const TOWN_FIXDIRS = ["north", "south", "west", "east"];
 const TOWN_FIXOFF = { north: [0, -1], south: [0, 1], west: [-1, 0], east: [1, 0] };
 const $RetrofitQueue = Java.loadClass("java.util.concurrent.ConcurrentLinkedQueue");
@@ -1070,65 +1069,6 @@ const townFixFridges = (level, cx, cz, yMin, yMax) => {
   return fixed;
 };
 
-// no maximo 2 baus com loot por faixa de 6 blocos (3 se a faixa for maior):
-// tira a LootTable dos excedentes (o bau vazio continua de mobilia). So mexe em
-// loot sunlit: (dungeon, quests e outros mods ficam como estao).
-const townCapLoot = (level, cx, cz, yMin, yMax, bandFn) => {
-  let bands = {};
-  for (let x = 0; x < 16; x++) {
-    for (let z = 0; z < 16; z++) {
-      for (let y = yMin; y <= yMax; y++) {
-        let pos = new $TownBlockPos((cx << 4) + x, y, (cz << 4) + z);
-        let st = level.getBlockState(pos);
-        if (st.isAir() || !TOWN_LOOTBOX.test(String(st.getBlock().getDescriptionId()))) continue;
-        let be = null;
-        try {
-          be = level.getBlockEntity(pos);
-        } catch (err) {
-          be = null;
-        }
-        if (!be) continue;
-        let lt = null;
-        try {
-          let tag = be.saveWithoutMetadata(level.registryAccess());
-          if (tag.contains("LootTable")) lt = tag.getString("LootTable");
-        } catch (err) {}
-        if (!lt || lt.indexOf("sunlit:") != 0) continue;
-        let id = String(st.getBlock().getDescriptionId());
-        let prio = /chest$|barrel$/.test(id) ? 0 : (TOWN_FRIDGE.test(id) ? 1 : 2);
-        let b = bandFn(y);
-        (bands[b] = bands[b] || []).push({ pos: pos, prio: prio, y: y, z: z, x: x });
-      }
-    }
-  }
-  let cut = 0;
-  Object.keys(bands).forEach((b) => {
-    let list = bands[b];
-    if (list.length <= 2) return;
-    let keep = list.length > 6 ? 3 : 2;
-    list.sort((a, c) => (a.prio - c.prio) || (a.y - c.y) || (a.z - c.z) || (a.x - c.x));
-    for (let i = keep; i < list.length; i++) {
-      try {
-        let be = level.getBlockEntity(list[i].pos);
-        if (!be) continue;
-        let tag = be.saveWithoutMetadata(level.registryAccess());
-        if (!tag.contains("LootTable")) continue;
-        // 1.21.1: loading a tag without LootTable does not clear the field (tryLoadLootTable only sets it), so
-        // containers clear it themselves; other block entities fall back to the tag reload
-        if (typeof be.setLootTable === "function") be.setLootTable(null);
-        else {
-          tag.remove("LootTable");
-          tag.remove("LootTableSeed");
-          be.loadWithComponents(tag, level.registryAccess());
-        }
-        be.setChanged();
-        cut++;
-      } catch (err) {}
-    }
-  });
-  return cut;
-};
-
 // 2026-11-10: NPC houses generated before the npc.py fix have every swapped trellis/ladder facing north, sticking
 // out of the wall. A climber with no wall behind it and exactly one full-block wall beside it is turned to face away
 // from that wall (the rule every fixed blueprint follows). Idempotent: a climber already facing its only (or its row's) wall is left alone.
@@ -1167,7 +1107,7 @@ const townFixClimbers = (level, cx, cz, yMin, yMax) => {
 };
 
 const townRetrofitChunk = (level, cx, cz) => {
-  let yMin = null, yMax = null, bandFn = (y) => Math.floor(y / 6);
+  let yMin = null, yMax = null;
   try {
     let lc = global.sunlitLostCities;
     if (lc) {
@@ -1178,7 +1118,6 @@ const townRetrofitChunk = (level, cx, cz) => {
           let ground = info.getRealHeight(ci.getCityLevel());
           yMin = ground - 7;
           yMax = ground + Math.max(1, ci.getNumFloors()) * 6 + 2;
-          bandFn = (y) => (y < ground ? -1 : Math.floor((y - ground) / 6));
         }
       }
     }
@@ -1200,8 +1139,10 @@ const townRetrofitChunk = (level, cx, cz) => {
     f = townFixFridges(level, cx, cz, yMin, yMax);
   } catch (err) {}
   try {
-    c = townCapLoot(level, cx, cz, yMin, yMax, bandFn);
-  } catch (err) {}
+    c = pipinhaFillContainers(level, cx, cz);
+  } catch (err) {
+    console.warn(`[Sunlit Towns] falha ao encher containers vazios ${cx},${cz}: ${err}`);
+  }
   try {
     let k = townFixClimbers(level, cx, cz, yMin, yMax);
     if (k) console.info(`[Sunlit Towns] retrofit ${cx},${cz}: ${k} trelicas/escadas viradas para a parede`);
@@ -1234,7 +1175,7 @@ const sunlitRetrofitTick = (e) => {
     }
     try {
       let r = townRetrofitChunk(level, x, z);
-      if (r[0] + r[1] > 0) console.info(`[Sunlit Towns] retrofit ${x},${z}: ${r[0]} geladeiras, ${r[1]} baus sem loot`);
+      if (r[0] + r[1] > 0) console.info(`[Sunlit Towns] retrofit ${x},${z}: ${r[0]} geladeiras, ${r[1]} containers vazios com loot`);
     } catch (err) {
       console.warn(`[Sunlit Towns] falha no retrofit ${x},${z}: ${err}`);
     }

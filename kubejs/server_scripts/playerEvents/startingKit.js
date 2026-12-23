@@ -22,6 +22,38 @@ const START_KIT_ITEMS = [
 const START_KIT_ISLANDS_SETTINGS = "pipinha:ilhas_flutuantes";
 const START_KIT_ISLANDS_ITEM = "20x minecraft:oak_wood";
 const START_KIT_BONUS_TABLE = "spawn_bonus_chest";
+// Full golden armor with the basic Thermal Coat of Legendary Survival Overhaul (owner request,
+// 2026-12-22): the mod keeps a sewn coat as custom_data {Coat:"thermal1"}, the same stack the
+// Sewing Table makes with a Common Thermal Coat ("Thermal Resistance I" in the tooltip).
+// Worn on the empty armor slots, otherwise given; also given when the kit stays in the bonus chest.
+const START_KIT_ARMOR = [
+  ["head", "minecraft:golden_helmet"],
+  ["chest", "minecraft:golden_chestplate"],
+  ["legs", "minecraft:golden_leggings"],
+  ["feet", "minecraft:golden_boots"],
+];
+const START_KIT_ARMOR_COAT = `[minecraft:custom_data={Coat:"thermal1"}]`;
+const $StartKitSlot = Java.loadClass("net.minecraft.world.entity.EquipmentSlot");
+
+// Returns how many pieces were worn (the rest went to the inventory).
+const startKitGiveArmor = (player) => {
+  let worn = 0;
+  START_KIT_ARMOR.forEach((piece) => {
+    let stack = null;
+    let slot = null;
+    try {
+      stack = Item.of(piece[1] + START_KIT_ARMOR_COAT);
+      slot = $StartKitSlot.byName(piece[0]);
+      if (player.getItemBySlot(slot).isEmpty()) {
+        player.setItemSlot(slot, stack);
+        worn++;
+      } else player.give(stack);
+    } catch (err) {
+      console.error(`[startkit] ${piece[1]} failed: ${err}`);
+    }
+  });
+  return worn;
+};
 
 // Looks for an unopened bonus chest in the chunks around the player (Lootr keeps the table name too).
 // On the start boat the chest of the island is out of reach, so it does not count.
@@ -81,6 +113,7 @@ const startKitGive = (player, server) => {
   let city = null;
   let chest = false;
   let wood = false;
+  let armor = 0;
   if (!player.stages.has(START_KIT_PENDING_STAGE)) return;
   try {
     city = startKitFindCity(player, server);
@@ -102,6 +135,7 @@ const startKitGive = (player, server) => {
       }
     });
   }
+  armor = startKitGiveArmor(player);
   try {
     if (startKitIsIslands(server)) {
       player.give(Item.of(START_KIT_ISLANDS_ITEM));
@@ -113,7 +147,7 @@ const startKitGive = (player, server) => {
   player.give(startKitNote(city));
   console.info(
     `[startkit] ${player.username} at ${Math.floor(player.x)} ${Math.floor(player.y)} ${Math.floor(player.z)}: ` +
-      `kit ${chest ? "left in the bonus chest" : "given"}, islands wood ${wood ? "given" : "no"}, city note ${city ? city.join(" ") : "without coordinates"}`
+      `kit ${chest ? "left in the bonus chest" : "given"}, thermal golden armor ${armor}/4 worn, islands wood ${wood ? "given" : "no"}, city note ${city ? city.join(" ") : "without coordinates"}`
   );
 };
 

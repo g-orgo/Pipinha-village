@@ -1,6 +1,18 @@
 {
   "type": "tipsmod:simple",
   "text": {
-    "translate": "society_tips.tip.villager_haruna"
+    "text": "",
+    "extra": [
+      {
+        "text": "\ue003",
+        "font": "society:npc_faces"
+      },
+      {
+        "text": " "
+      },
+      {
+        "translate": "society_tips.tip.villager_haruna"
+      }
+    ]
   }
 }

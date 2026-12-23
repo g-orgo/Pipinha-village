@@ -608,6 +608,20 @@
 			bookshelf_with_door = true
 			drawer_with_door = true
 
+		[entries.wood_type.unusual_furniture]
+			table = true
+			chair = true
+			railing = true
+			bench = true
+			coffee_table = true
+			beam = true
+			shelf = true
+			ceiling_lamp = true
+			carved_planks = true
+			stool = true
+			drawer = true
+			open_riser_stairs = true
+
 		[entries.leaves_type.quark]
 			hedge = false
 			leaf_carpet = true

@@ -762,7 +762,7 @@
   "block.society.moon_statue.no_mastery": "你需要解锁 采矿精通 技能才能获得祝福...",
   "block.society.moon_statue.already_taken": "你今天已经获得过祝福了。",
   "block.society.villager_home.type": "召唤 %s",
-  "block.society.villager_home.description": "将村民传送到你的城镇，并将附近区域设定为他们的家。 \n不能放置在其他村民附近。",
+  "block.society.villager_home.description": "将村民传送到你的城镇，并将附近区域设定为他们的家。\n多位村民可以共住同一栋房子。",
   "block.society.fish_pond_manager.description": "每天早上 7 点提交鱼塘任务所需的物品",
   "block.society.caterpillar_box.description": "每 5 分钟孵化一次放入其中的虫卵。飞蛾和蝴蝶会从蝴蝶孵化器顶部飞出。",
 

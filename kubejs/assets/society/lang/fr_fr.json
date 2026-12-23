@@ -259,7 +259,7 @@
   "block.society.truffle_tea.description": "On dit qu'il favorise la relaxation.\nQu'avez-vous à perdre ?",
   "block.society.tubabacco_leaf_block": "Bloc de feuilles de tubabac",
   "block.society.villager_home": "Maison de villageois",
-  "block.society.villager_home.description": "Transporte le villageois dans votre ville et lui assigne la zone à proximité comme foyer.\n Ne peut pas être placé près d'autres villageois.",
+  "block.society.villager_home.description": "Transporte le villageois dans votre ville et lui assigne la zone à proximité comme foyer.\nPlusieurs villageois peuvent partager la même maison.",
   "block.society.villager_home.type": "Invoque un %s",
   "block.society.violet_moon": "Lune violette",
   "block.society.wine_keg": "Tonneau à vin",

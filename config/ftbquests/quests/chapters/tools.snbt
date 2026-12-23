@@ -32,17 +32,29 @@
 				id: "buildinggadgets2:gadget_building"
 			}
 			id: "5837B77D1243D30F"
-			rewards: [{
-				id: "73714A09282D81A3"
-				item: {
-					components: {
-						"patchouli:book": "buildinggadgets2:buildinggadgets2book"
+			rewards: [
+				{
+					id: "73714A09282D81A3"
+					item: {
+						components: {
+							"patchouli:book": "buildinggadgets2:buildinggadgets2book"
+						}
+						count: 1
+						id: "patchouli:guide_book"
 					}
-					count: 1
-					id: "patchouli:guide_book"
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "41B013F29292D1BE"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "07591BBF0469A075"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "2C20F65D8FFCF118"
@@ -64,14 +76,26 @@
 				id: "copycats:copycat_stairs"
 			}
 			id: "23EFDF37F9BCD63B"
-			rewards: [{
-				id: "2A8ECF9567036899"
-				item: {
-					count: 1
-					id: "numismatics:bevel"
+			rewards: [
+				{
+					id: "2A8ECF9567036899"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "4877D1E0637854B8"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "6703F998CA29460D"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "37BEA915F4C1B7B2"
 				item: { components: { "ftbfiltersystem:filter": "or(item(copycats:copycat_byte)item(create:copycat_panel)item(create:copycat_step)item(copycats:copycat_vertical_slice)item(copycats:copycat_ghost_block)item(copycats:copycat_half_panel)item(copycats:copycat_block)item(copycats:copycat_slab)item(copycats:copycat_board)item(copycats:copycat_catwalk)item(copycats:copycat_layer)item(copycats:copycat_vertical_step)item(copycats:copycat_beam)item(copycats:copycat_wall)item(copycats:copycat_fence)item(copycats:copycat_vertical_stairs)item(copycats:copycat_slice)item(copycats:copycat_iron_trapdoor)item(copycats:copycat_trapdoor)item(copycats:copycat_iron_door)item(copycats:copycat_door)item(copycats:copycat_slope_layer)item(copycats:copycat_vertical_slope)item(copycats:copycat_slope)item(copycats:copycat_half_layer)item(copycats:copycat_box)item(copycats:copycat_fence_gate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -86,14 +110,21 @@
 				id: "constructionwand:infinity_wand"
 			}
 			id: "2193ACEC05CC5B07"
-			rewards: [{
-				id: "4FE46E0F741A0364"
-				item: {
-					count: 1
-					id: "numismatics:bevel"
+			rewards: [
+				{
+					id: "4FE46E0F741A0364"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "6CC85840FD2D8CC6"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "7093310473EC2AE3"
 				item: { components: { "ftbfiltersystem:filter": "or(item(constructionwand:stone_wand)item(constructionwand:iron_wand)item(constructionwand:infinity_wand)item(constructionwand:diamond_wand))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -108,14 +139,21 @@
 				id: "constructionwand:core_angel"
 			}
 			id: "086A3F527E1A973E"
-			rewards: [{
-				id: "3651413BAA3324A2"
-				item: {
-					count: 1
-					id: "numismatics:crown"
+			rewards: [
+				{
+					id: "3651413BAA3324A2"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "2BF44416B7D84735"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "7F0933DA244DC98F"
 				item: { components: { "ftbfiltersystem:filter": "or(item(constructionwand:core_destruction)item(constructionwand:core_angel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -127,14 +165,26 @@
 		{
 			dependencies: ["31F6C5811A72396C"]
 			id: "6DAD35E264D3E056"
-			rewards: [{
-				id: "67AA34004DF431AC"
-				item: {
-					count: 1
-					id: "numismatics:bevel"
+			rewards: [
+				{
+					id: "67AA34004DF431AC"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "50E245242E510988"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "485853B2AC1B798F"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "613AAD6A70EAEB13"
 				item: { count: 1, id: "create:wand_of_symmetry" }
@@ -146,14 +196,26 @@
 		{
 			dependencies: ["31F6C5811A72396C"]
 			id: "4EAA3F652AE923B4"
-			rewards: [{
-				id: "61764C3CB845951F"
-				item: {
-					count: 1
-					id: "numismatics:bevel"
+			rewards: [
+				{
+					id: "61764C3CB845951F"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "7A1D56CC2D2CE03A"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "6267238ECEE4425E"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "540DB45F559C9AAA"
 				item: { count: 1, id: "quark:trowel" }
@@ -168,14 +230,26 @@
 				id: "etcetera:hammer"
 			}
 			id: "6C1236C00210E5A7"
-			rewards: [{
-				id: "1817392BB56F25D9"
-				item: {
-					count: 1
-					id: "numismatics:bevel"
+			rewards: [
+				{
+					id: "1817392BB56F25D9"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "44F1B08BC3E990A6"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "1346E51DAD9D362B"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "7FCF62F6E555A842"
@@ -194,14 +268,26 @@
 		{
 			dependencies: ["31F6C5811A72396C"]
 			id: "574978CE534E254B"
-			rewards: [{
-				id: "62B37F698B356D6C"
-				item: {
-					count: 1
-					id: "numismatics:bevel"
+			rewards: [
+				{
+					id: "62B37F698B356D6C"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "363B3B13B9D1E7DF"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "03C4B62D406F41D9"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "5451CF002DC3D1C1"
 				item: { count: 1, id: "quark:abacus" }
@@ -213,14 +299,26 @@
 		{
 			dependencies: ["31F6C5811A72396C"]
 			id: "7BCC4E221CF97D0B"
-			rewards: [{
-				id: "40EE8779B79BE00E"
-				item: {
-					count: 1
-					id: "numismatics:bevel"
+			rewards: [
+				{
+					id: "40EE8779B79BE00E"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "3B2A3FF517912EA2"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "335D41E9C7F2861B"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "46BF5E7112C1E0AF"
 				item: { count: 1, id: "etcetera:frame" }
@@ -235,14 +333,21 @@
 				id: "refurbished_furniture:workbench"
 			}
 			id: "12ED0E637AD47FD4"
-			rewards: [{
-				id: "4A144CE04D511BEE"
-				item: {
-					count: 1
-					id: "refurbished_furniture:wrench"
+			rewards: [
+				{
+					id: "4A144CE04D511BEE"
+					item: {
+						count: 1
+						id: "refurbished_furniture:wrench"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "340030D9EB5364F3"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "0F771A1CBBDC9FD5"
@@ -264,15 +369,27 @@
 				id: "society:tanuki_catalog"
 			}
 			id: "100B4D3BEEE9C433"
-			rewards: [{
-				count: 4
-				id: "08720CFEB5676102"
-				item: {
-					count: 1
-					id: "society:furniture_box"
+			rewards: [
+				{
+					count: 4
+					id: "08720CFEB5676102"
+					item: {
+						count: 1
+						id: "society:furniture_box"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "600F241A2F57EC24"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "55B4B4705ADB9838"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "3EF5A9EA750FC64D"
 				item: { components: { "ftbfiltersystem:filter": "or(item(society:tanuki_catalog)item(society:modern_catalog)item(society:fantasy_catalog))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -284,15 +401,27 @@
 		{
 			dependencies: ["31F6C5811A72396C"]
 			id: "6933B95631B3A039"
-			rewards: [{
-				count: 16
-				id: "11D3B9BC1D76E071"
-				item: {
-					count: 1
-					id: "minecraft:oak_log"
+			rewards: [
+				{
+					count: 16
+					id: "11D3B9BC1D76E071"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "1B43A93F2337645E"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "2B7B5BD75535CBD7"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "08E4841A34A42A78"
 				item: { count: 1, id: "sawmill:sawmill" }
@@ -329,6 +458,16 @@
 					}
 					type: "item"
 				}
+				{
+					id: "0918B881F0BB2936"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "13219CBA5465789E"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
 			]
 			size: 2.0d
 			tasks: [{
@@ -342,6 +481,18 @@
 		{
 			dependencies: ["31F6C5811A72396C"]
 			id: "3A5DF5AD3C5299DE"
+			rewards: [
+				{
+					id: "340A46BA6F77D4AB"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "7A776C264A856849"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "4FB6C9BF2CA1409A"
 				item: { count: 1, id: "society:magnifying_glass" }
@@ -396,14 +547,21 @@
 				id: "portable_blueprints:tablet"
 			}
 			id: "54B6F31A66A23AD4"
-			rewards: [{
-				id: "21EC0DE21DADD12C"
-				item: {
-					count: 1
-					id: "numismatics:cog"
+			rewards: [
+				{
+					id: "21EC0DE21DADD12C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "5A4CB79106C50C18"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "058F9B403F01B939"

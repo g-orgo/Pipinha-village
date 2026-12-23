@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "string",
+  "ingredients": [
+    [
+      {
+        "item": "biomesoplenty:cattail"
+      },
+      {
+        "item": "biomeswevegone:cattail_sprout"
+      }
+    ]
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:string"
+  }
+}

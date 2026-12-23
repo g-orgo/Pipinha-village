@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "atmospheric:yucca_fruit",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:yucca_fruit",
+      "required": false
+    }
+  ]
+}

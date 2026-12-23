@@ -8,6 +8,10 @@
     {
       "id": "vinery:apple_cider",
       "required": false
+    },
+    {
+      "id": "culturaldelights:apple_cider",
+      "required": false
     }
   ]
 }

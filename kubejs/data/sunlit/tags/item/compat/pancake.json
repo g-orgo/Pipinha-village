@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "autumnity:pancake",
+      "required": false
+    },
+    {
+      "id": "hearthandharvest:pancake",
+      "required": false
+    }
+  ]
+}

@@ -33,6 +33,18 @@
 		}
 		{
 			id: "4800EB70CE07C67C"
+			rewards: [
+				{
+					id: "1CC70CF446035A1C"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "6F03D230457257BE"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "42BE1BE874AE622A"
 				item: { count: 1, id: "society:ribbit_gadget" }
@@ -43,6 +55,18 @@
 		}
 		{
 			id: "760AC29EF0FA61A2"
+			rewards: [
+				{
+					id: "532787DE7D6E1BB0"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "3BF2B0AF7C66C7E1"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "7BFF61563C4547AA"
 				item: { count: 1, id: "society:heart_of_neptunium" }
@@ -53,6 +77,18 @@
 		}
 		{
 			id: "6766406ACDE6EA92"
+			rewards: [
+				{
+					id: "26B1197B0D75B679"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "47C88797BC063724"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "4DD47CCF1F914CF7"
 				item: { count: 1, id: "society:aquamagical_dust" }
@@ -63,6 +99,18 @@
 		}
 		{
 			id: "1B9A309260CEB16E"
+			rewards: [
+				{
+					id: "093C9C953A42C715"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "7A1C0D855F232D0A"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "394CEFE8531A3137"
 				item: { count: 1, id: "society:princess_hairbrush" }
@@ -73,6 +121,18 @@
 		}
 		{
 			id: "422A8EB5DAC5F4AE"
+			rewards: [
+				{
+					id: "0075FD0155407CF5"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "54EC480DBF4E7673"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "6B700BB3732D7C4E"
 				item: { count: 1, id: "society:legendary_ink" }
@@ -83,6 +143,18 @@
 		}
 		{
 			id: "23FE93C1E7C3BC69"
+			rewards: [
+				{
+					id: "5C4FA5F24E45FC3A"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "497A9D81392B8810"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "4862C056A189A076"
 				item: { count: 1, id: "society:holy_symbol" }
@@ -93,6 +165,18 @@
 		}
 		{
 			id: "51BB43BDB899E5E7"
+			rewards: [
+				{
+					id: "79A987375E25AE5D"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "10D363B9E925E28B"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "573A4B4209DAA183"
 				item: { count: 1, id: "society:ember_crystal_cluster" }
@@ -103,6 +187,18 @@
 		}
 		{
 			id: "60FD989AC2ADDC05"
+			rewards: [
+				{
+					id: "6BDE04645EEBF3BD"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "4ED9B192D3741D90"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "30F7AD3B04F21019"
 				item: { count: 1, id: "society:living_flesh" }
@@ -113,6 +209,18 @@
 		}
 		{
 			id: "2354CAD74BD6073C"
+			rewards: [
+				{
+					id: "76BC3B11BD726E0C"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "350042E96BAFCB0E"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "112D46D99BD8ABCE"
 				item: { count: 1, id: "society:source_gem" }
@@ -123,6 +231,11 @@
 		}
 		{
 			id: "31481114025752B0"
+			rewards: [{
+				id: "6E1E4B61A0F88A5F"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6D1EA119DB31141D"
 				item: { count: 1, id: "society:mini_oni_eye" }
@@ -133,6 +246,18 @@
 		}
 		{
 			id: "59198615323864F7"
+			rewards: [
+				{
+					id: "6A9F7AA7853ECBD8"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "6CD193E508D50625"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "397EA3B02761C762"
 				item: { count: 1, id: "society:wheel_of_adaptation" }
@@ -143,6 +268,18 @@
 		}
 		{
 			id: "60C5E4F424FBE999"
+			rewards: [
+				{
+					id: "65575BEB63C86DEC"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "16651A6FEB281AA0"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "7D6D95EEC87B8D1C"
 				item: { count: 1, id: "quark:forgotten_hat" }
@@ -153,6 +290,18 @@
 		}
 		{
 			id: "5C63AD3782272264"
+			rewards: [
+				{
+					id: "7740C177B2FB8D1E"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "172AA74366C7C823"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "2E82852BF9EE67FE"
 				item: { count: 1, id: "society:beemonican_seal" }
@@ -237,6 +386,18 @@
 		}
 		{
 			id: "49790DACD8F6F042"
+			rewards: [
+				{
+					id: "639CAE696052F402"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "75DA4F6173A09D5F"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "087148515D93475A"
 				item: { count: 1, id: "society:production_science_pack" }
@@ -247,6 +408,18 @@
 		}
 		{
 			id: "47264B28B0B801AB"
+			rewards: [
+				{
+					id: "31E2384B83B9214D"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "77B237F1DC73E794"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "606F52F85DE15047"
 				item: { count: 1, id: "society:spider_silk" }
@@ -257,6 +430,18 @@
 		}
 		{
 			id: "6F1185DF7F75728F"
+			rewards: [
+				{
+					id: "17CEC2DA8748376D"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "58A859C81B26E389"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "2AFE69DA545E766C"
 				item: { count: 1, id: "society:steamy_gadget" }
@@ -277,6 +462,18 @@
 		}
 		{
 			id: "68DB8018FDF785EE"
+			rewards: [
+				{
+					id: "60A02B75EAAF91EF"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "2433FB70384F0AC9"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "295C9C5D0E94BEAA"
 				item: { count: 1, id: "society:glitched_vhs" }
@@ -287,6 +484,11 @@
 		}
 		{
 			id: "56F6E9B440580334"
+			rewards: [{
+				id: "64C4A87F41FCF569"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5721899A7DD3F569"
 				item: { count: 1, id: "society:perfect_cherry" }
@@ -297,6 +499,18 @@
 		}
 		{
 			id: "118335BC396DE305"
+			rewards: [
+				{
+					id: "0795E60CCFEF1B77"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "4E65115945001BE2"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "130EE6AB3E528370"
 				item: { count: 1, id: "society:toy_train" }
@@ -317,6 +531,11 @@
 		}
 		{
 			id: "1209EE6E7121636E"
+			rewards: [{
+				id: "649E1E4BE9DDCE23"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			tasks: [{
 				id: "576638C7F200E52E"
 				item: { count: 1, id: "society:green_tea_honeycomb" }
@@ -327,6 +546,18 @@
 		}
 		{
 			id: "6CCF2A8697360014"
+			rewards: [
+				{
+					id: "7FB7E51F347626F7"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "166EC621159FE0EF"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "71F287DEA7CFFCF2"
 				item: { count: 1, id: "society:giant_bandolier_belt" }
@@ -337,6 +568,18 @@
 		}
 		{
 			id: "54E20BA869846944"
+			rewards: [
+				{
+					id: "3A3BEBE91BE8641C"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "53B570A5F361DA90"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "67ADFBB0116E83AE"
 				item: { count: 1, id: "society:ancient_builders_tool" }
@@ -347,6 +590,18 @@
 		}
 		{
 			id: "4A88F30DE9250181"
+			rewards: [
+				{
+					id: "100663A3E25FFEC0"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "5749E8810B701307"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "62D9B2E23D5A41A0"
 				item: { count: 1, id: "society:red_wrench" }

@@ -995,7 +995,7 @@
   "block.society.moon_statue.no_mastery": "Você precisar ter Maestria em Mineração para desbloquear isto...",
   "block.society.moon_statue.already_taken": "Você já recebeu a benção hoje.",
   "block.society.villager_home.type": "Invoca um %s",
-  "block.society.villager_home.description": "Transporta um aldeão para sua vila e define a área ao redor como casa.\nNão pode ser colocado perto de outros aldeões.",
+  "block.society.villager_home.description": "Transporta um aldeão para sua vila e define a área ao redor como casa.\nVários aldeões podem dividir a mesma casa.",
   "item.society.froggy_helm.description": "Há uma grande língua escondida dentro",
   "item.society.ribbit_drum.description": "Ribbits bobos adoram bater nisso",
   "item.society.ribbit_gadget.description": "Algum tipo de circuito orgânico úmido",

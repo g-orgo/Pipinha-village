@@ -60,14 +60,26 @@
 				id: "supplementaries:present_blue"
 			}
 			id: "76A35BBCA4E0CDD9"
-			rewards: [{
-				id: "7B52E86D7D2077D0"
-				item: {
-					count: 1
-					id: "society:fish_smoker"
+			rewards: [
+				{
+					id: "7B52E86D7D2077D0"
+					item: {
+						count: 1
+						id: "society:fish_smoker"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "5B98D3DB9F7388D0"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "377C6557E0722781"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [
 				{
@@ -99,14 +111,26 @@
 				id: "supplementaries:present_light_blue"
 			}
 			id: "4D00DF575B8FC1B2"
-			rewards: [{
-				id: "16343D44A8CFEED6"
-				item: {
-					count: 1
-					id: "vintagedelight:evaporator"
+			rewards: [
+				{
+					id: "16343D44A8CFEED6"
+					item: {
+						count: 1
+						id: "vintagedelight:evaporator"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "72601B8808AED9EB"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "1BB3232C48DD527C"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [
 				{
@@ -156,6 +180,16 @@
 					}
 					type: "item"
 				}
+				{
+					id: "796047B07C60DB9F"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "42CB58C2C938D989"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
 			]
 			shape: "none"
 			tasks: [
@@ -188,15 +222,22 @@
 				id: "supplementaries:present_red"
 			}
 			id: "3129F3C2D43EE6EE"
-			rewards: [{
-				count: 2
-				id: "258CBA10BD8B2772"
-				item: {
-					count: 1
-					id: "crabbersdelight:crab_trap"
+			rewards: [
+				{
+					count: 2
+					id: "258CBA10BD8B2772"
+					item: {
+						count: 1
+						id: "crabbersdelight:crab_trap"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "30C3BA142989BB70"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [
 				{
@@ -254,6 +295,16 @@
 						id: "trofers:large_pillar"
 					}
 					type: "item"
+				}
+				{
+					id: "05F2FF772156427F"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "279D797840CB1373"
+					table_id: 4282236232565288978L
+					type: "random"
 				}
 			]
 			shape: "none"

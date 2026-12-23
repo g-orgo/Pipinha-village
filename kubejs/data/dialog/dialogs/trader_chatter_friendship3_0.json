@@ -12,7 +12,26 @@
 			},
 			"text": [
 				{
-					"translate": "dialog.npc.trader.chatter_friendship3.0.line_0"
+					"translate": "dialog.npc.trader.chatter_friendship3.6.line_0"
+				}
+			],
+			"portraits": [
+				{
+					"path": "trader.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			]
+		},
+		{
+			"id": "end",
+			"speaker": {
+				"translate": "dialog.npc.trader.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.trader.chatter_friendship3.6.line_1"
 				}
 			],
 			"portraits": [

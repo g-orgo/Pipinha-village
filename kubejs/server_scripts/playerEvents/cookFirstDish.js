@@ -50,7 +50,9 @@ let cookFdXpItems = null;
 const cookFdDishMap = () => {
   if (cookFdDishes) return cookFdDishes;
   let map = {};
-  COOK_FIRST_DISH_IDS.forEach((id) => {
+  COOK_FIRST_DISH_IDS.forEach((listedId) => {
+    // A dish cooked as a duplicate is handed out as its canonical item (globalCanonicalItems.js).
+    let id = global.toCanonicalItem ? global.toCanonicalItem(listedId) : listedId;
     try {
       if (!Item.exists(id)) return;
       let stack = Item.of(id);

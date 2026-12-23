@@ -21,7 +21,48 @@
 					"position": "INLINE",
 					"brightness": 1
 				}
+			],
+			"options": [
+				{
+					"text": {
+						"translate": "dialog.npc.carpenter.purchase_supplies"
+					},
+					"target": "end",
+					"commands": [
+						"dialogshop shop carpenter"
+					]
+				},
+				{
+					"text": {
+						"translate": "dialog.npc.carpenter.invite_villagers"
+					},
+					"target": "end",
+					"commands": [
+						"dialogshop shop invitations"
+					]
+				},
+				{
+					"text": {
+						"translate": "dialog.npc.carpenter.build_farm"
+					},
+					"target": "end",
+					"commands": [
+						"dialogshop selector building_shop"
+					]
+				},
+				{
+					"text": {
+						"translate": "dialog.npc.carpenter.build_village"
+					},
+					"target": "end",
+					"commands": [
+						"dialogshop selector town_building_shop"
+					]
+				}
 			]
+		},
+		{
+			"id": "end"
 		}
 	]
 }

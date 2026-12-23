@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "vinery:cherry",
+      "required": false
+    },
+    {
+      "id": "hearthandharvest:cherry",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:cherryitem",
+      "required": false
+    }
+  ]
+}

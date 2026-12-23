@@ -1,9 +1,11 @@
 // Opens a shop or selector chosen in a dialog option.
 // SVDialog 1.6 sends an option's command to the server and then jumps to the option's target.
-// The "end" target closes the dialog screen 500 ms later with Screen.onClose(), which also closes
-// any shop that opened in the meantime, so the player only saw the dialog close.
-// Dialog options call "dialogshop shop <id>" or "dialogshop selector <id>" instead, and the
-// shop opens after that fade-out. Entry-level commands (chatter) do not fade and keep openshop.
+// Our options target the empty "end" entry, which the client shows as a blank dialog box
+// (DialogScreen with no text) until something replaces it. Opening the shop a few ticks later
+// replaces that box with the shop screen. The delay was 20 ticks for a fade-out that 1.6 does not
+// do on this path (bytecode of DialogScreen.lambda$createOptionButtons$3 and
+// DialogManager.jumpToDialog: setScreen, no onClose), and it left the blank box on screen for a second.
+// Entry-level commands (chatter) close the dialog themselves and keep openshop.
 // The server knows which menu the player has open, so after each attempt it checks that the shop
 // is still open and tries again (up to DIALOG_SHOP_ATTEMPTS) when the dialog closed it.
 
@@ -17,7 +19,8 @@ let dialogShopDebug = (message) => {
 
 ServerEvents.commandRegistry((event) => {
   const { commands: Commands, arguments: Arguments } = event;
-  const delayTicks = 20;
+  const delayTicks = 4;
+  const retryTicks = 20;
   const checkTicks = 10;
 
   let hasMenuOpen = (player) => player.containerMenu != null && player.containerMenu !== player.inventoryMenu;
@@ -42,7 +45,7 @@ ServerEvents.commandRegistry((event) => {
         dialogShopDebug(`attempt ${attempt}: shop ${shopId} is open for ${name}`);
       } else if (attempt < DIALOG_SHOP_ATTEMPTS) {
         dialogShopDebug(`attempt ${attempt}: shop ${shopId} closed for ${name}, retrying`);
-        server.scheduleInTicks(delayTicks, () => tryOpen(server, name, command, shopId, attempt + 1));
+        server.scheduleInTicks(retryTicks, () => tryOpen(server, name, command, shopId, attempt + 1));
       } else {
         dialogShopDebug(`attempt ${attempt}: shop ${shopId} did not stay open for ${name}, giving up`);
       }

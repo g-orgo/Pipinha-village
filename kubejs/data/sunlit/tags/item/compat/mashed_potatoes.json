@@ -8,6 +8,10 @@
     {
       "id": "hearthandharvest:mashed_potatoes",
       "required": false
+    },
+    {
+      "id": "brewery:mashed_potatoes",
+      "required": false
     }
   ]
 }

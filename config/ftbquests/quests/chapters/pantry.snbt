@@ -26,15 +26,22 @@
 				id: "supplementaries:present_green"
 			}
 			id: "7D155FD0EFEEB5AC"
-			rewards: [{
-				count: 20
-				id: "2C7023C8330EF475"
-				item: {
-					count: 1
-					id: "sunrisegardening:weak_fertilizer"
+			rewards: [
+				{
+					count: 20
+					id: "2C7023C8330EF475"
+					item: {
+						count: 1
+						id: "sunrisegardening:weak_fertilizer"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "61A187F633DB0BF6"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [
 				{
@@ -67,14 +74,21 @@
 			}
 			id: "3EF57F71C1C786FE"
 			require_sequential_tasks: false
-			rewards: [{
-				id: "6517D1EFE1E30357"
-				item: {
-					count: 1
-					id: "sunrisegardening:gold_sprinkler"
+			rewards: [
+				{
+					id: "6517D1EFE1E30357"
+					item: {
+						count: 1
+						id: "sunrisegardening:gold_sprinkler"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "71D4F88EBB61662F"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [
 				{
@@ -106,15 +120,27 @@
 				id: "supplementaries:present_orange"
 			}
 			id: "2074A4FFF17266DB"
-			rewards: [{
-				count: 3
-				id: "761491DBA60727EF"
-				item: {
-					count: 1
-					id: "society:preserves_jar"
+			rewards: [
+				{
+					count: 3
+					id: "761491DBA60727EF"
+					item: {
+						count: 1
+						id: "society:preserves_jar"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "07673C1BFA105F53"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "6101BA38C9A0EBEC"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [
 				{
@@ -188,15 +214,27 @@
 				id: "supplementaries:present_yellow"
 			}
 			id: "43591809C1D493F5"
-			rewards: [{
-				count: 2
-				id: "7E7399293510698C"
-				item: {
-					count: 1
-					id: "minecraft:sniffer_egg"
+			rewards: [
+				{
+					count: 2
+					id: "7E7399293510698C"
+					item: {
+						count: 1
+						id: "minecraft:sniffer_egg"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "2C1E87E8A024BE36"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "02C58CD1330099E1"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [
 				{

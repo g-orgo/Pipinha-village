@@ -8,8 +8,8 @@
       "pt": "Seu Barco Voador"
     },
     "subtitle": {
-      "en": "From the first takeoff to the autopilot",
-      "pt": "Da primeira decolagem ao piloto automático"
+      "en": "Take care of your first boat and, at the end, build your own",
+      "pt": "Cuide do primeiro barco e, no fim, construa o seu"
     }
   },
   "quests": [
@@ -40,16 +40,18 @@
       "rewards": [],
       "lines": {
         "en": [
-          "In a &6Floating Islands&r world you start on the deck of a ready-made airship, parked over the void. This chapter teaches you to fly it and, step by step, to build better ones.",
+          "In a &6Floating Islands&r world you start on the deck of a ready-made airship, parked over the void. This chapter is about living with that first boat: what to adjust, in which order, and what to be careful with.",
           "The boat stands still like any building until you &6assemble&r it. That means you can look around, read and prepare everything without hurry.",
-          "&6You can improve the starting boat&r, just avoid drastic changes. It is not finished: the first challenge, better horizontal movement, is in &6Your Starting Boat&r, in the Welcome chapter.",
-          "Playing in another type of world? There is no starting boat there, but everything from \"Your Own Boat\" on works the same. The &6Artisan&r sells many of the parts."
+          "&6You can improve the starting boat&r, just avoid drastic changes. It is not finished, and the next quests go through what is missing, one adjustment at a time.",
+          "Playing in another type of world? There is no starting boat there, but everything from \"Your Own Boat\" on works the same. The &6Artisan&r sells many of the parts.",
+          "&e&lGo all the way to the last quest: a new boat.&r The pack has many workstations, and the first boat does not have room to split between them, the NPCs and your storage."
         ],
         "pt": [
-          "Num mundo de &6Ilhas Flutuantes&r você começa no convés de um barco voador pronto, parado sobre o vazio. Este capítulo ensina a pilotar e, passo a passo, a construir barcos melhores.",
+          "Num mundo de &6Ilhas Flutuantes&r você começa no convés de um barco voador pronto, parado sobre o vazio. Este capítulo é sobre lidar com esse primeiro barco: o que ajustar, em que ordem e onde tomar cuidado.",
           "O barco fica parado como uma construção qualquer até você &6montar&r ele. Ou seja: dá para olhar, ler e preparar tudo com calma.",
-          "&6Você pode melhorar o barco inicial&r, só evite mudanças drásticas. Ele não está completo: o primeiro desafio, melhorar o movimento horizontal, está em &6O Barco Inicial&r, no capítulo Welcome.",
-          "Está jogando em outro tipo de mundo? Lá não tem barco inicial, mas tudo a partir de \"Seu Próprio Barco\" funciona igual. A &6Artesã&r vende boa parte das peças."
+          "&6Você pode melhorar o barco inicial&r, só evite mudanças drásticas. Ele não está completo, e as próximas missões passam pelo que falta, um ajuste de cada vez.",
+          "Está jogando em outro tipo de mundo? Lá não tem barco inicial, mas tudo a partir de \"Seu Próprio Barco\" funciona igual. A &6Artesã&r vende boa parte das peças.",
+          "&e&lVá até a última missão da trilha: um barco novo.&r O modpack tem muitas bancadas, e no primeiro barco vai faltar espaço para dividir entre elas, os NPCs e o armazenamento."
         ]
       },
       "size": 2.0
@@ -58,8 +60,8 @@
       "key": "takeoff",
       "id": "6B4CB39CBABE4ECE",
       "icon": "simulated:physics_assembler",
-      "x": 2.5,
-      "y": 0,
+      "x": 0,
+      "y": -2.5,
       "deps": [
         "intro"
       ],
@@ -108,8 +110,8 @@
       "key": "wheel",
       "id": "7DBB40FA0AF5DF82",
       "icon": "simulated:steering_wheel",
-      "x": 5,
-      "y": 0,
+      "x": 2.5,
+      "y": -2.5,
       "deps": [
         "takeoff"
       ],
@@ -194,21 +196,260 @@
       }
     },
     {
-      "key": "own",
-      "id": "2D793334BF97DB15",
-      "icon": "simulated:honey_glue",
+      "key": "ladder",
+      "id": "113AAC3F15C0558D",
+      "icon": "minecraft:ladder",
+      "x": 2.5,
+      "y": 0,
+      "deps": [
+        "intro"
+      ],
+      "title": {
+        "en": "Room at the Top of the Ladder",
+        "pt": "Espaço no Topo da Escada"
+      },
+      "subtitle": {
+        "en": "The first adjustment",
+        "pt": "O primeiro ajuste"
+      },
+      "tasks": [
+        {
+          "id": "6E6C7FC78612C70A",
+          "title": {
+            "en": "Got it!",
+            "pt": "Entendi!"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "66F2EFDB65452868",
+          "item": "numismatics:bevel",
+          "count": 1
+        }
+      ],
+      "lines": {
+        "en": [
+          "On a moving boat, a ladder needs &6one extra empty block in front of its top&r. Without it, you keep bumping into that block as the boat moves, and you cannot get off the ladder.",
+          "The starting boat has this problem on the ladder to the upper platform. &aBreak the oak slab right in front of the last rung&r and leave the spot open.",
+          "The rule is the same for every ladder you place on any boat. Remember it when you plan the next ones.",
+          "These adjustments make the first boat good to live on, but do not stop at them. &6The last quest, a new boat, matters&r: there are many workstations in the pack, and here you will run out of room for them, the NPCs and the storage."
+        ],
+        "pt": [
+          "Num barco em movimento, a escada precisa de &6um espaço vazio a mais na frente do topo&r. Sem ele, você fica batendo naquele bloco conforme o barco se move e não consegue sair da escada.",
+          "O barco inicial tem esse problema na escada que leva à plataforma de cima. &aQuebre a laje de carvalho bem na frente do último degrau&r e deixe o lugar aberto.",
+          "A regra vale para toda escada que você colocar em qualquer barco. Lembre dela ao planejar as próximas.",
+          "Esses ajustes deixam o primeiro barco bom de usar, mas não pare neles. &6A última missão, o barco novo, é importante&r: o modpack tem muitas bancadas, e aqui vai faltar espaço para elas, os NPCs e o armazenamento."
+        ]
+      }
+    },
+    {
+      "key": "boosters",
+      "id": "1A536A624CDB9EF3",
+      "icon": "create:redstone_link",
+      "x": 5,
+      "y": 0,
+      "deps": [
+        "ladder"
+      ],
+      "title": {
+        "en": "Side Boosters",
+        "pt": "Propulsores Laterais"
+      },
+      "subtitle": {
+        "en": "The second adjustment: horizontal movement",
+        "pt": "O segundo ajuste: movimento horizontal"
+      },
+      "tasks": [
+        {
+          "id": "57D4902672E14333",
+          "item": "create:redstone_link"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "56B22394D2B429DB",
+          "item": "numismatics:bevel",
+          "count": 3
+        }
+      ],
+      "lines": {
+        "en": [
+          "The boat goes up, down and forward, but it turns slowly. This adjustment improves its &ahorizontal movement&r, using the &6Redstone Links&r that are already there.",
+          "They are &6inside the hull&r, below the wheel. When you turn it, the mechanism sends a signal through one of two links, one for each side of the turn.",
+          "The combinations: one side is &61 Oak Planks in the red slot&r, with the blue one empty. The other side is &61 Oak Planks in the blue slot&r, with the red one empty.",
+          "On each side of the boat, place a &6propeller&r with its own engine and, between the two, an &6Inverted Clutch&r. Next to the clutch goes a &6Redstone Link&r set to receive, with the combination of that side: the propeller only pushes when the wheel turns that way.",
+          "Turn the wheel and watch which link lights up before choosing the side of each propeller. The combination of &61 Lantern in the red slot&r is already taken: it is the engine lever.",
+          "Keep this mechanism in mind for the &6new boat at the end of the trail&r, the one with room for the workstations, the NPCs and the storage. There, copy it with other combinations, so that one boat does not answer to the wheel of the other."
+        ],
+        "pt": [
+          "O barco sobe, desce e vai para a frente, mas vira devagar. Este ajuste melhora o &amovimento horizontal&r dele, usando os &6Redstone Links&r que já estão lá.",
+          "Eles ficam &6dentro do casco&r, embaixo do timão. Quando você gira o timão, o mecanismo manda sinal por um de dois links, um para cada lado da curva.",
+          "As combinações: um lado é &61 Tábua de Carvalho no vermelho&r, com o azul vazio. O outro lado é &61 Tábua de Carvalho no azul&r, com o vermelho vazio.",
+          "Em cada lado do barco, ponha uma &6hélice&r com o motor dela e, entre os dois, uma &6Inverted Clutch&r. Encostado na embreagem vai um &6Redstone Link&r em modo receptor, com a combinação daquele lado: a hélice só empurra quando o timão vira para lá.",
+          "Gire o timão e veja qual link acende antes de escolher o lado de cada hélice. A combinação de &61 Lanterna no vermelho&r já está em uso: é a da alavanca do motor.",
+          "Guarde esse mecanismo para o &6barco novo do fim da trilha&r, o que vai ter espaço para as bancadas, os NPCs e o armazenamento. Lá, copie com outras combinações, para um barco não responder ao timão do outro."
+        ]
+      },
+      "size": 1.5
+    },
+    {
+      "key": "bonsai",
+      "id": "6DD63159C8FEADA2",
+      "icon": "bonsaitrees4:bonsaipot",
       "x": 7.5,
       "y": 0,
       "deps": [
-        "wheel"
+        "boosters"
+      ],
+      "title": {
+        "en": "Wood Without a Forest",
+        "pt": "Madeira Sem Floresta"
+      },
+      "subtitle": {
+        "en": "Your first source of money",
+        "pt": "Sua primeira fonte de dinheiro"
+      },
+      "tasks": [
+        {
+          "id": "21746E124E111B75",
+          "item": "bonsaitrees4:bonsaipot"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "75FDF8A3611CD469",
+          "item": "numismatics:bevel",
+          "count": 1
+        }
+      ],
+      "lines": {
+        "en": [
+          "Wood is essential: it goes into tools, workstations and every repair of the boat. &aIt is also your first source of money&r, because logs can be sold.",
+          "There is no room for a forest up here, so use a &6Bonsai Pot&r. It is made with 5 bricks in the shape of a pot and takes a single block of the deck.",
+          "Put soil, such as dirt, and a sapling in the pot. The tree grows small, right there. With an &6axe inside the pot&r, it harvests by itself.",
+          "Place more pots as you can: part of the wood goes into the boat, the rest becomes coins."
+        ],
+        "pt": [
+          "Madeira é essencial: vai em ferramentas, bancadas e em todo conserto do barco. &aEla também é a sua primeira fonte de dinheiro&r, porque troncos podem ser vendidos.",
+          "Aqui em cima não cabe uma floresta, então use um &6Bonsai Pot&r. Ele é feito com 5 tijolos em forma de vaso e ocupa um só bloco do convés.",
+          "Ponha no vaso um solo, como terra, e uma muda. A árvore cresce pequena, ali mesmo. Com um &6machado dentro do vaso&r, ele colhe sozinho.",
+          "Coloque mais vasos conforme puder: parte da madeira vai para o barco, o resto vira moeda."
+        ]
+      }
+    },
+    {
+      "key": "second_burner",
+      "id": "542F82177060FBA2",
+      "icon": "aeronautics:adjustable_burner",
+      "x": 10,
+      "y": 0,
+      "deps": [
+        "bonsai"
+      ],
+      "title": {
+        "en": "A Second Source of Heat",
+        "pt": "Uma Segunda Fonte de Calor"
+      },
+      "subtitle": {
+        "en": "Vertical movement, with care",
+        "pt": "Movimento vertical, com cuidado"
+      },
+      "tasks": [
+        {
+          "id": "120F5615681A051B",
+          "title": {
+            "en": "Got it!",
+            "pt": "Entendi!"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7C41822198BA3F39",
+          "item": "numismatics:bevel",
+          "count": 1
+        }
+      ],
+      "lines": {
+        "en": [
+          "The balloon of the starting boat has a single &6Hot Air Burner&r. It flies, but &athe balloon would need a second source of heat to reach 100%&r.",
+          "The adjustment is one more &6Hot Air Burner&r under the mouth of the balloon, next to the first one.",
+          "&e&lCareful with the ropes.&r They are what holds the balloon to the hull. If you release them to make room for this adjustment, &eyou can lose the balloon&r.",
+          "Try to do it without touching any rope. If there is no other way, park over an island first, release one at a time and tie it back before going to the next."
+        ],
+        "pt": [
+          "O balão do barco inicial tem um único &6Hot Air Burner&r. Ele voa, mas &ao balão precisaria de uma segunda fonte de calor para chegar a 100%&r.",
+          "O ajuste é mais um &6Hot Air Burner&r embaixo da boca do balão, ao lado do primeiro.",
+          "&e&lCuidado com as cordas.&r São elas que prendem o balão ao casco. Se você soltar as cordas para fazer esse ajuste, &epode acabar perdendo o balão&r.",
+          "Tente fazer sem mexer em nenhuma corda. Se não tiver outro jeito, pare antes sobre uma ilha, solte uma de cada vez e prenda de volta antes de ir para a próxima."
+        ]
+      }
+    },
+    {
+      "key": "boarding",
+      "id": "33E65AC107E76B5D",
+      "icon": "simulated:rope_connector",
+      "x": 12.5,
+      "y": 0,
+      "deps": [
+        "second_burner"
+      ],
+      "title": {
+        "en": "A Way Back Aboard",
+        "pt": "Um Jeito de Subir no Barco"
+      },
+      "subtitle": {
+        "en": "Before you leave it parked",
+        "pt": "Antes de deixar ele parado"
+      },
+      "tasks": [
+        {
+          "id": "7A66DDB86700CB30",
+          "title": {
+            "en": "Got it!",
+            "pt": "Entendi!"
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "2AB3C6EB299E9C13",
+          "item": "numismatics:bevel",
+          "count": 1
+        }
+      ],
+      "lines": {
+        "en": [
+          "The starting boat has no way up from the ground. Get off on an island, and the boat may end up out of reach, a few blocks above you.",
+          "&aCreate a way to climb aboard&r: a ladder on the side of the hull, ropes hanging down, a ramp, whatever suits you.",
+          "If it is a ladder, the rule of the first adjustment applies: &6one extra empty block in front of the top&r.",
+          "Test it with the boat parked close to an island, and only then go exploring."
+        ],
+        "pt": [
+          "O barco inicial não tem por onde subir a partir do chão. Você desce numa ilha, e ele pode acabar fora de alcance, alguns blocos acima.",
+          "&aCrie um jeito de subir nele&r: uma escada na lateral do casco, cordas penduradas, uma rampa, o que você preferir.",
+          "Se for escada, vale a regra do primeiro ajuste: &6um espaço vazio a mais na frente do topo&r.",
+          "Teste com o barco parado perto de uma ilha e só depois saia para explorar."
+        ]
+      }
+    },
+    {
+      "key": "own",
+      "id": "2D793334BF97DB15",
+      "icon": "simulated:honey_glue",
+      "x": 15,
+      "y": 0,
+      "deps": [
+        "boarding"
       ],
       "title": {
         "en": "Your Own Boat",
         "pt": "Seu Próprio Barco"
       },
       "subtitle": {
-        "en": "The starting one is your insurance",
-        "pt": "O inicial é o seu seguro"
+        "en": "The end of the trail",
+        "pt": "O final da trilha"
       },
       "tasks": [
         {
@@ -229,26 +470,26 @@
       ],
       "lines": {
         "en": [
-          "Time for a second boat. With it you can make mistakes: if it falls into the void, the first one still takes you home.",
+          "The first boat is adjusted, and it is still small. &6The pack has many workstations&r, and there is not enough room on it to split between them, the NPCs and the storage. It is time for a new boat.",
           "Build next to an island. Select all of it with &6Honey Glue&r (one click on each corner), place a &6Physics Assembler&r touching the hull and pull the lever. Whatever is out of the glue stays behind.",
           "The basic recipe: a closed balloon of &6Hot Air Envelope&r with a &6Hot Air Burner&r under it, an engine, a propeller and something to steer. Add a &6Skybound Anchor&r to keep it level.",
-          "Start small and light. Test near the ground, and only then cross the void."
+          "Plan the space for all of that, but start light and test near the ground before crossing the void. If something goes wrong, the first boat still takes you home."
         ],
         "pt": [
-          "Hora do segundo barco. Com ele você pode errar: se cair no vazio, o primeiro ainda leva você para casa.",
+          "O primeiro barco está ajustado, e continua pequeno. &6O modpack tem muitas bancadas&r, e nele falta espaço para dividir entre elas, os NPCs e o armazenamento. É hora de um barco novo.",
           "Construa ao lado de uma ilha. Selecione ele inteiro com &6Honey Glue&r (um clique em cada canto), encoste um &6Physics Assembler&r no casco e puxe a alavanca. O que ficar fora da cola fica para trás.",
           "A receita básica: um balão fechado de &6Hot Air Envelope&r com um &6Hot Air Burner&r embaixo, um motor, uma hélice e algo para virar. Ponha uma &6Âncora Celeste&r para manter nivelado.",
-          "Comece pequeno e leve. Teste perto do chão e só depois atravesse o vazio."
+          "Planeje o espaço para tudo isso, mas comece leve e teste perto do chão antes de atravessar o vazio. Se algo der errado, o primeiro barco ainda leva você para casa."
         ]
       },
-      "size": 1.5
+      "size": 2.0
     },
     {
       "key": "propellers",
       "id": "007C4A4A05C279ED",
       "icon": "aeronautics:propeller_bearing",
-      "x": 10,
-      "y": 0,
+      "x": 15,
+      "y": 2.5,
       "deps": [
         "own"
       ],
@@ -277,64 +518,20 @@
         "en": [
           "A &6Propeller Bearing&r spins what is attached to its front. With at least 2 sails there, it becomes a propeller and pushes the boat.",
           "More sails push better, and one more &6Portable Engine&r gives it the strength to spin. Reversing the rotation, or using a &6Wrench&r on the bearing, reverses the push.",
-          "Put the propellers in line with the center of the boat. One only on the side makes it spin, which is exactly what the next quest uses."
+          "Put the propellers in line with the center of the boat. One only on the side makes it spin, which is exactly what the &6Side Boosters&r of the first boat use."
         ],
         "pt": [
           "O &6Propeller Bearing&r gira o que estiver preso na frente dele. Com pelo menos 2 velas ali, vira uma hélice e empurra o barco.",
           "Mais velas empurram melhor, e mais um &6Portable Engine&r dá força para girar. Inverter a rotação, ou usar a &6Chave-inglesa&r no bearing, inverte o empurrão.",
-          "Ponha as hélices alinhadas com o centro do barco. Uma só na lateral faz ele rodar, e é justamente isso que a próxima missão usa."
+          "Ponha as hélices alinhadas com o centro do barco. Uma só na lateral faz ele rodar, e é justamente isso que os &6Propulsores Laterais&r do primeiro barco usam."
         ]
       }
-    },
-    {
-      "key": "boosters",
-      "id": "1A536A624CDB9EF3",
-      "icon": "create:redstone_link",
-      "x": 12.5,
-      "y": 0,
-      "deps": [
-        "propellers"
-      ],
-      "title": {
-        "en": "Side Boosters",
-        "pt": "Propulsores Laterais"
-      },
-      "subtitle": {
-        "en": "The first challenge",
-        "pt": "O primeiro desafio"
-      },
-      "tasks": [
-        {
-          "id": "57D4902672E14333",
-          "item": "create:redstone_link"
-        }
-      ],
-      "rewards": [
-        {
-          "id": "56B22394D2B429DB",
-          "item": "numismatics:bevel",
-          "count": 3
-        }
-      ],
-      "lines": {
-        "en": [
-          "Time to finish the first challenge of the starting boat: a propeller on each side, pushing only when the wheel turns that way.",
-          "The step by step and the &6combinations of the Redstone Links&r are in &6Your Starting Boat&r, in the Welcome chapter.",
-          "Want the same on your new boat? Copy the mechanism inside the hull, and use other combinations so that one boat does not answer to the wheel of the other."
-        ],
-        "pt": [
-          "Hora de concluir o primeiro desafio do barco inicial: uma hélice de cada lado, que só empurra quando o timão vira para lá.",
-          "O passo a passo e as &6combinações dos Redstone Links&r estão em &6O Barco Inicial&r, no capítulo Welcome.",
-          "Quer o mesmo no seu barco novo? Copie o mecanismo de dentro do casco e use outras combinações, para um barco não responder ao timão do outro."
-        ]
-      },
-      "size": 1.5
     },
     {
       "key": "altitude",
       "id": "5AFB032F4009F7F1",
       "icon": "simulated:altitude_sensor",
-      "x": 10,
+      "x": 12.5,
       "y": 2.5,
       "deps": [
         "propellers"
@@ -377,7 +574,7 @@
       "key": "hold",
       "id": "3648901C2C4BC350",
       "icon": "aeronautics:adjustable_burner",
-      "x": 12.5,
+      "x": 10,
       "y": 2.5,
       "deps": [
         "altitude"
@@ -422,10 +619,10 @@
       "key": "navigation",
       "id": "3C1098C6EE7B276C",
       "icon": "simulated:navigation_table",
-      "x": 15,
-      "y": 0,
+      "x": 12.5,
+      "y": 5,
       "deps": [
-        "boosters"
+        "propellers"
       ],
       "title": {
         "en": "Pointing the Way",
@@ -465,8 +662,8 @@
       "key": "autopilot",
       "id": "294F7F4305312611",
       "icon": "aeronautics:aviators_goggles",
-      "x": 17.5,
-      "y": 1.25,
+      "x": 10,
+      "y": 5,
       "deps": [
         "navigation",
         "hold"
@@ -540,21 +737,13 @@
       "lines": {
         "en": [
           "In a &6Floating Islands&r world you start on the deck of an airship. It is ready to fly: the &6Your Airship&r chapter explains how.",
-          "&6The boat is not finished.&r It goes up, down and forward, but it turns slowly. Your first challenge is to improve its &ahorizontal movement&r, using the &6Redstone Links&r that are already there.",
-          "They are &6inside the hull&r, below the wheel. When you turn it, the mechanism sends a signal through one of two links, one for each side of the turn.",
-          "The combinations: one side is &61 Oak Planks in the red slot&r, with the blue one empty. The other side is &61 Oak Planks in the blue slot&r, with the red one empty.",
-          "On each side of the boat, place a &6propeller&r with its own engine and, between the two, an &6Inverted Clutch&r. Next to the clutch goes a &6Redstone Link&r set to receive, with the combination of that side: the propeller only pushes when the wheel turns that way.",
-          "Turn the wheel and watch which link lights up before choosing the side of each propeller. The combination of &61 Lantern in the red slot&r is already taken: it is the engine lever.",
-          "&e&lAvoid drastic changes.&r Adding parts on the outside is fine. Taking apart the hull, the balloon, the engine or the mechanism can make the boat tip over or fall, and in Floating Islands there is only void between one island and the next. For bigger ideas, &abuild a second boat&r."
+          "&e&lAvoid drastic changes.&r Adding parts on the outside is fine. Taking apart the hull, the balloon, the engine or the mechanism can make the boat tip over or fall, and in Floating Islands there is only void between one island and the next. For bigger ideas, &abuild a second boat&r.",
+          "&e&lBeware of too many boats.&r Every boat or machine you assemble and set loose in the world keeps the piece of the world it is in &6loaded and running&r, even when you are far away, and takes that along as it moves. Each one weighs on the game all the time: &ado not leave 20 of them active at once&r. Disassemble the ones you are not using."
         ],
         "pt": [
           "Num mundo de &6Ilhas Flutuantes&r você começa no convés de um barco voador. Ele está pronto para voar: o capítulo &6Seu Barco Voador&r explica como.",
-          "&6O barco não está completo.&r Ele sobe, desce e vai para a frente, mas vira devagar. Seu primeiro desafio é melhorar o &amovimento horizontal&r dele, usando os &6Redstone Links&r que já estão lá.",
-          "Eles ficam &6dentro do casco&r, embaixo do timão. Quando você gira o timão, o mecanismo manda sinal por um de dois links, um para cada lado da curva.",
-          "As combinações: um lado é &61 Tábua de Carvalho no vermelho&r, com o azul vazio. O outro lado é &61 Tábua de Carvalho no azul&r, com o vermelho vazio.",
-          "Em cada lado do barco, ponha uma &6hélice&r com o motor dela e, entre os dois, uma &6Inverted Clutch&r. Encostado na embreagem vai um &6Redstone Link&r em modo receptor, com a combinação daquele lado: a hélice só empurra quando o timão vira para lá.",
-          "Gire o timão e veja qual link acende antes de escolher o lado de cada hélice. A combinação de &61 Lanterna no vermelho&r já está em uso: é a da alavanca do motor.",
-          "&e&lEvite mudanças drásticas.&r Acrescentar peças por fora é tranquilo. Já desmontar o casco, o balão, o motor ou o mecanismo pode fazer o barco tombar ou cair, e nas Ilhas Flutuantes só existe vazio entre uma ilha e outra. Para ideias maiores, &aconstrua um segundo barco&r."
+          "&e&lEvite mudanças drásticas.&r Acrescentar peças por fora é tranquilo. Já desmontar o casco, o balão, o motor ou o mecanismo pode fazer o barco tombar ou cair, e nas Ilhas Flutuantes só existe vazio entre uma ilha e outra. Para ideias maiores, &aconstrua um segundo barco&r.",
+          "&e&lCuidado com barcos demais.&r Todo barco ou máquina que você monta e solta no mundo mantém &6carregado e funcionando&r o pedaço do mundo onde está, mesmo com você longe, e leva isso junto quando anda. Cada um pesa no jogo o tempo todo: &anão deixe 20 deles ativos ao mesmo tempo&r. Desmonte os que não estiver usando."
         ]
       }
     },

@@ -8,6 +8,10 @@
     {
       "id": "farm_and_charm:kernels",
       "required": false
+    },
+    {
+      "id": "hearthandharvest:corn_kernels",
+      "required": false
     }
   ]
 }

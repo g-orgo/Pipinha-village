@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bakery:chocolate_cake",
+      "required": false
+    },
+    {
+      "id": "hearthandharvest:chocolate_cake",
+      "required": false
+    }
+  ]
+}

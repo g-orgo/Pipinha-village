@@ -8,6 +8,10 @@
     {
       "id": "brewinandchewin:vodka",
       "required": false
+    },
+    {
+      "id": "culturaldelights:vodka",
+      "required": false
     }
   ]
 }

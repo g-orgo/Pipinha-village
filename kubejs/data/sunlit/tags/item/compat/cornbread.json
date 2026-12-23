@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "hauntedharvest:cornbread",
+      "required": false
+    },
+    {
+      "id": "hearthandharvest:corn_bread",
+      "required": false
+    }
+  ]
+}

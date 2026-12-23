@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "hearthandharvest:blueberry_pie",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:blueberry_pie",
+      "required": false
+    }
+  ]
+}

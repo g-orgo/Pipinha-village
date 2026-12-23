@@ -3954,6 +3954,9 @@
 	task.7BD0C730204A4D8B.title: "{ftbquests.chapter.companheiros.quest4520DD204F2E7E17.task.title}"
 	task.7C53BC5C1C7F744E.title: "{ftbquests.chapter.companheiros.quest42FA42470529C95D.task.title}"
 	task.7DD0803450B0D638.title: "{ftbquests.chapter.companheiros.quest1641FE6C605599E4.task.title}"
+	reward_table.2C5A7E19D3B4F601.title: "{ftbquests.reward_table.quest_snack_food.title}"
+	reward_table.3B6D8F2A4E5C7012.title: "{ftbquests.reward_table.quest_snack_drink.title}"
+	reward_table.4C7E9A3B5F6D8123.title: "{ftbquests.reward_table.quest_cosmetic.title}"
 	chapter.3C166D8FCD6D9E53.chapter_subtitle: ["{ftbquests.chapter.airship.subtitle0}"]
 	chapter.3C166D8FCD6D9E53.title: "{ftbquests.chapter.airship.title}"
 	quest.007C4A4A05C279ED.quest_desc: [
@@ -3972,6 +3975,17 @@
 	]
 	quest.1054CB999456CCF0.quest_subtitle: "{ftbquests.chapter.airship.quest1054CB999456CCF0.subtitle}"
 	quest.1054CB999456CCF0.title: "{ftbquests.chapter.airship.quest1054CB999456CCF0.title}"
+	quest.113AAC3F15C0558D.quest_desc: [
+		"{ftbquests.chapter.airship.quest113AAC3F15C0558D.description1}"
+		""
+		"{ftbquests.chapter.airship.quest113AAC3F15C0558D.description2}"
+		""
+		"{ftbquests.chapter.airship.quest113AAC3F15C0558D.description3}"
+		""
+		"{ftbquests.chapter.airship.quest113AAC3F15C0558D.description4}"
+	]
+	quest.113AAC3F15C0558D.quest_subtitle: "{ftbquests.chapter.airship.quest113AAC3F15C0558D.subtitle}"
+	quest.113AAC3F15C0558D.title: "{ftbquests.chapter.airship.quest113AAC3F15C0558D.title}"
 	quest.1A3FE281E3344D60.quest_desc: [
 		"{ftbquests.chapter.airship.quest1A3FE281E3344D60.description1}"
 		""
@@ -3980,6 +3994,8 @@
 		"{ftbquests.chapter.airship.quest1A3FE281E3344D60.description3}"
 		""
 		"{ftbquests.chapter.airship.quest1A3FE281E3344D60.description4}"
+		""
+		"{ftbquests.chapter.airship.quest1A3FE281E3344D60.description5}"
 	]
 	quest.1A3FE281E3344D60.quest_subtitle: "{ftbquests.chapter.airship.quest1A3FE281E3344D60.subtitle}"
 	quest.1A3FE281E3344D60.title: "{ftbquests.chapter.airship.quest1A3FE281E3344D60.title}"
@@ -3989,6 +4005,12 @@
 		"{ftbquests.chapter.airship.quest1A536A624CDB9EF3.description2}"
 		""
 		"{ftbquests.chapter.airship.quest1A536A624CDB9EF3.description3}"
+		""
+		"{ftbquests.chapter.airship.quest1A536A624CDB9EF3.description4}"
+		""
+		"{ftbquests.chapter.airship.quest1A536A624CDB9EF3.description5}"
+		""
+		"{ftbquests.chapter.airship.quest1A536A624CDB9EF3.description6}"
 	]
 	quest.1A536A624CDB9EF3.quest_subtitle: "{ftbquests.chapter.airship.quest1A536A624CDB9EF3.subtitle}"
 	quest.1A536A624CDB9EF3.title: "{ftbquests.chapter.airship.quest1A536A624CDB9EF3.title}"
@@ -4018,6 +4040,17 @@
 	]
 	quest.2D793334BF97DB15.quest_subtitle: "{ftbquests.chapter.airship.quest2D793334BF97DB15.subtitle}"
 	quest.2D793334BF97DB15.title: "{ftbquests.chapter.airship.quest2D793334BF97DB15.title}"
+	quest.33E65AC107E76B5D.quest_desc: [
+		"{ftbquests.chapter.airship.quest33E65AC107E76B5D.description1}"
+		""
+		"{ftbquests.chapter.airship.quest33E65AC107E76B5D.description2}"
+		""
+		"{ftbquests.chapter.airship.quest33E65AC107E76B5D.description3}"
+		""
+		"{ftbquests.chapter.airship.quest33E65AC107E76B5D.description4}"
+	]
+	quest.33E65AC107E76B5D.quest_subtitle: "{ftbquests.chapter.airship.quest33E65AC107E76B5D.subtitle}"
+	quest.33E65AC107E76B5D.title: "{ftbquests.chapter.airship.quest33E65AC107E76B5D.title}"
 	quest.3648901C2C4BC350.quest_desc: [
 		"{ftbquests.chapter.airship.quest3648901C2C4BC350.description1}"
 		""
@@ -4038,6 +4071,17 @@
 	]
 	quest.3C1098C6EE7B276C.quest_subtitle: "{ftbquests.chapter.airship.quest3C1098C6EE7B276C.subtitle}"
 	quest.3C1098C6EE7B276C.title: "{ftbquests.chapter.airship.quest3C1098C6EE7B276C.title}"
+	quest.542F82177060FBA2.quest_desc: [
+		"{ftbquests.chapter.airship.quest542F82177060FBA2.description1}"
+		""
+		"{ftbquests.chapter.airship.quest542F82177060FBA2.description2}"
+		""
+		"{ftbquests.chapter.airship.quest542F82177060FBA2.description3}"
+		""
+		"{ftbquests.chapter.airship.quest542F82177060FBA2.description4}"
+	]
+	quest.542F82177060FBA2.quest_subtitle: "{ftbquests.chapter.airship.quest542F82177060FBA2.subtitle}"
+	quest.542F82177060FBA2.title: "{ftbquests.chapter.airship.quest542F82177060FBA2.title}"
 	quest.5AFB032F4009F7F1.quest_desc: [
 		"{ftbquests.chapter.airship.quest5AFB032F4009F7F1.description1}"
 		""
@@ -4060,6 +4104,17 @@
 	]
 	quest.6B4CB39CBABE4ECE.quest_subtitle: "{ftbquests.chapter.airship.quest6B4CB39CBABE4ECE.subtitle}"
 	quest.6B4CB39CBABE4ECE.title: "{ftbquests.chapter.airship.quest6B4CB39CBABE4ECE.title}"
+	quest.6DD63159C8FEADA2.quest_desc: [
+		"{ftbquests.chapter.airship.quest6DD63159C8FEADA2.description1}"
+		""
+		"{ftbquests.chapter.airship.quest6DD63159C8FEADA2.description2}"
+		""
+		"{ftbquests.chapter.airship.quest6DD63159C8FEADA2.description3}"
+		""
+		"{ftbquests.chapter.airship.quest6DD63159C8FEADA2.description4}"
+	]
+	quest.6DD63159C8FEADA2.quest_subtitle: "{ftbquests.chapter.airship.quest6DD63159C8FEADA2.subtitle}"
+	quest.6DD63159C8FEADA2.title: "{ftbquests.chapter.airship.quest6DD63159C8FEADA2.title}"
 	quest.7DBB40FA0AF5DF82.quest_desc: [
 		"{ftbquests.chapter.airship.quest7DBB40FA0AF5DF82.description1}"
 		""
@@ -4071,23 +4126,18 @@
 	]
 	quest.7DBB40FA0AF5DF82.quest_subtitle: "{ftbquests.chapter.airship.quest7DBB40FA0AF5DF82.subtitle}"
 	quest.7DBB40FA0AF5DF82.title: "{ftbquests.chapter.airship.quest7DBB40FA0AF5DF82.title}"
+	task.120F5615681A051B.title: "{ftbquests.chapter.airship.quest542F82177060FBA2.task.120F5615681A051B.title}"
 	task.34696287615BF49E.title: "{ftbquests.chapter.airship.quest7DBB40FA0AF5DF82.task.34696287615BF49E.title}"
 	task.34EF98978F7FE848.title: "{ftbquests.chapter.airship.quest1A3FE281E3344D60.task.34EF98978F7FE848.title}"
 	task.550EA6712632D378.title: "{ftbquests.chapter.airship.quest6B4CB39CBABE4ECE.task.550EA6712632D378.title}"
+	task.6E6C7FC78612C70A.title: "{ftbquests.chapter.airship.quest113AAC3F15C0558D.task.6E6C7FC78612C70A.title}"
+	task.7A66DDB86700CB30.title: "{ftbquests.chapter.airship.quest33E65AC107E76B5D.task.7A66DDB86700CB30.title}"
 	quest.120280F520EC62E2.quest_desc: [
 		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description1}"
 		""
 		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description2}"
 		""
 		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description3}"
-		""
-		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description4}"
-		""
-		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description5}"
-		""
-		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description6}"
-		""
-		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description7}"
 	]
 	quest.120280F520EC62E2.quest_subtitle: "{ftbquests.chapter.welcome.quest120280F520EC62E2.subtitle}"
 	quest.120280F520EC62E2.title: "{ftbquests.chapter.welcome.quest120280F520EC62E2.title}"

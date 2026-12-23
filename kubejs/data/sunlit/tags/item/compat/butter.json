@@ -8,6 +8,14 @@
     {
       "id": "youkaishomecoming:butter",
       "required": false
+    },
+    {
+      "id": "culturaldelights:butter",
+      "required": false
+    },
+    {
+      "id": "hearthandharvest:butter",
+      "required": false
     }
   ]
 }

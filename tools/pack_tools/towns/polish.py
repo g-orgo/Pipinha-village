@@ -259,35 +259,6 @@ def rule_chests(g):
             STATS['bau_em_movel_removido'] += 1
 
 
-def rule_loot_cap(g, outdoor):
-    """no maximo 2 containers com loot por parte/andar (3 se o andar for maior),
-    2026-10-09 pedido do dono: bau/barril de verdade primeiro, ordem fixa por
-    posicao para nao variar entre rebuilds. Parques e ruas ficam como estao."""
-    if outdoor:
-        return
-    found = []
-    for y, z, x in cells(g):
-        e = g.entry(y, z, x)
-        if not e or 'loot' not in e:
-            continue
-        o = g.opts(y, z, x)
-        if len(o) != 1:
-            continue
-        i = bid(o[0])
-        prio = 0 if re.search(r'chest$|barrel$', i) else (1 if re.search(r'fridge|freezer', i) else 2)
-        found.append((prio, y, z, x))
-    if len(found) <= 2:
-        return
-    keep_n = 3 if len(found) > 6 else 2
-    for _, y, z, x in sorted(found)[keep_n:]:
-        e = dict(g.entry(y, z, x))
-        e.pop('loot', None)
-        e.pop('char', None)
-        note('loot_cortado', g.b(y, z, x))
-        g.put_entry(y, z, x, e)
-        STATS['loot_cortado'] += 1
-
-
 def _fridge_want(g, y, z, x, cur):
     """lado da parede para as costas da geladeira (facing = costas): o atual se a
     parede estiver atras e a frente livre; senao um lado com parede atras e frente
@@ -2100,7 +2071,6 @@ def main():
             rule_walkway_clutter(g)
         if name in ladder_ctx:
             rule_floor_ladder(g, ladder_ctx[name], cellar_grid)
-        rule_loot_cap(g, outdoor)
         if name.startswith('sunlit:parks/'):
             rule_park_ground(g)
         if name in RETOUCH:

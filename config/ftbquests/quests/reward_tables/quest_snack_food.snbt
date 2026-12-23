@@ -1,0 +1,19 @@
+{
+	id: "2C5A7E19D3B4F601"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{ id: "12285BFA9F75D241", item: { count: 1, id: "minecraft:cookie" } }
+		{ id: "70A05F1548798887", item: { count: 1, id: "farmersdelight:sweet_berry_cookie" } }
+		{ id: "3D66F7359E14C3CF", item: { count: 1, id: "farmersdelight:honey_cookie" } }
+		{ id: "5BD5F8F7150B666D", item: { count: 1, id: "farmersrespite:green_tea_cookie" } }
+		{ id: "557C826D47114AF8", item: { count: 1, id: "vintagedelight:oatmeal_cookie" } }
+		{ id: "725B673A5F6CB1AE", item: { count: 1, id: "snowyspirit:gingerbread_cookie" } }
+		{ id: "170C953BF8BBB9BE", item: { count: 1, id: "culturaldelights:popcorn" } }
+		{ id: "570003D6EA355354", item: { count: 1, id: "hauntedharvest:candy_corn" } }
+		{ id: "5299C619CBB218B4", item: { count: 1, id: "hearthandharvest:cotton_candy" } }
+		{ id: "5FA7FBF2EDF5D46E", item: { count: 1, id: "bakery:toast" } }
+		{ id: "10E4AB61E78093E9", item: { count: 1, id: "minecraft:sweet_berries" } }
+		{ id: "039B24466715815B", item: { count: 1, id: "minecraft:melon_slice" } }
+	]
+}

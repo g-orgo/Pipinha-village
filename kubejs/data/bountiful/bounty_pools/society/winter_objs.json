@@ -13,7 +13,7 @@
 		},
 		"winter_cinnamonitem": {
 			"type": "minecraft:item",
-			"content": "pamhc2trees:cinnamonitem",
+			"content": "culturaldelights:cinnamon",
 			"rarity": "UNCOMMON",
 			"weightMult": 0.5,
 			"amount": {

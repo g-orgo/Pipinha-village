@@ -17,7 +17,7 @@ O pacote de distribuição passou a ser `Modpack.zip` na raiz da instância. Nã
 Culturas sazonais ficavam como "Cannot grow" fora de estação e deixavam vãos nas hortas. Só entram culturas que crescem em qualquer estação e nada bloqueado no pack. Detalhes em `conventions.md`, seção Cidades.
 
 #### 2026-10-09: pouco loot por andar
-Muitos baús em cada andar deixavam as cidades cheias de loot sem sentido. No máximo 2 containers com loot por andar (3 em andar grande), baú ou barril primeiro.
+Muitos baús em cada andar deixavam as cidades cheias de loot sem sentido. No máximo 2 containers com loot por andar (3 em andar grande), baú ou barril primeiro. **Substituída em 2026-12-22** (todo container gerado tem loot).
 
 #### 2026-10-09: terracota e concreto em pó fora das cidades
 Terracota criava um "mar de rosa" sem variação, e o concreto em pó faz a casa desmoronar ao gerar. Toda terracota vira concreto com cor sorteada, e o concreto em pó nunca entra nas cidades.
@@ -218,7 +218,7 @@ Cada árvore com Especialidade ganhou um ponto (limite e nível) por nó novo. F
 Carvão e carvão vegetal servem um no lugar do outro em toda receita que pede um deles, e o mesmo vale para os blocos. Gelo e cubo de gelo valem um pelo outro só em comidas e bebidas. Construção, congeladores e compactação continuam como estavam. Saídas não mudam. Carvão vegetal continua sem preço de venda, para não dar lucro fácil com tronco.
 
 Grupos e tags em `kubejs/server_scripts/recipes/normalizeEquivalentItems.js`. Receitas sem schema no KubeJS 6 têm o JSON reescrito, porque `replaceInput` não age nelas. **A portar.**
-**Ainda em aberto:** `normalizeDuplicateItems.js` usa só `replaceInput`, então os grupos não valem nas receitas de mods sem schema.
+Desde 2026-12-22 `normalizeDuplicateItems.js` também reescreve o JSON das receitas sem schema (ver o registro de 2026-12-22 sobre comida e bebida duplicada).
 
 #### 2026-11-10: só inglês (EUA) e português (Brasil) na lista de idiomas (`sunlit_langfilter`)
 A tela de idiomas mostra só `en_us` e `pt_br`. O mixin `LanguageManagerMixin` filtra o retorno de `LanguageManager.extractLanguages`. Os arquivos de tradução dos mods ficam nos jars. Mixin só no cliente. **A portar.**
@@ -448,6 +448,14 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
   - Tela Criar Mundo (`worldCreationLock.js`): fora do criativo o botão Tipo de Mundo alterna Padrão e Ilhas Flutuantes; escolher Ilhas seleciona o perfil `pipinha_ilhas` (`GuiLCConfig.selectProfile`), sair dele limpa a escolha. O reset ao sair do criativo passou a limpar também `Config.profileFromClient` (só a tela era limpa e o perfil escolhido no criativo seguia para o mundo).
   - Kit e loja: no lugar do "skybound anchor" vai o Gyroscopic Propeller Bearing do Aeronautics, o bloco que nivela o barco (opção recomendada, escolhida sem resposta do dono). `islandStartKit.js` dá 3 levitite e 1 bearing no primeiro login em mundo de ilhas (stage `pipinha_ilhas_kit`, log `[islandkit]` com a altura do chão sob o jogador). A Artesã já vendia o bearing por 4 cogs (256) e passou a vender levitite por 1 coroa (512): pela cascata da loja (8 pós de end stone, 4 pepitas de zinco, 2 etapas de mistura aquecida e a cristalização) dá ~420, arredondado para cima pelo acesso ao End.
 - **Reverter**: apagar `moonlight-global-datapacks/pipinha_ilhas` (mundo de ilhas já criado deixa de abrir), `config/lostcities/profiles/pipinha_ilhas.json`, `islandStartKit.js`, a troca de `librarian_aeronautics_levitite` e voltar o `worldCreationLock.js`.
+
+#### 2026-12-22: campo sem vilinhas do Lost Cities, só casa solta rara (pedido do dono)
+- **Pedido**: "Só quero que as cidades gigantes [...] sejam construções do lost cities, do contrário até pode haver uma casa ou outra perdida [...], mas não bairros, casinhas, vilinhas".
+- **Achado**: o `scattered` do `sunlit:towns` tinha áreas de 7x7 chunks, chance 0.7 (x2.5 no `sunlit_cozy`) e `weightnone` 25: ~89% das áreas de 112 blocos ganhavam uma estrutura, quase metade delas grupos (multibuildings `multi_farmhouse1`, `multi_cabin1..3`, `multi_campsite1`, `multi_porto`, `fazenda_grande`). Regra conferida no `gen/Scattered.java` do LC 8.4.6 (CFR): uma estrutura no máximo por área, sorteio `nextFloat() < chance * scatteredChanceMultiplier`, depois peso contra `weightnone`.
+- **Decisão**: a lista fica só com as 6 casas de 1 chunk (`scattered_cabin_1..3`, `scattered_treehouse_1`, `scattered_foodtruck_1`, `villager_1`), áreas de 24x24 chunks, chance 0.15 e `weightnone` 0. No Padrão dá 37,5% por área de 384 blocos (uma casa a cada ~630 blocos em média); nas Ilhas Flutuantes 15% por área, só quando o ponto cai em ilha. Os perfis não mudaram. Os grupos continuam dentro das cidades (citystyles). Substitui o "casas isoladas ficaram como estão" do registro de 2026-12-16 (cidades raras).
+- **Ferramenta**: `tools/pack_tools/towns/countryside.py` (com `--check`), no pipeline depois do `complexes.py` e do `cozy_expansion.py`, que voltam a pôr grupos na lista.
+- **Saves**: vale para chunks novos. O que já foi gerado fica; uma estrutura cortada na borda do território já explorado pode ficar pela metade, porque a grade de áreas mudou.
+- **Reverter**: restaurar pelo git `moonlight-global-datapacks/sunlit_towns/data/sunlit/lostcities/worldstyles/towns.json` e tirar o `countryside.py` do pipeline.
 
 ## Anotações
 
@@ -847,6 +855,129 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Diagnóstico**: cada claim grava no log `[autoclaim] x, z claimed by <bloco> (<motivo>)`.
 - **Verificação**: `run_auto_claim.sh` sem falhas, com 13 casos novos. Nada foi visto no jogo.
 
+#### 2026-12-21: crash do Better Caves no Lost City e spawn em mundo Superflat (relato do dono)
+- **Relato**: "Outro crash..." ao criar/abrir o mundo "Construção"; o mesmo crash tinha ocorrido em 2026-12-19 20:19 ao criar esse mundo (UUID `888fdee5-cb8c-47f9-99a8-80a7bd0404fc`), e em 2026-12-21 11:56:58 com o UUID `86d3ab3b-4d64-4ae6-88a8-779730f9db3a`.
+- **Causa**: "Construção" é Superflat (`minecraft:flat`, bioma `minecraft:plains`). O Biome Spawn Point 4.1 sorteia um bioma de `config/serilum/biomespawnpoint.json` (`minecraft:cherry_grove` entre eles) e procura a primeira dimensão que o gere; sem `cherry_grove` no overworld flat, encontrou em `lostcities:lostcity` e foi gerar chunk lá no `findSpawnPos`. O `dimension_type` do Lost City tem `min_y: 0`, mas usa o `multi_noise` do overworld; o `add_carvers.json` do Better Caves adiciona `bettercaves:better_cave` (`bottom_y: -63`) em `#minecraft:is_overworld`, então o `CarvingMask.set` estourou `IndexOutOfBoundsException: bitIndex < 0: -1792` (y=-7). O Distant Horizons também enfileirava chunks do Lost City. O "crash" de 11:27 na tela de título foi outro caso (RAM em 95%, `kill-ram-98`, ver `erros-comuns.md`).
+- **Decisão**: addon próprio `custom-mods/pipinha_lostcityfix`, jar `pipinha_lostcityfix-1.0.0.jar` (`modId=pipinha_lostcityfix`, 1.0.0, ambos os lados; depende de `neoforge` 21.1+, `minecraft` 1.21.1, e `ordering AFTER` de `bettercaves` e `biomespawnpoint`). Dois mixins: `BetterCavesWorldCarverMixin` cancela `BetterCavesWorldCarver.carve` com `false` quando `chunk.getMinBuildHeight() > -63` (dimensões mais rasas que o fundo configurado do Better Caves; o overworld tem `min_y=-64` e não muda); `BiomeSpawnPointMixin` remove `lostcities:lostcity` do retorno de `Util.getDimensionKeysOverworldFirst`, então num mundo flat o spawn fica no overworld com um bioma que exista lá (por exemplo `minecraft:plains`) em vez de ir para o Lost City. O Lost City continua no pack, sem mudar `dimension_type` nem save.
+- **Menu inicial / textos**: sem linha no changelog, README ou READ_FIRST; é correção interna de compatibilidade, sem item ou efeito novo para o jogador. Nenhum outro jar saiu ou trocou de versão; 9 jars adicionados pelo dono no worktree em 2026-12-19 a 2026-12-21 e 6 desativados ainda estão fora deste registro (pendentes de protocolo do dono).
+- **Verificação**: `unzip -t` ok; `META-INF/neoforge.mods.toml` conferido contra os ids e versões de Better Caves (`bettercaves`, `1.21.1-NeoForge-3.1.7`) e Biome Spawn Point (`biomespawnpoint`, `4.1`); `python3 -I tools/modcheck/ranges.py mods 21.1.265` só acusa 3 mods já existentes (`ConstructionWandsRevived`, `labels`, `sophisticatedbackpacks`); `python3 -I tools/modcheck/mixscan.py mods` não acusa o addon (os 12 jars com aviso são anteriores); bytecode dos alvos conferido por `javap` (`BetterCavesWorldCarver.carve` e `Util.getDimensionKeysOverworldFirst`, cujo retorno é `ArrayList` mutável, e `pickSpawnBiome` pula bioma sem dimensão válida). Nada foi visto no jogo.
+- **Reverter**: apagar `mods/pipinha_lostcityfix-1.0.0.jar` e `custom-mods/pipinha_lostcityfix/`; tirar a linha do TSV e voltar as contagens e este registro pelo git. O crash volta ao gerar carver do Better Caves em Lost City ou ao abrir mundo Superflat sem o bioma escolhido no overworld.
+
+#### 2026-12-22: moradores sem distância mínima entre si (pedido do dono)
+
+- **Pedido**: "Eu não quero mínimo de distância entre os npcs da vila. Todos devem poder dividir o mesmo teto."
+- **Antes**: a morada (`society:villager_home`) só era aceita sem nenhum NPC do Easy NPC num cubo de 4 blocos em volta ("Esta casa está muito próxima de outro aldeão!"), regra herdada da 1.20.1. Depois do spawn a casa se ligava ao primeiro NPC achado num raio de 2 blocos.
+- **Decisão**: sem distância mínima. `villagerHomeMechanics.js` guarda os UUIDs dos moradores que já estavam em volta antes do spawn e liga a casa só ao NPC novo; se nenhum NPC novo aparecer, a colocação é cancelada com a mensagem de erro genérica (log `[villagerHome] ... placed <tipo> home, N villager(s) already nearby, M new`). A descrição da morada nos 6 idiomas troca "não pode ser colocada perto de outros aldeões" por "vários aldeões podem dividir a mesma casa". A chave `society.villager_home.too_close` fica nos langs, sem uso.
+- **Verificação**: `tools/pack_tools/js_harness/run_villager_home.sh` com o caso novo (casa ao lado de outro morador), 14 casos ok no Rhino 2101.
+- **Reverter**: voltar `villagerHomeMechanics.js`, os 6 langs e o teste pelo git.
+
+#### 2026-12-22: todo container gerado tem loot
+- **Pedido**: "Tem estruturas que eu entro que nem tem itens, são vários baús e cabinets com nada dentro... temos um script limitador de loot chests, mas vamos removê-lo. Todos os containers gerados devem ter coisas dentro, seguindo aquelas regrinhas que já temos de seguir o contexto."
+- **Antes**: `townCapLoot` (`sunlitTownsLife.js`) tirava a tabela de loot dos containers além de 2 ou 3 por andar, na geração e no retrofit de cada chunk; o `polish.py` (`rule_loot_cap`) já gerava o datapack das cidades assim, e estruturas de outros mods traziam móveis sem tabela.
+- **Decisão**: o limitador saiu (script, `polish.py` e a checagem do `validate.py`). `loot/emptyContainerLoot.js` dá tabela pelo contexto a todo container vazio e sem tabela (regras em `conventions.md`, seção Cidades), com marca persistente por container para não reencher baú saqueado. Chunk com claim, container colocado por jogador e plot do Sable ficam de fora.
+- **Efeito em mundo existente**: o retrofit confere cada chunk do overworld carregado; um container que o jogador já tinha esvaziado fora de claim, antes desta mudança, reenche uma vez.
+- **Reverter**: apagar `emptyContainerLoot.js` e voltar `sunlitTownsLife.js`, `polish.py` e `validate.py` pelo git (a marca nos containers fica inerte).
+
+#### 2026-12-22: ícones das tooltips com fonte própria, sem depender de resource pack
+- **Pedido**: a moeda da tooltip voltou a ser um ponto com uma textura nova, e "isso não deve acontecer de jeito algum".
+- **Causa**: o `Extra Flowery GUI.zip` traz a própria `minecraft:font/nonlatin_european.png` e está acima do `SocietyCoins.zip`; a mescla de 2026-11-18 só valia enquanto a folha certa fosse a mais alta.
+- **Decisão**: provider bitmap dos 29 ícones em `kubejs/assets/minecraft/font/default.json`, textura `kubejs/assets/society/textures/font/pipinha_icons.png`, gerados por `tools/pack_tools/build_font_icons.py`. O `merge_font_icons.py` e a folha mesclada do `SocietyCoins.zip` ficam como estavam (só mudam o estilo dos outros glifos).
+- **Reverter**: apagar os dois arquivos gerados.
+
+#### 2026-12-22: terminal de crafting do Tom's volta ao visual do mod (pedido do dono)
+- **Pedido**: remover a textura padronizada do Excalibur no crafting terminal.
+- **Decisão**: saem de `kubejs/assets/toms_storage/` o `models/block/crafting_terminal.json` e as texturas `crafting_terminal_front/side/back.png`; o bloco e o item usam o modelo e a frente do `toms_storage-1.21-2.4.2.jar`. Substitui a decisão de 2026-12-05.
+- **Efeito**: as constantes do `TerminalGrid` do `pipinha_cinematic_toms` foram medidas sobre a frente do Excalibur; o mod está `.disabled` junto com o Cinematic Interaction. Se voltar, medir de novo sobre a frente do jar.
+- **Reverter**: restaurar os 4 arquivos pelo git.
+
+#### 2026-12-22: cosmético em qualquer baú de loot (pedido do dono)
+- **Pedido**: "Quero que uma probabilidade bacana dos baús drope um cosmético." Em seguida: "Não apenas do simple hats, quero todos os tipos de roupas, cosméticos, acessórios, anéis... tudo, tudo que seja equipável no curio ou no cosmetics armors."
+- **Antes**: o cosmético (retalho ou saco de chapéu do Simple Hats) só saía para quem tinha metade da árvore de profissão (decisão de 2026-12-16).
+- **Decisão**: `CHEST_RULES.cosmeticChance = 0.3` em `loot/chestRulesLoot.js`: qualquer baú de loot com 9 slots ou mais tem 30% de chance de um cosmético; quem tem metade da árvore continua ganhando sempre. Cosmético = todo item que o `CuriosApi.getItemStackSlots(stack, level)` aceita em algum slot, ou que vai em slot de armadura (`getEquipmentSlot`/`Equipable`, o que o Cosmetic Armor aceita). A lista é montada do registro de itens na primeira abertura de baú e fica em cache (log `[chestRules] cosmetics: N wearable items from M mods`). Sorteio em dois passos: mod (peso = raiz da soma dos pesos dele, para o Simple Hats com centenas de chapéus não engolir o resto) e item (comum 10, incomum 5, raro 2, épico 1). Armadura de combate, a pedido do dono ("se forem aparecer apenas com encantamento e somente até ouro"): conjunto do material com defesa somada de 7 (couro) a 11 (ouro), sem resistência nem knockback, sai sempre encantado (`enchantItem` nível 5 a 20); acima disso (cota de malha, ferro, casco de tartaruga, diamante, netherite, aço) fica fora. Roupa de mod com defesa somada abaixo de 7 é roupa e sai sem encantamento. Limites em `combatSetDefense`, `maxCombatSetDefense` e `combatEnchantLevels`. Retalhos e sacos do Simple Hats seguem no grupo do Simple Hats.
+- **Fora**: slots utilitários do Curios (`chat_color` com os corantes, `card`, `bank_meter`, `calendarslot`, `crafting_on_a_stick`, `hook`, `fish_radar`), lanternas do slot `charm`, mochilas (só no baú bônus, decisão de 2026-10-10), blocos de slot de cabeça (cabeças de mob, abóbora), élitro e itens criativos/debug. Listas `cosmeticDeny*` em `CHEST_RULES`.
+- **Vale para** todo baú do tipo loot, inclusive os containers que o `emptyContainerLoot.js` enche.
+- **Reverter**: `cosmeticChance: 0`, ou o arquivo pelo git.
+
+#### 2026-12-22: tips revisadas para o estado da 1.21.1 (pedido do dono)
+- **Pedido**: conferir as tips com os mods novos, corrigir os ícones de morador (duplicados ou como `:maria:`) e encaixar itens novos nos grupos que as tips citam.
+- **Ícones**: as 9 tips de morador desenham o rosto pela fonte `society:npc_faces` (`kubejs/assets/society/font/npc_faces.json`, glifos `\uE000`..`\uE008`, texturas 27x27 recortadas dos retratos do `dialog`, altura 9). O texto de idioma não tem mais `:nome:`. Os emojis do Emojiful continuam para o chat, na categoria "Pipinha's Village".
+- **Saíram** (mod sem port ou texto de outro pack): `mystical_ocean`, `suggestions`, `gold_slimes`, `boomcat_slimes` (Splendid Slimes), `hamsters` (Hamsters), `balloons`, `balloon_seeds_one/two` (Balloon Box) e `sunlit:hands_on_cooking` (Hands-On `.disabled`).
+- **Corrigidas**: busca no EMI (`#farmer_product`, a tag real), "JEI" virou "EMI", a fala do Carlos ganhou o nome, e a tip do Comerciante (`exotic_trader`, chave sem arquivo desde a 1.20.1) voltou com o nome da loja.
+- **Grupos**: `sereneseasons:tropical_biomes` (verão o ano todo) ganhou `#minecraft:is_jungle`, `#minecraft:is_savanna` e os desertos, mesas, mangue e oceano quente do BOP, BWG, Terralith e Atmospheric. Taboa do BOP e broto de taboa do BWG dão linha (`society:string_from_cattail`, a receita da Verdant Vibes da 1.20.1). Madeira de abeto (BOP e BWG) e as outras madeiras do BOP/BWG já estavam em preço, `society:raw_logs`, catálogo do Carpinteiro e Mushroom Log; nada mudou ali.
+- **pt_br**: as tips da Society ganharam `kubejs/assets/society_tips/lang/pt_br.json` (antes caíam no inglês).
+- **Reverter**: restaurar pelo git os arquivos de `kubejs/assets/society/tips`, `kubejs/assets/sunlit/tips`, as langs de `society_tips` e `sunlit`, o `tropical_biomes.json`, e apagar a fonte, as texturas `society:font/npc` e a receita.
+
+#### 2026-12-22: cavaleiro se mexe com a montaria (pedido do dono)
+- **Pedido**: "Quando montando qualquer animal eu quero que o usuário se movimente real [...] hoje, quando o cavalo galopa o personagem fica parado."
+- **Causa**: o Punchy Moves só anima o jogador montado quando algum pack define uma regra `passenger_state` para a criatura. O único pack ativo com regra é o Fluid Foolish, e só para o náutilo; nas outras montarias o mod desliga a própria animação e fica a pose parada do vanilla.
+- **Decisão**: sem mod novo. `kubejs/assets/punchy_moves/compat/pipinha_riding.json` (formato 2 do Punchy Moves) traz três regras com clipes próprios em `animations/pipinha_riding.animation.json`: galope de 0,48 s (cavalo, burro, mula, cavalos esqueleto e zumbi), balanço lateral de 0,9 s (camelo, lhama, lhama do comerciante, elefante e girafa do Wildernature) e trote de 0,36 s (porco, strider, frostbiter do Windswept, cochonilha do Atmospheric). Parada, a montaria toca uma respiração lenta de 3,2 s. O `dynamics` inclina o cavaleiro nas curvas (até 10 graus no cavalo) e nas subidas e descidas. Sem câmera própria, para não mexer na câmera em terceira pessoa. Vai pelo `kubejs/assets` porque esse pack do KubeJS já está sempre ligado, sem mexer na lista de resource packs.
+- **Gerador**: `tools/pack_tools/riding_animations/make_riding.py kubejs/assets/punchy_moves` escreve os dois arquivos (curvas senoidais em passos de 0,04 s).
+- **Verificação**: `CompatFormat.normalize`, `ItemAnimationBindings.add` e `AnimationLibrary.loadClips` do jar `punchy-moves-1.0.8` rodados fora do jogo sobre os dois arquivos: 3 regras e 4 clipes lidos sem erro. O log mostra o "KubeJS File Resource Pack [assets]" na pilha.
+- **Reverter**: apagar `kubejs/assets/punchy_moves/`.
+
+#### 2026-12-22: toda comida e bebida duplicada vira o item canônico (pedido do dono)
+- **Pedido**: "queria que os alimentos, comidas e bebidas, fossem normalizados para o Kaleidoscope [...] peguei no chão uma blueberry, tem que ser convertida [...] uma missão ou bounty depende de um alimento? tem que ser do Kaleidoscope."
+- **Causa**: o mapa da 1.20.1 (2026-10-26) só convertia grupos com membro Kaleidoscope ou Farmer's Delight, e os mods novos da 1.21.1 (BWG, Culinary Delights novo, Hearth & Harvest novo) trouxeram gêmeos que não estavam em grupo nenhum. O mirtilo do BWG e o do Hearth & Harvest ficavam como estavam.
+- **Decisão**: a regra de prioridade continua (Kaleidoscope, Farmer's Delight, `society:`, addons, resto), mas agora todo grupo de comida ou bebida converte, mesmo sem Kaleidoscope. O Kaleidoscope não tem mirtilo, então o mirtilo vira `society:blueberry`, o que as missões e lojas já usavam. Entre dois mods "resto", fica o que já tem preço, missão ou bounty (cereja do Vinery, lúpulo do Brewery, sopa de cogumelo do Candlelight). Grupos que já tinham canônico não mudam (manteiga do Farm & Charm, gengibre do Snowy Spirit). Suco de cenoura passa a ser o do Veggie Delight (addon do FD antes do LSO).
+- **Ficam só por tag**: sementes (chá, uva) e lavanda, que não são comida. Itens de decoração com nome de comida (Decocraft, Simple Hats, Fantasy Furniture, Cluttered) ficam fora.
+- **Mudanças**: 60 pares novos em `globalCanonicalItems.js`; 38 grupos novos e 12 ampliados em `normalizeDuplicateItems.js`, com as tags `sunlit:compat/<grupo>`; 52 tags novas em `canonicalItemTags.js` para o canônico herdar as tags do gêmeo; sede do LSO copiada do gêmeo para 5 canônicos que não tinham (`society:blueberry`, `crabbersdelight:coconut`, `culturaldelights:lemon`, `vintagedelight:cucumber`, `kaleidoscope_cookery:oolong`).
+- **Receitas sem schema**: `normalizeDuplicateItems.js` agora reescreve o JSON das receitas `UnknownKubeRecipe` (Let's Do, Refurbished Furniture, Youkai...): entrada com membro de grupo vira a tag do grupo e saída com duplicado vira o canônico. Fecha o "ainda em aberto" de 2026-11-09.
+- **Missões e bounties**: `crops.snbt` pede gengibre do Snowy Spirit (era um `missing_item`), coco do Crabber's Delight, canela e limão do Culinary Delights; a missão do fruto antigo do Quark saiu, porque virou a mesma do `society:ancient_fruit` que já existia no capítulo (a dependência dela no "todas as colheitas" também saiu). O filtro de sucos de `iv__prismatic_farming.snbt` pede suco de uva tinta do Vinery (o do Kaleidoscope não existe como item) e suco de maçã do LSO. O bounty de inverno pede a canela do Culinary Delights.
+- **Bônus de primeiro prato**: `cookFirstDish.js` passa cada prato da lista pelo canônico, porque o prato cozinhado como duplicado sai como canônico.
+- **Cozy Café**: saíram os pratos `brewery:mashed_potatoes` e `refurbished_furniture:toast`, que já tinham o canônico no cardápio.
+- **Verificação**: ids conferidos contra os modelos de item de todos os jars de `mods/` (o lang lista itens que não existem); nenhum canônico está em `global.removedItems`; `node --check` nos scripts mexidos. Não rodado no jogo.
+- **Reverter**: restaurar pelo git `globalCanonicalItems.js`, `normalizeDuplicateItems.js`, `canonicalItemTags.js`, `cookFirstDish.js`, `generateBounties.js`, as tags de `kubejs/data/sunlit/tags/item/compat/`, os capítulos `crops` e `iv__prismatic_farming`, `winter_objs.json` e os dois pratos do Cozy Café, e apagar os 5 arquivos novos de sede em `kubejs/data/*/legendarysurvivaloverhaul/thirst/consumables/`.
+**Ainda em aberto:** esconder os duplicados no EMI continua pendente (aparecem e viram o canônico ao pegar).
+
+#### 2026-12-22: vilas de villagers com até 9 tentativas de lugar (pedido do dono)
+- **Pedido**: "Parece que não há vilas de villagers pelo mapa, e deveria."
+- **Achado**: nada desliga vila no pack (Structurify, Lithostitched, datapacks globais, mods próprios e Lost Cities conferidos). No save Floating Islands, 85 mil chunks lidos têm 8 vilas inteiras: `village_taiga` (2493, 174), `village_savanna` (1878, 1352), `village_desert` (941, -2396), `village_snowy` (1693, -2467) e (-1566, -717), hobbits (988, 181), ribbits (1272, 1236) e `biomeswevegone:village/red_rock` (1963, -541). A mais perto do spawn fica a ~850 blocos. A vila nasce em um chunk sorteado por célula de 34x34 chunks; dos 61 chunks sorteados na área gerada, uns 40 caíram no vazio entre ilhas e quase todo o resto em bioma sem vila (badlands, deep dark, `biomesoplenty:moor` etc.), então só ~13% das células viraram vila. No mundo Padrão a perda é só por bioma.
+- **Decisão**: `config/structurify.json` ganha `placement_attempts: 9` nos structure sets `minecraft:villages`, `biomeswevegone:villages`, `windswept:frozen_villages` e `terralith:rare_village`. Quando o chunk sorteado não serve, o Structurify 2.0.43 tenta mais 8 chunks em volta (distância do tamanho da vila) antes de desistir (`StructurePlacementResolver`, descompilado). Spacing e separation continuam os do vanilla: no máximo uma vila por célula, só que muito menos células vazias. Vale para os dois tipos de mundo.
+- **Limite**: chunks já gerados não mudam. Perto da borda do que já foi explorado pode nascer uma vila nova cortada pelos chunks antigos. Cada célula que falha gasta até 9 montagens de jigsaw na geração (custo só na geração de chunk novo).
+- **Verificação**: formato e leitura conferidos no bytecode do Structurify (`StructurifyConfigSerializer`, `StructureSetDataSerializer`: chave `placement_attempts`, de 1 a 9; set desconhecido é só pulado); JSON válido. Ids dos sets lidos nos jars. Contagem das vilas pelos starts salvos nas regiões. Não rodado no jogo.
+- **Reverter**: tirar as 4 entradas do topo de `structure_sets` em `config/structurify.json`.
+
+#### 2026-12-22: missões dão lanche ou cosmético (pedido do dono)
+- **Pedido**: "Missões deveriam dar um alimento e uma bebida que recuperem pouco de saciedade ou cosméticos, e também nem toda... mas, a maioria".
+- **Decisão**: três tabelas de recompensa novas em `config/ftbquests/quests/reward_tables/`: `quest_snack_food` (12 comidas de 1 a 3 de fome: biscoitos, pipoca, bala de milho, algodão-doce, torrada, frutinhas, melancia), `quest_snack_drink` (10 bebidas sem álcool com hidratação 4 a 6 no LSO: chás do Farmer's Respite, chá de hibisco, sidra, chocolate quente, leite, coquetéis de coco e de frutas vermelhas) e `quest_cosmetic` (bolsa de chapéu comum 16, incomum 4). Das 1234 missões, 977 (79%) ganharam recompensa: 725 com comida e bebida (dois sorteios), 252 com bolsa de chapéu. Ficaram de fora 80 (só checkmark, invisível, ou que já sorteia/deixa escolher) e 177 por sorteio fixo pelo id (uma em seis). As recompensas antigas continuam.
+- **Por quê**: lanche barato e variado não pesa na economia (o Spice of Life gosta de variedade) e a bolsa de chapéu é o cosmético que o pack já usa nos baús. Ids das comidas e bebidas são os canônicos.
+- **Ferramenta**: `tools/pack_tools/quest_snacks.py` grava as tabelas, os títulos (`lang/en_us.snbt` e `ftbquestlocalizer` en_us/pt_br) e insere as recompensas no texto dos capítulos sem reescrever o resto; é idempotente e precisa rodar de novo depois dos geradores de capítulo.
+- **Verificação**: ids conferidos nos modelos de item dos jars de `mods/`, nenhum em `global.removedItems`; capítulos relidos pelo parser e comparados com a cópia anterior (só as 1702 recompensas novas mudaram); nenhum id repetido; segunda execução não muda nada. Nada foi visto no jogo.
+- **Reverter**: apagar as três tabelas e restaurar os capítulos, `lang/en_us.snbt` e os dois JSON do localizer pelo git.
+
+#### 2026-12-22: contraption do Sable é chunk loader móvel (pedido do dono)
+
+- **Pedido**: toda contraption Sable mantém rodando o chunk em que está, e o texto do barco no welcome avisa do peso.
+- **Achado**: nem Sable, nem Create Aeronautics, nem o addon de FTB Chunks têm opção para isso; o Sable descarrega a contraption sem jogador perto.
+- **Decisão**: `ContraptionChunkLoader` no `pipinha_skybound`. Um ticket do Sable mantém a contraption viva e um ticket vanilla (distância 3) mantém o chunk físico rodando, movido a cada 10 ticks, em todas as dimensões. O nível chama `resetEmptyTime()`, senão uma dimensão sem jogadores para de rodar entidades após 300 ticks. Aviso em `description8` da quest `120280F520EC62E2`, nos 4 idiomas, e em `tools/pack_tools/airship_guide/content.json`.
+- **Verificação**: compilação, conteúdo do jar e parse dos JSON. Não testado no jogo.
+- **Reverter**: `enabled = false` na seção `contraption_chunk_loader` de `config/pipinha_skybound-common.toml`.
+
+#### 2026-12-22: guia do barco passa a ser sobre o primeiro barco (pedido do dono)
+
+- **Pedido**: o guia trata de lidar com o primeiro barco, em ordem: espaço no topo da escada, movimento horizontal (texto que estava no welcome), Bonsai Trees, movimento vertical, jeito de subir no barco e, no fim, construir um novo. Os primeiros itens avisam que o último é importante.
+- **Achado**: no `barco_inicial.nbt` há uma laje de carvalho na frente do último degrau da escada, um só Hot Air Burner e nenhuma escada até o chão. O balão fica preso ao casco por Rope Connectors.
+- **Decisão**: o capítulo `airship` tem 15 caixas (eram 11). A trilha fica na linha do meio; pilotagem (decolagem, timão, óculos) vira ramo acima e as melhorias avançadas ficam depois do barco novo. O texto do ajuste horizontal saiu de "O Barco Inicial" do welcome e só existe em "Propulsores Laterais". O nome do capítulo não mudou.
+- **Ferramenta**: `build_airship_guide.py` preserva as recompensas e o `order_index` já gravados no capítulo. As 4 caixas novas só ganham lanche quando `quest_snacks.py` rodar de novo.
+- **Verificação**: capítulo relido pelo parser e comparado com a cópia anterior (tarefas e recompensas antigas iguais), ids únicos, textos nos dois idiomas, segunda execução sem mudança. Nada foi visto no jogo.
+- **Reverter**: voltar `airship_guide/` pelo git e rodar o gerador.
+
+#### 2026-12-22: waystone no centro de cada bioma (pedido do dono)
+- **Pedido**: "Cada bioma deve ter no seu centro uma waystone, a menos que ele tenha uma estrutura gerada; neste caso a waystone deve aparecer na estrutura. E deve obviamente vir numa variação que combine com o bioma."
+- **Decisão**: sem mod novo e sem ligar a geração "wild" do Waystones (ela segue uma grade, não o bioma). `startup_scripts/forgeEvents/biomeWaystonesChunks.js` enfileira cada chunk carregado (overworld, Nether, End); `server_scripts/biomeWaystones.js` mapeia a região do bioma pela fonte de biomas (1 célula por chunk, sem gerar chunk), acha o centro (célula mais longe da borda, sempre dentro do bioma) e procura estrutura de superfície da região (`isStructureChunk` + `checkStructurePresence`, sem portal em ruínas). Com estrutura, o waystone vai num chão aberto dentro de uma peça dela (caminho, grama, pedra; nunca telhado nem piso de casa); com cidade do Lost Cities, vai numa rua da cidade, ou nada se a cidade já tem waystone na região (entra na lista `sunlitWaystones` e na regra dos 5 chunks). Sem nada, vai no centro. `server_scripts/biomeWaystonesPlace.js` escolhe a variante e coloca como a feature do próprio mod (origem `wilderness`, nome gerado).
+- **Variantes**: floresta do Nether = tijolo do Nether vermelho; Nether = blackstone; End = end stone; oceano = prismarine (no fundo do mar, alagado); badlands = tijolo de barro; deserto, areia e seco = arenito; assombrado e morto = deepslate; mágico = purpur; pântano, selva, exuberante, cogumelo, úmido e mata fechada = musgo; depois as tags `waystones:has_structure/*` do mod; o resto, o padrão. Usa as tags `c:` para cobrir os biomas de mods.
+- **Limites**: rio, praia e costa de pedra ficam sem waystone (faixas sem centro); biomas de caverna também (a amostra é na superfície). Região com menos de 16 chunks não ganha. Região gigante (mais de 2048 chunks, oceano) é dividida em blocos de 40x40 chunks, um waystone por bloco com 100 chunks ou mais. Chunk com claim do FTB Chunks é pulado. Mundo já gerado também recebe, quando o chunk do alvo carrega.
+- **Cuidado de implementação**: a semente do mundo (long de 64 bits) perde precisão como número JS, então o script nunca calcula posição de estrutura com ela; usa `isStructureChunk`, que lê a semente dentro do Java.
+- **Reverter**: apagar os três scripts; os waystones já colocados ficam no mundo.
+
+#### 2026-12-22: fonte padrão volta a ser branca
+
+- **Pedido**: a fonte padrão deve ser branca; o resource pack atual muda isso.
+- **Causa**: o `Extra Flowery GUI.zip` traz `ascii.png`, `accented.png` e `nonlatin_european.png` pintadas de rosa (205, 142, 184). O desenho das letras é idêntico ao do jogo, só a cor muda.
+- **Decisão**: `kubejs/assets/minecraft/font/default.json` ganhou, depois dos 29 ícones, cópias brancas das três folhas do jogo com nome próprio (`society:font/pipinha_*.png`), que o resource pack não substitui. O zip, a lista de packs e o `options.txt` não mudaram. A fonte da mesa de encantamento e a dos illagers seguem com a cor do pack. Gerado por `tools/pack_tools/build_font_icons.py`.
+- **Verificação**: os 2413 caracteres da fonte do jogo estão cobertos, as folhas só têm branco puro, o provider e a imagem dos ícones ficaram idênticos e uma amostra renderizada fora do jogo saiu branca. Falta ver no jogo.
+- **Reverter**: tirar do `default.json` os providers `pipinha_nonlatin_european`, `pipinha_accented` e `pipinha_ascii` e a reference a `minecraft:include/space`.
+
 #### 2026-12-23: conserto na bigorna com o material principal
 
 - **Pedido**: toda ferramenta deve poder ser consertada só com o principal material usado para criá-la (tesoura com ferro, vara de pesca com galhos).
@@ -854,3 +985,41 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Custo**: igual ao do Easy Anvils: 25% da durabilidade e 1 nível por unidade. Mudou lá, mudar `REPAIR_SHARE` e `REPAIR_LEVELS_PER_UNIT`.
 - **Mod novo com ferramenta**: não precisa de nada se ela tiver receita. Se a receita sair do pack, pôr o item na tabela. O log `[toolRepair] ... without a rule` lista, a cada mundo aberto, o que ficou sem regra.
 - **Reverter**: apagar o script.
+
+#### 2026-12-23: Accessories desativado, chapéus de volta ao Curios
+
+- **Pedido**: o slot do Simple Hats ia para um lugar inacessível e os itens equipados nos slots do Curios não apareciam no personagem.
+- **Causa**: o Accessories 1.1.0-beta.54 (mod id `accessories`) entrou em 2026-12-20 como dependência que o CurseForge exige para o resource pack Immersive Interfaces - Accesories. Com ele presente, o Simple Hats troca o Curios pelo Accessories (ver `erros-comuns.md`).
+- **Decisão**: jar renomeado para `.jar.disabled`. Nenhum mod de `mods/` exige o Accessories (só dependência opcional), e o resource pack tem texturas próprias para o Curios, então continua ativo. O jar nunca esteve no `mods_instalados.tsv` nem no menu inicial, então lista, contagens e changelog não mudam.
+- **Verificação**: código do Simple Hats 0.4.1 e do SeasonHUD 2.0.11 lido no jar, dependências de todos os jars e slots gravados nos saves. Falta ver no jogo.
+- **Reverter**: tirar o `.disabled` do nome do jar.
+
+#### 2026-12-23: movimentos do ParCool valem em contraption do Sable
+
+- **Pedido**: os movimentos do ParCool funcionarem na contraption.
+- **Causa**: o ParCool procura parede, borda e barra com `noCollision`, `getBlockState` e `collideBoundingBox` nas coordenadas do mundo, e os blocos da contraption ficam no plot dela (a uns 20 milhões de blocos). O Sable só cobre a colisão do corpo e o `clip`.
+- **Decisão**: no `pipinha_skybound` (pacote `parcool`, `pipinha_skybound.parcool.mixins.json`), sem jar novo. No cliente, enquanto a ação roda, o jogador é descrito nas coordenadas do plot (`ContraptionFrame`) e volta ao mundo no fim; `ContraptionParkour` escolhe a contraption. O alvo de movimento acompanha a contraption, e o jogador pendurado vira "tracked" no Sable, que o carrega junto.
+- **Cobre**: agarrar borda, barra, subir, soltar para trás, vault (a regra de cerca, portão e muro continua), pulo na parede, corrida na parede (vertical e horizontal), deslizar na parede, poste, esconder em bloco, tirolesa com as duas pontas na mesma contraption, gancho e o espaço livre do mergulho. Rolagem, esquiva, corrida e pulo longo não olham bloco e ficaram como estavam.
+- **Limites**: contraption inclinada mais de uns 37 graus fica de fora. Em multiplayer, a ponta da corda do gancho de outro jogador pode aparecer até 1 bloco fora do lugar (o ParCool sincroniza o ponto em `float`).
+- **Verificação**: fora do jogo. Build, os 12 mixins aplicados às 17 classes alvo com o Mixin 0.8.7 e verificador de bytecode, e a conta de rotação e posição com a `Pose3d` do Sable. Falta ver no jogo; o log `[parcoolsable]` marca o início de cada ação numa contraption.
+- **Reverter**: tirar o bloco `[[mixins]]` do `pipinha_skybound.parcool.mixins.json` no `neoforge.mods.toml` do mod e recompilar.
+
+#### 2026-12-23: ParCool prioriza agarrar e subir em vez de deslizar na parede
+
+- **Pedido**: no mundo e nas contraptions, o personagem deslizava na parede quando deveria ficar preso na borda ou subir.
+- **Causa**: agarrar e deslizar usam a mesma tecla, e o `HangOn` do 4.x só olha uma faixa de 0,36 bloco na altura das mãos, uma vez por tick. O deslize chega a uns 0,6 bloco por tick, então a borda passava entre dois ticks. Em canto com parede mais alta ao lado, a borda era sempre recusada.
+- **Decisão**: no `pipinha_skybound`, pacote `parcool` (`LedgeReach`, `HangOnMixin`, `SlideDownMixin`, `WallJumpMixin`, `ClimbUpMixin`, `HangOnServerMixin`). A borda cruzada na queda do último tick é agarrada (até 1 bloco), com 0,3 bloco de folga acima das mãos no ar. O deslize não começa se há borda logo abaixo das mãos nem quando a corrida vertical está para sair. Pendurado e de frente para a borda, o pulo sobe em vez de saltar da parede, e subir cabe em canto. Agarrar zera a distância de queda, como na 1.20.1 (o valor negativo do resgate do vazio fica).
+- **Não muda**: parede lisa sem borda ao alcance continua deslizando; gelo não segura.
+- **Verificação**: fora do jogo. Mixins aplicados às 19 classes alvo e simulação de queda com as classes reais, no mundo e em coordenada de plot: queda de 2 a 6 blocos agarrava em 69% e passou a 100%; de 6 a 20, de 32% para 97%; em canto, de 0% para 100%. O log `[parcoolledge]` marca cada borda que o ParCool teria perdido.
+- **Reverter**: tirar esses mixins de `pipinha_skybound.parcool.mixins.json` e recompilar.
+
+#### 2026-12-23: leva de decoração e visual, saída do Cinematic e dos Hands-On
+
+- **Pedido**: troca de mods feita pelo dono em `mods/`, registrada quando ele avisou que tinha terminado.
+- **Entram**: Decocraft 3.0.11 (`decocraft`), Decocraft Nature 1.0.7 (`decocraft_nature`), Unusual Furniture 2.0.7 (`unusual_furniture`), Too Many Paintings 26.08.16 (`toomanypaintings`), KJ Foliage 2.0.0 (`kjgrass`), Fancy World Animations 1.3.17 (`fwa`), Having a Blast 0.2.18 (`havingablast`), Freecam 1.3.0 (`freecam`), Minecraft Cursor 3.11.3 (`minecraft_cursor`) e Smooth Swapping 0.9.3.2 (`smoothswapping`). Nenhum trouxe biblioteca nova.
+- **Saem (`.jar.disabled`)**: Cinematic Interactions 0.18.30, Modded Stations 0.4.0, Hands-On Delight, Furniture e Let's Do, e o `pipinha_cinematic_toms`, que só existe para o Cinematic. As configs deles ficam, para a volta não perder ajuste.
+- **Fora do git**: `config/CSC/backup` e `config/CSC/report-queue` (construções do jogador, com o nick dele), o jar desativado do Accessories e o `config/accessories.json5`.
+- **Menu inicial**: oito linhas em Novidades e uma em Saiu, nos 4 idiomas; Decocraft, Unusual Furniture e Too Many Paintings também no `README.md` e nos `READ_FIRST`.
+- **Harmonização**: o Every Compat já cobre as madeiras do Unusual Furniture. Os móveis novos não entraram em loja nem na lista do Sound Physics.
+- **Verificação**: `tools/modcheck` (faixas de versão e mixins) e `logs/latest.log` da sessão de 2026-12-23 01:23, com os dez carregados. Erros no log: a loot table `decocraft:blocks/picnic_basket` não é lida (a cesta quebrada não deve cair), e o Veil não recompila o shader `kjgrass:kj_grass`.
+- **Reverter**: tirar o `.disabled` dos que saíram, desativar os que entraram e desfazer as linhas de lista, contagem e menu.

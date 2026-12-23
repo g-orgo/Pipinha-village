@@ -2,11 +2,11 @@
   "replace": false,
   "values": [
     {
-      "id": "legendarysurvivaloverhaul:carrot_juice",
+      "id": "veggiesdelight:carrot_juice",
       "required": false
     },
     {
-      "id": "veggiesdelight:carrot_juice",
+      "id": "legendarysurvivaloverhaul:carrot_juice",
       "required": false
     }
   ]

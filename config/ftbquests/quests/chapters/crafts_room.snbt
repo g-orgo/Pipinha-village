@@ -68,51 +68,58 @@
 				id: "supplementaries:present_green"
 			}
 			id: "1E6139BDE9202B6A"
-			rewards: [{
-				id: "490B15BEE84A932A"
-				item: {
-					components: {
-						"relics:data": {
-							abilities: {
+			rewards: [
+				{
+					id: "490B15BEE84A932A"
+					item: {
+						components: {
+							"relics:data": {
 								abilities: {
-									spore_mist: {
-										extender: {
-											cooldown: 0
-											cooldownCap: 0
-											ticking: 0b
-										}
-										lock: {
-											breaks: 5
-										}
-										points: 0
-										research: {
-											links: { }
-											researched: 0b
-										}
-										stats: {
-											amount: {
-												initialValue: 7.7542d
+									abilities: {
+										spore_mist: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
 											}
-											damage: {
-												initialValue: 0.22907d
+											lock: {
+												breaks: 5
+											}
+											points: 0
+											research: {
+												links: { }
+												researched: 0b
+											}
+											stats: {
+												amount: {
+													initialValue: 7.7542d
+												}
+												damage: {
+													initialValue: 0.22907d
+												}
 											}
 										}
 									}
 								}
-							}
-							leveling: {
-								experience: 0
-								level: 0
-								luck: 0
-								points: 0
+								leveling: {
+									experience: 0
+									level: 0
+									luck: 0
+									points: 0
+								}
 							}
 						}
+						count: 1
+						id: "relics:spore_sack"
 					}
-					count: 1
-					id: "relics:spore_sack"
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "35F444D979B06B6D"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [
 				{
@@ -180,6 +187,16 @@
 						id: "botania:horn_snow"
 					}
 					type: "item"
+				}
+				{
+					id: "449B295DF4069710"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "40719797AA0985AC"
+					table_id: 4282236232565288978L
+					type: "random"
 				}
 			]
 			shape: "none"
@@ -282,6 +299,16 @@
 					}
 					type: "item"
 				}
+				{
+					id: "5D40624C9B791B83"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "3496A40E37D50055"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
 			]
 			shape: "none"
 			tasks: [{
@@ -350,14 +377,26 @@
 				id: "supplementaries:present_blue"
 			}
 			id: "7466DCDD6C3CDDE8"
-			rewards: [{
-				id: "54A04C9C43D4139E"
-				item: {
-					count: 1
-					id: "society:artifact_trove"
+			rewards: [
+				{
+					id: "54A04C9C43D4139E"
+					item: {
+						count: 1
+						id: "society:artifact_trove"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "55672354817DD2F0"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "45F849D9AF7262EE"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [
 				{

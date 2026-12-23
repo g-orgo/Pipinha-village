@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "kaleidoscope_tavern:mojito",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:mojito",
+      "required": false
+    }
+  ]
+}

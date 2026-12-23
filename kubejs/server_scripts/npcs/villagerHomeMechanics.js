@@ -11,6 +11,7 @@ const npcMap = new Map([
   ["witch", "humanoid_slim/witch"],
   ["trader", "humanoid/trader"]
 ]);
+const isHomeNpc = (entity) => entity.type === "easy_npc:humanoid" || entity.type === "easy_npc:humanoid_slim";
 const getBoundNpc = (level, block, boundNpc) => {
   let nearbyNPCs = level.getLevel()
     .getServer()
@@ -77,6 +78,9 @@ BlockEvents.placed("society:villager_home", (e) => {
   const homeNbt = homeCustom ? homeCustom.copyTag() : null;
   let nbt = block.getEntityData();
   const { x, y, z } = homeWorldPos(level, block);
+  let homeBox;
+  let neighbourUuids = [];
+  let nearbyNPCs = [];
   if (homeNbt) {
     let villagerType = String(homeNbt.getString("type"));
     let day = global.getDay(level);
@@ -94,19 +98,29 @@ BlockEvents.placed("society:villager_home", (e) => {
     }
     if (!npcData.dayLastPlaced) npcData.dayLastPlaced = -10
     if (day > global.nbtNum(npcData.dayLastPlaced) + 10 || global.nbtNum(npcData.dayLastPlaced) - day > 1) {
-      let nearbyNPCs = level
-        .getEntitiesWithin(AABB.of(x - 4, y - 4, z - 4, x + 4, y + 4, z + 4))
-        .filter((entityType) => entityType.type === "easy_npc:humanoid" || entityType.type === "easy_npc:humanoid_slim");
+      // No minimum distance between villagers: several homes may share the same roof. The new
+      // NPC is told apart from the neighbours by the UUIDs that were already there before the spawn.
+      homeBox = AABB.of(x - 2, y - 2, z - 2, x + 2, y + 2, z + 2);
+      level.getEntitiesWithin(homeBox).forEach((entity) => {
+        if (isHomeNpc(entity)) neighbourUuids.push(entity.getUuid().toString());
+      });
 
-      if (player && nearbyNPCs.length == 0) {
+      if (player) {
         server.runCommandSilent(
           `execute in ${level.dimension} run easy_npc preset import_new custom easy_npc:preset/${npcMap.get(
             String(villagerType)
           )}.npc.nbt ${x} ${y + 0.25} ${z}`
         );
         nearbyNPCs = level
-          .getEntitiesWithin(AABB.of(x - 2, y - 2, z - 2, x + 2, y + 2, z + 2))
-          .filter((entityType) => entityType.type === "easy_npc:humanoid" || entityType.type === "easy_npc:humanoid_slim");
+          .getEntitiesWithin(homeBox)
+          .filter((entity) => isHomeNpc(entity) && neighbourUuids.indexOf(entity.getUuid().toString()) < 0);
+        console.info(`[villagerHome] ${player.username} placed ${villagerType} home, ${neighbourUuids.length} villager(s) already nearby, ${nearbyNPCs.length} new`);
+        if (nearbyNPCs.length == 0) {
+          player.tell(Text.translatable("society.villager_home.error").red());
+          player.inventoryMenu.broadcastFullState();
+          e.cancel();
+          return;
+        }
 
         level.spawnParticles(
           "ribbits:spell",
@@ -140,7 +154,7 @@ BlockEvents.placed("society:villager_home", (e) => {
         );
         npcData.dayLastPlaced = day
       } else {
-        player.tell(Text.translatable("society.villager_home.too_close").red());
+        player.tell(Text.translatable("society.villager_home.error").red());
         player.inventoryMenu.broadcastFullState();
         e.cancel();
       }

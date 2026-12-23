@@ -8,6 +8,10 @@
     {
       "id": "large_meals:potato_soup",
       "required": false
+    },
+    {
+      "id": "youkaishomecoming:potato_soup",
+      "required": false
     }
   ]
 }

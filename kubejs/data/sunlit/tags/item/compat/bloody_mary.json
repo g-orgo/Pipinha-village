@@ -8,6 +8,10 @@
     {
       "id": "brewinandchewin:bloody_mary",
       "required": false
+    },
+    {
+      "id": "culturaldelights:bloody_mary",
+      "required": false
     }
   ]
 }

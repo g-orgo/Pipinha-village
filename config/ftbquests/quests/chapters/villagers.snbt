@@ -112,15 +112,27 @@
 				id: "society:villager"
 			}
 			id: "3CF0897E67574877"
-			rewards: [{
-				count: 4
-				id: "26C56AF517918EC1"
-				item: {
-					count: 1
-					id: "numismatics:cog"
+			rewards: [
+				{
+					count: 4
+					id: "26C56AF517918EC1"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "639CED308DF053BE"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "1616144168E3F01E"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "587C3337DCD6144D"
 				item: { components: { "minecraft:custom_data": { type: "society:shepherd" } }, count: 1, id: "society:invitation" }
@@ -143,15 +155,27 @@
 				id: "society:villager"
 			}
 			id: "664E4A3806C40A78"
-			rewards: [{
-				count: 2
-				id: "6839878BB1EDD498"
-				item: {
-					count: 1
-					id: "numismatics:cog"
+			rewards: [
+				{
+					count: 2
+					id: "6839878BB1EDD498"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "1B5106720E0A4761"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "1AFFE20540443BB3"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "0B63F83931AB06AE"
 				item: { components: { "minecraft:custom_data": { type: "society:carpenter" } }, count: 1, id: "society:invitation" }
@@ -175,15 +199,27 @@
 				id: "society:villager"
 			}
 			id: "048655663A5A82FC"
-			rewards: [{
-				count: 4
-				id: "61D96A98B3584FAA"
-				item: {
-					count: 1
-					id: "numismatics:cog"
+			rewards: [
+				{
+					count: 4
+					id: "61D96A98B3584FAA"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "40C092CE62EC74BA"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "53093D0E1A1E1A85"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "233BA4DFB56C7C30"
 				item: { components: { "minecraft:custom_data": { type: "society:market" } }, count: 1, id: "society:invitation" }
@@ -267,14 +303,26 @@
 				id: "society:villager"
 			}
 			id: "4633C0427ACA18D3"
-			rewards: [{
-				id: "39A6E5251F5A738D"
-				item: {
-					count: 1
-					id: "numismatics:crown"
+			rewards: [
+				{
+					id: "39A6E5251F5A738D"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "7547CE115D3D49F4"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "5576893257868035"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				id: "6A559CD37BBF1E5B"
 				item: { components: { "minecraft:custom_data": { type: "society:banker" } }, count: 1, id: "society:invitation" }
@@ -287,6 +335,11 @@
 		{
 			dependencies: ["4633C0427ACA18D3"]
 			id: "33338792EF0994BD"
+			rewards: [{
+				id: "2BA83FCC83230BF4"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			size: 2.0d
 			tasks: [{
 				id: "1A13B35BF5920741"
@@ -412,6 +465,16 @@
 						id: "ribbits:ribbit_nitwit_spawn_egg"
 					}
 					type: "item"
+				}
+				{
+					id: "64CC328FCAD5B8A0"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "07868EB78B36D857"
+					table_id: 4282236232565288978L
+					type: "random"
 				}
 			]
 			tasks: [{

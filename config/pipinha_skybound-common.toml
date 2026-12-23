@@ -11,3 +11,7 @@
 	# Default: 5.0
 	# Range: 0.0 ~ 100.0
 	max_acceleration = 5.0
+
+[contraption_chunk_loader]
+	#Each active contraption keeps its chunks running with no player nearby. Many at once cost performance.
+	enabled = true

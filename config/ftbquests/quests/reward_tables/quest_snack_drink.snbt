@@ -1,0 +1,17 @@
+{
+	id: "3B6D8F2A4E5C7012"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{ id: "5E829DEB5FEC433E", item: { count: 1, id: "farmersrespite:green_tea" } }
+		{ id: "04396ADDD96A68CB", item: { count: 1, id: "farmersrespite:black_tea" } }
+		{ id: "66E1DE61FD6BC80E", item: { count: 1, id: "farmersrespite:rose_hip_tea" } }
+		{ id: "4CE3118FA59674C0", item: { count: 1, id: "farmersrespite:dandelion_tea" } }
+		{ id: "70E69A06E8ECC73D", item: { count: 1, id: "herbalbrews:hibiscus_tea" } }
+		{ id: "6A9B822A69E3CC09", item: { count: 1, id: "farmersdelight:apple_cider" } }
+		{ id: "1B3464BDF7569DD3", item: { count: 1, id: "farmersdelight:hot_cocoa" } }
+		{ id: "3FDC9ECAB566BA42", item: { count: 1, id: "farmersdelight:milk_bottle" } }
+		{ id: "6D99A5987DE4A75A", item: { count: 1, id: "beachparty:coconut_cocktail" } }
+		{ id: "5CD5ABDCD1B3E287", item: { count: 1, id: "beachparty:sweetberries_cocktail" } }
+	]
+}

@@ -1,0 +1,85 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "society:font/npc/ace.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ue000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "society:font/npc/aiden.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ue001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "society:font/npc/leon.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ue002"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "society:font/npc/haruna.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ue003"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "society:font/npc/maria.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ue004"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "society:font/npc/caroline.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ue005"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "society:font/npc/evelyne.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ue006"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "society:font/npc/veronica.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ue007"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "society:font/npc/carlos.png",
+      "ascent": 7,
+      "height": 9,
+      "chars": [
+        "\ue008"
+      ]
+    }
+  ]
+}

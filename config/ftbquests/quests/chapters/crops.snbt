@@ -1000,6 +1000,18 @@
 	quests: [
 		{
 			id: "182AFC574EF22382"
+			rewards: [
+				{
+					id: "1F7627043816EEAC"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "1D9085A791787308"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "5C2F6F4FA9697D39"
@@ -1011,6 +1023,18 @@
 		}
 		{
 			id: "03C998FCC9C88D6E"
+			rewards: [
+				{
+					id: "0501450D02DA9AC1"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "09BF72BACBE5FB8E"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "48649922686D3FD3"
@@ -1022,6 +1046,11 @@
 		}
 		{
 			id: "4A1F53A6A7E3BEA3"
+			rewards: [{
+				id: "22A938F19CC98541"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "797441CBBA17E7F5"
@@ -1033,6 +1062,11 @@
 		}
 		{
 			id: "7367AFA876B29972"
+			rewards: [{
+				id: "047CBBE3753788D5"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "393290913BD76A79"
@@ -1044,6 +1078,18 @@
 		}
 		{
 			id: "5C72DE0C4250FE9C"
+			rewards: [
+				{
+					id: "4735B8530DCA0C14"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "2065CA78CC6A0935"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "01179AB15F788A9B"
@@ -1055,6 +1101,18 @@
 		}
 		{
 			id: "2728EFA18B82FE07"
+			rewards: [
+				{
+					id: "1FBF17683AFB8D97"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "0A643C8A78A7C74D"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "4A9B93516732D426"
@@ -1066,6 +1124,18 @@
 		}
 		{
 			id: "5A9F07DC93864187"
+			rewards: [
+				{
+					id: "0B594E926F556ADC"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "69AC27965237BF33"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "4E90387A453A92D9"
@@ -1077,6 +1147,18 @@
 		}
 		{
 			id: "63FE67406861C9B5"
+			rewards: [
+				{
+					id: "387958CF65CA68E2"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "375AB98DF47D3393"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "7DCCE8084588A795"
@@ -1088,6 +1170,18 @@
 		}
 		{
 			id: "61366DE675746326"
+			rewards: [
+				{
+					id: "6B150E7158A9EB8B"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "79D77F4D3E08B875"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "3B87AFAE278E37C8"
@@ -1099,6 +1193,18 @@
 		}
 		{
 			id: "0C6D3FEFAFAD9162"
+			rewards: [
+				{
+					id: "3CEB9974F197A017"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "4E046991B72663BF"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "5B551F340C71CB9D"
@@ -1132,6 +1238,18 @@
 		}
 		{
 			id: "07C2F4002C25B290"
+			rewards: [
+				{
+					id: "28154626607D36C0"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "35FD92F9CA978219"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "202A6E26DBBCED70"
@@ -1143,6 +1261,18 @@
 		}
 		{
 			id: "2A5675FDBA6ADA94"
+			rewards: [
+				{
+					id: "06FA83749768DC40"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "20E40C48F5EF4415"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "42A681592AB130C5"
@@ -1154,6 +1284,18 @@
 		}
 		{
 			id: "582C2D1B8BC60930"
+			rewards: [
+				{
+					id: "6FDC48356053BC46"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "0281E25654AD70FE"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "1C0A7FF5EACC255E"
@@ -1176,6 +1318,18 @@
 		}
 		{
 			id: "742FFD7566EF6FE1"
+			rewards: [
+				{
+					id: "3D4B0659CA3760EB"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "50D7946223D6032D"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "17561A691673323D"
@@ -1187,6 +1341,18 @@
 		}
 		{
 			id: "2131DCB6116F5148"
+			rewards: [
+				{
+					id: "1B7B28AC201A684C"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "6861C5072C3ABBB2"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "7983B1AF0F306B64"
@@ -1198,6 +1364,11 @@
 		}
 		{
 			id: "4229BDFD64706E94"
+			rewards: [{
+				id: "2149205D0D74F9B2"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "67361294553DDEEE"
@@ -1209,6 +1380,18 @@
 		}
 		{
 			id: "78C2FCC610571926"
+			rewards: [
+				{
+					id: "2E81575AC97B8DAA"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "55F446FF4F06C5A5"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "38F9D3BDA06659B3"
@@ -1220,6 +1403,18 @@
 		}
 		{
 			id: "00C3328B0684FEB5"
+			rewards: [
+				{
+					id: "2B524D943B5D8DDC"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "673391D67C4BE3CE"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "2971ACA23319AC4D"
@@ -1231,10 +1426,22 @@
 		}
 		{
 			id: "44D64F9AD67DCC5E"
+			rewards: [
+				{
+					id: "124572EC33ED4A21"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "1D2BF6761EFF512F"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "7D8E36AD4ABBFF0F"
-				item: { count: 1, id: "culturaldelights:ginger" }
+				item: { count: 1, id: "snowyspirit:ginger" }
 				type: "item"
 			}]
 			x: 1.190476190476204d
@@ -1242,6 +1449,18 @@
 		}
 		{
 			id: "0F3ABAC9B0E54867"
+			rewards: [
+				{
+					id: "58C63C58469D8D62"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "47434D0AA06E910E"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "1D4D96BDFF432407"
@@ -1253,6 +1472,18 @@
 		}
 		{
 			id: "5E9C5A7383377C62"
+			rewards: [
+				{
+					id: "73316D41A5CE4196"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "4F26E119876FF0BE"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "140DD7F489A86702"
@@ -1264,6 +1495,18 @@
 		}
 		{
 			id: "6B2B12C77B489AC7"
+			rewards: [
+				{
+					id: "191CEBC69AEC739A"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "2F3162AA8B99BDEC"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "01786F9FCA6E0B0C"
@@ -1275,6 +1518,18 @@
 		}
 		{
 			id: "69104D880452E802"
+			rewards: [
+				{
+					id: "319A2F9F7488CCC9"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "22E904D8ACE69032"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "74076946E8CD8989"
@@ -1286,6 +1541,18 @@
 		}
 		{
 			id: "1DC2617472C21890"
+			rewards: [
+				{
+					id: "0099CCADF6703E8A"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "451E851B1787C33F"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "43E10EAD00F5D8EA"
@@ -1297,6 +1564,18 @@
 		}
 		{
 			id: "505F16C948C5D64D"
+			rewards: [
+				{
+					id: "32B8F103D24D7501"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "5D8C4016DE9FD24A"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "2FED534E67D40235"
@@ -1308,6 +1587,11 @@
 		}
 		{
 			id: "2BFBF1339342625B"
+			rewards: [{
+				id: "42CC6E5164448013"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "3B7A308D13F93521"
@@ -1319,6 +1603,18 @@
 		}
 		{
 			id: "31323405E4D37434"
+			rewards: [
+				{
+					id: "10BF391F9E68D280"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "5A5CFB90331F1B3C"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "66985BDFEDD0CC63"
@@ -1330,6 +1626,11 @@
 		}
 		{
 			id: "3B4FD0DF4257FFD4"
+			rewards: [{
+				id: "1395364482D80077"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "7C271C9A9C639DA7"
@@ -1341,6 +1642,11 @@
 		}
 		{
 			id: "330CA835E3875E1D"
+			rewards: [{
+				id: "7158EB15E79A6041"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "45A3CF2A1588A301"
@@ -1352,6 +1658,11 @@
 		}
 		{
 			id: "23F35DF56CCB45C3"
+			rewards: [{
+				id: "464876CF4DB734AC"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "53CBA616C911B918"
@@ -1363,6 +1674,11 @@
 		}
 		{
 			id: "772C142CFDDFA059"
+			rewards: [{
+				id: "6D4C11B1E73BF29F"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "4BD9DD0AE298F863"
@@ -1374,6 +1690,11 @@
 		}
 		{
 			id: "22B1B6E53B4AF464"
+			rewards: [{
+				id: "50E495A97AB64CCE"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "066F6BBBAB05A6B5"
@@ -1384,18 +1705,19 @@
 			y: -3.0607142857142833d
 		}
 		{
-			id: "473D2CBFA1E8F121"
-			shape: "none"
-			tasks: [{
-				id: "460047030CC599AF"
-				item: { count: 1, id: "quark:ancient_fruit" }
-				type: "item"
-			}]
-			x: 15.323809523809537d
-			y: -3.17380952380951d
-		}
-		{
 			id: "5E96E14E86996022"
+			rewards: [
+				{
+					id: "58C0B07521171B50"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "4D3F436E7E807D32"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "6FA9AE908D57E90A"
@@ -1407,6 +1729,18 @@
 		}
 		{
 			id: "61275A93612AE88A"
+			rewards: [
+				{
+					id: "23C95D9F0F04DAAC"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "1D70B7B92A6EFB00"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "367370B923D1B562"
@@ -1418,10 +1752,22 @@
 		}
 		{
 			id: "50517DAA66DAE26C"
+			rewards: [
+				{
+					id: "44C9B4A19574C3B6"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "1C8CB0B509442A8A"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "42A7A18070F068AC"
-				item: { count: 1, id: "beachparty:coconut" }
+				item: { count: 1, id: "crabbersdelight:coconut" }
 				type: "item"
 			}]
 			x: 11.104761904761908d
@@ -1429,6 +1775,18 @@
 		}
 		{
 			id: "1BC3C14F51B04E45"
+			rewards: [
+				{
+					id: "0A9E3C40D93B06E4"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "156BB13C84399877"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "61E300776A0331CC"
@@ -1440,6 +1798,18 @@
 		}
 		{
 			id: "7AB7A59F20160E2A"
+			rewards: [
+				{
+					id: "3B09ABD3E195F938"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "080F1485C5803177"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "388191451FFEA617"
@@ -1451,6 +1821,18 @@
 		}
 		{
 			id: "3759149843616EB9"
+			rewards: [
+				{
+					id: "4154F0A0971B0E5F"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "2DD2222CEB20D552"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "65D62EEC46BF9676"
@@ -1462,6 +1844,18 @@
 		}
 		{
 			id: "5071DA7D4C178747"
+			rewards: [
+				{
+					id: "0A60F22D0B5D84FE"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "330D0A34D6E84A4A"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "701A391DAD486F63"
@@ -1473,6 +1867,18 @@
 		}
 		{
 			id: "262E7E71CF6AD26A"
+			rewards: [
+				{
+					id: "04E9FF3A0220EE0D"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "0AE43601D82099B9"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "4E0B4FEE5F9B497E"
@@ -1484,6 +1890,18 @@
 		}
 		{
 			id: "41B3FCBE28E3F495"
+			rewards: [
+				{
+					id: "57729BF8739758EF"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "4F14264EBFC997C6"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "001CA7DA502FB416"
@@ -1495,6 +1913,18 @@
 		}
 		{
 			id: "0FF95378E683DF5E"
+			rewards: [
+				{
+					id: "632AFE89E2541360"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "1B23DA1D4DAD5A61"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "139EB44EBB2C6495"
@@ -1506,6 +1936,11 @@
 		}
 		{
 			id: "18E4EF841B0D1DC7"
+			rewards: [{
+				id: "25CB7403F1240D95"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "4DC4C3119CF01A49"
@@ -1528,6 +1963,18 @@
 		}
 		{
 			id: "267B2278B71805DD"
+			rewards: [
+				{
+					id: "0596135652061EA5"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "0274F9AA4924877C"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "6C217F92F9098809"
@@ -1539,6 +1986,11 @@
 		}
 		{
 			id: "3A1EFD1023C8C09B"
+			rewards: [{
+				id: "411BB13FA0A5FDBA"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "36514AEE32301F45"
@@ -1550,6 +2002,11 @@
 		}
 		{
 			id: "12716A71DB8FB7B8"
+			rewards: [{
+				id: "4D1509B48466A70C"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "1BC26BC3178F72D3"
@@ -1561,6 +2018,18 @@
 		}
 		{
 			id: "3E57558B04952D59"
+			rewards: [
+				{
+					id: "28E3DBD2CD4095B6"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "3017FDA606A658FD"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "0130993A589F918B"
@@ -1573,6 +2042,18 @@
 		{
 			hide_dependency_lines: true
 			id: "6C656EEBAD2B5DAF"
+			rewards: [
+				{
+					id: "465020A18EBEB84A"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "13064E60C4CA2AE5"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "71BEC726204AE10B"
@@ -1584,6 +2065,18 @@
 		}
 		{
 			id: "071B9936A0F6425F"
+			rewards: [
+				{
+					id: "451700471D688596"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "7532CDCF5CF65988"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "15A51121384FB49C"
@@ -1595,6 +2088,11 @@
 		}
 		{
 			id: "1D39A308673157BA"
+			rewards: [{
+				id: "3B20F5CF04A129A7"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "5347F6226E74E47C"
@@ -1606,6 +2104,18 @@
 		}
 		{
 			id: "7ED74D28362C25CE"
+			rewards: [
+				{
+					id: "742B5699133BF84A"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "39E0AFE4B39F9DAC"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "1CB79A19BD74B467"
@@ -1617,6 +2127,11 @@
 		}
 		{
 			id: "34AD1E2CEE6966B5"
+			rewards: [{
+				id: "3335FC82D99E4CF8"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "51D5DC2521CB0EFD"
@@ -1658,7 +2173,6 @@
 				"5A9F07DC93864187"
 				"267B2278B71805DD"
 				"69104D880452E802"
-				"473D2CBFA1E8F121"
 				"0C6D3FEFAFAD9162"
 				"50517DAA66DAE26C"
 				"31323405E4D37434"
@@ -1740,6 +2254,16 @@
 					}
 					type: "item"
 				}
+				{
+					id: "562ABEB857FB775D"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "4AABA56EE2FAEDBC"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
 			]
 			shape: "none"
 			size: 3.0d
@@ -1758,6 +2282,18 @@
 		{
 			icon_scale: 1.5d
 			id: "455F9A4D9B1FF43E"
+			rewards: [
+				{
+					id: "6C1A44CCFAA4AC53"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "476C45C818F832DE"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "4B298DAC8939CE4F"
@@ -1769,6 +2305,18 @@
 		}
 		{
 			id: "751852642BED95D0"
+			rewards: [
+				{
+					id: "41238C9C54E43B2C"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "47FCDAA99191FBF6"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "22919A73C577461C"
@@ -1780,6 +2328,11 @@
 		}
 		{
 			id: "449B0ECBBD4E743D"
+			rewards: [{
+				id: "6FA3D5ABFD0E3D29"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "5703E9BC753916D6"
@@ -1791,10 +2344,22 @@
 		}
 		{
 			id: "354AB867025A3019"
+			rewards: [
+				{
+					id: "70F5E48DD2965494"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "2C04B632875F7F4B"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "2E9453049DBD8724"
-				item: { count: 1, id: "pamhc2trees:cinnamonitem" }
+				item: { count: 1, id: "culturaldelights:cinnamon" }
 				type: "item"
 			}]
 			x: 14.283333333333339d
@@ -1802,6 +2367,11 @@
 		}
 		{
 			id: "4809FA86B301057C"
+			rewards: [{
+				id: "3F5714522C5FF4EA"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "57E325A3165B5356"
@@ -1813,6 +2383,18 @@
 		}
 		{
 			id: "5C6688D9ADAB129D"
+			rewards: [
+				{
+					id: "0E1CB1EAD8E64A0F"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "22D4D377D56001F2"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "5BC5D85279454506"
@@ -1835,6 +2417,18 @@
 		}
 		{
 			id: "25C97E279E59E80C"
+			rewards: [
+				{
+					id: "215A870CBF70D030"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "5005CCB1BE70A16B"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "167633458AB93B13"
@@ -1846,6 +2440,18 @@
 		}
 		{
 			id: "2EDDE9CF53DDEC80"
+			rewards: [
+				{
+					id: "19F4B68B1437AD58"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "32EB471710DC809D"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "0AEB6931F912046F"
@@ -1860,7 +2466,7 @@
 			shape: "none"
 			tasks: [{
 				id: "3DBC902FC74E7C6C"
-				item: { count: 1, id: "pamhc2trees:lemonitem" }
+				item: { count: 1, id: "culturaldelights:lemon" }
 				type: "item"
 			}]
 			x: 11.419047619047632d
@@ -1868,6 +2474,11 @@
 		}
 		{
 			id: "4E065B6F4D72DFDF"
+			rewards: [{
+				id: "0BE6280072638F5E"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "341679F913CEE4BA"
@@ -1890,6 +2501,18 @@
 		}
 		{
 			id: "60EF74EA8CA9EECA"
+			rewards: [
+				{
+					id: "64B810F4594A2BF5"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "494F072385B8D0B2"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "0175EAA947B2EAB6"
@@ -1901,6 +2524,18 @@
 		}
 		{
 			id: "35F8CFD09F6E7253"
+			rewards: [
+				{
+					id: "782A53BD84653E6E"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "5FB017BF91321B39"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "7073A1C23D2B8951"
@@ -1912,6 +2547,11 @@
 		}
 		{
 			id: "530890B3F0CE32B1"
+			rewards: [{
+				id: "7BCB3B93681E823C"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "3D7DDDF60546C23E"
@@ -1923,6 +2563,18 @@
 		}
 		{
 			id: "747C13EC9FA295FB"
+			rewards: [
+				{
+					id: "4C042A4471BDE97C"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "5D609707F8CD9A31"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "08FD7A72FC6AFC36"
@@ -1934,6 +2586,11 @@
 		}
 		{
 			id: "4F81826897B74EE0"
+			rewards: [{
+				id: "5C6E6E4E3AD22194"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "7CA77EEEE4850330"
@@ -1945,6 +2602,18 @@
 		}
 		{
 			id: "38AF906C01C82C4E"
+			rewards: [
+				{
+					id: "3657DFE9FA6520D0"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "61B2A2F561F0BD63"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "1F8CCEF348DD055C"
@@ -1956,6 +2625,18 @@
 		}
 		{
 			id: "29DB37EC353F9B6E"
+			rewards: [
+				{
+					id: "7B08EA039F3F3927"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "329E9255EB7FDF83"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "294051F7E487172C"
@@ -1967,6 +2648,18 @@
 		}
 		{
 			id: "0F6038DFCF3087B8"
+			rewards: [
+				{
+					id: "0021AB6A2DA9D0DE"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "52DECB362E3F9757"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "187A421E35209762"
@@ -1989,6 +2682,18 @@
 		}
 		{
 			id: "2F27CD4D551DD305"
+			rewards: [
+				{
+					id: "51237A827049931B"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "143C83DBDFD10B46"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "668CD89F089326D3"
@@ -2000,6 +2705,11 @@
 		}
 		{
 			id: "19A3DC6691B0D3B6"
+			rewards: [{
+				id: "4B0AD5364B8E77D4"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "7CBF2AEDEA09DE6A"
@@ -2011,6 +2721,11 @@
 		}
 		{
 			id: "16F48C90D9C411FA"
+			rewards: [{
+				id: "46E5050F2F248988"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "7C5E9C2F5626D728"
@@ -2033,6 +2748,18 @@
 		}
 		{
 			id: "59A219E8E50885CD"
+			rewards: [
+				{
+					id: "5840D9BE4D9CF497"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "3CC5603B3BF4631B"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "693F638F6BC17497"
@@ -2067,6 +2794,11 @@
 		}
 		{
 			id: "45B303A7A34B4AD8"
+			rewards: [{
+				id: "2D6B0B04A3CEC5A3"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "6B3542F71273325A"
@@ -2078,6 +2810,11 @@
 		}
 		{
 			id: "09C8F1B6D3B0232B"
+			rewards: [{
+				id: "2B19D98C7A3A7144"
+				table_id: 5512012573742825763L
+				type: "random"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "70E7252AD4B471A3"

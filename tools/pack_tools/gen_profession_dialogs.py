@@ -52,7 +52,30 @@ def entries(data):
                 yield npc, prof, n, key, texts
 
 
+def chatter_ending(npc):
+    """Return (last entry fields, extra entries) copied from the NPC's daily chatter.
+
+    The profession greeting replaces the daily chatter, so it must end the same way:
+    the entry-level "openshop" command, or the Carpenter's shop options plus their "end" target.
+    Without it the first click of the day only showed the line and the shop needed a second click.
+    """
+    chatter = DIALOG_DIR / f"{npc}_chatter_friendship0_0.json"
+    if not chatter.exists():
+        raise SystemExit(f"missing chatter dialog to copy the ending from: {chatter.name}")
+    found = json.loads(chatter.read_text(encoding="utf-8"))["entries"]
+    with_options = [e for e in found if e.get("options")]
+    if with_options:
+        last = {"options": with_options[-1]["options"]}
+        extra = [e for e in found if e.get("id") == "end"]
+        return last, extra
+    commands = found[-1].get("commands")
+    if not commands:
+        raise SystemExit(f"{chatter.name} has neither options nor commands at the end")
+    return {"commands": commands}, []
+
+
 def dialog_json(npc, prof, n, key):
+    last, extra = chatter_ending(npc)
     return {
         "id": f"{npc}_profession_{prof}_{n}",
         "title": f"{npc} profession greeting: {prof} {n}",
@@ -64,7 +87,9 @@ def dialog_json(npc, prof, n, key):
                 "speaker": {"translate": f"dialog.npc.{npc}.name", "color": "white"},
                 "text": [{"translate": key}],
                 "portraits": [{"path": f"{npc}.png", "position": "INLINE", "brightness": 1}],
-            }
+                **last,
+            },
+            *extra,
         ],
     }
 

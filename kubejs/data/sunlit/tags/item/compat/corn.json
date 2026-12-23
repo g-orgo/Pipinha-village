@@ -12,6 +12,10 @@
     {
       "id": "hauntedharvest:corn",
       "required": false
+    },
+    {
+      "id": "hearthandharvest:corn",
+      "required": false
     }
   ]
 }

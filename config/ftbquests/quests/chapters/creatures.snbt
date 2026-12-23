@@ -35,14 +35,26 @@
 		}
 		{
 			id: "33E3889DD46DF291"
-			rewards: [{
-				id: "62AC6390E9ECAE80"
-				item: {
-					count: 1
-					id: "minecraft:emerald"
+			rewards: [
+				{
+					id: "62AC6390E9ECAE80"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "499B1D9E9F541815"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "22A6669332E83017"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				icon: {
 					id: "minecraft:barrel"
@@ -115,14 +127,21 @@
 		}
 		{
 			id: "6021F749EAFF7359"
-			rewards: [{
-				id: "035A90641648C7BA"
-				item: {
-					count: 1
-					id: "minecraft:hay_block"
+			rewards: [
+				{
+					id: "035A90641648C7BA"
+					item: {
+						count: 1
+						id: "minecraft:hay_block"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "1F1CDF76446F04C3"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
 			tasks: [{
 				icon: {
 					id: "farm_and_charm:scarecrow"
@@ -139,14 +158,26 @@
 		}
 		{
 			id: "7BEAE861B07734BE"
-			rewards: [{
-				id: "2F37C29312D4A82A"
-				item: {
-					count: 1
-					id: "clayworks:kiln"
+			rewards: [
+				{
+					id: "2F37C29312D4A82A"
+					item: {
+						count: 1
+						id: "clayworks:kiln"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "6C3259490CCA273C"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "300030AAA51CC84C"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				icon: {
 					id: "golemoverhaul:clay_golem_statue"
@@ -163,14 +194,26 @@
 		}
 		{
 			id: "5FEA1AC9BA13CC63"
-			rewards: [{
-				id: "3E98A007581FA574"
-				item: {
-					count: 1
-					id: "minecraft:heart_of_the_sea"
+			rewards: [
+				{
+					id: "3E98A007581FA574"
+					item: {
+						count: 1
+						id: "minecraft:heart_of_the_sea"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "5CAE278F443F983E"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "7A09BB4A21E7B4DE"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				icon: {
 					id: "minecraft:dried_kelp_block"
@@ -187,6 +230,18 @@
 		}
 		{
 			id: "66C03C4DA3F21900"
+			rewards: [
+				{
+					id: "6BE22B498B3AC161"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "3CC5F81A23A55D8B"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				icon: {
 					id: "minecraft:slime_spawn_egg"
@@ -203,15 +258,27 @@
 		}
 		{
 			id: "148CCCD216B274F0"
-			rewards: [{
-				count: 8
-				id: "1BBED16256D297E0"
-				item: {
-					count: 1
-					id: "minecraft:coal"
+			rewards: [
+				{
+					count: 8
+					id: "1BBED16256D297E0"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "7BF702DF1A400248"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "6FAC2D000405EEC9"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				icon: {
 					id: "minecraft:coal"
@@ -228,14 +295,26 @@
 		}
 		{
 			id: "1050F9A99E0D71CE"
-			rewards: [{
-				id: "5382BD614408317C"
-				item: {
-					count: 1
-					id: "functionalstorage:netherite_upgrade"
+			rewards: [
+				{
+					id: "5382BD614408317C"
+					item: {
+						count: 1
+						id: "functionalstorage:netherite_upgrade"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "01D950EF7554AB8F"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+				{
+					id: "7DCCFB18AACA0F46"
+					table_id: 4282236232565288978L
+					type: "random"
+				}
+			]
 			tasks: [{
 				icon: {
 					id: "minecraft:netherite_ingot"

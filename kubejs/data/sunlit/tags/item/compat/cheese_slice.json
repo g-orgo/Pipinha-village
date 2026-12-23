@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "vintagedelight:cheese_slice",
+      "required": false
+    },
+    {
+      "id": "meadow:cheese_slice",
+      "required": false
+    },
+    {
+      "id": "hearthandharvest:cheese_slice",
+      "required": false
+    }
+  ]
+}

@@ -26,7 +26,7 @@
 	#Dialogue system configuration
 	[dialog_client.system]
 		#Pause the game during dialogue (single-player mode only)
-		isPauseScreen = true
+		isPauseScreen = false
 		#Automatic dialogue progression delay time (milliseconds)
 		autoAdvanceDelay = 700
 		#Should the speaker's name be displayed?

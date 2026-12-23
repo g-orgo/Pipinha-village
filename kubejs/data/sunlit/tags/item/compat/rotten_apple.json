@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "hauntedharvest:rotten_apple",
+      "required": false
+    },
+    {
+      "id": "redomesticate:rotten_apple",
+      "required": false
+    }
+  ]
+}

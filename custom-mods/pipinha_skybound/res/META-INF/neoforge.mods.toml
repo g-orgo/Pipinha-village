@@ -7,7 +7,13 @@ modId="pipinha_skybound"
 version="1.0.0"
 displayName="Pipinha Skybound"
 authors="Pipinha's Village"
-description="Skybound Anchor: a block that keeps Sable airships level."
+description="Skybound Anchor: a block that keeps Sable airships level. Also fixes the Portable Engine goggle tooltip (fuel name and burn time) and lets ParCool moves work on Sable contraptions."
+
+[[mixins]]
+config="pipinha_skybound.mixins.json"
+
+[[mixins]]
+config="pipinha_skybound.parcool.mixins.json"
 
 [[dependencies.pipinha_skybound]]
 modId="neoforge"
@@ -41,5 +47,12 @@ side="BOTH"
 modId="simulated"
 type="required"
 versionRange="[1.3,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.pipinha_skybound]]
+modId="parcool"
+type="optional"
+versionRange="[4.0.2,)"
 ordering="AFTER"
 side="BOTH"

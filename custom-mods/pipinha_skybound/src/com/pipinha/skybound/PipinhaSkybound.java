@@ -44,6 +44,7 @@ public class PipinhaSkybound {
         ITEMS.register(bus);
         BLOCK_ENTITIES.register(bus);
         bus.addListener(PipinhaSkybound::addToCreativeTab);
+        ContraptionChunkLoader.init();
         container.registerConfig(ModConfig.Type.COMMON, SkyboundConfig.SPEC);
     }
 

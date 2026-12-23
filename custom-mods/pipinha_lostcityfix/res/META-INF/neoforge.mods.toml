@@ -1,0 +1,40 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="pipinha_lostcityfix"
+version="1.0.0"
+displayName="Pipinha's Village Lost City Fix"
+description="Keeps Better Caves from carving below the Lost City build height and keeps Biome Spawn Point from moving the spawn into the Lost City dimension."
+
+[[mixins]]
+config="pipinha_lostcityfix.mixins.json"
+
+[[dependencies.pipinha_lostcityfix]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.pipinha_lostcityfix]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.pipinha_lostcityfix]]
+modId="bettercaves"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.pipinha_lostcityfix]]
+modId="biomespawnpoint"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"

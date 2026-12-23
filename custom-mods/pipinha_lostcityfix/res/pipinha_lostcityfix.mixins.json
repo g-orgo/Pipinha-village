@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.pipinha.lostcityfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BetterCavesWorldCarverMixin",
+    "BiomeSpawnPointMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

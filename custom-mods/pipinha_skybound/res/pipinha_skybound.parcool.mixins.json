@@ -1,0 +1,31 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.skybound.parcool.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "HangOnServerMixin",
+    "ServerFloatingMixin"
+  ],
+  "client": [
+    "ActionMixin",
+    "ActionProcessorMixin",
+    "AdditionalPropertiesMixin",
+    "BehaviorEnforcerMixin",
+    "ClearSpaceMixin",
+    "ClimbUpMixin",
+    "DiveMixin",
+    "GrappleMixin",
+    "HangDownMixin",
+    "HangOnMixin",
+    "HideInBlockMixin",
+    "RopeStateMixin",
+    "SlideDownMixin",
+    "WallJumpMixin",
+    "WallRunAccessor",
+    "WallVectorMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

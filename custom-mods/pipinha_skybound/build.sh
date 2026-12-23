@@ -1,7 +1,7 @@
 #!/bin/sh
 # Builds pipinha_skybound-1.0.0.jar inside a detached JDK 21 container (no local JDK needed)
 # and copies it to the instance mods folder. Usage: sh build.sh
-# Compiles against the NeoForge, Minecraft client and Sable jars (mods/), so rebuild after updating them.
+# Compiles against the NeoForge, Minecraft client, Sable and ParCool jars (mods/), so rebuild after updating them.
 set -eu
 
 MOD_NAME=pipinha_skybound
@@ -35,6 +35,8 @@ CP=$CP:/opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.jar
 CP=$CP:/opt/libs/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar
 mkdir -p /src/out/nested
 (cd /src/out/nested && jar xf /mods/sable-neoforge-1.21.1-2.0.6.jar META-INF/jarjar)
+(cd /src/out/nested && jar xf /opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.jar META-INF/jarjar/mixinextras-neoforge-0.5.5.jar)
+CP=$CP:/mods/ParCool-1.21.1-4.0.2.0.jar
 CP=$CP:/mods/sable-neoforge-1.21.1-2.0.6.jar:$(find /src/out/nested -name "*.jar" | tr "\n" ":")
 CP=$CP:$(find /opt/libs -name "*.jar" | while read -r j; do jar tf "$j" >/dev/null 2>&1 && printf "%s:" "$j"; done)
 mkdir -p /src/out/classes

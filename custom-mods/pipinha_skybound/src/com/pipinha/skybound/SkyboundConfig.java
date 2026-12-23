@@ -7,6 +7,7 @@ public final class SkyboundConfig {
     public static final ModConfigSpec.DoubleValue STIFFNESS;
     public static final ModConfigSpec.DoubleValue DAMPING;
     public static final ModConfigSpec.DoubleValue MAX_ACCELERATION;
+    public static final ModConfigSpec.BooleanValue CONTRAPTION_CHUNK_LOADER_ENABLED;
 
     static {
         ModConfigSpec.Builder builder = new ModConfigSpec.Builder();
@@ -17,6 +18,11 @@ public final class SkyboundConfig {
                 .defineInRange("damping", 8.0, 0.0, 40.0);
         MAX_ACCELERATION = builder.comment("Limit of the righting acceleration in rad/s^2, the same for light and heavy ships.")
                 .defineInRange("max_acceleration", 5.0, 0.0, 100.0);
+        builder.pop();
+        builder.push("contraption_chunk_loader");
+        CONTRAPTION_CHUNK_LOADER_ENABLED = builder
+                .comment("Each active contraption keeps its chunks running with no player nearby. Many at once cost performance.")
+                .define("enabled", true);
         builder.pop();
         SPEC = builder.build();
     }

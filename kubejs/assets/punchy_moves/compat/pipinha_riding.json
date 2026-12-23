@@ -11,9 +11,9 @@
       "minecraft:skeleton_horse",
       "minecraft:zombie_horse"
      ],
-     "idle": "pipinha_ride_idle",
+     "pose": "pipinha_ride_seat",
      "moving": "pipinha_ride_gallop",
-     "speed_threshold": 0.1,
+     "speed_threshold": 0.122,
      "dynamics": {
       "bank_degrees": 10,
       "bank_sensitivity": 1.2,
@@ -30,9 +30,9 @@
       "wildernature:elephant",
       "wildernature:giraffe"
      ],
-     "idle": "pipinha_ride_idle",
+     "pose": "pipinha_ride_seat",
      "moving": "pipinha_ride_sway",
-     "speed_threshold": 0.05,
+     "speed_threshold": 0.122,
      "dynamics": {
       "bank_degrees": 6,
       "bank_sensitivity": 1.2,
@@ -48,9 +48,9 @@
       "windswept:frostbiter",
       "atmospheric:cochineal"
      ],
-     "idle": "pipinha_ride_idle",
+     "pose": "pipinha_ride_seat",
      "moving": "pipinha_ride_trot",
-     "speed_threshold": 0.05,
+     "speed_threshold": 0.122,
      "dynamics": {
       "bank_degrees": 6,
       "bank_sensitivity": 1.2,

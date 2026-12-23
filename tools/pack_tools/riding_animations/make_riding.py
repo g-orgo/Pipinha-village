@@ -41,8 +41,8 @@ gallop = clip(0.48, {
         "position": lambda p: [0, 0.9 + 0.9 * s(p), 0.5 * s(p, off=0.25)],
     },
     "head": {"rotation": lambda p: [-6 - 2.5 * s(p, off=0.1), 0, 0]},
-    "right_arm": {"rotation": lambda p: [-18 + 7 * s(p, off=0.6), 0, 0]},
-    "left_arm": {"rotation": lambda p: [-18 + 7 * s(p, off=0.6), 0, 0]},
+    "right_arm": {"rotation": lambda p: [7 * s(p, off=0.6), 0, 0]},
+    "left_arm": {"rotation": lambda p: [7 * s(p, off=0.6), 0, 0]},
     "right_leg": {"rotation": lambda p: [4 * s(p, off=0.5), 0, 0]},
     "left_leg": {"rotation": lambda p: [4 * s(p, off=0.5), 0, 0]},
 })
@@ -54,8 +54,8 @@ sway = clip(0.9, {
         "position": lambda p: [0.4 * s(p), 0.4 + 0.4 * s(p, 2), 0],
     },
     "head": {"rotation": lambda p: [-2.5 - 1.2 * s(p, 2), 0, -2.5 * s(p)]},
-    "right_arm": {"rotation": lambda p: [-12 + 4 * s(p, 2, 0.3), 0, 0]},
-    "left_arm": {"rotation": lambda p: [-12 + 4 * s(p, 2, 0.3), 0, 0]},
+    "right_arm": {"rotation": lambda p: [4 * s(p, 2, 0.3), 0, 0]},
+    "left_arm": {"rotation": lambda p: [4 * s(p, 2, 0.3), 0, 0]},
     "right_leg": {"rotation": lambda p: [3 * s(p), 0, 0]},
     "left_leg": {"rotation": lambda p: [-3 * s(p), 0, 0]},
 })
@@ -67,27 +67,29 @@ trot = clip(0.36, {
         "position": lambda p: [0, 0.5 + 0.5 * s(p), 0],
     },
     "head": {"rotation": lambda p: [-3 - 1.5 * s(p, off=0.1), 0, 0]},
-    "right_arm": {"rotation": lambda p: [-10 + 5 * s(p, off=0.6), 0, 0]},
-    "left_arm": {"rotation": lambda p: [-10 + 5 * s(p, off=0.6), 0, 0]},
+    "right_arm": {"rotation": lambda p: [5 * s(p, off=0.6), 0, 0]},
+    "left_arm": {"rotation": lambda p: [5 * s(p, off=0.6), 0, 0]},
     "right_leg": {"rotation": lambda p: [3 * s(p, off=0.5), 0, 0]},
     "left_leg": {"rotation": lambda p: [3 * s(p, off=0.5), 0, 0]},
 })
 
-# Idle: the mount stands still and the rider breathes and settles in the saddle.
-idle = clip(3.2, {
-    "root": {
-        "rotation": lambda p: [1 + 1 * s(p), 0, 0.6 * s(p, 1, 0.3)],
-        "position": lambda p: [0, 0.25 + 0.25 * s(p), 0],
+# Seat: static base pose, always on. Punchy Moves resets the vanilla pose first, so
+# this repeats the vanilla riding angles; the moving clips are added on top of it.
+seat = {
+    "loop": True,
+    "animation_length": 1.0,
+    "bones": {
+        "right_arm": {"rotation": [-36, 0, 0]},
+        "left_arm": {"rotation": [-36, 0, 0]},
+        "right_leg": {"rotation": [-81, 18, 4.5]},
+        "left_leg": {"rotation": [-81, -18, -4.5]},
     },
-    "head": {"rotation": lambda p: [-0.8 * s(p), 2 * s(p, 1, 0.2), 0]},
-    "right_arm": {"rotation": lambda p: [-6 + 2 * s(p, off=0.15), 0, 1 * s(p)]},
-    "left_arm": {"rotation": lambda p: [-6 + 2 * s(p, off=0.15), 0, -1 * s(p)]},
-})
+}
 
 animations = {
     "format_version": "1.8.0",
     "animations": {
-        "pipinha_ride_idle": idle,
+        "pipinha_ride_seat": seat,
         "pipinha_ride_gallop": gallop,
         "pipinha_ride_sway": sway,
         "pipinha_ride_trot": trot,
@@ -108,12 +110,17 @@ SMALL = [
 ]
 
 
-def rule(entities, moving, threshold, bank, tilt):
+# The mod compares the full 3D speed and starts blending at 65% of the threshold. A mount
+# standing on the ground still reports 0.0784 of gravity, so 65% must stay above that.
+MOVING_SPEED = 0.122
+
+
+def rule(entities, moving, bank, tilt):
     return {
         "entities": entities,
-        "idle": "pipinha_ride_idle",
+        "pose": "pipinha_ride_seat",
         "moving": moving,
-        "speed_threshold": threshold,
+        "speed_threshold": MOVING_SPEED,
         "dynamics": {
             "bank_degrees": bank,
             "bank_sensitivity": 1.2,
@@ -129,9 +136,9 @@ compat = {
     "defaults": {
         "animations": {
             "passenger_state": [
-                rule(HORSES, "pipinha_ride_gallop", 0.1, 10, 8),
-                rule(TALL, "pipinha_ride_sway", 0.05, 6, 5),
-                rule(SMALL, "pipinha_ride_trot", 0.05, 6, 6),
+                rule(HORSES, "pipinha_ride_gallop", 10, 8),
+                rule(TALL, "pipinha_ride_sway", 6, 5),
+                rule(SMALL, "pipinha_ride_trot", 6, 6),
             ]
         }
     },

@@ -502,10 +502,11 @@ FURNITURE_DENY = {
 }
 MACHINE_COMMON = [e for e in BASIC_MACHINES if e[0] not in FURNITURE_DENY]
 # Create so sai em oficina (tema workshop) e deposito: nada com namespace create em bau comum
-MACHINE_COMMON = [e for e in MACHINE_COMMON if not e[0].startswith('create:')] + \
-    [('minecraft:shears', 2, 1, 1), ('minecraft:flint_and_steel', 1, 1, 1), ('minecraft:fishing_rod', 2, 1, 1),
-     ('minecraft:compass', 1, 1, 1), ('minecraft:clock', 1, 1, 1),
-     ('minecraft:lead', 2, 1, 1), ('minecraft:chain', 2, 1, 4), ('minecraft:lantern', 2, 1, 2)]
+# every chest gets one item of this small pool: shears stay rare (1 in 49), the rest keeps its proportion (x4)
+MACHINE_COMMON = [(e[0], e[1] * 4) + tuple(e[2:]) for e in MACHINE_COMMON if not e[0].startswith('create:')] + \
+    [('minecraft:shears', 1, 1, 1), ('minecraft:flint_and_steel', 4, 1, 1), ('minecraft:fishing_rod', 8, 1, 1),
+     ('minecraft:compass', 4, 1, 1), ('minecraft:clock', 4, 1, 1),
+     ('minecraft:lead', 8, 1, 1), ('minecraft:chain', 8, 1, 4), ('minecraft:lantern', 8, 1, 2)]
 
 
 BASIC = _basic_gear() + BASIC_MACHINES + BASIC_MATERIALS + HEALING + [e for e in COOK_SUPPLY if e[1] > 1]

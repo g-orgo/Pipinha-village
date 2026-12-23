@@ -38,6 +38,8 @@ var ICON_COLUMN_OFFSET = 202;
 var ICON_COLUMN_WIDTH = 32;
 var REPLAY_BUTTON_SIZE = 26;
 var RESOURCE_SUPPLIER_CLASS = "de.keksuccino.fancymenu.util.resource.ResourceSupplier";
+var FANCYMENU_EVENT_HANDLER_CLASS = "de.keksuccino.fancymenu.util.event.acara.EventHandler";
+var RENDER_WIDGET_EVENT_CLASS = "de.keksuccino.fancymenu.events.widget.RenderWidgetEvent$Pre";
 var REPLAY_TEXTURE = "[source:local]/config/fancymenu/assets/btn_replay.png";
 var REPLAY_HOVER_TEXTURE = "[source:local]/config/fancymenu/assets/btn_replay_hover.png";
 
@@ -45,7 +47,10 @@ var labels = null;
 var loggedError = false;
 var loggedPlacement = false;
 var loggedStyleError = false;
+var loggedStyle = false;
 var textures = null;
+var styledButton = null;
+var styleListenerRegistered = false;
 
 function widgetLabel(widget) {
   try {
@@ -84,9 +89,55 @@ function applyPosition(widget, x, y) {
   }
 }
 
-// Troca o fundo cinza do botao pela moldura laranja do menu, com o mesmo recurso que o
-// FancyMenu usa nos botoes do layout. O get() a cada frame devolve a textura em cache e
-// a recarrega depois de um F3+T. Se falhar, o botao fica no visual original do mod.
+function failStyle(error) {
+  if (!loggedStyleError) {
+    loggedStyleError = true;
+    console.error("[Sunlit] Falha ao estilizar o botao do Replay Viewer: " + error);
+  }
+}
+
+// Troca o fundo do botao (o sprite do resource pack) pela moldura laranja do menu, com o
+// mesmo recurso que o FancyMenu usa nos botoes do layout. O get() a cada frame devolve a
+// textura em cache e a recarrega depois de um F3+T.
+//
+// Tem que rodar no RenderWidgetEvent$Pre do FancyMenu, logo antes de o botao ser desenhado:
+// a cada frame, depois do ScreenEvent$Render$Pre, o FancyMenu regrava o fundo de todos os
+// botoes da tela e poe null nos que nao tem fundo no layout, como este.
+function onWidgetRender(event) {
+  if (loggedStyleError || styledButton == null) {
+    return;
+  }
+
+  try {
+    var widget = event.getWidget();
+    if (widget !== styledButton) {
+      return;
+    }
+
+    var normal = textures.normal.get();
+    var hover = textures.hover.get();
+    widget.setCustomBackgroundNormalFancyMenu(normal);
+    widget.setCustomBackgroundHoverFancyMenu(hover);
+
+    // A textura carrega em segundo plano, entao so registra quando ja da para desenhar.
+    if (!loggedStyle && normal != null && normal.getResourceLocation() != null) {
+      loggedStyle = true;
+      console.info(
+        "[Sunlit] Moldura do Replay Viewer aplicada: " +
+          normal.getResourceLocation() +
+          ", tamanho " +
+          widget.getWidth() +
+          "x" +
+          widget.getHeight()
+      );
+    }
+  } catch (error) {
+    failStyle(error);
+  }
+}
+
+// Ajusta o tamanho e deixa o botao marcado para receber a moldura no onWidgetRender. Se
+// falhar, o botao fica no visual original do mod.
 function applyStyle(widget) {
   if (loggedStyleError) {
     return;
@@ -101,16 +152,21 @@ function applyStyle(widget) {
       };
     }
 
-    widget.setCustomBackgroundNormalFancyMenu(textures.normal.get());
-    widget.setCustomBackgroundHoverFancyMenu(textures.hover.get());
+    if (!styleListenerRegistered) {
+      var EventHandler = Java.loadClass(FANCYMENU_EVENT_HANDLER_CLASS);
+      var RenderWidgetEvent = Java.loadClass(RENDER_WIDGET_EVENT_CLASS);
+      EventHandler.INSTANCE.registerListener(onWidgetRender, RenderWidgetEvent);
+      styleListenerRegistered = true;
+    }
+
+    styledButton = widget;
 
     if (widget.getWidth() != REPLAY_BUTTON_SIZE || widget.getHeight() != REPLAY_BUTTON_SIZE) {
       widget.setWidth(REPLAY_BUTTON_SIZE);
       widget.setHeight(REPLAY_BUTTON_SIZE);
     }
   } catch (error) {
-    loggedStyleError = true;
-    console.error("[Sunlit] Falha ao estilizar o botao do Replay Viewer: " + error);
+    failStyle(error);
   }
 }
 
@@ -207,8 +263,6 @@ function placeReplayButton(screen) {
         replayButton.getWidth() +
         "x" +
         replayButton.getHeight() +
-        ", estilo " +
-        (loggedStyleError ? "original" : "laranja") +
         ")"
     );
   }

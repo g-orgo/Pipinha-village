@@ -35,6 +35,14 @@
 + Sounds：为日常操作带来新音效，并改进原版声音，可配置
 + 悬挂梯子：梯子后面没有墙也能挂住，连接在上方的梯子上
 + 初始便条：开局时你会带着一张便条，上面写着最近城镇的位置
++ Decocraft 和 Decocraft Nature：超过 3000 种装饰方块和物品，布置房屋与花园
++ Unusual Furniture：原版风格的家具，涵盖所有木材
++ Too Many Paintings：数十幅新画，装点你的墙面
++ KJ Foliage：风格化的草，走过时会弯曲
++ Fancy World Animations：门、活板门、箱子、钟、灯笼等方块都有了动画
++ Having a Blast：爆炸时方块会飞起、弹跳，然后变成掉落物
++ Freecam：按 F4 让镜头脱离角色，从远处观看你的建筑
++ Minecraft Cursor 和 Smooth Swapping：光标会随指向的对象变化，物品在物品栏中平滑移动
 
 ### 变更
 + FTB Ultimine：不再对树木和作物生效
@@ -48,6 +56,7 @@
 ### 移除
 - Splendid Slimes 和 Create: Splendid Cogs，以及相关的任务、商品和配方
 - 没有 1.21.1 版本的模组，例如 Species、Re:Deco、Quark Delight 和 Refined Storage Addons
+- Cinematic Interactions 和 Hands-On（Delight、Furniture 和 Let's Do）：工作台恢复为普通界面，不再有镜头演出
 
 ### 进行中
 + 1.20.1 版的商店、职业、经济、进食动画、村庄和任务正在逐步迁移

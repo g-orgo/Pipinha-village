@@ -12,6 +12,8 @@ own Skybound Anchor, a block that keeps airships level.
 The overworld uses Terralith, Biomes O' Plenty and Oh The Biomes We've Gone,
 with caves from YUNG's Better Caves.
 
+To decorate: Decocraft, Unusual Furniture and Too Many Paintings.
+
 STATUS: scripts, quests, shops and towns from 1.20.1 are still being ported
 step by step (plan in docs/migracao/PLANO.md).
 

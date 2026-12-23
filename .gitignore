@@ -41,3 +41,9 @@ node_modules/
 *.pyc
 .DS_Store
 /tools/configport/backup-*.tar.gz
+
+# Player builds saved by CSC, and the disabled Accessories mod (breaks Simple Hats on Curios).
+/config/CSC/backup/
+/config/CSC/report-queue/
+/config/accessories.json5
+/mods/accessories-*.jar.disabled

@@ -6,7 +6,6 @@ cf	Create: Schematic Checker	createschematicchecker-2.27.47-6.0-neoforge-1.21.1.
 cf	Passable Foliage 🌳 (Neo/Forge)	PassableFoliage-1.21.1-NeoForge-9.3.2.jar
 cf	Clayworks	clayworks-1.21.1-4.0.3.jar
 cf	Ribbits	Ribbits-1.21.1-NeoForge-4.1.6.jar
-cf	Hands-On Delight	handson_delight-neoforge-1.21.1-1.3.0.jar
 mr	Daily Weather	dew_drop_daily_weather-1.1.1-1.21.1.jar
 cf	Relics	relics-1.21.1-0.10.7.8.jar
 cf	Create Factory Logistics	create_factory_logistics-1.21.1-1.6.1-all.jar
@@ -310,7 +309,6 @@ cf	Functional Storage	functionalstorage-1.21.1-1.5.8.jar
 cf	Kotlin for Forge	kotlinforforge-5.12.0-all.jar
 cf	FastSuite	FastSuite-1.21.1-6.0.7.jar
 cf	Armor Statues	ArmorStatues-v21.1.0-1.21.1-NeoForge.jar
-cf	Cinematic Interactions	Cinematic Interaction-NeoForge-1.21.1-0.18.30.jar
 cf	Distant Horizons: A Level of Detail mod	DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar
 cf	SuperMartijn642's Config Lib	supermartijn642configlib-1.1.8-neoforge-mc1.21.jar
 cf	RSInfinityBooster	rsinfinitybooster-neoforge-2.0.0+mc1.21.1.jar
@@ -400,20 +398,16 @@ novo_1.21.1	-	rustling_leaves-neoforge-1.21.1-2.9.2.jar
 novo_1.21.1	-	seamlesssleep-neoforge-1.21-2.5.3.jar
 novo_1.21.1	-	punchy_puppies-2.0.5-neoforge-1.21.1.jar
 novo_1.21.1	Sophisticated Storage Create Integration	sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar
-novo_1.21.1	Cinematic Interactions: Modded Stations	CinematicInteraction-ModdedStations-NeoForge-1.21.1-0.4.0.jar
 novo_1.21.1	Auto Hide HUD	autohidehud-1.21.1-1.3.2.jar
 novo_1.21.1	Azimuth	azimuth-1.4.10.jar
 novo_1.21.1	Create Bits 'n' Bobs	bits_n_bobs-2.3.5.jar
 novo_1.21.1	Climbable Ropes for Create Aeronautics	climbable_ropes-2.2.3.jar
 novo_1.21.1	Cubes Without Borders	cwb-5.0.0+1.21.0.neoforge.jar
-novo_1.21.1	Hands-On Furniture	handson_furniture-neoforge-1.21.1-1.3.0.jar
-novo_1.21.1	Hands-On Let's Do	handson_letsdo-neoforge-1.21.1-1.3.2.jar
 novo_1.21.1	[Let's Do] Foundation	letsdo-foundation-neoforge-1.1.0.jar
 novo_1.21.1	Strut Your Stuff	struts-1.3.1.jar
 novo_1.21.1	Biomes O' Plenty	BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar
 novo_1.21.1	Oh The Biomes We've Gone	Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4.jar
 novo_1.21.1	YUNG's Better Caves	YUNGs-Better-Caves-NeoForge-1.21.1-3.1.7.jar
-proprio	-	pipinha_cinematic_toms-1.0.0.jar
 proprio	-	pipinha_curiosfix-1.0.0.jar
 proprio	-	pipinha_freelook-1.0.0.jar
 proprio	-	pipinha_hudfade-1.0.0.jar
@@ -432,3 +426,14 @@ proprio	-	pipinha_skybound-1.0.0.jar
 novo_1.21.1	-	sounds-2.4.22+lts+1.21.1-neoforge.jar
 dependencia_nova	-	mru-1.0.41+1.21.1-neoforge.jar
 proprio	-	pipinha_emifix-1.0.0.jar
+proprio	-	pipinha_lostcityfix-1.0.0.jar
+novo_1.21.1	Decocraft	decocraft-3.0.11-1.21.1-neoforge.jar
+novo_1.21.1	Decocraft Nature	decocraft_nature-1.0.7-1.21.1-neoforge.jar
+novo_1.21.1	Freecam	freecam-neoforge-1.3.0+mc1.21.jar
+novo_1.21.1	Fancy World Animations	fwa-1.21.1-neoforge-1.3.17.jar
+novo_1.21.1	Having a Blast	havingablast-0.2.18-1.21.1-neoforge.jar
+novo_1.21.1	KJ Foliage	kj-foliage-neoforge-1.21.1-2.0.0.jar
+novo_1.21.1	Minecraft Cursor	minecraft-cursor-neoforge-3.11.3+1.21.1.jar
+novo_1.21.1	Smooth Swapping	smoothswapping-0.9.3.2-1.21.1-neoforge.jar
+novo_1.21.1	Too Many Paintings	toomanypaintings-26.08.16-1.21-neoforge.jar
+novo_1.21.1	Unusual Furniture	unusual_furniture-2.0.7-1.21.1-neoforge.jar

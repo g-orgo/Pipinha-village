@@ -53,6 +53,14 @@ To make the most of what 1.21.1 brings, play on the floating islands map: the "F
 + Sounds: new sound effects for everyday actions and improved vanilla sounds, configurable
 + Hanging ladders: ladders can hang without a wall behind them, attached to the ladder above
 + Starting note: you begin with a note that tells you where the nearest town is
++ Decocraft and Decocraft Nature: over 3,000 decorative blocks and items for the house and the garden
++ Unusual Furniture: vanilla-styled furniture in every wood type
++ Too Many Paintings: dozens of new paintings for your walls
++ KJ Foliage: stylized grass that bends as you walk through it
++ Fancy World Animations: doors, trapdoors, chests, bells, lanterns and other blocks move with animations
++ Having a Blast: in explosions, blocks fly, bounce and pop into their drops
++ Freecam: detach the camera with F4 to see your build from afar
++ Minecraft Cursor and Smooth Swapping: the cursor changes with what you point at, and items slide around the inventory
 
 ### Changed
 + FTB Ultimine: no longer works on trees or crops
@@ -67,6 +75,7 @@ To make the most of what 1.21.1 brings, play on the floating islands map: the "F
 ### Removed
 - Splendid Slimes and Create: Splendid Cogs, along with their quests, offers and recipes
 - Mods without a 1.21.1 version, such as Species, Quark Delight and Refined Storage Addons
+- Cinematic Interactions and Hands-On (Delight, Furniture and Let's Do): stations open their normal screen again, with no camera scene
 
 ### In progress
 + Shops, professions, economy, eating animations and quests from the 1.20.1 edition are being brought over step by step

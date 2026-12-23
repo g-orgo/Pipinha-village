@@ -53,6 +53,14 @@ Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuante
 + Sounds: sons novos para ações do dia a dia e sons do vanilla melhorados, com opções de configuração
 + Escadas penduradas: escadas podem ficar presas à escada de cima, mesmo sem parede atrás
 + Bilhete inicial: você começa com um bilhete que diz onde fica a cidade mais próxima
++ Decocraft e Decocraft Nature: mais de 3 mil blocos e itens decorativos para a casa e o jardim
++ Unusual Furniture: móveis no estilo vanilla, em todas as madeiras
++ Too Many Paintings: dezenas de quadros novos para as paredes
++ KJ Foliage: grama estilizada, que se dobra quando você passa
++ Fancy World Animations: portas, alçapões, baús, sinos, lanternas e outros blocos se mexem com animação
++ Having a Blast: nas explosões, os blocos voam, quicam e estouram nos itens deles
++ Freecam: solte a câmera com F4 para ver a construção de longe
++ Minecraft Cursor e Smooth Swapping: o cursor muda conforme o que você aponta, e os itens deslizam no inventário
 
 ### Mudou
 + FTB Ultimine: não funciona mais em árvores nem em plantações
@@ -67,6 +75,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuante
 ### Saiu
 - Splendid Slimes e Create: Splendid Cogs, junto com as missões, ofertas e receitas ligadas a eles
 - Mods sem versão para 1.21.1, como Species, Quark Delight e Refined Storage Addons
+- Cinematic Interactions e Hands-On (Delight, Furniture e Let's Do): as estações voltam a abrir a tela normal, sem cena de câmera
 
 ### Em andamento
 + Lojas, profissões, economia, animações de comida e missões da edição 1.20.1 estão sendo trazidos aos poucos

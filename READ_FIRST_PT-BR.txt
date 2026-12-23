@@ -12,6 +12,8 @@ proprio do pack que mantem o dirigivel nivelado.
 O overworld usa Terralith, Biomes O' Plenty e Oh The Biomes We've Gone,
 com cavernas do YUNG's Better Caves.
 
+Para decorar: Decocraft, Unusual Furniture e Too Many Paintings.
+
 ESTADO: scripts, missoes, lojas e vilas da 1.20.1 ainda estao sendo
 portados por etapas (plano em docs/migracao/PLANO.md).
 

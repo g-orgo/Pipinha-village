@@ -35,6 +35,14 @@
 + Sounds: 일상 행동에 쓰이는 새 효과음과 개선된 바닐라 사운드, 설정 가능
 + 매달린 사다리: 뒤에 벽이 없어도 위의 사다리에 붙어 매달릴 수 있습니다
 + 시작 쪽지: 가장 가까운 마을의 위치가 적힌 쪽지를 가지고 시작합니다
++ Decocraft와 Decocraft Nature: 집과 정원을 꾸미는 3,000개 이상의 장식 블록과 아이템
++ Unusual Furniture: 모든 나무 종류로 만드는 바닐라풍 가구
++ Too Many Paintings: 벽을 꾸밀 수십 개의 새로운 그림
++ KJ Foliage: 지나가면 휘어지는 독특한 스타일의 풀
++ Fancy World Animations: 문, 다락문, 상자, 종, 랜턴 등 여러 블록이 애니메이션과 함께 움직입니다
++ Having a Blast: 폭발하면 블록이 날아가고 튕기다가 아이템으로 터집니다
++ Freecam: F4로 카메라를 분리해 건축물을 멀리서 볼 수 있습니다
++ Minecraft Cursor와 Smooth Swapping: 가리키는 대상에 따라 커서가 바뀌고, 인벤토리에서 아이템이 부드럽게 움직입니다
 
 ### 변경
 + FTB Ultimine: 나무와 작물에는 더 이상 작동하지 않습니다
@@ -48,6 +56,7 @@
 ### 제거
 - Splendid Slimes, Create: Splendid Cogs 및 관련 퀘스트, 상점 품목, 레시피
 - 1.21.1 버전이 없는 모드 (Species, Re:Deco, Quark Delight, Refined Storage Addons 등)
+- Cinematic Interactions와 Hands-On (Delight, Furniture, Let's Do): 작업대가 카메라 연출 없이 다시 일반 화면으로 열립니다
 
 ### 진행 중
 + 1.20.1 에디션의 상점, 직업, 경제, 음식 애니메이션, 마을, 퀘스트를 단계적으로 옮기고 있습니다

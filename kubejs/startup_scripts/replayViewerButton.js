@@ -31,9 +31,21 @@ var ACCESSIBILITY_BUTTON_KEY = "options.accessibility";
 // do proprio icone de acessibilidade.
 var ICON_COLUMN_OFFSET = 202;
 
+// Os icones vizinhos usam textura 32x32 com a moldura laranja de 24x24 no centro e o
+// contorno branco do hover em volta (26x26). O ReplayMod desenha o icone dele com 3 de
+// margem para dentro do botao, entao o botao tem 26x26: moldura igual a dos vizinhos e o
+// icone cabe dentro dela.
+var ICON_COLUMN_WIDTH = 32;
+var REPLAY_BUTTON_SIZE = 26;
+var RESOURCE_SUPPLIER_CLASS = "de.keksuccino.fancymenu.util.resource.ResourceSupplier";
+var REPLAY_TEXTURE = "[source:local]/config/fancymenu/assets/btn_replay.png";
+var REPLAY_HOVER_TEXTURE = "[source:local]/config/fancymenu/assets/btn_replay_hover.png";
+
 var labels = null;
 var loggedError = false;
 var loggedPlacement = false;
+var loggedStyleError = false;
+var textures = null;
 
 function widgetLabel(widget) {
   try {
@@ -69,6 +81,36 @@ function applyPosition(widget, x, y) {
     }
   } catch (error) {
     // widget que nao e do FancyMenu
+  }
+}
+
+// Troca o fundo cinza do botao pela moldura laranja do menu, com o mesmo recurso que o
+// FancyMenu usa nos botoes do layout. O get() a cada frame devolve a textura em cache e
+// a recarrega depois de um F3+T. Se falhar, o botao fica no visual original do mod.
+function applyStyle(widget) {
+  if (loggedStyleError) {
+    return;
+  }
+
+  try {
+    if (textures == null) {
+      var ResourceSupplier = Java.loadClass(RESOURCE_SUPPLIER_CLASS);
+      textures = {
+        normal: ResourceSupplier.image(REPLAY_TEXTURE),
+        hover: ResourceSupplier.image(REPLAY_HOVER_TEXTURE),
+      };
+    }
+
+    widget.setCustomBackgroundNormalFancyMenu(textures.normal.get());
+    widget.setCustomBackgroundHoverFancyMenu(textures.hover.get());
+
+    if (widget.getWidth() != REPLAY_BUTTON_SIZE || widget.getHeight() != REPLAY_BUTTON_SIZE) {
+      widget.setWidth(REPLAY_BUTTON_SIZE);
+      widget.setHeight(REPLAY_BUTTON_SIZE);
+    }
+  } catch (error) {
+    loggedStyleError = true;
+    console.error("[Sunlit] Falha ao estilizar o botao do Replay Viewer: " + error);
   }
 }
 
@@ -128,10 +170,15 @@ function placeReplayButton(screen) {
     return;
   }
 
-  var x =
+  applyStyle(replayButton);
+
+  var columnX =
     accessibilityButton != null
       ? accessibilityButton.getX()
       : anchor.getX() + ICON_COLUMN_OFFSET;
+  var columnWidth =
+    accessibilityButton != null ? accessibilityButton.getWidth() : ICON_COLUMN_WIDTH;
+  var x = columnX + Math.round((columnWidth - replayButton.getWidth()) / 2);
   var y = anchor.getY() + Math.round((anchor.getHeight() - replayButton.getHeight()) / 2);
 
   if (replayButton.getX() == x && replayButton.getY() == y) {
@@ -156,6 +203,12 @@ function placeReplayButton(screen) {
         anchor.getX() +
         "," +
         anchor.getY() +
+        ", tamanho " +
+        replayButton.getWidth() +
+        "x" +
+        replayButton.getHeight() +
+        ", estilo " +
+        (loggedStyleError ? "original" : "laranja") +
         ")"
     );
   }

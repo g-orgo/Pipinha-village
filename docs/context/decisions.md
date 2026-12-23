@@ -846,3 +846,11 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Decisão**: lista do que faz claim, em `global.autoClaimReason`: cama, Create e addons (menos copycats), inventário de 3 espaços ou mais, e mods de máquina ou armazenamento. Chunks já marcados continuam marcados.
 - **Diagnóstico**: cada claim grava no log `[autoclaim] x, z claimed by <bloco> (<motivo>)`.
 - **Verificação**: `run_auto_claim.sh` sem falhas, com 13 casos novos. Nada foi visto no jogo.
+
+#### 2026-12-23: conserto na bigorna com o material principal
+
+- **Pedido**: toda ferramenta deve poder ser consertada só com o principal material usado para criá-la (tesoura com ferro, vara de pesca com galhos).
+- **Decisão**: `startup_scripts/forgeEvents/toolRepairMaterial.js` no `AnvilUpdateEvent`, sem mod novo. O material sai da receita do pack: na smithing table é o material do upgrade; na bancada é o insumo mais usado (barra e gema ganham empate; graveto, linha, pena e sílex só contam quando não há nada melhor). Item que só se compra em loja (vara de pesca, isqueiro) usa a tabela `REPAIR_SHOP_ITEMS`. O material que o item já aceitava continua valendo.
+- **Custo**: igual ao do Easy Anvils: 25% da durabilidade e 1 nível por unidade. Mudou lá, mudar `REPAIR_SHARE` e `REPAIR_LEVELS_PER_UNIT`.
+- **Mod novo com ferramenta**: não precisa de nada se ela tiver receita. Se a receita sair do pack, pôr o item na tabela. O log `[toolRepair] ... without a rule` lista, a cada mundo aberto, o que ficou sem regra.
+- **Reverter**: apagar o script.

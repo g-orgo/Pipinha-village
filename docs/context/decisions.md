@@ -1033,3 +1033,14 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Hostis desligados** (`hostileSpawnToggle.js`): mob hostil que entra no mundo sem tipo de spawn (criado direto por bloco ou item: ovo de aranha, pedra infestada, vaso de saque, urna, endermite da pérola) é barrado; o bloco quebra normalmente. Também passam a ser barrados trial spawner, cerco e spawn por gatilho. Continuam chefes, raid, ovo de spawn, comando, conversão, mob nomeado ou persistente. `/summon` com NBT também não tem tipo de spawn e é barrado.
 - **Verificação**: fora do jogo. Build, alvos dos mixins no bytecode, `tools/modcheck`, sintaxe no Rhino 2101 e a regra simulada com 19 casos falsos. Falta ver no jogo; os logs `[CuriosFix/Quark]` e `[hostileSpawnToggle] blocked` marcam a primeira ocorrência.
 - **Reverter**: tirar os blocos `[[mixins]]` do `quark` e do `sunrise` nos dois mods (e o registro do `QuarkButtonsOnTop`) e recompilar; desfazer o commit no script.
+
+#### 2026-12-24: hostis desligados passam a ser barrados em Java, com lista de exceções
+
+- **Pedido**: o dono morreu duas vezes para um Vindicator com a opção de não ter hostis ligada, e é a terceira vez que o assunto volta.
+- **Causa**: o Vindicator era de uma sala do Better Mineshaft. Mob de estrutura é persistente, e o script poupava todo mob persistente ("removed 0 hostile mobs" 3 s antes da morte). Além disso, ele entra no mundo como novo e com tipo `STRUCTURE`, e a correção de 2026-12-23 só olhava os novos sem tipo.
+- **Decisão**: a regra saiu do `hostileSpawnToggle.js` (que fica só com os botões e a opção) e foi para o `pipinha_society` (`HostileSpawnGuard` e `HostileRule`). Antes havia uma lista do que barrar; agora todo hostil é barrado, menos as exceções. São quatro barreiras: evento de spawn, entrada no mundo (novo ou carregado do save), mirar num jogador e ferir um jogador. Nas duas últimas o mob some e o golpe não conta.
+- **Exceções**: Wither, dragão e chefes da tag `c:bosses`, raid, ovo de spawn, comando, balde, ejetor, conversão, mob com etiqueta, na coleira, com dono, aldeão zumbi em cura e personagens persistentes do Youkai's Homecoming. Warden e Elder Guardian deixaram de ser exceção.
+- **Durabilidade na morte**: o Iron's RPG Tweaks e o `infiniteDurability.js` cobravam os mesmos 15% + 15, então cada morte custava o dobro do que o chat dizia. Agora conta uma vez.
+- **Save do dono**: `Floating Islands`, machado e picareta de ferro voltaram de 508 para 254 de dano (valor de antes das duas mortes). Cópia dos arquivos em `backups/durabilidade-2026-12-24/`.
+- **Verificação**: fora do jogo. Build, `HostileRule` com 30 casos (o Vindicator do save incluso), sintaxe no Rhino 2101, `ranges.py`. Os eventos em si só rodam no jogo; o log `[HostileGuard]` marca cada barreira por mob, e `allowed attacker` mostra quem feriu o jogador por ser exceção.
+- **Reverter**: desfazer o commit e recompilar o `pipinha_society`.

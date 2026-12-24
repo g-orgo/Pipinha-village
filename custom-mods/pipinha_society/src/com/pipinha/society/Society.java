@@ -1,9 +1,14 @@
 package com.pipinha.society;
 
 import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.common.NeoForge;
 
-// Empty mod: only registers the "society" mod id so the KubeJS items under that namespace
-// show "Society" as their mod name (EMI, JEI, Jade, mod list), as the 1.20.1 society jar did.
+// Registers the "society" mod id so the KubeJS items under that namespace show "Society" as their
+// mod name (EMI, JEI, Jade, mod list), as the 1.20.1 society jar did, and the hostile spawn guard.
 @Mod("society")
 public class Society {
+
+    public Society() {
+        NeoForge.EVENT_BUS.register(HostileSpawnGuard.class);
+    }
 }

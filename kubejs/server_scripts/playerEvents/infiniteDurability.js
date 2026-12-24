@@ -83,10 +83,13 @@ EntityEvents.death((e) => {
     let max = stack.getMaxDamage();
     let unbreaking = $WearEnchantmentHelper.getItemEnchantmentLevel(unbreaking_holder, stack);
     let loss = Math.floor((max * 0.15 + 15) / (1 + unbreaking));
-    let floor = Math.max(stack.getDamageValue(), readWearFloor(stack) || 0);
+    // Iron's RPG Tweaks charges the same 15% + 15 before this event, so the loss counts from the
+    // stored floor and its charge is not added again.
+    let stored = readWearFloor(stack);
+    let floor = stored === null ? stack.getDamageValue() : stored;
     // Never push an item to the edge: keep at least 5% (min 10) so a single use cannot break it.
     let minLeft = Math.min(max - 1, Math.max(10, Math.ceil(max * 0.05)));
-    let next = Math.max(floor, Math.min(floor + loss, max - minLeft));
+    let next = Math.max(floor, Math.min(Math.max(stack.getDamageValue(), floor + loss), max - minLeft));
     stack.setDamageValue(next);
     writeWearFloor(stack, next);
   });

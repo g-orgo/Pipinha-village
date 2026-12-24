@@ -33,6 +33,7 @@ CP=/opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-client.jar
 CP=$CP:/opt/libs/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar
 CP=$CP:/opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.jar
 CP=$CP:/opt/libs/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar
+CP=$CP:/mods/kubejs-neoforge-2101.7.2-build.381.jar:/mods/rhino-2101.2.7-build.85.jar
 CP=$CP:$(find /opt/libs -name "*.jar" | while read -r j; do jar tf "$j" >/dev/null 2>&1 && printf "%s:" "$j"; done)
 mkdir -p /src/out/classes
 javac -proc:none --release 21 -d /src/out/classes -cp "$CP" $(find src -name "*.java")

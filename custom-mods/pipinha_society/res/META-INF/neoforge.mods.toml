@@ -7,7 +7,7 @@ modId="society"
 version="1.0.0"
 displayName="Society"
 authors="Chakyl, Nitbe"
-description="Pipinha's Village content (based on Society: Sunlit Valley). Gives the society: namespace its mod name."
+description="Pipinha's Village content (based on Society: Sunlit Valley). Gives the society: namespace its mod name and keeps hostile mobs out of worlds with hostile spawns off."
 
 [[dependencies.society]]
 modId="neoforge"
@@ -21,4 +21,11 @@ modId="minecraft"
 type="required"
 versionRange="[1.21.1,1.21.2)"
 ordering="NONE"
+side="BOTH"
+
+[[dependencies.society]]
+modId="kubejs"
+type="required"
+versionRange="[2101,)"
+ordering="AFTER"
 side="BOTH"

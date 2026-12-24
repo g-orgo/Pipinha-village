@@ -189,3 +189,4 @@ Log append-only das unidades concluídas na 1.21.1. Cada linha é uma unidade. O
 - 2026-12-23: botões do Quark visíveis nos baús com o Immersive Interfaces (`pipinha_curiosfix`), crash de poção sem dono no Sunrise Gardening (`pipinha_lostcityfix`) e hostis criados por blocos barrados quando os hostis estão desligados (`hostileSpawnToggle.js`). Aguarda teste do dono.
 - 2026-12-24: hostis desligados barrados pelo `pipinha_society` (`HostileSpawnGuard`), inclusive mobs de estrutura e os já salvos no mapa; morte cobra a durabilidade uma vez só (`infiniteDurability.js`). Aguarda teste do dono.
 - 2026-12-24: hostis desligados sem exceção nenhuma, com varredura a cada 5 segundos (`pipinha_society`). Aguarda teste do dono.
+- 2026-12-24: Maria avisa no chat que Wither e Ender Dragon estão desativados com os hostis desligados (`pipinha_society`, `HostileNotices`). Aguarda teste do dono.

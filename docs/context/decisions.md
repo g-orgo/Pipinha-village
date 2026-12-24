@@ -1054,3 +1054,11 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Consequências**: sem estrela do Nether, sem luta do dragão (o portal de saída do End não abre) e sem raid enquanto a opção estiver ligada.
 - **Verificação**: fora do jogo. Build, eventos canceláveis conferidos no NeoForge 21.1.265, NPCs do Easy NPC usados no pack registrados como MISC. Falta ver no jogo; log `[HostileGuard]`.
 - **Reverter**: desfazer o commit e recompilar o `pipinha_society`.
+
+#### 2026-12-24: Maria avisa o que se perde com os hostis desligados
+
+- **Pedido**: aviso no chat ao pôr cabeça de Wither na areia das almas e ao chegar a 10 blocos de um portal do End. Quem fala é a Maria, só com o rosto e o texto, sem precisar dela no mundo.
+- **Decisão**: `HostileNotices` no `pipinha_society`, ativo só com a opção desligada. Rosto da fonte `society:npc_faces` (o mesmo das dicas) e textos `sunlit.hostile_notice.*` em `kubejs/assets/sunlit/lang/`. O aviso do Wither sai a cada cabeça encostada em areia ou solo das almas, por qualquer lado. O do portal conta também a moldura apagada, sai uma vez por aproximação e volta depois de o jogador se afastar 16 blocos.
+- **Extra**: se o dragão nunca foi morto no mundo, uma segunda linha avisa que a saída do End não abre.
+- **Verificação**: fora do jogo. Build, JSON dos textos e código do rosto conferidos. Falta ver no jogo.
+- **Reverter**: tirar o registro do `HostileNotices` em `Society.java` e recompilar.

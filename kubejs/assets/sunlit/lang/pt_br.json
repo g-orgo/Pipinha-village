@@ -1,6 +1,9 @@
 {
   "sunlit.hostile_spawns.on": "Mobs hostis: nascem",
   "sunlit.hostile_spawns.off": "Mobs hostis: não nascem",
+  "sunlit.hostile_notice.wither": "Cuidado! O Wither está desativado pelo modo \"%s\", nas configurações. Se você montar ele, vai perder as cabeças e a areia das almas, e nada vai aparecer.",
+  "sunlit.hostile_notice.dragon": "Ei, espera! O Ender Dragon está desativado pelo modo \"%s\", nas configurações. Ele não vai aparecer no End, e você perde esse recurso.",
+  "sunlit.hostile_notice.dragon_exit": "E sem o dragão a saída do End não abre, então leve outro jeito de voltar para casa!",
   "sunlit.tip.auto_claim": "Colocar baú, cama, armadilha de caranguejo ou máquina já reivindica e protege o chunk sozinho.",
   "sunlit.tip.hostile_spawns": "Os mobs hostis podem ser ligados ou desligados no botão ao lado da Dificuldade, nas Opções.",
   "sunlit.tip.sneak_gifts": "Agache ao clicar com o botão direito num morador para dar comida de presente sem comer.",

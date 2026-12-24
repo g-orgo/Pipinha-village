@@ -1,6 +1,9 @@
 {
   "sunlit.hostile_spawns.on": "Hostile mobs: spawning",
   "sunlit.hostile_spawns.off": "Hostile mobs: not spawning",
+  "sunlit.hostile_notice.wither": "Careful! The Wither is disabled by the \"%s\" mode, in the settings. If you build it, you will lose the skulls and the soul sand, and nothing will show up.",
+  "sunlit.hostile_notice.dragon": "Hey, wait! The Ender Dragon is disabled by the \"%s\" mode, in the settings. It won't show up in the End, so you miss out on that.",
+  "sunlit.hostile_notice.dragon_exit": "And without the dragon the way out of the End won't open, so bring another way back home!",
   "sunlit.tip.auto_claim": "Placing a chest, bed, crab trap or machine claims and protects the chunk on its own.",
   "sunlit.tip.hostile_spawns": "Hostile mobs can be turned on or off with the button next to Difficulty in Options.",
   "sunlit.tip.sneak_gifts": "Sneak while right clicking a villager to give food as a gift without eating it.",

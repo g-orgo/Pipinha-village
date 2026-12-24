@@ -10,9 +10,8 @@
 // The setting lives in server.persistentData (HOSTILE_TOGGLE_KEY, missing =
 // mobs spawn). This file owns the buttons and the setting. The blocking is done by our own
 // mod (custom-mods/pipinha_society, HostileSpawnGuard), which reads the same key: every
-// hostile mob is blocked except the short list in HostileRule (bosses, raids, spawn eggs,
-// commands, named, leashed, owned). Turning it on also clears the ones already loaded,
-// structure mobs included; the ones in unloaded chunks go away when those chunks load.
+// hostile mob is removed, with no exceptions (the owner's decision). Turning it on also
+// clears the ones already loaded; the ones in unloaded chunks go away when those chunks load.
 //
 // The button texture follows the active resource packs: with Excalibur selected
 // it uses hostile_spawns_excalibur.png, otherwise the vanilla styled

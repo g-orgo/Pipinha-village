@@ -1044,3 +1044,13 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Save do dono**: `Floating Islands`, machado e picareta de ferro voltaram de 508 para 254 de dano (valor de antes das duas mortes). Cópia dos arquivos em `backups/durabilidade-2026-12-24/`.
 - **Verificação**: fora do jogo. Build, `HostileRule` com 30 casos (o Vindicator do save incluso), sintaxe no Rhino 2101, `ranges.py`. Os eventos em si só rodam no jogo; o log `[HostileGuard]` marca cada barreira por mob, e `allowed attacker` mostra quem feriu o jogador por ser exceção.
 - **Reverter**: desfazer o commit e recompilar o `pipinha_society`.
+
+#### 2026-12-24: com hostis desligados, nenhum mob hostil existe (substitui a lista de exceções)
+
+- **Pedido**: "não é para ter mob hostil algum", e os que nascerem ou já estavam lá devem sumir. Quarta vez; as exceções eram escolha do agente, não do dono.
+- **Decisão**: `HostileSpawnGuard` sem exceção nenhuma e `HostileRule` removido. Hostil é todo mob da categoria MONSTER ou que implementa `Enemy`, vanilla ou de mod: some Wither, dragão, Warden, raid, ovo de spawn, comando, etiqueta, coleira, dono e personagens do Youkai's Homecoming. É barrado ao nascer e ao entrar no mundo, e uma varredura a cada 5 segundos remove o que ainda estiver carregado.
+- **Animais**: bicho que não é hostil por tipo não consegue atacar quem não bateu nele antes (o ataque é cancelado, o bicho fica). Lobo, abelha e outros `NeutralMob` seguem reagindo a provocação.
+- **Raio**: aldeão e porco atingidos não se convertem, senão sumiriam junto com o hostil barrado.
+- **Consequências**: sem estrela do Nether, sem luta do dragão (o portal de saída do End não abre) e sem raid enquanto a opção estiver ligada.
+- **Verificação**: fora do jogo. Build, eventos canceláveis conferidos no NeoForge 21.1.265, NPCs do Easy NPC usados no pack registrados como MISC. Falta ver no jogo; log `[HostileGuard]`.
+- **Reverter**: desfazer o commit e recompilar o `pipinha_society`.

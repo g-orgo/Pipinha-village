@@ -188,3 +188,4 @@ Log append-only das unidades concluídas na 1.21.1. Cada linha é uma unidade. O
 - 2026-12-23: `hyper_experience_bottle` (não existe mais na 1.21.1) trocado pela Moeda de Irídio (`numismatics:sun`) no chapéu `simplehats:fakefire` (5 moedas no total) e no pedido de população 7 do lago de peixes (4 moedas). Aguarda teste do dono.
 - 2026-12-23: botões do Quark visíveis nos baús com o Immersive Interfaces (`pipinha_curiosfix`), crash de poção sem dono no Sunrise Gardening (`pipinha_lostcityfix`) e hostis criados por blocos barrados quando os hostis estão desligados (`hostileSpawnToggle.js`). Aguarda teste do dono.
 - 2026-12-24: hostis desligados barrados pelo `pipinha_society` (`HostileSpawnGuard`), inclusive mobs de estrutura e os já salvos no mapa; morte cobra a durabilidade uma vez só (`infiniteDurability.js`). Aguarda teste do dono.
+- 2026-12-24: hostis desligados sem exceção nenhuma, com varredura a cada 5 segundos (`pipinha_society`). Aguarda teste do dono.

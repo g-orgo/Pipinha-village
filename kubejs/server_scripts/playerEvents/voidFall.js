@@ -20,7 +20,8 @@ console.info("[SOCIETY] voidFall.js loaded");
 // - A villager (Easy NPC humanoid) is reported the same way and goes back to its villager home
 //   (global.runtime.villagerHomeSpot, villagerHomeMechanics.js), or to the nearest ground if the
 //   home cannot be found.
-// - Items, wild mobs and empty vehicles nobody was riding keep falling.
+// - Wild mobs and empty vehicles nobody was riding keep falling.
+// - Items rise back to the height of the player: VoidItems.java, in the pipinha_skybound mod.
 // - Flying players (creative, spectator) are left alone.
 // - Dimensions with a roof (Nether, Skull Cavern): the highest safe floor under the roof.
 //

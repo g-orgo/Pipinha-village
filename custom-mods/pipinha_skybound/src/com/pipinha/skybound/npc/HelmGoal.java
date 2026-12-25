@@ -9,12 +9,14 @@ import javax.annotation.Nullable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.PathfinderMob;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.Vec3;
 import org.slf4j.Logger;
 
 /**
  * Haruna's place on a contraption with a helm: in front of it, facing it, as if she were steering. It comes before
- * anything else she does aboard, open edge included, except for the space of the players: see GiveWayGoal.
+ * anything else she does aboard, open edge included. She does not go to a helm with a player beside it, but once there
+ * she stays: see GiveWayGoal.
  */
 final class HelmGoal extends AboardGoal {
     private static final Logger LOGGER = LogUtils.getLogger();
@@ -22,6 +24,7 @@ final class HelmGoal extends AboardGoal {
     private static final String PLAYER_NEAR = "the helm is left to a player";
     private static final int SEARCH_INTERVAL_TICKS = 40;
     private static final int GIVE_UP_TICKS = 200;
+    private static final double BESIDE = 2.5;
     private static final double NEAR = 1.2;
     private static final double CENTERED = 0.25;
 
@@ -33,6 +36,8 @@ final class HelmGoal extends AboardGoal {
     private int nextSearchTick;
     private int nextWalkTick;
     private boolean lost;
+    @Nullable
+    private Station hands;
     private String status = "";
 
     HelmGoal(PathfinderMob mob, GiveWayGoal space) {
@@ -55,6 +60,18 @@ final class HelmGoal extends AboardGoal {
         return HARUNA.equals(NpcsAboard.villagerId(this.mob));
     }
 
+    /** Haruna in the place of the pilot or right beside it. */
+    boolean isBesideHelm() {
+        SubLevel ship = this.isHaruna() ? this.ship() : null;
+        if (ship == null) {
+            return false;
+        }
+        Deck deck = new Deck(ship, this.mob);
+        BlockPos cell = deck.cellOf(this.mob);
+        return deck.helms().stream().map(deck::pilotSpot)
+                .anyMatch(pilotSpot -> pilotSpot != null && pilotSpot.closerThan(cell, BESIDE));
+    }
+
     private boolean findHelm(SubLevel ship) {
         Deck deck = new Deck(ship, this.mob);
         BlockPos cell = deck.cellOf(this.mob);
@@ -68,8 +85,8 @@ final class HelmGoal extends AboardGoal {
                 continue;
             }
             boolean arrived = pilotSpot.equals(cell);
-            // At the helm already, she only leaves when GiveWayGoal says so.
-            if (!arrived && this.space.isPlayerNear(deck, Vec3.atBottomCenterOf(pilotSpot), false)) {
+            // At the helm already, a player beside her does not matter.
+            if (!arrived && this.space.isPlayerNear(deck, Vec3.atBottomCenterOf(pilotSpot))) {
                 this.space.avoid(ship, Vec3.atBottomCenterOf(pilotSpot));
             }
             if (this.space.avoids(pilotSpot)) {
@@ -114,6 +131,13 @@ final class HelmGoal extends AboardGoal {
     public void stop() {
         super.stop();
         this.helmShip = null;
+        this.hands = null;
+    }
+
+    /** Her hands on the helm, or null while she is not standing at it. */
+    @Nullable
+    Station station() {
+        return this.hands;
     }
 
     @Override
@@ -137,12 +161,14 @@ final class HelmGoal extends AboardGoal {
             return;
         }
         if (!this.mob.getNavigation().isDone()) {
+            this.hands = null;
             return;
         }
 
         Vec3 station = Vec3.atBottomCenterOf(this.spot);
         double distance = deck.toLocal(this.mob.position()).subtract(station).horizontalDistance();
         if (distance > NEAR) {
+            this.hands = null;
             if (this.mob.tickCount >= this.nextWalkTick) {
                 this.nextWalkTick = this.mob.tickCount + SEARCH_INTERVAL_TICKS;
                 if (!this.walkTo(this.spot)) {
@@ -159,6 +185,10 @@ final class HelmGoal extends AboardGoal {
             return;
         }
         this.report("at the helm");
+        BlockState helmState = deck.stateAt(this.helm);
+        if (this.hands == null && helmState != null) {
+            this.hands = Station.atHelm(helmState, this.helm, deck.toLocal(this.mob.position()).y);
+        }
         Vec3 wheel = deck.toWorld(Vec3.atBottomCenterOf(this.helm));
         float yaw = (float) (Mth.atan2(wheel.z - stand.z, wheel.x - stand.x) * Mth.RAD_TO_DEG) - 90.0F;
         this.mob.setYRot(yaw);

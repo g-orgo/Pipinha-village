@@ -3,11 +3,232 @@
  "argument": {
   "type": "lithostitched:cellular",
   "grid_dimensions": {
-   "horizontal": 900,
+   "horizontal": 1150,
    "vertical": 0
   },
   "jitter": 0.62,
   "return_type": "cell_value",
-  "salt": 730127
+  "salt": 730127,
+  "condition": {
+   "function": {
+    "type": "minecraft:range_choice",
+    "input": {
+     "type": "minecraft:add",
+     "argument1": {
+      "type": "minecraft:square",
+      "argument": {
+       "type": "minecraft:clamp",
+       "input": {
+        "type": "minecraft:mul",
+        "argument1": 0.001,
+        "argument2": {
+         "type": "lithostitched:axis",
+         "axis": "x"
+        }
+       },
+       "min": -900.0,
+       "max": 900.0
+      }
+     },
+     "argument2": {
+      "type": "minecraft:square",
+      "argument": {
+       "type": "minecraft:clamp",
+       "input": {
+        "type": "minecraft:mul",
+        "argument1": 0.001,
+        "argument2": {
+         "type": "lithostitched:axis",
+         "axis": "z"
+        }
+       },
+       "min": -900.0,
+       "max": 900.0
+      }
+     }
+    },
+    "min_inclusive": 0.0,
+    "max_exclusive": 1.3271039999999998,
+    "when_in_range": -1.0,
+    "when_out_of_range": {
+     "type": "minecraft:range_choice",
+     "input": {
+      "type": "minecraft:add",
+      "argument1": {
+       "type": "minecraft:square",
+       "argument": {
+        "type": "minecraft:clamp",
+        "input": {
+         "type": "minecraft:mul",
+         "argument1": 0.001,
+         "argument2": {
+          "type": "lithostitched:axis",
+          "axis": "x"
+         }
+        },
+        "min": -900.0,
+        "max": 900.0
+       }
+      },
+      "argument2": {
+       "type": "minecraft:square",
+       "argument": {
+        "type": "minecraft:clamp",
+        "input": {
+         "type": "minecraft:mul",
+         "argument1": 0.001,
+         "argument2": {
+          "type": "lithostitched:axis",
+          "axis": "z"
+         }
+        },
+        "min": -900.0,
+        "max": 900.0
+       }
+      }
+     },
+     "min_inclusive": 0.0,
+     "max_exclusive": 2.25,
+     "when_in_range": 1.0,
+     "when_out_of_range": {
+      "type": "minecraft:add",
+      "argument1": -420.0,
+      "argument2": {
+       "type": "minecraft:min",
+       "argument1": {
+        "type": "minecraft:mul",
+        "argument1": 0.5,
+        "argument2": {
+         "type": "minecraft:clamp",
+         "input": {
+          "type": "lithostitched:cellular",
+          "grid_dimensions": {
+           "horizontal": 4600,
+           "vertical": 0
+          },
+          "jitter": 0.5,
+          "return_type": "distance_2_sub",
+          "salt": 730129
+         },
+         "min": 0.0,
+         "max": 9000.0
+        }
+       },
+       "argument2": {
+        "type": "minecraft:add",
+        "argument1": {
+         "type": "minecraft:clamp",
+         "input": {
+          "type": "lithostitched:cellular",
+          "grid_dimensions": {
+           "horizontal": 4600,
+           "vertical": 0
+          },
+          "jitter": 0.5,
+          "return_type": "distance_1",
+          "salt": 730129
+         },
+         "min": 0.0,
+         "max": 9000.0
+        },
+        "argument2": {
+         "type": "minecraft:mul",
+         "argument1": -1.0,
+         "argument2": {
+          "type": "minecraft:spline",
+          "spline": {
+           "coordinate": {
+            "type": "lithostitched:cellular",
+            "grid_dimensions": {
+             "horizontal": 4600,
+             "vertical": 0
+            },
+            "jitter": 0.5,
+            "return_type": "cell_value",
+            "salt": 730129,
+            "condition": {
+             "function": {
+              "type": "minecraft:add",
+              "argument1": {
+               "type": "minecraft:square",
+               "argument": {
+                "type": "minecraft:clamp",
+                "input": {
+                 "type": "minecraft:mul",
+                 "argument1": 0.001,
+                 "argument2": {
+                  "type": "lithostitched:axis",
+                  "axis": "x"
+                 }
+                },
+                "min": -900.0,
+                "max": 900.0
+               }
+              },
+              "argument2": {
+               "type": "minecraft:square",
+               "argument": {
+                "type": "minecraft:clamp",
+                "input": {
+                 "type": "minecraft:mul",
+                 "argument1": 0.001,
+                 "argument2": {
+                  "type": "lithostitched:axis",
+                  "axis": "z"
+                 }
+                },
+                "min": -900.0,
+                "max": 900.0
+               }
+              }
+             },
+             "range": {
+              "min_inclusive": 17.64,
+              "max_inclusive": 10000000.0
+             },
+             "fallback_value": 0.999
+            }
+           },
+           "points": [
+            {
+             "location": 0.0,
+             "value": 1190.0,
+             "derivative": 2500.0
+            },
+            {
+             "location": 0.42,
+             "value": 2240.0,
+             "derivative": 0.0
+            },
+            {
+             "location": 0.421,
+             "value": 20000.0,
+             "derivative": 0.0
+            },
+            {
+             "location": 0.6599999999999999,
+             "value": 20000.0,
+             "derivative": 0.0
+            },
+            {
+             "location": 0.6609999999999999,
+             "value": -20000.0,
+             "derivative": 0.0
+            }
+           ]
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "range": {
+    "min_inclusive": 0.0,
+    "max_inclusive": 1000000.0
+   },
+   "fallback_value": -1.0
+  }
  }
 }

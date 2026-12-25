@@ -43,13 +43,13 @@
           "In a &6Floating Islands&r world you start on the deck of a ready-made airship, parked over the void. This chapter is about living with that first boat: what to adjust, in which order, and what to be careful with.",
           "The boat stands still like any building until you &6assemble&r it. That means you can look around, read and prepare everything without hurry.",
           "&6You can improve the starting boat&r, just avoid drastic changes. It is not finished, and the next quests go through what is missing, one adjustment at a time.",
-          "Playing in another type of world? There is no starting boat there, so you can skip this chapter."
+          "Playing in an older world, from before Floating Islands became the only type? There may be no starting boat there, so you can skip this chapter."
         ],
         "pt": [
           "Num mundo de &6Ilhas Flutuantes&r você começa no convés de um barco voador pronto, parado sobre o vazio. Este capítulo é sobre lidar com esse primeiro barco: o que ajustar, em que ordem e onde tomar cuidado.",
           "O barco fica parado como uma construção qualquer até você &6montar&r ele. Ou seja: dá para olhar, ler e preparar tudo com calma.",
           "&6Você pode melhorar o barco inicial&r, só evite mudanças drásticas. Ele não está completo, e as próximas missões passam pelo que falta, um ajuste de cada vez.",
-          "Está jogando em outro tipo de mundo? Lá não tem barco inicial, então pode pular este capítulo."
+          "Está num mundo antigo, de antes de as Ilhas Flutuantes virarem o único tipo? Lá pode não haver barco inicial, então dá para pular este capítulo."
         ]
       },
       "size": 2.0
@@ -454,12 +454,12 @@
         "lines": {
           "en": [
             "A &6Propeller Bearing&r spins what is attached to its front. With at least 2 sails there, it becomes a propeller and pushes the boat.",
-            "More sails push better, and one more &6Portable Engine&r gives it the strength to spin. Reversing the rotation, or using a &6Wrench&r on the bearing, reverses the push.",
+            "More sails push better, and a single &6Portable Engine&r has strength to spare to spin them. Reversing the rotation, or using a &6Wrench&r on the bearing, reverses the push.",
             "Put the propellers in line with the center of the boat. One only on the side makes it spin, which is exactly what the &6Side Boosters&r of the &6Your Airship&r chapter use."
           ],
           "pt": [
             "O &6Propeller Bearing&r gira o que estiver preso na frente dele. Com pelo menos 2 velas ali, vira uma hélice e empurra o barco.",
-            "Mais velas empurram melhor, e mais um &6Portable Engine&r dá força para girar. Inverter a rotação, ou usar a &6Chave-inglesa&r no bearing, inverte o empurrão.",
+            "Mais velas empurram melhor, e um só &6Portable Engine&r tem força de sobra para girar todas. Inverter a rotação, ou usar a &6Chave-inglesa&r no bearing, inverte o empurrão.",
             "Ponha as hélices alinhadas com o centro do barco. Uma só na lateral faz ele rodar, e é justamente isso que os &6Propulsores Laterais&r do capítulo &6Seu Barco Voador&r usam."
           ]
         }
@@ -640,12 +640,12 @@
       },
       "lines": {
         "en": [
-          "&aThrowing yourself into the void does not kill you&r, and you lose nothing. Below the world you come back at the top of the sky, over the same spot, and fall again.",
+          "&aThrowing yourself into the void does not kill you&r, and you lose nothing. Below the world you come back at the top of the sky, over the same spot, and fall again. &6Items&r that fall rise back to your height and float there with blue fire: pick them up before they vanish, like any dropped item.",
           "That landing does not hurt, whatever the height. Steer while you fall to land on an island, or use &6/home&r to go back.",
           "&cOnly the void is safe.&r A normal fall, from the boat straight down to an island, still hurts and can kill."
         ],
         "pt": [
-          "&aSe jogar no vazio não mata você&r, e você não perde nada. Abaixo do mundo você volta no alto do céu, em cima do mesmo ponto, e cai de novo.",
+          "&aSe jogar no vazio não mata você&r, e você não perde nada. Abaixo do mundo você volta no alto do céu, em cima do mesmo ponto, e cai de novo. &6Itens&r que caem sobem até a sua altura e flutuam ali com fogo azul: pegue antes que sumam, como qualquer item no chão.",
           "Esse pouso não machuca, de qualquer altura. Vá se guiando durante a queda para pousar numa ilha, ou use &6/home&r para voltar.",
           "&cSó o vazio é seguro.&r Uma queda comum, do barco direto para uma ilha, ainda machuca e pode matar."
         ]

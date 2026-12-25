@@ -1,7 +1,7 @@
 #!/bin/sh
 # Builds pipinha_skybound-1.0.0.jar inside a detached JDK 21 container (no local JDK needed)
 # and copies it to the instance mods folder. Usage: sh build.sh
-# Compiles against the NeoForge, Minecraft client, Sable, Create, ParCool, Distant Horizons, Easy NPC and ServerCore jars (mods/), so rebuild after updating them.
+# Compiles against the NeoForge, Minecraft client, Sable, Create, Create Aeronautics, ParCool, Distant Horizons, Easy NPC, Punchy Moves and ServerCore jars (mods/), so rebuild after updating them.
 set -eu
 
 MOD_NAME=pipinha_skybound
@@ -36,12 +36,14 @@ CP=$CP:/opt/libs/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.
 mkdir -p /src/out/nested
 (cd /src/out/nested && jar xf /mods/sable-neoforge-1.21.1-2.0.6.jar META-INF/jarjar)
 (cd /src/out/nested && jar xf /mods/create-1.21.1-6.0.10.jar META-INF/jarjar)
+(cd /src/out/nested && jar xf /mods/create-aeronautics-bundled-1.21.1-1.3.3.jar META-INF/jarjar)
 (cd /src/out/nested && jar xf /opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.jar META-INF/jarjar/mixinextras-neoforge-0.5.5.jar)
 CP=$CP:/mods/create-1.21.1-6.0.10.jar
 CP=$CP:/mods/ParCool-1.21.1-4.0.2.0.jar
 # The jar may be turned off in the pack (.jar.disabled); javac needs the plain name.
 cp /mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar* /src/out/nested/dh.jar
 CP=$CP:/mods/easy_npc-neoforge-1.21.1-7.18.0.jar
+CP=$CP:/mods/punchy-moves-1.0.8-neoforge-1.21.1.jar
 CP=$CP:/mods/servercore-neoforge-1.5.19+1.21.1.jar
 CP=$CP:/mods/sable-neoforge-1.21.1-2.0.6.jar:$(find /src/out/nested -name "*.jar" | tr "\n" ":")
 CP=$CP:$(find /opt/libs -name "*.jar" | while read -r j; do jar tf "$j" >/dev/null 2>&1 && printf "%s:" "$j"; done)

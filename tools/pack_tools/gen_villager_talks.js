@@ -3,9 +3,9 @@
 // Usage: node tools/pack_tools/gen_villager_talks.js   (fails when a text is malformed)
 //
 // pairs_*.txt    "= Name+Name bond" opens a pair, "-" opens its next conversation (they are told in
-//                order), "Name: english | portuguese" is one message.
+//                order), "Name: english | portuguese" is one message. They never address the player.
 // direct_*.txt   "= Name" opens a villager and low, mid or high the friendship level.
-//                "+ en | pt" is small talk to the player, "* en | pt" a remark after a pair talks.
+//                "+ en | pt" is small talk to the player.
 //                bought, gift, meh, bad and visit open what is said about something the player did with
 //                that villager (global.rememberVillager), also with "+". All but visit name the {item}.
 // Nothing said to the player may wait for an answer. %s is the player's name. In Portuguese the player's
@@ -25,7 +25,6 @@ const MEMORIES = ["bought", "gift", "meh", "bad", "visit"];
 const texts = { en_us: {}, pt_br: {} };
 const pairs = [];
 const direct = [];
-const remarks = {};
 const recent = {};
 let where = "";
 const fail = (why) => { throw new Error(`${where}: ${why}`); };
@@ -64,6 +63,7 @@ const readPairs = (line) => {
     const npc = npcOf(match[1]);
     const lines = talk.talks[talk.talks.length - 1];
     if (!talk.npcs.includes(npc)) fail(`${match[1]} is not in this pair`);
+    if (match[2].includes("%s")) fail("villagers talking to each other do not address the player");
     put(`society_talk.pair.${talk.id}.${talk.talks.length - 1}.${lines.length}`, match[2]);
     lines.push(npc);
   } else fail(`cannot read "${line}"`);
@@ -74,7 +74,6 @@ const readDirect = (line) => {
   let match;
   if ((match = line.match(/^= (\w+)$/))) {
     npc = npcOf(match[1]);
-    remarks[npc] = { low: 0, mid: 0, high: 0 };
     recent[npc] = { bought: 0, gift: 0, meh: 0, bad: 0, visit: 0 };
   } else if (TIERS.includes(line) || MEMORIES.includes(line)) {
     tier = line;
@@ -85,8 +84,6 @@ const readDirect = (line) => {
     const id = `${npc}_${tier}_${number}`;
     direct.push({ id, npc, tier });
     put(`society_talk.direct.${id}`, match[1]);
-  } else if ((match = line.match(/^\* (.+)$/)) && TIERS.includes(tier)) {
-    put(`society_talk.remark.${npc}.${tier}.${remarks[npc][tier]++}`, match[1]);
   } else fail(`cannot read "${line}"`);
 };
 
@@ -105,7 +102,7 @@ pairs.forEach((pair) => pair.talks.forEach((lines) => {
   if (!pair.talks.length || new Set(lines).size !== 2) fail(`${pair.id}: both villagers must speak`);
 }));
 ids.forEach((id) => TIERS.forEach((level) => {
-  if (!remarks[id][level] || !direct.some((talk) => talk.npc === id && talk.tier === level)) fail(`${id} ${level}: no text`);
+  if (!direct.some((talk) => talk.npc === id && talk.tier === level)) fail(`${id} ${level}: no text`);
 }));
 ids.forEach((id) => MEMORIES.forEach((kind) => { if (!recent[id][kind]) fail(`${id} ${kind}: no text`); }));
 
@@ -124,7 +121,6 @@ ${rows(pairs)}
   direct: [
 ${rows(direct)}
   ],
-  remarks: ${JSON.stringify(remarks)},
   recent: ${JSON.stringify(recent)},
 };
 `);

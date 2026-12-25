@@ -6,6 +6,7 @@ import javax.annotation.Nullable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.PathfinderMob;
 import net.minecraft.world.entity.ai.goal.Goal;
+import net.minecraft.world.entity.animal.horse.Horse;
 import net.minecraft.world.level.pathfinder.Path;
 
 /** Base of the goals that only exist while the NPC stands on a Sable contraption. */
@@ -24,10 +25,11 @@ abstract class AboardGoal extends Goal {
         this.mob = mob;
     }
 
-    /** The contraption under the NPC, or null on land. */
+    /** The contraption under the NPC (under the horse, while Maria rides), or null on land. */
     @Nullable
     protected SubLevel ship() {
-        SubLevel tracked = Sable.HELPER.getTrackingSubLevel(this.mob);
+        Horse mount = RideGoal.mountOf(this.mob);
+        SubLevel tracked = Sable.HELPER.getTrackingSubLevel(mount == null ? this.mob : mount);
         if (tracked != null) {
             this.ship = tracked;
             this.lastAboardTick = this.mob.tickCount;
@@ -37,7 +39,7 @@ abstract class AboardGoal extends Goal {
         if (this.ship != null && this.ship.isRemoved()) {
             this.ship = null;
         }
-        return this.ship == null || this.mob.isVehicle() || this.mob.isPassenger() ? null : this.ship;
+        return this.mob.isVehicle() || this.mob.isPassenger() && mount == null ? null : this.ship;
     }
 
     /** Sable's pathfinding takes plot coordinates while the NPC is aboard. False when there is no way there. */

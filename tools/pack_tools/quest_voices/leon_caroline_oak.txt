@@ -1,6 +1,6 @@
 = 3F759C6DEEBC61FD leon
 Want to start making money? Then you need a &6Basic Shipping Bin&r. Yeah, it's a box. I was surprised too, but the plain one does the job. | Quer começar a ganhar dinheiro? Então precisa de uma &6Basic Shipping Bin&r. É, é só uma caixa. Eu também achei pouco, mas ela cumpre o serviço.
-Whatever you drop in it that has a sell value gets sold at &66 AM&r, for the price shown in the tooltip. Go to bed and wake up to the money. Hard to find an easier job. | O que você colocar dentro e tiver valor de venda é vendido às &66 da manhã&r, pelo preço que aparece na descrição. Vai dormir e acorda com o dinheiro. Não tem trabalho mais preguiçoso, e eu aprovo.
+Whatever you drop in it that has a sell value gets sold at &66 AM&r, for the price shown in the tooltip. Go to bed and wake up to the bell, with a notice of the profit and the days left until the next season. Hard to find an easier job. | O que você colocar dentro e tiver valor de venda é vendido às &66 da manhã&r, pelo preço que aparece na descrição. Vai dormir e acorda com o sino e um aviso com o lucro e os dias que faltam para a próxima estação. Não tem trabalho mais preguiçoso, e eu aprovo.
 
 = 122BB9885C33C85F leon
 Cooking is essential early on. It keeps you alive in the mines and it makes profit, and I know which of those I'd rather talk about. | Cozinhar é essencial no começo. Serve para você não morrer de fome nas minas e, de quebra, para dar lucro. Eu prefiro falar do lucro.
@@ -102,7 +102,7 @@ Grape juice in liquid form can go straight into Advanced Wine Kegs with the &6Ju
 Pump liquids in and it keeps providing juice fluids, nonstop. I like a machine that doesn't need babysitting. | Bombeie líquidos para dentro e ele vai fornecer suco continuamente. Gosto de máquina que não precisa de babá, igual a mim.
 
 = 048655663A5A82FC leon
-The &6Market&r is the most essential supplier on your farm. Seeds, farming supplies and cooking supplies all come from here, from my counter. | O &6Mercado&r é o fornecedor mais essencial da sua fazenda. Sementes, insumos de plantio e de cozinha saem todos daqui, do meu balcão.
+The &6Market&r is the most essential supplier on your farm. Seeds, farming supplies, cooking supplies and upgrades for chests, drawers and backpacks all come from here, from my counter. | O &6Mercado&r é o fornecedor mais essencial da sua fazenda. Sementes, insumos de plantio e de cozinha e melhorias de baú, gaveta e mochila saem todos daqui, do meu balcão.
 I'm usually leaning by the &6market&r, a &6Shipping Bin&r or a stove. Standing there is already work. | Eu costumo ficar encostado no &6mercado&r, numa &6Caixa de Envio&r ou num fogão. Ficar ali já é trabalho.
 
 = 7B2AB58CA9C1C19B leon

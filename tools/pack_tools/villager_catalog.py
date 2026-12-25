@@ -79,7 +79,13 @@ EXTRAS = {
         ("minecraft:grindstone", 128, None, ()), ("minecraft:blast_furnace", 512, None, ())],
     "fisher": [
         ("aquaculture:bobber", 256, None, ()), ("aquaculture:fishing_line", 64, None, ()),
-        ("crabbersdelight:crab_trap", 512, None, ())],
+        ("crabbersdelight:crab_trap", 512, None, ()), ("smallships:dockyard", 512, None, ()),
+        ("smallships:cotton_sails", 256, None, ()), ("smallships:copper_plating", 256, None, ()),
+        ("smallships:iron_scantlings", 1024, None, ())],
+    "guild": [
+        ("comforts:sleeping_bag_white", 512, None, ()), ("meadow:climbing_rope", 256, None, ()),
+        ("gag:escape_rope", 512, None, ()), ("crittersandcompanions:grappling_hook", 4096, None, ()),
+        ("smallships:cannon", 2048, None, ()), ("smallships:cannon_ball", 64, None, ())],
     "market": [
         ("farmersrespite:tea_seeds", 12, None, SPRING + SUMMER + AUTUMN),
         ("kaleidoscope_cookery:chili_seed", 12, None, SUMMER + AUTUMN),

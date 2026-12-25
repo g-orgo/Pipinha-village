@@ -6,8 +6,8 @@ Lost Cities profile pipinha_ilhas.
 
 Needs Lithostitched (cellular, axis and floor density functions). The surface rule is copied
 from the installed Terralith overworld noise settings, so rerun this script after updating
-Terralith. Island layout parameters live in P, climates in TEMP/HUMID/EROS_WEIRD and water
-chances in W. Check the result with ilhas_check/run.sh (real Minecraft codecs, no game).
+Terralith. Island layout parameters live in P, the climates of the islands in ilhas_climas.json and
+water chances in W. Check the result with ilhas_check/run.sh (real Minecraft codecs, no game).
 Usage: python3 tools/pack_tools/gen_ilhas_flutuantes.py
 """
 import glob, json, os, zipfile
@@ -22,24 +22,33 @@ SKIP_RE = '^(?!minecraft:(stronghold|fortress|bastion_remnant|nether_fossil|ruin
 NOISES = {
     'contorno': (-8, [1.0, 0.6, 0.35, 0.2]), 'altitude': (-8, [1.0, 0.5]),
     'relevo': (-7, [1.0, 0.6, 0.35, 0.2]), 'fundo': (-5, [1.0, 0.6, 0.3]),
-    'rocha': (-6, [1.0, 0.5, 0.25]),
+    'rocha': (-6, [1.0, 0.5, 0.25]), 'contorno_massiva': (-10, [1.0, 0.8, 0.6, 0.3]),
+    # Climate of the massive islands, wide enough for biomes of 300 to 1000 blocks.
+    'temperatura': (-12, [1.0, 0.5, 0.15]), 'umidade': (-12, [1.0, 0.7, 0.2]), 'continente': (-11, [1.0, 0.5]),
+    'erosao': (-11, [1.0, 0.5]), 'estranheza': (-11, [1.0, 0.5]),
 }
-# Layout: one island per cell of a jittered grid (lithostitched:cellular), every length in blocks.
-# CELL/JIT: grid size and how far a centre strays. Radius grows from R0 to R1 over the first SMALL
-# share of the cells (the few small islands) and from R1 to R2 over the rest. WARP bends the outline
-# (share of the radius), GAP is the void kept between neighbours, SHORE the coast ramp, BOWL_W the
-# distance from the coast where the underside reaches full depth (D0..D0+D1).
-P = dict(CELL=900, JIT=0.62, R0=60, R1=190, R2=350, SMALL=0.12, WARP=0.5, GAP=130, GAPN=40,
-         SHORE=35, BOWL_W=170, D0=50, D1=55, BASE=84, ALT=26, HILL=10, MOUNT=34)
-SALT_CELL, SALT_SEED = 730127, 730128
-# One climate per island. Temperature and humidity levels come from the grid position (5x5 pattern,
-# shifted by the world seed): neighbours always differ in both and a pair only repeats 5 cells away.
-# The other values are drawn per island; the pairs below avoid the bare rock peaks of Terralith.
-TEMP = [-0.6, -0.3, 0.02, 0.37, 0.66]
-HUMID = [-0.47, -0.22, 0.0, 0.2, 0.43]
-EXTREME = 1.4  # half of the islands sit at the far end of their band (rare Terralith variants)
-EROS_WEIRD = [(-0.3, -0.33), (-0.09, -0.33), (-0.09, 0.33), (-0.3, 0.48), (0.25, -0.33),
-              (0.25, 0.33), (0.48, 0.33), (-0.5, 0.33), (0.7, -0.15), (-0.09, 0.15)]
+# Layout, every length in blocks. Two jittered grids (lithostitched:cellular). Each cell of the wide grid
+# (REG) is drawn as one massive island (share MASSIVE), an open void (share OPEN) or an archipelago; cells
+# with the centre closer than START to 0,0 are always archipelagos, and up to NEAR from 0,0 no island is left out. The home island (radius HOME) is
+# always at 0,0: land for the spawn and room for the first city.
+# Massive islands: radius MR0 to MR1, MWARP bends the outline, MGAP is the void kept to the cell border.
+P = dict(CELL=1150, JIT=0.62, R0=60, R1=200, R2=540, SMALL=0.15, WARP=0.5, GAP=130, GAPN=40,
+         SHORE=35, BOWL_W=170, D0=50, D1=55, BASE=84, ALT=26, HILL=10, MOUNT=34,
+         REG=4600, RJIT=0.5, MASSIVE=0.42, OPEN=0.24, START=4200, NEAR=1500, HOME=430, MR0=850, MR1=1600, MWARP=0.4, MGAP=300)
+# Archipelago: one island per cell of the narrow grid (CELL). Radius grows from R0 to R1 over the first
+# SMALL share of the cells (the few small islands) and from R1 to R2 over the rest. WARP bends the outline
+# (share of the radius), GAP is the void kept between neighbours. An island only exists when its centre is
+# KEEP away from the border of its region and from a massive island, so none is ever cut.
+KEEP = 420
+# SHORE is the coast ramp, BOWL_W the distance from the coast where the underside reaches full depth (D0..D0+D1).
+SALT_CELL, SALT_SEED, SALT_REG = 730127, 730128, 730129
+# One climate per archipelago island, [temperature, humidity, continentalness, erosion, weirdness], picked to
+# cover every land biome of Terralith, BOP, BWG, Atmospheric, Autumnity and Windswept. The family (snow, sand,
+# cold, mild...) comes from the grid position (7x7 pattern shifted by the world seed), so neighbours never share
+# it and sand and snow are one island in seven each; the climate inside the family is drawn.
+FAMILIES = list(json.load(open(os.path.join(ROOT, 'tools', 'pack_tools', 'ilhas_climas.json'))).values())
+CLIMATES = [c for family in FAMILIES for c in family]
+PER_FAMILY = len(FAMILIES[0])
 
 
 def nz(name, xz=1.0, y=0.0):
@@ -73,6 +82,8 @@ Y = {'type': 'minecraft:y_clamped_gradient', 'from_y': -64, 'to_y': 320, 'from_v
 BOWL = [(0.0, 0.0, 2.5), (0.3, 0.62, 1.0), (1.0, 1.0, 0.15)]  # underside profile: round bowl, not a cone
 # Continentalness by distance from the coast: inland everywhere, highest on land. It only guides the
 # world spawn search (see spawn_target in main), the biome does not change along the ramp.
+# Only below Y 8: the spawn search and VacuumBiome read it at Y 0. Above, where the surface biomes are, the
+# continentalness is the one of the island climate (swamps and mushroom fields need less than inland).
 # VacuumBiome.java (custom-mods/pipinha_skybound) reads this curve to tell the void from the coast: change both.
 CONT_PTS = [(-400.0, 0.05, 0.0), (-30.0, 0.34, 0.0), (30.0, 0.56, 0.0)]
 
@@ -102,12 +113,45 @@ def wrap(x, n):
     return op('add', x, op('mul', -float(n), floor(op('mul', 1.0 / n, op('add', 0.5, x)))))
 
 
-def cell(ret, condition=None):
-    out = {'type': 'lithostitched:cellular', 'grid_dimensions': {'horizontal': P['CELL'], 'vertical': 0},
-           'jitter': P['JIT'], 'return_type': ret, 'salt': SALT_CELL}
+def cell(ret, condition=None, region=False):
+    out = {'type': 'lithostitched:cellular', 'grid_dimensions': {'horizontal': P['REG' if region else 'CELL'], 'vertical': 0},
+           'jitter': P['RJIT' if region else 'JIT'], 'return_type': ret, 'salt': SALT_REG if region else SALT_CELL}
     if condition:
         out['condition'] = condition
     return out
+
+
+def choice(x, lo, hi, inside, outside):
+    return {'type': 'minecraft:range_choice', 'input': x, 'min_inclusive': lo, 'max_exclusive': hi,
+            'when_in_range': inside, 'when_out_of_range': outside}
+
+
+def origin2():
+    """Squared distance to 0,0 in km."""
+    km = lambda axis: {'type': 'minecraft:square', 'argument': clamp(op('mul', 0.001, {'type': 'lithostitched:axis', 'axis': axis}), -900.0, 900.0)}
+    return op('add', km('x'), km('z'))
+
+
+def region_value():
+    """Random value of the region: below MASSIVE a massive island, then open void, then archipelago (the start)."""
+    return cell('cell_value', {'function': origin2(), 'range': {
+        'min_inclusive': (P['START'] / 1000) ** 2, 'max_inclusive': 1e7}, 'fallback_value': 0.999}, True)
+
+
+def massive_radius(region):
+    return spline(region, [(0.0, P['MR0'], (P['MR1'] - P['MR0']) / P['MASSIVE']), (P['MASSIVE'], P['MR1'], 0.0)])
+
+
+def room():
+    """>= 0 where the centre of an archipelago island may be. One read of the region value: it is a costly function."""
+    a, b, far, k = P['MASSIVE'], P['MASSIVE'] + P['OPEN'], 20000.0, 1 + P['MWARP']
+    taken = spline(region_value(), [(0.0, k * P['MR0'], k * (P['MR1'] - P['MR0']) / a), (a, k * P['MR1'], 0.0),
+                                    (a + 0.001, far, 0.0), (b, far, 0.0), (b + 0.001, -far, 0.0)])
+    edge = op('mul', 0.5, clamp(cell('distance_2_sub', None, True), 0.0, 9000.0))
+    around = op('add', clamp(cell('distance_1', None, True), 0.0, 9000.0), op('mul', -1.0, taken))
+    clear = ((P['HOME'] * 1.4 + P['GAP'] + KEEP) / 1000) ** 2  # no island on top of the home island
+    return choice(origin2(), 0.0, clear, -1.0, choice(origin2(), 0.0, (P['NEAR'] / 1000) ** 2, 1.0,
+                                                     op('add', -float(KEEP), op('min', edge, around))))
 
 
 def world_value():
@@ -117,11 +161,11 @@ def world_value():
 
 
 def level(kx, kz, shift):
-    """Level 0..4 of the island: (kx * cell x + kz * cell z + shift) mod 5, read at the island centre.
+    """Level 0..6 of the island: (kx * cell x + kz * cell z + shift) mod 7, read at the island centre.
     The cellular function only tells whether a condition holds at the centre, so it is read bit by bit."""
     # Density function constants only go up to 1e6, so the clamp comes after the scaling.
     index = lambda axis: floor(clamp(op('mul', 1.0 / P['CELL'], op('add', 0.5, {'type': 'lithostitched:axis', 'axis': axis})), -1e5, 1e5))
-    lev = wrap(add(op('mul', float(kx), index('x')), op('mul', float(kz), index('z')), shift), 5)
+    lev = wrap(add(op('mul', float(kx), index('x')), op('mul', float(kz), index('z')), shift), 7)
     bits = []
     for b in range(3):
         bit = wrap(floor(op('mul', 0.5 ** b, op('add', 0.01, lev))), 2)
@@ -150,25 +194,42 @@ def flat(x):
 def functions():
     n = lambda k: nz('pipinha:ilhas_' + k)
     v = df('sorteio')
-    f = {'sorteio': flat(cell('cell_value'))}
-    s5 = op('mul', 5.0, world_value())
-    extreme = lambda k: op('add', 1.0, op('mul', EXTREME - 1.0, digit(k, 2)))
-    f['clima_temperatura'] = flat(op('mul', pick(level(1, 2, floor(s5)), TEMP), extreme(37)))
-    f['clima_umidade'] = flat(op('mul', pick(level(2, 1, floor(op('mul', 25.0, world_value()))), HUMID), extreme(101)))
-    f['clima_erosao'] = flat(pick(digit(64, len(EROS_WEIRD)), [e for e, _ in EROS_WEIRD]))
-    f['clima_estranheza'] = flat(pick(digit(64, len(EROS_WEIRD)), [w for _, w in EROS_WEIRD]))
+    f = {'sorteio': flat(cell('cell_value', {'function': room(), 'range': {'min_inclusive': 0.0, 'max_inclusive': 1e6},
+                                             'fallback_value': -1.0}))}  # -1: no island in this cell
+    f['regiao'] = flat(region_value())
+    # Distance to the coast in blocks: > 0 on the island, < 0 over the void. First the massive island.
+    own = op('add', op('mul', massive_radius(df('regiao')), op('add', 1.0, op('mul', P['MWARP'], add(
+        n('contorno_massiva'), op('mul', 0.12, n('contorno')))))), op('mul', -1.0, clamp(cell('distance_1', None, True), 0.0, 9000.0)))
+    border = add(-float(P['MGAP']), op('mul', 0.5, clamp(cell('distance_2_sub', None, True), 0.0, 9000.0)),
+                 op('mul', 200.0, n('contorno_massiva')), op('mul', P['GAPN'], n('contorno')))
+    # The home island takes its climate from the same noises as the massive ones. (r^2 - d^2) / 2r is close to r - d.
+    r = op('mul', P['HOME'] / 1000, op('add', 1.0, op('mul', P['WARP'], n('contorno'))))
+    home = clamp(op('mul', 500 / (P['HOME'] / 1000), op('add', {'type': 'minecraft:square', 'argument': r}, op('mul', -1.0, origin2()))), -3000.0, 3000.0)
+    f['mascara_massiva'] = flat(op('max', home, choice(df('regiao'), -1.0, P['MASSIVE'], op('min', own, border), -3000.0)))
+    massive = lambda a, b: choice(df('mascara_massiva'), -100.0, 100000.0, a, b)
+    family = level(1, 3, floor(op('mul', 7.0, world_value())))
+    f['indice'] = flat(op('add', op('mul', float(PER_FAMILY), family), digit(53, PER_FAMILY)))
+    wide = lambda k, scale, mid, lo, hi: clamp(op('add', mid, op('mul', scale, n(k))), lo, hi)
+    climate = lambda i, noise: flat(massive(noise, pick(df('indice'), [c[i] for c in CLIMATES])))
+    f['clima_temperatura'] = climate(0, wide('temperatura', 1.7, 0.0, -0.85, 0.85))
+    f['clima_umidade'] = climate(1, wide('umidade', 1.5, 0.0, -0.8, 0.8))
+    f['clima_erosao'] = climate(3, wide('erosao', 1.6, 0.05, -0.85, 0.7))
+    weird = wide('estranheza', 1.7, 0.0, -0.95, 0.95)  # weirdness near 0 is the river biome, dry up here
+    f['clima_estranheza'] = climate(4, choice(weird, -0.1, 0.1, 0.12, weird))
+    f['clima_interior'] = climate(2, wide('continente', 1.2, 0.35, 0.02, 0.56))
     small, large = (P['R1'] - P['R0']) / P['SMALL'], (P['R2'] - P['R1']) / (1 - P['SMALL'])
-    f['raio'] = flat(spline(v, [(0.0, P['R0'], small), (P['SMALL'], P['R1'], large), (1.0, P['R2'], large)]))
-    # Distance to the coast in blocks: > 0 on the island, < 0 over the void.
+    f['raio'] = flat(spline(op('max', v, 0.0), [(0.0, P['R0'], small), (P['SMALL'], P['R1'], large), (1.0, P['R2'], large)]))
+    # Then the archipelago island.
     own = op('add', op('mul', df('raio'), op('add', 1.0, op('mul', P['WARP'], n('contorno')))),
              op('mul', -1.0, clamp(cell('distance_1'), 0.0, 3000.0)))
     border = add(-P['GAP'] / 2, op('mul', 0.5, clamp(cell('distance_2_sub'), 0.0, 3000.0)),
                  op('mul', P['GAPN'], clamp(n('contorno'), -1.0, 0.0)))
-    f['mascara'] = c2d(op('min', own, border))
-    f['clima_continente'] = flat(spline(df('mascara'), CONT_PTS))
+    f['mascara'] = flat(op('max', df('mascara_massiva'), choice(v, -0.5, 2.0, op('min', own, border), -3000.0)))
+    f['costa'] = flat(spline(df('mascara'), CONT_PTS))
+    f['clima_continente'] = choice(Y, -65.0, 8.0, df('costa'), df('clima_interior'))
     t = lambda width: clamp(op('mul', 1.0 / width, df('mascara')), 0.0, 1.0)
     f['interior'] = c2d(t(P['SHORE']))
-    f['espessura'] = c2d(op('mul', op('mul', op('add', P['D0'], op('mul', P['D1'], v)), spline(t(P['BOWL_W']), BOWL)),
+    f['espessura'] = c2d(op('mul', op('mul', op('add', P['D0'], op('mul', P['D1'], massive(0.8, op('max', v, 0.0)))), spline(t(P['BOWL_W']), BOWL)),
                             op('add', 1.0, op('mul', 0.35, n('fundo')))))
     hills = op('add', op('mul', P['HILL'], n('relevo')),
                op('mul', op('mul', P['MOUNT'], op('max', n('relevo'), 0.0)), t(P['BOWL_W'])))

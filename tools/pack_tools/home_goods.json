@@ -1,0 +1,117 @@
+{
+  "carpenter": {
+    "fixed": [
+      {"name": "home basics", "goods": [
+        {"cost": 512, "ids": "another_furniture:oak_chair another_furniture:oak_bench another_furniture:oak_shelf another_furniture:white_stool another_furniture:white_curtain refurbished_furniture:oak_cutting_board refurbished_furniture:oak_mail_box refurbished_furniture:door_mat refurbished_furniture:doorbell"},
+        {"cost": 1024, "ids": "another_furniture:oak_drawer another_furniture:white_lamp refurbished_furniture:light_ceiling_light refurbished_furniture:oak_light_ceiling_fan mcwfurnitures:oak_end_table"},
+        {"cost": 1536, "ids": "another_furniture:oak_table mcwfurnitures:oak_desk mcwfurnitures:oak_bookshelf refurbished_furniture:oak_kitchen_cabinetry refurbished_furniture:oak_kitchen_drawer refurbished_furniture:oak_kitchen_sink refurbished_furniture:oak_storage_cabinet refurbished_furniture:white_toilet refurbished_furniture:white_basin"},
+        {"cost": 2048, "ids": "mcwfurnitures:oak_wardrobe storagedelight:oak_cabinet_with_glass_doors refurbished_furniture:white_bath decocraft:decobench"},
+        {"cost": 2560, "ids": "another_furniture:white_sofa"},
+        {"cost": 4096, "ids": "refurbished_furniture:light_fridge refurbished_furniture:light_stove refurbished_furniture:light_microwave refurbished_furniture:light_toaster refurbished_furniture:light_range_hood refurbished_furniture:light_electricity_generator"},
+        {"cost": 8192, "ids": "refurbished_furniture:television refurbished_furniture:computer"}
+      ]},
+      {"name": "decorative blocks", "goods": [
+        {"cost": 64, "count": 8, "ids": "decorative_blocks:oak_beam decorative_blocks:oak_palisade decorative_blocks:oak_support decorative_blocks:lattice supplementaries:daub_brace supplementaries:daub_cross_brace supplementaries:daub_frame supplementaries:timber_brace supplementaries:timber_cross_brace supplementaries:timber_frame refurbished_furniture:stone_stepping_stones refurbished_furniture:andesite_stepping_stones refurbished_furniture:diorite_stepping_stones refurbished_furniture:granite_stepping_stones refurbished_furniture:deepslate_stepping_stones refurbished_furniture:oak_hedge refurbished_furniture:oak_lattice_fence unusual_furniture:oak_railing"},
+        {"cost": 128, "count": 8, "ids": "decorative_blocks:stone_pillar createdeco:andesite_catwalk createdeco:andesite_catwalk_railing createdeco:andesite_mesh_fence createdeco:andesite_support unusual_furniture:iron_beam supplementaries:stone_tile supplementaries:blackstone_tile"},
+        {"cost": 64, "ids": "supplementaries:flower_box supplementaries:planter supplementaries:sconce supplementaries:candle_holder supplementaries:doormat supplementaries:notice_board"},
+        {"cost": 256, "ids": "decorative_blocks:brazier decorative_blocks:chandelier simplylight:lamp_post simplylight:wall_lamp simplylight:rodlamp simplylight:illuminant_panel supplementaries:stone_lamp supplementaries:deepslate_lamp createdeco:yellow_brass_lamp"}
+      ]},
+      {"name": "winter decoration", "seasons": ["winter"], "goods": [
+        {"cost": 64, "ids": "snowyspirit:wreath snowyspirit:glow_lights_white snowyspirit:glow_lights_prismatic windswept:holly_wreath decocraft:mistletoe"},
+        {"cost": 256, "count": 8, "ids": "snowyspirit:candy_cane_block snowyspirit:gingerbread snowyspirit:gingerbread_frosted"},
+        {"cost": 512, "ids": "decocraft:potted_christmas_tree_flipbook decocraft:poinsettia_red decocraft:merry_christmas"},
+        {"cost": 1536, "ids": "decocraft:christmas_tree_1_rainbow_flipbook decocraft:christmas_tree_antique_flipbook"}
+      ]},
+      {"name": "spring decoration", "seasons": ["spring"], "goods": [
+        {"cost": 512, "ids": "decocraft:happy_spring decocraft:welcome_mat_spring decocraft:picnic_blanket decocraft:bird_bath decocraft:vase_marigolds decocraft:sunflower_wreath decocraft:pinwheel_rainbow"},
+        {"cost": 1536, "ids": "decocraft:picnic_table decocraft:kotatsu_blossom"}
+      ]},
+      {"name": "summer decoration", "seasons": ["summer"], "goods": [
+        {"cost": 512, "ids": "beachparty:beach_ball beachparty:pool_noodle beachparty:palm_torch_item beachparty:tall_palm_torch decocraft:sand_castle decocraft:beach_umbrella_rainbow decocraft:hammock_rainbow"},
+        {"cost": 1536, "ids": "beachparty:beach_parasol beachparty:palm_bar beachparty:mini_fridge beachparty:floaty_boat decocraft:inflatable_pool refurbished_furniture:white_cooler refurbished_furniture:red_grill"}
+      ]},
+      {"name": "autumn decoration", "seasons": ["autumn"], "goods": [
+        {"cost": 64, "ids": "autumnity:large_pumpkin_slice autumnity:large_jack_o_lantern_slice autumnity:soul_jack_o_lantern"},
+        {"cost": 64, "count": 8, "ids": "autumnity:maple_leaf_pile autumnity:{c}_maple_leaf_pile"},
+        {"cost": 512, "ids": "decocraft:cornucopia decocraft:scarecrow_{n} decocraft:happy_halloween decocraft:fairy_lights_pumpkins decocraft:paper_lantern_pumpkin"}
+      ]}
+    ],
+    "daily": [
+      {"name": "living room", "rolled": 5, "pool": 48, "goods": [
+        {"cost": 512, "ids": "another_furniture:{w}_chair another_furniture:{w}_bench another_furniture:{c}_stool another_furniture:{c}_tall_stool mcwfurnitures:{w}_modern_chair mcwfurnitures:{w}_striped_chair unusual_furniture:{w}_chair refurbished_furniture:{w}_chair refurbished_furniture:{c}_stool interiors:{c}_chair interiors:{c}_floor_chair embellishcraft:{w}_terrace_chair decocraft:rocking_chair_{w} decocraft:floor_cushion_{c}"},
+        {"cost": 1536, "ids": "another_furniture:{w}_table mcwfurnitures:{w}_coffee_table mcwfurnitures:{w}_glass_table unusual_furniture:{w}_coffee_table unusual_furniture:industrial_table unusual_furniture:industrial_coffee_table refurbished_furniture:{w}_table embellishcraft:{w}_sturdy_table candlelight:{w}_big_table interiors:wall_mounted_table"},
+        {"cost": 2560, "ids": "another_furniture:{c}_sofa refurbished_furniture:{c}_sofa unusual_furniture:{c}_sofa mcwfurnitures:{c}_couch embellishcraft:{c}_couch decocraft:armchair_{c} decocraft:rattan_armchair_{c} decocraft:kotatsu_{c}"},
+        {"cost": 8192, "ids": "decocraft:piano_{w} decocraft:piano_upright_{w} decocraft:tv_old decocraft:tv_large decocraft:jukebox decocraft:phonograph"}
+      ]},
+      {"name": "bedroom and storage", "rolled": 4, "pool": 36, "goods": [
+        {"cost": 1024, "ids": "another_furniture:{w}_drawer unusual_furniture:{w}_drawer decocraft:bedside_table_{w} decocraft:coat_stand_{w} mcwfurnitures:{w}_end_table refurbished_furniture:{w}_crate refurbished_furniture:{w}_storage_jar"},
+        {"cost": 1536, "ids": "mcwfurnitures:{w}_desk mcwfurnitures:{w}_modern_desk mcwfurnitures:{w}_bookshelf mcwfurnitures:{w}_double_drawer redecorate:{w}_drawers storagedelight:{w}_drawer_with_books storagedelight:{w}_bookshelf_with_door refurbished_furniture:{w}_storage_cabinet refurbished_furniture:{w}_desk"},
+        {"cost": 2048, "ids": "mcwfurnitures:{w}_wardrobe mcwfurnitures:{w}_modern_wardrobe storagedelight:{w}_cabinet_with_glass_doors storagedelight:glass_{w}_cabinet decocraft:closet_1_{w}"},
+        {"cost": 3072, "ids": "decocraft:double_bed_oak_{c} decocraft:bunk_bed_spruce_{c} decocraft:single_bed_oak_{c}"}
+      ]},
+      {"name": "kitchen and bathroom", "rolled": 4, "pool": 36, "goods": [
+        {"cost": 1536, "ids": "refurbished_furniture:{w}_kitchen_cabinetry refurbished_furniture:{c}_kitchen_cabinetry refurbished_furniture:{w}_kitchen_drawer refurbished_furniture:{c}_kitchen_drawer refurbished_furniture:{w}_kitchen_sink refurbished_furniture:{c}_kitchen_sink refurbished_furniture:{w}_basin refurbished_furniture:{c}_basin refurbished_furniture:{w}_toilet refurbished_furniture:{c}_toilet mcwfurnitures:{w}_kitchen_cabinet mcwfurnitures:{w}_counter candlelight:{w}_counter candlelight:{w}_kitchen_sink"},
+        {"cost": 2048, "ids": "refurbished_furniture:{w}_bath refurbished_furniture:{c}_bath decocraft:bathtub_clawfoot_{c}"},
+        {"cost": 4096, "ids": "refurbished_furniture:dark_fridge refurbished_furniture:dark_stove refurbished_furniture:dark_microwave refurbished_furniture:dark_toaster refurbished_furniture:dark_range_hood decocraft:fridge_small_{c} decocraft:dishwasher decocraft:pizza_oven"}
+      ]},
+      {"name": "lighting", "rolled": 4, "pool": 40, "goods": [
+        {"cost": 256, "ids": "nightlights:fairy_lights_{c} nightlights:hanging_lights_{c} nightlights:frog_{c} nightlights:mushroom_{c} nightlights:octopus_{c} supplementaries:sconce_{c} supplementaries:candle_holder_{c} createdeco:{c}_brass_lamp createdeco:{c}_zinc_lamp simplylight:lamp_post_{c} simplylight:wall_lamp_{c}"},
+        {"cost": 1024, "ids": "another_furniture:{c}_lamp refurbished_furniture:{c}_lamp embellishcraft:{c}_table_lamp unusual_furniture:{c}_table_lamp unusual_furniture:{w}_ceiling_lamp unusual_furniture:street_lantern unusual_furniture:sphere_lantern refurbished_furniture:{w}_light_ceiling_fan decocraft:lava_lamp_{c} decocraft:floor_lamp_{c} vintagedelight:salt_lamp_{c}"}
+      ]},
+      {"name": "decoration", "rolled": 5, "pool": 48, "goods": [
+        {"cost": 256, "ids": "supplementaries:flag_{c} supplementaries:bunting_{c} supplementaries:awning_{c} redecorate:{c}_rug redecorate:{c}_curtain another_furniture:{w}_flower_box another_furniture:{w}_shutter etcetera:terracotta_vase"},
+        {"cost": 512, "ids": "another_furniture:{c}_curtain another_furniture:{w}_shelf unusual_furniture:{c}_curtain embellishcraft:{c}_pillow unusual_furniture:bauhaus_pot unusual_furniture:greek_pot unusual_furniture:huge_pot unusual_furniture:fudge_pot unusual_furniture:hanging_pot unusual_furniture:large_hanging_pot unusual_furniture:tall_terracotta_pot unusual_furniture:cat_plush unusual_furniture:cow_plush unusual_furniture:pig_plush unusual_furniture:wooden_clock unusual_furniture:poster unusual_furniture:blackboard_menu decocraft:teddy_bear_{c} decocraft:birdcage_{c} decocraft:rose_vase_{c} decocraft:tall_book_stack_{n} etcetera:dream_catcher"},
+        {"cost": 1024, "ids": "supplementaries:blackboard supplementaries:pedestal supplementaries:hourglass supplementaries:globe_sepia supplementaries:item_shelf decocraft:globe decocraft:globe_antique decocraft:fish_tank decocraft:grandfather_clock decocraft:cat_tree decocraft:easel_canvas"}
+      ]},
+      {"name": "colored timber", "rolled": 4, "pool": 24, "goods": [
+        {"cost": 64, "count": 8, "ids": "decorative_blocks:{w}_beam decorative_blocks:{w}_palisade decorative_blocks:{w}_support refurbished_furniture:{w}_hedge refurbished_furniture:{w}_lattice_fence unusual_furniture:{w}_railing unusual_furniture:carved_{w}_planks"}
+      ]},
+      {"name": "winter showcase", "rolled": 6, "pool": 40, "seasons": ["winter"], "goods": [
+        {"cost": 64, "ids": "snowyspirit:glow_lights_{c} windswept:{w}_wreath windswept:pinecone_wreath windswept:vine_wreath windswept:fairy_light"},
+        {"cost": 256, "count": 8, "ids": "snowyspirit:gumdrop_{c}"},
+        {"cost": 512, "ids": "decocraft:christmas_lights_1_{c}_flipbook decocraft:christmas_lights_1_rainbow_flipbook decocraft:light_tree_{c}_flipbook decocraft:tinsel_{n} decocraft:wreath_{n} decocraft:present_{c} decocraft:present_round_{c} decocraft:present_trio_{n} decocraft:potted_christmas_tree_{c}_flipbook decocraft:poinsettia_{c} decocraft:ornament_large_flipbook decocraft:ornament_pair_flipbook decocraft:ornament_small_flipbook decocraft:gingerbread_house decocraft:snowglobe_igloo decocraft:snowglobe_tree decocraft:deer_lights_buck_flipbook decocraft:deer_lights_doe_flipbook decocraft:deer_lights_fawn_flipbook"},
+        {"cost": 1536, "ids": "decocraft:christmas_tree_1_{c}_flipbook decocraft:mantel_christmas_flipbook decocraft:sled_{c}"}
+      ]},
+      {"name": "spring showcase", "rolled": 5, "pool": 18, "seasons": ["spring"], "goods": [
+        {"cost": 512, "ids": "decocraft:easter_basket_{c} decocraft:happy_easter decocraft:bunny_plush_{c} decocraft:pinwheel_{n} decocraft:paper_lantern_cherry_blossom decocraft:koinobori_pole decocraft:koinobori_top decocraft:koinobori_parents decocraft:koinobori_children_{n}"}
+      ]},
+      {"name": "summer showcase", "rolled": 5, "pool": 32, "seasons": ["summer"], "goods": [
+        {"cost": 512, "ids": "decocraft:beach_towel_{c} decocraft:beach_umbrella_{c} decocraft:pool_tube_{c} decocraft:hammock_{c} decocraft:fishing_net decocraft:fairy_lights_clownfish decocraft:fairy_lights_pufferfish decocraft:pool_float_lounger"},
+        {"cost": 1536, "ids": "decocraft:beach_chair_{c} decocraft:lounge_chair_{c} decocraft:lifeguard_chair_{c} refurbished_furniture:{c}_cooler refurbished_furniture:{c}_grill refurbished_furniture:{c}_trampoline decocraft:ice_cream_cart decocraft:sandbox"}
+      ]},
+      {"name": "autumn showcase", "rolled": 5, "pool": 32, "seasons": ["autumn"], "goods": [
+        {"cost": 512, "ids": "decocraft:jack_o_lantern_{n} decocraft:jack_o_lantern_trio decocraft:candy_bag_ghost decocraft:candy_bag_pumpkin decocraft:candy_bag_spider decocraft:candy_bag_witch decocraft:fairy_lights_bats decocraft:fairy_lights_ghosts decocraft:paper_lantern_bats decocraft:paper_lantern_ghost decocraft:paper_lantern_skeleton decocraft:balloons_halloween decocraft:gravestone_{n} decocraft:spider_{n} decocraft:papel_picado_{c} unusual_furniture:grave_broken unusual_furniture:grave_creeper unusual_furniture:grave_skeleton"},
+        {"cost": 1536, "ids": "decocraft:witch_cauldron_flipbook decocraft:coffin_{n} decocraft:ofrenda_flipbook"}
+      ]}
+    ]
+  },
+  "shepherd": {
+    "fixed": [
+      {"name": "winter wardrobe", "seasons": ["winter"], "goods": [
+        {"cost": 512, "ids": "sewingkit:wool_hat sewingkit:wool_shoes windswept:snow_boots faunaandorchestra:fluffy_boots botania:cosmetic_puffy_scarf meadow:fur_boots faunaandorchestra:santa_hat simplehats:hatbag_festive"},
+        {"cost": 1024, "ids": "sewingkit:wool_shirt sewingkit:wool_pants meadow:fur_helmet windswept:feather_cloak"},
+        {"cost": 2048, "ids": "meadow:fur_chestplate meadow:fur_leggings wildernature:fur_cloak faunaandorchestra:santa_costume"}
+      ]},
+      {"name": "spring wardrobe", "seasons": ["spring"], "goods": [
+        {"cost": 512, "ids": "windswept:lavender_crown candlelight:flower_crown faunaandorchestra:floral_boots botania:cosmetic_pink_flower_bud botania:cosmetic_blue_butterfly botania:cosmetic_red_ribbons simplehats:hatbag_easter"},
+        {"cost": 1024, "ids": "candlelight:dress candlelight:shirt candlelight:formal_shirt candlelight:trousers_and_vest"}
+      ]},
+      {"name": "summer wardrobe", "seasons": ["summer"], "goods": [
+        {"cost": 512, "ids": "beachparty:beach_hat beachparty:sunglasses beachparty:swim_wings kaleidoscope_cookery:straw_hat kaleidoscope_cookery:straw_hat_flower hearthandharvest:farmers_hat crabbersdelight:coconut_helmet faunaandorchestra:baseball_cap simplehats:hatbag_summer"},
+        {"cost": 1024, "ids": "beachparty:trunks beachparty:bikini beachparty:rubber_ring_axolotl beachparty:rubber_ring_pelican beachparty:rubber_ring_stripped beachparty:rubber_ring_{c}"}
+      ]},
+      {"name": "autumn wardrobe", "seasons": ["autumn"], "goods": [
+        {"cost": 512, "ids": "etcetera:trader_hood herbalbrews:witch_hat herbalbrews:top_hat crittersandcompanions:acorn_hat brewery:brewfest_hat brewery:brewfest_hat_red brewery:brewfest_shoes brewery:brewfest_boots simplehats:hatbag_halloween"},
+        {"cost": 1024, "ids": "etcetera:trader_robe faunaandorchestra:tailcoat faunaandorchestra:baseball_jacket brewery:brewfest_dress brewery:brewfest_blouse brewery:brewfest_regalia brewery:brewfest_trousers"}
+      ]}
+    ],
+    "daily": [
+      {"name": "sweaters of the day", "rolled": 5, "pool": 16, "seasons": ["autumn", "winter"], "goods": [
+        {"cost": 1024, "ids": "etcetera:{c}_sweater"}
+      ]},
+      {"name": "hats of the day", "rolled": 5, "pool": 16, "seasons": ["spring", "summer"], "goods": [
+        {"cost": 512, "ids": "etcetera:{c}_hat"}
+      ]}
+    ]
+  }
+}

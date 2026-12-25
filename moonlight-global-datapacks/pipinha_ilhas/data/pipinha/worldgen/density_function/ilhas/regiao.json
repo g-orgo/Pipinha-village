@@ -1,0 +1,55 @@
+{
+ "type": "minecraft:flat_cache",
+ "argument": {
+  "type": "lithostitched:cellular",
+  "grid_dimensions": {
+   "horizontal": 4600,
+   "vertical": 0
+  },
+  "jitter": 0.5,
+  "return_type": "cell_value",
+  "salt": 730129,
+  "condition": {
+   "function": {
+    "type": "minecraft:add",
+    "argument1": {
+     "type": "minecraft:square",
+     "argument": {
+      "type": "minecraft:clamp",
+      "input": {
+       "type": "minecraft:mul",
+       "argument1": 0.001,
+       "argument2": {
+        "type": "lithostitched:axis",
+        "axis": "x"
+       }
+      },
+      "min": -900.0,
+      "max": 900.0
+     }
+    },
+    "argument2": {
+     "type": "minecraft:square",
+     "argument": {
+      "type": "minecraft:clamp",
+      "input": {
+       "type": "minecraft:mul",
+       "argument1": 0.001,
+       "argument2": {
+        "type": "lithostitched:axis",
+        "axis": "z"
+       }
+      },
+      "min": -900.0,
+      "max": 900.0
+     }
+    }
+   },
+   "range": {
+    "min_inclusive": 17.64,
+    "max_inclusive": 10000000.0
+   },
+   "fallback_value": 0.999
+  }
+ }
+}

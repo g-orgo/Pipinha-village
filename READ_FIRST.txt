@@ -9,7 +9,8 @@ Aeronautics Camera Sync, Create High Seas, Sable, Let it Walk! (walking
 machines), Create Waystones Integration, FTB Stuff & Things and the pack's
 own Skybound Anchor, a block that keeps airships level.
 
-The overworld uses Terralith, Biomes O' Plenty and Oh The Biomes We've Gone,
+Every new world is a map of floating islands, and you start aboard a flying
+boat. The islands use Terralith, Biomes O' Plenty and Oh The Biomes We've Gone,
 with caves from YUNG's Better Caves.
 
 To decorate: Decocraft, Unusual Furniture and Too Many Paintings.

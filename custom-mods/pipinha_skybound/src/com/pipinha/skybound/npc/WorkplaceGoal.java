@@ -59,6 +59,7 @@ final class WorkplaceGoal extends AboardGoal {
     private static final double SAME_PLACE = 0.8;
     private static final double NEAR = 1.2;
     private static final double CENTERED = 0.25;
+    private static final int WORK_REACH = 2;
     private static final float MAX_FACING_PITCH = 40.0F;
 
     /** What to stay beside, and where. The lower rank is preferred. */
@@ -83,6 +84,8 @@ final class WorkplaceGoal extends AboardGoal {
     private int endTick;
     private boolean arrived;
     private boolean lost;
+    @Nullable
+    private Station hands;
     private String status = "";
 
     WorkplaceGoal(EasyNPC<?> npc, PathfinderMob mob, String villager, GiveWayGoal space) {
@@ -270,6 +273,7 @@ final class WorkplaceGoal extends AboardGoal {
         super.stop();
         this.place = null;
         this.arrived = false;
+        this.hands = null;
         this.placeShip = null;
         this.nextSearchTick = this.mob.tickCount
                 + Mth.nextInt(this.mob.getRandom(), MIN_BREAK_TICKS, MAX_BREAK_TICKS);
@@ -357,17 +361,42 @@ final class WorkplaceGoal extends AboardGoal {
         return (float) (Mth.atan2(point.z - this.mob.getZ(), point.x - this.mob.getX()) * Mth.RAD_TO_DEG) - 90.0F;
     }
 
+    /** Visiting something of the trade, or with a block of it within reach whatever the reason to be there. */
+    boolean isBesideWork() {
+        if (this.arrived) {
+            return true;
+        }
+        Deck deck = new Deck(this.ship(), this.mob);
+        return !this.workBlocks(deck, deck.cellOf(this.mob), WORK_REACH, WORK_REACH).isEmpty();
+    }
+
+    /** What the hands do at the block being visited, or null while the villager is not facing one. */
+    @Nullable
+    Station station() {
+        return this.hands;
+    }
+
     /**
      * Faces the block of the trade during a visit to it. Called after the tick of the mob: the client turns the body
      * after the head, so the head must not be left to the goals of EasyNPC that look at players and other mobs.
      */
     void faceWork() {
-        // zza is the forward movement the move control asked for in this tick.
         if (!this.arrived || this.place == null || this.place.target.animal != null
-                || !this.mob.getNavigation().isDone() || this.mob.zza != 0.0F || this.mob.getTarget() != null) {
+                || !this.mob.getNavigation().isDone() || this.mob.getTarget() != null) {
+            this.hands = null;
             return;
         }
-        Vec3 work = new Deck(this.placeShip, this.mob).toWorld(Vec3.atCenterOf(this.place.target.pos));
+        // zza is the forward movement the move control asked for in this tick.
+        if (this.mob.zza != 0.0F) {
+            return;
+        }
+        Deck deck = new Deck(this.placeShip, this.mob);
+        BlockPos pos = this.place.target.pos;
+        BlockState state = deck.stateAt(pos);
+        if (this.hands == null && state != null) {
+            this.hands = Station.atWork(this.mob, state, pos, deck.toLocal(this.mob.position()).y);
+        }
+        Vec3 work = deck.toWorld(Vec3.atCenterOf(pos));
         Vec3 offset = work.subtract(this.mob.getEyePosition());
         float yaw = this.yawTo(work);
         float pitch = (float) (-Mth.atan2(offset.y, offset.horizontalDistance()) * Mth.RAD_TO_DEG);

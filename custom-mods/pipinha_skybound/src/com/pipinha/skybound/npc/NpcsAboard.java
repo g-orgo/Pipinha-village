@@ -15,6 +15,7 @@ import net.minecraft.network.chat.contents.TranslatableContents;
 import net.minecraft.world.entity.PathfinderMob;
 import net.minecraft.world.entity.ai.goal.Goal;
 import net.minecraft.world.entity.ai.goal.WrappedGoal;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.tick.EntityTickEvent;
 import org.slf4j.Logger;
@@ -33,7 +34,8 @@ public final class NpcsAboard {
     private NpcsAboard() {
     }
 
-    public static void init() {
+    public static void init(IEventBus bus) {
+        StationSync.init(bus);
         NeoForge.EVENT_BUS.addListener(NpcsAboard::onEntityTick);
     }
 
@@ -44,13 +46,17 @@ public final class NpcsAboard {
                 || mob.level().isClientSide()) {
             return;
         }
+        RideGoal.holdStill(mob);
         WorkplaceGoal workplace = findGoal(mob, WorkplaceGoal.class);
         if (workplace != null) {
             workplace.faceWork();
         }
+        HelmGoal helm = findGoal(mob, HelmGoal.class);
+        Station atWork = workplace == null ? null : workplace.station();
+        StationSync.set(mob, helm != null && helm.station() != null ? helm.station() : atWork);
         GiveWayGoal space = findGoal(mob, GiveWayGoal.class);
-        if (space != null && mob.tickCount % GiveWayGoal.WATCH_INTERVAL_TICKS == 0) {
-            space.watch();
+        if (space != null) {
+            space.watch(() -> workplace != null && workplace.isBesideWork() || helm != null && helm.isBesideHelm());
         }
         if (mob.tickCount % CHECK_INTERVAL_TICKS != 0) {
             return;
@@ -72,6 +78,9 @@ public final class NpcsAboard {
         }
         if (needsWorkplace) {
             mob.goalSelector.addGoal(roamPriority - 2, new WorkplaceGoal(npc, mob, villager, space));
+            if (villager.equals(RideGoal.SHEPHERD)) {
+                mob.goalSelector.addGoal(roamPriority - 2, new RideGoal(mob, space));
+            }
         }
         if (needsDeck) {
             mob.goalSelector.addGoal(roamPriority - 3, new HelmGoal(mob, space));

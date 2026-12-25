@@ -7,7 +7,7 @@ modId="pipinha_skybound"
 version="1.0.0"
 displayName="Pipinha Skybound"
 authors="Pipinha's Village"
-description="Skybound Anchor: a block that keeps Sable airships level. Also fixes the Portable Engine goggle tooltip (fuel name and burn time) and lets ParCool moves work on Sable contraptions, and Distant Horizons draw floating islands with their real underside. The void between the islands is the Vacuum biome, without weather, and a layer of fog covers its bottom. Villagers on a contraption stay away from its open edges, and Haruna takes the helm. Create networks on a contraption no longer load as overstressed. Mobs and items on a moving contraption no longer slide back."
+description="Skybound Anchor: a block that keeps Sable airships level. Also fixes the Portable Engine goggle tooltip (fuel name and burn time) and lets ParCool moves work on Sable contraptions, and Distant Horizons draw floating islands with their real underside. The void between the islands is the Vacuum biome, without weather, and a layer of fog covers its bottom. Villagers on a contraption stay away from its open edges, and Haruna takes the helm. NPCs move as players do with Punchy Moves, with their hands on the block they work at. Create networks on a contraption no longer load as overstressed. Mobs and items on a moving contraption no longer slide back. Items that fall into the void rise back to the height of the player, and the blue flames under a contraption held by the void show with any shader pack."
 
 [[mixins]]
 config="pipinha_skybound.mixins.json"
@@ -29,6 +29,12 @@ config="pipinha_skybound.vacuum.mixins.json"
 
 [[mixins]]
 config="pipinha_skybound.voidfog.mixins.json"
+
+[[mixins]]
+config="pipinha_skybound.endsea.mixins.json"
+
+[[mixins]]
+config="pipinha_skybound.npc.mixins.json"
 
 [[dependencies.pipinha_skybound]]
 modId="neoforge"
@@ -85,6 +91,13 @@ type="optional"
 versionRange="[7.18,)"
 ordering="AFTER"
 side="BOTH"
+
+[[dependencies.pipinha_skybound]]
+modId="punchy_moves"
+type="optional"
+versionRange="[1.0.8,)"
+ordering="AFTER"
+side="CLIENT"
 
 [[dependencies.pipinha_skybound]]
 modId="servercore"

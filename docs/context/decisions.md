@@ -1079,6 +1079,7 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Quem fala**: morador que o jogador já conhece e que tem casa posta por ele (`dayLastPlaced` maior que 0), ou que está a até 48 blocos (casa posta por outro jogador). Só o jogador dono da afinidade vê as mensagens, no chat, no formato dos avisos da Maria.
 - **Quando**: 3 a 6 minutos depois de entrar, depois a cada 8 a 15 minutos. Dormindo ou morto, espera.
 - **Vínculos**: os 36 pares têm um tipo (casal, paixão, amizade, chefia, rivalidade, atrito, vizinhança) e de 1 a 3 conversas em ordem. A 2ª pede 2 corações e a 3ª pede 4, com pelo menos um dos dois. Casal, paixão e amizade conversam o dobro. Os vínculos vieram dos diálogos que já existiam (Caroline e Veronica, Aiden e Leon, o segredo da Haruna) e das dicas de relacionamento.
+- **Entre moradores** (revisto pelo dono em 2026-12-25): conversa entre dois moradores nunca fala com o jogador nem cita o nome dele. Saíram os comentários ao jogador no fim da conversa; o gerador recusa `%s` nos `pairs_*.txt`.
 - **Com o jogador** (revisto pelo dono em 2026-12-24): nenhuma fala espera resposta. Saíram os botões e o `/npcreply`. A maioria é papo furado e saudação, em três níveis de afinidade (0 e 1, 2 e 3, 4 e 5 corações). Não muda a afinidade nem dá item.
 - **Interações recentes**: o morador comenta a última compra na loja dele (troca do Carlos incluída, câmbio de moeda não), o último presente (gostou, indiferente, não gostou) ou a última conversa. Cada lembrança é dita uma vez, com 25% de chance por rodada, e some depois de 3 dias. Conversa só entra quando não há compra nem presente. Quem grava é `global.rememberVillager` (`globalNPCHandlers.js`); a loja é ligada ao morador pelo retrato (`texture`).
 - **Fonte**: `tools/pack_tools/villager_talks/*.txt` (inglês e português na mesma linha), depois `node tools/pack_tools/gen_villager_talks.js`, que gera `startup_scripts/villagerTalks.js` e `assets/society_talk/lang/`. O motor é `server_scripts/npcs/villagerChat.js` (tempos e chances no topo; log `[villagerChat]`).
@@ -1349,8 +1350,10 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 
 #### 2026-12-25: moradores respeitam o espaço do jogador e passeiam mais (pedido do dono)
 - **Pedido**: a regra da Haruna de dar lugar ao jogador vale para todo NPC, com 2 blocos em vez de 5; depois de algum tempo disputando o espaço, o NPC sai e evita a área por 10 segundos. Ninguém precisa encarar a bancada o tempo todo, menos a Haruna no leme de uma contraption.
-- **Espaço** (`pipinha_skybound`, `GiveWayGoal`): 3 segundos com um jogador a até 2 blocos e o NPC anda para fora. A área fica proibida para todos os destinos dele até passar 10 segundos sem jogador nela. Quem está com diálogo ou loja aberta não conta como disputa. NPC configurado para ficar parado não muda.
-- **Haruna**: segue no leme como prioridade e só sai pela mesma regra (antes eram 5 blocos, na hora, com volta em 30 segundos). Se o jogador já está no leme, ela não vai até lá.
+- **Espaço** (`pipinha_skybound`, `GiveWayGoal`): jogador parado a até 2 blocos e o NPC sai na hora; quem só passa andando não dispara. Parado é 5 ticks (0,25 s) sem sair de 0,25 bloco, medido em relação ao convés na contraption. A área fica proibida para todos os destinos dele até passar 10 segundos sem jogador nela. Os 3 segundos de espera não valem: o dono recusou duas vezes.
+- **Ponto de interesse** (pedido do dono, mesmo dia): em visita ao ofício, com um bloco dele a até 2 blocos, ou no leme (Haruna), o NPC não sai do lugar.
+- **Diálogo e loja**: com uma tela aberta a até 5 blocos, a regra não existe; se ele já estava saindo, para. A contagem recomeça ao fechar.
+- **Haruna**: no leme ela fica, mesmo com jogador ao lado. Se o jogador já está no leme quando ela decide ir, ela não vai até lá.
 - **Ofício** (`WorkplaceGoal`): visita de 10 a 25 segundos, encarando o bloco, e passeio livre de 45 a 120 segundos. Substitui a regra "perto de bloco do ofício sempre olha para ele", do mesmo dia.
 - **Verificação**: jar compilado. Não visto no jogo; log `[npcsAboard] <nome>: giving way to a player at <posição>`.
 - **Reverter**: tempos e distâncias são constantes no topo de `GiveWayGoal.java` e `WorkplaceGoal.java`.
@@ -1368,6 +1371,89 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Verificação**: textura ampliada, antes e depois, e mixin aplicado fora do jogo. Não visto no jogo.
 - **Reverter**: `BRANCHES` e `FOLIAGE` pelo git e `PIPINHA$LIFT`.
 
+#### 2026-12-25: vinhas e folhas nas extremidades da esfera de temperatura (pedido do dono)
+- **Decisão**: o dono achou feia a versão estreita. Volta o desenho anterior (14 pixels de largura), com vinha, folhas e flores juntas nas laterais e embaixo, e a frente da esfera limpa, no neutro e no calor (`gen_hud_bars.py`). Substitui a parte da esfera do registro "esfera de temperatura mais estreita e gota mais alta"; a gota continua 3 pixels mais alta.
+- **Verificação**: textura ampliada, lado a lado com as duas anteriores; só as seis células do neutro e do calor mudaram. Não visto no jogo.
+- **Reverter**: `BRANCHES` e `FOLIAGE` pelo git.
+
 #### 2026-12-25: loja do Taberneiro de volta (achado na entrega)
 - **Causa**: `farmersrespite:apple_cider`, `hot_cocoa` e `melon_juice` são só fluidos, não itens, e uma oferta inválida descarta a loja inteira ("Failed parsing shops file society_trading:barkeeper" no log das 12:26).
 - **Decisão**: as três ofertas saem, e o `villager_catalog.py` tem a lista `NOT_ITEMS`.
+
+#### 2026-12-25: armazenamento sai da Artesã e vai para o Mercado (pedido do dono)
+- **Pedido**: redistribuir itens entre as lojas; os upgrades de baú fazem mais sentido no Mercado, e a Artesã fica com as máquinas do Create e as atividades dela.
+- **Decisão**: 37 ofertas passam de `librarian.json` para `market.json`, logo depois da mochila: Sophisticated Backpacks (8), Sophisticated Storage (17), Functional Storage (11) e o cofre do Supplementaries. Preço e `trade_id` iguais. A Artesã fica com Create e addons, Refined Storage, etiquetas, name tag e livro.
+- **Ids**: o `trade_id` antigo (`librarian_*`, `leatherworker_*`) fica, porque o Auto Trader reencontra a troca por ele quando a posição muda. A busca é só dentro da loja escolhida: Auto Trader que comprava um item movido precisa ser configurado de novo no Mercado.
+- **Geradores**: nenhuma das 37 tem cópia `_mercantil_` nem é `_full_`; as tabelas não mudaram.
+- **Textos**: descrição das duas lojas e as missões de apresentação do Leon e da Veronica (`quest_voices/`).
+- **Fora**: os upgrades de alimentação seguem no Taberneiro.
+- **Verificação**: as 348 ofertas das duas lojas são idênticas antes e depois; `check_shops.py`, `gen_quest_voices.py` e `mercantil_discounts.py --check` sem erro. Não visto no jogo.
+- **Reverter**: pelo git.
+
+#### 2026-12-25: lojas acompanham o conteúdo do pack e as estações (pedido do dono)
+- **Pedido**: impressora na Artesã; Carpinteiro com móveis e blocos de decoração; lojas em dia com os mods atuais; produtos da estação, como roupas do clima e a árvore de natal no inverno.
+- **Artesã**: recebe a impressora da Bruxa (mesmo preço, trava e `trade_id`) e 47 peças do Simulated, Aeronautics, Offroad, Create: Components and Additions, Bits 'n' Bobs e Let it Walk. Preço pelo `create_prices.py`, que apontava para um jar antigo do Aeronautics e agora acha o jar pelo nome. Peça sem preço calculável ficou fora (sensores a laser e óptico, óculos de aviador, `gigantic_cogwheel`, `jet_foot`, alavanca do Bits 'n' Bobs).
+- **Carpinteiro**: 36 móveis básicos e 41 itens de decoração sempre à venda; seis vitrines diárias (sala, quarto, cozinha e banheiro, luzes, enfeites, madeira) e uma de cada estação, além de 50 enfeites fixos na estação deles. A árvore de natal, que só saía no fim do inverno, vale o inverno todo.
+- **Pastora**: guarda-roupa da estação. Inverno com lã, pele e fantasia natalina; primavera com vestido, camisa e coroa de flores; verão com roupa de praia e chapéu de palha; outono com roupa de festa, casaco e chapéu de bruxa. Suéteres (outono e inverno) e chapéus coloridos (primavera e verão) saem 5 por dia.
+- **Temperatura**: o cachecol felpudo da Botania protege do frio (1,0) e a coroa de lavanda do calor (1,0, igual à coroa de flores). As demais já tinham valor no pack ou no jar do LSO; boias, broches e bolsas de chapéu ficam neutros.
+- **Pescadora e Guilda**: peças de navio do Small Ships; saco de dormir, cordas, gancho, canhão e bala.
+- **Ferramenta**: `home_catalog.py` + `home_goods.json`; Pescadora e Guilda no `villager_catalog.py`. Item só entra com loot table ou receita que a última sessão carregou sem erro, ou lido na classe de itens do mod.
+- **Limite**: as vitrines têm parte das cores e madeiras, não todas, por causa do limite de 2 MB por loja (ver `erros-comuns.md`).
+- **Auto Trader**: nenhuma oferta que já existia virou sazonal. A impressora precisa ser configurada de novo, agora na Artesã.
+- **Fora**: pelúcias do Perfect Plushies (o pack as remove) e roupas lendárias do Fauna & Orchestra.
+- **Verificação**: `check_shops.py` com 0 erros, ofertas antigas idênticas, geradores idempotentes. Não visto no jogo.
+- **Reverter**: apagar as trocas `_home_` e o resto pelo git.
+
+#### 2026-12-25: NPCs animados como jogadores e poses nos blocos de interesse (pedido do dono)
+- **Pedido**: NPCs com as animações do Punchy, como outros jogadores, e animações básicas nos blocos de interesse, nada bizarro. A Haruna segura o leme só quando está nele.
+- **Punchy** (`pipinha_skybound`, `npc/client`): o Punchy Moves só anima jogador. Cada NPC do Easy NPC com modelo de jogador ganha um `AvatarPlayer`, um jogador que nunca entra no mundo e copia o NPC, e o motor do Punchy Moves posa o modelo do NPC a partir dele (andar, parado, virar no lugar, item na mão). O passo é medido em relação à contraption, para ninguém "correr" parado num barco em movimento.
+- **Poses** (`Station`, `StationPose`): os goals decidem no servidor e um attachment sincronizado (`npc_station`, não salvo) leva aos clientes. Leme: duas mãos no aro, 14,4 pixels entre elas para um aro de 18 (nos controles do Let It Walk, nas duas alavancas). Bigorna, mesa de ferraria e tronco, com ferramenta na mão: quatro batidas e uma pausa. Água: mãos para trás. Os outros blocos do ofício: mãos ocupadas em cima do bloco, com pausas.
+- **Sem pose**: animal do pastor (ele se mexe e a mão ficaria no ar). Montado, dormindo ou com pose feita no editor do Easy NPC, o NPC fica como antes.
+- **Segurança**: se o Punchy Moves falhar com um NPC, o log mostra `[npcAnim]` com o erro e todos voltam à animação do jogo, sem crash.
+- **Verificação**: fora do jogo. Jar compilado; mixins aplicados junto com os do Punchy Moves e do Easy NPC nas 4 classes alvo, com verificador de bytecode; poses desenhadas a partir do modelo do jogo, com o volante na medida real. Não visto no jogo.
+- **Reverter**: tirar `pipinha_skybound.npc.mixins.json` do `neoforge.mods.toml` e recompilar. Medidas e ritmos são constantes no topo de `Station.java` e `StationPose.java`.
+
+#### 2026-12-25: chama azul sob o barco e itens que voltam do vazio (pedido do dono)
+- **Pedido**: o efeito de chama azul do FTB Skies 2 Aero quando o barco fica no limite de baixo, e item que cai no vazio sobe até a altura do jogador e flutua lá com fogo azul, sem virar nada.
+- **Chama do barco**: é o desenho do mar do Simulated (`EndSeaRenderer`), que o pack já tinha pelo `end_sea`. Não aparecia porque é desenhado no fim do `renderLevel`: a imagem final do shader (Iris) apaga, e a névoa do vazio cobre. `EndSeaGlow` (`pipinha_skybound`, `endsea`) desenha o mesmo efeito depois dos dois, com ou sem shader, em toda dimensão com `end_sea`.
+- **Itens** (`VoidItems`, `voiditem`): caindo abaixo de `min_y - 20`, o item perde a gravidade e sobe na mesma coluna até a altura de quem o jogou (ou do jogador mais próximo). Lá solta a mesma rajada e o mesmo som da vara do vazio do FTB, fica flutuando e solta uma chama por segundo. A altura é a do momento da chegada. Se o jogador está em queda, o item espera.
+- **Casos**: item no convés de um barco abaixo do mundo não é puxado; bloco no caminho é atravessado; se a altura do jogador fica dentro do chão, o item sai em cima dele. O item não vai na horizontal até o jogador.
+- **Efeito colateral**: o vazio não serve mais de lixeira. O item ainda some depois dos 5 minutos normais do jogo.
+- **Verificação**: bytecode do FTB (`FishingHookMixin`, `VoidConversionHandler`), Simulated 1.3.3, Iris e Minecraft; jar compilado. Não visto no jogo. O log mostra `[endsea]` e `[voiditem]` na primeira vez de cada um.
+- **Reverter**: apagar os pacotes `endsea` e `voiditem`, o `pipinha_skybound.endsea.mixins.json` e a entrada dele no `neoforge.mods.toml`, e recompilar.
+
+#### 2026-12-25: Maria monta em cavalo domado (pedido do dono)
+- **Pedido**: de tempos em tempos a Maria sobe num cavalo domado, que fica parado com ela em cima. Montada, o espaço pessoal dela é de 5 blocos, e dar espaço obriga ela a descer.
+- **Passeio** (`pipinha_skybound`, `RideGoal`): cavalo (`Horse`) domado, adulto, sem ninguém em cima, a até 16 blocos e com caminho até ele, com ou sem sela. Fica montada de 30 a 60 segundos e espera de 2 a 5 minutos até o próximo. Burro, mula, camelo e lhama ficam de fora.
+- **Cavalo parado**: com um mob em cima, o jogo já desliga os objetivos de movimento do cavalo, mas o `getNavigation()` do passageiro passa a ser o do cavalo. O `holdStill` limpa esse caminho a cada tick, para nenhum objetivo dela o mover.
+- **Espaço** (`GiveWayGoal`): montada, vale jogador parado a até 5 blocos do cavalo; ela desce, sai de perto e a área de 5 blocos fica proibida por 10 segundos. A pé e para os outros NPCs continuam os 2 blocos. Diálogo ou loja aberta segue segurando. Bloco do ofício ao lado não segura a Maria montada. Ela não sobe com jogador a até 5 blocos do cavalo.
+- **Também desce**: cavalo ferido, na água ou na guia de um jogador. Desce do lado por onde subiu, para não sair do outro lado da cerca. Se o mundo for salvo com ela montada, o passeio recomeça ao carregar e termina normalmente.
+- **Texto**: dica `villager_maria_horse`.
+- **Verificação**: jar compilado e bytecode do Minecraft, do Horseman e do Sable. Não visto no jogo; log `[npcsAboard] shepherd: on a horse at <posição>` e `off the horse`.
+- **Reverter**: tirar o `RideGoal` de `NpcsAboard.java` e recompilar. Tempos e distâncias são constantes no topo de `RideGoal.java` e `GiveWayGoal.java`.
+
+#### 2026-12-25: ilhas massivas, vazios enormes e quase todos os biomas (pedido do dono)
+- **Pedido**: as ilhas parecem todas iguais (no save dele, de 8 ilhas, 4 de areia e 2 de neve). Quer mais biomas, ilhas maiores, algumas massivas, espaços massivos de vácuo e o mapa o mais aleatório possível.
+- **Achado**: cada ilha ficava presa a uma célula de 900 blocos (raio máximo de 350), então não cabia ilha massiva nem vazio grande. O clima usava 25 pares de temperatura e umidade com 10 de erosão e estranheza, sempre no interior do continente: pântano, floresta florida, mangue e campo de cogumelos nunca nasciam.
+- **Formato** (`gen_ilhas_flutuantes.py`, `P`): uma grade larga de 4600 blocos sorteia cada região: 42% ilha massiva (raio de 850 a 1600), 24% vazio aberto, o resto arquipélago (uma ilha por célula de 1150, raio de 60 a 540). Ilha de arquipélago só existe com o centro a 420 blocos da borda da região e da ilha massiva, então nenhuma sai cortada. Até 4200 blocos do 0,0 é sempre arquipélago, com uma ilha inicial de uns 850 blocos na origem (terra para o spawn e lugar para a primeira cidade).
+- **Biomas**: 126 climas em `ilhas_climas.json`, em 7 famílias (neve, areia, frio, ameno duas vezes, morno, quente). A família vem da posição na grade (padrão 7x7 deslocado pela seed), então vizinhas nunca repetem. Os climas foram escolhidos com as tabelas do Terralith, BOP, BWG, Atmospheric, Autumnity e Windswept, pesos incluídos: cobrem 238 dos 241 biomas de terra dessas tabelas (faltam `basalt_barrera`, `savanna_slopes` e `scarlet_mountains`, que só podem sair nas massivas). As massivas e a inicial têm clima por ruído, com vários biomas na mesma ilha. Oceano, rio e praia ficam de fora de propósito.
+- **Continentalidade**: abaixo do Y 8 continua sendo a distância da costa, que o spawn e o `VacuumBiome` leem no Y 0; acima, é a do clima da ilha.
+- **Save `Floating Islands`**: ganhou `datapacks/pipinha_ilhas_layout_antigo`, com o formato de antes, para o mapa continuar igual. Sem ele, chunk novo sairia cortado e o Vácuo cairia sobre ilhas já geradas. Outro mundo de ilhas anterior a esta data precisa da mesma cópia. Para adotar o formato novo: tirar a pasta e regenerar o overworld.
+- **Verificação**: `ilhas_check` em 4 seeds (12 km): 17% a 26% de terra, ilhas de até 3100 blocos, maior quadrado vazio de 2500 a 5000 blocos, 147 a 174 biomas por mapa, areia e terra seca em 13% a 31% da terra e neve em 3% a 18%. `cities.sh` em 6 seeds: todas com cidade na célula 0,0; 10 de 34 cidades sorteadas não acham terra (antes, 0); escolha do centro com mediana de 0,9 s (antes 0,3 s), uma vez por célula de 3200 blocos. O modelo de biomas explica 98% dos chunks do save do dono. Nada foi visto no jogo.
+- **Reverter**: voltar o gerador e a pasta `pipinha_ilhas` ao commit da951d430 e tirar o datapack do save.
+
+#### 2026-12-25: regen mantém a ilha inteira e o lugar das contraptions (pedido do dono)
+- **Pedido**: ilha com algum chunk com claim fica inteira; contraption do Sable fica garantida sobre o vácuo ou sobre ilha segura, sem acabar dentro de bloco nem cair do mapa.
+- **Decisão**: `island_guard` em `regen_continuity.py`, chamado pelo `regen_chunks.py` em qualquer modo, só no mundo `pipinha:ilhas_flutuantes`. O terreno novo só é conhecido dentro do jogo, então a garantia é manter o lugar da contraption, não mover a contraption. A posição vem de `world_bounds` nos `sublevels/*.slvls`. Contraption que não dá para ler ou sobre chunk incompleto aborta o regen antes de qualquer escrita.
+- **Verificação**: `--dry` no `Floating Islands` e regen numa cópia: 3 ilhas (3148 chunks), 3199 chunks preservados e 128834 apagados, terreno mantido igual byte a byte. Casos simulados: contraption no vazio, sobre ilha sem claim e sobre chunk incompleto. O save não foi regenerado e nada foi visto no jogo.
+- **Ainda em aberto:** com o formato novo de ilhas, o `VacuumBiome` do `pipinha_skybound` calcula a costa pelo gerador novo e pinta de Vácuo as ilhas antigas mantidas que ficarem longe das novas. A cama do dono está a bordo, e o `send_to_bed.py` grava a posição do plot (20481035, 125, 20481025) como posição do jogador. Resolver os dois antes do regen.
+
+#### 2026-12-25: dicas e missões acompanham o jogo (pedido do dono)
+- **Pedido**: "sempre que atualizarmos algo no jogo deve haver uma nova tip, ou explicação em missões referente a isso", e o que já está escrito tem que ser verdade. Vale para tudo desde o commit af226c517. Regra no `AGENTS.md`.
+- **Dicas gerais novas** (12, em `kubejs/assets/society/tips/`): `curio_wheel`, `void_items`, `void_weather`, `storage_smithing`, `storage_market`, `season_shops`, `shop_discount`, `portable_engine`, `distant_horizons`, `home_owner`, `temperature_symbol`, `loot_clothes`. A `island_regions` já tinha entrado com as ilhas.
+- **Dicas de morador novas** (3, em `relationshipTips.js`): `villager_space`, `villager_chat`, `villager_return`. A `villager_maria_horse` já tinha entrado com o cavalo.
+- **Textos que tinham ficado falsos**: Haruna se afastando do timão, segundo Portable Engine para dar força à hélice (Piloto Automático) e "outro tipo de mundo" (Seu Barco Voador).
+- **Missões que ganharam a explicação**: Cair no Vazio (itens), Armazenamento Inicial (Mesa de Ferraria), Basic Shipping Bin (sino e aviso da manhã), Printer (vendida pela Artesã), Guilda, Pescadora e Moradores da vila (casa quebrada e morador que volta).
+- **Sem dica, de propósito**: correções internas, memória, e o que o Welcome já explica (estações).
+- **Verificação**: `gen_quest_voices.py --check` e `check_relationship_tips.js` sem erro; chaves iguais em inglês e português. Não visto no jogo.
+- **Reverter**: pelo git.

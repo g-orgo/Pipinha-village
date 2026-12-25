@@ -84,7 +84,7 @@ public class IlhasCheck {
                 for (int y = 200; y >= -56; y -= 4) if (Islands.solid(rs, settings, x, y, z)) { if (top == -999) top = y; bottom = y; }
                 int prelim = -999;
                 for (int y = 320; y >= -64; y -= 8) if (r.initialDensityWithoutJaggedness().compute(at(x, y, z)) > 0.390625) { prelim = y; break; }
-                var c = at(x, 0, z);
+                var c = at(x, 64, z);  // surface climate: below Y 8 the continentalness is the distance to the coast
                 row.append(String.format(Locale.ROOT, "%d,%d,%d,%d,%d,%.3f,%.3f,%.3f,%.3f,%.3f%n", x, z, top, bottom, prelim, r.temperature().compute(c),
                     r.vegetation().compute(c), r.continents().compute(c), r.erosion().compute(c), r.ridges().compute(c)));
               }

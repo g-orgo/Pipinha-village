@@ -151,6 +151,5 @@ global.villagerTalks = {
     {"id":"trader_high_2","npc":"trader","tier":"high"},
     {"id":"trader_high_3","npc":"trader","tier":"high"},
   ],
-  remarks: {"banker":{"low":2,"mid":2,"high":2},"librarian":{"low":2,"mid":2,"high":2},"market":{"low":2,"mid":2,"high":2},"blacksmith":{"low":2,"mid":2,"high":2},"carpenter":{"low":2,"mid":2,"high":2},"shepherd":{"low":2,"mid":2,"high":2},"fisher":{"low":2,"mid":2,"high":2},"witch":{"low":2,"mid":2,"high":2},"trader":{"low":2,"mid":2,"high":2}},
   recent: {"banker":{"bought":3,"gift":2,"meh":1,"bad":1,"visit":2},"librarian":{"bought":3,"gift":2,"meh":1,"bad":1,"visit":2},"market":{"bought":3,"gift":2,"meh":1,"bad":1,"visit":2},"blacksmith":{"bought":3,"gift":2,"meh":1,"bad":1,"visit":2},"carpenter":{"bought":3,"gift":2,"meh":1,"bad":1,"visit":2},"shepherd":{"bought":3,"gift":2,"meh":1,"bad":1,"visit":2},"fisher":{"bought":3,"gift":2,"meh":1,"bad":1,"visit":2},"witch":{"bought":3,"gift":2,"meh":1,"bad":1,"visit":2},"trader":{"bought":3,"gift":2,"meh":1,"bad":1,"visit":2}},
 };

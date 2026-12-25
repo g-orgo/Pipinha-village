@@ -75,12 +75,15 @@ trot = clip(0.36, {
 
 # Seat: static base pose, always on. Punchy Moves resets the vanilla pose first, so
 # this repeats the vanilla riding angles; the moving clips are added on top of it.
+# The arms also turn inward on Y only, which brings the hands closer at the same height.
+ARM_INWARD = 10
+
 seat = {
     "loop": True,
     "animation_length": 1.0,
     "bones": {
-        "right_arm": {"rotation": [-36, 0, 0]},
-        "left_arm": {"rotation": [-36, 0, 0]},
+        "right_arm": {"rotation": [-36, -ARM_INWARD, 0]},
+        "left_arm": {"rotation": [-36, ARM_INWARD, 0]},
         "right_leg": {"rotation": [-81, 18, 4.5]},
         "left_leg": {"rotation": [-81, -18, -4.5]},
     },

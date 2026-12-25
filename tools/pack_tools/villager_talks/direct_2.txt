@@ -5,22 +5,16 @@ low
 + Morning, %s! The forge is already hot! | Bom dia, %s! A forja já está quente!
 + I'm still learning everyone's names, %s. Got yours, though! | Ainda estou decorando o nome de todo mundo, %s. O seu eu já sei!
 + What a day, %s! Perfect for hitting metal! | Que dia, %s! Perfeito para bater em metal!
-* Hi %s! Didn't see you there! | Oi, %s! Nem vi você aí!
-* Hope your day is going great, %s! | Tomara que o seu dia esteja ótimo, %s!
 mid
 + Hey %s! I put flowers next to the anvil. Looks way better now! | Oi, %s! Coloquei flores do lado da bigorna. Ficou bem melhor!
 + I burned my lunch on the forge again, %s. Third time. It's a skill now. | Queimei meu almoço na forja de novo, %s. Terceira vez. Já virou talento.
 + I made hazelnut coffee, %s! The whole forge smells amazing! | Fiz café de avelã, %s! A forja inteira está cheirosa!
 + I named my new hammer, %s. It's Hammer. I'm not good at names. | Dei nome ao meu martelo novo, %s. É Martelo. Não sou bom com nomes.
-* %s is on my side, I just know it! | %s está do meu lado, eu sei que está!
-* Good thing you're around, %s! | Que bom que você está por aqui, %s!
 high
 + %s! My day just got better! | %s! Meu dia acabou de melhorar!
 + Leon said 'see you around', %s. I've been smiling at the anvil for an hour. | O Leon disse "a gente se vê", %s. Faz uma hora que eu sorrio para a bigorna.
 + I was humming at the forge and thought of you, %s. Have a good one! | Eu estava cantarolando na forja e lembrei de você, %s. Tenha um ótimo dia!
 + Lavender in the forge again, %s. Best smell in the world, right after hot iron! | Lavanda na forja de novo, %s. O melhor cheiro do mundo, logo depois de ferro quente!
-* You're one of my best friends here, %s. Just so you know! | Você é das melhores amizades que eu fiz aqui, %s. Só para você saber!
-* %s, there's always hazelnut coffee for you at the forge! | %s, sempre tem café de avelã para você na forja!
 bought
 + Hope {item} is treating you well, %s! | Tomara que {item} esteja servindo bem, %s!
 + I was happy to see {item} go home with you, %s! | Fiquei feliz de ver {item} ir para casa com você, %s!
@@ -41,22 +35,16 @@ low
 + Hi %s! I'm off to the woods. If I'm not back, I found something cool! | Oi, %s! Vou para o mato. Se eu não voltar, é porque achei algo legal!
 + There's a bird on my roof, %s. It lives there now, I guess. | Tem um passarinho no meu telhado, %s. Pelo jeito, agora ele mora lá.
 + Good wood today, %s! You can tell by the smell! | Madeira boa hoje, %s! Dá para saber pelo cheiro!
-* Oh hey %s, you're here too! | Opa, %s, você também está aqui!
-* Watch your step out there, %s! | Cuidado por onde pisa, %s!
 mid
 + Hey %s! I'm camping tonight. Mossberry stew is already packed! | Oi, %s! Vou acampar hoje. O ensopado de mossberry já está na mochila!
 + I found a game disc in an old crate, %s! Best crate of my life! | Achei um disco de jogo numa caixa velha, %s! Melhor caixa da minha vida!
 + I measured a plank twice and still cut it wrong, %s. Shelf number nine! | Medi a tábua duas vezes e ainda cortei errado, %s. Prateleira número nove!
 + Saw a fox on the ridge, %s. We looked at each other. I think it won. | Vi uma raposa na serra, %s. A gente se encarou. Acho que ela ganhou.
-* %s knows what I'm talking about! | %s sabe do que eu estou falando!
-* Come along next time, %s! | Vem junto da próxima vez, %s!
 high
 + %s! I saw your roof from the ridge and waved. You didn't see. I still waved! | %s! Vi seu telhado lá da serra e acenei. Você não viu. Acenei mesmo assim!
 + If I had to live in a tree, it'd be an oak, %s. I've thought about this a lot. | Se eu tivesse que morar numa árvore, seria num carvalho, %s. Já pensei muito nisso.
 + I marked your farm on my map, %s. With a star. Only the best spots get one! | Marquei sua fazenda no meu mapa, %s. Com estrela. Só os melhores lugares ganham!
 + Every nail in this town reminds me of somebody, %s. You've got plenty! | Cada prego desta cidade me lembra alguém, %s. Você tem um monte!
-* The first plank of this town was because of you, %s! | A primeira tábua desta cidade foi por sua causa, %s!
-* %s, I packed an extra granola bar. It's always for you. | %s, separei uma barra de granola a mais. Ela é sempre sua.
 bought
 + Can't wait to see what you do with {item}, %s! | Mal posso esperar para ver o que você faz com {item}, %s!
 + {item}, %s! That one was a good pick! | {item}, %s! Foi uma boa escolha!
@@ -77,22 +65,16 @@ low
 + Good morning, %s! The sheep say hello too! | Bom dia, %s! As ovelhas também mandam oi!
 + Remember to eat something, %s! | Não se esqueça de comer alguma coisa, %s!
 + The hens are in a good mood today, %s. It's contagious! | As galinhas estão de bom humor hoje, %s. É contagiante!
-* Oh, hello %s! | Ah, olá, %s!
-* Nice to see you around, %s! | Bom ver você por aqui, %s!
 mid
 + Hi %s! I picked berries all morning. My fingers are purple! | Oi, %s! Colhi frutinhas a manhã toda. Meus dedos estão roxos!
 + One of the goats learned to open the gate, %s. I'm proud and worried. | Uma das cabras aprendeu a abrir a porteira, %s. Estou orgulhosa e preocupada.
 + Somebody left flowers at my door again, %s. Achoo! | Deixaram flores na minha porta de novo, %s. Atchim!
 + There's soup on the stove and a lamb in the kitchen, %s. A normal day! | Tem sopa no fogão e um cordeirinho na cozinha, %s. Um dia normal!
-* %s knows I'm right! | %s sabe que eu tenho razão!
-* %s, the lambs were asking about you! | %s, os cordeirinhos perguntaram de você!
 high
 + %s, dear! Just checking in. Take care of yourself! | %s, meu bem! Só passando para saber de você. Se cuida!
 + A calf was born last night, %s! All legs and eyelashes! | Nasceu um bezerrinho esta noite, %s! É só perna e cílio!
 + I'm knitting you something, %s. It's crooked, but it's warm! | Estou tricotando uma coisa para você, %s. Está torto, mas esquenta!
 + I counted the sheep and thought of all of you, %s. My favorite flock! | Contei as ovelhas e pensei em vocês todos, %s. Meu rebanho favorito!
-* The animals and I are lucky to have you, %s. | Eu e os bichos temos sorte de ter você, %s.
-* %s, there's always a place for you at my table! | %s, sempre tem um lugar para você na minha mesa!
 bought
 + I hope {item} is doing you good out there, %s! | Espero que {item} esteja ajudando por aí, %s!
 + {item} went to a good home, %s. That makes me happy! | {item} foi para uma boa casa, %s. Isso me deixa feliz!

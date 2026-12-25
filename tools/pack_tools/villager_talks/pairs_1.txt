@@ -12,7 +12,7 @@ Veronica: ...I'll clear a shelf for them. | ...Vou separar uma prateleira só pa
 Caroline: Long day. Is that goat cheese still in your pantry? | Dia longo. Aquele queijo de cabra ainda está na sua despensa?
 Veronica: I hid it behind the encyclopedias. Come home, I'll cut you some. | Escondi atrás das enciclopédias. Vem para casa que eu corto um pedaço para você.
 Caroline: You are the only well-managed thing in this valley, love. | Você é a única coisa bem administrada deste vale, amor.
-Veronica: %s can read this, you know. | %s está lendo isso, sabia?
+Veronica: Anyone can read this, you know. | Qualquer um pode ler isso, sabia?
 Caroline: I know. I don't mind. | Eu sei. Não me importo.
 = Aiden+Leon crush
 -

@@ -32,6 +32,8 @@ VANILLA_PROFESSIONS = {"armorer", "butcher", "cartographer", "cleric", "farmer",
                        "leatherworker", "librarian", "mason", "shepherd", "toolsmith", "weaponsmith"}
 ID_RE = re.compile(r'"#?([a-z0-9_.-]+:[a-z0-9_/.-]+)"')
 UNKNOWN_RE = re.compile(r"Unknown registry key in minecraft:(?:item|block): '([^']+)'")
+# A client refuses a shop over 2 MB of NBT and leaves the world (Placebo sends each shop whole); 10% of slack.
+MAX_NBT = 2097152 * 9 // 10
 errors, warnings = [], []
 
 
@@ -81,6 +83,15 @@ def trades_of(shop):
     yield from shop.get("trades", [])
     for group in shop.get("random_sets", []):
         yield from group["trades"]
+
+
+def nbt_size(node):
+    """What NbtAccounter charges for the value when a client reads the shop sent by the server."""
+    if isinstance(node, dict):
+        return 48 + sum(64 + 2 * len(key) + nbt_size(value) for key, value in node.items())
+    if isinstance(node, list):
+        return 36 + 4 * len(node) + sum(map(nbt_size, node))
+    return 36 + 2 * len(node) if isinstance(node, str) else 16
 
 
 def check_dialogs(shops, selectors):
@@ -179,6 +190,8 @@ def main():
             errors.append(f"{stem}: shop_id {shop.get('shop_id')} differs from the file name used by openshop")
         if not isinstance(shop.get("name"), dict):
             errors.append(f"{stem}: name must be an object ({{\"translate\": ...}})")
+        if nbt_size(shop) > MAX_NBT:
+            errors.append(f"{stem}: {nbt_size(shop) // 1024} KB of NBT, over the {MAX_NBT // 1024} KB a client can read")
         if shop.get("texture") not in textures:
             errors.append(f"{stem}: texture {shop.get('texture')} does not exist")
         if shop.get("villager_profession"):

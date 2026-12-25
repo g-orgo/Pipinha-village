@@ -1,6 +1,7 @@
 """Deterministic buy-price calculator for the librarian trades of the Artisan shop.
 
-Scope: trades whose offer namespace is create, simulated, aeronautics or offroad.
+Scope: trades whose offer namespace is create, simulated, aeronautics, offroad, or one of the smaller
+Create addons in ADDON_JARS.
 Default mode is dry-run: prints a table and writes a JSON report to --out.
 --write rewrites only `request` and `numismatics_cost` of those trades in --shop.
 
@@ -21,11 +22,22 @@ GATES = {'create:mechanical_drill': 2 * 262144, 'create:mechanical_saw': 2 * 262
          'create:mechanical_harvester': 2 * 262144}
 NETHERITE_SWAPS = []  # recipe ids whose kubejs override needs netherite; the jar recipe is priced instead
 OLD_BASE_RATIO = 64 / 22  # old base iron ingot 64, new base 2 x sell 11
-NAMESPACES = ('create', 'simulated', 'aeronautics', 'offroad')
+NAMESPACES = ('create', 'simulated', 'aeronautics', 'offroad', 'create_ca', 'bits_n_bobs', 'let_it_walk')
+ADDON_JARS = ('Create Components and Additions *.jar', 'bits_n_bobs-*.jar', 'let_it_walk-*.jar')
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SHOP = os.path.join(ROOT, 'kubejs/data/society_trading/shops/librarian.json')
-CREATE_JAR = os.path.join(ROOT, 'mods/create-1.21.1-6.0.10.jar')
-AERO_JAR = os.path.join(ROOT, 'mods/create-aeronautics-bundled-1.21.1-1.3.2.jar')
+
+
+def find_jar(pattern):
+    """The installed jar matching the pattern, whatever its version."""
+    found = glob.glob(os.path.join(ROOT, 'mods', pattern))
+    if len(found) != 1:
+        raise SystemExit(f'expected one jar for {pattern}, found {found}')
+    return found[0]
+
+
+CREATE_JAR = find_jar('create-1.21.1-*.jar')
+AERO_JAR = find_jar('create-aeronautics-bundled-*.jar')
 VANILLA_JAR = '/var/home/Orgo/Documentos/curseforge/minecraft/Install/versions/1.21.1/1.21.1.jar'
 KUBE_RECIPES = os.path.join(ROOT, 'kubejs/data')
 REMOVE_JS = os.path.join(ROOT, 'kubejs/server_scripts/recipes/removeRecipes.js')
@@ -159,6 +171,9 @@ def load_sources():
                 with zipfile.ZipFile(io.BytesIO(outer.read(name))) as inner:
                     read_recipes_from_zip(inner, '', recipes)
                     load_tags(inner, tags)
+    for pattern in ADDON_JARS:
+        with zipfile.ZipFile(find_jar(pattern)) as zf:
+            read_recipes_from_zip(zf, '', recipes)
     # Tags of every other mod: NeoForge common tags (c:) are provided by several mods.
     for jar in sorted(glob.glob(os.path.join(ROOT, 'mods', '*.jar'))):
         with zipfile.ZipFile(jar) as zf:

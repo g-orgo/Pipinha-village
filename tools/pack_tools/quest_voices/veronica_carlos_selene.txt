@@ -1,6 +1,6 @@
 = 679F77E46148B5D1 veronica
 The &6Copper Backpack&r you started with fills up in no time on a long trip. I know, I've been there, and I ended up sorting everything on the ground. | A &6Mochila de Cobre&r que você ganhou no começo enche num instante numa viagem longa. Eu sei, já passei por isso e acabei organizando tudo no chão.
-Whenever you like, upgrade to an &6Iron Backpack&r for more room. Don't worry, everything inside stays put. | Quando puder, melhore para uma &6Mochila de Ferro&r e ganhe mais espaço. E não se preocupe: tudo que estiver dentro continua guardado.
+Whenever you like, upgrade to an &6Iron Backpack&r at a &6Smithing Table&r, with Aiden's iron template and an &6Iron Block&r. Chests and barrels level up there too. Don't worry, everything inside stays put. | Quando puder, melhore para uma &6Mochila de Ferro&r na &6Mesa de Ferraria&r, com o modelo de ferro do Aiden e um &6Bloco de Ferro&r. Baús e barris também sobem de nível ali. E não se preocupe: tudo que estiver dentro continua guardado.
 
 = 5AD7C2BCDA001A53 veronica
 I have a soft spot for the &6Canvas Loom&r, an artisan machine that weaves &6Artisan Canvas&r and &6Merino Wool&r in &61&r day. Isn't it lovely? | Tenho uma queda pelo &6Canvas Loom&r, uma máquina de artesão que tece &6Lona Artesã&r e &6Merino Wool&r em &61&r dia. Não é lindo?
@@ -131,7 +131,7 @@ The &6Bottler&r is a &6Packager&r, but for fluids! I loved that idea, neat liqui
 It can be attached to a &6Fluid Tank&r and transported the same way a package can. | Ela pode ser presa a um &6Tanque de Fluidos&r, e o fluido viaja do mesmo jeito que um pacote.
 
 = 49477F09DF6EBA50 veronica
-My shop is small, but it has everything that matters. I, the &6Artisan&r, sell equipment to organize your storage, the &6Refined Storage system&r to keep your items digitally, and every &6Create&r machine you need to progress. | Minha loja é pequena, mas tem tudo que importa. Eu, a &6Artesã&r, vendo equipamentos para organizar seu armazenamento, o &6sistema Refined Storage&r para guardar seus itens digitalmente, e todas as máquinas do &6Create&r de que você precisa para avançar.
+My shop is small, but it has everything that matters. I, the &6Artisan&r, sell labels to catalog your things, the &6Refined Storage system&r to keep your items digitally, and every &6Create&r machine you need to progress. Chest upgrades are at Leon's counter, in the &6Market&r. | Minha loja é pequena, mas tem tudo que importa. Eu, a &6Artesã&r, vendo etiquetas para catalogar suas coisas, o &6sistema Refined Storage&r para guardar seus itens digitalmente, e todas as máquinas do &6Create&r de que você precisa para avançar. As melhorias de baú ficam no balcão do Leon, no &6Mercado&r.
 I'm usually beside a &6Create&r machine, taking notes. If there isn't one nearby, look for me by the bookshelves. | Costumo ficar ao lado de uma máquina do &6Create&r, anotando tudo. Se não tiver nenhuma por perto, me procure nas estantes.
 
 = 0E7AAB1F6C287535 veronica
@@ -215,7 +215,7 @@ I, the &6Trader&r, am ready to move into your town. Your work in the &6Skull Cav
 Forget coins, they mean nothing to me. Bring the specific items I ask for and we'll get along just fine. | Esqueça as moedas, elas não valem nada para mim. Traga os itens específicos que eu pedir e nós vamos nos dar muito bem.
 
 = 55F17BB945CA5BB2 carlos
-The &6Guild&r sells the tools that help you get around the world. I'd say it's the best shop for travelers, but I'm biased. | A &6Guilda&r vende as ferramentas que ajudam você a se virar pelo mundo. Para quem viaja, só perde para a minha loja, mas eu sou suspeito para falar.
+The &6Guild&r sells the tools that help you get around the world, from sleeping bags and ropes to ship cannons. I'd say it's the best shop for travelers, but I'm biased. | A &6Guilda&r vende as ferramentas que ajudam você a se virar pelo mundo, de saco de dormir e cordas a canhão de navio. Para quem viaja, só perde para a minha loja, mas eu sou suspeito para falar.
 
 = 1348507AE17E187E carlos
 I, the &6Trader&r, sell wares that only take items as payment. Yes, I know it's an odd rule, but it's mine. | Eu, o &6Comerciante&r, vendo mercadorias que só aceitam itens como pagamento. Sei que é uma regra estranha, mas é a minha.

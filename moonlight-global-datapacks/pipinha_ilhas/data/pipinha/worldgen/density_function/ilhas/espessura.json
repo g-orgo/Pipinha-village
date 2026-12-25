@@ -10,7 +10,18 @@
     "argument2": {
      "type": "minecraft:mul",
      "argument1": 55,
-     "argument2": "pipinha:ilhas/sorteio"
+     "argument2": {
+      "type": "minecraft:range_choice",
+      "input": "pipinha:ilhas/mascara_massiva",
+      "min_inclusive": -100.0,
+      "max_exclusive": 100000.0,
+      "when_in_range": 0.8,
+      "when_out_of_range": {
+       "type": "minecraft:max",
+       "argument1": "pipinha:ilhas/sorteio",
+       "argument2": 0.0
+      }
+     }
     }
    },
    "argument2": {

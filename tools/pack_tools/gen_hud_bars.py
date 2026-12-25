@@ -68,30 +68,29 @@ BARE = {"s": "613c1b", "S": "a1632c"}
 BARE_FLASH = {"s": "8a5a34", "S": "c8925a"}
 CHARRED = {"s": "3d2b29", "S": "7b512d"}
 CHARRED_FLASH = {"s": "674b26", "S": "a1632c"}
-# A vine coiled around the lower half of the ball: each turn slopes over the front and leaves behind the rim.
-# Every row reaches as far to the left as to the right, so the symbol stays centered in its cell, and none goes
-# past the sides of the ball.
+# A vine cradling the ball: it hugs the rim on both sides and closes at the bottom, leaving the front clean.
+# Every row reaches as far to the left as to the right, so the symbol stays centered in its cell.
 BRANCHES = {
-    8: "..S..........S..",
-    9: "..sSS.......Ss..",
-    10: "...sSSS....Ss...",
-    11: "...S.ssSSSSs....",
-    12: "....sSS.sssS....",
-    13: "....ssSSS.ss....",
+    8: ".S............S.",
+    9: ".sSS.........Ss.",
+    10: "..ssS.......Ss..",
+    11: "...sS......SSs..",
+    12: "...ssS....Sss...",
+    13: "....ssSSSsss....",
     14: "......ssSS......",
     15: ".......ss.......",
 }
-# Leaves growing up from the vine and two blossoms, all inside the width of the vine.
+# Leaves and two blossoms gathered on the sides, over the vine; nothing grows across the middle.
 FOLIAGE = {
-    6: "...ll...........",
-    7: "...lGG....Gll...",
-    8: "...gGg....gGl...",
-    9: "....gg.ll.gG....",
-    10: ".......lGG......",
-    11: "....wP..Gg.wP...",
-    12: "....Pp.....Pp...",
-    13: "....lG....Gl....",
-    14: ".....gg..gg.....",
+    6: "..ll............",
+    7: "..lGG......Gll..",
+    8: ".SgGg......GGlS.",
+    9: ".sgg........GSs.",
+    10: "..gG........Gg..",
+    11: "..wPG......GwP..",
+    12: "..Pp........Pp..",
+    13: "...lGg....sGl...",
+    14: "....gg....gg....",
 }
 # Frozen flower: shadow, edge, body, light and shine of the petals, then the two heart colors.
 FROST = ["7a6aa8", "a394cc", "c9bde6", "ddd4f2", "ece6fa", "b46e9e", "f4d9eb"]

@@ -20,6 +20,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Let it Walk!: máquinas que andam no Create, com pernas movidas pela física do Sable, e um controle remoto para pilotar de longe
 + Âncora Celeste: um bloco que mantém o dirigível nivelado, sem gastar rotação nem combustível; vende na Artesã e já vem no barco inicial das Ilhas Flutuantes
 + Barco inicial: em Ilhas Flutuantes você começa no convés de um barco voador pronto, parado sobre o vazio e acima das ilhas em volta, com 20 madeiras de carvalho na mochila
++ Mapa de ilhas mais variado: ilhas massivas com vários biomas, arquipélagos e grandes extensões de vazio, com mais de 230 biomas possíveis e vizinhas sempre diferentes; vale em mundo novo
 + Capítulos "Seu Barco Voador" e "Piloto Automático" no livro de missões: da primeira decolagem ao barco que voa sozinho
 + /sethome e /home: marque sua casa no chão ou em cima de um barco voador e volte para ela de qualquer lugar
 + Create Aeronautics: FTB Chunks: um bloco de claim protege o seu dirigível e o mostra no mapa
@@ -69,7 +70,14 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Minecraft 1.21.1 com NeoForge 21.1.265
 + Iris já vem com o shader Complementary Reimagined ligado, e o Distant Horizons mostra o terreno distante
 + Lojas: quem tem desconto vê cada item uma vez só, com o preço antigo riscado ao lado do novo
-+ Moradores: passeiam mais, visitam o próprio ofício de vez em quando e dão espaço quando você fica colado neles
++ Moradores: passeiam mais, visitam o próprio ofício de vez em quando e abrem espaço na hora quando você para a até 2 blocos, menos no ofício, no timão ou em conversa
++ Moradores animados como outros jogadores, com poses no próprio ofício: a Haruna segura o timão, e a Maria às vezes monta num cavalo domado
++ Itens que caem no vazio sobem até a sua altura e flutuam com fogo azul
++ Lojas da estação: móveis e enfeites no Carpinteiro, roupas na Pastora, peças de navio na Pescadora e equipamento de viagem na Guilda
++ Melhorias de baú, gaveta e mochila agora são vendidas no Mercado, e a impressora na Artesã
++ Mochilas, baús, barris e caixas de shulker sobem de nível na mesa de ferraria, sem perder o conteúdo
++ Roda do Curios: segure Alt esquerdo a pé para usar um item equipado
++ O motor portátil aguenta 8 vezes mais carga
 + Alguns atalhos mudaram de nome (ParCool, Refined Storage, Relics e Punchy): refaça no menu de controles se precisar
 + Mundos da edição 1.20.1 são convertidos numa cópia, e blocos de mods que não vieram somem na conversão
 + Lista de itens (EMI com JEI): carrega sem parar com erro e volta a mostrar as receitas do Chipped

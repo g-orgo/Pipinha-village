@@ -1409,6 +1409,54 @@
       },
       "numismatics_cost": 512,
       "trade_id": "fisher_full_crabbersdelight_crab_trap"
+    },
+    {
+      "offer": {
+        "id": "smallships:dockyard",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "fisher_full_smallships_dockyard"
+    },
+    {
+      "offer": {
+        "id": "smallships:cotton_sails",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "fisher_full_smallships_cotton_sails"
+    },
+    {
+      "offer": {
+        "id": "smallships:copper_plating",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "fisher_full_smallships_copper_plating"
+    },
+    {
+      "offer": {
+        "id": "smallships:iron_scantlings",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "fisher_full_smallships_iron_scantlings"
     }
   ]
 }

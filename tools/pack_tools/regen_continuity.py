@@ -5,8 +5,11 @@ of its chunks and deletes the neighbour, the neighbour is regenerated with the c
 the old building is left cut in half. This module grows the kept set: whenever built blocks of a
 kept chunk touch built blocks of a neighbour across their shared border, on several heights (a
 wall, not a flat road), the neighbour is kept too, transitively.
+
+In the floating islands world it also keeps every island whole and the place of every Sable
+contraption (island_guard).
 """
-import os, struct, zlib
+import glob, gzip, math, os, re, struct, zlib
 from nbtmini import NBTReader
 
 BUILT = ('planks', '_stairs', '_slab', 'brick', 'glass', '_pane', 'door', 'terracotta', 'concrete',
@@ -15,6 +18,9 @@ BUILT = ('planks', '_stairs', '_slab', 'brick', 'glass', '_pane', 'door', 'terra
          'shutter', 'column', 'pillar', 'quartz_block', 'mossy_stone_brick')
 NOT_BUILT = ('leaves', 'fence', 'path', '_ore', 'sapling', 'infested')
 MIN_PAIRS, MIN_LEVELS = 6, 3
+ISLANDS = 'pipinha:ilhas_flutuantes'  # noise settings of the islands world (gen_ilhas_flutuantes.py)
+SHIP_MARGIN = 2  # chunks kept around the area of a contraption
+PLOT_MIN = 10000 << 7  # first plot chunk on both axes (Sable SubLevelContainer.DEFAULT_ORIGIN, 128 chunk plots)
 
 
 def is_built(name):
@@ -121,3 +127,109 @@ def grow(save, keep, exists):
                 added[b] = a
                 todo.append(b)
     return added
+
+
+def is_plot(c):
+    """True for the far away chunks where Sable stores the contraptions; they are never terrain."""
+    return c[0] >= PLOT_MIN and c[1] >= PLOT_MIN
+
+
+def is_islands_world(save):
+    root = NBTReader(gzip.open(os.path.join(save, 'level.dat')).read()).read_tag()[2]
+    dims = root['Data'][1]['WorldGenSettings'][1]['dimensions'][1]
+    return dims['minecraft:overworld'][1]['generator'][1].get('settings') == (8, ISLANDS)
+
+
+def contraptions(save):
+    """[(uuid, (x0, y0, z0, x1, y1, z1))] of the overworld Sable contraptions, from sublevels/r.X.Z.N.slvls.
+    File: 1024 spans (first sector << 8 | sectors, 4096 bytes each), then length + flags + gzip NBT; flag 16
+    puts the NBT in <file without .slvls>.s/<index>.slvl. Any unreadable entry raises: never regen blind."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(save, 'sublevels', 'r.*.slvls'))):
+        raw = open(path, 'rb').read()
+        for i in range(min(1024, len(raw) // 4)):
+            span = struct.unpack('>I', raw[4 * i:4 * i + 4])[0]
+            if not span:
+                continue
+            off = (span >> 8) * 4096
+            ln, flags = struct.unpack('>IB', raw[off:off + 5])
+            data = raw[off + 5:off + 4 + ln]
+            if flags & 16:
+                data = open(os.path.join(path[:-6] + '.s', '%d.slvl' % i), 'rb').read()
+            d = NBTReader(gzip.decompress(data) if data[:2] == b'\x1f\x8b' else data).read_tag()[2]
+            b = {k: v[1] for k, v in d['world_bounds'][1].items()}
+            box = tuple(b[k] for k in ('minX', 'minY', 'minZ', 'maxX', 'maxY', 'maxZ'))
+            if not all(map(math.isfinite, box)) or box[0] >= box[3] or box[2] >= box[5]:
+                raise ValueError('contraption sem limites validos: %s indice %d %s' % (path, i, box))
+            out.append((''.join('%08x' % (x & 0xffffffff) for x in d['uuid'][1]), box))
+    return out
+
+
+def island_guard(save, claims, exists):
+    """Chunks to keep in the floating islands world: {chunk: reason}, empty in any other world.
+    - every whole island (chunks with any block, joined by side or corner) holding a claimed chunk;
+    - the area of every contraption plus SHIP_MARGIN chunks: void stays void, and an island under or beside
+      it is kept whole. The new layout is only known in game, so keeping the place is what guarantees that no
+      terrain is born inside the contraption and that its ground does not vanish.
+    Raises SystemExit when a contraption is over chunks that are not fully generated: they would be
+    generated with the new layout. Nothing was changed in the save at that point."""
+    if not is_islands_world(save):
+        return {}
+    ch, land, full = Chunks(save), {}, {}
+
+    def has_land(c):
+        if c not in land:
+            d = ch._nbt(*c) if exists(c) else None
+            full[c] = d is not None and d['Status'][1] == 'minecraft:full'
+            # A chunk that exists but cannot be read counts as land, so it is never deleted by mistake
+            land[c] = exists(c) and (d is None or any(
+                not re.fullmatch(r'minecraft:(cave_|void_)?air', e['Name'][1])
+                for sec in d.get('sections', (9, (10, [])))[1][1]
+                for e in sec.get('block_states', (10, {}))[1].get('palette', (9, (10, [])))[1][1]))
+        return land[c]
+
+    keep, seeds = {}, {}
+    for c in claims:
+        if not is_plot(c) and has_land(c):
+            seeds[c] = 'ilha_claim:%d,%d' % c
+    for uid, (x0, y0, z0, x1, y1, z1) in contraptions(save):
+        # One extra block on each side, like Sable when it checks the chunks a contraption needs
+        cx0, cz0, cx1, cz1 = (math.floor(v) >> 4 for v in (x0 - 1, z0 - 1, x1 + 1, z1 + 1))
+        ground = 0
+        for cx in range(cx0 - SHIP_MARGIN, cx1 + SHIP_MARGIN + 1):
+            for cz in range(cz0 - SHIP_MARGIN, cz1 + SHIP_MARGIN + 1):
+                c = (cx, cz)
+                on_land = has_land(c)
+                if cx0 <= cx <= cx1 and cz0 <= cz <= cz1 and not full[c]:
+                    raise SystemExit('ABORTADO, nada foi alterado: a contraption %s (%d,%d,%d) esta sobre o chunk '
+                                     '(%d,%d), que nao foi gerado por completo. Entre no mundo, chegue perto dela, '
+                                     'saia e rode de novo.' % (uid, x0, y0, z0, cx, cz))
+                if exists(c):
+                    keep[c] = 'contraption:' + uid
+                if on_land:
+                    ground += 1
+                    seeds.setdefault(c, 'ilha_contraption:' + uid)
+        print('contraption %s @%d,%d,%d: %s, lugar mantido' % (
+            uid, (x0 + x1) // 2, (y0 + y1) // 2, (z0 + z1) // 2, 'ilha segura' if ground else 'vacuo'))
+    islands, done = [], set()
+    for seed, why in seeds.items():
+        if seed in done:
+            continue
+        done.add(seed)
+        todo, size, edge = [seed], 0, set()
+        while todo:
+            a = todo.pop()
+            keep.setdefault(a, why)
+            size += 1
+            for b in ((a[0] + i, a[1] + j) for i in (-1, 0, 1) for j in (-1, 0, 1)):
+                if has_land(b):
+                    if b not in done:
+                        done.add(b)
+                        todo.append(b)
+                if not full[b]:
+                    edge.add(b)
+        islands.append(size)
+        print('%s: %d chunks%s' % (why, size, ', AVISO: %d chunks na borda dela nunca foram gerados por completo e '
+                                   'vao nascer com o terreno novo (ilha cortada ali)' % len(edge) if edge else ''))
+    print('ilhas_mantidas=%d chunks=%d' % (len(islands), sum(islands)))
+    return keep

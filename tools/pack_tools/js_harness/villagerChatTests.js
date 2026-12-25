@@ -45,7 +45,7 @@ function newPlayer(name, villagers) {
 function talk(player) { SAID = []; ONLINE = [player]; talkStart(server, player); drain(); return SAID; }
 function speakers() { var s = {}; SAID.forEach(function (m) { var k = /dialog\.npc\.(\w+)\.name/.exec(m.text); if (k) s[k[1]] = 1; }); return Object.keys(s).sort(); }
 
-var ALL = Object.keys(global.villagerTalks.remarks);
+var ALL = Object.keys(global.villagerTalks.recent);
 function everyone(points) { var v = {}; ALL.forEach(function (id) { v[id] = [points, 5]; }); return v; }
 var i, p, seen, m, id;
 
@@ -70,7 +70,7 @@ NEARBY = [];
 
 // Order and hearts of the bonds, over many talks.
 [[0, 0], [199, 0], [200, 1], [399, 1], [400, 2], [530, 2]].forEach(function (c) {
-  var player = newPlayer('a', everyone(c[0])), max = -1, count = {}, wrong = 0, order = true;
+  var player = newPlayer('a', everyone(c[0])), max = -1, count = {}, wrong = 0, mixed = 0, order = true;
   for (i = 0; i < 900; i++) {
     talk(player);
     id = String(player.persistentData.getCompound('villagerChat').getString('last'));
@@ -79,11 +79,13 @@ NEARBY = [];
       if (Number(id.slice(-1)) > 0 && !count[id.slice(0, -1) + (Number(id.slice(-1)) - 1)]) order = false;
     }
     count[id] = (count[id] || 0) + 1;
+    if (SAID.length > 1) SAID.forEach(function (s) { var k = /<(society_talk\.[^>]+)>/.exec(s.text)[1]; if (k.indexOf('society_talk.pair.') !== 0 || /%/.test(LANG.en_us[k] + LANG.pt_br[k])) mixed++; });
     SAID.forEach(function (s) { var t = /\.(?:\w+_)?(low|mid|high)[._]/.exec(s.text); if (t && t[1] !== (c[0] >= 400 ? 'high' : c[0] >= 200 ? 'mid' : 'low')) wrong++; });
   }
   same(c[0] + ' points: deepest conversation', max, c[1]);
   check(c[0] + ' points: bonds in order', order);
   same(c[0] + ' points: wrong friendship texts', wrong, 0);
+  same(c[0] + ' points: player addressed between villagers', mixed, 0);
   if (c[1] === 2) same(c[0] + ' points: every conversation told', Object.keys(count).filter(function (k) { return !/_(low|mid|high)_/.test(k); }).length, 71);
   if (c[1] === 2) check('close bonds talk more (' + count.banker_librarian_0 + ' x ' + count.blacksmith_trader_0 + ')', count.banker_librarian_0 > count.blacksmith_trader_0);
 });

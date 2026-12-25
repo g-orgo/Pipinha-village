@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.skybound.npc.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "NpcHeldItemMixin",
+    "NpcModelMixin",
+    "NpcRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

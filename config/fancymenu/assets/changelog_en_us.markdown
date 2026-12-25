@@ -20,6 +20,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Let it Walk!: walking machines for Create, with legs driven by Sable physics, plus a remote control to pilot them from afar
 + Skybound Anchor: a block that keeps your airship level, with no rotation or fuel; sold by the Artisan and already in the Floating Islands starting boat
 + Starting boat: in Floating Islands you start on the deck of a ready-made airship, parked over the void and above the islands around it, with 20 oak wood in your inventory
++ More varied island map: massive islands with many biomes, archipelagos and wide stretches of open void, with more than 230 possible biomes and neighbours that always differ; applies to new worlds
 + "Your Airship" and "Autopilot" chapters in the quest book: from the first takeoff to a boat that flies itself
 + /sethome and /home: mark your home on the ground or on an airship and come back to it from anywhere
 + Create Aeronautics: FTB Chunks: a claim block protects your airship and shows it on the map
@@ -69,7 +70,14 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Minecraft 1.21.1 with NeoForge 21.1.265
 + Iris now comes with the Complementary Reimagined shader on, and Distant Horizons shows the far terrain
 + Shops: with a discount, each item shows up only once, with the old price struck through beside the new one
-+ Villagers: they stroll more, visit their trade now and then and give you room when you stand right by them
++ Villagers: they stroll more, visit their trade now and then and make room right away when you stop within 2 blocks, except at their trade, at the helm or in a conversation
++ Villagers are animated like other players, with poses at their trade: Haruna holds the helm, and Maria sometimes sits on a tamed horse
++ Items that fall into the void rise back to your height and float in blue fire
++ Seasonal shops: furniture and decoration at the Carpenter, clothes at the Shepherd, ship parts at the Fisher and travel gear at the Guild
++ Upgrades for chests, drawers and backpacks are now sold at the Market, and the printer at the Artisan
++ Backpacks, chests, barrels and shulker boxes level up at the smithing table and keep their contents
++ Curios wheel: hold Left Alt on foot to use an equipped item
++ The portable engine handles 8 times more load
 + Some key binds were renamed (ParCool, Refined Storage, Relics and Punchy): set them again in Controls if needed
 + Worlds from the 1.20.1 edition are converted on a copy, and blocks from mods that did not come along disappear
 + Item list (EMI with JEI): it loads without stopping on an error and shows the Chipped recipes again

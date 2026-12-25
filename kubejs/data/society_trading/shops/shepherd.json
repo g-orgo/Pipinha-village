@@ -941,6 +941,1423 @@
       },
       "numismatics_cost": 32768,
       "trade_id": "shepherd_full_buzzier_bees_moobloom_spawn_egg"
+    },
+    {
+      "offer": {
+        "id": "sewingkit:wool_hat",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_sewingkit_wool_hat",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "sewingkit:wool_shoes",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_sewingkit_wool_shoes",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "windswept:snow_boots",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_windswept_snow_boots",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "faunaandorchestra:fluffy_boots",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_faunaandorchestra_fluffy_boots",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "botania:cosmetic_puffy_scarf",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_botania_cosmetic_puffy_scarf",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "meadow:fur_boots",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_meadow_fur_boots",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "faunaandorchestra:santa_hat",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_faunaandorchestra_santa_hat",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "simplehats:hatbag_festive",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_simplehats_hatbag_festive",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "sewingkit:wool_shirt",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_sewingkit_wool_shirt",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "sewingkit:wool_pants",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_sewingkit_wool_pants",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "meadow:fur_helmet",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_meadow_fur_helmet",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "windswept:feather_cloak",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_windswept_feather_cloak",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "meadow:fur_chestplate",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 4
+      },
+      "numismatics_cost": 2048,
+      "trade_id": "shepherd_home_meadow_fur_chestplate",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "meadow:fur_leggings",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 4
+      },
+      "numismatics_cost": 2048,
+      "trade_id": "shepherd_home_meadow_fur_leggings",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "wildernature:fur_cloak",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 4
+      },
+      "numismatics_cost": 2048,
+      "trade_id": "shepherd_home_wildernature_fur_cloak",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "faunaandorchestra:santa_costume",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 4
+      },
+      "numismatics_cost": 2048,
+      "trade_id": "shepherd_home_faunaandorchestra_santa_costume",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "windswept:lavender_crown",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_windswept_lavender_crown",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "candlelight:flower_crown",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_candlelight_flower_crown",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "faunaandorchestra:floral_boots",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_faunaandorchestra_floral_boots",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "botania:cosmetic_pink_flower_bud",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_botania_cosmetic_pink_flower_bud",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "botania:cosmetic_blue_butterfly",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_botania_cosmetic_blue_butterfly",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "botania:cosmetic_red_ribbons",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_botania_cosmetic_red_ribbons",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "simplehats:hatbag_easter",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_simplehats_hatbag_easter",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "candlelight:dress",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_candlelight_dress",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "candlelight:shirt",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_candlelight_shirt",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "candlelight:formal_shirt",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_candlelight_formal_shirt",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "candlelight:trousers_and_vest",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_candlelight_trousers_and_vest",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:beach_hat",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_beachparty_beach_hat",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:sunglasses",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_beachparty_sunglasses",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:swim_wings",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_beachparty_swim_wings",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "kaleidoscope_cookery:straw_hat",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_kaleidoscope_cookery_straw_hat",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "kaleidoscope_cookery:straw_hat_flower",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_kaleidoscope_cookery_straw_hat_flower",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "hearthandharvest:farmers_hat",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_hearthandharvest_farmers_hat",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "crabbersdelight:coconut_helmet",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_crabbersdelight_coconut_helmet",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "faunaandorchestra:baseball_cap",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_faunaandorchestra_baseball_cap",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "simplehats:hatbag_summer",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_simplehats_hatbag_summer",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:trunks",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_beachparty_trunks",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:bikini",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_beachparty_bikini",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:rubber_ring_axolotl",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_beachparty_rubber_ring_axolotl",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:rubber_ring_pelican",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_beachparty_rubber_ring_pelican",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:rubber_ring_stripped",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_beachparty_rubber_ring_stripped",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:rubber_ring_blue",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_beachparty_rubber_ring_blue",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:rubber_ring_pink",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_beachparty_rubber_ring_pink",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "etcetera:trader_hood",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_etcetera_trader_hood",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "herbalbrews:witch_hat",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_herbalbrews_witch_hat",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "herbalbrews:top_hat",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_herbalbrews_top_hat",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "crittersandcompanions:acorn_hat",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_crittersandcompanions_acorn_hat",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "brewery:brewfest_hat",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_brewery_brewfest_hat",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "brewery:brewfest_hat_red",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_brewery_brewfest_hat_red",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "brewery:brewfest_shoes",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_brewery_brewfest_shoes",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "brewery:brewfest_boots",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_brewery_brewfest_boots",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "simplehats:hatbag_halloween",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "shepherd_home_simplehats_hatbag_halloween",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "etcetera:trader_robe",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_etcetera_trader_robe",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "faunaandorchestra:tailcoat",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_faunaandorchestra_tailcoat",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "faunaandorchestra:baseball_jacket",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_faunaandorchestra_baseball_jacket",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "brewery:brewfest_dress",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_brewery_brewfest_dress",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "brewery:brewfest_blouse",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_brewery_brewfest_blouse",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "brewery:brewfest_regalia",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_brewery_brewfest_regalia",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "brewery:brewfest_trousers",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "shepherd_home_brewery_brewfest_trousers",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    }
+  ],
+  "random_sets": [
+    {
+      "random_style": "per_day",
+      "rolled_count": 5,
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn",
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ],
+      "trades": [
+        {
+          "offer": {
+            "id": "etcetera:white_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_white_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:light_gray_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_light_gray_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:gray_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_gray_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:black_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_black_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:brown_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_brown_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:red_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_red_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:orange_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_orange_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:yellow_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_yellow_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:lime_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_lime_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:green_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_green_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:cyan_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_cyan_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:light_blue_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_light_blue_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:blue_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_blue_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:purple_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_purple_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:magenta_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_magenta_sweater"
+        },
+        {
+          "offer": {
+            "id": "etcetera:pink_sweater",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "shepherd_home_etcetera_pink_sweater"
+        }
+      ]
+    },
+    {
+      "random_style": "per_day",
+      "rolled_count": 5,
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring",
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ],
+      "trades": [
+        {
+          "offer": {
+            "id": "etcetera:white_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_white_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:light_gray_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_light_gray_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:gray_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_gray_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:black_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_black_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:brown_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_brown_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:red_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_red_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:orange_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_orange_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:yellow_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_yellow_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:lime_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_lime_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:green_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_green_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:cyan_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_cyan_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:light_blue_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_light_blue_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:blue_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_blue_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:purple_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_purple_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:magenta_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_magenta_hat"
+        },
+        {
+          "offer": {
+            "id": "etcetera:pink_hat",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "shepherd_home_etcetera_pink_hat"
+        }
+      ]
     }
   ]
 }

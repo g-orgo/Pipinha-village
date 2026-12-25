@@ -9,8 +9,9 @@ Camera Sync, Create High Seas, Sable, Let it Walk! (maquinas que andam),
 Create Waystones Integration, FTB Stuff & Things e a Ancora Celeste, bloco
 proprio do pack que mantem o dirigivel nivelado.
 
-O overworld usa Terralith, Biomes O' Plenty e Oh The Biomes We've Gone,
-com cavernas do YUNG's Better Caves.
+Todo mundo novo e um mapa de ilhas flutuantes, e voce comeca a bordo de um
+barco voador. As ilhas usam Terralith, Biomes O' Plenty e Oh The Biomes
+We've Gone, com cavernas do YUNG's Better Caves.
 
 Para decorar: Decocraft, Unusual Furniture e Too Many Paintings.
 

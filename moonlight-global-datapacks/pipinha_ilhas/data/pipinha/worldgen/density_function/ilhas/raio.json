@@ -3,22 +3,26 @@
  "argument": {
   "type": "minecraft:spline",
   "spline": {
-   "coordinate": "pipinha:ilhas/sorteio",
+   "coordinate": {
+    "type": "minecraft:max",
+    "argument1": "pipinha:ilhas/sorteio",
+    "argument2": 0.0
+   },
    "points": [
     {
      "location": 0.0,
      "value": 60,
-     "derivative": 1083.3333333333335
+     "derivative": 933.3333333333334
     },
     {
-     "location": 0.12,
-     "value": 190,
-     "derivative": 181.8181818181818
+     "location": 0.15,
+     "value": 200,
+     "derivative": 400.0
     },
     {
      "location": 1.0,
-     "value": 350,
-     "derivative": 181.8181818181818
+     "value": 540,
+     "derivative": 400.0
     }
    ]
   }

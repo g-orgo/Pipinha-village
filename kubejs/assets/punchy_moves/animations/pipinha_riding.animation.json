@@ -8,14 +8,14 @@
     "right_arm": {
      "rotation": [
       -36,
-      0,
+      -10,
       0
      ]
     },
     "left_arm": {
      "rotation": [
       -36,
-      0,
+      10,
       0
      ]
     },

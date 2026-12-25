@@ -59,6 +59,20 @@ A instância 1.20.1 de origem fica em `../Society: Sunlit Valley` e é só leitu
 - O hook local `.claude/hooks/mods_drift.py` (em `.claude/settings.local.json`, fora do git)
   avisa no prompt quando `mods/` e `mods_instalados.tsv` divergem.
 
+# REGRA OBRIGATÓRIA: DICAS E MISSÕES ACOMPANHAM O JOGO
+
+- Toda atualização que o jogador percebe (mecânica, loja, NPC, item, tecla, mundo) sai com uma dica
+  nova ou com a explicação numa missão que trate do assunto, na mesma entrega. Correção interna sem
+  efeito para o jogador não precisa.
+- Dica geral: um arquivo por dica em `kubejs/assets/society/tips/`. Dica de morador:
+  `kubejs/startup_scripts/relationshipTips.js`. Os textos ficam em `kubejs/assets/society_tips/lang/`.
+  Missão: `config/ftbquests/quests` e `kubejs/assets/ftbquestlocalizer/lang`. Sempre em `en_us` e
+  `pt_br`, no tom do pack.
+- O que já está escrito tem que ser verdade. Mudou algo no jogo, procurar em missões, dicas, falas de
+  NPC, guias, descrições de loja e menu inicial os textos que citam aquilo e corrigir os que ficaram
+  errados.
+- No relatório, dizer qual dica ou missão entrou e quais textos foram corrigidos.
+
 # REGRA OBRIGATÓRIA: REPOSITÓRIO
 
 - Versionado na branch `main` do https://github.com/g-orgo/Pipinha-village.git

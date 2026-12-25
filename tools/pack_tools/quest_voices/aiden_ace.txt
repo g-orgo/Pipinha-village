@@ -422,7 +422,7 @@ The &6Car Key&r is the civilized way: it lets you "park" an Automobility vehicle
 
 = 664E4A3806C40A78 ace
 I'm the &6Carpenter&r, and I run two shops. Have a look, no rush: | Eu sou o &6Carpinteiro&r, e cuido de duas lojas. Olhe com calma:
-- &6Supplies&r, with convenient building blocks and saplings of nearly every tree | - &6Suprimentos&r, com blocos práticos para construir e mudas de quase toda árvore
+- &6Supplies&r, with building blocks, saplings of nearly every tree, furniture and decoration for the season | - &6Suprimentos&r, com blocos para construir, mudas de quase toda árvore, móveis e enfeites da estação
 - &6Invitations&r, for inviting more villagers | - &6Convites&r, para chamar mais moradores
 I like to work in the shade, so I'm usually standing by a &6tree&r. No trees around? Then by the sawmill. | Gosto de trabalhar na sombra, então costumo ficar perto de uma &6árvore&r. Sem árvore por perto? Aí eu fico na serraria.
 

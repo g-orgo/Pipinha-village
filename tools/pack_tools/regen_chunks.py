@@ -18,6 +18,11 @@ Fica preservado:
 - SEMPRE: predio inteiro. Todo chunk mantido leva a area inteira do Lost Cities (8x8 da cidade,
   7x7 das construcoes avulsas) e regen_continuity.py mantem o vizinho quando um predio cruza a
   borda; areas 8x8 tocadas ficam inteiras, ate estabilizar (motivos area_lc / predio_cruza).
+- SEMPRE (qualquer modo, inclusive o estrito) no mundo das Ilhas Flutuantes: a ilha inteira que tem algum chunk
+  com claim, e o lugar de cada contraption do Sable (a area dela mais 2 chunks em volta; se houver ilha ali, a
+  ilha inteira). Contraption sobre chunk que nao foi gerado por completo: o script aborta antes de alterar
+  qualquer coisa. Ver island_guard em regen_continuity.py (motivos ilha_claim / ilha_contraption / contraption).
+- SEMPRE (qualquer mundo): os chunks de plot do Sable, com a cola e os rotores das contraptions em entities/.
 
 - ANTES de tudo (qualquer modo, 2026-11-18): move_pets.py leva cada animal domado (vivo, com dono jogador)
   que esteja fora dos claims do dono para um ponto seguro dentro deles, com a ancora do Horseman junto.
@@ -58,7 +63,7 @@ Uso: python3 regen_chunks.py "Solito solamente" --so-claims-estrito [--dry]
 import sys, os, glob, gzip, json, re, struct, zlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from nbtmini import NBTReader
-from regen_continuity import grow
+from regen_continuity import grow, is_plot, island_guard
 from send_to_bed import send_to_bed
 from move_pets import move_pets
 from fix_cut_houses import cleared_lots
@@ -233,6 +238,19 @@ def chunks_of(raw):
             yield i, off, struct.unpack('>I', raw[off:off + 4])[0]
 
 
+def region_chunks(save):
+    """Every chunk present in the region files (header only)."""
+    out = set()
+    for path in glob.glob(os.path.join(save, 'region', '*.mca')):
+        with open(path, 'rb') as f:
+            head = f.read(4096)
+        if len(head) < 4096:
+            continue
+        rx, rz = map(int, os.path.basename(path).split('.')[1:3])
+        out |= {(rx * 32 + i % 32, rz * 32 + i // 32) for i in range(1024) if any(head[4 * i:4 * i + 4])}
+    return out
+
+
 def _enc_str(s):
     b = s.encode('utf-8')
     return struct.pack('>H', len(b)) + b
@@ -326,6 +344,9 @@ def main():
         RADIUS = int(sys.argv[sys.argv.index('--radius') + 1])
     if '--so-jogadores' in sys.argv:
         MIN_INHABITED = float('inf')
+    # Floating islands (2026-12-25, owner's request): whole islands and the place of every contraption. Before
+    # anything is written, because it aborts when a contraption cannot be guaranteed
+    guarded = island_guard(save, claimed(save)[0], region_chunks(save).__contains__)
     # Every mode (2026-11-18, owner's request): tamed animals outside their owner's claims go into them first,
     # so new terrain is never born on top of them (the mare Epona suffocated after the strict regen)
     moved_pets = move_pets(save, dry)
@@ -341,6 +362,9 @@ def main():
     for c in cleared_lots(save):
         keep.add(c)
         reason.setdefault(c, 'lote_limpo')
+    for c, why in guarded.items():
+        keep.add(c)
+        reason.setdefault(c, why)
     # The origin chunks always stay (2026-11-11): at server start the ALI mod builds one of every entity and the
     # Brewery rope knot reads the block at 0,0,0, so a missing origin chunk is generated synchronously before
     # the first tick. With Lithosphere that took minutes and the world load sat at 0%.
@@ -360,6 +384,8 @@ def main():
         pets = {} if strict else pet_chunks(save, os.path.basename(path), moved_pets)
         for i, off, ln in chunks_of(raw):
             cx, cz = rx * 32 + (i % 32), rz * 32 + (i // 32)
+            if is_plot((cx, cz)):  # contraption storage, not terrain: its glue and rotors are in entities/
+                continue
             present[path][i] = (cx, cz)
             if (cx, cz) in keep:
                 preserved[(cx, cz)] = reason.get((cx, cz), 'player')

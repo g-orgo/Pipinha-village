@@ -73,6 +73,8 @@
       },
       "numismatics_cost": 512,
       "seasons_required": [
+        "early_winter",
+        "mid_winter",
         "late_winter"
       ],
       "trade_id": "carpenter_holiday_tree"
@@ -4150,6 +4152,1780 @@
       },
       "numismatics_cost": 16,
       "trade_id": "carpenter_full_windswept_holly_sapling"
+    },
+    {
+      "offer": {
+        "id": "another_furniture:oak_chair",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_another_furniture_oak_chair"
+    },
+    {
+      "offer": {
+        "id": "another_furniture:oak_bench",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_another_furniture_oak_bench"
+    },
+    {
+      "offer": {
+        "id": "another_furniture:oak_shelf",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_another_furniture_oak_shelf"
+    },
+    {
+      "offer": {
+        "id": "another_furniture:white_stool",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_another_furniture_white_stool"
+    },
+    {
+      "offer": {
+        "id": "another_furniture:white_curtain",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_another_furniture_white_curtain"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:oak_cutting_board",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_refurbished_furniture_oak_cutting_board"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:oak_mail_box",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_refurbished_furniture_oak_mail_box"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:door_mat",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_refurbished_furniture_door_mat"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:doorbell",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_refurbished_furniture_doorbell"
+    },
+    {
+      "offer": {
+        "id": "another_furniture:oak_drawer",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "carpenter_home_another_furniture_oak_drawer"
+    },
+    {
+      "offer": {
+        "id": "another_furniture:white_lamp",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "carpenter_home_another_furniture_white_lamp"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:light_ceiling_light",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "carpenter_home_refurbished_furniture_light_ceiling_light"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:oak_light_ceiling_fan",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "carpenter_home_refurbished_furniture_oak_light_ceiling_fan"
+    },
+    {
+      "offer": {
+        "id": "mcwfurnitures:oak_end_table",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "carpenter_home_mcwfurnitures_oak_end_table"
+    },
+    {
+      "offer": {
+        "id": "another_furniture:oak_table",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_another_furniture_oak_table"
+    },
+    {
+      "offer": {
+        "id": "mcwfurnitures:oak_desk",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_mcwfurnitures_oak_desk"
+    },
+    {
+      "offer": {
+        "id": "mcwfurnitures:oak_bookshelf",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_mcwfurnitures_oak_bookshelf"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:oak_kitchen_cabinetry",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_refurbished_furniture_oak_kitchen_cabinetry"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:oak_kitchen_drawer",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_refurbished_furniture_oak_kitchen_drawer"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:oak_kitchen_sink",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_refurbished_furniture_oak_kitchen_sink"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:oak_storage_cabinet",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_refurbished_furniture_oak_storage_cabinet"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:white_toilet",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_refurbished_furniture_white_toilet"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:white_basin",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_refurbished_furniture_white_basin"
+    },
+    {
+      "offer": {
+        "id": "mcwfurnitures:oak_wardrobe",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 4
+      },
+      "numismatics_cost": 2048,
+      "trade_id": "carpenter_home_mcwfurnitures_oak_wardrobe"
+    },
+    {
+      "offer": {
+        "id": "storagedelight:oak_cabinet_with_glass_doors",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 4
+      },
+      "numismatics_cost": 2048,
+      "trade_id": "carpenter_home_storagedelight_oak_cabinet_with_glass_doors"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:white_bath",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 4
+      },
+      "numismatics_cost": 2048,
+      "trade_id": "carpenter_home_refurbished_furniture_white_bath"
+    },
+    {
+      "offer": {
+        "id": "decocraft:decobench",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 4
+      },
+      "numismatics_cost": 2048,
+      "trade_id": "carpenter_home_decocraft_decobench"
+    },
+    {
+      "offer": {
+        "id": "another_furniture:white_sofa",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 5
+      },
+      "numismatics_cost": 2560,
+      "trade_id": "carpenter_home_another_furniture_white_sofa"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:light_fridge",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 1
+      },
+      "numismatics_cost": 4096,
+      "trade_id": "carpenter_home_refurbished_furniture_light_fridge"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:light_stove",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 1
+      },
+      "numismatics_cost": 4096,
+      "trade_id": "carpenter_home_refurbished_furniture_light_stove"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:light_microwave",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 1
+      },
+      "numismatics_cost": 4096,
+      "trade_id": "carpenter_home_refurbished_furniture_light_microwave"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:light_toaster",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 1
+      },
+      "numismatics_cost": 4096,
+      "trade_id": "carpenter_home_refurbished_furniture_light_toaster"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:light_range_hood",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 1
+      },
+      "numismatics_cost": 4096,
+      "trade_id": "carpenter_home_refurbished_furniture_light_range_hood"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:light_electricity_generator",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 1
+      },
+      "numismatics_cost": 4096,
+      "trade_id": "carpenter_home_refurbished_furniture_light_electricity_generator"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:television",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "numismatics_cost": 8192,
+      "trade_id": "carpenter_home_refurbished_furniture_television"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:computer",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "numismatics_cost": 8192,
+      "trade_id": "carpenter_home_refurbished_furniture_computer"
+    },
+    {
+      "offer": {
+        "id": "decorative_blocks:oak_beam",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_decorative_blocks_oak_beam"
+    },
+    {
+      "offer": {
+        "id": "decorative_blocks:oak_palisade",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_decorative_blocks_oak_palisade"
+    },
+    {
+      "offer": {
+        "id": "decorative_blocks:oak_support",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_decorative_blocks_oak_support"
+    },
+    {
+      "offer": {
+        "id": "decorative_blocks:lattice",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_decorative_blocks_lattice"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:daub_brace",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_supplementaries_daub_brace"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:daub_cross_brace",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_supplementaries_daub_cross_brace"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:daub_frame",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_supplementaries_daub_frame"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:timber_brace",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_supplementaries_timber_brace"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:timber_cross_brace",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_supplementaries_timber_cross_brace"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:timber_frame",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_supplementaries_timber_frame"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:stone_stepping_stones",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_refurbished_furniture_stone_stepping_stones"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:andesite_stepping_stones",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_refurbished_furniture_andesite_stepping_stones"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:diorite_stepping_stones",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_refurbished_furniture_diorite_stepping_stones"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:granite_stepping_stones",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_refurbished_furniture_granite_stepping_stones"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:deepslate_stepping_stones",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_refurbished_furniture_deepslate_stepping_stones"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:oak_hedge",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_refurbished_furniture_oak_hedge"
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:oak_lattice_fence",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_refurbished_furniture_oak_lattice_fence"
+    },
+    {
+      "offer": {
+        "id": "unusual_furniture:oak_railing",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_unusual_furniture_oak_railing"
+    },
+    {
+      "offer": {
+        "id": "decorative_blocks:stone_pillar",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "carpenter_home_decorative_blocks_stone_pillar"
+    },
+    {
+      "offer": {
+        "id": "createdeco:andesite_catwalk",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "carpenter_home_createdeco_andesite_catwalk"
+    },
+    {
+      "offer": {
+        "id": "createdeco:andesite_catwalk_railing",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "carpenter_home_createdeco_andesite_catwalk_railing"
+    },
+    {
+      "offer": {
+        "id": "createdeco:andesite_mesh_fence",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "carpenter_home_createdeco_andesite_mesh_fence"
+    },
+    {
+      "offer": {
+        "id": "createdeco:andesite_support",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "carpenter_home_createdeco_andesite_support"
+    },
+    {
+      "offer": {
+        "id": "unusual_furniture:iron_beam",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "carpenter_home_unusual_furniture_iron_beam"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:stone_tile",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "carpenter_home_supplementaries_stone_tile"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:blackstone_tile",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "carpenter_home_supplementaries_blackstone_tile"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:flower_box",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_supplementaries_flower_box"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:planter",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_supplementaries_planter"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:sconce",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_supplementaries_sconce"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:candle_holder",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_supplementaries_candle_holder"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:doormat",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_supplementaries_doormat"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:notice_board",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_supplementaries_notice_board"
+    },
+    {
+      "offer": {
+        "id": "decorative_blocks:brazier",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_home_decorative_blocks_brazier"
+    },
+    {
+      "offer": {
+        "id": "decorative_blocks:chandelier",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_home_decorative_blocks_chandelier"
+    },
+    {
+      "offer": {
+        "id": "simplylight:lamp_post",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_home_simplylight_lamp_post"
+    },
+    {
+      "offer": {
+        "id": "simplylight:wall_lamp",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_home_simplylight_wall_lamp"
+    },
+    {
+      "offer": {
+        "id": "simplylight:rodlamp",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_home_simplylight_rodlamp"
+    },
+    {
+      "offer": {
+        "id": "simplylight:illuminant_panel",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_home_simplylight_illuminant_panel"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:stone_lamp",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_home_supplementaries_stone_lamp"
+    },
+    {
+      "offer": {
+        "id": "supplementaries:deepslate_lamp",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_home_supplementaries_deepslate_lamp"
+    },
+    {
+      "offer": {
+        "id": "createdeco:yellow_brass_lamp",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_home_createdeco_yellow_brass_lamp"
+    },
+    {
+      "offer": {
+        "id": "snowyspirit:wreath",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_snowyspirit_wreath",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "snowyspirit:glow_lights_white",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_snowyspirit_glow_lights_white",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "snowyspirit:glow_lights_prismatic",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_snowyspirit_glow_lights_prismatic",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "windswept:holly_wreath",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_windswept_holly_wreath",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:mistletoe",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_decocraft_mistletoe",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "snowyspirit:candy_cane_block",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "carpenter_home_snowyspirit_candy_cane_block",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "snowyspirit:gingerbread",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 7
+      },
+      "numismatics_cost": 420,
+      "trade_id": "carpenter_home_snowyspirit_gingerbread",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "snowyspirit:gingerbread_frosted",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 7
+      },
+      "numismatics_cost": 420,
+      "trade_id": "carpenter_home_snowyspirit_gingerbread_frosted",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:potted_christmas_tree_flipbook",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_potted_christmas_tree_flipbook",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:poinsettia_red",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_poinsettia_red",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:merry_christmas",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_merry_christmas",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:christmas_tree_1_rainbow_flipbook",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_decocraft_christmas_tree_1_rainbow_flipbook",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:christmas_tree_antique_flipbook",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_decocraft_christmas_tree_antique_flipbook",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:happy_spring",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_happy_spring",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:welcome_mat_spring",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_welcome_mat_spring",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:picnic_blanket",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_picnic_blanket",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:bird_bath",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_bird_bath",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:vase_marigolds",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_vase_marigolds",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:sunflower_wreath",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_sunflower_wreath",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:pinwheel_rainbow",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_pinwheel_rainbow",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:picnic_table",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_decocraft_picnic_table",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:kotatsu_blossom",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_decocraft_kotatsu_blossom",
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:beach_ball",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_beachparty_beach_ball",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:pool_noodle",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_beachparty_pool_noodle",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:palm_torch_item",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_beachparty_palm_torch_item",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:tall_palm_torch",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_beachparty_tall_palm_torch",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:sand_castle",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_sand_castle",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:beach_umbrella_rainbow",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_beach_umbrella_rainbow",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:hammock_rainbow",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_hammock_rainbow",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:beach_parasol",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_beachparty_beach_parasol",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:palm_bar",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_beachparty_palm_bar",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:mini_fridge",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_beachparty_mini_fridge",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "beachparty:floaty_boat",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_beachparty_floaty_boat",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:inflatable_pool",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_decocraft_inflatable_pool",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:white_cooler",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_refurbished_furniture_white_cooler",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "refurbished_furniture:red_grill",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 3
+      },
+      "numismatics_cost": 1536,
+      "trade_id": "carpenter_home_refurbished_furniture_red_grill",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ]
+    },
+    {
+      "offer": {
+        "id": "autumnity:large_pumpkin_slice",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 120,
+      "trade_id": "carpenter_home_autumnity_large_pumpkin_slice",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "autumnity:large_jack_o_lantern_slice",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_autumnity_large_jack_o_lantern_slice",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "autumnity:soul_jack_o_lantern",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_autumnity_soul_jack_o_lantern",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "autumnity:maple_leaf_pile",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_autumnity_maple_leaf_pile",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "autumnity:red_maple_leaf_pile",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_autumnity_red_maple_leaf_pile",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "autumnity:orange_maple_leaf_pile",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_autumnity_orange_maple_leaf_pile",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "autumnity:yellow_maple_leaf_pile",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_home_autumnity_yellow_maple_leaf_pile",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:cornucopia",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_cornucopia",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:scarecrow_1",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_scarecrow_1",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:scarecrow_2",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_scarecrow_2",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:scarecrow_3",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_scarecrow_3",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:happy_halloween",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_happy_halloween",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:fairy_lights_pumpkins",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_fairy_lights_pumpkins",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
+    },
+    {
+      "offer": {
+        "id": "decocraft:paper_lantern_pumpkin",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_home_decocraft_paper_lantern_pumpkin",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ]
     }
   ],
   "random_sets": [
@@ -14551,6 +16327,4334 @@
           },
           "numismatics_cost": 64,
           "trade_id": "carpenter_catalog_cluttered_x_tile_terracotta"
+        }
+      ]
+    },
+    {
+      "random_style": "per_day",
+      "rolled_count": 5,
+      "trades": [
+        {
+          "offer": {
+            "id": "another_furniture:spruce_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_another_furniture_spruce_chair"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:birch_bench",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_another_furniture_birch_bench"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:black_stool",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_another_furniture_black_stool"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:black_tall_stool",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_another_furniture_black_tall_stool"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:acacia_modern_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_mcwfurnitures_acacia_modern_chair"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:dark_oak_striped_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_mcwfurnitures_dark_oak_striped_chair"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:mangrove_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_mangrove_chair"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:cherry_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_refurbished_furniture_cherry_chair"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:lime_stool",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_refurbished_furniture_lime_stool"
+        },
+        {
+          "offer": {
+            "id": "interiors:green_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_interiors_green_chair"
+        },
+        {
+          "offer": {
+            "id": "interiors:cyan_floor_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_interiors_cyan_floor_chair"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:spruce_terrace_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_embellishcraft_spruce_terrace_chair"
+        },
+        {
+          "offer": {
+            "id": "decocraft:rocking_chair_oak",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_rocking_chair_oak"
+        },
+        {
+          "offer": {
+            "id": "decocraft:floor_cushion_white",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_floor_cushion_white"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:dark_oak_table",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_another_furniture_dark_oak_table"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:dark_oak_coffee_table",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_mcwfurnitures_dark_oak_coffee_table"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:mangrove_glass_table",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_mcwfurnitures_mangrove_glass_table"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:mangrove_coffee_table",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_unusual_furniture_mangrove_coffee_table"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:industrial_table",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_unusual_furniture_industrial_table"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:industrial_coffee_table",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_unusual_furniture_industrial_coffee_table"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:oak_table",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_oak_table"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:spruce_sturdy_table",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_embellishcraft_spruce_sturdy_table"
+        },
+        {
+          "offer": {
+            "id": "candlelight:oak_big_table",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_candlelight_oak_big_table"
+        },
+        {
+          "offer": {
+            "id": "interiors:wall_mounted_table",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_interiors_wall_mounted_table"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:cyan_sofa",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 5
+          },
+          "numismatics_cost": 2560,
+          "trade_id": "carpenter_home_another_furniture_cyan_sofa"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:green_sofa",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 5
+          },
+          "numismatics_cost": 2560,
+          "trade_id": "carpenter_home_refurbished_furniture_green_sofa"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:cyan_sofa",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 5
+          },
+          "numismatics_cost": 2560,
+          "trade_id": "carpenter_home_unusual_furniture_cyan_sofa"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:light_blue_couch",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 5
+          },
+          "numismatics_cost": 2560,
+          "trade_id": "carpenter_home_mcwfurnitures_light_blue_couch"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:blue_couch",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 5
+          },
+          "numismatics_cost": 2560,
+          "trade_id": "carpenter_home_embellishcraft_blue_couch"
+        },
+        {
+          "offer": {
+            "id": "decocraft:armchair_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 5
+          },
+          "numismatics_cost": 2560,
+          "trade_id": "carpenter_home_decocraft_armchair_gray"
+        },
+        {
+          "offer": {
+            "id": "decocraft:rattan_armchair_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 5
+          },
+          "numismatics_cost": 2560,
+          "trade_id": "carpenter_home_decocraft_rattan_armchair_gray"
+        },
+        {
+          "offer": {
+            "id": "decocraft:kotatsu_red",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 5
+          },
+          "numismatics_cost": 2560,
+          "trade_id": "carpenter_home_decocraft_kotatsu_red"
+        },
+        {
+          "offer": {
+            "id": "decocraft:piano_spruce",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 2
+          },
+          "numismatics_cost": 8192,
+          "trade_id": "carpenter_home_decocraft_piano_spruce"
+        },
+        {
+          "offer": {
+            "id": "decocraft:piano_upright_spruce",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 2
+          },
+          "numismatics_cost": 8192,
+          "trade_id": "carpenter_home_decocraft_piano_upright_spruce"
+        },
+        {
+          "offer": {
+            "id": "decocraft:tv_old",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 2
+          },
+          "numismatics_cost": 8192,
+          "trade_id": "carpenter_home_decocraft_tv_old"
+        },
+        {
+          "offer": {
+            "id": "decocraft:tv_large",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 2
+          },
+          "numismatics_cost": 8192,
+          "trade_id": "carpenter_home_decocraft_tv_large"
+        },
+        {
+          "offer": {
+            "id": "decocraft:jukebox",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 2
+          },
+          "numismatics_cost": 8192,
+          "trade_id": "carpenter_home_decocraft_jukebox"
+        },
+        {
+          "offer": {
+            "id": "decocraft:phonograph",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 2
+          },
+          "numismatics_cost": 8192,
+          "trade_id": "carpenter_home_decocraft_phonograph"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:birch_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_another_furniture_birch_chair"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:jungle_bench",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_another_furniture_jungle_bench"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:brown_stool",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_another_furniture_brown_stool"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:brown_tall_stool",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_another_furniture_brown_tall_stool"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:dark_oak_modern_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_mcwfurnitures_dark_oak_modern_chair"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:mangrove_striped_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_mcwfurnitures_mangrove_striped_chair"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:cherry_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_cherry_chair"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:crimson_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_refurbished_furniture_crimson_chair"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:green_stool",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_refurbished_furniture_green_stool"
+        },
+        {
+          "offer": {
+            "id": "interiors:cyan_chair",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_interiors_cyan_chair"
+        }
+      ]
+    },
+    {
+      "random_style": "per_day",
+      "rolled_count": 4,
+      "trades": [
+        {
+          "offer": {
+            "id": "another_furniture:spruce_drawer",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_another_furniture_spruce_drawer"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:spruce_drawer",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_unusual_furniture_spruce_drawer"
+        },
+        {
+          "offer": {
+            "id": "decocraft:bedside_table_birch",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_decocraft_bedside_table_birch"
+        },
+        {
+          "offer": {
+            "id": "decocraft:coat_stand_oak",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_decocraft_coat_stand_oak"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:dark_oak_end_table",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_mcwfurnitures_dark_oak_end_table"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:dark_oak_crate",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_refurbished_furniture_dark_oak_crate"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:mangrove_storage_jar",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_refurbished_furniture_mangrove_storage_jar"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:crimson_desk",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_mcwfurnitures_crimson_desk"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:crimson_modern_desk",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_mcwfurnitures_crimson_modern_desk"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:spruce_bookshelf",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_mcwfurnitures_spruce_bookshelf"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:oak_double_drawer",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_mcwfurnitures_oak_double_drawer"
+        },
+        {
+          "offer": {
+            "id": "redecorate:oak_drawers",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_redecorate_oak_drawers"
+        },
+        {
+          "offer": {
+            "id": "storagedelight:spruce_drawer_with_books",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_storagedelight_spruce_drawer_with_books"
+        },
+        {
+          "offer": {
+            "id": "storagedelight:birch_bookshelf_with_door",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_storagedelight_birch_bookshelf_with_door"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:mangrove_storage_cabinet",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_mangrove_storage_cabinet"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:dark_oak_desk",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_dark_oak_desk"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:crimson_wardrobe",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 4
+          },
+          "numismatics_cost": 2048,
+          "trade_id": "carpenter_home_mcwfurnitures_crimson_wardrobe"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:cherry_modern_wardrobe",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 4
+          },
+          "numismatics_cost": 2048,
+          "trade_id": "carpenter_home_mcwfurnitures_cherry_modern_wardrobe"
+        },
+        {
+          "offer": {
+            "id": "storagedelight:crimson_cabinet_with_glass_doors",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 4
+          },
+          "numismatics_cost": 2048,
+          "trade_id": "carpenter_home_storagedelight_crimson_cabinet_with_glass_doors"
+        },
+        {
+          "offer": {
+            "id": "storagedelight:glass_bamboo_cabinet",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 4
+          },
+          "numismatics_cost": 2048,
+          "trade_id": "carpenter_home_storagedelight_glass_bamboo_cabinet"
+        },
+        {
+          "offer": {
+            "id": "decocraft:closet_1_oak",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 4
+          },
+          "numismatics_cost": 2048,
+          "trade_id": "carpenter_home_decocraft_closet_1_oak"
+        },
+        {
+          "offer": {
+            "id": "decocraft:double_bed_oak_red",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 6
+          },
+          "numismatics_cost": 3072,
+          "trade_id": "carpenter_home_decocraft_double_bed_oak_red"
+        },
+        {
+          "offer": {
+            "id": "decocraft:bunk_bed_spruce_orange",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 6
+          },
+          "numismatics_cost": 3072,
+          "trade_id": "carpenter_home_decocraft_bunk_bed_spruce_orange"
+        },
+        {
+          "offer": {
+            "id": "decocraft:single_bed_oak_yellow",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 6
+          },
+          "numismatics_cost": 3072,
+          "trade_id": "carpenter_home_decocraft_single_bed_oak_yellow"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:birch_drawer",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_another_furniture_birch_drawer"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:birch_drawer",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_unusual_furniture_birch_drawer"
+        },
+        {
+          "offer": {
+            "id": "decocraft:bedside_table_cherry",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_decocraft_bedside_table_cherry"
+        },
+        {
+          "offer": {
+            "id": "decocraft:coat_stand_spruce",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_decocraft_coat_stand_spruce"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:mangrove_end_table",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_mcwfurnitures_mangrove_end_table"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:mangrove_crate",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_refurbished_furniture_mangrove_crate"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:cherry_storage_jar",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_refurbished_furniture_cherry_storage_jar"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:warped_desk",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_mcwfurnitures_warped_desk"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:warped_modern_desk",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_mcwfurnitures_warped_modern_desk"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:birch_bookshelf",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_mcwfurnitures_birch_bookshelf"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:spruce_double_drawer",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_mcwfurnitures_spruce_double_drawer"
+        },
+        {
+          "offer": {
+            "id": "redecorate:spruce_drawers",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_redecorate_spruce_drawers"
+        }
+      ]
+    },
+    {
+      "random_style": "per_day",
+      "rolled_count": 4,
+      "trades": [
+        {
+          "offer": {
+            "id": "refurbished_furniture:spruce_kitchen_cabinetry",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_spruce_kitchen_cabinetry"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:light_gray_kitchen_cabinetry",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_light_gray_kitchen_cabinetry"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:jungle_kitchen_drawer",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_jungle_kitchen_drawer"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:black_kitchen_drawer",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_black_kitchen_drawer"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:dark_oak_kitchen_sink",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_dark_oak_kitchen_sink"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:red_kitchen_sink",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_red_kitchen_sink"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:mangrove_basin",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_mangrove_basin"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:lime_basin",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_lime_basin"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:crimson_toilet",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_crimson_toilet"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:cyan_toilet",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_cyan_toilet"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:oak_kitchen_cabinet",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_mcwfurnitures_oak_kitchen_cabinet"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:spruce_counter",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_mcwfurnitures_spruce_counter"
+        },
+        {
+          "offer": {
+            "id": "candlelight:bamboo_counter",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_candlelight_bamboo_counter"
+        },
+        {
+          "offer": {
+            "id": "candlelight:bamboo_kitchen_sink",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_candlelight_bamboo_kitchen_sink"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:acacia_bath",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 4
+          },
+          "numismatics_cost": 2048,
+          "trade_id": "carpenter_home_refurbished_furniture_acacia_bath"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:light_gray_bath",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 4
+          },
+          "numismatics_cost": 2048,
+          "trade_id": "carpenter_home_refurbished_furniture_light_gray_bath"
+        },
+        {
+          "offer": {
+            "id": "decocraft:bathtub_clawfoot_black",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 4
+          },
+          "numismatics_cost": 2048,
+          "trade_id": "carpenter_home_decocraft_bathtub_clawfoot_black"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:dark_fridge",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 1
+          },
+          "numismatics_cost": 4096,
+          "trade_id": "carpenter_home_refurbished_furniture_dark_fridge"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:dark_stove",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 1
+          },
+          "numismatics_cost": 4096,
+          "trade_id": "carpenter_home_refurbished_furniture_dark_stove"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:dark_microwave",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 1
+          },
+          "numismatics_cost": 4096,
+          "trade_id": "carpenter_home_refurbished_furniture_dark_microwave"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:dark_toaster",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 1
+          },
+          "numismatics_cost": 4096,
+          "trade_id": "carpenter_home_refurbished_furniture_dark_toaster"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:dark_range_hood",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 1
+          },
+          "numismatics_cost": 4096,
+          "trade_id": "carpenter_home_refurbished_furniture_dark_range_hood"
+        },
+        {
+          "offer": {
+            "id": "decocraft:fridge_small_blue",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 1
+          },
+          "numismatics_cost": 4096,
+          "trade_id": "carpenter_home_decocraft_fridge_small_blue"
+        },
+        {
+          "offer": {
+            "id": "decocraft:dishwasher",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 1
+          },
+          "numismatics_cost": 4096,
+          "trade_id": "carpenter_home_decocraft_dishwasher"
+        },
+        {
+          "offer": {
+            "id": "decocraft:pizza_oven",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:sun",
+            "count": 1
+          },
+          "numismatics_cost": 4096,
+          "trade_id": "carpenter_home_decocraft_pizza_oven"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:birch_kitchen_cabinetry",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_birch_kitchen_cabinetry"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:gray_kitchen_cabinetry",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_gray_kitchen_cabinetry"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:acacia_kitchen_drawer",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_acacia_kitchen_drawer"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:brown_kitchen_drawer",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_brown_kitchen_drawer"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:mangrove_kitchen_sink",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_mangrove_kitchen_sink"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:orange_kitchen_sink",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_orange_kitchen_sink"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:cherry_basin",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_cherry_basin"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:green_basin",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_green_basin"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:warped_toilet",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_warped_toilet"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:light_blue_toilet",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_light_blue_toilet"
+        },
+        {
+          "offer": {
+            "id": "mcwfurnitures:spruce_kitchen_cabinet",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_mcwfurnitures_spruce_kitchen_cabinet"
+        }
+      ]
+    },
+    {
+      "random_style": "per_day",
+      "rolled_count": 4,
+      "trades": [
+        {
+          "offer": {
+            "id": "nightlights:fairy_lights_white",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_nightlights_fairy_lights_white"
+        },
+        {
+          "offer": {
+            "id": "nightlights:hanging_lights_light_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_nightlights_hanging_lights_light_gray"
+        },
+        {
+          "offer": {
+            "id": "nightlights:frog_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_nightlights_frog_gray"
+        },
+        {
+          "offer": {
+            "id": "nightlights:mushroom_black",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_nightlights_mushroom_black"
+        },
+        {
+          "offer": {
+            "id": "nightlights:octopus_brown",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_nightlights_octopus_brown"
+        },
+        {
+          "offer": {
+            "id": "supplementaries:sconce_green",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_supplementaries_sconce_green"
+        },
+        {
+          "offer": {
+            "id": "supplementaries:candle_holder_orange",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_supplementaries_candle_holder_orange"
+        },
+        {
+          "offer": {
+            "id": "createdeco:green_brass_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_createdeco_green_brass_lamp"
+        },
+        {
+          "offer": {
+            "id": "createdeco:red_zinc_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_createdeco_red_zinc_lamp"
+        },
+        {
+          "offer": {
+            "id": "simplylight:lamp_post_cyan",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_simplylight_lamp_post_cyan"
+        },
+        {
+          "offer": {
+            "id": "simplylight:wall_lamp_light_blue",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_simplylight_wall_lamp_light_blue"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:blue_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_another_furniture_blue_lamp"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:blue_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_refurbished_furniture_blue_lamp"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:purple_table_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_embellishcraft_purple_table_lamp"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:magenta_table_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_unusual_furniture_magenta_table_lamp"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:acacia_ceiling_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_unusual_furniture_acacia_ceiling_lamp"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:street_lantern",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_unusual_furniture_street_lantern"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:sphere_lantern",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_unusual_furniture_sphere_lantern"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:spruce_light_ceiling_fan",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_refurbished_furniture_spruce_light_ceiling_fan"
+        },
+        {
+          "offer": {
+            "id": "decocraft:lava_lamp_purple",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_decocraft_lava_lamp_purple"
+        },
+        {
+          "offer": {
+            "id": "decocraft:floor_lamp_black",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_decocraft_floor_lamp_black"
+        },
+        {
+          "offer": {
+            "id": "vintagedelight:salt_lamp_red",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_vintagedelight_salt_lamp_red"
+        },
+        {
+          "offer": {
+            "id": "nightlights:fairy_lights_light_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_nightlights_fairy_lights_light_gray"
+        },
+        {
+          "offer": {
+            "id": "nightlights:hanging_lights_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_nightlights_hanging_lights_gray"
+        },
+        {
+          "offer": {
+            "id": "nightlights:frog_black",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_nightlights_frog_black"
+        },
+        {
+          "offer": {
+            "id": "nightlights:mushroom_brown",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_nightlights_mushroom_brown"
+        },
+        {
+          "offer": {
+            "id": "nightlights:octopus_red",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_nightlights_octopus_red"
+        },
+        {
+          "offer": {
+            "id": "supplementaries:candle_holder_yellow",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_supplementaries_candle_holder_yellow"
+        },
+        {
+          "offer": {
+            "id": "createdeco:blue_brass_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_createdeco_blue_brass_lamp"
+        },
+        {
+          "offer": {
+            "id": "createdeco:yellow_zinc_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_createdeco_yellow_zinc_lamp"
+        },
+        {
+          "offer": {
+            "id": "simplylight:lamp_post_light_blue",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_simplylight_lamp_post_light_blue"
+        },
+        {
+          "offer": {
+            "id": "simplylight:wall_lamp_blue",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_simplylight_wall_lamp_blue"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:purple_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_another_furniture_purple_lamp"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:purple_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_refurbished_furniture_purple_lamp"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:magenta_table_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_embellishcraft_magenta_table_lamp"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:pink_table_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_unusual_furniture_pink_table_lamp"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:dark_oak_ceiling_lamp",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_unusual_furniture_dark_oak_ceiling_lamp"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:birch_light_ceiling_fan",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_refurbished_furniture_birch_light_ceiling_fan"
+        },
+        {
+          "offer": {
+            "id": "decocraft:lava_lamp_magenta",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_decocraft_lava_lamp_magenta"
+        },
+        {
+          "offer": {
+            "id": "vintagedelight:salt_lamp_orange",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_vintagedelight_salt_lamp_orange"
+        }
+      ]
+    },
+    {
+      "random_style": "per_day",
+      "rolled_count": 5,
+      "trades": [
+        {
+          "offer": {
+            "id": "supplementaries:flag_white",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_supplementaries_flag_white"
+        },
+        {
+          "offer": {
+            "id": "supplementaries:bunting_light_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_supplementaries_bunting_light_gray"
+        },
+        {
+          "offer": {
+            "id": "supplementaries:awning_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_supplementaries_awning_gray"
+        },
+        {
+          "offer": {
+            "id": "redecorate:black_rug",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_redecorate_black_rug"
+        },
+        {
+          "offer": {
+            "id": "redecorate:brown_curtain",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_redecorate_brown_curtain"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:dark_oak_flower_box",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_another_furniture_dark_oak_flower_box"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:mangrove_shutter",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_another_furniture_mangrove_shutter"
+        },
+        {
+          "offer": {
+            "id": "etcetera:terracotta_vase",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_etcetera_terracotta_vase"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:green_curtain",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_another_furniture_green_curtain"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:warped_shelf",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_another_furniture_warped_shelf"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:cyan_curtain",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_cyan_curtain"
+        },
+        {
+          "offer": {
+            "id": "embellishcraft:light_blue_pillow",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_embellishcraft_light_blue_pillow"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:bauhaus_pot",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_bauhaus_pot"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:greek_pot",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_greek_pot"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:huge_pot",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_huge_pot"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:fudge_pot",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_fudge_pot"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:hanging_pot",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_hanging_pot"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:large_hanging_pot",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_large_hanging_pot"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:tall_terracotta_pot",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_tall_terracotta_pot"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:cat_plush",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_cat_plush"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:cow_plush",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_cow_plush"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:pig_plush",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_pig_plush"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:wooden_clock",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_wooden_clock"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:poster",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_poster"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:blackboard_menu",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_blackboard_menu"
+        },
+        {
+          "offer": {
+            "id": "decocraft:teddy_bear_yellow",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_teddy_bear_yellow"
+        },
+        {
+          "offer": {
+            "id": "decocraft:birdcage_black",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_birdcage_black"
+        },
+        {
+          "offer": {
+            "id": "decocraft:rose_vase_yellow",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_rose_vase_yellow"
+        },
+        {
+          "offer": {
+            "id": "decocraft:tall_book_stack_1",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_tall_book_stack_1"
+        },
+        {
+          "offer": {
+            "id": "etcetera:dream_catcher",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_etcetera_dream_catcher"
+        },
+        {
+          "offer": {
+            "id": "supplementaries:blackboard",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_supplementaries_blackboard"
+        },
+        {
+          "offer": {
+            "id": "supplementaries:pedestal",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_supplementaries_pedestal"
+        },
+        {
+          "offer": {
+            "id": "supplementaries:hourglass",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_supplementaries_hourglass"
+        },
+        {
+          "offer": {
+            "id": "supplementaries:globe_sepia",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_supplementaries_globe_sepia"
+        },
+        {
+          "offer": {
+            "id": "supplementaries:item_shelf",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_supplementaries_item_shelf"
+        },
+        {
+          "offer": {
+            "id": "decocraft:globe",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_decocraft_globe"
+        },
+        {
+          "offer": {
+            "id": "decocraft:globe_antique",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_decocraft_globe_antique"
+        },
+        {
+          "offer": {
+            "id": "decocraft:fish_tank",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_decocraft_fish_tank"
+        },
+        {
+          "offer": {
+            "id": "decocraft:grandfather_clock",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_decocraft_grandfather_clock"
+        },
+        {
+          "offer": {
+            "id": "decocraft:cat_tree",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_decocraft_cat_tree"
+        },
+        {
+          "offer": {
+            "id": "decocraft:easel_canvas",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 2
+          },
+          "numismatics_cost": 1024,
+          "trade_id": "carpenter_home_decocraft_easel_canvas"
+        },
+        {
+          "offer": {
+            "id": "supplementaries:flag_light_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_supplementaries_flag_light_gray"
+        },
+        {
+          "offer": {
+            "id": "supplementaries:bunting_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_supplementaries_bunting_gray"
+        },
+        {
+          "offer": {
+            "id": "supplementaries:awning_black",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_supplementaries_awning_black"
+        },
+        {
+          "offer": {
+            "id": "redecorate:brown_rug",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_redecorate_brown_rug"
+        },
+        {
+          "offer": {
+            "id": "redecorate:red_curtain",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_redecorate_red_curtain"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:mangrove_flower_box",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_another_furniture_mangrove_flower_box"
+        },
+        {
+          "offer": {
+            "id": "another_furniture:cherry_shutter",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_another_furniture_cherry_shutter"
+        }
+      ]
+    },
+    {
+      "random_style": "per_day",
+      "rolled_count": 4,
+      "trades": [
+        {
+          "offer": {
+            "id": "decorative_blocks:spruce_beam",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_decorative_blocks_spruce_beam"
+        },
+        {
+          "offer": {
+            "id": "decorative_blocks:birch_palisade",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_decorative_blocks_birch_palisade"
+        },
+        {
+          "offer": {
+            "id": "decorative_blocks:jungle_support",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_decorative_blocks_jungle_support"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:acacia_hedge",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_refurbished_furniture_acacia_hedge"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:dark_oak_lattice_fence",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_refurbished_furniture_dark_oak_lattice_fence"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:mangrove_railing",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_unusual_furniture_mangrove_railing"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:carved_mangrove_planks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_unusual_furniture_carved_mangrove_planks"
+        },
+        {
+          "offer": {
+            "id": "decorative_blocks:birch_beam",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_decorative_blocks_birch_beam"
+        },
+        {
+          "offer": {
+            "id": "decorative_blocks:jungle_palisade",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_decorative_blocks_jungle_palisade"
+        },
+        {
+          "offer": {
+            "id": "decorative_blocks:acacia_support",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_decorative_blocks_acacia_support"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:dark_oak_hedge",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_refurbished_furniture_dark_oak_hedge"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:mangrove_lattice_fence",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_refurbished_furniture_mangrove_lattice_fence"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:cherry_railing",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_unusual_furniture_cherry_railing"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:carved_cherry_planks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_unusual_furniture_carved_cherry_planks"
+        },
+        {
+          "offer": {
+            "id": "decorative_blocks:jungle_beam",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_decorative_blocks_jungle_beam"
+        },
+        {
+          "offer": {
+            "id": "decorative_blocks:acacia_palisade",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_decorative_blocks_acacia_palisade"
+        },
+        {
+          "offer": {
+            "id": "decorative_blocks:dark_oak_support",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_decorative_blocks_dark_oak_support"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:mangrove_hedge",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_refurbished_furniture_mangrove_hedge"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:cherry_lattice_fence",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_refurbished_furniture_cherry_lattice_fence"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:bamboo_railing",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_unusual_furniture_bamboo_railing"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:carved_bamboo_planks",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_unusual_furniture_carved_bamboo_planks"
+        },
+        {
+          "offer": {
+            "id": "decorative_blocks:acacia_beam",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_decorative_blocks_acacia_beam"
+        },
+        {
+          "offer": {
+            "id": "decorative_blocks:dark_oak_palisade",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_decorative_blocks_dark_oak_palisade"
+        },
+        {
+          "offer": {
+            "id": "decorative_blocks:mangrove_support",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_decorative_blocks_mangrove_support"
+        }
+      ]
+    },
+    {
+      "random_style": "per_day",
+      "rolled_count": 6,
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ],
+      "trades": [
+        {
+          "offer": {
+            "id": "snowyspirit:glow_lights_light_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_snowyspirit_glow_lights_light_gray"
+        },
+        {
+          "offer": {
+            "id": "windswept:cherry_wreath",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_windswept_cherry_wreath"
+        },
+        {
+          "offer": {
+            "id": "windswept:pinecone_wreath",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_windswept_pinecone_wreath"
+        },
+        {
+          "offer": {
+            "id": "windswept:vine_wreath",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_windswept_vine_wreath"
+        },
+        {
+          "offer": {
+            "id": "windswept:fairy_light",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_windswept_fairy_light"
+        },
+        {
+          "offer": {
+            "id": "snowyspirit:gumdrop_red",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_snowyspirit_gumdrop_red"
+        },
+        {
+          "offer": {
+            "id": "decocraft:christmas_lights_1_white_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_christmas_lights_1_white_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:christmas_lights_1_rainbow_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_christmas_lights_1_rainbow_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:light_tree_white_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_light_tree_white_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:tinsel_3",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_tinsel_3"
+        },
+        {
+          "offer": {
+            "id": "decocraft:wreath_1",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_wreath_1"
+        },
+        {
+          "offer": {
+            "id": "decocraft:present_pink",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_present_pink"
+        },
+        {
+          "offer": {
+            "id": "decocraft:present_round_white",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_present_round_white"
+        },
+        {
+          "offer": {
+            "id": "decocraft:present_trio_3",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_present_trio_3"
+        },
+        {
+          "offer": {
+            "id": "decocraft:potted_christmas_tree_white_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_potted_christmas_tree_white_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:poinsettia_pink",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_poinsettia_pink"
+        },
+        {
+          "offer": {
+            "id": "decocraft:ornament_large_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_ornament_large_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:ornament_pair_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_ornament_pair_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:ornament_small_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_ornament_small_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:gingerbread_house",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_gingerbread_house"
+        },
+        {
+          "offer": {
+            "id": "decocraft:snowglobe_igloo",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_snowglobe_igloo"
+        },
+        {
+          "offer": {
+            "id": "decocraft:snowglobe_tree",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_snowglobe_tree"
+        },
+        {
+          "offer": {
+            "id": "decocraft:deer_lights_buck_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_deer_lights_buck_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:deer_lights_doe_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_deer_lights_doe_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:deer_lights_fawn_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_deer_lights_fawn_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:christmas_tree_1_white_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_christmas_tree_1_white_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:mantel_christmas_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_mantel_christmas_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:sled_blue",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_sled_blue"
+        },
+        {
+          "offer": {
+            "id": "snowyspirit:glow_lights_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_snowyspirit_glow_lights_gray"
+        },
+        {
+          "offer": {
+            "id": "snowyspirit:gumdrop_orange",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_snowyspirit_gumdrop_orange"
+        },
+        {
+          "offer": {
+            "id": "decocraft:tinsel_4",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_tinsel_4"
+        },
+        {
+          "offer": {
+            "id": "decocraft:wreath_2",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_wreath_2"
+        },
+        {
+          "offer": {
+            "id": "decocraft:present_white",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_present_white"
+        },
+        {
+          "offer": {
+            "id": "decocraft:present_round_red",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_present_round_red"
+        },
+        {
+          "offer": {
+            "id": "decocraft:present_trio_4",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_present_trio_4"
+        },
+        {
+          "offer": {
+            "id": "decocraft:poinsettia_white",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_poinsettia_white"
+        },
+        {
+          "offer": {
+            "id": "decocraft:sled_red",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_sled_red"
+        },
+        {
+          "offer": {
+            "id": "snowyspirit:glow_lights_black",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 1
+          },
+          "numismatics_cost": 64,
+          "trade_id": "carpenter_home_snowyspirit_glow_lights_black"
+        },
+        {
+          "offer": {
+            "id": "snowyspirit:gumdrop_yellow",
+            "count": 8
+          },
+          "request": {
+            "id": "numismatics:cog",
+            "count": 4
+          },
+          "numismatics_cost": 256,
+          "trade_id": "carpenter_home_snowyspirit_gumdrop_yellow"
+        },
+        {
+          "offer": {
+            "id": "decocraft:tinsel_5",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_tinsel_5"
+        }
+      ]
+    },
+    {
+      "random_style": "per_day",
+      "rolled_count": 5,
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ],
+      "trades": [
+        {
+          "offer": {
+            "id": "decocraft:easter_basket_white",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_easter_basket_white"
+        },
+        {
+          "offer": {
+            "id": "decocraft:happy_easter",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_happy_easter"
+        },
+        {
+          "offer": {
+            "id": "decocraft:bunny_plush_light_blue",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_bunny_plush_light_blue"
+        },
+        {
+          "offer": {
+            "id": "decocraft:pinwheel_4",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_pinwheel_4"
+        },
+        {
+          "offer": {
+            "id": "decocraft:paper_lantern_cherry_blossom",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_paper_lantern_cherry_blossom"
+        },
+        {
+          "offer": {
+            "id": "decocraft:koinobori_pole",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_koinobori_pole"
+        },
+        {
+          "offer": {
+            "id": "decocraft:koinobori_top",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_koinobori_top"
+        },
+        {
+          "offer": {
+            "id": "decocraft:koinobori_parents",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_koinobori_parents"
+        },
+        {
+          "offer": {
+            "id": "decocraft:koinobori_children_1",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_koinobori_children_1"
+        },
+        {
+          "offer": {
+            "id": "decocraft:easter_basket_yellow",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_easter_basket_yellow"
+        },
+        {
+          "offer": {
+            "id": "decocraft:pinwheel_5",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_pinwheel_5"
+        },
+        {
+          "offer": {
+            "id": "decocraft:koinobori_children_2",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_koinobori_children_2"
+        },
+        {
+          "offer": {
+            "id": "decocraft:easter_basket_pink",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_easter_basket_pink"
+        },
+        {
+          "offer": {
+            "id": "decocraft:pinwheel_6",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_pinwheel_6"
+        },
+        {
+          "offer": {
+            "id": "decocraft:pinwheel_7",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_pinwheel_7"
+        },
+        {
+          "offer": {
+            "id": "decocraft:pinwheel_1",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_pinwheel_1"
+        },
+        {
+          "offer": {
+            "id": "decocraft:pinwheel_2",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_pinwheel_2"
+        },
+        {
+          "offer": {
+            "id": "decocraft:pinwheel_3",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_pinwheel_3"
+        }
+      ]
+    },
+    {
+      "random_style": "per_day",
+      "rolled_count": 5,
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ],
+      "trades": [
+        {
+          "offer": {
+            "id": "decocraft:beach_towel_red",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_beach_towel_red"
+        },
+        {
+          "offer": {
+            "id": "decocraft:beach_umbrella_light_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_beach_umbrella_light_gray"
+        },
+        {
+          "offer": {
+            "id": "decocraft:pool_tube_orange",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_pool_tube_orange"
+        },
+        {
+          "offer": {
+            "id": "decocraft:hammock_white",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_hammock_white"
+        },
+        {
+          "offer": {
+            "id": "decocraft:fishing_net",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_fishing_net"
+        },
+        {
+          "offer": {
+            "id": "decocraft:fairy_lights_clownfish",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_fairy_lights_clownfish"
+        },
+        {
+          "offer": {
+            "id": "decocraft:fairy_lights_pufferfish",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_fairy_lights_pufferfish"
+        },
+        {
+          "offer": {
+            "id": "decocraft:pool_float_lounger",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_pool_float_lounger"
+        },
+        {
+          "offer": {
+            "id": "decocraft:beach_chair_green",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_beach_chair_green"
+        },
+        {
+          "offer": {
+            "id": "decocraft:lounge_chair_white",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_lounge_chair_white"
+        },
+        {
+          "offer": {
+            "id": "decocraft:lifeguard_chair_pink",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_lifeguard_chair_pink"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:blue_cooler",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_blue_cooler"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:purple_grill",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_purple_grill"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:purple_trampoline",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_purple_trampoline"
+        },
+        {
+          "offer": {
+            "id": "decocraft:ice_cream_cart",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_ice_cream_cart"
+        },
+        {
+          "offer": {
+            "id": "decocraft:sandbox",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_sandbox"
+        },
+        {
+          "offer": {
+            "id": "decocraft:beach_towel_orange",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_beach_towel_orange"
+        },
+        {
+          "offer": {
+            "id": "decocraft:beach_umbrella_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_beach_umbrella_gray"
+        },
+        {
+          "offer": {
+            "id": "decocraft:pool_tube_yellow",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_pool_tube_yellow"
+        },
+        {
+          "offer": {
+            "id": "decocraft:beach_chair_cyan",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_beach_chair_cyan"
+        },
+        {
+          "offer": {
+            "id": "decocraft:lifeguard_chair_white",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_lifeguard_chair_white"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:purple_cooler",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_purple_cooler"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:magenta_grill",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_magenta_grill"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:magenta_trampoline",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_magenta_trampoline"
+        },
+        {
+          "offer": {
+            "id": "decocraft:beach_towel_yellow",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_beach_towel_yellow"
+        },
+        {
+          "offer": {
+            "id": "decocraft:beach_umbrella_black",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_beach_umbrella_black"
+        },
+        {
+          "offer": {
+            "id": "decocraft:pool_tube_lime",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_pool_tube_lime"
+        },
+        {
+          "offer": {
+            "id": "decocraft:beach_chair_light_blue",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_beach_chair_light_blue"
+        },
+        {
+          "offer": {
+            "id": "decocraft:lifeguard_chair_red",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_lifeguard_chair_red"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:magenta_cooler",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_magenta_cooler"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:pink_grill",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_pink_grill"
+        },
+        {
+          "offer": {
+            "id": "refurbished_furniture:pink_trampoline",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_refurbished_furniture_pink_trampoline"
+        }
+      ]
+    },
+    {
+      "random_style": "per_day",
+      "rolled_count": 5,
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ],
+      "trades": [
+        {
+          "offer": {
+            "id": "decocraft:jack_o_lantern_1",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_jack_o_lantern_1"
+        },
+        {
+          "offer": {
+            "id": "decocraft:jack_o_lantern_trio",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_jack_o_lantern_trio"
+        },
+        {
+          "offer": {
+            "id": "decocraft:candy_bag_ghost",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_candy_bag_ghost"
+        },
+        {
+          "offer": {
+            "id": "decocraft:candy_bag_pumpkin",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_candy_bag_pumpkin"
+        },
+        {
+          "offer": {
+            "id": "decocraft:candy_bag_spider",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_candy_bag_spider"
+        },
+        {
+          "offer": {
+            "id": "decocraft:candy_bag_witch",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_candy_bag_witch"
+        },
+        {
+          "offer": {
+            "id": "decocraft:fairy_lights_bats",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_fairy_lights_bats"
+        },
+        {
+          "offer": {
+            "id": "decocraft:fairy_lights_ghosts",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_fairy_lights_ghosts"
+        },
+        {
+          "offer": {
+            "id": "decocraft:paper_lantern_bats",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_paper_lantern_bats"
+        },
+        {
+          "offer": {
+            "id": "decocraft:paper_lantern_ghost",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_paper_lantern_ghost"
+        },
+        {
+          "offer": {
+            "id": "decocraft:paper_lantern_skeleton",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_paper_lantern_skeleton"
+        },
+        {
+          "offer": {
+            "id": "decocraft:balloons_halloween",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_balloons_halloween"
+        },
+        {
+          "offer": {
+            "id": "decocraft:gravestone_3",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_gravestone_3"
+        },
+        {
+          "offer": {
+            "id": "decocraft:spider_2",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_spider_2"
+        },
+        {
+          "offer": {
+            "id": "decocraft:papel_picado_magenta",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_papel_picado_magenta"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:grave_broken",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_grave_broken"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:grave_creeper",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_grave_creeper"
+        },
+        {
+          "offer": {
+            "id": "unusual_furniture:grave_skeleton",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_unusual_furniture_grave_skeleton"
+        },
+        {
+          "offer": {
+            "id": "decocraft:witch_cauldron_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_witch_cauldron_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:coffin_2",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_coffin_2"
+        },
+        {
+          "offer": {
+            "id": "decocraft:ofrenda_flipbook",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_ofrenda_flipbook"
+        },
+        {
+          "offer": {
+            "id": "decocraft:jack_o_lantern_2",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_jack_o_lantern_2"
+        },
+        {
+          "offer": {
+            "id": "decocraft:gravestone_4",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_gravestone_4"
+        },
+        {
+          "offer": {
+            "id": "decocraft:spider_1",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_spider_1"
+        },
+        {
+          "offer": {
+            "id": "decocraft:papel_picado_pink",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_papel_picado_pink"
+        },
+        {
+          "offer": {
+            "id": "decocraft:coffin_1",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 3
+          },
+          "numismatics_cost": 1536,
+          "trade_id": "carpenter_home_decocraft_coffin_1"
+        },
+        {
+          "offer": {
+            "id": "decocraft:jack_o_lantern_3",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_jack_o_lantern_3"
+        },
+        {
+          "offer": {
+            "id": "decocraft:gravestone_5",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_gravestone_5"
+        },
+        {
+          "offer": {
+            "id": "decocraft:papel_picado_white",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_papel_picado_white"
+        },
+        {
+          "offer": {
+            "id": "decocraft:jack_o_lantern_4",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_jack_o_lantern_4"
+        },
+        {
+          "offer": {
+            "id": "decocraft:gravestone_1",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_gravestone_1"
+        },
+        {
+          "offer": {
+            "id": "decocraft:papel_picado_light_gray",
+            "count": 1
+          },
+          "request": {
+            "id": "numismatics:crown",
+            "count": 1
+          },
+          "numismatics_cost": 512,
+          "trade_id": "carpenter_home_decocraft_papel_picado_light_gray"
         }
       ]
     }

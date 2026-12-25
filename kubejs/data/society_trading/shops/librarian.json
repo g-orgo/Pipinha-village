@@ -66,150 +66,6 @@
     },
     {
       "offer": {
-        "id": "supplementaries:safe",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:crown",
-        "count": 3
-      },
-      "numismatics_cost": 1536,
-      "trade_id": "safe_for_crown"
-    },
-    {
-      "offer": {
-        "id": "functionalstorage:storage_controller",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 1
-      },
-      "numismatics_cost": 4096,
-      "trade_id": "minecraft:librarian_storage_controller_for_sun"
-    },
-    {
-      "offer": {
-        "id": "functionalstorage:controller_extension",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:crown",
-        "count": 4
-      },
-      "numismatics_cost": 2048,
-      "trade_id": "librarian_controller_extension_for_crown"
-    },
-    {
-      "offer": {
-        "id": "functionalstorage:simple_compacting_drawer",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:cog",
-        "count": 2
-      },
-      "numismatics_cost": 128,
-      "trade_id": "minecraft:librarian_simple_compacting_drawer_for_cog"
-    },
-    {
-      "offer": {
-        "id": "functionalstorage:compacting_drawer",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:cog",
-        "count": 4
-      },
-      "numismatics_cost": 256,
-      "trade_id": "minecraft:librarian_compacting_drawer_for_cog"
-    },
-    {
-      "offer": {
-        "id": "functionalstorage:configuration_tool",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sprocket",
-        "count": 1
-      },
-      "numismatics_cost": 16,
-      "trade_id": "minecraft:librarian_configuration_tool_for_sprocket"
-    },
-    {
-      "offer": {
-        "id": "functionalstorage:linking_tool",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sprocket",
-        "count": 1
-      },
-      "numismatics_cost": 16,
-      "trade_id": "minecraft:librarian_linking_tool_for_sprocket"
-    },
-    {
-      "offer": {
-        "id": "functionalstorage:copper_upgrade",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 2
-      },
-      "numismatics_cost": 8192,
-      "trade_id": "librarian_copper_upgrade_for_sun"
-    },
-    {
-      "offer": {
-        "id": "functionalstorage:gold_upgrade",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 6
-      },
-      "numismatics_cost": 24576,
-      "trade_id": "librarian_gold_upgrade_for_sun"
-    },
-    {
-      "offer": {
-        "id": "functionalstorage:diamond_upgrade",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 10
-      },
-      "numismatics_cost": 40960,
-      "trade_id": "librarian_diamond_upgrade_for_sun"
-    },
-    {
-      "offer": {
-        "id": "functionalstorage:netherite_upgrade",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 14
-      },
-      "numismatics_cost": 57344,
-      "trade_id": "librarian_netherite_upgrade_for_sun"
-    },
-    {
-      "offer": {
-        "id": "functionalstorage:void_upgrade",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:cog",
-        "count": 3
-      },
-      "numismatics_cost": 192,
-      "trade_id": "librarian_void_upgrade_for_cog"
-    },
-    {
-      "offer": {
         "id": "create:wrench",
         "count": 1
       },
@@ -303,310 +159,6 @@
       },
       "numismatics_cost": 16384,
       "trade_id": "librarian_wireless_transmitter_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:basic_tier_upgrade",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:spur",
-        "count": 4
-      },
-      "numismatics_cost": 4,
-      "trade_id": "librarian_basic_tier_upgrade_for_cog"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:basic_to_copper_tier_upgrade",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:cog",
-        "count": 4
-      },
-      "numismatics_cost": 256,
-      "trade_id": "librarian_basic_to_copper_tier_upgrade_for_cog"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:copper_to_iron_tier_upgrade",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:crown",
-        "count": 2
-      },
-      "numismatics_cost": 1024,
-      "trade_id": "librarian_copper_to_iron_tier_upgrade_for_crown"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:iron_to_gold_tier_upgrade",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:crown",
-        "count": 4
-      },
-      "numismatics_cost": 2048,
-      "trade_id": "librarian_iron_to_gold_tier_upgrade_for_crown"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:gold_to_diamond_tier_upgrade",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 2
-      },
-      "numismatics_cost": 8192,
-      "trade_id": "librarian_gold_to_diamond_tier_upgrade_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:diamond_to_netherite_tier_upgrade",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 4
-      },
-      "numismatics_cost": 16384,
-      "trade_id": "librarian_diamond_to_netherite_tier_upgrade_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:upgrade_base",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:crown",
-        "count": 1
-      },
-      "numismatics_cost": 512,
-      "trade_id": "librarian_upgrade_base_for_crown"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:stack_upgrade_tier_1",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 4
-      },
-      "numismatics_cost": 16384,
-      "trade_id": "librarian_stack_upgrade_tier_1_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:stack_upgrade_tier_1_plus",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 6
-      },
-      "numismatics_cost": 24576,
-      "trade_id": "librarian_stack_upgrade_tier_1_plus_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:stack_upgrade_tier_2",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 8
-      },
-      "numismatics_cost": 32768,
-      "trade_id": "librarian_stack_upgrade_tier_2_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:stack_upgrade_tier_3",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 16
-      },
-      "numismatics_cost": 65536,
-      "trade_id": "librarian_stack_upgrade_tier_3_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:stack_upgrade_tier_4",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 32
-      },
-      "numismatics_cost": 131072,
-      "trade_id": "librarian_stack_upgrade_tier_4_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:stack_upgrade_tier_5",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 64
-      },
-      "numismatics_cost": 262144,
-      "trade_id": "librarian_stack_upgrade_tier_5_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:stack_upgrade_omega_tier",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:ancient_coin",
-        "count": 4
-      },
-      "numismatics_cost": 1048576,
-      "trade_id": "librarian_stack_upgrade_omega_tier_for_ancient_coin"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:packing_tape",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:crown",
-        "count": 3
-      },
-      "numismatics_cost": 1536,
-      "trade_id": "librarian_packing_tape_for_crown"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:decoration_table",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 1
-      },
-      "numismatics_cost": 4096,
-      "trade_id": "librarian_decoration_table_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedstorage:paintbrush",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:crown",
-        "count": 3
-      },
-      "numismatics_cost": 1536,
-      "trade_id": "librarian_paintbrush_for_crown"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedbackpacks:upgrade_base",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:crown",
-        "count": 1
-      },
-      "numismatics_cost": 512,
-      "trade_id": "leatherworker_upgrade_base_for_crown"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedbackpacks:stack_upgrade_starter_tier",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 8
-      },
-      "numismatics_cost": 32768,
-      "trade_id": "leatherworker_stack_upgrade_starter_tier_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedbackpacks:stack_upgrade_tier_1",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 16
-      },
-      "numismatics_cost": 65536,
-      "trade_id": "leatherworker_stack_upgrade_tier_1_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedbackpacks:stack_upgrade_tier_2",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 32
-      },
-      "numismatics_cost": 131072,
-      "trade_id": "leatherworker_stack_upgrade_tier_2_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedbackpacks:stack_upgrade_tier_3",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 64
-      },
-      "numismatics_cost": 262144,
-      "trade_id": "leatherworker_stack_upgrade_tier_3_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedbackpacks:stack_upgrade_tier_4",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 64
-      },
-      "second_request": {
-        "id": "numismatics:sun",
-        "count": 64
-      },
-      "numismatics_cost": 524288,
-      "trade_id": "leatherworker_stack_upgrade_tier_4_for_sun"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedbackpacks:stack_upgrade_omega_tier",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:ancient_coin",
-        "count": 8
-      },
-      "numismatics_cost": 2097152,
-      "trade_id": "leatherworker_stack_upgrade_omega_tier_for_ancient_coin"
-    },
-    {
-      "offer": {
-        "id": "sophisticatedbackpacks:inception_upgrade",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:prismatic_coin",
-        "count": 4
-      },
-      "numismatics_cost": 67108864,
-      "trade_id": "leatherworker_inception_upgrade_for_prismatic_coin"
     },
     {
       "offer": {
@@ -2182,6 +1734,20 @@
     },
     {
       "offer": {
+        "id": "create_enchantment_industry:printer",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 64
+      },
+      "numismatics_cost": 262144,
+      "stage_required": "adventuring_mastery",
+      "unlock_description": "jei.society_trading.adventuring_mastery_unlocked",
+      "trade_id": "librarian_printer_for_sun"
+    },
+    {
+      "offer": {
         "id": "simulated:white_portable_engine",
         "count": 1
       },
@@ -2635,6 +2201,570 @@
       },
       "numismatics_cost": 128,
       "trade_id": "librarian_offroad_large_tire"
+    },
+    {
+      "offer": {
+        "id": "simulated:altitude_sensor",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "librarian_simulated_altitude_sensor"
+    },
+    {
+      "offer": {
+        "id": "simulated:analog_transmission",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 192,
+      "trade_id": "librarian_simulated_analog_transmission"
+    },
+    {
+      "offer": {
+        "id": "simulated:auger_cog",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "librarian_simulated_auger_cog"
+    },
+    {
+      "offer": {
+        "id": "simulated:auger_shaft",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "librarian_simulated_auger_shaft"
+    },
+    {
+      "offer": {
+        "id": "simulated:directional_gearshift",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "librarian_simulated_directional_gearshift"
+    },
+    {
+      "offer": {
+        "id": "simulated:directional_linked_receiver",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 5
+      },
+      "numismatics_cost": 320,
+      "trade_id": "librarian_simulated_directional_linked_receiver"
+    },
+    {
+      "offer": {
+        "id": "simulated:gimbal_sensor",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 6
+      },
+      "numismatics_cost": 384,
+      "trade_id": "librarian_simulated_gimbal_sensor"
+    },
+    {
+      "offer": {
+        "id": "simulated:linked_typewriter",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 10
+      },
+      "numismatics_cost": 5120,
+      "trade_id": "librarian_simulated_linked_typewriter"
+    },
+    {
+      "offer": {
+        "id": "simulated:modulating_linked_receiver",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 5
+      },
+      "numismatics_cost": 320,
+      "trade_id": "librarian_simulated_modulating_linked_receiver"
+    },
+    {
+      "offer": {
+        "id": "simulated:redstone_accumulator",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 5
+      },
+      "numismatics_cost": 80,
+      "trade_id": "librarian_simulated_redstone_accumulator"
+    },
+    {
+      "offer": {
+        "id": "simulated:redstone_inductor",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "librarian_simulated_redstone_inductor"
+    },
+    {
+      "offer": {
+        "id": "simulated:redstone_magnet",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 5
+      },
+      "numismatics_cost": 80,
+      "trade_id": "librarian_simulated_redstone_magnet"
+    },
+    {
+      "offer": {
+        "id": "simulated:rope_connector",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 5
+      },
+      "numismatics_cost": 80,
+      "trade_id": "librarian_simulated_rope_connector"
+    },
+    {
+      "offer": {
+        "id": "simulated:rope_coupling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 1
+      },
+      "numismatics_cost": 8,
+      "trade_id": "librarian_simulated_rope_coupling"
+    },
+    {
+      "offer": {
+        "id": "simulated:spring",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "librarian_simulated_spring"
+    },
+    {
+      "offer": {
+        "id": "simulated:swivel_bearing",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 48,
+      "trade_id": "librarian_simulated_swivel_bearing"
+    },
+    {
+      "offer": {
+        "id": "simulated:torsion_spring",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 7
+      },
+      "numismatics_cost": 112,
+      "trade_id": "librarian_simulated_torsion_spring"
+    },
+    {
+      "offer": {
+        "id": "simulated:velocity_sensor",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 5
+      },
+      "numismatics_cost": 320,
+      "trade_id": "librarian_simulated_velocity_sensor"
+    },
+    {
+      "offer": {
+        "id": "aeronautics:mounted_potato_cannon",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 6
+      },
+      "numismatics_cost": 384,
+      "trade_id": "librarian_aeronautics_mounted_potato_cannon"
+    },
+    {
+      "offer": {
+        "id": "offroad:borehead_bearing",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 10
+      },
+      "numismatics_cost": 160,
+      "trade_id": "librarian_offroad_borehead_bearing"
+    },
+    {
+      "offer": {
+        "id": "offroad:monstrous_tire",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "librarian_offroad_monstrous_tire"
+    },
+    {
+      "offer": {
+        "id": "create_ca:adjustable_brass_chain_gearshift",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 10
+      },
+      "numismatics_cost": 160,
+      "trade_id": "librarian_create_ca_adjustable_brass_chain_gearshift"
+    },
+    {
+      "offer": {
+        "id": "create_ca:brass_basin",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "librarian_create_ca_brass_basin"
+    },
+    {
+      "offer": {
+        "id": "create_ca:brass_chain_drive",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 2
+      },
+      "numismatics_cost": 32,
+      "trade_id": "librarian_create_ca_brass_chain_drive"
+    },
+    {
+      "offer": {
+        "id": "create_ca:brass_gearbox",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 5
+      },
+      "numismatics_cost": 80,
+      "trade_id": "librarian_create_ca_brass_gearbox"
+    },
+    {
+      "offer": {
+        "id": "create_ca:inverted_clutch",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "librarian_create_ca_inverted_clutch"
+    },
+    {
+      "offer": {
+        "id": "create_ca:inverted_gearshift",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 7
+      },
+      "numismatics_cost": 112,
+      "trade_id": "librarian_create_ca_inverted_gearshift"
+    },
+    {
+      "offer": {
+        "id": "create_ca:vertical_brass_gearbox",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "librarian_create_ca_vertical_brass_gearbox"
+    },
+    {
+      "offer": {
+        "id": "bits_n_bobs:chain_pulley",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 192,
+      "trade_id": "librarian_bits_n_bobs_chain_pulley"
+    },
+    {
+      "offer": {
+        "id": "bits_n_bobs:cogwheel_chain_carriage",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 6
+      },
+      "numismatics_cost": 96,
+      "trade_id": "librarian_bits_n_bobs_cogwheel_chain_carriage"
+    },
+    {
+      "offer": {
+        "id": "bits_n_bobs:flywheel_bearing",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "librarian_bits_n_bobs_flywheel_bearing"
+    },
+    {
+      "offer": {
+        "id": "bits_n_bobs:large_flanged_cogwheel",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 12
+      },
+      "numismatics_cost": 12,
+      "trade_id": "librarian_bits_n_bobs_large_flanged_cogwheel"
+    },
+    {
+      "offer": {
+        "id": "bits_n_bobs:small_flanged_cogwheel",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 12
+      },
+      "numismatics_cost": 12,
+      "trade_id": "librarian_bits_n_bobs_small_flanged_cogwheel"
+    },
+    {
+      "offer": {
+        "id": "bits_n_bobs:headlamp",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 5
+      },
+      "numismatics_cost": 5,
+      "trade_id": "librarian_bits_n_bobs_headlamp"
+    },
+    {
+      "offer": {
+        "id": "bits_n_bobs:nixie_board",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 13
+      },
+      "numismatics_cost": 13,
+      "trade_id": "librarian_bits_n_bobs_nixie_board"
+    },
+    {
+      "offer": {
+        "id": "bits_n_bobs:large_nixie_tube",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 2
+      },
+      "numismatics_cost": 32,
+      "trade_id": "librarian_bits_n_bobs_large_nixie_tube"
+    },
+    {
+      "offer": {
+        "id": "bits_n_bobs:girder_strut",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:bevel",
+        "count": 3
+      },
+      "numismatics_cost": 24,
+      "trade_id": "librarian_bits_n_bobs_girder_strut"
+    },
+    {
+      "offer": {
+        "id": "bits_n_bobs:cable_girder_strut",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 12
+      },
+      "numismatics_cost": 12,
+      "trade_id": "librarian_bits_n_bobs_cable_girder_strut"
+    },
+    {
+      "offer": {
+        "id": "let_it_walk:walker_core",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 14
+      },
+      "numismatics_cost": 7168,
+      "trade_id": "librarian_let_it_walk_walker_core"
+    },
+    {
+      "offer": {
+        "id": "let_it_walk:leg_hinge",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 192,
+      "trade_id": "librarian_let_it_walk_leg_hinge"
+    },
+    {
+      "offer": {
+        "id": "let_it_walk:leg_positioner",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "librarian_let_it_walk_leg_positioner"
+    },
+    {
+      "offer": {
+        "id": "let_it_walk:leg_swivel",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 10
+      },
+      "numismatics_cost": 160,
+      "trade_id": "librarian_let_it_walk_leg_swivel"
+    },
+    {
+      "offer": {
+        "id": "let_it_walk:leg_foot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 6
+      },
+      "numismatics_cost": 384,
+      "trade_id": "librarian_let_it_walk_leg_foot"
+    },
+    {
+      "offer": {
+        "id": "let_it_walk:climbing_foot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 10
+      },
+      "numismatics_cost": 640,
+      "trade_id": "librarian_let_it_walk_climbing_foot"
+    },
+    {
+      "offer": {
+        "id": "let_it_walk:jet_mount",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "librarian_let_it_walk_jet_mount"
+    },
+    {
+      "offer": {
+        "id": "let_it_walk:pilot_controls",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 6
+      },
+      "numismatics_cost": 384,
+      "trade_id": "librarian_let_it_walk_pilot_controls"
+    },
+    {
+      "offer": {
+        "id": "let_it_walk:remote_pilot_controller",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "librarian_let_it_walk_remote_pilot_controller"
     }
   ]
 }

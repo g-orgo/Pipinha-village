@@ -240,7 +240,7 @@ The &6Mechanical Harvesters&r are the ultimate way to collect crops, and they ca
 Once crafted, you can make more of them with a cheaper recipe, so do not be shy about making duplicates. | Depois de fabricada, dá para fazer outras com uma receita mais barata, então não tenha vergonha de fazer mais.
 
 = 3CF0897E67574877 maria
-Hi there, I'm the &6Shepherd&r, and I'm the one who gets your animals started! I sell &6Animal Feed&r and can hand you crates of some basic farm animals. | Oi, eu sou a &6Pastora&r, e sou quem dá o pontapé inicial nos seus animais! Eu vendo &6Ração Animal&r e entrego caixas com alguns animais de fazenda básicos.
+Hi there, I'm the &6Shepherd&r, and I'm the one who gets your animals started! I sell &6Animal Feed&r and can hand you crates of some basic farm animals. I also sell clothes that change with the &6season&r, and the winter ones are the coziest! | Oi, eu sou a &6Pastora&r, e sou quem dá o pontapé inicial nos seus animais! Eu vendo &6Ração Animal&r e entrego caixas com alguns animais de fazenda básicos. Também vendo roupas que mudam com a &6estação&r, e as de inverno são as mais quentinhas!
 Look for me near the animals. If there are none around, I'll be by the hay or the &6Feeding Trough&r! | Me procure perto dos bichos. Se não tiver nenhum por aqui, eu fico do lado do feno ou do &6Comedouro&r!
 
 = 262E7E71CF6AD26A maria

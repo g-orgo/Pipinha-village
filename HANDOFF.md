@@ -11,7 +11,7 @@ O que já foi feito está em `docs/context/history.md` (uma linha por unidade) e
 - Resource packs: cada zip da 1.20.1 foi trocado pela versão 1.21.1 na mesma posição (autorizado em 2026-11-12).
 - Mods próprios: triar um por um. Se o bug ainda existe na 1.21.1, portar para NeoForge ou refazer em KubeJS. Mostrar a lista ao dono antes de portar.
 - Identidade: o pack é Pipinha's Village. Só a linha de crédito cita a origem.
-- Entrega (F11): a 1.21.1 vai para a `main` e sai um Modpack.zip novo somente com confirmação do dono. A 1.20.1 fica numa branch própria. Push na branch `1.21.1` é autorizado; nunca force-push e nunca na `main` sem confirmação.
+- Entrega (F11): a 1.21.1 é a `main` desde 2026-11-21, com commit e push autorizados pelo dono, nunca force-push. A 1.20.1 fica na branch `1.20.1`, que não é tocada. Modpack.zip novo só com confirmação do dono.
 
 ## Pendente
 
@@ -95,3 +95,15 @@ Save: `saves/Solito solamente`. Backup `saves/Solito solamente backup-antes-erro
 
 - Feito e publicado; detalhes em `docs/context/decisions.md`. Falta o dono reiniciar e olhar no jogo.
 - Depois: `grep -n "giving way\|nowhere to step\|Haruna:" logs/latest.log`, `grep -n "Failed parsing shops" logs/latest.log` (deve vir vazio) e a memória com o Distant Horizons no `pipinha-gc.log`.
+
+## Pendente (2026-12-25): segunda leva do dia
+
+- Feito na árvore de trabalho e ainda **sem commit**: lojas, NPCs, vazio, ilhas novas, `regen_chunks.py`, dicas, missões e docs. O porquê de cada item está em `docs/context/decisions.md`.
+- Falta o dono reiniciar o jogo e olhar:
+  1. NPC abre espaço assim que você para a até 2 blocos, e fica parado na bancada, no timão ou com diálogo ou loja aberta.
+  2. NPCs andando como jogadores, Haruna com as mãos no timão, Maria no cavalo domado.
+  3. Item jogado no vazio sobe e flutua com fogo azul; chama azul sob o barco no limite de baixo, com e sem shader.
+  4. Lojas: Mercado (armazenamento), Artesã (impressora), Carpinteiro e Pastora (estação), Pescadora e Guilda.
+  5. Mundo novo de ilhas: ilhas massivas, vazios grandes e biomas variados.
+- Depois: `grep -nE "npcsAboard|npcAnim|endsea|voiditem" logs/latest.log` e `grep -n "Failed parsing shops" logs/latest.log` (deve vir vazio).
+- **Ainda em aberto:** antes do regen do `Floating Islands` com o formato novo, corrigir o `VacuumBiome` sobre ilhas antigas e a posição que o `send_to_bed.py` grava para cama a bordo.

@@ -11,6 +11,9 @@ global.relationshipTips = [
   { id: "villager_friendship_cooldown" },
   { id: "villager_friendship_hearts" },
   { id: "villager_friendship_profession" },
+  { id: "villager_space" },
+  { id: "villager_chat" },
+  { id: "villager_return" },
   { id: "sneak_gifts", key: "sunlit.tip.sneak_gifts" },
 
   { id: "villager_ace", npc: "carpenter", gifts: { loved: ["vintagedelight:deluxe_granola_bar"], liked: ["vintagedelight:chocolate_nut_granola_bar", "vintagedelight:fruity_granola_bar"] } },
@@ -42,6 +45,7 @@ global.relationshipTips = [
   { id: "villager_maria_meat", npc: "shepherd", gifts: { hated: ["#c:raw_meat"] } },
   { id: "villager_maria_rabbit_foot", npc: "shepherd", gifts: { hated: ["minecraft:rabbit_foot"] } },
   { id: "villager_maria_animals", npc: "shepherd" },
+  { id: "villager_maria_horse", npc: "shepherd" },
 
   { id: "villager_caroline", npc: "banker", gifts: { loved: ["meadow:goat_cheese_wheel", "society:aged_goat_cheese_block"], liked: ["#society:goat_products"] } },
   { id: "villager_caroline_taste", npc: "banker", gifts: { loved: ["candlelight:beef_wellington"], liked: ["society:truffle_oil"] } },

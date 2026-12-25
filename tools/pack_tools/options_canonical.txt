@@ -257,6 +257,7 @@ key_key.hypertube.tube_escape:key.keyboard.left.shift
 key_key.moreoverlays.lightoverlay.desc:key.keyboard.f7
 key_key.moreoverlays.chunkbounds.desc:key.keyboard.f9
 key_key.pipinha_freelook.free_look:key.keyboard.left.alt
+key_key.pipinha_curiosfix.curio_wheel:key.keyboard.left.alt
 key_keyinfo.copycats.fill_copycat:key.keyboard.left.alt
 key_key.toastcontrol.clear:key.keyboard.j
 key_key.freecam.toggle:key.keyboard.f4

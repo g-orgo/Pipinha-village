@@ -1,6 +1,8 @@
 {
   "shop_id": "guild",
-  "name": {"translate": "shop.society_trading.guild"},
+  "name": {
+    "translate": "shop.society_trading.guild"
+  },
   "texture": "create:textures/block/industrial_iron_block",
   "jei_catalyst": {
     "id": "minecraft:leather_boots"
@@ -306,6 +308,78 @@
       "limit": 1,
       "stage_required": "profession_slot_offer_4",
       "unlock_description": "jei.society_trading.profession_slot_offer_4"
+    },
+    {
+      "offer": {
+        "id": "comforts:sleeping_bag_white",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "guild_full_comforts_sleeping_bag_white"
+    },
+    {
+      "offer": {
+        "id": "meadow:climbing_rope",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "guild_full_meadow_climbing_rope"
+    },
+    {
+      "offer": {
+        "id": "gag:escape_rope",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "guild_full_gag_escape_rope"
+    },
+    {
+      "offer": {
+        "id": "crittersandcompanions:grappling_hook",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 1
+      },
+      "numismatics_cost": 4096,
+      "trade_id": "guild_full_crittersandcompanions_grappling_hook"
+    },
+    {
+      "offer": {
+        "id": "smallships:cannon",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 4
+      },
+      "numismatics_cost": 2048,
+      "trade_id": "guild_full_smallships_cannon"
+    },
+    {
+      "offer": {
+        "id": "smallships:cannon_ball",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "guild_full_smallships_cannon_ball"
     }
   ]
 }

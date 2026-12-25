@@ -1,6 +1,6 @@
 # Backup das configurações (atalhos + resourcepacks + vídeo/geral)
 
-> Padrão definido pelo dono (última troca em 2026-12-24). Gerado em 2026-12-24 a partir de
+> Padrão definido pelo dono (última troca em 2026-12-24). Gerado em 2026-12-25 a partir de
 > `tools/pack_tools/options_canonical.txt` por `tools/pack_tools/restore_options.py --md`.
 > Quando o options.txt for resetado por erro, restaurar com `restore_options.py --apply`
 > (jogo fechado). Para mudar o padrão: ajustar no jogo, fechar e rodar `--save` e `--md`.
@@ -76,7 +76,7 @@
 51. `file/Overgrown Flowery Hotbar.zip`
 52. `file/HeartCrosshair.zip`
 
-## key (213 ativos, 103 sem tecla)
+## key (214 ativos, 103 sem tecla)
 
 - attack: **Botão esq. mouse**
 - use: **Botão dir. mouse**
@@ -160,6 +160,7 @@
 - moreoverlays lightoverlay desc: **f7**
 - moreoverlays chunkbounds desc: **f9**
 - pipinha freelook free look: **Alt esq.**
+- pipinha curiosfix curio wheel: **Alt esq.**
 - toastcontrol clear: **j**
 - freecam toggle: **f4**
 - buildinggadgets2 settings menu: **g**

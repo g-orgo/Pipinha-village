@@ -2,6 +2,7 @@ package com.pipinha.skybound;
 
 import com.pipinha.skybound.kinetic.ContraptionStress;
 import com.pipinha.skybound.npc.NpcsAboard;
+import com.pipinha.skybound.npc.client.NpcAvatar;
 import java.util.function.Supplier;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
@@ -17,6 +18,7 @@ import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
+import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -50,7 +52,10 @@ public class PipinhaSkybound {
         ContraptionChunkLoader.init();
         ContraptionStress.init();
         if (ModList.get().isLoaded("easy_npc")) {
-            NpcsAboard.init();
+            NpcsAboard.init(bus);
+            if (FMLEnvironment.dist.isClient()) {
+                NpcAvatar.init();
+            }
         }
         container.registerConfig(ModConfig.Type.COMMON, SkyboundConfig.SPEC);
     }

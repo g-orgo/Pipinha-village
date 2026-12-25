@@ -31,7 +31,7 @@ News from the &6Witch&r: I now sell the &6Enchanting Table&r. It unlocks the fin
 And the maximums for enchantments in the skill tree went down, so don't come crying to me about it. | E os máximos dos encantamentos da árvore de habilidades caíram, então não venha chorar para mim por isso.
 
 = 162C1DFB58132D45 evelyne
-The &6Printer&r copies enchanted books using liquid experience. Clever, isn't it? I came up with it, so don't tell Caroline I was showing off. | A &6Printer&r copia livros encantados usando experiência líquida. Esperta, não é? Fui eu que pensei nisso, e não conte para a Caroline que eu me gabei.
+The &6Printer&r copies enchanted books using liquid experience. Clever, isn't it? I came up with it, so don't tell Caroline I was showing off. These days Veronica, the &6Artisan&r, sells it. | A &6Printer&r copia livros encantados usando experiência líquida. Esperta, não é? Fui eu que pensei nisso, e não conte para a Caroline que eu me gabei. Hoje quem vende é a Veronica, a &6Artesã&r.
 Get that experience from a player with an &6Experience Hatch&r, or from items with an &6Item Drain&r or a &6Mechanical Grindstone&r. Ask nicely, I'm not joking. | Consiga essa experiência com um jogador que tenha uma &6Escotilha de Experiência&r, ou dos itens com um &6Dreno de Itens&r ou uma &6Mó Mecânica&r. Peça com educação, não estou brincando.
 Want to pass the normal enchantment limits? Feed a &6Cake o' Enchanting&r to a &6Blaze Enchanter&r or &6Blaze Forger&r. It works, I've tested it on my own cakes. | Quer passar do limite normal dos encantamentos? Dê um &6Bolo de Encantamento&r para um &6Encantador Blaze&r ou um &6Forjador Blaze&r. Funciona, eu já testei no meu próprio bolo.
 
@@ -359,8 +359,8 @@ A boat should know its sea. &6Small Ships&r cross the water quickly, but each va
 They have large inventories, and can be mounted with cannons or colored with dye. Mine would be blue, without cannons. | Eles têm inventários grandes e podem levar canhões ou ser pintados com corante. O meu seria azul, sem canhões.
 
 = 2A64214504AAD5E5 haruna
-I am the &6Fisher&r. I sell fishing rods, and what is needed to make them better. The silence I offer for free. | Eu sou a &6Pescadora&r. Vendo varas de pesca, e o que é preciso para melhorá-las. O silêncio eu ofereço de graça.
-I stay close to the water, or to a &6Fish Pond&r. Aboard a boat with a helm, I stand in front of it, and I step aside when you come near. | Fico perto da água, ou de um &6Lago de Peixes&r. Num barco com timão, fico à frente dele, e me afasto quando você chega perto.
+I am the &6Fisher&r. I sell fishing rods, what is needed to make them better, and parts for ships. The silence I offer for free. | Eu sou a &6Pescadora&r. Vendo varas de pesca, o que é preciso para melhorá-las, e peças de navio. O silêncio eu ofereço de graça.
+I stay close to the water, or to a &6Fish Pond&r. Aboard a boat with a helm, I hold it, and I stay there even with you beside me. If you are already at the helm, it is yours. | Fico perto da água, ou de um &6Lago de Peixes&r. Num barco com timão, eu o seguro, e continuo ali mesmo com você ao lado. Se você já estiver no timão, ele é seu.
 
 = 469CEB4C8B3C0EA9 haruna
 You filled the Fish Tank. It reminds me of the harbor where I grew up. Take the &3Neptunium-Infused Hook&r. | Você completou o Aquário. Ele me lembra o porto onde eu cresci. Fique com o &3Gancho Infundido com Netúnio&r.

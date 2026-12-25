@@ -44,7 +44,8 @@ const etaAlign = (value) => {
 };
 
 const etaBuildMessage = (server, data, duration, text) => {
-  let component = $ComponentSerializer.fromJson(text, server.registryAccess());
+  // Explicit signature: the plain call can pick fromJson(JsonElement) and show the raw JSON
+  let component = $ComponentSerializer["fromJson(java.lang.String,net.minecraft.core.HolderLookup$Provider)"](text, server.registryAccess());
   let messageDuration = Math.max(1, Math.round(duration));
   let msg = new $ImmersiveMessage["(java.util.List,int)"](
     $Collections.singletonList(component),

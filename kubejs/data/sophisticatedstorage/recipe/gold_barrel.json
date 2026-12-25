@@ -1,1 +1,22 @@
-{"neoforge:conditions": [{"type": "neoforge:false"}]}
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:gold_barrel"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "society:gold_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "sophisticatedstorage:iron_barrel"
+  },
+  "addition": {
+    "item": "minecraft:gold_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:gold_barrel"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "society_trading:auto_trader",
+      "required": false
+    },
+    "minecraft:barrel",
+    "minecraft:cartography_table",
+    "minecraft:chest"
+  ]
+}

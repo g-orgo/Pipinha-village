@@ -47,7 +47,7 @@ public abstract class HumanoidArmorLayerMixin {
     private void pipinha$beginArmorPass(PoseStack poseStack, MultiBufferSource buffer, int light,
             LivingEntity entity, float limbSwing, float limbSwingAmount, float partialTick, float ageInTicks,
             float netHeadYaw, float headPitch, CallbackInfo ci) {
-        CuriosArmorLayer.beginArmorPass(entity);
+        CuriosArmorLayer.beginArmorPass(entity, buffer);
     }
 
     @Inject(method = RENDER, at = @At("RETURN"))

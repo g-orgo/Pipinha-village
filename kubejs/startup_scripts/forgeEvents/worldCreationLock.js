@@ -1,33 +1,22 @@
 console.info("[SOCIETY] worldCreationLock.js loaded");
 
-// New worlds are always HARD. Outside creative they are also locked to two
-// world types: the normal one with the Lost Cities profile from
-// defaultconfigs (sunlit_cozy) and Ilhas Flutuantes, the default (pipinha:ilhas_flutuantes,
-// datapack moonlight-global-datapacks/pipinha_ilhas) with the profile
-// pipinha_ilhas. The create world screen is enforced every frame:
-// - difficulty snaps back to HARD (every game mode);
-// - outside creative, the "World Type" button only toggles between those two
-//   types, "Customize" is hidden and the Lost Cities "Cities" profile button
-//   is disabled (a profile there would override the type's profile);
-// - Ilhas Flutuantes is the type a new world starts with (owner request,
-//   2026-12-19); "Re-Create" keeps the type of the copied world;
-// - choosing Ilhas Flutuantes selects the pipinha_ilhas profile (every game
-//   mode); leaving it resets the Lost Cities choice;
-// - in creative (and the debug world type, only reachable from creative) all
-//   world generation options are shown as in vanilla.
-// Leaving creative also resets the Lost Cities profile picked on the screen,
-// the same reset Lost Cities runs when the screen opens.
+// New worlds are always HARD and always Ilhas Flutuantes (pipinha:ilhas_flutuantes,
+// datapack moonlight-global-datapacks/pipinha_ilhas) with the Lost Cities profile
+// pipinha_ilhas. No other world type can be created (owner request, 2026-12-24):
+// that includes creative and "Re-Create" of a world of another type. The create
+// world screen is enforced every frame:
+// - difficulty snaps back to HARD and the world type to the islands;
+// - "World Type" and "Customize" are hidden, there is nothing left to choose;
+// - the Lost Cities "Cities" profile button is disabled (a profile picked there
+//   would override the islands one).
+// Worlds that already exist are not touched, whatever their type.
 // The difficulty lock itself is applied server side (worldCreationLock.js).
 const CREATE_WORLD_SCREEN = "net.minecraft.client.gui.screens.worldselection.CreateWorldScreen";
 const LOST_CITIES_BUTTON = "Cities";
-const UNLOCKED_GAME_MODES = ["CREATIVE", "DEBUG"];
-const NORMAL_PRESET = "minecraft:normal";
 const ISLANDS_PRESET = "pipinha:ilhas_flutuantes";
 const ISLANDS_LC_PROFILE = "pipinha_ilhas";
 let worldCreationLockFailed = false;
 let worldCreationLastScreen = null;
-let worldCreationLastUnlocked = null;
-let worldCreationLastPreset = null;
 
 const worldCreationPresetId = (entry) => {
   let holder = entry ? entry.preset() : null;
@@ -52,34 +41,7 @@ const worldCreationFindPreset = (ui, id) => {
   return found.isPresent() ? found.get() : null;
 };
 
-// Type the screen opens with: a fresh screen comes as minecraft:normal and starts on
-// the islands; a re-created world comes without a preset and keeps its own generator.
-const worldCreationInitialPreset = (ui) => {
-  let preset = worldCreationPresetId(ui.getWorldType());
-  let generator = null;
-  let key = null;
-  let settings = "";
-  if (preset !== "") return preset === NORMAL_PRESET ? ISLANDS_PRESET : preset;
-  generator = ui.getSettings().selectedDimensions().overworld();
-  if (!generator.generatorSettings) return "";
-  key = generator.generatorSettings().unwrapKey();
-  settings = key.isPresent() ? String(key.get().location()) : "";
-  if (settings === ISLANDS_PRESET) return ISLANDS_PRESET;
-  return settings === "minecraft:overworld" ? NORMAL_PRESET : "";
-};
-
-// Config.reset also clears the profile the Cities screen (or the islands type)
-// stored for the new world; resetting only the screen state kept it.
-const worldCreationResetLostCities = (why) => {
-  try {
-    Java.loadClass("mcjty.lostcities.gui.LostCitySetup").CLIENT_SETUP.reset();
-    Java.loadClass("mcjty.lostcities.setup.Config").reset();
-    console.info(`[worldCreationLock] ${why}: Lost Cities profile reset`);
-  } catch (err) {
-    console.error(`[worldCreationLock] Lost Cities profile reset failed: ${err}`);
-  }
-};
-
+// Config.reset clears the profile stored for the new world before the islands one is picked.
 const worldCreationSelectIslandsProfile = () => {
   try {
     Java.loadClass("mcjty.lostcities.setup.Config").reset();
@@ -96,8 +58,7 @@ global.enforceWorldCreationDefaults = (screen) => {
   let CycleButton = null;
   let WorldTypeEntry = null;
   let ui = null;
-  let unlocked = false;
-  let preset = "";
+  let opened = false;
   let target = null;
   if (worldCreationLockFailed) return;
   try {
@@ -108,44 +69,21 @@ global.enforceWorldCreationDefaults = (screen) => {
     ui = screen.getUiState();
     if (String(ui.getDifficulty()) !== "HARD") ui.setDifficulty(Difficulty.HARD);
 
-    unlocked = UNLOCKED_GAME_MODES.indexOf(String(ui.getGameMode())) >= 0;
-    if (screen !== worldCreationLastScreen) {
-      worldCreationLastScreen = screen;
-      worldCreationLastUnlocked = unlocked;
-      worldCreationLastPreset = null;
-      target = worldCreationFindPreset(ui, worldCreationInitialPreset(ui));
+    opened = screen !== worldCreationLastScreen;
+    worldCreationLastScreen = screen;
+    if (worldCreationPresetId(ui.getWorldType()) !== ISLANDS_PRESET) {
+      target = worldCreationFindPreset(ui, ISLANDS_PRESET);
       if (target) ui.setWorldType(target);
-      console.info(`[worldCreationLock] world type on open: ${worldCreationPresetId(ui.getWorldType())}`);
-    } else if (worldCreationLastUnlocked !== unlocked) {
-      console.info(`[worldCreationLock] game mode ${ui.getGameMode()}: world generation options ${unlocked ? "unlocked" : "locked"}`);
-      if (!unlocked) worldCreationResetLostCities("left creative");
-      worldCreationLastUnlocked = unlocked;
-      worldCreationLastPreset = null;
+      else if (opened) console.error(`[worldCreationLock] world type ${ISLANDS_PRESET} not found`);
     }
-
-    // Outside creative the type button toggles normal <-> islands: any other
-    // type the cycle lands on is skipped to the one after the last allowed type.
-    // Leaving creative with another type goes back to the default (islands).
-    preset = worldCreationPresetId(ui.getWorldType());
-    if (!unlocked && preset !== NORMAL_PRESET && preset !== ISLANDS_PRESET) {
-      target = worldCreationFindPreset(ui, worldCreationLastPreset === ISLANDS_PRESET ? NORMAL_PRESET : ISLANDS_PRESET);
-      if (!target) target = worldCreationFindPreset(ui, NORMAL_PRESET);
-      if (target) ui.setWorldType(target);
-      preset = worldCreationPresetId(ui.getWorldType());
-    }
-    if (preset !== worldCreationLastPreset) {
-      if (preset === ISLANDS_PRESET) worldCreationSelectIslandsProfile();
-      else if (worldCreationLastPreset === ISLANDS_PRESET) worldCreationResetLostCities(`left ${ISLANDS_PRESET}`);
-      worldCreationLastPreset = preset;
-    }
+    if (opened) console.info(`[worldCreationLock] world type on open: ${worldCreationPresetId(ui.getWorldType())}`);
+    if (opened || target) worldCreationSelectIslandsProfile();
 
     screen.children().forEach((widget) => {
-      if (worldCreationIsTypeButton(widget, CycleButton, WorldTypeEntry)) {
-        widget.visible = true;
-      } else if (worldCreationIsCustomizeButton(widget)) {
-        widget.visible = unlocked;
+      if (worldCreationIsTypeButton(widget, CycleButton, WorldTypeEntry) || worldCreationIsCustomizeButton(widget)) {
+        widget.visible = false;
       } else if (widget.getMessage && String(widget.getMessage().getString()) === LOST_CITIES_BUTTON) {
-        widget.active = unlocked;
+        widget.active = false;
       }
     });
   } catch (err) {

@@ -1,0 +1,106 @@
+# Conversations between villagers. Format: see gen_villager_talks.js.
+= Caroline+Veronica couple
+-
+Veronica: Caroline, are we still on for lunch today? | Caroline, nosso almoço de hoje ainda está de pé?
+Caroline: Twelve sharp. And this is the public chat, Veronica. | Meio-dia em ponto. E este é o chat público, Veronica.
+Veronica: Right. A strictly professional lunch, then. | Certo. Um almoço estritamente profissional, então.
+-
+Veronica: You left your reading glasses at my shop. Again. | Você esqueceu os óculos de leitura na minha loja. De novo.
+Caroline: Keep them there. I'm at your place more than at mine anyway. | Deixe aí. Eu passo mais tempo com você do que em casa mesmo.
+Veronica: ...I'll clear a shelf for them. | ...Vou separar uma prateleira só para eles.
+-
+Caroline: Long day. Is that goat cheese still in your pantry? | Dia longo. Aquele queijo de cabra ainda está na sua despensa?
+Veronica: I hid it behind the encyclopedias. Come home, I'll cut you some. | Escondi atrás das enciclopédias. Vem para casa que eu corto um pedaço para você.
+Caroline: You are the only well-managed thing in this valley, love. | Você é a única coisa bem administrada deste vale, amor.
+Veronica: %s can read this, you know. | %s está lendo isso, sabia?
+Caroline: I know. I don't mind. | Eu sei. Não me importo.
+= Aiden+Leon crush
+-
+Aiden: Heya Leon! How's the market today? | E aí, Leon! Como está o mercado hoje?
+Leon: Full of groceries. | Cheio de mercadoria.
+Aiden: Haha, good one! ...That was a joke, right? | Haha, boa! ...Era piada, né?
+-
+Aiden: Leon, I fixed that shelf of yours. No charge! | Leon, consertei aquela sua prateleira. Nem precisa pagar!
+Leon: You're suspiciously nice, Aiden. What do you want from me? | Você é gentil demais, Aiden. O que você quer de mim?
+Aiden: Nothing! Maybe a latte sometime? You like those, right? | Nada! Talvez um latte qualquer dia? Você gosta, né?
+Leon: ...I do. How did you know that? | ...Gosto. Como você sabe disso?
+-
+Leon: Someone left lavender on my counter this morning. | Alguém deixou lavanda no meu balcão hoje cedo.
+Aiden: Oh? Wow. Who would do that. Weird. | Ah, é? Nossa. Quem faria isso. Que estranho.
+Leon: It smelled like the forge, Aiden. | Tinha cheiro de forja, Aiden.
+Leon: I put it in water. Come see it when you close up. Bring the latte. | Coloquei na água. Passa aqui para ver quando fechar. E traz o latte.
+Aiden: YES. I mean, sure. Cool. See you there. | SIM. Quer dizer, claro. Beleza. Até lá.
+= Ace+Aiden friends
+-
+Ace: Aiden! I bent another axe. Don't ask how. | Aiden! Entortei outro machado. Nem pergunta como.
+Aiden: That's the third one this week! Drop it off, I'll have it ready by tonight. | É o terceiro esta semana! Deixa aqui que hoje à noite está pronto.
+Ace: You're the best. I'll pay you in flowers! | Você é demais. Pago em flores!
+-
+Ace: Found wild lavender on the ridge today. Saved you the best bunch! | Achei lavanda selvagem lá na serra hoje. Guardei o melhor ramo para você!
+Aiden: Lavender?! The forge is going to smell amazing for days. | Lavanda?! A forja vai ficar cheirosa por dias.
+Ace: Or you could give some to a certain someone at the market... | Ou você pode dar um pouco para um certo alguém do mercado...
+Aiden: ACE. This is the open chat! | ACE. Aqui é o chat aberto!
+-
+Aiden: Ace, thanks for telling me about this valley back then. | Ace, valeu por ter me falado deste vale lá atrás.
+Ace: Are you getting sentimental on me? | Ih, está ficando sentimental?
+Aiden: A little! I just never had neighbors who felt like family. | Um pouco! É que eu nunca tive vizinho que parecesse família.
+Ace: Same here. Now stop, I can't chop wood with watery eyes. | Nem eu. Agora para, que não dá para cortar lenha com o olho cheio d'água.
+= Haruna+Leon friends
+-
+Haruna: I left the smoked salmon crate at your counter. | Deixei o caixote de salmão defumado no seu balcão.
+Leon: I noticed. The entire street noticed. | Percebi. A rua inteira percebeu.
+Haruna: You are honest. I like that. | Você é uma pessoa honesta. Gosto disso.
+-
+Leon: Haruna, it's getting cold. I have a bottle of red open. | Haruna, está esfriando. Abri uma garrafa de tinto.
+Haruna: I will come. Should I bring something to eat? | Eu vou. Levo algo para comer?
+Leon: Anything that never had gills. Please. | Qualquer coisa que nunca tenha tido guelras. Por favor.
+-
+Haruna: I finally developed the film you gave me. | Finalmente revelei o filme que você me deu.
+Leon: The beach photos! I was sure you had forgotten. | As fotos da praia! Eu tinha certeza de que você tinha esquecido.
+Haruna: There are thirty of the sea. And one of you, asleep with a book. | São trinta do mar. E uma sua, dormindo com um livro.
+Leon: Burn that one. ...No, wait. Keep it. | Queime essa. ...Não, espera. Guarda.
+= Ace+Veronica rivals
+-
+Veronica: Ace, the field guide you borrowed came back with mud in it. | Ace, o guia de campo que você pegou voltou com barro dentro.
+Ace: That means it's been in the field! It's in the name! | Sinal de que foi para o campo! Está no nome!
+Veronica: That is not what it means. | Não é isso que o nome quer dizer.
+-
+Ace: Vero! Veronica! Quick question, do you have anything on mosses, or lichens, or both, or... | Vero! Veronica! Pergunta rápida, tem alguma coisa sobre musgo, ou líquen, ou os dois, ou...
+Veronica: Slower. One word at a time. | Mais devagar. Uma palavra de cada vez.
+Ace: Moss. Book. Please. | Musgo. Livro. Por favor.
+Veronica: See? That was lovely. Second shelf, on the left. | Viu? Assim foi ótimo. Segunda prateleira, à esquerda.
+-
+Veronica: Ace... you returned a book in perfect condition. Are you ill? | Ace... você devolveu um livro em perfeito estado. Está tudo bem?
+Ace: I carved a little box for it! So your books stay dry out there. | Fiz uma caixinha de madeira para ele! Assim seus livros ficam secos por lá.
+Veronica: That is... actually very thoughtful. I'll allow you two books at a time. | Isso foi... muito gentil, na verdade. Agora você pode levar dois livros por vez.
+Ace: TWO! | DOIS!
+= Caroline+Leon boss
+-
+Caroline: Leon. The weekly report. | Leon. O relatório semanal.
+Leon: It's practically done. In spirit. | Está praticamente pronto. Em espírito.
+Caroline: I need it on paper. | Preciso dele no papel.
+-
+Leon: Caroline, have the numbers been to your liking this season? | Caroline, os números desta estação foram do seu agrado?
+Caroline: Your markup on books is absurd. | Sua margem nos livros é um absurdo.
+Leon: Shipping culture into the wilderness is expensive! | Trazer cultura para o meio do mato custa caro!
+Caroline: ...The rest of the numbers are acceptable. | ...O resto dos números é aceitável.
+-
+Caroline: Leon, I read your report. All of it. | Leon, li seu relatório. Inteiro.
+Leon: Oh no. | Ah, não.
+Caroline: It opened with a poem about turnips. It was accurate. Good work. | Ele começava com um poema sobre nabos. Era preciso. Bom trabalho.
+Leon: Someone screenshot this. Please. | Alguém tira print disso. Por favor.
+= Ace+Haruna friends
+-
+Ace: Haruna, can I try fishing with you again? I promise not to hook your hair! | Haruna, posso tentar pescar com você de novo? Prometo não fisgar seu cabelo!
+Haruna: You may come. You will hold the bucket. | Pode vir. Você segura o balde.
+Ace: Bucket duty! I'll take it! | Função balde! Fechado!
+-
+Ace: The smoked salmon you packed me lasted the whole expedition. So good! | O salmão defumado que você me deu durou a expedição inteira. Bom demais!
+Haruna: I am glad. I noticed the driftwood you left for me. | Que bom. Eu vi a madeira que você deixou para mim, daquela que o mar traz.
+Ace: I sanded it! Thought it could become a shelf. | Eu lixei! Achei que podia virar uma prateleira.
+Haruna: It already holds my shells. Thank you, Ace. | Ela já guarda minhas conchas. Obrigada, Ace.
+-
+Ace: Haruna... if you ever want to visit home, I'd build you a boat. No questions asked. | Haruna... se um dia quiser visitar sua casa, eu construo um barco para você. Sem pergunta nenhuma.
+Haruna: ... | ...
+Haruna: Nobody has offered me that before. Make it with two seats. | Ninguém nunca me ofereceu isso. Faça com dois lugares.
+Ace: Two seats! On it! | Dois lugares! Pode deixar!

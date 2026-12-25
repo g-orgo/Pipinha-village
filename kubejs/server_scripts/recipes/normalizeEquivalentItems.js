@@ -5,8 +5,8 @@
 // - ice <-> ice cube, only in food and drink recipes (ice as an ingredient, not as a block);
 // - meat and fish of the same species, only in dish recipes (see the species list below).
 // Each group has the tag sunlit:compat/<group> (kubejs/data/sunlit/tags/items/compat/).
-// Recipes with a KubeJS schema (vanilla types) use replaceInput. Recipes without a schema
-// (Create, Botania, Let's Do, Youkai...) ignore replaceInput in KubeJS 6, so their JSON is rewritten:
+// The JSON of the recipe is rewritten, whatever its type (recipe.replaceInput is not callable from a
+// script in KubeJS 7: it threw for every recipe and item, and cost most of the 78 s this script took):
 // every input {"item": member} or {"tag": member tag} becomes {"tag": group tag}; result keys are skipped.
 // Storage block packing/unpacking and the per-item Create milling stay as they are, so 9 charcoal
 // still makes a block of charcoal and each item keeps its own milling output.
@@ -143,46 +143,37 @@ const sunlitRewriteEquivalentInputs = (node, group) => {
 const SUNLIT_NOT_DISH_NAMESPACES = ["botania", "cluttered"];
 
 // True when the recipe names the item itself and has at least one other distinct input.
-const sunlitIsDishWith = (recipe, item) => {
-  if (recipe.json == null) return false;
-  if (SUNLIT_NOT_DISH_NAMESPACES.indexOf(String(recipe.getId()).split(":")[0]) >= 0) return false;
-  let found = sunlitDistinctInputs(JSON.parse(String(JsonIO.toString(recipe.json))), {});
+const sunlitIsDishWith = (id, parsed, item) => {
+  if (SUNLIT_NOT_DISH_NAMESPACES.indexOf(id.split(":")[0]) >= 0) return false;
+  let found = sunlitDistinctInputs(parsed, {});
   return found[item] === true && Object.keys(found).length >= 2;
 };
 
-const sunlitEquivalentNeedles = (group) =>
-  group.items.concat(group.tags).map((id) => '"' + id + '"');
+// Quoted ids of each group: a recipe whose text has none of them is left alone without parsing it.
+SUNLIT_EQUIVALENT_GROUPS.forEach((group) => {
+  group.needles = group.items.concat(group.tags).map((id) => '"' + id + '"');
+});
 
 ServerEvents.recipes((event) => {
+  const started = Date.now();
   let rewritten = 0;
   event.forEachRecipe({}, (recipe) => {
+    if (recipe.json == null) return;
     const id = String(recipe.getId());
+    let text = String(JsonIO.toString(recipe.json));
     SUNLIT_EQUIVALENT_GROUPS.forEach((group) => {
+      if (!group.needles.some((needle) => text.indexOf(needle) >= 0)) return;
       if (group.only && group.only.indexOf(id) < 0) return;
       if (group.exclude && group.exclude.indexOf(id) >= 0) return;
-      if (group.dishesOnly) {
-        // Only dishes that name the item itself: replaceInput would also swap broad tags
-        // that merely contain it (forge:raw_meat), and one-input transforms stay as they are.
-        if (!sunlitIsDishWith(recipe, group.items[0])) return;
-      }
-      let replaced = false;
-      group.items.forEach((item) => {
-        // Unknown recipe types (UnknownKubeRecipe) have no replaceInput; skip them.
-        try {
-          if (recipe.replaceInput(item, "#" + group.tag)) replaced = true;
-        } catch (err) {
-          return;
-        }
-      });
-      if (replaced || recipe.json == null) return;
-      const text = String(JsonIO.toString(recipe.json));
-      if (!sunlitEquivalentNeedles(group).some((needle) => text.indexOf(needle) >= 0)) return;
       const parsed = JSON.parse(text);
+      // Only dishes that name the item itself: one-input transforms stay as they are.
+      if (group.dishesOnly && !sunlitIsDishWith(id, parsed, group.items[0])) return;
       if (!sunlitRewriteEquivalentInputs(parsed, group)) return;
-      recipe.json = JsonIO.parseRaw(JSON.stringify(parsed));
+      text = JSON.stringify(parsed);
+      recipe.json = JsonIO.parseRaw(text);
       recipe.changed = true;
       rewritten++;
     });
   });
-  console.info(`[sunlit] normalizeEquivalentItems: ${rewritten} JSON recipes rewritten`);
+  console.info(`[sunlit] normalizeEquivalentItems: ${rewritten} JSON recipes rewritten, ${Date.now() - started} ms`);
 });

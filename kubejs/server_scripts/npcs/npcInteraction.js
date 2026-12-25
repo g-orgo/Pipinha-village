@@ -180,6 +180,7 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
                     25,
                     0.001
                 );
+                global.rememberVillager(player, npcId, giftValue, item);
                 let delay = 0;
                 // 1.21.1 has no edible check on ItemStack; food is the minecraft:food data component.
                 if (item.get(Java.loadClass("net.minecraft.core.component.DataComponents").FOOD) != null) delay = 20
@@ -207,6 +208,7 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
                 interactionCommandResult = global.showDialog(server, player, professionDialog || `${npcId}_chatter_friendship${hearts}_${dialogNumber}`);
                 npcInteractionDebug(`chatter command player=${player.username} npc=${npcId} result=${interactionCommandResult}`);
                 npcData.dayLastChatted = day
+                global.rememberVillager(player, npcId, "visit");
                 chatGain = global.townFriendship(player, npcId, 5);
                 if (global.nbtNum(npcData.friendship) + chatGain > 500) {
                     npcData.friendship = 500

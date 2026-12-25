@@ -1,0 +1,137 @@
+# Conversations between villagers. Format: see gen_villager_talks.js.
+= Haruna+Maria friends
+-
+Maria: Haruna, do the fish have names? | Haruna, os peixes têm nome?
+Haruna: No. It is easier that way. | Não. É mais fácil assim.
+Maria: Oh... OH. | Ah... AH.
+-
+Haruna: Maria. I found an injured turtle on the shore. | Maria. Encontrei uma tartaruga ferida na praia.
+Maria: Bring her here right now! I have blankets! | Traz ela para cá agora! Tenho cobertores!
+Haruna: She is already in your trough. I trusted you would say that. | Ela já está no seu cocho. Eu sabia que você diria isso.
+= Evelyne+Haruna tense
+-
+Haruna: Evelyne, I brought you a trout. | Evelyne, trouxe uma truta para você.
+Evelyne: Get that thing away from my house! Hex! Hex! | Tira essa coisa de perto da minha casa! Maldição! Maldição!
+Haruna: It was a gift. | Era um presente.
+-
+Evelyne: Haruna, what are you hiding? Everyone tells me their secrets in the end. | Haruna, o que você esconde? No fim todo mundo me conta os segredos.
+Haruna: I will trade. One of mine for one of yours. | Faço uma troca. Um meu por um seu.
+Evelyne: ...I'm scared of fish. Even the small ones. | ...Eu tenho medo de peixe. Até dos pequenos.
+Haruna: I sing because the nights here are too quiet. | Eu canto porque as noites aqui são quietas demais.
+= Evelyne+Maria tense
+-
+Maria: Evelyne, are the Miracle Potions back in stock? | Evelyne, as Poções Milagrosas já voltaram ao estoque?
+Evelyne: You asked an hour ago. | Você perguntou faz uma hora.
+Maria: And an hour has passed! | E já passou uma hora!
+-
+Evelyne: Maria, a sheep is sleeping on my porch. | Maria, tem uma ovelha dormindo na minha varanda.
+Maria: Oh no, I'll come get her! | Ai não, já vou buscar!
+Evelyne: No. Leave her. It's the best nap I've had in weeks. | Não. Deixa. Foi o melhor cochilo que eu tirei em semanas.
+= Leon+Veronica friends
+-
+Veronica: Leon. 'Notebooks from Underneath'. It's been weeks. | Leon. "Notebooks from Underneath". Já faz semanas.
+Leon: I'm savoring it. | Estou saboreando.
+Veronica: You're using it as a coaster. | Você está usando de porta-copo.
+-
+Leon: I returned your book. Check page forty. | Devolvi seu livro. Olha a página quarenta.
+Veronica: You wrote notes in the margins?! | Você fez anotações nas margens?!
+Leon: In pencil. I'm not a monster. | A lápis. Não sou um monstro.
+Veronica: ...They're good notes. Take the next volume. | ...São boas anotações. Leva o próximo volume.
+= Aiden+Caroline boss
+-
+Caroline: Aiden, your inventory is off by one hammer. | Aiden, falta um martelo no seu inventário.
+Aiden: It's in my hand! Sorry! | Está na minha mão! Desculpa!
+Caroline: Then write down 'hand'. | Então anote "mão".
+-
+Aiden: Caroline, are you sure you don't want a second supplier? You order a LOT. | Caroline, tem certeza de que não quer um segundo fornecedor? Você pede MUITA coisa.
+Caroline: I don't buy from people whose work I don't trust. | Eu não compro de quem não faz um trabalho confiável.
+Aiden: So you trust mine? | Então você confia no meu?
+Caroline: Read it again, slowly. | Leia de novo, com calma.
+= Ace+Caroline friends
+-
+Ace: Caroline! The export furniture is done! Can we keep ONE chair? | Caroline! Os móveis de exportação estão prontos! A gente pode ficar com UMA cadeira?
+Caroline: No. | Não.
+Ace: Half a chair? | Meia cadeira?
+-
+Caroline: Ace, there were thirteen chairs. The order was for twelve. | Ace, eram treze cadeiras. O pedido era de doze.
+Ace: Oops! What a silly mistake! | Opa! Que erro bobo!
+Caroline: Indeed. I suppose the extra one stays at the bank. | De fato. Suponho que a extra fica no banco.
+Ace: It has your initials on it! | Ela tem as suas iniciais!
+= Ace+Leon neighbors
+-
+Leon: Ace, what are you hammering at this hour? | Ace, o que você está martelando a esta hora?
+Ace: A birdhouse! | Uma casinha de passarinho!
+Leon: It sounds like a cathedral. | Pelo som, é uma catedral.
+-
+Ace: Leon! I turned the wild berries into red wine, want to test it? | Leon! Transformei as frutinhas em vinho tinto, quer provar?
+Leon: You may hammer whenever you like. | Então pode martelar quando quiser.
+Ace: Oh, and I'm still reading Wuthering Logs. No spoilers! | Ah, e ainda estou lendo Wuthering Logs. Sem spoiler!
+Leon: The logs wuther. | Os troncos uivam.
+= Ace+Evelyne friends
+-
+Ace: Evelyne, I found that stinky herb you wanted! | Evelyne, achei aquela erva fedida que você queria!
+Evelyne: You touched nature for me. How awful. Thank you. | Você encostou na natureza por mim. Que horror. Obrigada.
+Ace: Anytime! | Quando precisar!
+-
+Evelyne: Ace, do trees ever talk to you? | Ace, as árvores falam com você?
+Ace: The Wise Oak does! Why? | O Carvalho Sábio fala! Por quê?
+Evelyne: Tell it to stop. It wakes me up. | Manda ele parar. Ele me acorda.
+= Aiden+Haruna friends
+-
+Aiden: Haruna, I heard you singing yesterday! So pretty! | Haruna, ouvi você cantando ontem! Que coisa linda!
+Haruna: You heard that over the hammer? | Você ouviu isso com o barulho do martelo?
+Aiden: I stopped to listen! | Eu parei para escutar!
+-
+Haruna: Aiden, you hammer in rhythm now. | Aiden, agora você martela no ritmo.
+Aiden: You noticed! It goes with your song! | Você percebeu! Combina com a sua música!
+Haruna: It is slightly too fast. Come by the pier, I will teach you. | Está um pouco rápido. Venha até o píer, eu ensino.
+= Aiden+Veronica neighbors
+-
+Veronica: Aiden, another crate came back scorched. | Aiden, mais um caixote voltou chamuscado.
+Aiden: The ingots looked cold! | Os lingotes pareciam frios!
+Veronica: They were glowing. | Eles estavam brilhando.
+-
+Aiden: Veronica, I made you iron corners for the crates! No more burns! | Veronica, fiz cantoneiras de ferro para os caixotes! Chega de queimado!
+Veronica: These are elegant. Did you engrave little sheep on them? | São elegantes. Você gravou ovelhinhas nelas?
+Aiden: Maria may have given me a tip! | Talvez a Maria tenha me dado uma dica!
+= Caroline+Carlos neighbors
+-
+Carlos: Caroline! That Wellington smelled divine from a mile away! | Caroline! Dava para sentir o cheiro daquele bife Wellington a um quilômetro!
+Caroline: It was a private dinner, Carlos. | Era um jantar particular, Carlos.
+Carlos: For two, I bet! Say no more! | Para duas, aposto! Não digo mais nada!
+= Ace+Carlos friends
+-
+Carlos: Ace! I've got rare saplings hidden in the wagon! | Ace! Tenho mudas raras escondidas na carroça!
+Ace: How rare? What bark? Shade or sun? Can I see? I'm already outside. | Raras quanto? Que casca? Sombra ou sol? Posso ver? Já estou aqui fora.
+Carlos: Haha, I haven't even parked yet! | Haha, eu nem estacionei ainda!
+= Aiden+Carlos neighbors
+-
+Carlos: Aiden, giving discounts again? You'll go broke! | Aiden, dando desconto de novo? Você vai falir!
+Aiden: They come back though! And they bring cookies! | Mas eles voltam! E trazem biscoito!
+Carlos: Cookies... now that is a currency I respect. | Biscoito... taí uma moeda que eu respeito.
+= Haruna+Veronica friends
+-
+Veronica: Haruna, I found an old atlas of the sea. Some coasts are missing. | Haruna, achei um atlas antigo do mar. Faltam algumas costas.
+Haruna: They are missing on purpose. | Faltam de propósito.
+Veronica: I see. I'll keep it on the shelf nobody asks about. | Entendi. Vou guardar na prateleira sobre a qual ninguém pergunta.
+= Carlos+Haruna neighbors
+-
+Carlos: Haruna, I know a story from every shore but yours! | Haruna, conheço uma história de cada costa, menos da sua!
+Haruna: Then you have something to look forward to. | Então você ainda tem o que esperar.
+Carlos: Ha! Best bargain I ever lost! | Ha! A melhor negociação que eu já perdi!
+= Carlos+Veronica tense
+-
+Carlos: Veronica, someone traded me a silk coat. It just weighs down my pack! | Veronica, me deram um casaco de seda numa troca. Só pesa na mochila!
+Veronica: Which season? Which cut? Do not fold it. DO NOT fold it. | De qual coleção? Qual corte? Não dobra. NÃO DOBRA.
+Carlos: That's the most words you've ever said to me! | Você nunca falou tanto comigo!
+= Evelyne+Leon rivals
+-
+Leon: Who bought every energy drink in my store? | Quem comprou todos os energéticos da minha loja?
+Evelyne: Poets lie, so I won't answer one. | Poetas mentem, então não respondo a um.
+Leon: I needed one of those to survive the shift... | Eu precisava de um para sobreviver ao expediente...
+Evelyne: ...Fine. Half a can. By the door. Tell no one. | ...Tá. Meia lata. Do lado da porta. Não conta para ninguém.
+= Carlos+Maria friends
+-
+Maria: Carlos, how's your mule doing after that long trip? | Carlos, como está a sua mula depois dessa viagem toda?
+Carlos: Fat and happy! She won't take a step without your oats now! | Gorda e feliz! Agora ela não dá um passo sem a sua aveia!
+Maria: Then you'll just have to come back more often! | Então vocês vão ter que voltar mais vezes!

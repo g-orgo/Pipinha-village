@@ -9,5 +9,6 @@
   "pipinha.home.lost": "Your home could not be found. Use /sethome to choose another place.",
   "pipinha.home.not_standing": "Stand on the ground or on a deck to set your home.",
   "pipinha.home.welcome": "Home, sweet home.",
-  "pipinha.home.error": "Something went wrong with your home. Please try again."
+  "pipinha.home.error": "Something went wrong with your home. Please try again.",
+  "biome.pipinha.vacuo": "Vacuum"
 }

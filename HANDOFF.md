@@ -29,6 +29,10 @@ O que já foi feito está em `docs/context/history.md` (uma linha por unidade) e
 
 ### Técnico
 
+- Memória, salto súbito de cerca de 3 GB (causa em aberto): ler `logs/mem/*.tsv` e `*-jumpN.txt` da próxima sessão e cruzar com `logs/latest.log` (waystone, `/home`, terreno novo).
+- Memória, congelamentos: na próxima sessão jogada, começar por `grep -A 16 "\[ramWatch\]" logs/latest.log` (RAM do PC, o que cresceu, o que o dono fazia e onde o jogo parou). Ver `decisions.md`, "aviso de RAM crítica no log".
+- Memória: argumentos de Java repostos em 2026-12-25 nas duas cópias do perfil. Na próxima sessão, conferir se valeram (existe `pipinha-gc.log` novo em `curseforge/minecraft/`), ler `logs/mem/*-heap.txt` e o heap vivo no log de GC e, se couber, baixar o perfil de 6816 para 6144 MB; se não couber, cortar o que o histograma apontar. Ver `decisions.md`, "menos dados parados na memória".
+- Memória, segundo corte (2026-12-25): na próxima sessão, `grep memFix logs/latest.log` deve ter as linhas de EMI, ModernFix, Punchy e GeckoLib; comparar o heap vivo no `pipinha-gc.log` com 5,6 GB e o `NativeJavaMethod` do `logs/mem/*-heap.txt` com 1,16 milhão. Se o vivo ficar abaixo de ~4,7 GB, baixar o perfil para 6144. Se não, falta achar quem segura os `byte[]` (~1 GB): só um heap dump responde. Ver `decisions.md`, "cinco cópias inúteis".
 - F3: `config/relics/**` (formato pode ter mudado) e os ~100 arquivos "manual" de `tools/configport/REPORT.md` (conferir).
 - F4/F5: sobram cerca de 1400 referências a mods ausentes em tabelas e 221 texturas sem par (`tools/kjsport/IDSCAN.md`). Corrigir só o que aparecer no log (conferir).
 - F6: conferir se alguma quest ainda cita Splendid Slimes ou Splendid Cogs (já está em `state.md`).
@@ -70,3 +74,24 @@ Save: `saves/Solito solamente`. Backup `saves/Solito solamente backup-antes-erro
 - FEITO: backup e os quatro consertos do save.
 - FEITO: telhados no save (21).
 - Commit via commit-operator; history.md e state.md.
+
+## Pendente (2026-12-24): LOD do Distant Horizons nas ilhas flutuantes
+
+- Pedido: o LOD desenha a ilha como ela é, sem coluna até o vazio. Mexer só nisso.
+- Feito: mixins em `custom-mods/pipinha_skybound/src/com/pipinha/skybound/lod`, jar compilado em `mods/`, LOD antigo movido para `saves/Floating Islands dh_backup 2026-12-24/`. Causas em `docs/context/erros-comuns.md`.
+- Falta: o dono abrir `Floating Islands` e olhar as ilhas ao longe, de lado e por baixo. Depois, `grep -nE "islandlod|skybound.lod" logs/latest.log`: a linha `[islandlod]` prova só o mixin da superfície; erro de mixin citando `pipinha_skybound.lod` indica alvo errado.
+
+## Pendente (2026-12-24): névoa sobre o vazio
+
+- Feito: pacote `voidfog` do `pipinha_skybound`, jar compilado em `mods/`. Detalhes e ajustes em `docs/context/decisions.md`.
+- Falta: o dono olhar em `Floating Islands`. Depois, `grep -nE "voidfog|void_fog" logs/latest.log`: `lod depth texture` diferente de -1 e `gl error 0` indicam que a névoa leu os LODs.
+
+## Pendente (2026-12-25): gerador do barco sobrecarregado ao reabrir o mundo
+
+- Feito: pacote `kinetic` do `pipinha_skybound`, jar compilado em `mods/`. Causa em `docs/context/erros-comuns.md`.
+- Falta: o dono reiniciar o jogo, ligar o gerador no barco, sair do mundo e entrar de novo. Depois, `grep -n "ContraptionStress" logs/latest.log`: a linha mostra o estresse antes e depois da correção. Se o erro voltar sem essa linha, a causa é outra.
+
+## Pendente (2026-12-25): teste do dono da leva de lojas, moradores, Distant Horizons e esfera
+
+- Feito e publicado; detalhes em `docs/context/decisions.md`. Falta o dono reiniciar e olhar no jogo.
+- Depois: `grep -n "giving way\|nowhere to step\|Haruna:" logs/latest.log`, `grep -n "Failed parsing shops" logs/latest.log` (deve vir vazio) e a memória com o Distant Horizons no `pipinha-gc.log`.

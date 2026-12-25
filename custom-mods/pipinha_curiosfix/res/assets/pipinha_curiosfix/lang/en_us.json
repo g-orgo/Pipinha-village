@@ -1,0 +1,8 @@
+{
+  "key.categories.pipinha": "Pipinha's Village",
+  "key.pipinha_curiosfix.curio_wheel": "Curios Wheel (hold, on foot)",
+  "curios.identifier.tools": "Tools",
+  "gui.pipinha_curiosfix.wheel.page": "%s/%s (scroll to change page)",
+  "gui.pipinha_curiosfix.wheel.return": "Return items to their Curios slots",
+  "message.pipinha_curiosfix.wheel.slot_taken": "This hotbar slot is taken. Pick an empty one"
+}

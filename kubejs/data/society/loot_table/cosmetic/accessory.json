@@ -1,0 +1,141 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "candlelight:necktie"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "crabbersdelight:pearl_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "beachparty:sunglasses"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "beachparty:swim_wings"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beachparty:rubber_ring_axolotl"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beachparty:rubber_ring_blue"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beachparty:rubber_ring_pelican"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beachparty:rubber_ring_pink"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "beachparty:rubber_ring_stripped"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_puffy_scarf"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_black_bowtie"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_black_tie"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_red_glasses"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_orange_shades"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_groucho_glasses"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_engineer_goggles"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_eyepatch"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_cat_ears"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_red_ribbons"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_polka_dotted_bows"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_pink_flower_bud"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_blue_butterfly"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_four_leaf_clover"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_witch_pin"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_devil_horns"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_devil_tail"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "botania:cosmetic_unicorn_horn"
+        }
+      ]
+    }
+  ]
+}

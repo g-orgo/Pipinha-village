@@ -1,27 +1,18 @@
-"""Builds the hostile spawn toggle button textures used by
+"""Builds the 16x16 faces of the hostile spawn toggle button used by
 kubejs/startup_scripts/hostileSpawnToggle.js.
 
-Each sheet is 64x64. Column u=0 is "hostile mobs spawn", column u=20 is
-"hostile mobs do not spawn" (same face with a red slash). Rows: v=0 normal,
-v=20 hovered, v=40 disabled, like ImageButton expects (yDiffTex = 20).
+The button frame is drawn by the game from the active resource packs, so only
+the face lives here: "on" is "hostile mobs spawn", "off" is the same face with a
+red slash. Each palette uses the colors of the lock button of its interface pack.
 
-The frame is cut from the 20 px wide button of each pack's widgets.png
-(left 10 px + right 10 px of the 200 px bar, same as vanilla Button does), so
-the toggle matches the difficulty button next to it. The glyph uses the same
-palette as the lock icon of that pack.
-
-Usage (from the instance root):
-  python3 sunlit_tools/gen_hostile_toggle_icons.py <vanilla widgets.png> <excalibur widgets.png>
+Usage (from the instance root): python3 tools/pack_tools/gen_hostile_toggle_icons.py
 """
-import sys
 from pathlib import Path
 
 from PIL import Image
 
-OUT_DIR = Path("kubejs/assets/kubejs/textures/gui")
-
-# widgets.png rows of the 200x20 button bar.
-BAR_ROWS = {"normal": 66, "hover": 86, "disabled": 46}
+OUT_DIR = Path("kubejs/assets/kubejs/textures/gui/sprites")
+SIZE = 16
 
 # Creeper face, 8x8 inside a 1 px outline. "F" face, "L" lit top edge, "D" feature.
 FACE = [
@@ -36,76 +27,60 @@ FACE = [
 ]
 
 PALETTES = {
-    "vanilla": {
+    "hostile_spawns": {
         "outline": (0, 0, 0),
         "L": (214, 214, 214),
         "F": (170, 170, 170),
         "D": (69, 69, 69),
         "slash": (176, 46, 38),
-        "disabled_mix": (111, 111, 111),
     },
-    "excalibur": {
+    "hostile_spawns_excalibur": {
         "outline": (42, 34, 28),
         "L": (187, 160, 131),
         "F": (156, 130, 101),
         "D": (42, 34, 28),
         "slash": (138, 51, 36),
-        "disabled_mix": (70, 57, 45),
+    },
+    "hostile_spawns_flowery": {
+        "outline": (90, 58, 57),
+        "L": (236, 225, 205),
+        "F": (201, 177, 161),
+        "D": (90, 58, 57),
+        "slash": (176, 46, 38),
     },
 }
 
 
-def mix(color, other, amount):
-    return tuple(round(c * (1 - amount) + o * amount) for c, o in zip(color, other))
+def build(pal, slashed):
+    img = Image.new("RGBA", (SIZE, SIZE), (0, 0, 0, 0))
 
+    def put(x, y, key):
+        img.putpixel((x, y), pal[key] + (255,))
 
-def frame(widgets, row):
-    bar = widgets.crop((0, row, 200, row + 20))
-    out = Image.new("RGBA", (20, 20))
-    out.paste(bar.crop((0, 0, 10, 20)), (0, 0))
-    out.paste(bar.crop((190, 0, 200, 20)), (10, 0))
-    return out
-
-
-def draw_glyph(img, pal, disabled, slashed):
-    def put(x, y, color):
-        if disabled:
-            color = mix(color, pal["disabled_mix"], 0.55)
-        img.putpixel((x, y), color + (255,))
-
-    ox, oy = 5, 5
+    origin = 3
     for i in range(10):
-        put(ox + i, oy, pal["outline"])
-        put(ox + i, oy + 9, pal["outline"])
-        put(ox, oy + i, pal["outline"])
-        put(ox + 9, oy + i, pal["outline"])
+        put(origin + i, origin, "outline")
+        put(origin + i, origin + 9, "outline")
+        put(origin, origin + i, "outline")
+        put(origin + 9, origin + i, "outline")
     for y, line in enumerate(FACE):
         for x, key in enumerate(line):
-            put(ox + 1 + x, oy + 1 + y, pal[key])
+            put(origin + 1 + x, origin + 1 + y, key)
     if slashed:
-        for i in range(3, 17):
-            put(i, i, pal["slash"])
-            if i + 1 <= 16:
-                put(i + 1, i, pal["slash"])
-
-
-def build(widgets_path, pal):
-    widgets = Image.open(widgets_path).convert("RGBA")
-    sheet = Image.new("RGBA", (64, 64), (0, 0, 0, 0))
-    for col, slashed in ((0, False), (20, True)):
-        for row_v, state in ((0, "normal"), (20, "hover"), (40, "disabled")):
-            tile = frame(widgets, BAR_ROWS[state])
-            draw_glyph(tile, pal, state == "disabled", slashed)
-            sheet.paste(tile, (col, row_v))
-    return sheet
+        for i in range(1, 15):
+            put(i, i, "slash")
+            if i + 1 <= 14:
+                put(i + 1, i, "slash")
+    return img
 
 
 def main():
-    vanilla, excalibur = sys.argv[1], sys.argv[2]
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    build(vanilla, PALETTES["vanilla"]).save(OUT_DIR / "hostile_spawns.png")
-    build(excalibur, PALETTES["excalibur"]).save(OUT_DIR / "hostile_spawns_excalibur.png")
-    print("written:", OUT_DIR / "hostile_spawns.png", OUT_DIR / "hostile_spawns_excalibur.png")
+    for folder, pal in PALETTES.items():
+        out = OUT_DIR / folder
+        out.mkdir(parents=True, exist_ok=True)
+        build(pal, False).save(out / "on.png")
+        build(pal, True).save(out / "off.png")
+        print("written:", out)
 
 
 if __name__ == "__main__":

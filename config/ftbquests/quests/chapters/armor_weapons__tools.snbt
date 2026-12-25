@@ -19,18 +19,11 @@
 				id: "minecraft:leather_chestplate"
 			}
 			id: "48F1059FC059D3E5"
-			rewards: [
-				{
-					id: "01AA734D4E71E06A"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "7159679D8BA2DCED"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "01AA734D4E71E06A"
+				table_id: 3196005534963922433L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3CE6113B51970AC2"
 				item: { components: { "ftbfiltersystem:filter": "or(item(sewingkit:wool_shirt)item(sewingkit:wool_hat)item(sewingkit:wool_pants)item(sewingkit:wool_shoes)item(minecraft:leather_helmet)item(minecraft:leather_chestplate)item(minecraft:leather_leggings)item(minecraft:leather_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -45,18 +38,6 @@
 				id: "minecraft:chainmail_chestplate"
 			}
 			id: "21FD7614E314BA14"
-			rewards: [
-				{
-					id: "52124FAA2E44D09A"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "7C56A1D20E407988"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "7D036618EBB21410"
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:chainmail_helmet)item(minecraft:chainmail_chestplate)item(minecraft:chainmail_leggings)item(minecraft:chainmail_boots)item(minecraft:copper_helmet)item(minecraft:copper_chestplate)item(minecraft:copper_leggings)item(minecraft:copper_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -71,11 +52,6 @@
 				id: "minecraft:golden_chestplate"
 			}
 			id: "7A5974D470C5AA9C"
-			rewards: [{
-				id: "58C22308DD7F618A"
-				table_id: 5512012573742825763L
-				type: "random"
-			}]
 			tasks: [{
 				id: "6E8880D4D8EB4DF5"
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:golden_helmet)item(minecraft:golden_chestplate)item(minecraft:golden_leggings)item(minecraft:golden_boots)item(mapperbase:steel_helmet)item(mapperbase:steel_chestplate)item(mapperbase:steel_leggings)item(mapperbase:steel_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -90,18 +66,6 @@
 				id: "minecraft:iron_chestplate"
 			}
 			id: "0ACB2E342421B74E"
-			rewards: [
-				{
-					id: "46568768817F12E6"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "381593791C453C95"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "487C30F04C7295E0"
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:iron_helmet)item(minecraft:iron_chestplate)item(minecraft:iron_leggings)item(minecraft:iron_boots)item(oreganized:silver_helmet)item(oreganized:silver_chestplate)item(oreganized:silver_leggings)item(oreganized:silver_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -116,11 +80,6 @@
 				id: "minecraft:diamond_chestplate"
 			}
 			id: "38A0B8D54F85B846"
-			rewards: [{
-				id: "3FA5D3085CF6134E"
-				table_id: 5512012573742825763L
-				type: "random"
-			}]
 			tasks: [{
 				id: "3E0453D9C60A9B8C"
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:diamond_helmet)item(minecraft:diamond_chestplate)item(minecraft:diamond_leggings)item(minecraft:diamond_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -135,18 +94,6 @@
 				id: "minecraft:netherite_chestplate"
 			}
 			id: "4C2120EC29BE0E64"
-			rewards: [
-				{
-					id: "7F752E2236C93273"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0D0643B9052267DE"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "5E760A955BFF6876"
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:netherite_helmet)item(minecraft:netherite_chestplate)item(minecraft:netherite_leggings)item(minecraft:netherite_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -161,18 +108,6 @@
 				id: "aquaculture:neptunium_chestplate"
 			}
 			id: "33FD69B12C21E495"
-			rewards: [
-				{
-					id: "24F8C8DC479FA713"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "5254CF5E39B58E87"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "2ED9B316F07C51F3"
 				item: { components: { "ftbfiltersystem:filter": "or(item(aquaculture:neptunium_helmet)item(aquaculture:neptunium_chestplate)item(aquaculture:neptunium_leggings)item(aquaculture:neptunium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -187,18 +122,6 @@
 				id: "minecraft:stone_pickaxe"
 			}
 			id: "43C52E202277C5AA"
-			rewards: [
-				{
-					id: "3E6C6B2F92D882C5"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "6822CA5C8818B10F"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "0E5D7529339C2A99"
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:stone_shovel)item(minecraft:stone_pickaxe)item(minecraft:stone_axe)item(minecraft:stone_hoe)item(minecraft:stone_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -213,18 +136,11 @@
 				id: "minecraft:copper_pickaxe"
 			}
 			id: "2C0B9E41D7A35F16"
-			rewards: [
-				{
-					id: "717D9E62C8F798B6"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "455536F33CC5054E"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "717D9E62C8F798B6"
+				table_id: 3196005534963922433L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3D1CAF52E8B46027"
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:copper_shovel)item(minecraft:copper_pickaxe)item(minecraft:copper_axe)item(minecraft:copper_hoe)item(minecraft:copper_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -239,18 +155,6 @@
 				id: "minecraft:golden_pickaxe"
 			}
 			id: "32FE1F4EF913EADA"
-			rewards: [
-				{
-					id: "3E1522F9635CFA12"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "2F283153FEB96389"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "4D916A97F18FCE61"
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:golden_shovel)item(minecraft:golden_pickaxe)item(minecraft:golden_axe)item(minecraft:golden_hoe)item(minecraft:golden_sword)item(mapperbase:steel_shovel)item(mapperbase:steel_pickaxe)item(mapperbase:steel_axe)item(mapperbase:steel_hoe)item(mapperbase:steel_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -269,18 +173,6 @@
 				id: "minecraft:iron_pickaxe"
 			}
 			id: "08241E18191275AE"
-			rewards: [
-				{
-					id: "7389B55B59C3EFDE"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "4C7267E1A018E970"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "18CE25FAB2D5E7FE"
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:iron_shovel)item(minecraft:iron_pickaxe)item(minecraft:iron_axe)item(minecraft:iron_hoe)item(minecraft:iron_sword)item(oreganized:silver_shovel)item(oreganized:silver_pickaxe)item(oreganized:silver_axe)item(oreganized:silver_hoe)item(oreganized:silver_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -333,11 +225,6 @@
 				id: "aquaculture:neptunium_pickaxe"
 			}
 			id: "4EA02089CD02F7C0"
-			rewards: [{
-				id: "21B8C426947C574D"
-				table_id: 5512012573742825763L
-				type: "random"
-			}]
 			tasks: [{
 				id: "1756A4BFB7D46C3B"
 				item: { components: { "ftbfiltersystem:filter": "or(item(aquaculture:neptunium_shovel)item(aquaculture:neptunium_pickaxe)item(aquaculture:neptunium_axe)item(aquaculture:neptunium_hoe)item(aquaculture:neptunium_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -349,26 +236,14 @@
 		{
 			dependencies: ["319129CE8210964A"]
 			id: "0B85DF081F75ECA7"
-			rewards: [
-				{
-					id: "2605209B1A6CAD51"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
+			rewards: [{
+				id: "2605209B1A6CAD51"
+				item: {
+					count: 1
+					id: "numismatics:crown"
 				}
-				{
-					id: "6F413B7C984349EC"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "3F3ABEB15DCE4BFE"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "25726DD0405094ED"
 				item: { count: 1, id: "society:galaxy_sword" }
@@ -407,18 +282,6 @@
 			dependencies: ["1E5531421815CDB3"]
 			id: "617AC2E80908BFD7"
 			optional: true
-			rewards: [
-				{
-					id: "1AF00A197848CDAE"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "6FC02D27D298F3E3"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			size: 2.0d
 			tasks: [{
 				icon: {
@@ -435,26 +298,14 @@
 		{
 			dependencies: ["34206688082CCC57"]
 			id: "3B30AFF91D59746A"
-			rewards: [
-				{
-					id: "5AFEED8149346DA0"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+			rewards: [{
+				id: "5AFEED8149346DA0"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
 				}
-				{
-					id: "1E34A35C291CCF39"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "4472AD26E62E595F"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "436D7FA36BB7DBC7"
 				item: { count: 1, id: "quark:pickarang" }
@@ -466,26 +317,14 @@
 		{
 			dependencies: ["617AC2E80908BFD7"]
 			id: "10C0B87E2EA1C8A5"
-			rewards: [
-				{
-					id: "478FF52B8E89F86D"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
+			rewards: [{
+				id: "478FF52B8E89F86D"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
 				}
-				{
-					id: "5D6D46C0966311DD"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "4AEE69B0A7ECA8F6"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "5299C59E4EFC60A1"
 				item: { count: 1, id: "rehooked:wood_hook" }
@@ -508,26 +347,14 @@
 		{
 			dependencies: ["10C0B87E2EA1C8A5"]
 			id: "702A9E699FC422CC"
-			rewards: [
-				{
-					id: "44E2A57DD54F4A43"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
+			rewards: [{
+				id: "44E2A57DD54F4A43"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
 				}
-				{
-					id: "3647F1208656ABF2"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "59B49F4738576FC3"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "1E750F85853859DC"
 				item: { count: 1, id: "rehooked:iron_hook" }
@@ -539,26 +366,14 @@
 		{
 			dependencies: ["702A9E699FC422CC"]
 			id: "5C8CF40663CCE754"
-			rewards: [
-				{
-					id: "4CD41495CD166B97"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+			rewards: [{
+				id: "4CD41495CD166B97"
+				item: {
+					count: 1
+					id: "numismatics:cog"
 				}
-				{
-					id: "06282C25E8356E02"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "59A68BBE75D37870"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "1709778FF4B4130C"
 				item: { count: 1, id: "rehooked:diamond_hook" }
@@ -570,26 +385,14 @@
 		{
 			dependencies: ["5C8CF40663CCE754"]
 			id: "001F144802D59DB4"
-			rewards: [
-				{
-					id: "39CEA2F22564D0FB"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+			rewards: [{
+				id: "39CEA2F22564D0FB"
+				item: {
+					count: 1
+					id: "numismatics:cog"
 				}
-				{
-					id: "04A84577DE890310"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "26A1006F5CD75915"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "26D6DCA1D6DCB1A2"
 				item: { count: 1, id: "rehooked:ender_hook" }
@@ -601,21 +404,14 @@
 		{
 			dependencies: ["5C8CF40663CCE754"]
 			id: "4F54E885ECC26922"
-			rewards: [
-				{
-					id: "7FFD73B83D19A769"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+			rewards: [{
+				id: "7FFD73B83D19A769"
+				item: {
+					count: 1
+					id: "numismatics:cog"
 				}
-				{
-					id: "333E0CC3F8D4B25A"
-					table_id: 5512012573742825763L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "3A9A868DFD2489D9"
 				item: { count: 1, id: "rehooked:blaze_hook" }
@@ -656,26 +452,14 @@
 				id: "create:copper_backtank"
 			}
 			id: "4EFD1F876D69591E"
-			rewards: [
-				{
-					id: "513417F90E4B9769"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
+			rewards: [{
+				id: "513417F90E4B9769"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
 				}
-				{
-					id: "4B2E27484D885D98"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "6744C377B78A15EF"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "683268C23DA4539C"
@@ -697,26 +481,14 @@
 				id: "create:netherite_diving_helmet"
 			}
 			id: "1BA73EA72B471270"
-			rewards: [
-				{
-					id: "46F8621CBFAD3966"
-					item: {
-						count: 1
-						id: "numismatics:sun"
-					}
-					type: "item"
+			rewards: [{
+				id: "46F8621CBFAD3966"
+				item: {
+					count: 1
+					id: "numismatics:sun"
 				}
-				{
-					id: "3953F4A75A5B9C06"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "1DA29D9E8AEF61D7"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "428FFD2A753C865A"
@@ -764,21 +536,14 @@
 		{
 			dependencies: ["4EFD1F876D69591E"]
 			id: "5E89F151176083E6"
-			rewards: [
-				{
-					id: "5CCF1F636469BF46"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+			rewards: [{
+				id: "5CCF1F636469BF46"
+				item: {
+					count: 1
+					id: "numismatics:cog"
 				}
-				{
-					id: "5F686BB7DD00E5E9"
-					table_id: 5512012573742825763L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "64F4D6DFFD587DC0"
 				item: { count: 1, id: "create:extendo_grip" }
@@ -803,26 +568,14 @@
 		{
 			dependencies: ["34206688082CCC57"]
 			id: "55A3F4C2B6F3460B"
-			rewards: [
-				{
-					id: "33550E79FF5DE2D6"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+			rewards: [{
+				id: "33550E79FF5DE2D6"
+				item: {
+					count: 1
+					id: "numismatics:cog"
 				}
-				{
-					id: "1770C1B31A6529B9"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "5729567DEB2E20FC"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "4AC7D85EE4EA0CB0"
 				item: { count: 1, id: "gag:mining_dynamite" }
@@ -837,21 +590,14 @@
 				id: "justhammers:diamond_hammer"
 			}
 			id: "66510F15A69EBAED"
-			rewards: [
-				{
-					id: "03FACD1CB0A7EF22"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+			rewards: [{
+				id: "03FACD1CB0A7EF22"
+				item: {
+					count: 1
+					id: "numismatics:cog"
 				}
-				{
-					id: "480F06A0A93399B5"
-					table_id: 5512012573742825763L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "5BC87C4D31D9CEB1"
 				item: { components: { "ftbfiltersystem:filter": "or(item(justhammers:small_core)item(justhammers:impact_core))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -866,18 +612,6 @@
 				id: "oreganized:electrum_chestplate"
 			}
 			id: "6FDA9C1E5D681CDA"
-			rewards: [
-				{
-					id: "6D21E46CE0BBFE89"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "64FCB032CB319172"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "652F7B6F053D1586"
 				item: { components: { "ftbfiltersystem:filter": "or(item(oreganized:electrum_helmet)item(oreganized:electrum_chestplate)item(oreganized:electrum_leggings)item(oreganized:electrum_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -892,18 +626,6 @@
 				id: "oreganized:electrum_pickaxe"
 			}
 			id: "11207C347FC407E1"
-			rewards: [
-				{
-					id: "054C36DAFA735A62"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "36F01380F49A6D62"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "2712211EC08C9471"
 				item: { components: { "ftbfiltersystem:filter": "or(item(oreganized:electrum_shovel)item(oreganized:electrum_pickaxe)item(oreganized:electrum_axe)item(oreganized:electrum_hoe)item(oreganized:electrum_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -915,26 +637,14 @@
 		{
 			dependencies: ["0B85DF081F75ECA7"]
 			id: "062C9E95DF7C987D"
-			rewards: [
-				{
-					id: "0BB83B3A3B326CDB"
-					item: {
-						count: 1
-						id: "botania:cosmetic_cat_ears"
-					}
-					type: "item"
+			rewards: [{
+				id: "0BB83B3A3B326CDB"
+				item: {
+					count: 1
+					id: "botania:cosmetic_cat_ears"
 				}
-				{
-					id: "72E7D76E5F73ABCE"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "729A47E01C60FAD0"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "2176C463AE27D165"
 				item: { count: 1, id: "society:meowmageddon" }
@@ -949,18 +659,6 @@
 				id: "botania:manasteel_chestplate"
 			}
 			id: "6080E8F9B0DDAE72"
-			rewards: [
-				{
-					id: "5E67950B8A8EDC37"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "4D783B99D9CF3F87"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "12DAF95F0B50680C"
 				item: { components: { "ftbfiltersystem:filter": "or(item(botania:manasteel_leggings)item(botania:manasteel_chestplate)item(botania:manasteel_helmet)item(botania:manasteel_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -975,18 +673,6 @@
 				id: "botania:terrasteel_chestplate"
 			}
 			id: "6E4CC63B8CF1EDAF"
-			rewards: [
-				{
-					id: "7B4D94066DFDC6E3"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "75586F8912EEF74B"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "7EDA5896186979D5"
 				item: { components: { "ftbfiltersystem:filter": "or(item(botania:terrasteel_boots)item(botania:terrasteel_leggings)item(botania:terrasteel_chestplate)item(botania:terrasteel_helmet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }

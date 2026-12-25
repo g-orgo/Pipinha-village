@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.skybound.lod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CaveFillMixin",
+    "RoughSurfaceMixin",
+    "UndersideFacesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

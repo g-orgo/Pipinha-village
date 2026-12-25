@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:copper_shulker_box"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "numismatics:cog"
+  },
+  "base": {
+    "item": "sophisticatedstorage:shulker_box"
+  },
+  "addition": {
+    "item": "minecraft:copper_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:copper_shulker_box"
+  }
+}

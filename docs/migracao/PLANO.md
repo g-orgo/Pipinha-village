@@ -32,11 +32,11 @@ O trabalho pesado não são os mods, é o **conteúdo próprio**:
 ## Baixo nível
 
 ```py title:Status dos mods (mods_1.21.1.tsv)
-ok_neoforge        = 342  # mesmo projeto tem arquivo NeoForge 1.21.1
+ok_neoforge        = 341  # mesmo projeto tem arquivo NeoForge 1.21.1
 pack_ou_sem_loader = 27   # quase todos resource packs (Excalibur, Fresh Animations...)
 so_forge           = 5    # Daily Weather, Fragmentum, YUNG's API, Bot's Lib, My Server Is Compatible
 so_fabric          = 1    # XXL Packets
-desativado         = 7    # já fora do jogo hoje, não migram
+desativado         = 8    # fora do jogo, não migram (Sound Physics Remastered desde 2026-12-24)
 faltando           = 59   # sem 1.21.1 no CurseForge (ver tabela abaixo)
 ```
 
@@ -114,7 +114,7 @@ F11_entrega    # 1.21.1 vai para a main + Modpack.zip novo; 1.20.1 numa branch p
 
 ## Estado (2026-11-11)
 
-F0 e F1 prontas: 364 jars no boot limpo de 2026-11-12; hoje são 438 jars em `mods/` (em 2026-12-23 entraram Decocraft, Decocraft Nature, Unusual Furniture, Too Many Paintings, KJ Foliage, Fancy World Animations, Having a Blast, Freecam, Minecraft Cursor e Smooth Swapping, e saíram o Cinematic Interactions, os Hands-On e o `pipinha_cinematic_toms`; em 2026-12-21 entrou o `pipinha_lostcityfix`; em 2026-12-19 entraram `pipinha_skybound`, Create: Components and Additions e Create Aeronautics: FTB Chunks, mais Sounds com a biblioteca mru e o `pipinha_emifix`; adições de 2026-11-16 a 2026-11-20, a leva de construção/decoração de 2026-12-13/14, o `pipinha_cityspacing` de 2026-12-16 e a leva de geração de mundo de 2026-12-15: BOP, Oh The Biomes We've Gone, YUNG's Better Caves, TerraBlender, CorgiLib e Oh The Trees You'll Grow). Lista em `mods_instalados.tsv`. Conferido sem abrir o
+F0 e F1 prontas: 364 jars no boot limpo de 2026-11-12; hoje são 439 jars em `mods/` (em 2026-12-25 o Distant Horizons voltou; em 2026-12-24 entrou o C2ME e o Sound Physics Perfected ficou no lugar do Sound Physics Remastered; em 2026-12-23 entraram Decocraft, Decocraft Nature, Unusual Furniture, Too Many Paintings, KJ Foliage, Fancy World Animations, Having a Blast, Freecam, Minecraft Cursor e Smooth Swapping, e saíram o Cinematic Interactions, os Hands-On e o `pipinha_cinematic_toms`; em 2026-12-21 entrou o `pipinha_lostcityfix`; em 2026-12-19 entraram `pipinha_skybound`, Create: Components and Additions e Create Aeronautics: FTB Chunks, mais Sounds com a biblioteca mru e o `pipinha_emifix`; adições de 2026-11-16 a 2026-11-20, a leva de construção/decoração de 2026-12-13/14, o `pipinha_cityspacing` de 2026-12-16 e a leva de geração de mundo de 2026-12-15: BOP, Oh The Biomes We've Gone, YUNG's Better Caves, TerraBlender, CorgiLib e Oh The Trees You'll Grow). Lista em `mods_instalados.tsv`. Conferido sem abrir o
 jogo: todo jar tem `neoforge.mods.toml`, toda dependência obrigatória está presente (incluindo
 as que vêm dentro de outros jars) nenhuma incompatibilidade declarada bate com a versão
 instalada e as faixas de versão das dependências conferem (checker com versionRange desde 2026-11-12).

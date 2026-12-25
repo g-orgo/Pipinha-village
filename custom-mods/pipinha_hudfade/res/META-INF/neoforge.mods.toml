@@ -6,7 +6,7 @@ license="All Rights Reserved"
 modId="pipinha_hudfade"
 version="1.0.0"
 displayName="Pipinha's Village HUD Fade"
-description="Makes mod HUD layers (Colorful Hearts, Legendary Survival Overhaul, Create, ParCool and others) fade together with the rest of the HUD when Auto Hide HUD hides it."
+description="Makes mod HUD layers (Colorful Hearts, Legendary Survival Overhaul, Create, ParCool and others) fade together with the rest of the HUD when Auto Hide HUD hides it, and animates the sweat drops of the hot temperature symbol."
 
 [[mixins]]
 config="pipinha_hudfade.mixins.json"
@@ -36,5 +36,12 @@ side="CLIENT"
 modId="colorfulhearts"
 type="required"
 versionRange="[10.5,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.pipinha_hudfade]]
+modId="legendarysurvivaloverhaul"
+type="required"
+versionRange="[2.4,)"
 ordering="AFTER"
 side="CLIENT"

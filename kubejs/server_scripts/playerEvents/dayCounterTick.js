@@ -1,5 +1,7 @@
 console.info("[SOCIETY] dayCounterTick.js loaded");
 
+// Year length follows the season plan of the world (custom-mods/pipinha_society).
+const DayCounterSeasonPlans = Java.loadClass("com.pipinha.society.season.SeasonPlans");
 const playerTickRate = 200;
 
 const playerProgTime = 20;
@@ -47,7 +49,7 @@ PlayerEvents.tick((e) => {
     morningModulo < playerProgTime + playerTickRate
   ) {
     // Sleeping cuts the amount of possible days by half
-    let yearCount = player.stats.playTime / dayTickDuration / (((global.subSeasonDuration * 3) * 4) / 2);
+    let yearCount = player.stats.playTime / dayTickDuration / (DayCounterSeasonPlans.yearDays() / 2);
     if (
       !player.stages.has("master_cultivator_unlocked") && (player.stats.playTime > maxPlayTime || (yearCount > 1 && ["spring", "summer"].includes(global.getSeasonFromLevel(level))))
     ) {

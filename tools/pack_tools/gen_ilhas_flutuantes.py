@@ -73,10 +73,17 @@ Y = {'type': 'minecraft:y_clamped_gradient', 'from_y': -64, 'to_y': 320, 'from_v
 BOWL = [(0.0, 0.0, 2.5), (0.3, 0.62, 1.0), (1.0, 1.0, 0.15)]  # underside profile: round bowl, not a cone
 # Continentalness by distance from the coast: inland everywhere, highest on land. It only guides the
 # world spawn search (see spawn_target in main), the biome does not change along the ramp.
+# VacuumBiome.java (custom-mods/pipinha_skybound) reads this curve to tell the void from the coast: change both.
 CONT_PTS = [(-400.0, 0.05, 0.0), (-30.0, 0.34, 0.0), (30.0, 0.56, 0.0)]
 
 SPAWN = [{'temperature': [-2.0, 2.0], 'humidity': [-2.0, 2.0], 'continentalness': [0.555, 2.0], 'erosion': [-2.0, 2.0],
           'weirdness': [-2.0, 2.0], 'depth': 0.0, 'offset': 0.0}]
+
+# Biome of the void, applied by pipinha_skybound when a chunk loads. No weather, no mobs; the temperature
+# and the colours are the ones of the plains, so body temperature and crops on ships do not change there.
+VACUUM = {'has_precipitation': False, 'temperature': 0.8, 'downfall': 0.4,
+          'effects': {'sky_color': 7907327, 'fog_color': 12638463, 'water_color': 4159204, 'water_fog_color': 329011},
+          'spawners': {}, 'spawn_costs': {}, 'carvers': {}, 'features': []}
 
 
 def add(*xs):
@@ -253,6 +260,7 @@ def main():
         'structures': {'type': 'lithostitched:regex', 'pattern': SKIP_RE},
         'spawn_condition': {'type': 'lithostitched:height_filter', 'range_type': 'absolute',
                             'heightmap': 'WORLD_SURFACE_WG', 'permitted_range': {'min_inclusive': -48, 'max_inclusive': 512}}})
+    write('data/pipinha/worldgen/biome/vacuo.json', VACUUM)
     write_water()
     write_lc_profile()
     print('written', PACK)

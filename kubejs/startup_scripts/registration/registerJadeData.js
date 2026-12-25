@@ -14,7 +14,14 @@ const registerKey = (blockEntity, tag, key) => {
     }
   }
 };
+const $Mob = Java.loadClass("net.minecraft.world.entity.Mob");
+const $PetTameableUtils = Java.loadClass("com.evandev.redomesticate.util.TameableUtils");
+let petOwnerErrorLogged = false;
+
 JadeEvents.onCommonRegistration((e) => {
+  // Loaded here because Jade may not be constructed yet when the startup scripts run.
+  const $JadeAnimalOwner = Java.loadClass("snownee.jade.addon.vanilla.AnimalOwnerProvider");
+  const $JadeCommonProxy = Java.loadClass("snownee.jade.util.CommonProxy");
   const artisanMachineNbtKeys = ["stage", "recipe", "vintnerTier"];
   e.blockDataProvider("society:artisan_machine_jade", $BlockEntity).setCallback(
     (tag, accessor) => {
@@ -56,6 +63,33 @@ JadeEvents.onCommonRegistration((e) => {
       if (blockEntity.data != null && blockEntity.data.customName != null) {
         tag.putString("customName", global.nbtStr(blockEntity.data.customName));
       }
+    }
+  );
+
+  // Farm animals and small critters keep their owner in Redomesticate, which Jade does not read.
+  // Mobs with a vanilla owner (wolf, cat, horse) are left to Jade's own "animal_owner" line.
+  e.entityDataProvider("society:pet_owner_jade", $Mob).setCallback((tag, accessor) => {
+    // Declared outside the try: Rhino fails with "redeclaration of var" otherwise.
+    let entity;
+    let ownerId;
+    let ownerName;
+    try {
+      entity = accessor.getEntity();
+      if ($JadeAnimalOwner.getOwnerUUID(entity) != null) return;
+      ownerId = $PetTameableUtils.getOwnerUUIDOf(entity);
+      if (ownerId == null) return;
+      ownerName = $JadeCommonProxy.getLastKnownUsername(ownerId);
+      tag.putString("petOwner", ownerName == null ? "???" : String(ownerName));
+    } catch (err) {
+      if (!petOwnerErrorLogged) console.error(`[petOwnerJade] owner lookup failed: ${err}`);
+      petOwnerErrorLogged = true;
+    }
+  });
+
+  e.blockDataProvider("society:villager_home_jade", $BlockEntity).setCallback(
+    (tag, accessor) => {
+      if (accessor.getBlock().id !== "society:villager_home") return;
+      registerKey(accessor.blockEntity, tag, "type");
     }
   );
 });

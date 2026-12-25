@@ -1,5 +1,7 @@
 package com.pipinha.skybound;
 
+import com.pipinha.skybound.kinetic.ContraptionStress;
+import com.pipinha.skybound.npc.NpcsAboard;
 import java.util.function.Supplier;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
@@ -12,6 +14,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
@@ -45,6 +48,10 @@ public class PipinhaSkybound {
         BLOCK_ENTITIES.register(bus);
         bus.addListener(PipinhaSkybound::addToCreativeTab);
         ContraptionChunkLoader.init();
+        ContraptionStress.init();
+        if (ModList.get().isLoaded("easy_npc")) {
+            NpcsAboard.init();
+        }
         container.registerConfig(ModConfig.Type.COMMON, SkyboundConfig.SPEC);
     }
 

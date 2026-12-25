@@ -1,28 +1,22 @@
 {
-  "type": "sophisticatedbackpacks:backpack_upgrade",
-  "conditions": [
+  "neoforge:conditions": [
     {
       "type": "sophisticatedcore:item_enabled",
       "itemRegistryName": "sophisticatedbackpacks:gold_backpack"
     }
   ],
-  "key": {
-    "B": {
-      "item": "sophisticatedbackpacks:iron_backpack"
-    },
-    "G": {
-      "item": "minecraft:gold_block"
-    },
-    "c": {
-      "item": "society:gold_upgrade_smithing_template"
-    }
+  "type": "sophisticatedbackpacks:smithing_backpack_upgrade",
+  "template": {
+    "item": "society:gold_upgrade_smithing_template"
   },
-  "pattern": [
-    "cGc",
-    "cBc",
-    "ccc"
-  ],
+  "base": {
+    "item": "sophisticatedbackpacks:iron_backpack"
+  },
+  "addition": {
+    "item": "minecraft:gold_block"
+  },
   "result": {
+    "count": 1,
     "id": "sophisticatedbackpacks:gold_backpack"
   }
 }

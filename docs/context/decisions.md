@@ -81,9 +81,9 @@ Exemplo da época: ovo cru 4 para ovo frito 5; Bacon com Ovos 34 para 35 e Arroz
 - Nova categoria Puffish `society:mercantil` (Noções de Comércio, Pechincha I/II/III, Contratos Rentáveis I/II, antes Livro-Caixa em Dia e Balanço Fechado; 6 níveis, limite de 6 pontos). **A portar.**
 - XP: vender na Caixa de Envio dá ao dono `round(2 * sqrt(valor))`, no máximo 1500 por venda. Não alimenta a Maestria e não recebe o bônus de profissão.
 - Desconto: Pechincha I/II/III = 10/15/25% nas lojas, só nos itens do ofício (grupos em `global.MERCANTIL_GROUPS`, itens em `tools/mercantil_discounts.py`). Os grupos cobrem sementes caras, mudas, fertilizantes, ração, cocho, tesoura, varas, anzóis, minhoca, sementes de uva, sal, açúcar e garrafas, entre outros, de acordo com a profissão.
-- Como: o society_trading não tem preço por jogador, então cada troca ganha 3 cópias com desconto logo depois dela, liberadas por stage (`mercantil_<grupo>_<n>`, mantidos por `global.syncMercantilStages` no login e a cada 100 ticks). A troca original fica intacta, porque o Auto Trader descarta trocas com stage. Quem tem desconto vê o preço normal e o preço com desconto lado a lado.
+- Como: o society_trading não tem preço por jogador, então cada troca ganha 3 cópias com desconto logo depois dela, liberadas por stage (`mercantil_<grupo>_<n>`, mantidos por `global.syncMercantilStages` no login e a cada 100 ticks). A troca original fica intacta, porque o Auto Trader descarta trocas com stage. Quem tem desconto vê uma troca só, com o preço normal riscado (desde 2026-12-25).
 - Fora do desconto: trocas com stage_required/stage_removed/limit, trocas abaixo de 10 spurs e tudo da Guilda.
-**Ainda em aberto:** confirmar com o dono se ver os dois preços lado a lado é aceitável e se 10/15/25% está no tom certo.
+**Ainda em aberto:** confirmar com o dono se 10/15/25% está no tom certo. Os dois preços lado a lado foram recusados (2026-12-25).
 
 #### 2026-10-26: cristais de profissão na Guilda
 - **Cristal do Arrependimento: Profissões** (`society:crystal_of_regret_professions`), vendido por 16000. Ao usar: tira todas as profissões, reabre as missões de contrato, ressincroniza o scoreboard do bônus de XP e os stages do desconto Mercantil. As vagas extras compradas ficam.
@@ -1062,3 +1062,312 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Extra**: se o dragão nunca foi morto no mundo, uma segunda linha avisa que a saída do End não abre.
 - **Verificação**: fora do jogo. Build, JSON dos textos e código do rosto conferidos. Falta ver no jogo.
 - **Reverter**: tirar o registro do `HostileNotices` em `Society.java` e recompilar.
+
+#### 2026-12-24: dicas de relacionamento verdadeiras e numa lista só
+
+- **Pedido**: o que a dica diz do morador tem que valer no presente (Leon e o que ele não gosta, Veronica e as ovelhas), com mais dicas e todas agrupadas, para um pop-up do despertar ler depois.
+- **Lista**: `global.relationshipTips` em `kubejs/startup_scripts/relationshipTips.js` (42 dicas; morador, presentes prometidos e chave do texto). `global.relationshipTipText(tip)` devolve o texto com o rosto. O pop-up lê daqui, sem copiar a lista.
+- **Mod Tips**: as dicas de relacionamento não têm arquivo no mod Tips (ver "dicas de relacionamento só no amanhecer"). `node tools/pack_tools/check_relationship_tips.js` acusa texto faltando e dica de relacionamento nas pastas `tips/`.
+- **Gostos novos**: Leon odeia peixe. Veronica gosta de `#society:sheep_products` (leite, queijo, lã e o que se faz com lã) e ama lã fina, merino e queijo de ovelha curado. Caroline gosta de `#society:goat_products` (o leite de cabra caía em "não gosta"). As duas tags entraram em `#society:villager_gift`, porque lã nem podia ser dada de presente.
+- **Fora da tag de ovelha**: carne de carneiro (contradiz a dica) e linha, runas, Mana String e lente do Botania, que só passam pela lã. A lista de itens feitos de lã veio das receitas; mod novo com item de lã entra à mão.
+- **Ordem dos gostos**: item citado pelo id vence tag, e entre tags o "odeia" vem antes do "neutro". Antes a Veronica gostava de Tubasmoke, a Evelyne era neutra a peixe e chá de trufas, e a Caroline a bala e energético, apesar de a tabela dizer o contrário.
+- **Verificação**: fora do jogo, no Rhino do pack, com cada presente prometido nas dicas passando pela função real. Falta ver no jogo.
+
+#### 2026-12-24: moradores conversam entre si e com o jogador
+
+- **Pedido**: os moradores ativos do jogador conversam de tempos em tempos, entre si e com ele, com vínculos de verdade e falas conforme a afinidade. No commit, este patch é a "atualização do relacionamento".
+- **Quem fala**: morador que o jogador já conhece e que tem casa posta por ele (`dayLastPlaced` maior que 0), ou que está a até 48 blocos (casa posta por outro jogador). Só o jogador dono da afinidade vê as mensagens, no chat, no formato dos avisos da Maria.
+- **Quando**: 3 a 6 minutos depois de entrar, depois a cada 8 a 15 minutos. Dormindo ou morto, espera.
+- **Vínculos**: os 36 pares têm um tipo (casal, paixão, amizade, chefia, rivalidade, atrito, vizinhança) e de 1 a 3 conversas em ordem. A 2ª pede 2 corações e a 3ª pede 4, com pelo menos um dos dois. Casal, paixão e amizade conversam o dobro. Os vínculos vieram dos diálogos que já existiam (Caroline e Veronica, Aiden e Leon, o segredo da Haruna) e das dicas de relacionamento.
+- **Com o jogador** (revisto pelo dono em 2026-12-24): nenhuma fala espera resposta. Saíram os botões e o `/npcreply`. A maioria é papo furado e saudação, em três níveis de afinidade (0 e 1, 2 e 3, 4 e 5 corações). Não muda a afinidade nem dá item.
+- **Interações recentes**: o morador comenta a última compra na loja dele (troca do Carlos incluída, câmbio de moeda não), o último presente (gostou, indiferente, não gostou) ou a última conversa. Cada lembrança é dita uma vez, com 25% de chance por rodada, e some depois de 3 dias. Conversa só entra quando não há compra nem presente. Quem grava é `global.rememberVillager` (`globalNPCHandlers.js`); a loja é ligada ao morador pelo retrato (`texture`).
+- **Fonte**: `tools/pack_tools/villager_talks/*.txt` (inglês e português na mesma linha), depois `node tools/pack_tools/gen_villager_talks.js`, que gera `startup_scripts/villagerTalks.js` e `assets/society_talk/lang/`. O motor é `server_scripts/npcs/villagerChat.js` (tempos e chances no topo; log `[villagerChat]`).
+- **Verificação**: fora do jogo, `tools/pack_tools/js_harness/run_villager_chat.sh` (Rhino e NBT reais). Falta ver no jogo.
+
+#### 2026-12-24: estações por semana, com duração e região à escolha
+
+- **Pedido**: trocar "early, mid, late" por "Dia 1 da primeira semana de inverno", 4 semanas por estação como padrão, duração escolhida pelo jogador, regiões reais como a América Latina (calor contínuo, só chuva e seca, no máximo 2 semanas cada) e biomas de clima fixo como estão.
+- **Texto da tela** (pedido do dono, 2026-12-24): HUD e minimapa mostram só "First week, Dry season" (`SeasonText.hud`), com quebra na vírgula quando não cabe sob o minimapa. O dia continua na dica do calendário e nos comandos (`SeasonText.date`).
+- **Plano por mundo**: `com.pipinha.society.season` no `pipinha_society` guarda região e dias em `pipinha_season_plan` (dados do overworld) e manda no Serene Seasons por mixin em `SeasonTime`. O `sub_season_duration` do `seasons.toml` só serve para ler a data de mundos anteriores ao plano: não mudar esse valor.
+- **Onde se escolhe**: botão do calendário na linha da Dificuldade, nas Opções do mundo e na criação de mundo (`SeasonButtons`, `SeasonScreen`). Servidor: `/pipinha_seasons`.
+- **Regiões**: Quatro estações (3 a 84 dias, padrão 28); América Latina, Sul da Ásia e África tropical (3 a 14 dias por fase, padrão 14), que mudam só a força da chuva. As duas últimas foram escolha do agente ("regiões reais como...").
+- **Quatro estações por baixo**: nas regiões tropicais elas continuam, porque lojas, peixes e bônus dependem delas. Chuva = primavera e verão, seca = outono e inverno. Planta cresce na fase inteira. Um ano tropical tem 2 fases.
+- **Biomas tropicais em mundos de quatro estações**: seguem quentes o ano todo, mas a chuva e a seca deles, que duravam 60 dias, também respeitam o teto de 14.
+- **Tag por região**: `Holder.Reference#is` responde que o bioma é `sereneseasons:tropical_biomes` nas regiões tropicais, então qualquer mod que consulte a tag acompanha. Fora: `blacklisted_biomes` e biomas com temperatura base abaixo de 0,15.
+- **Clima e temperatura**: o Dew Drop recebe os dias prontos (`DewDropWeather`): seca sempre limpa. O LSO usa as temperaturas de chuva e seca dele, mesmo com `Tropical Seasons Enabled` desligado no config, menos nos biomas de clima fixo frio, que ficam como antes.
+- **Mundos existentes**: a data é convertida para o novo tamanho na primeira carga, na mesma estação e hora do dia.
+- **Verificação**: fora do jogo. Conta conferida em todas as durações e regiões; mixins aplicados pelo Sponge Mixin 0.8.7 com MixinExtras sobre os jars do pack, bytecode verificado. Falta ver no jogo.
+- **Reverter**: desfazer a mudança e recompilar o `pipinha_society`; a data dos mundos convertidos fica até 2 dias por estação fora do lugar.
+
+#### 2026-12-24: acordar às 6:00 e aviso da manhã com lucro, estação e dica
+
+- **Pedido**: acordar às 6:00 a tempo de ouvir o sino, ver o pop-up do lucro da 1.20.1 com os dias até a próxima estação e, depois, uma piscada vertical que troca o conteúdo por uma dica de relacionamento.
+- **Horário**: o Seamless Sleep deixava o jogador sair da cama às 5:27; ver `erros-comuns.md`.
+- **Aviso**: `startup_scripts/morningReport.js` soma as vendas e o pacote `morning` do `pipinha_society` desenha, no canto, na caixa e com a digitação do aviso antigo. O Ember's Text API não escala só na vertical. Tempos em `MorningTimeline`: 8 s de lucro, piscada de 0,4 s, 10 s de dica.
+- **Várias caixas**: um aviso só, com a soma. O nome da caixa aparece quando todas as que venderam têm o mesmo nome.
+- **Quando aparece**: toda manhã, com o sino, mesmo sem venda (lucro 0), por pedido do dono em 2026-12-24. As caixas básicas vendem nos ticks 5 a 14 e `morningReportTick.js` chama `global.startMorning` no 15: se já houve venda, nada se repete. A caixa inteligente vende a cada 4000 ticks e também mostra o aviso na hora da venda.
+- **Sino**: um por jogador, tocado só para ele, mesmo com várias caixas ou jogadores por perto. O sinal de redstone segue calando a caixa inteligente; na básica não cala mais, porque o aviso vem toda manhã e precisa somar a venda dela.
+- **Caixa cheia**: sem nenhuma venda, o aviso espera a mensagem de caixa cheia sair do canto.
+- **Dias**: `SeasonText.untilNext`, pelo plano de estações do mundo. Em região ou bioma tropical conta até a Chuva ou a Seca. As dicas vêm de `global.relationshipTips`.
+
+#### 2026-12-24: capítulo do barco só com o barco inicial, piloto automático no II (pedido do dono)
+
+- **Pedido**: tirar do capítulo do barco as missões de construir um barco do zero e levar o piloto automático, com o caminho até ele, para o mid game, no II.
+- **Decisão**: "Seu Próprio Barco" saiu do pack, com os avisos que apontavam para ela. "Mais Empuxo", "Que Altura É Essa?", "Altitude Constante", "Apontando o Caminho" e "Piloto Automático" foram para o II - Farm Building, num grupo sem dependência, com os mesmos ids, tarefas e recompensas, então o progresso continua. Substitui a trilha de 2026-12-22.
+- **Reverter**: voltar pelo git os dois capítulos e `airship_guide/`, e rodar o gerador.
+
+#### 2026-12-24: missões contadas pelos moradores (pedido do dono)
+
+- **Pedido**: as missões ligadas às obrigações de um morador são contadas por ele, com o rosto na missão e o texto como fala. O que não tem interlocutor continua com o narrador.
+- **Decisão**: 513 missões ganharam retrato (o mesmo dos diálogos, `dialog:textures/portraits`, 64x64), nome e texto em primeira pessoa. Maria: cultivo, bichos e companheiros. Leon: vendas, cozinha e bebidas. Caroline: dinheiro. Aiden: ferramentas, armas e minérios. Ace: construção, madeira e estradas. Veronica: armazenamento e Create. Carlos: Caverna do Crânio e escambo. Evelyne: magia, Nether, golems e teletransporte. Haruna: pesca e barcos. Selene: perfeição e maestria. Carvalho Sábio: resina e tronco de cogumelo.
+- **Narrador**: Welcome e "Seu Barco Voador" inteiros, as regras de bundle ("só N necessários") e as missões de interface ou configuração. As 5 missões do piloto automático só ganharam uma fala de abertura da Veronica: o texto delas não mudou.
+- **Fonte**: `tools/pack_tools/quest_voices/*.txt` (inglês e português na mesma linha; vozes e formato no `README.md` da pasta), aplicada por `tools/pack_tools/gen_quest_voices.py`. Idempotente.
+- **Junto**: essas missões não tinham descrição em `pt_br` (apareciam em inglês) e agora têm. Títulos e subtítulos não foram tocados. "Starting Farming" dizia 30 dias por estação e passou a dizer 4 semanas, à escolha de quem joga.
+- **Verificação**: fora do jogo. Números e termos destacados comparados com o original, chaves e texturas conferidas, Welcome e barco idênticos. Falta ver no jogo.
+- **Reverter**: voltar pelo git `lang/en_us.snbt` e as langs `en_us` e `pt_br` do `ftbquestlocalizer`.
+
+#### 2026-12-24: missões dão roupa e acessório, e menos missões dão extra (pedido do dono)
+- **Pedido**: "Todas as missões estão dando comida ou chapéus, mas primeiro que eu pedi cosméticos; ou seja, era para conter roupas também. E segundo que quando pedi isso mencionei que não deveriam ser todas..."
+- **Achado**: `quest_cosmetic` só tinha duas bolsas de chapéu do Simple Hats, e 976 das 1237 missões (79%) tinham o extra, o que na prática parecia todas.
+- **Decisão**: `quest_cosmetic` passa a 112 itens: 55% roupa (suéteres, camisas, vestidos, roupa de chef, de vinicultor, de festa e de praia), 25% chapéu (as bolsas continuam, com bonés e chapéus de outros mods) e 20% acessório (cachecol, gravata, óculos, colar, boias e enfeites do Botania). As cores da mesma peça dividem um peso só. Fora: armadura de combate e item com poder (Relics, anéis do Botania, conjuntos térmicos do LSO). O extra fica em 649 missões (52%), 478 com lanche e 171 com cosmético; 588 ficam sem. Quem continuou não mudou de tipo nem de id, então o que já foi resgatado segue resgatado; as recompensas antigas das missões não mudaram.
+- **Ferramenta**: `quest_snacks.py` agora também retira o extra de missão que saiu do sorteio. Lista em `COSMETICS`, fração em `SKIP_SLOTS`.
+- **Reverter**: `SKIP_SLOTS = {0, 6}` volta à fração antiga; rodar a ferramenta.
+
+#### 2026-12-24: dicas de relacionamento só no amanhecer (pedido do dono)
+- **Pedido**: dica de relacionamento só no amanhecer; nas telas de carregamento e pausa, só dicas sobre o modpack.
+- **Decisão**: os 42 JSONs de `kubejs/assets/society/tips/relationship/` saíram, então o mod Tips só sorteia as dicas do pack. As de relacionamento ficam em `relationshipTips.js` e só saem no aviso da manhã.
+- **Venda durante o dia**: a caixa inteligente continua mostrando lucro e estação na hora da venda, mas sem dica (`sale.morning` em `morningReport.js`, texto vazio no pacote). Sem dica, o aviso some depois do lucro, sem a piscada.
+- **Reverter**: desfazer `morningReport.js` e o pacote `morning`, recompilar o `pipinha_society` e recriar os JSONs a partir da lista.
+
+#### 2026-12-24: piloto automático em capítulo próprio (pedido do dono)
+- **Pedido**: "A missão de auto piloto deve ser um capítulo por sí só".
+- **Decisão**: as 5 caixas saíram do II - Farm Building para o capítulo "Piloto Automático" (`autopilot.snbt`), no mesmo grupo e logo depois do II, para continuar no mid game. Ids, tarefas, recompensas, textos e ligações são os mesmos, então o progresso continua. Substitui a parte do piloto automático na decisão "capítulo do barco só com o barco inicial", do mesmo dia.
+- **Reverter**: devolver as 5 caixas ao II, apagar `autopilot.snbt`, voltar o `filename` em `airship_guide/content.json` e a lista `ORDER` de `build_pet_guide.py`, e rodar os geradores.
+
+#### 2026-12-24: Ilhas Flutuantes é o único tipo de mundo (pedido do dono)
+- **Pedido**: remover o modo de jogo que não é de ilhas flutuantes; o jogador é obrigado a jogar nas ilhas.
+- **Antes**: Ilhas Flutuantes era o padrão, mas o botão Tipo de Mundo ainda alternava com o Padrão, o criativo liberava todos os tipos (2026-12-16) e "Recriar" mantinha o tipo do mundo copiado.
+- **Decisão**: `startup_scripts/forgeEvents/worldCreationLock.js` força `pipinha:ilhas_flutuantes` e o perfil `pipinha_ilhas` em todos os modos, sem exceção, e em "Recriar". Tipo de Mundo e Personalizar ficam escondidos e o botão Cities desativado. Substitui a liberação do criativo de 2026-12-16.
+- **Saves antigos**: mundo que já existe em outro tipo não muda e continua abrindo.
+- **Limite**: a trava é da tela Criar Mundo; servidor dedicado escolhe o tipo pelo `level-type` do `server.properties`.
+- **Reverter**: voltar o `worldCreationLock.js` pelo git.
+
+#### 2026-12-24: bioma Vácuo, sem clima, no vazio entre as ilhas (pedido do dono)
+- **Pedido**: longe das ilhas, flutuando sobre o vazio, não há clima e o bioma se chama Vácuo.
+- **Decisão**: bioma `pipinha:vacuo` (sem precipitação, sem mobs), escrito pelo `gen_ilhas_flutuantes.py`. Quem aplica é o `pipinha_skybound` (pacote `vacuum`), ao carregar cada chunk do mundo de ilhas, a partir de uns 40 blocos da costa. Assim vale também para chunk já gerado. A fonte de biomas não muda, então `/locate biome` e a Nature's Compass não acham o Vácuo e as waystones de bioma não mudam.
+- **Chuva é uma só por mundo**: no cliente, `Level.getRainLevel` cai a zero em 2 segundos quando a câmera entra no Vácuo (céu, nuvens, neblina, partículas e som). O servidor não muda. `SeasonRainMixin` impede a estação chuvosa tropical de fazer chover ali.
+- **Estações**: o Vácuo não entra nas tags do Serene Seasons. O barco recebe do Sable o bioma de onde está: `infertile_biomes` pararia a plantação do barco, e `blacklisted_biomes` a deixaria crescer o ano todo.
+- **Verificação**: codec real do Minecraft e gerador real em 2 seeds (nenhuma coluna de terra no Vácuo, 68% do mapa é Vácuo, cerca de 0,03 ms por chunk). Falta o dono ver no jogo.
+- **Reverter**: tirar o bloco `pipinha_skybound.vacuum.mixins.json` do `neoforge.mods.toml` e o pacote `vacuum`, recompilar. Manter o JSON do bioma, que fica gravado nos chunks salvos.
+
+#### 2026-12-24: C2ME fica no pack (pedido do dono)
+- **Pedido**: "o c2me vai ficar no pack, atualiza a lista".
+- **Entra**: Concurrent Chunk Management Engine 0.4.0-alpha.0.124 (`c2me`), que acelera a geração e o carregamento de chunks. É versão alpha. Só exige o Minecraft 1.21.1; as bibliotecas vêm dentro do próprio jar.
+- **Convivência**: o C2ME desliga sozinho três opções do ModernFix que mexem na mesma parte (`release_protochunks`, `paper_chunk_patches` e `chunk_deadlock`). Os mods que ele desaconselha (`dynview` e `betterchunkloading`) não estão no pack.
+- **Menu inicial**: sem linha, porque não traz conteúdo visível para o jogador. Pelo mesmo motivo, `README.md` e `READ_FIRST` não mudam.
+- **Verificação**: `unzip -t`, `neoforge.mods.toml`, `tools/modcheck` (faixas de versão sem aviso dele; nos mixins, só um alvo opcional da tela de opções do Sodium) e `logs/latest.log` de 2026-12-24, com o mod no Mod List.
+- **Reverter**: tirar o jar de `mods/` e desfazer a linha da lista e as contagens.
+
+#### 2026-12-24: névoa sobre o vazio das Ilhas Flutuantes (pedido do dono)
+- **Pedido**: o vazio parece esquisito com o Distant Horizons; estudar o FTB Skies II e, de sugestão, ter névoa abaixo do jogador, nas camadas perto do vazio.
+- **Achado**: o FTB Skies II Aero instalado não tem Distant Horizons nem névoa própria. O FTB Team Bases só tira, nos mundos de vazio, o disco escuro abaixo do horizonte (`getHorizonHeight`) e o escurecimento do céu perto do fundo (`getClearColorScale`). Aqui o Iris desliga o `enableDhFog` sempre que há shader, então a névoa por altura do `DistantHorizons.toml` não aparece com o Bliss nem com o Complementary.
+- **Decisão**: `pipinha_skybound`, pacote `voidfog`. Os dois ajustes do FTB (`VoidHorizonMixin`) e uma camada de névoa desenhada sobre a imagem pronta (`AFTER_LEVEL`, `shaders/core/void_fog.fsh`), que lê a profundidade do jogo e a dos LODs; vale com qualquer shader ou sem nenhum. Começa no Y 16, ou 12 blocos abaixo dos olhos se o jogador estiver mais baixo, e fecha em direção ao fundo. A cor é a da névoa do jogo (hora e clima). Some dentro de caverna, na água e com cegueira. Só em dimensão com o gerador `pipinha:ilhas_flutuantes`, que o servidor informa no login.
+- **Ajuste**: altura em `VoidFog.java` (`TOP`, `BELOW_PLAYER`); densidade e força em `void_fog.fsh` (`DENSITY`, `RAMP`, `HORIZON`, `MAX_ALPHA`).
+- **Verificação**: compilado; o GLSL real renderizado fora do jogo numa cena sintética (topo das ilhas e céu sem mudança). Nada foi visto no jogo.
+- **Reverter**: apagar o pacote `voidfog`, os `void_fog.*`, o `pipinha_skybound.voidfog.mixins.json` e a entrada dele no `neoforge.mods.toml`, e recompilar.
+
+#### 2026-12-24: moradores longe da borda e Haruna no timão, em contraption do Sable (pedido do dono)
+- **Pedido**: NPC não fica parado na borda de contraption do Sable (passar por ela pode; com cerca ou parede, ficar também pode). A Haruna fica à frente do manche, como se dirigisse, e isso vira dica.
+- **Achado**: o passeio e a volta para casa do EasyNPC miram uma posição do mundo. Com a contraption longe dali, o caminho termina no bloco mais próximo do alvo, que é a borda.
+- **Decisão**: `pipinha_skybound`, pacote `npc`. A bordo, o `DeckStrollGoal` assume o passeio: só para onde os 4 lados têm chão (até 3 blocos abaixo), cerca ou parede. O `HelmGoal` leva a Haruna (nome `dialog.npc.fisher.name`) ao lado do piloto no `simulated:steering_wheel` ou no `let_it_walk:pilot_controls`. Timão com o lugar do piloto em borda aberta só vale se não houver lugar coberto em volta.
+- **Verificação**: compilado e conferido contra os jars; `check_relationship_tips.js` sem falta. Nada foi visto no jogo.
+- **Correção (2026-12-24, o dono viu a Haruna fora do leme)**: nada do pacote ligava no jogo. O EasyNPC 7.18 embrulha o passeio em `OutOfCombatGoal` e o `NpcsAboard` procurava a classe do passeio direto. Agora lê os objetivos do NPC (`getEasyNPCObjectiveData`). O leme também passou a vir antes da regra da borda, só para a Haruna: ela fica no lugar do piloto mesmo sem cerca. Jogador no lugar tem a vez: ela se afasta 2 blocos ou mais e volta quando ele sai. O log `[npcsAboard] Haruna: ...` diz cada mudança (indo, no leme, jogador no leme, sem caminho).
+- **Conferido**: bytecode do EasyNPC e do Sable, e o barco do `Floating Islands` lido do save: leme virado para o sul, lugar do piloto com piso inteiro e corda dos dois lados. Falta ver no jogo.
+- **Ajuste (2026-12-24, pedido do dono)**: a Haruna cede o leme quando o jogador chega a 2 blocos dele, não só quando pisa no lugar do piloto. Ela se afasta 2 blocos ou mais do leme e passeia como os outros moradores; volta em até 2 segundos depois que o jogador se afasta. A distância fica em `PLAYER_DISTANCE`, no `HelmGoal.java`. Compilado; falta ver no jogo.
+- **Ajuste (2026-12-25, pedido do dono)**: o raio passou de 2 para 5 blocos (`PLAYER_DISTANCE`), e a Haruna só volta ao leme 30 segundos depois que o jogador sai do raio (`RETURN_DELAY_TICKS`); se ele voltar antes, a contagem recomeça. A contagem é por leme e não fica salva no mundo. Compilado; falta ver no jogo.
+- **Reverter**: apagar o pacote `npc`, a chamada em `PipinhaSkybound.java` e a dica `villager_haruna_helm`, e recompilar.
+
+#### 2026-12-24: Sound Physics Perfected no lugar do Sound Physics Remastered (troca do dono)
+- **Pedido**: troca de mods feita pelo dono em `mods/`; aplicar o protocolo.
+- **Entra**: Sound Physics Perfected 1.17.3 (`sound_physics_perfected`), só no cliente: eco e som abafado através dos blocos, com raios traçados. Exige NeoForge 21.1.141 ou mais novo e o YetAnotherConfigLib 3.7.1 ou mais novo (o pack tem o 3.8.2). MixinConstraints, MixinSquared e Sable Companion vêm dentro do jar.
+- **Sai (`.jar.disabled`)**: Sound Physics Remastered 1.5.2 (`sound_physics_remastered`). Nenhum outro jar depende dele. A pasta `config/sound_physics_remastered/` fica, para a volta não perder ajuste.
+- **Configs**: o mod novo lê só o `config/SoundPhysicsPerfected.json5`, que fica como está. Os ajustes do antigo não foram convertidos: lá, trovão, chuva e berrante estavam fora do efeito (taxa 0 no `sound_rates.properties`), e a `soundBlacklist` do novo está vazia.
+- **Menu inicial**: uma linha em Novidades e uma em Saiu, nos 4 idiomas. `README.md` e `READ_FIRST` não citavam o antigo e não mudam.
+- **Contagem**: continua em 439 jars.
+- **Verificação**: `unzip -t`, `neoforge.mods.toml`, `tools/modcheck` (faixas de versão e mixins, sem aviso dele) e `logs/latest.log` de 2026-12-24 18:20, com o mod no Mod List, a config lida e o motor de som iniciado. O efeito no jogo não foi ouvido.
+- **Reverter**: tirar o `.disabled` do Remastered, desativar o Perfected e desfazer as linhas de lista, status, docs e menu.
+
+#### 2026-12-24: cosméticos dos loots variados por tipo (pedido do dono)
+- **Pedido**: "Continuo vendo muitos chapéus entre os loots mas deveria ser cosméticos em geral, roupas também, e bem diversificado."
+- **Achado**: dos 549 itens da lista dos baús, 298 eram do Simple Hats; as roupas do Sewing Kit e do Fauna & Orchestra não entravam nela; mais da metade do sorteio de roupa de clima quente era chapéu; e as escavações do Little Joys, as caixas da pesca do Aquaculture e três temas de baú das cidades só davam bolsa de chapéu como cosmético.
+- **Decisão**: o tipo sai primeiro: 45% roupa, 35% acessório, 20% chapéu (`cosmeticTypes` em `loot/chestRulesLoot.js`), depois o mod e o item; as cores da mesma peça contam como uma. `cosmeticClothes` lista as roupas que o filtro de armadura barraria. Item removido do pack ou duplicado não sai. Bolsa de chapéu em qualquer baú vira cosmético sorteado. Em 25 escavações e 3 caixas a bolsa deu lugar à tabela `society:cosmetic/any` (126 itens, contando as bolsas, sem item com poder, mesmos 45/35/20), com o mesmo peso de antes.
+- **Verificação**: simulação no Rhino do pack com registro de itens aproximado: chapéus nos baús de 39% para 22% dos cosméticos, e de 78% para 22% onde a tabela dava bolsa. Falta ver no jogo.
+- **Fora**: máquina de prêmios, loja do andarilho e chapéus de mobs do Halloween e Natal seguem como estavam.
+- **Reverter**: `cosmeticTypes`, ou os arquivos pelo git.
+
+#### 2026-12-24: Distant Horizons desativado e argumentos de Java de volta (travadas por falta de memória)
+- **Pedido**: "Algo está causando um lag constante". Baixar a RAM do perfil e o gráfico não resolveu; com 8 GB no perfil o PC de 16 GB chega a 15.
+- **Achado**: com 6816 MB, o `logs/latest.log` das 19:29 tem 90% de memória ao entrar, "Insufficient memory detected" do Distant Horizons e atrasos de 13 a 27 s no servidor interno. Nas sessões mortas hoje pelo `kill-ram-98`, o Java estava com 11 a 12,4 GB. O `javaArgsOverride` de 2026-12-06 estava `null`, sem causa conhecida. Falta de heap é conclusão pelos sintomas; não havia log de GC.
+- **Decisão** (autorizada pelo dono): `DistantHorizons-3.3.3` (`distanthorizons`) vira `.jar.disabled`; o perfil fica em 6816 MB com os argumentos de 2026-12-06, mais `-Xlog:gc,safepoint` em `/home/Orgo/Documentos/curseforge/minecraft/pipinha-gc.log` (fora da instância porque o caminho dela tem espaço e apóstrofo).
+- **Dependências**: só o `pipinha_skybound` usa classes dele, como opcional (`ModList.isLoaded` na névoa e mixins `required: false`).
+- **Menu inicial**: linha em Saiu em inglês e pt-BR e raio 100 tirado de Mudou. `README.md` e `READ_FIRST` não citavam o mod.
+- **Contagem**: 439 para 438 jars.
+- **Verificação**: argumentos aceitos por `java -version` no Java do CurseForge; não visto no jogo.
+- **Reverter**: tirar o `.disabled` e desfazer lista, status, docs e menu; o cache `data/DistantHorizons.sqlite` dos saves não foi tocado. Perfil: `javaArgsOverride` = `null`.
+
+#### 2026-12-24: arquivos de outros idiomas apagados, só `en_us` e `pt_br` (decisão do dono)
+- **Pedido**: "você manteve coreano e chinês sendo que eu especifiquei que deveria ser apenas inglês e português brasileiro". A decisão é de 2026-11-10; a lista de idiomas já era filtrada pelo `pipinha_langfilter`, mas os arquivos e o checklist do menu continuavam com os outros.
+- **Decisão**: saem 1.140 arquivos de tradução do pack em 10 idiomas (maioria coreano, chinês, francês e tailandês) de `kubejs/assets`, `patchouli_books`, `config/fancymenu` e das fontes do `pipinha_skybound`. `AGENTS.md`, `conventions.md` e as ferramentas de texto passam a tratar só dos dois. Registros antigos que citam 4 ou 6 idiomas são histórico.
+- **Fora**: traduções dentro dos jars (o `pipinha_skybound` já compilado perde as dele na próxima compilação) e os arquivos do Konkrete (`config/konkrete/locals`), que são dos mods.
+- **Reverter**: `Instances/pipinha-idiomas-removidos-2026-12-24.tar.gz`, com as edições que ainda não tinham commit.
+
+#### 2026-12-24: tooltip de mira com o dono do animal e o morador da casa (pedido do dono)
+- **Pedido**: ver de novo o dono do animal domado e, ao mirar numa casa de morador (`society:villager_home`), de quem ela é.
+- **Causa**: o Jade (`animal_owner`, ligado) só lê o dono vanilla (`OwnableEntity`). Animal domado pela doma universal do Redomesticate (vaca, galinha, coelho...) guarda o dono no próprio mod.
+- **Decisão**: `society:pet_owner_jade` mostra o dono do Redomesticate com o mesmo texto do Jade (`jade.owner`) e se cala quando o Jade já mostra. `society:villager_home_jade` mostra "Casa de <morador>" (`jade.society.villager_home`); "de quem" foi lido como o morador, não o jogador que convidou. Arquivos: `registration/registerJadeData.js` e `jadeClient.js`.
+- **Verificação**: 7 casos no Rhino do pack com Jade simulado; API conferida nos jars. Não visto no jogo.
+- **Reverter**: tirar os dois providers e a chave de idioma.
+
+#### 2026-12-24: missões dão muito menos comida (pedido do dono)
+- **Pedido**: "As missões estão dando muita comida. Reduza drasticamente".
+- **Decisão**: o lanche cai de 478 missões (comida e bebida juntas) para 59, com um item só: 32 dão comida e 27 dão bebida. As 7 recompensas fixas de 4 comidas prontas passam a 1. Os cosméticos ficam nas mesmas 171 missões. Não mudaram: ingrediente, semente, ração, doce de pedra mágica e a comida que já vinha de 1 em 1.
+- **Ferramenta**: `SNACK_ONE_IN` em `tools/pack_tools/quest_snacks.py`, que agora também tira só parte do lanche de uma missão.
+- **Verificação**: capítulos comparados antes e depois com o leitor de SNBT; só essas recompensas mudaram. Não visto no jogo.
+- **Reverter**: em `rewards_for`, voltar o `else` com as duas tabelas; tirar antes o lanche das 59 missões (a ferramenta para se achar sorteio diferente) e rodar de novo. As 7 fixas voltam com `count: 4`.
+
+#### 2026-12-24: mochilas sobem de nível na smithing table (pedido do dono)
+- **Pedido**: a mochila recebia upgrade na bancada, fora do padrão do modpack.
+- **Causa**: os overrides do pack em `kubejs/data/sophisticatedbackpacks/recipe/` usavam `backpack_upgrade` (bancada) nos 5 níveis, até no de netherite, que no mod já é na smithing table.
+- **Decisão**: os 5 viram `smithing_backpack_upgrade`, com os mesmos ids: 1 template (engrenagem no cobre), a mochila anterior e 1 bloco do material (barra no netherite).
+- **Custo**: cai, porque a smithing table só tem 3 espaços. Antes eram 5 templates por nível, 2 coroas e 6 blocos no cobre, e 1 fragmento prismático no netherite.
+- **Fora**: baús, barris e caixas do Sophisticated Storage, que são blocos e continuam na bancada (convertidos no mesmo dia, ver o registro seguinte).
+- **Verificação**: JSON, ids e formato conferidos com a receita do jar. Não visto no jogo.
+- **Reverter**: pelo git.
+
+#### 2026-12-24: baús, barris e caixas sobem de nível na smithing table (pedido do dono)
+- **Pedido**: passar também o Sophisticated Storage para a smithing table, com o custo aprovado das mochilas, sem perder conteúdo, cor/madeira e upgrades instalados.
+- **Situação anterior**: na bancada ainda funcionavam o nível de cobre, o barril de ferro a partir do de cobre e todos os baús duplos. Os outros níveis já estavam desligados (`neoforge:false`) e só subiam com os itens de upgrade do Bibliotecário.
+- **Decisão**: 35 receitas em `kubejs/data/sophisticatedstorage/recipe/` (baú, barril, 4 barris limitados e caixa de shulker, 5 níveis cada), com os ids do mod: 1 template (engrenagem no cobre), o item anterior e 1 bloco do material (barra no netherite). As 6 receitas `double_*` da bancada ficam desligadas; o baú duplo usa a mesma receita do simples.
+- **Tipo**: `minecraft:smithing_transform`, porque o Sophisticated Storage não tem tipo próprio de smithing. A receita vanilla copia todos os componentes do item (id do conteúdo, cores, madeira, materiais), e o mod sobe os espaços para o padrão do nível novo ao ler o item ou colocar o bloco (`StorageBlockItem.getNumberOfInventorySlots`, `StorageWrapper.promoteSlotNumbersToDefaults`; baú duplo em `ChestBlockEntity.expandAndMoveItemsAndSettings`).
+- **Diferenças**: o baú duplo custa o mesmo que o simples (a smithing table gasta 1 de cada) e fica com os espaços de upgrade de um baú duplo montado no chão, não com o dobro que a bancada dava. Um baú vinculado secundário (Ender Linker) também aceita a receita, que o mod barrava: não perde nada, mas o material é gasto à toa.
+- **Fora**: transformar baú em caixa de shulker continua na bancada (muda o tipo, não o nível). Os itens de upgrade do Bibliotecário, usados no bloco colocado, continuam à venda.
+- **Verificação**: ids, item de base e resultado conferidos com as receitas do jar; cópia de componentes e ajuste de espaços lidos no código descompilado. Não visto no jogo.
+- **Reverter**: pelo git.
+
+#### 2026-12-25: morador que cai no vazio volta para a morada (pedido do dono)
+- **Pedido**: "quando os npcs caírem no void devem voltar para suas villager homes".
+- **Situação anterior**: o morador morria no vazio. Ele é imune a dano, mas o `allowBypassInvulnerability=true` do Easy NPC deixa o dano do vazio passar.
+- **Decisão**: o morador entra no resgate que já existia para animal domado (`voidFallGuard.js` barra o dano, `voidFall.js` move no tick seguinte). O destino é a morada ligada a ele.
+- **Onde fica a morada**: ao colocar, o lugar vira um ponto de rastreio do Sable, igual ao `/home`, guardado por UUID em `pipinhaNpcHomePoints`. Assim ele acompanha contraption que anda, descarrega, monta ou desmonta. Tirar a morada apaga o ponto.
+- **Moradas antigas**: sem ponto salvo, a busca é na posição de casa do NPC e depois nas contraptions carregadas; achou, o ponto é criado.
+- **Morada não encontrada**: o morador vai para o chão mais próximo, para não se perder.
+- **Verificação**: bytecode do Easy NPC e do Sable, e `run_villager_void.sh`, `run_void_fall.sh` e `run_villager_home.sh` sem falhas. Não visto no jogo.
+- **Reverter**: pelo git, os três scripts juntos.
+
+#### 2026-12-25: morador que sumiu volta sozinho para a morada (pedido do dono)
+- **Pedido**: os moradores do barco de `Floating Islands` sumiram, e a morada quebrada para forçar a volta também.
+- **Achado**: às 08:40 de 2026-12-25 o barco seguiu viagem sem o Aiden, a Veronica e a Haruna, que morreram no vazio. O resgate do vazio só entrou na sessão seguinte, e a morada ficava ligada a um morador morto. O item da morada da Veronica passou pelo convés e parou numa esteira do porão.
+- **Decisão**: com um jogador a até 48 blocos da morada e o morador fora do mundo carregado por 3 checagens (de 5 em 5 segundos), um novo nasce nela e fica ligado a ela. O antigo, se ainda existir num chunk descarregado, é removido ao carregar. A amizade fica no jogador e não muda.
+- **Morada quebrada**: o item vai direto para o inventário de quem quebrou, e não cai mais no chão.
+- **Em aberto**: por que o morador se solta do barco em movimento. O log não mostra a causa.
+- **Verificação**: `run_villager_home.sh` e `run_villager_void.sh`. Não visto no jogo.
+- **Reverter**: pelo git, `villagerHomeMechanics.js` e os testes.
+
+#### 2026-12-25: gerador portátil sustenta 8 vezes mais estresse (pedido do dono)
+- **Pedido**: o gerador portátil deve aguentar mais, sem mudar a velocidade.
+- **Causa do excesso**: capacidade real, não o estresse fantasma. No save, o motor gira a 32 RPM e sustentava 64 x 32 = 2048 SU. A hélice tem 25 velas, a 2 SU por vela, e gira a 64 RPM (a engrenagem grande dobra a velocidade): 3200 SU. O chain drive tem custo 0 e não muda a velocidade.
+- **Decisão**: capacidade de 64 para 512 SU por RPM nas 16 cores, em `config/simulated-server.toml`. A 32 RPM são 16384 SU, o bastante para essa hélice até no limite de 256 RPM do Create (12800 SU). Continua abaixo do motor a vapor (1024).
+- **Verificação**: rede lida no save `Floating Islands`, fórmula da hélice e leitura da capacidade no bytecode. Não visto no jogo.
+- **Reverter**: voltar as 16 linhas `*_portable_engine` para 64.0.
+
+#### 2026-12-25: carregamento do mundo mais curto (pedido do dono)
+- **Pedido**: "O loading do jogo demora infinitamente", e usar cache no que for possível, como o banco de LODs do Distant Horizons.
+- **Causa**: em 6 sessões seguidas, a carga de datapacks levava 3,5 min, e 3 min eram de dois scripts nossos. `normalizeDuplicateItems.js` (105 s) fazia 476 varreduras completas em ~83 mil receitas. `normalizeEquivalentItems.js` (78 s) chamava `recipe.replaceInput`, que lança exceção em toda receita no KubeJS 7, e analisava o mesmo JSON até 18 vezes. A checagem das paletas (`sunlitTownsCheck.js`) segurava a entrada por mais ~7 s.
+- **Decisão**: cada script passa uma vez pelas receitas e só age nas que citam um item ou tag dos grupos. A checagem das paletas foi para o `pipinha_society` (`TownPaletteCheck`): roda em segundo plano e guarda o resultado limpo em `local/pipinha_cache/town_palettes.txt`, refeito quando muda uma paleta ou a lista de mods.
+- **Sem cache nas receitas**: validar o cache exigiria ler o JSON de todas as receitas, que é quase todo o custo que sobrou. Cache sem essa validação deixaria receita editada sem harmonização, em silêncio.
+- **Verificação**: scripts antigos e novos no Rhino do pack, com 63.612 receitas dos jars e do `kubejs/data` e ingredientes simulados: JSON final idêntico, 63,8 s contra 8,9 s. Não visto no jogo. No `logs/kubejs/server.log`, a linha "Added ... modified" deve seguir em 928 receitas modificadas com os mesmos mods.
+- **Reverter**: pelo git, os dois scripts, `sunlitTownsCheck.js` e o `pipinha_society` (recompilar).
+
+#### 2026-12-25: moradores perto do próprio ofício e lojas completas (pedido do dono)
+- **Pedido**: mais comportamentos como o da Haruna no timão (Ferreiro perto de bigorna, Carpinteiro perto de árvore...), descritos no texto de cada morador nos guias, e conferir se o Ace vende toda árvore, o Taberneiro todo alimento, "e assim por diante".
+- **Situação anterior**: só a Haruna tinha comportamento, e só em contraption. A Artesã não tinha nenhum.
+- **Comportamento** (`pipinha_skybound`, `WorkplaceGoal`): em terra e a bordo, o morador procura um bloco do ofício a até 16 blocos da morada, fica ao lado dele de 30 a 75 segundos, passeia um pouco e volta. Os blocos de cada um são a tag de bloco `society:workplace/<id>`, em `kubejs/data/society/tags/block/workplace/`. O Ace só conta tronco de árvore de verdade (com folhas), e a Maria prefere os animais. A Haruna continua no timão quando há um.
+- **Textos**: uma fala por morador no capítulo de moradores (`quest_voices/`) e uma dica por morador (`relationshipTips.js`), como a da Haruna.
+- **Lojas** (`tools/pack_tools/villager_catalog.py`, trocas `<loja>_full_*`): Ace +116 mudas, Taberneiro +1030 pratos e bebidas (4 de cada por dia), Ferreiro +10 (metais e bancadas), Pastora +10, Mercado +6 sementes, Pescadora +3, Bruxa +3.
+- **Preço**: o maior entre a regra das lojas, o que o quadro de recompensas paga (até 3 vezes a venda) e, em comida, o que o café paga (+50%). Muda que outra loja já vende copia o custo, a estação e a trava de lá.
+- **Fora**: muda de maracujá do Pam's (só na Máquina de Prêmios, como diz a dica), mudas da Botania, itens removidos ou duplicados, produto da demanda da semana e item sem prova de registro (um id inválido derruba a loja inteira). A Banqueira já tinha tudo; o Comerciante segue com escambo limitado; a Artesã já vendia as máquinas do Create.
+- **Verificação**: `check_shops.py` com 0 erros, ofertas antigas idênticas, gerador idempotente, jar compilado. Não visto no jogo.
+- **Reverter**: apagar as trocas `_full_`, as tags `workplace` e o `WorkplaceGoal` (com a chamada em `NpcsAboard.java`) e recompilar; textos pelo git.
+
+#### 2026-12-25: morador perto de bloco do ofício sempre olha para ele (pedido do dono)
+- **Pedido**: todo morador a até 2 blocos de um bloco do próprio ofício deve encará-lo; o Aiden estava de costas para a smithing table.
+- **Causa**: o `WorkplaceGoal` só virava o morador sem jogador a até 6 blocos, e só quando ele tinha ido até lá pelo ofício. De perto, o `LOOK_AT_PLAYER` do Easy NPC mandava na cabeça, e no cliente o corpo segue a cabeça.
+- **Decisão**: parado a até 2 blocos (na horizontal e na altura) de um bloco da tag `society:workplace/<id>`, o morador encara o bloco, com jogador perto ou não, em terra e a bordo. Vale o bloco que ele foi procurar ou, sem isso, o mais próximo. Andando, em combate ou montado, nada muda. A Haruna no leme continua virada para o leme. Com animal, a Maria segue como antes, a não ser que haja bloco do ofício ao alcance.
+- **Verificação**: jar compilado e bytecode do Minecraft e do Easy NPC. Não visto no jogo; log `[npcsAboard] <id>: facing <bloco> <posição>`.
+- **Reverter**: tirar o `faceNearbyWork` de `WorkplaceGoal.java` e `NpcsAboard.java`, voltar a virada para o bloco no `tick` e recompilar.
+
+#### 2026-12-25: menos dados parados na memória (pedido do dono)
+- **Pedido**: "O jogo não para de congelar", e o pack deve rodar tranquilo com 6 GB.
+- **Achado**: falta de heap comprovada. O crash das 09:27 é `OutOfMemoryError: Java heap space` com 6816 MB, e na sessão das 09:47 o servidor atrasou 32 vezes, até 39 s. Fora do heap o Java usa mais uns 4 GB, e com o PC em 14 GB até 3 GB do jogo foram para o swap. Os argumentos de Java de 2026-12-24 seguiam em `null`.
+- **Receitas**: o Create: Hydroponics traz 31.063 das 62.874 receitas dos jars, uma por planta, bandeja, solo e etapa. O datapack `moonlight-global-datapacks/zzz_pipinha_memoria` filtra 15.826: areias do BOP e do BWG e a terra e a terra arada `lush` e `sandy` do BWG, que rendem o mesmo que areia, terra e terra arada vanilla. Toda planta continua com um solo vanilla, a terra rica do Farmer's Delight fica (rende mais) e o solo `sandy` fica nas plantas de deserto em que rende mais.
+- **Avisos de receita desbloqueada**: o mesmo datapack filtra cerca de 20 mil dos 22 mil avanços, que só alimentam o livro de receitas vanilla (o EMI não usa).
+- **Every Compat**: recursos dos 12.600 blocos gerados em `CACHED` (disco) no lugar de `ALWAYS` (memória), em `everycomp-client.toml` e `everycomp-common.toml`. O `hash.txt` dos dois caches foi apagado para forçar a geração.
+- **Perfil**: argumentos de Java repostos nas duas cópias do CurseForge, com o app fechado (cópias em `backups/*.antes-memoria-*`). Continua em 6816 MB até o log de GC mostrar que cabe em 6144.
+- **Medir**: `mem_recorder.py` grava em `logs/mem/<início>-heap.txt` as classes que mais ocupam o heap, uma vez, 15 min depois de abrir (o jogo para por alguns segundos). Cruzar com `pipinha-gc.log`.
+- **Verificação**: filtro conferido contra todas as receitas do jar (nenhuma planta sem solo, nenhum par planta e solo pela metade) e avanços sem pai perdido. O ganho em GB não foi medido; não visto no jogo.
+- **Reverter**: apagar a pasta do datapack, voltar os dois modos para `ALWAYS` e `javaArgsOverride` para `null`.
+
+#### 2026-12-25: aviso de RAM crítica no log (pedido do dono)
+- **Pedido**: o log deve mostrar sozinho quando a RAM do computador está em estado crítico, sem o dono anotar horário nem o que fazia.
+- **Decisão**: `RamWatch` no `pipinha_society`, uma thread própria que lê o `/proc` a cada segundo e escreve no `logs/latest.log` com o prefixo `[ramWatch]`. O `mem_recorder.py` continua para o detalhe do heap, mas precisa ser ligado à mão.
+- **Crítico**: 90% da RAM do PC em uso (o `kill-ram-98` fecha o jogo aos 95%) ou 10% dos últimos 10 s com tudo parado à espera de memória (`/proc/pressure/memory`), que pega o swap mesmo com a RAM abaixo de 90%. Sai com menos de 87% e menos de 2%.
+- **O que a linha traz**: RAM e swap do PC, RAM e heap do jogo, o resto do PC, o que cresceu no último minuto, onde o jogador está, tela aberta e as 6 últimas ações (tela, teleporte, dimensão), e a pilha da thread de render ou do servidor se estiver parada há 2 s. Repete a cada 30 s, a cada 300 MB a menos e a cada travada.
+- **Limite**: o CurseForge roda isolado (flatpak), então o jogo vê o total dos outros programas, não o nome deles. Só funciona em Linux. Travada com a RAM do PC normal não gera linha.
+- **Verificação**: jar compilado e o monitor rodado fora do jogo com um `/proc` simulado (subida, travada, processo parado, só swap, volta ao normal). A parte que lê o jogador (`PlayerActivity`) só foi compilada; não visto no jogo.
+- **Reverter**: apagar a pasta `ram` do `pipinha_society`, tirar as chamadas de `Society.java` e recompilar.
+
+#### 2026-12-25: cinco cópias inúteis cortadas do heap (continuação de "menos dados parados na memória")
+- **Pedido**: o jogo congelou e o `kill-ram-98` o fechou às 11:55. "Deve rodar tranquilamente com 6gb". As receitas e o Every Compat em disco já valiam e não bastaram: 5,6 GB vivos depois do Full GC.
+- **EMI**: cada ingrediente de tag criava um stack novo por item da tag, em cada receita (5,7 milhões de `ItemEmiStack`). Stacks e listas iguais agora são o mesmo objeto (`EmiStackPool`); os que a receita mudou (quantidade, chance, resto, componentes) ficam separados.
+- **ModernFix com Blueprint**: o ModernFix lista o nome de modelo de cada blockstate (2,8 milhões) para o evento de modelos, e o `DynamicItemModel` do Blueprint (Gallery e Atmospheric) guardava o mapa do evento a sessão inteira. A lista é esvaziada quando o evento acaba (`ModelNames`).
+- **KubeJS (Rhino)**: cada thread que roda script descrevia de novo todas as classes Java (1,16 milhão de `NativeJavaMethod`). As threads do mesmo tipo de script dividem uma tabela só, com mapas concorrentes, porque chamada com assinatura explícita (`obj["nome(tipo)"]`) escreve neles.
+- **Punchy**: lia todos os modelos JSON do pack e guardava 787 mil ossos, mas só consulta os citados em `rp_geo_map.json`. Só esses são lidos; hoje nenhum mod ou resource pack instalado traz esse arquivo.
+- **GeckoLib**: os 1.599 modelos e animações de comida (`assets/food`, quase todos nossos) ficavam prontos na memória. Cada um é lido na primeira vez que aparece (`LazyFoodModels`).
+- **Onde**: `pipinha_society`, pacotes `memory` e `mixin.memory` (`society.memory.mixins.json`, `required: false`: se um mod mudar por dentro, a correção dele deixa de valer).
+- **Travadas**: com o heap cheio, a marcação do G1 rodou de 26 a 55 s de cada minuto. Explica parte do fps baixo; o resto segue sem prova.
+- **Verificação** (fora do jogo, mixins aplicados de verdade nos jars do pack): GeckoLib de 243 para 31 MB, com os mesmos 117.237 cubos ao pedir todos; Punchy de 138 para 5 MB, com ossos idênticos nos modelos mapeados; EMI de 1,5 milhão para 863 stacks em 10 mil receitas de teste, nenhum valor errado; Rhino com 12 threads sem erro. O ganho total no jogo não foi medido.
+- **Medir**: `grep memFix logs/latest.log` (uma linha por correção, menos a do KubeJS) e o heap vivo no `pipinha-gc.log`. O perfil segue em 6816 MB até o log mostrar que cabe em 6144.
+- **Em aberto**: quem segura os cerca de 1 GB de `byte[]` e a memória fora do heap (cerca de 4 GB). `mem_recorder.py` passou a gravar 400 classes, não 150.
+- **Reverter**: tirar `society.memory.mixins.json` do `neoforge.mods.toml` e recompilar, ou repor o jar de `backups/pipinha_society-antes-memoria-2026-12-25/`.
+
+#### 2026-12-25: desconto numa linha só, com o preço antigo riscado (pedido do dono)
+- **Pedido**: a Maria mostrava cada item duas vezes (preço normal e com desconto). Deve ser como no villager vanilla: um item, o valor antigo riscado e o novo ao lado.
+- **Decisão** (`pipinha_society`, pacote `shop`): quando a cópia `_mercantil_` está visível, a troca original sai da lista do jogador, no cliente e no servidor, e a cópia guarda o preço cheio. Vale para todas as lojas com desconto. Preço antigo ao lado do novo; se o nome do item não deixa espaço, fica acima. Os JSON não mudaram, então o Auto Trader segue com a troca original.
+- **Limite**: sem saldo na conta, a loja mostra as moedas físicas, sem riscar nada. Das 387 cópias, só 6 têm moedas diferentes da original; nas outras o desconto só vale pagando pela conta, como já era.
+- **Verificação**: mixins aplicados fora do jogo nas 5 classes do Society Trading 1.2.12, com verificador de bytecode. Não visto no jogo.
+- **Reverter**: tirar `ShopOfferMixin` e `ShopScreenMixin` do `society.compat.mixins.json` e o `society$hideOriginals` do `ShopDataMixin`, e recompilar.
+
+#### 2026-12-25: moradores respeitam o espaço do jogador e passeiam mais (pedido do dono)
+- **Pedido**: a regra da Haruna de dar lugar ao jogador vale para todo NPC, com 2 blocos em vez de 5; depois de algum tempo disputando o espaço, o NPC sai e evita a área por 10 segundos. Ninguém precisa encarar a bancada o tempo todo, menos a Haruna no leme de uma contraption.
+- **Espaço** (`pipinha_skybound`, `GiveWayGoal`): 3 segundos com um jogador a até 2 blocos e o NPC anda para fora. A área fica proibida para todos os destinos dele até passar 10 segundos sem jogador nela. Quem está com diálogo ou loja aberta não conta como disputa. NPC configurado para ficar parado não muda.
+- **Haruna**: segue no leme como prioridade e só sai pela mesma regra (antes eram 5 blocos, na hora, com volta em 30 segundos). Se o jogador já está no leme, ela não vai até lá.
+- **Ofício** (`WorkplaceGoal`): visita de 10 a 25 segundos, encarando o bloco, e passeio livre de 45 a 120 segundos. Substitui a regra "perto de bloco do ofício sempre olha para ele", do mesmo dia.
+- **Verificação**: jar compilado. Não visto no jogo; log `[npcsAboard] <nome>: giving way to a player at <posição>`.
+- **Reverter**: tempos e distâncias são constantes no topo de `GiveWayGoal.java` e `WorkplaceGoal.java`.
+
+#### 2026-12-25: Distant Horizons de volta (pedido do dono)
+- **Pedido**: "Vamos voltar o distant horizons".
+- **Aplicado**: `DistantHorizons-3.3.3` (`distanthorizons`) volta a `.jar`, e `rendererMode` volta de `DISABLED` para `DEFAULT` em `config/DistantHorizons.toml`; sem isso nada apareceria. Raio 200 e qualidade média ficam como o dono deixou.
+- **Menu inicial**: sai de Saiu e entra na linha do shader em Mudou, em inglês e pt-BR. `README.md` e `READ_FIRST` não citam o mod. Contagem: 438 para 439 jars.
+- **Risco**: ele saiu em 2026-12-24 por falta de memória. Na sessão de 2026-12-25 às 12:22, sem ele, o heap vivo foi de 4,9 a 5,4 GB de 6,8. Se travar, baixar primeiro o `lodChunkRenderDistanceRadius`.
+- **Verificação**: jar íntegro, `ranges.py` e `mixscan.py` sem acusar o mod. Não visto no jogo.
+- **Reverter**: renomear para `.jar.disabled` e desfazer lista, contagens e menu.
+
+#### 2026-12-25: esfera de temperatura mais estreita e gota mais alta (pedido do dono)
+- **Decisão**: vinha e folhas ficam na largura da esfera (12 pixels, eram 14), no neutro e no calor (`gen_hud_bars.py`). A gota de molhado sobe 3 pixels (`RenderWetnessGuiMixin`, `pipinha_hudfade`), menos com o termômetro, em que não há esfera embaixo.
+- **Verificação**: textura ampliada, antes e depois, e mixin aplicado fora do jogo. Não visto no jogo.
+- **Reverter**: `BRANCHES` e `FOLIAGE` pelo git e `PIPINHA$LIFT`.
+
+#### 2026-12-25: loja do Taberneiro de volta (achado na entrega)
+- **Causa**: `farmersrespite:apple_cider`, `hot_cocoa` e `melon_juice` são só fluidos, não itens, e uma oferta inválida descarta a loja inteira ("Failed parsing shops file society_trading:barkeeper" no log das 12:26).
+- **Decisão**: as três ofertas saem, e o `villager_catalog.py` tem a lista `NOT_ITEMS`.

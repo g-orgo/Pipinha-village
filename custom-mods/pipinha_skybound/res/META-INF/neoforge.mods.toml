@@ -7,13 +7,28 @@ modId="pipinha_skybound"
 version="1.0.0"
 displayName="Pipinha Skybound"
 authors="Pipinha's Village"
-description="Skybound Anchor: a block that keeps Sable airships level. Also fixes the Portable Engine goggle tooltip (fuel name and burn time) and lets ParCool moves work on Sable contraptions."
+description="Skybound Anchor: a block that keeps Sable airships level. Also fixes the Portable Engine goggle tooltip (fuel name and burn time) and lets ParCool moves work on Sable contraptions, and Distant Horizons draw floating islands with their real underside. The void between the islands is the Vacuum biome, without weather, and a layer of fog covers its bottom. Villagers on a contraption stay away from its open edges, and Haruna takes the helm. Create networks on a contraption no longer load as overstressed. Mobs and items on a moving contraption no longer slide back."
 
 [[mixins]]
 config="pipinha_skybound.mixins.json"
 
 [[mixins]]
+config="pipinha_skybound.aboard.mixins.json"
+
+[[mixins]]
+config="pipinha_skybound.kinetic.mixins.json"
+
+[[mixins]]
 config="pipinha_skybound.parcool.mixins.json"
+
+[[mixins]]
+config="pipinha_skybound.lod.mixins.json"
+
+[[mixins]]
+config="pipinha_skybound.vacuum.mixins.json"
+
+[[mixins]]
+config="pipinha_skybound.voidfog.mixins.json"
 
 [[dependencies.pipinha_skybound]]
 modId="neoforge"
@@ -54,5 +69,26 @@ side="BOTH"
 modId="parcool"
 type="optional"
 versionRange="[4.0.2,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.pipinha_skybound]]
+modId="distanthorizons"
+type="optional"
+versionRange="[3.3.3,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.pipinha_skybound]]
+modId="easy_npc"
+type="optional"
+versionRange="[7.18,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.pipinha_skybound]]
+modId="servercore"
+type="optional"
+versionRange="[1.5,)"
 ordering="AFTER"
 side="BOTH"

@@ -4,9 +4,11 @@
 // Used by HostileToggleHarness.java through run_mercantil_purchases.sh.
 var OUT = [];
 var RESULT = 0;
+var REMEMBERED = [];
 function check(name, ok) { if (!ok) RESULT++; OUT.push((ok ? 'OK   ' : 'FAIL ') + name); }
 var console = { info: function (m) {}, error: function (m) { OUT.push('     err: ' + m); } };
 var global = {
+  rememberVillager: function (player, npcId, kind, item) { REMEMBERED.push(npcId + ' ' + kind + ' ' + item.getId()); },
   getDay: function (level) { return level.day; },
   getProfessions: function () { return []; },
   giveExperience: function (server, player, tree, xp, mastery) { player.xp[tree] = (player.xp[tree] || 0) + xp; },
@@ -32,7 +34,7 @@ function offer(id, count, cost) {
 var NEXT_ID = 1;
 function shopMenu(cls) {
   var name = 'io.github.chakyl.societytrading.screen.' + (cls || 'ShopMenu');
-  return { containerId: NEXT_ID++, selected: null, carried: stack('minecraft:air', 0),
+  return { containerId: NEXT_ID++, selected: null, texture: null, getTexture: function () { return this.texture; }, carried: stack('minecraft:air', 0),
     getClass: function () { return { getName: function () { return name; } }; },
     getCarried: function () { return this.carried; },
     getSelectedTrade: function () { return this.selected; } };

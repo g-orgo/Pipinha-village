@@ -28,18 +28,6 @@
 				id: "trofers:large_pillar"
 			}
 			id: "531CCAEFB0498F98"
-			rewards: [
-				{
-					id: "70D86ADE3F0F7FEC"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "4EA4953D89431F0A"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -65,18 +53,6 @@
 				id: "trofers:large_pillar"
 			}
 			id: "2D9AD3D0C59E682B"
-			rewards: [
-				{
-					id: "34A3FE64434B5330"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "263D0C19658535EE"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -102,18 +78,6 @@
 				id: "trofers:large_pillar"
 			}
 			id: "17D1D7EDA66A95F4"
-			rewards: [
-				{
-					id: "15B0483F37457055"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "02BE27EE39C98B43"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -139,18 +103,11 @@
 				id: "trofers:large_pillar"
 			}
 			id: "3B928722AC96C4B0"
-			rewards: [
-				{
-					id: "4B3DB035B20E04E2"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "02C9A05A1204B2A7"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "02C9A05A1204B2A7"
+				table_id: 4282236232565288978L
+				type: "random"
+			}]
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -176,18 +133,6 @@
 				id: "trofers:large_pillar"
 			}
 			id: "47CF88FE788DD872"
-			rewards: [
-				{
-					id: "20D13ABFE951DE71"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "682438B421B35F10"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -299,26 +244,14 @@
 				id: "supplementaries:present_blue"
 			}
 			id: "272D9228BC46AEE0"
-			rewards: [
-				{
-					id: "5BFAE126EEEBC621"
-					item: {
-						count: 1
-						id: "numismatics:ancient_coin"
-					}
-					type: "item"
+			rewards: [{
+				id: "5BFAE126EEEBC621"
+				item: {
+					count: 1
+					id: "numismatics:ancient_coin"
 				}
-				{
-					id: "63062D6C205EA048"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "3F549D88CE9BE1C6"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			size: 2.0d
 			tasks: [{
 				icon: {
@@ -361,16 +294,6 @@
 					silent: true
 					type: "command"
 				}
-				{
-					id: "098D3DE9F21232EC"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "5A442A10B62F06CB"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
 			]
 			size: 2.0d
 			tasks: [{
@@ -388,18 +311,6 @@
 		{
 			dependencies: ["7CBAF0748446A0C2"]
 			id: "6D5F31A96631A62D"
-			rewards: [
-				{
-					id: "5B2AFDEB7648E3BE"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "3C5C0AAAC5718533"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -419,18 +330,6 @@
 		{
 			dependencies: ["4B9634D942E590AB"]
 			id: "06EDF98282351F85"
-			rewards: [
-				{
-					id: "61B7BC16A68533C5"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "76826B25825F125C"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -450,18 +349,6 @@
 		{
 			dependencies: ["469CEB4C8B3C0EA9"]
 			id: "77780C73C016EE60"
-			rewards: [
-				{
-					id: "1923F7D8838DD604"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "23B62F9FBB192D73"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -481,18 +368,6 @@
 		{
 			dependencies: ["3428ADDC87A77916"]
 			id: "6C7C42BC9E072DE1"
-			rewards: [
-				{
-					id: "5C96A8C241BFA812"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "7C5DBC9CB79E3C29"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -512,18 +387,6 @@
 		{
 			dependencies: ["7591439B35772AB2"]
 			id: "54E8CF90BE620790"
-			rewards: [
-				{
-					id: "2FBE16AD18294046"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "3076A5E991C69633"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -542,26 +405,14 @@
 		}
 		{
 			id: "5875FF0D35A7E422"
-			rewards: [
-				{
-					id: "005F5460944AF662"
-					item: {
-						count: 1
-						id: "waystones:blue_sharestone"
-					}
-					type: "item"
+			rewards: [{
+				id: "005F5460944AF662"
+				item: {
+					count: 1
+					id: "waystones:blue_sharestone"
 				}
-				{
-					id: "4C920CD537697B16"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0C2CCB2D24880978"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "449367456510DAF1"
 				item: { count: 1, id: "waystones:blue_sharestone" }
@@ -572,26 +423,14 @@
 		}
 		{
 			id: "769AC695FD3F8DC9"
-			rewards: [
-				{
-					id: "0BBEB51FFDDAFCC8"
-					item: {
-						count: 1
-						id: "waystones:green_sharestone"
-					}
-					type: "item"
+			rewards: [{
+				id: "0BBEB51FFDDAFCC8"
+				item: {
+					count: 1
+					id: "waystones:green_sharestone"
 				}
-				{
-					id: "39AB4A159FCF94F0"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0BA5158A1622BD25"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "1357480077687D43"
 				item: { count: 1, id: "waystones:green_sharestone" }
@@ -627,26 +466,14 @@
 		}
 		{
 			id: "6C342B7B66C29823"
-			rewards: [
-				{
-					id: "7DC5F43AB022353F"
-					item: {
-						count: 1
-						id: "waystones:purple_sharestone"
-					}
-					type: "item"
+			rewards: [{
+				id: "7DC5F43AB022353F"
+				item: {
+					count: 1
+					id: "waystones:purple_sharestone"
 				}
-				{
-					id: "254D5FBC46EAF090"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "6AB2BE572CEDABA6"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "54BA72A579363C49"
 				item: { count: 1, id: "waystones:purple_sharestone" }
@@ -657,26 +484,14 @@
 		}
 		{
 			id: "0A1FA99B227284C7"
-			rewards: [
-				{
-					id: "0FDD1EA76615A150"
-					item: {
-						count: 1
-						id: "numismatics:ancient_coin"
-					}
-					type: "item"
+			rewards: [{
+				id: "0FDD1EA76615A150"
+				item: {
+					count: 1
+					id: "numismatics:ancient_coin"
 				}
-				{
-					id: "3E25A82369E437C5"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "46943E17A675AE94"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			shape: "pentagon"
 			size: 2.0d
 			tasks: [{
@@ -705,29 +520,17 @@
 				id: "trofers:large_pillar"
 			}
 			id: "17064AEF4212B5FF"
-			rewards: [
-				{
-					id: "7F09D6B4763C154A"
-					item: {
-						components: {
-							"trofers:trophy": "trofers:perfection"
-						}
-						count: 1
-						id: "trofers:large_pillar"
+			rewards: [{
+				id: "7F09D6B4763C154A"
+				item: {
+					components: {
+						"trofers:trophy": "trofers:perfection"
 					}
-					type: "item"
+					count: 1
+					id: "trofers:large_pillar"
 				}
-				{
-					id: "75559A55F1A34282"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0123CCF89397D3BA"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			shape: "none"
 			size: 3.0d
 			tasks: [{

@@ -1,0 +1,24 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.society.mixin.memory",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ContextFactoryMixin",
+    "ContextMixin",
+    "JavaMembersMixin"
+  ],
+  "client": [
+    "ClientHooksMixin",
+    "EmiRecipesMixin",
+    "EmiStackAccessor",
+    "GeckoLibCacheMixin",
+    "ListEmiIngredientAccessor",
+    "ModelBakeEventHelperMixin",
+    "ResourcePackGeoRegistryMixin",
+    "TagEmiIngredientAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

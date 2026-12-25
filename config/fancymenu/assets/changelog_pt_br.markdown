@@ -10,7 +10,7 @@ Esta versão só existe porque queríamos o Create Aeronautics no pack, e ele n�
 ### Dedicatória
 Este pack é dedicado à equipe do Society: Sunlit Valley. Tudo o que dá vida à vila, das lojas e profissões à economia, às missões e aos moradores, foi pensado e construído por eles. A nossa parte é o port para o Minecraft 1.21.1, com a adição do que faz sentido nesta versão, como o próprio Create na versão 6 e o Create Aeronautics.
 
-Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuantes: o tipo de mundo "Ilhas Flutuantes" agora é o padrão ao criar um mundo. Você começa a bordo de um barco voador e explora as cidades no céu com ele.
+Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de ilhas flutuantes: "Ilhas Flutuantes" agora é o único tipo de mundo. Você começa a bordo de um barco voador e explora as cidades no céu com ele.
 
 ### Novidades
 + Create Aeronautics: construções com física, de carros e barcos a aviões e dirigíveis (Simulated, Aeronautics e Offroad)
@@ -20,7 +20,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuante
 + Let it Walk!: máquinas que andam no Create, com pernas movidas pela física do Sable, e um controle remoto para pilotar de longe
 + Âncora Celeste: um bloco que mantém o dirigível nivelado, sem gastar rotação nem combustível; vende na Artesã e já vem no barco inicial das Ilhas Flutuantes
 + Barco inicial: em Ilhas Flutuantes você começa no convés de um barco voador pronto, parado sobre o vazio e acima das ilhas em volta, com 20 madeiras de carvalho na mochila
-+ Capítulo "Seu Barco Voador" no livro de missões: da primeira decolagem ao piloto automático
++ Capítulos "Seu Barco Voador" e "Piloto Automático" no livro de missões: da primeira decolagem ao barco que voa sozinho
 + /sethome e /home: marque sua casa no chão ou em cima de um barco voador e volte para ela de qualquer lugar
 + Create Aeronautics: FTB Chunks: um bloco de claim protege o seu dirigível e o mostra no mapa
 + Create: Components and Additions: caixa de engrenagens, bacia e correntes de latão, com embreagem e inversor invertidos
@@ -51,6 +51,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuante
 + CreateBetterFps: mais desempenho com as máquinas do Create
 + Cidades raras: em mundo novo, inclusive nas Ilhas Flutuantes, há uma cidade perto do início e as outras ficam a pelo menos 2 mil blocos umas das outras, com muito bioma para explorar no caminho
 + Sounds: sons novos para ações do dia a dia e sons do vanilla melhorados, com opções de configuração
++ Sound Physics Perfected: o som ecoa em cavernas e salas e chega abafado através das paredes
 + Escadas penduradas: escadas podem ficar presas à escada de cima, mesmo sem parede atrás
 + Bilhete inicial: você começa com um bilhete que diz onde fica a cidade mais próxima
 + Decocraft e Decocraft Nature: mais de 3 mil blocos e itens decorativos para a casa e o jardim
@@ -66,7 +67,9 @@ Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuante
 + FTB Ultimine: não funciona mais em árvores nem em plantações
 + Árvores: nenhum pedaço de tronco fica flutuando depois do corte
 + Minecraft 1.21.1 com NeoForge 21.1.265
-+ Iris já vem com o shader Complementary Reimagined ligado, e o Distant Horizons com raio 100
++ Iris já vem com o shader Complementary Reimagined ligado, e o Distant Horizons mostra o terreno distante
++ Lojas: quem tem desconto vê cada item uma vez só, com o preço antigo riscado ao lado do novo
++ Moradores: passeiam mais, visitam o próprio ofício de vez em quando e dão espaço quando você fica colado neles
 + Alguns atalhos mudaram de nome (ParCool, Refined Storage, Relics e Punchy): refaça no menu de controles se precisar
 + Mundos da edição 1.20.1 são convertidos numa cópia, e blocos de mods que não vieram somem na conversão
 + Lista de itens (EMI com JEI): carrega sem parar com erro e volta a mostrar as receitas do Chipped
@@ -76,6 +79,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, jogue no mapa de ilhas flutuante
 - Splendid Slimes e Create: Splendid Cogs, junto com as missões, ofertas e receitas ligadas a eles
 - Mods sem versão para 1.21.1, como Species, Quark Delight e Refined Storage Addons
 - Cinematic Interactions e Hands-On (Delight, Furniture e Let's Do): as estações voltam a abrir a tela normal, sem cena de câmera
+- Sound Physics Remastered: o Sound Physics Perfected ficou no lugar dele
 
 ### Em andamento
 + Lojas, profissões, economia, animações de comida e missões da edição 1.20.1 estão sendo trazidos aos poucos

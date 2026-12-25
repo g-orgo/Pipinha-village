@@ -1,0 +1,379 @@
+package com.pipinha.skybound.npc;
+
+import com.mojang.logging.LogUtils;
+import de.markusbordihn.easynpc.entity.easynpc.EasyNPC;
+import de.markusbordihn.easynpc.entity.easynpc.data.NavigationDataCapable;
+import dev.ryanhcode.sable.sublevel.SubLevel;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.EnumSet;
+import java.util.List;
+import java.util.Random;
+import javax.annotation.Nullable;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.TagKey;
+import net.minecraft.util.Mth;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.PathfinderMob;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.Vec3;
+import org.slf4j.Logger;
+
+/**
+ * Brings a villager now and then to something of their trade, on land and on a contraption: the blocks of the block tag
+ * society:workplace/ID, trees for the carpenter, farm animals for the shepherd. Faces it for a short while, then
+ * strolls freely for longer and goes back, to the same one or to another nearby.
+ */
+final class WorkplaceGoal extends AboardGoal {
+    private static final Logger LOGGER = LogUtils.getLogger();
+    private static final TagKey<EntityType<?>> FARM_ANIMALS =
+            TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("society", "husbandry_animal"));
+    private static final int SEARCH_INTERVAL_TICKS = 200;
+    private static final int RADIUS = 16;
+    private static final int HEIGHT = 6;
+    private static final int MAX_HOME_DISTANCE = 32;
+    // The nearest ones the villager picks from, and how many are looked at to find them.
+    private static final int CHOICES = 6;
+    private static final int MAX_LOOKED_AT = 300;
+    private static final int MIN_STAY_TICKS = 200;
+    private static final int MAX_STAY_TICKS = 500;
+    private static final int MIN_BREAK_TICKS = 900;
+    private static final int MAX_BREAK_TICKS = 2400;
+    private static final int MAX_WALK_TICKS = 600;
+    private static final int REWALK_TICKS = 40;
+    private static final int TREE_HEIGHT = 16;
+    private static final double HELM_DISTANCE = 3.5;
+    private static final double ANIMAL_LEASH = 4.0;
+    private static final double TALK_DISTANCE = 6.0;
+    private static final double SAME_PLACE = 0.8;
+    private static final double NEAR = 1.2;
+    private static final double CENTERED = 0.25;
+    private static final float MAX_FACING_PITCH = 40.0F;
+
+    /** What to stay beside, and where. The lower rank is preferred. */
+    private record Target(BlockPos pos, @Nullable LivingEntity animal, int rank) {
+    }
+
+    private record Place(Target target, BlockPos spot) {
+    }
+
+    private final EasyNPC<?> npc;
+    private final GiveWayGoal space;
+    private final String villager;
+    private final TagKey<Block> workplaces;
+    @Nullable
+    private Place place;
+    @Nullable
+    private SubLevel placeShip;
+    @Nullable
+    private Block block;
+    private int nextSearchTick;
+    private int nextWalkTick;
+    private int endTick;
+    private boolean arrived;
+    private boolean lost;
+    private String status = "";
+
+    WorkplaceGoal(EasyNPC<?> npc, PathfinderMob mob, String villager, GiveWayGoal space) {
+        super(mob);
+        this.npc = npc;
+        this.villager = villager;
+        this.space = space;
+        this.workplaces = TagKey.create(Registries.BLOCK,
+                ResourceLocation.fromNamespaceAndPath("society", "workplace/" + villager));
+        // Villagers loaded together do not search in the same tick.
+        this.nextSearchTick = mob.tickCount + mob.getRandom().nextInt(SEARCH_INTERVAL_TICKS);
+        // Not LOOK: EasyNPC still turns the head to a player.
+        this.setFlags(EnumSet.of(Flag.MOVE));
+    }
+
+    @Override
+    public boolean canUse() {
+        if (this.mob.tickCount < this.nextSearchTick || this.mob.isPassenger() || this.mob.isVehicle()) {
+            return false;
+        }
+        this.nextSearchTick = this.mob.tickCount + SEARCH_INTERVAL_TICKS;
+        SubLevel ship = this.ship();
+        Deck deck = new Deck(ship, this.mob);
+        this.place = this.choosePlace(deck);
+        if (this.place == null) {
+            this.report("no workplace nearby");
+            return false;
+        }
+        BlockState state = deck.stateAt(this.place.target.pos);
+        this.placeShip = ship;
+        this.block = this.place.target.animal != null || state == null ? null : state.getBlock();
+        return true;
+    }
+
+    @Nullable
+    private Place choosePlace(Deck deck) {
+        BlockPos center = this.searchCenter(deck);
+        List<Target> targets = this.targets(deck, center);
+        List<BlockPos> helms = deck.helms();
+        for (int rank = 0; rank <= 1; rank++) {
+            List<Place> places = new ArrayList<>();
+            int lookedAt = 0;
+            for (Target target : targets) {
+                if (target.rank != rank) {
+                    continue;
+                }
+                if (places.size() == CHOICES || lookedAt++ == MAX_LOOKED_AT) {
+                    break;
+                }
+                BlockPos spot = this.spotBeside(deck, target, helms);
+                if (spot != null) {
+                    places.add(new Place(target, spot));
+                }
+            }
+            Collections.shuffle(places, new Random(this.mob.getRandom().nextLong()));
+            for (Place candidate : places) {
+                if (candidate.spot.equals(deck.cellOf(this.mob)) || this.walkTo(candidate.spot)) {
+                    return candidate;
+                }
+            }
+        }
+        return null;
+    }
+
+    /** The home when it is close by, so the villager does not drift away from it, or else the villager's own place. */
+    private BlockPos searchCenter(Deck deck) {
+        BlockPos cell = deck.cellOf(this.mob);
+        NavigationDataCapable<?> navigation = this.npc.getEasyNPCNavigationData();
+        if (navigation == null || !navigation.hasHomePosition()) {
+            return cell;
+        }
+        BlockPos home = BlockPos.containing(deck.toLocal(Vec3.atCenterOf(navigation.getHomePosition())));
+        return home.closerThan(cell, MAX_HOME_DISTANCE) ? home : cell;
+    }
+
+    /** Everything of the trade in reach, nearest first. */
+    private List<Target> targets(Deck deck, BlockPos center) {
+        List<Target> targets = new ArrayList<>();
+        if (this.villager.equals("shepherd")) {
+            AABB area = AABB.ofSize(deck.toWorld(Vec3.atCenterOf(center)), RADIUS * 2, HEIGHT * 2, RADIUS * 2);
+            for (LivingEntity animal : this.mob.level().getEntitiesOfClass(LivingEntity.class, area,
+                    entity -> entity.isAlive() && entity.getType().is(FARM_ANIMALS))) {
+                targets.add(new Target(deck.cellOf(animal), animal, 0));
+            }
+        }
+        for (BlockPos pos : this.workBlocks(deck, center, RADIUS, HEIGHT)) {
+            BlockState state = deck.stateAt(pos);
+            boolean preferred = !this.villager.equals("shepherd") && (!this.villager.equals("carpenter")
+                    || state.is(BlockTags.LOGS) || state.is(BlockTags.SAPLINGS));
+            targets.add(new Target(pos, null, preferred ? 0 : 1));
+        }
+        targets.sort(Comparator.comparingDouble(target -> center.distSqr(target.pos)));
+        return targets;
+    }
+
+    /** The blocks of the trade around a cell, without the logs of houses and the water under a surface. */
+    private List<BlockPos> workBlocks(Deck deck, BlockPos center, int radius, int height) {
+        List<BlockPos> blocks = deck.findBlocks(center, radius, height, this::isWorkplace);
+        blocks.removeIf(pos -> {
+            BlockState state = deck.stateAt(pos);
+            return state == null || state.is(BlockTags.LOGS) && !this.isTreeBase(deck, pos)
+                    || state.is(Blocks.WATER) && !this.isAir(deck, pos.above());
+        });
+        return blocks;
+    }
+
+    private boolean isWorkplace(BlockState state) {
+        return state.is(this.workplaces) && (!state.is(Blocks.WATER) || state.getFluidState().isSource());
+    }
+
+    private boolean isAir(Deck deck, BlockPos pos) {
+        BlockState state = deck.stateAt(pos);
+        return state != null && state.isAir();
+    }
+
+    /** The lowest log of a trunk that reaches leaves. The logs of a house do not count. */
+    private boolean isTreeBase(Deck deck, BlockPos pos) {
+        BlockState below = deck.stateAt(pos.below());
+        if (below == null || below.is(BlockTags.LOGS)) {
+            return false;
+        }
+        for (int up = 0; up < TREE_HEIGHT; up++) {
+            BlockPos trunk = pos.above(up);
+            BlockState state = deck.stateAt(trunk);
+            if (state == null || !state.is(BlockTags.LOGS)) {
+                return false;
+            }
+            for (Direction side : Direction.values()) {
+                BlockState beside = deck.stateAt(trunk.relative(side));
+                if (beside != null && beside.is(BlockTags.LEAVES)) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    /** A free cell at one side of the target, never at an open edge nor in the way of who steers. */
+    @Nullable
+    private BlockPos spotBeside(Deck deck, Target target, List<BlockPos> helms) {
+        for (int dy : new int[] {0, -1, -2, 1}) {
+            for (Direction side : Direction.Plane.HORIZONTAL) {
+                BlockPos spot = target.pos.relative(side).above(dy);
+                if (deck.canStandOnShore(spot) && deck.openSides(spot) == 0 && !this.isTaken(deck, spot)
+                        && !this.space.avoids(spot)
+                        && helms.stream().noneMatch(helm -> helm.closerThan(spot, HELM_DISTANCE))) {
+                    return spot;
+                }
+            }
+        }
+        return null;
+    }
+
+    private boolean isTaken(Deck deck, BlockPos spot) {
+        AABB body = AABB.ofSize(deck.toWorld(Vec3.atCenterOf(spot)), 0.8, 1.0, 0.8);
+        return !this.mob.level().getEntitiesOfClass(LivingEntity.class, body,
+                entity -> entity != this.mob && !entity.isSpectator()).isEmpty();
+    }
+
+    /** Logs where the villager is, only when it changes. */
+    private void report(String newStatus) {
+        if (!newStatus.equals(this.status)) {
+            this.status = newStatus;
+            LOGGER.info("[npcsAboard] {}: {}", this.villager, newStatus);
+        }
+    }
+
+    @Override
+    public void start() {
+        this.lost = false;
+        this.arrived = false;
+        this.endTick = this.mob.tickCount + MAX_WALK_TICKS;
+        // The goal this one interrupts clears the path found in canUse, so tick() walks right away.
+        this.nextWalkTick = this.mob.tickCount;
+    }
+
+    @Override
+    public boolean canContinueToUse() {
+        return !this.lost && this.place != null && this.mob.tickCount < this.endTick
+                && !this.mob.isPassenger() && !this.mob.isVehicle() && this.ship() == this.placeShip;
+    }
+
+    @Override
+    public void stop() {
+        super.stop();
+        this.place = null;
+        this.arrived = false;
+        this.placeShip = null;
+        this.nextSearchTick = this.mob.tickCount
+                + Mth.nextInt(this.mob.getRandom(), MIN_BREAK_TICKS, MAX_BREAK_TICKS);
+    }
+
+    @Override
+    public boolean requiresUpdateEveryTick() {
+        return true;
+    }
+
+    @Override
+    public void tick() {
+        if (this.place == null) {
+            return;
+        }
+        Deck deck = new Deck(this.placeShip, this.mob);
+        Target target = this.place.target;
+        Vec3 station = Vec3.atBottomCenterOf(this.place.spot);
+        Vec3 offset = deck.toLocal(this.mob.position()).subtract(station);
+        // On another floor, right above or below the spot, the villager has not arrived yet.
+        double distance = Math.abs(offset.y) > NEAR ? offset.length() : offset.horizontalDistance();
+        if (this.mob.tickCount % 20 == 0 && !this.isStillGood(deck, target, station, distance)) {
+            this.lost = true;
+            return;
+        }
+        if (distance > NEAR) {
+            if (this.mob.getNavigation().isDone() && this.mob.tickCount >= this.nextWalkTick) {
+                this.nextWalkTick = this.mob.tickCount + REWALK_TICKS;
+                this.lost = !this.walkTo(this.place.spot);
+            }
+            return;
+        }
+        if (!this.mob.getNavigation().isDone()) {
+            return;
+        }
+        Vec3 stand = deck.toWorld(station);
+        if (distance > CENTERED) {
+            this.mob.getMoveControl().setWantedPosition(stand.x, this.mob.getY(), stand.z, SPEED);
+            return;
+        }
+        if (!this.arrived) {
+            this.arrived = true;
+            this.endTick = this.mob.tickCount
+                    + Mth.nextInt(this.mob.getRandom(), MIN_STAY_TICKS, MAX_STAY_TICKS);
+            this.report("at " + (target.animal != null ? target.animal.getType().toShortString()
+                    : BuiltInRegistries.BLOCK.getKey(this.block)) + " " + target.pos.toShortString());
+        }
+        if (target.animal != null) {
+            this.faceAnimal(target.animal);
+        }
+    }
+
+    private boolean isStillGood(Deck deck, Target target, Vec3 station, double distance) {
+        if (target.animal != null) {
+            if (!target.animal.isAlive()
+                    || deck.toLocal(target.animal.position()).distanceTo(station) > ANIMAL_LEASH) {
+                return false;
+            }
+        } else {
+            BlockState state = deck.stateAt(target.pos);
+            if (state == null || !state.is(this.block)) {
+                return false;
+            }
+        }
+        if (distance > NEAR) {
+            return !this.isTaken(deck, this.place.spot);
+        }
+        // Players come close to talk and trade, so only one in the very same place makes the villager leave.
+        Player player = this.mob.level().getNearestPlayer(this.mob, SAME_PLACE);
+        return player == null || player.isSpectator();
+    }
+
+    /** Turns to the animal, unless there is a player to look at. Blocks are up to faceWork(). */
+    private void faceAnimal(LivingEntity animal) {
+        if (this.mob.level().getNearestPlayer(this.mob, TALK_DISTANCE) != null) {
+            return;
+        }
+        float yaw = this.yawTo(animal.position());
+        this.mob.setYRot(yaw);
+        this.mob.setYBodyRot(yaw);
+        this.mob.getLookControl().setLookAt(animal.getX(), animal.getEyeY(), animal.getZ());
+    }
+
+    private float yawTo(Vec3 point) {
+        return (float) (Mth.atan2(point.z - this.mob.getZ(), point.x - this.mob.getX()) * Mth.RAD_TO_DEG) - 90.0F;
+    }
+
+    /**
+     * Faces the block of the trade during a visit to it. Called after the tick of the mob: the client turns the body
+     * after the head, so the head must not be left to the goals of EasyNPC that look at players and other mobs.
+     */
+    void faceWork() {
+        // zza is the forward movement the move control asked for in this tick.
+        if (!this.arrived || this.place == null || this.place.target.animal != null
+                || !this.mob.getNavigation().isDone() || this.mob.zza != 0.0F || this.mob.getTarget() != null) {
+            return;
+        }
+        Vec3 work = new Deck(this.placeShip, this.mob).toWorld(Vec3.atCenterOf(this.place.target.pos));
+        Vec3 offset = work.subtract(this.mob.getEyePosition());
+        float yaw = this.yawTo(work);
+        float pitch = (float) (-Mth.atan2(offset.y, offset.horizontalDistance()) * Mth.RAD_TO_DEG);
+        this.mob.setYRot(yaw);
+        this.mob.setYBodyRot(yaw);
+        this.mob.setYHeadRot(yaw);
+        this.mob.setXRot(Mth.clamp(pitch, -MAX_FACING_PITCH, MAX_FACING_PITCH));
+    }
+}

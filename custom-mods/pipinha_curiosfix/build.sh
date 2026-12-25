@@ -44,5 +44,7 @@ cp -r res/. /src/out/classes/
 jar --create --file "/src/out/$MOD_NAME-1.0.0.jar" -C /src/out/classes .
 ' sh "$MOD_NAME"
 
-cp -- "$MOD_DIR/out/$MOD_NAME-1.0.0.jar" "$INST/mods/$MOD_NAME-1.0.0.jar"
+# Swap with mv: writing over a jar the running game has open crashes it.
+cp -- "$MOD_DIR/out/$MOD_NAME-1.0.0.jar" "$INST/mods/.$MOD_NAME-1.0.0.jar.tmp"
+mv -f -- "$INST/mods/.$MOD_NAME-1.0.0.jar.tmp" "$INST/mods/$MOD_NAME-1.0.0.jar"
 echo "built $INST/mods/$MOD_NAME-1.0.0.jar"

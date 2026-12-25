@@ -210,19 +210,90 @@ const sunlitRewriteDuplicates = (node, inOutput) => {
   return changed;
 };
 
-ServerEvents.recipes((event) => {
+// Every replaceOutput/replaceInput over {} walks all ~83k recipes, and there are hundreds of them (105 s of
+// the world load). The recipes are walked once instead: the ids and tags written in the JSON tell which
+// operations can match, and only those run, by recipe id, in the original order.
+// ops: { out, item, to }; byItem: item -> positions in ops.
+const sunlitDupBuildOps = () => {
+  const plan = { ops: [], byItem: {}, all: [], tagItems: {} };
+  const add = (op) => {
+    if (!plan.byItem[op.item]) plan.byItem[op.item] = [];
+    plan.byItem[op.item].push(plan.ops.length);
+    plan.all.push(plan.ops.length);
+    plan.ops.push(op);
+  };
   Object.keys(global.canonicalItems).forEach((dup) => {
-    if (!Item.exists(dup)) return;
-    event.replaceOutput({}, dup, global.canonicalItems[dup]);
+    if (Item.exists(dup)) add({ out: true, item: dup, to: String(global.canonicalItems[dup]) });
   });
   Object.keys(SUNLIT_DUPLICATE_GROUPS).forEach((group) => {
-    const tag = "#sunlit:compat/" + group;
     SUNLIT_DUPLICATE_GROUPS[group].forEach((item) => {
       // Some group members are not installed; skip them.
-      if (!Item.exists(item)) return;
-      event.replaceInput({}, item, tag);
+      if (Item.exists(item)) add({ out: false, item: item, to: "#sunlit:compat/" + group });
     });
   });
+  return plan;
+};
+
+// Items with an operation that a tag contains (cached: the same tags show up in thousands of recipes).
+const sunlitDupTagItems = (plan, tag) => {
+  if (plan.tagItems[tag]) return plan.tagItems[tag];
+  const found = [];
+  Ingredient.of("#" + tag).itemIds.forEach((id) => {
+    if (plan.byItem[String(id)]) found.push(String(id));
+  });
+  plan.tagItems[tag] = found;
+  return found;
+};
+
+// Positions of the operations that can touch a recipe, in order. A replacement can make a later
+// operation match (tag with more members, canonical item), so its items are followed too.
+const sunlitDupOpsFor = (plan, text) => {
+  const picked = {};
+  const queue = [];
+  const visit = (item) => {
+    if (!plan.byItem[item] || picked[item]) return;
+    picked[item] = true;
+    queue.push(item);
+  };
+  const visitTag = (tag) => sunlitDupTagItems(plan, tag).forEach(visit);
+  (text.match(/"[^"]+"/g) || []).forEach((quoted) => {
+    const value = quoted.slice(1, -1);
+    if (value.charAt(0) === "#") visitTag(value.slice(1));
+    else visit(value.indexOf(":") < 0 ? "minecraft:" + value : value);
+  });
+  (text.match(/"tag":"[^"]+"/g) || []).forEach((quoted) => visitTag(quoted.slice(7, -1)));
+  const positions = [];
+  for (let i = 0; i < queue.length; i++) {
+    plan.byItem[queue[i]].forEach((position) => {
+      positions.push(position);
+      if (plan.ops[position].out) visit(plan.ops[position].to);
+      else visitTag(plan.ops[position].to.slice(1));
+    });
+  }
+  return positions.sort((x, y) => x - y);
+};
+
+ServerEvents.recipes((event) => {
+  const started = Date.now();
+  const plan = sunlitDupBuildOps();
+  const pending = [];
+  event.forEachRecipe({}, (recipe) => {
+    if (recipe instanceof $SunlitDupUnknownRecipe) return;
+    // The JSON of a recipe changed by an earlier script is only written at the end, and ingredients that
+    // match by mod, regex or block tag do not name their items: those try every operation.
+    let text = recipe.json == null ? null : String(JsonIO.toString(recipe.json));
+    let blind = text === null || recipe.changed || text.indexOf('"kubejs:') >= 0 || text.indexOf("block_tag") >= 0;
+    let positions = blind ? plan.all : sunlitDupOpsFor(plan, text);
+    if (positions.length > 0) pending.push({ id: String(recipe.getId()), positions: positions });
+  });
+  pending.forEach((entry) => {
+    entry.positions.forEach((position) => {
+      const op = plan.ops[position];
+      if (op.out) event.replaceOutput({ id: entry.id }, op.item, op.to);
+      else event.replaceInput({ id: entry.id }, op.item, op.to);
+    });
+  });
+  console.info(`[sunlit] normalizeDuplicateItems: ${pending.length} recipes checked, ${plan.ops.length} operations, ${Date.now() - started} ms`);
   // Recipes without a KubeJS schema (Let's Do, Refurbished Furniture, Youkai...) ignore
   // replaceInput/replaceOutput, so their JSON is rewritten instead.
   let rewritten = 0;

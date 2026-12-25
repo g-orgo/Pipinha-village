@@ -114,6 +114,8 @@
     "plushie_jade": true,
     "crop_growth_jade": true,
     "artisan_machine_jade": true,
+    "pet_owner_jade": true,
+    "villager_home_jade": true,
     "fish_pond_jade": true
   },
   "pipez": {

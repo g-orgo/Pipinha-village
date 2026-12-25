@@ -112,33 +112,38 @@
 				id: "society:villager"
 			}
 			id: "3CF0897E67574877"
-			rewards: [
+			rewards: [{
+				count: 4
+				id: "26C56AF517918EC1"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [
 				{
-					count: 4
-					id: "26C56AF517918EC1"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
+					id: "587C3337DCD6144D"
+					item: { components: { "minecraft:custom_data": { type: "society:shepherd" } }, count: 1, id: "society:invitation" }
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
-					id: "639CED308DF053BE"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "1616144168E3F01E"
-					table_id: 4282236232565288978L
-					type: "random"
+					disable_toast: true
+					icon: {
+						components: {
+							"minecraft:custom_data": {
+								type: "shepherd"
+							}
+							"minecraft:custom_model_data": 7
+						}
+						id: "society:villager"
+					}
+					id: "304787454C4075C2"
+					stage: "invited_shepherd"
+					type: "gamestage"
 				}
 			]
-			tasks: [{
-				id: "587C3337DCD6144D"
-				item: { components: { "minecraft:custom_data": { type: "society:shepherd" } }, count: 1, id: "society:invitation" }
-				match_components: "fuzzy"
-				type: "item"
-			}]
 			x: 4.5d
 			y: 2.5d
 		}
@@ -155,33 +160,38 @@
 				id: "society:villager"
 			}
 			id: "664E4A3806C40A78"
-			rewards: [
+			rewards: [{
+				count: 2
+				id: "6839878BB1EDD498"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [
 				{
-					count: 2
-					id: "6839878BB1EDD498"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
+					id: "0B63F83931AB06AE"
+					item: { components: { "minecraft:custom_data": { type: "society:carpenter" } }, count: 1, id: "society:invitation" }
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
-					id: "1B5106720E0A4761"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "1AFFE20540443BB3"
-					table_id: 4282236232565288978L
-					type: "random"
+					disable_toast: true
+					icon: {
+						components: {
+							"minecraft:custom_data": {
+								type: "carpenter"
+							}
+							"minecraft:custom_model_data": 3
+						}
+						id: "society:villager"
+					}
+					id: "16D2E50F9EADB791"
+					stage: "invited_carpenter"
+					type: "gamestage"
 				}
 			]
-			tasks: [{
-				id: "0B63F83931AB06AE"
-				item: { components: { "minecraft:custom_data": { type: "society:carpenter" } }, count: 1, id: "society:invitation" }
-				match_components: "fuzzy"
-				type: "item"
-			}]
 			x: 4.5d
 			y: -0.5d
 		}
@@ -199,33 +209,38 @@
 				id: "society:villager"
 			}
 			id: "048655663A5A82FC"
-			rewards: [
+			rewards: [{
+				count: 4
+				id: "61D96A98B3584FAA"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [
 				{
-					count: 4
-					id: "61D96A98B3584FAA"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
+					id: "233BA4DFB56C7C30"
+					item: { components: { "minecraft:custom_data": { type: "society:market" } }, count: 1, id: "society:invitation" }
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
-					id: "40C092CE62EC74BA"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "53093D0E1A1E1A85"
-					table_id: 4282236232565288978L
-					type: "random"
+					disable_toast: true
+					icon: {
+						components: {
+							"minecraft:custom_data": {
+								type: "market"
+							}
+							"minecraft:custom_model_data": 6
+						}
+						id: "society:villager"
+					}
+					id: "26990B9DD70471E5"
+					stage: "invited_market"
+					type: "gamestage"
 				}
 			]
-			tasks: [{
-				id: "233BA4DFB56C7C30"
-				item: { components: { "minecraft:custom_data": { type: "society:market" } }, count: 1, id: "society:invitation" }
-				match_components: "fuzzy"
-				type: "item"
-			}]
 			x: 7.0d
 			y: -0.5d
 		}
@@ -250,12 +265,29 @@
 				}
 				type: "item"
 			}]
-			tasks: [{
-				id: "550ADDBC7FEA01A9"
-				item: { components: { "minecraft:custom_data": { type: "society:fisher" } }, count: 1, id: "society:invitation" }
-				match_components: "fuzzy"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "550ADDBC7FEA01A9"
+					item: { components: { "minecraft:custom_data": { type: "society:fisher" } }, count: 1, id: "society:invitation" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					icon: {
+						components: {
+							"minecraft:custom_data": {
+								type: "fisher"
+							}
+							"minecraft:custom_model_data": 4
+						}
+						id: "society:villager"
+					}
+					id: "557AEC4197E3EB85"
+					stage: "invited_fisher"
+					type: "gamestage"
+				}
+			]
 			x: 9.5d
 			y: 2.5d
 		}
@@ -280,12 +312,29 @@
 				}
 				type: "item"
 			}]
-			tasks: [{
-				id: "432B8C3C9C058DD3"
-				item: { components: { "minecraft:custom_data": { type: "society:blacksmith" } }, count: 1, id: "society:invitation" }
-				match_components: "fuzzy"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "432B8C3C9C058DD3"
+					item: { components: { "minecraft:custom_data": { type: "society:blacksmith" } }, count: 1, id: "society:invitation" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					icon: {
+						components: {
+							"minecraft:custom_data": {
+								type: "blacksmith"
+							}
+							"minecraft:custom_model_data": 2
+						}
+						id: "society:villager"
+					}
+					id: "455CAEA83E3ED304"
+					stage: "invited_blacksmith"
+					type: "gamestage"
+				}
+			]
 			x: 9.5d
 			y: -0.5d
 		}
@@ -303,43 +352,43 @@
 				id: "society:villager"
 			}
 			id: "4633C0427ACA18D3"
-			rewards: [
+			rewards: [{
+				id: "39A6E5251F5A738D"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			tasks: [
 				{
-					id: "39A6E5251F5A738D"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
+					id: "6A559CD37BBF1E5B"
+					item: { components: { "minecraft:custom_data": { type: "society:banker" } }, count: 1, id: "society:invitation" }
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
-					id: "7547CE115D3D49F4"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "5576893257868035"
-					table_id: 4282236232565288978L
-					type: "random"
+					disable_toast: true
+					icon: {
+						components: {
+							"minecraft:custom_data": {
+								type: "banker"
+							}
+							"minecraft:custom_model_data": 1
+						}
+						id: "society:villager"
+					}
+					id: "3CE2EB5FECC7E60D"
+					stage: "invited_banker"
+					type: "gamestage"
 				}
 			]
-			tasks: [{
-				id: "6A559CD37BBF1E5B"
-				item: { components: { "minecraft:custom_data": { type: "society:banker" } }, count: 1, id: "society:invitation" }
-				match_components: "fuzzy"
-				type: "item"
-			}]
 			x: 7.0d
 			y: 2.5d
 		}
 		{
 			dependencies: ["4633C0427ACA18D3"]
 			id: "33338792EF0994BD"
-			rewards: [{
-				id: "2BA83FCC83230BF4"
-				table_id: 5512012573742825763L
-				type: "random"
-			}]
 			size: 2.0d
 			tasks: [{
 				id: "1A13B35BF5920741"
@@ -465,16 +514,6 @@
 						id: "ribbits:ribbit_nitwit_spawn_egg"
 					}
 					type: "item"
-				}
-				{
-					id: "64CC328FCAD5B8A0"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "07868EB78B36D857"
-					table_id: 4282236232565288978L
-					type: "random"
 				}
 			]
 			tasks: [{

@@ -6,7 +6,7 @@ license="All Rights Reserved"
 modId="pipinha_curiosfix"
 version="1.0.0"
 displayName="Pipinha's Village Curios Fix"
-description="Renders item tooltips with the hovered stack on the Curios inventory screen, so stack-based tooltip lines (Quark attributes, LSO hydration) show there, enables the TrashSlot trash slot by default on that screen and keeps it visible on every screen next to the Replay Mod port, and draws Curios clothing as an extra layer over the regular armor (Simple Hats no longer hides the helmet), and makes light-giving Curios items (a lantern in the charm slot) light up the player through Sodium Dynamic Lights. Also keeps the Quark inventory buttons visible over container titles that draw art."
+description="Renders item tooltips with the hovered stack on the Curios inventory screen, so stack-based tooltip lines (Quark attributes, LSO hydration) show there, enables the TrashSlot trash slot by default on that screen and keeps it visible on every screen next to the Replay Mod port, and draws Curios clothing as an extra layer over the regular armor (Simple Hats no longer hides the helmet), and makes light-giving Curios items (a lantern in the charm slot) light up the player through Sodium Dynamic Lights. Also keeps the Quark inventory buttons visible over container titles that draw art, and adds six storage-only tools slots plus a hold-to-open wheel that lets an equipped Curios item be used from the hotbar while it stays in its slot. Keeps Etcetera clothing from leaking out of the Iris shadow pass as a floating copy."
 
 [[mixins]]
 config="pipinha_curiosfix.mixins.json"
@@ -19,6 +19,9 @@ config="pipinha_curiosfix.trashslot.mixins.json"
 
 [[mixins]]
 config="pipinha_curiosfix.quark.mixins.json"
+
+[[mixins]]
+config="pipinha_curiosfix.etcetera.mixins.json"
 
 [[dependencies.pipinha_curiosfix]]
 modId="neoforge"
@@ -67,4 +70,11 @@ modId="quark"
 type="optional"
 versionRange="*"
 ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.pipinha_curiosfix]]
+modId="etcetera"
+type="optional"
+versionRange="*"
+ordering="NONE"
 side="CLIENT"

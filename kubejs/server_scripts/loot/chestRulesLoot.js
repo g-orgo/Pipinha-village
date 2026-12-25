@@ -10,6 +10,9 @@ console.info("[SOCIETY] chestRulesLoot.js loaded");
 // Cosmetics (owner request, 2026-12-22): any chest may get one cosmetic (cosmeticChance); the advanced
 // player above always gets one. A cosmetic is anything wearable: every item that fits a Curios slot or an
 // armor slot (what Cosmetic Armor takes), built once from the item registry (log [chestRules] cosmetics).
+// The roll picks the type first (cosmeticTypes: clothes, accessory or hat), then the mod, then the item, so
+// the hundreds of Simple Hats never crowd out the rest; color variants of a piece share one weight. Hat bags
+// that town tables roll become a cosmetic of any type too (owner request, 2026-12-24).
 // Utility slots (dyes, cards, calendars, hooks...), backpacks and block items stay out (see cosmeticDeny*).
 // Combat armor (a set at least as strong as leather) only up to gold, and always enchanted (owner, 2026-12-22).
 // The pick goes mod first, then item, so a mod with hundreds of hats does not crowd out the rest;
@@ -34,6 +37,23 @@ const CHEST_RULES = {
   advancedRatio: 0.5,
   coinValues: [["numismatics:cog", 64], ["numismatics:sprocket", 16], ["numismatics:bevel", 8], ["numismatics:spur", 1]],
   cosmeticChance: 0.3,
+  // share of each type among the cosmetics
+  cosmeticTypes: { clothes: 45, accessory: 35, hat: 20 },
+  // real clothes that the armor filter below would refuse or read as combat armor
+  cosmeticClothes: [
+    "sewingkit:wool_hat", "sewingkit:wool_shirt", "sewingkit:wool_pants", "sewingkit:wool_shoes",
+    "faunaandorchestra:baseball_cap", "faunaandorchestra:propeller_hat", "faunaandorchestra:santa_hat",
+    "faunaandorchestra:top_hat", "faunaandorchestra:baseball_jacket", "faunaandorchestra:tailcoat",
+    "faunaandorchestra:tuxedo", "faunaandorchestra:white_tuxedo", "faunaandorchestra:santa_costume",
+    "faunaandorchestra:floral_boots", "faunaandorchestra:fluffy_boots", "faunaandorchestra:glove",
+    "kaleidoscope_cookery:straw_hat", "kaleidoscope_cookery:straw_hat_flower", "kaleidoscope_cookery:farmer_chest_plate",
+    "kaleidoscope_cookery:farmer_leggings", "kaleidoscope_cookery:farmer_boots",
+    "meadow:fur_helmet", "meadow:fur_chestplate", "meadow:fur_leggings", "meadow:fur_boots",
+    "etcetera:trader_hood", "etcetera:trader_robe", "etcetera:adventurers_boots", "windswept:snow_boots",
+    "windswept:feather_cloak", "wildernature:fur_cloak", "beachparty:trunks", "beachparty:bikini", "beachparty:crocs",
+  ],
+  // worn on the head, back or body, but neither a hat nor clothes
+  cosmeticAccessoryWords: ["glasses", "goggles", "hairband", "wings", "tiara", "elytra", "sponge", "purifier", "itemfinder", "third_eye", "glove"],
   // extra Simple Hats picks, inside the simplehats group (weights on the same scale as rarityWeight)
   cosmetics: [
     ["simplehats:hatscraps_common", 30],
@@ -78,22 +98,23 @@ const CHEST_RULES = {
     ["wildernature:fur_cloak", 2],
   ],
   coolClothes: [
-    ["etcetera:{color}_hat", 14],
-    ["kaleidoscope_cookery:straw_hat", 6],
-    ["hearthandharvest:farmers_hat", 4],
-    ["beachparty:beach_hat", 4],
+    ["etcetera:{color}_hat", 3],
+    ["kaleidoscope_cookery:straw_hat", 2],
+    ["hearthandharvest:farmers_hat", 1],
+    ["beachparty:beach_hat", 2],
     ["beachparty:sunglasses", 4],
     ["beachparty:crocs", 4],
     ["beachparty:trunks", 3],
     ["beachparty:bikini", 3],
-    ["simplehats:sunglasses", 3],
-    ["simplehats:fishing_hat", 3],
-    ["faunaandorchestra:baseball_cap", 5],
+    ["simplehats:sunglasses", 1],
+    ["simplehats:fishing_hat", 1],
+    ["faunaandorchestra:baseball_cap", 2],
     ["faunaandorchestra:floral_boots", 4],
     ["candlelight:shirt", 5],
+    ["candlelight:formal_shirt", 4],
     ["candlelight:trousers_and_vest", 4],
     ["candlelight:dress", 3],
-    ["candlelight:flower_crown", 3],
+    ["candlelight:flower_crown", 1],
     ["brewery:brewfest_blouse", 2],
     ["brewery:brewfest_trousers", 2],
   ],
@@ -172,76 +193,133 @@ const chestRulesArmorKind = (stack) => {
   return "deny";
 };
 
-// Every wearable item, grouped by mod: [{ ns, total, weight, items: [[id, w], ...] }]. Built once.
+// "hat", "clothes" or "accessory", from the armor slot or the Curios slots of the item.
+const chestRulesCosmeticType = (id, armorSlot, curiosSlots) => {
+  if (id.startsWith("simplehats:")) return "hat";
+  if (CHEST_RULES.cosmeticAccessoryWords.some((word) => id.indexOf(word) >= 0)) return "accessory";
+  if (armorSlot) return armorSlot === "head" ? "hat" : "clothes";
+  if (curiosSlots.indexOf("head") >= 0) return "hat";
+  if (CHEST_RULES.cosmeticClothes.indexOf(id) >= 0) return "clothes";
+  return ["body", "back", "feet"].some((k) => curiosSlots.indexOf(k) >= 0) ? "clothes" : "accessory";
+};
+
+// The id without its dye color, so the 16 colors of one piece count as one piece.
+const chestRulesFamily = (id) => {
+  let path = id.split(":")[1];
+  let color = null;
+  CHEST_RULES.colors.forEach((c) => {
+    if (path.startsWith(c + "_") && (!color || c.length > color.length)) color = c;
+  });
+  return color ? id.split(":")[0] + ":" + path.substring(color.length + 1) : id;
+};
+
+// Every wearable item: { type: [{ ns, total, weight, items: [[id, w, enchant], ...] }] }. Built once.
 const chestRulesCosmeticGroups = (level) => {
   let t0 = Date.now();
-  let byNs = {};
-  let groups = [];
-  let count = 0;
-  let kind = null;
-  let addTo = (id, w, ench) => {
-    let ns = id.split(":")[0];
-    if (!byNs[ns]) byNs[ns] = { ns: ns, total: 0, weight: 0, items: [] };
-    byNs[ns].items.push([id, w, !!ench]);
-    byNs[ns].total += w;
-  };
+  let found = [];
+  let families = {};
+  let byType = { clothes: {}, accessory: {}, hat: {} };
+  let groups = {};
+  let failed = 0;
+  let summary = [];
   if (chestRulesCosmeticCache) return chestRulesCosmeticCache;
   $ChestRulesRegistries.ITEM.keySet().forEach((rl) => {
     let id = String(rl);
     let stack = null;
-    let slots = null;
-    let ok = false;
+    let slots = [];
+    let armor = null;
+    let kind = "cloth";
+    let family = null;
+    let listed = CHEST_RULES.cosmeticClothes.indexOf(id) >= 0;
     if (CHEST_RULES.cosmeticDenyIds.indexOf(id) >= 0) return;
     if (CHEST_RULES.cosmeticDenyWords.some((word) => id.indexOf(word) >= 0)) return;
+    if (global.removedItems.indexOf(id) >= 0 || (global.canonicalItems && global.canonicalItems[id])) return;
     try {
       stack = Item.of(id);
       if (stack.isEmpty()) return;
-      slots = $ChestRulesCurios["getItemStackSlots(net.minecraft.world.item.ItemStack,net.minecraft.world.level.Level)"](stack, level);
-      slots.keySet().forEach((k) => {
-        if (CHEST_RULES.cosmeticDenySlots.indexOf(String(k)) < 0) ok = true;
+      $ChestRulesCurios["getItemStackSlots(net.minecraft.world.item.ItemStack,net.minecraft.world.level.Level)"](stack, level).keySet().forEach((k) => {
+        if (CHEST_RULES.cosmeticDenySlots.indexOf(String(k)) < 0) slots.push(String(k));
       });
-      if (!ok && !(stack.getItem() instanceof $ChestRulesBlockItem) && chestRulesArmorSlot(stack)) ok = true;
-      if (!ok) return;
-      kind = chestRulesArmorKind(stack);
+      if (!(stack.getItem() instanceof $ChestRulesBlockItem)) armor = chestRulesArmorSlot(stack);
+      if (armor) armor = String(armor.getName());
+      if (!slots.length && !armor && !listed) return;
+      if (!listed) kind = chestRulesArmorKind(stack);
       if (kind === "deny") return;
-      addTo(id, chestRulesCosmeticWeight(stack), kind === "combat");
-      count++;
-    } catch (err) {}
+      family = chestRulesFamily(id);
+      families[family] = (families[family] || 0) + 1;
+      found.push([id, chestRulesCosmeticWeight(stack), kind === "combat", chestRulesCosmeticType(id, armor, slots), family]);
+    } catch (err) {
+      if (!failed++) console.error(`[chestRules] cosmetic check failed for ${id}: ${err}`);
+    }
   });
   CHEST_RULES.cosmetics.forEach((c) => {
-    if (Item.exists(c[0])) addTo(c[0], c[1]);
+    if (Item.exists(c[0])) found.push([c[0], c[1], false, "hat", null]);
   });
-  Object.keys(byNs).forEach((ns) => {
-    byNs[ns].weight = Math.sqrt(byNs[ns].total);
-    groups.push(byNs[ns]);
+  found.forEach((f) => {
+    let ns = f[0].split(":")[0];
+    let w = f[4] ? f[1] / families[f[4]] : f[1];
+    let mods = byType[f[3]];
+    if (!mods[ns]) mods[ns] = { ns: ns, total: 0, weight: 0, items: [] };
+    mods[ns].items.push([f[0], w, f[2]]);
+    mods[ns].total += w;
+  });
+  Object.keys(byType).forEach((type) => {
+    groups[type] = Object.keys(byType[type]).map((ns) => byType[type][ns]);
+    groups[type].forEach((g) => (g.weight = Math.sqrt(g.total)));
+    summary.push(`${type}: ${groups[type].map((g) => g.ns + "=" + g.items.length).join(", ")}`);
   });
   chestRulesCosmeticCache = groups;
-  console.info(`[chestRules] cosmetics: ${count} wearable items from ${groups.length} mods in ${Date.now() - t0} ms (${groups.map((g) => g.ns + "=" + g.items.length).join(", ")})`);
+  console.info(`[chestRules] cosmetics: ${found.length} wearable items in ${Date.now() - t0} ms, ${failed} failed (${summary.join("; ")})`);
   return groups;
 };
 
-// One random cosmetic [id, enchant], mod first and then item, or null.
-const chestRulesCosmetic = (context, rnd) => {
-  let groups = chestRulesCosmeticGroups(context.getLevel());
+// One entry of a list, by weight.
+const chestRulesWeighted = (list, rnd, weightOf) => {
   let total = 0;
   let r = 0;
-  let group = null;
-  if (!groups.length) return null;
-  groups.forEach((g) => (total += g.weight));
+  let out = null;
+  list.forEach((it) => (total += weightOf(it)));
   r = rnd.nextFloat() * total;
-  groups.some((g) => {
-    r -= g.weight;
-    group = g;
+  list.some((it) => {
+    r -= weightOf(it);
+    out = it;
     return r < 0;
   });
-  r = rnd.nextFloat() * group.total;
-  total = null;
-  group.items.some((it) => {
-    r -= it[1];
-    total = it;
-    return r < 0;
+  return out;
+};
+
+// One random cosmetic [id, weight, enchant], type first, then mod, then item, or null.
+const chestRulesCosmetic = (context, rnd) => {
+  let groups = chestRulesCosmeticGroups(context.getLevel());
+  let types = Object.keys(groups).filter((type) => groups[type].length > 0);
+  let type = null;
+  if (!types.length) return null;
+  type = chestRulesWeighted(types, rnd, (k) => CHEST_RULES.cosmeticTypes[k]);
+  return chestRulesWeighted(chestRulesWeighted(groups[type], rnd, (g) => g.weight).items, rnd, (it) => it[1]);
+};
+
+const chestRulesCosmeticStack = (context, rnd, cosmetic) => {
+  let s = Item.of(cosmetic[0], 1);
+  if (!cosmetic[2]) return s;
+  return $ChestRulesEnch.enchantItem(rnd, s, chestRulesInt(rnd, CHEST_RULES.combatEnchantLevels[0], CHEST_RULES.combatEnchantLevels[1]), context.getLevel().registryAccess(), $ChestRulesOptional.empty());
+};
+
+// Swaps each Simple Hats bag the table rolled for a cosmetic of any type. Returns the new ids.
+const chestRulesSwapHatBags = (context, rnd, loot) => {
+  let stacks = [];
+  let ids = [];
+  let i = 0;
+  for (i = 0; i < loot.size(); i++) stacks.push(loot.get(i));
+  if (!stacks.some((s) => String(s.getId()).startsWith("simplehats:hatbag_"))) return ids;
+  stacks = stacks.map((s) => {
+    let cosmetic = String(s.getId()).startsWith("simplehats:hatbag_") ? chestRulesCosmetic(context, rnd) : null;
+    if (!cosmetic) return s;
+    ids.push(cosmetic[0]);
+    return chestRulesCosmeticStack(context, rnd, cosmetic);
   });
-  return total;
+  loot.clear();
+  stacks.forEach((s) => loot.addItem(s));
+  return ids;
 };
 
 const chestRulesPick = (list, rnd) => {
@@ -334,6 +412,10 @@ const chestRulesApply = (context, loot) => {
   mobIds = chestRulesIds(pools && pools.mob);
   snackIds = chestRulesIds(pools && pools.food);
   Object.keys(chestRulesIds(pools && pools.drink)).forEach((k) => (snackIds[k] = true));
+  chestRulesSwapHatBags(context, rnd, loot).forEach((id) => {
+    clothingIds[id] = true;
+    added.push(`hatbag -> ${id}`);
+  });
   for (i = 0; i < loot.size(); i++) {
     s = loot.get(i);
     used[String(s.getId())] = true;
@@ -389,9 +471,7 @@ const chestRulesApply = (context, loot) => {
   if (advanced || rnd.nextFloat() < CHEST_RULES.cosmeticChance) {
     cosmetic = chestRulesCosmetic(context, rnd);
     if (cosmetic && !used[cosmetic[0]]) {
-      s = Item.of(cosmetic[0], 1);
-      if (cosmetic[2]) s = $ChestRulesEnch.enchantItem(rnd, s, chestRulesInt(rnd, CHEST_RULES.combatEnchantLevels[0], CHEST_RULES.combatEnchantLevels[1]), context.getLevel().registryAccess(), $ChestRulesOptional.empty());
-      add(s);
+      add(chestRulesCosmeticStack(context, rnd, cosmetic));
       clothingIds[cosmetic[0]] = true;
     }
   }

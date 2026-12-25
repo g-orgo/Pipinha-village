@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.pipinha.society.mixin.core",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CommandGetSeasonMixin",
+    "HolderReferenceMixin",
+    "ModFertilityMixin",
+    "RandomUpdateHandlerMixin",
+    "SeasonTimeMixin"
+  ],
+  "client": [
+    "ModClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

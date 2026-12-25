@@ -6,6 +6,9 @@ Problem: the pack draws hunger as water drops, but this modpack has a real thirs
 Result:
 - thirst uses the pack's drop (full, half, empty and the effect variants);
 - hunger uses the vanilla drumstick recolored with the pack's own colors;
+- the LSO temperature symbol is a ball held by the flowering branches of the pack GUIs. In the
+  heat the ball turns red and the branches go bare; in the cold the branches are gone and the
+  ball becomes a frozen flower. The rising/falling arrows use the pack's honey and ice colors;
 - overlays drawn on these bars follow the new shapes (AppleSkin, Farmer's Delight
   nourishment, LSO cold hunger, saturation outlines and exhaustion bars).
 
@@ -18,6 +21,7 @@ Usage: python3 -I tools/pack_tools/gen_hud_bars.py [--preview OUT.png]   (from t
 import argparse
 import glob
 import io
+import math
 import os
 import zipfile
 
@@ -48,6 +52,97 @@ AMBER = "e78429"
 RED = "e01700"
 # Pack drop recolored for LSO's heat thirst, from shadow to highlight.
 HEAT = ["674b26", "c8850f", "f4b238", "fdd860", "f7f77c"]
+
+# LSO temperature symbol: 16x16 cells in one row, colors from shadow to highlight.
+SYMBOL_ROW = 48
+CREAM = ["654643", "b09687", "ceb8a4", "ebdfca", "fff7dc"]
+CREAM_FLASH = ["b09687", "ceb8a4", "ebdfca", "fff7dc", "fff7dc"]
+WARM = ["5e2320", "b5452f", "d4694a", "e88f6c", "f8c39f"]
+WARM_FLASH = ["b5452f", "d4694a", "e88f6c", "f8c39f", "fff7dc"]
+HOT = ["4f1416", "96201c", "c5301f", "e5532f", "fda55c"]
+HOT_FLASH = ["96201c", "c5301f", "e5532f", "fda55c", "fff7dc"]
+# Branch colors: s/S wood, g/G/l leaves, p/P/w petals. Only the wood is left in the heat.
+BLOOM = {"s": "4c710b", "S": "7b9b2f", "g": "597e16", "G": "9bb656", "l": "b7cb85", "p": "b46e9e", "P": "cd8eb8", "w": "f4d9eb"}
+BLOOM_FLASH = {**BLOOM, "s": "7b9b2f", "S": "9bb656", "g": "7b9b2f", "G": "b7cb85", "l": "c5d59f", "p": "cd8eb8", "P": "ebbcdd"}
+BARE = {"s": "613c1b", "S": "a1632c"}
+BARE_FLASH = {"s": "8a5a34", "S": "c8925a"}
+CHARRED = {"s": "3d2b29", "S": "7b512d"}
+CHARRED_FLASH = {"s": "674b26", "S": "a1632c"}
+# A vine coiled around the lower half of the ball: each turn slopes over the front and leaves behind the rim.
+# Every row reaches as far to the left as to the right, so the symbol stays centered in its cell, and none goes
+# past the sides of the ball.
+BRANCHES = {
+    8: "..S..........S..",
+    9: "..sSS.......Ss..",
+    10: "...sSSS....Ss...",
+    11: "...S.ssSSSSs....",
+    12: "....sSS.sssS....",
+    13: "....ssSSS.ss....",
+    14: "......ssSS......",
+    15: ".......ss.......",
+}
+# Leaves growing up from the vine and two blossoms, all inside the width of the vine.
+FOLIAGE = {
+    6: "...ll...........",
+    7: "...lGG....Gll...",
+    8: "...gGg....gGl...",
+    9: "....gg.ll.gG....",
+    10: ".......lGG......",
+    11: "....wP..Gg.wP...",
+    12: "....Pp.....Pp...",
+    13: "....lG....Gl....",
+    14: ".....gg..gg.....",
+}
+# Frozen flower: shadow, edge, body, light and shine of the petals, then the two heart colors.
+FROST = ["7a6aa8", "a394cc", "c9bde6", "ddd4f2", "ece6fa", "b46e9e", "f4d9eb"]
+FROST_FLASH = ["a394cc", "c9bde6", "ddd4f2", "f3effc", "ffffff", "cd8eb8", "fff7dc"]
+FROZEN_SOLID = ["2a4d86", "4a8fcb", "7dcdea", "c0e9f6", "ffffff", "365992", "e8f9ff"]
+FROZEN_SOLID_FLASH = ["5c7fb8", "7dcdea", "c0e9f6", "e8f9ff", "ffffff", "5c7fb8", "ffffff"]
+BALLS = {3: (CREAM, BLOOM), 6: (CREAM_FLASH, BLOOM_FLASH), 11: (WARM, BARE), 9: (WARM_FLASH, BARE_FLASH),
+         4: (HOT, CHARRED), 7: (HOT_FLASH, CHARRED_FLASH)}
+FLOWERS = {12: (FROST, False, False), 10: (FROST_FLASH, False, True), 5: (FROZEN_SOLID, True, False), 8: (FROZEN_SOLID_FLASH, True, True)}
+# Ice left on the flower: o outline, i ice, c light ice, W shine. The deep cold gets the longer crust.
+ICE = {"o": "2f6fae", "i": "6cc4ec", "c": "bdeafa", "W": "ffffff"}
+ICE_FLASH = {"o": "5c9fd6", "i": "a5def5", "c": "e3f7ff", "W": "ffffff"}
+CRUST = {
+    0: "......WWcc......",
+    1: ".....WWccii.....",
+    2: ".....ci.ci......",
+    3: ".....i...o......",
+    4: "Wcc..........cc.",
+    5: "Wci.........icci",
+    6: "ci...........cio",
+    7: "io............i.",
+    8: "i.............o.",
+    9: "o...............",
+    11: "...........cW...",
+    12: "...Wc......ccW..",
+    13: "...cci.....iic..",
+    14: "...i.o......i...",
+    15: "...o........o...",
+}
+DEEP_CRUST = {
+    **CRUST,
+    8: "i.............ii",
+    9: "o.............o.",
+    11: "...Wc......cW...",
+    12: "..Wcc......ccW..",
+    13: "..cci..WW..icc..",
+    14: "..i.i..ci..i.i..",
+    15: "..o.o...o....o..",
+}
+# Sweat drops on the hot ball: 8 frames per row in free space of the LSO sheet, drawn by pipinha_hudfade.
+SWEAT_POS = (128, 144)
+SWEAT_FRAMES = 8
+SWEAT = {"dark": "3f7fc4", "body": "7dcdea", "shine": "ffffff"}
+# Per level: where each drop is born (x, y), how far it runs and the frame it starts on.
+SWEAT_DROPS = (((4, 3, 7, 0), (11, 5, 7, 4)),
+               ((5, 3, 7, 0), (11, 4, 8, 3), (7, 5, 8, 6), (1, 7, 7, 5), (14, 6, 7, 1)))
+# Backgrounds LSO draws below the flame and the snowflake.
+BACKGROUNDS = (1, 2)
+UNKNOWN = 13
+ARROWS = {"f4d919": "fdd860", "ea8c15": "e78429", "cb5112": "a1632c", "41240e": "3d2b29",
+          "596ae5": "5c7fb8", "6aa1e5": "7dcdea", "c4deff": "e8f9ff", "232c50": "2a4d86"}
 
 
 def rgb(value):
@@ -103,6 +198,78 @@ def ramp(image, colors):
         step = (light(pixel) - low) / span * (len(colors) - 1)
         return rgb(colors[round(step)]) + (pixel[3],)
     return map_pixels(image, shade)
+
+
+def ball(colors, wood):
+    """Ball lit from the top left, with vines coiled around it; the foliage needs its colors in the palette."""
+    out = Image.new("RGBA", (16, 16))
+    for y in range(16):
+        for x in range(16):
+            dx, dy = x - 7.5, y - 7.5
+            distance = (dx * dx + dy * dy) ** 0.5
+            if distance > 6.1:
+                continue
+            glow = ((dx + 1.8) ** 2 + (dy + 2.1) ** 2) ** 0.5
+            step = 0 if distance > 5.2 else 4 if glow < 1.4 else 3 if glow < 3.2 else 2 if glow < 5.4 else 1
+            out.putpixel((x, y), rgb(colors[step]) + (255,))
+    for art in (BRANCHES, FOLIAGE):
+        for y, row in art.items():
+            for x, key in enumerate(row):
+                if key in wood:
+                    out.putpixel((x, y), rgb(wood[key]) + (255,))
+    return out
+
+
+def frozen_flower(colors, spikes, flash):
+    """Five petals of ice; the deep cold adds ice crystals between them."""
+    shadow, edge, body, light, shine, heart, core = (rgb(color) + (255,) for color in colors)
+    out = Image.new("RGBA", (16, 16))
+    for y in range(16):
+        for x in range(16):
+            dx, dy = x - 7.5, y - 7.4
+            distance = math.hypot(dx, dy)
+            # 0 at the middle of a petal, 1 at the gap between two petals.
+            turn = (math.atan2(dx, -dy) / (2 * math.pi) * 5) % 1
+            gap = 2 * min(turn, 1 - turn)
+            reach = 7.7 - 3.6 * gap ** 2.2
+            if distance > reach:
+                if spikes and gap > 0.86 and distance < 7.4:
+                    out.putpixel((x, y), light if distance < 6.2 else shine)
+                continue
+            if distance < 1.2:
+                color = core
+            elif distance < 2.3:
+                color = heart
+            elif distance > reach - 1:
+                color = shadow
+            elif gap > 0.74:
+                color = edge
+            else:
+                color = shine if gap < 0.25 and distance > 4.6 else light if gap < 0.45 else body
+            out.putpixel((x, y), color)
+    ice = ICE_FLASH if flash else ICE
+    for y, row in (DEEP_CRUST if spikes else CRUST).items():
+        for x, key in enumerate(row):
+            if key in ice:
+                out.putpixel((x, y), rgb(ice[key]) + (255,))
+    return out
+
+
+def sweat(level, frame):
+    """One frame of the drops: each one swells, runs down the ball and falls off."""
+    out = Image.new("RGBA", (16, 16))
+    dark, body, shine = (rgb(SWEAT[key]) + (255,) for key in ("dark", "body", "shine"))
+    for x, y, run, start in SWEAT_DROPS[level]:
+        age = (frame - start) % SWEAT_FRAMES
+        if age == SWEAT_FRAMES - 1:
+            continue
+        top = y + round(run * (age / (SWEAT_FRAMES - 2)) ** 1.6)
+        out.putpixel((x, top), shine if age < 2 else body)
+        if age and top + 1 < 16:
+            out.putpixel((x, top + 1), body if age < 2 else shine)
+        if age > 1 and top + 2 < 16:
+            out.putpixel((x, top + 2), dark)
+    return out
 
 
 def cell(image, u, v, width=9, height=9):
@@ -171,6 +338,16 @@ def build():
     lso.paste(cell(icons, 18, 0), (117, 9))
     # Thirst exhaustion bar: the same vines the pack uses behind hunger.
     lso.paste(cell(pack_icons, 0, 18, 81, 9), (122, 18))
+    symbols = {index: ball(*look) for index, look in BALLS.items()}
+    symbols.update({index: frozen_flower(*look) for index, look in FLOWERS.items()})
+    symbols.update({index: Image.new("RGBA", (16, 16)) for index in BACKGROUNDS})
+    symbols[UNKNOWN] = ramp(cell(lso, UNKNOWN * 16, SYMBOL_ROW, 16, 16), CREAM)
+    for index, symbol in symbols.items():
+        lso.paste(symbol, (index * 16, SYMBOL_ROW))
+    lso.paste(recolor(cell(lso, 0, SYMBOL_ROW + 16, 224, 32), ARROWS), (0, SYMBOL_ROW + 16))
+    for level in range(len(SWEAT_DROPS)):
+        for frame in range(SWEAT_FRAMES):
+            lso.paste(sweat(level, frame), (SWEAT_POS[0] + frame * 16, SWEAT_POS[1] + level * 16))
     out[LSO] = lso
     return out
 
@@ -205,7 +382,7 @@ def bars(images, scale=8):
     hunger = [bar(*food(""), 20), bar(*food(""), 13, gold, vines), bar(*food("_hunger"), 13, gold),
               bar(*strip(lso, 54, 9), 13, (cell(lso, 108, 9), cell(lso, 117, 9))),
               bar(*strip(lso, 81, 9), 13), bar(*fed(27), 13, gold, under=food(""))]
-    sheet = Image.new("RGBA", (172, 24 * len(hunger) + 2), backdrop)
+    sheet = Image.new("RGBA", (192, 24 * len(hunger) + 2), backdrop)
     for index, (top, bottom) in enumerate(zip(thirst, hunger)):
         if top:
             sheet.alpha_composite(top, (2, 2 + index * 24))
@@ -215,6 +392,16 @@ def bars(images, scale=8):
     sheet.alpha_composite(cell(icons, 0, 27, 28, 14), (90, 4))
     for index, heart in enumerate(("heart/full", "heart/half", "armor_full", "heart/frozen_full")):
         sheet.alpha_composite(read(PACK, "assets/minecraft/textures/gui/sprites/hud/%s.png" % heart), (90 + index * 11, 28))
+    # Temperature symbol: every state, its flash and the arrows, with the holder below the icon.
+    states = [(0, 3, None), (0, 11, 1), (1, 4, 1), (0, 12, 2), (2, 5, 2), (0, 13, None)]
+    flashes = [(0, 6, None), (0, 9, None), (1, 7, None), (0, 10, None), (2, 8, None)]
+    for row, symbols in enumerate((states, flashes)):
+        for index, (holder, icon, arrow) in enumerate(symbols):
+            spot = (88 + index * 17, 44 + row * 18)
+            sheet.alpha_composite(cell(lso, holder * 16, SYMBOL_ROW, 16, 16), spot)
+            sheet.alpha_composite(cell(lso, icon * 16, SYMBOL_ROW, 16, 16), spot)
+            if arrow:
+                sheet.alpha_composite(cell(lso, 6 * 16, SYMBOL_ROW + 16 * arrow, 16, 16), spot)
     return sheet.resize((sheet.width * scale, sheet.height * scale), Image.NEAREST)
 
 

@@ -92,14 +92,9 @@
           "name": "herbalbrews:tea_blossom"
         },
         {
-          "type": "minecraft:item",
-          "weight": 1,
-          "name": "simplehats:hatbag_epic"
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 2,
-          "name": "simplehats:hatbag_rare"
+          "type": "minecraft:loot_table",
+          "weight": 3,
+          "value": "society:cosmetic/any"
         },
         {
           "type": "minecraft:item",
@@ -158,14 +153,9 @@
       "bonus_rolls": 0.0,
       "entries": [
         {
-          "type": "minecraft:item",
-          "weight": 1,
-          "name": "simplehats:hatbag_uncommon"
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 2,
-          "name": "simplehats:hatbag_common"
+          "type": "minecraft:loot_table",
+          "weight": 3,
+          "value": "society:cosmetic/any"
         },
         {
           "type": "minecraft:item",

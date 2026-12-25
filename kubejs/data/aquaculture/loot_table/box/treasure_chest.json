@@ -62,10 +62,9 @@
           "weight": 6
         },
         {
-          "type": "item",
-          "name": "simplehats:hatbag_epic",
-          "entryName": "hatbag_epic",
-          "weight": 6
+          "type": "minecraft:loot_table",
+          "weight": 6,
+          "value": "society:cosmetic/any"
         },
         {
           "type": "minecraft:item",

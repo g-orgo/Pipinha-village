@@ -1,6 +1,8 @@
 {
   "shop_id": "carpenter",
-  "name": {"translate": "shop.society_trading.carpenter"},
+  "name": {
+    "translate": "shop.society_trading.carpenter"
+  },
   "texture": "dialog:textures/portraits/carpenter",
   "jei_catalyst": {
     "id": "society:villager",
@@ -2645,6 +2647,1509 @@
       },
       "numismatics_cost": 64,
       "trade_id": "market_orange_blossom_sapling"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:aspen_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_atmospheric_aspen_sapling"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:currant_seedling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_atmospheric_currant_seedling"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:dry_laurel_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_atmospheric_dry_laurel_sapling"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:green_aspen_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_atmospheric_green_aspen_sapling"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:grimwood_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_full_atmospheric_grimwood_sapling"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:kousa_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_atmospheric_kousa_sapling"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:laurel_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_atmospheric_laurel_sapling"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:morado_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_atmospheric_morado_sapling"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:rosewood_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_atmospheric_rosewood_sapling"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:yucca_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_atmospheric_yucca_sapling"
+    },
+    {
+      "offer": {
+        "id": "autumnity:maple_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_autumnity_maple_sapling"
+    },
+    {
+      "offer": {
+        "id": "autumnity:orange_maple_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_autumnity_orange_maple_sapling"
+    },
+    {
+      "offer": {
+        "id": "autumnity:yellow_maple_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_autumnity_yellow_maple_sapling"
+    },
+    {
+      "offer": {
+        "id": "beachparty:palm_sprout",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "carpenter_full_beachparty_palm_sprout"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:cypress_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomesoplenty_cypress_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:empyreal_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "stage_required": "entered_skull_cavern",
+      "unlock_description": "jei.society_trading.entered_skull_cavern",
+      "trade_id": "carpenter_full_biomesoplenty_empyreal_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:fir_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomesoplenty_fir_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:flowering_oak_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomesoplenty_flowering_oak_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:hellbark_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "stage_required": "entered_nether",
+      "unlock_description": "jei.society_trading.entered_nether",
+      "trade_id": "carpenter_full_biomesoplenty_hellbark_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:jacaranda_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomesoplenty_jacaranda_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:magic_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_full_biomesoplenty_magic_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:mahogany_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomesoplenty_mahogany_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:orange_maple_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomesoplenty_orange_maple_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:origin_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_full_biomesoplenty_origin_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:palm_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomesoplenty_palm_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:pine_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomesoplenty_pine_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:rainbow_birch_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_full_biomesoplenty_rainbow_birch_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:red_maple_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomesoplenty_red_maple_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:redwood_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomesoplenty_redwood_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:snowblossom_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomesoplenty_snowblossom_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:umbran_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_full_biomesoplenty_umbran_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:willow_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomesoplenty_willow_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomesoplenty:yellow_maple_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomesoplenty_yellow_maple_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:araucaria_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_araucaria_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:aspen_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_aspen_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:baobab_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_baobab_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:blue_enchanted_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_full_biomeswevegone_blue_enchanted_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:blue_spruce_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_blue_spruce_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:brown_birch_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_brown_birch_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:brown_oak_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_brown_oak_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:brown_zelkova_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_brown_zelkova_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:cika_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_cika_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:cypress_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_cypress_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:ebony_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_ebony_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:fir_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_fir_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:green_enchanted_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_full_biomeswevegone_green_enchanted_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:holly_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_holly_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:indigo_jacaranda_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_indigo_jacaranda_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:ironwood_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_ironwood_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:jacaranda_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_jacaranda_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:mahogany_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_mahogany_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:maple_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_maple_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:orange_birch_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_orange_birch_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:orange_oak_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_orange_oak_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:orange_spruce_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_orange_spruce_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:orchard_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_orchard_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:palm_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_palm_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:palo_verde_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_palo_verde_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:pine_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_pine_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:rainbow_eucalyptus_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_full_biomeswevegone_rainbow_eucalyptus_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:red_birch_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_red_birch_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:red_maple_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_red_maple_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:red_oak_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_red_oak_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:red_spruce_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_red_spruce_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:redwood_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_redwood_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:silver_maple_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_silver_maple_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:skyris_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_skyris_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:spirit_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_full_biomeswevegone_spirit_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:white_mangrove_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_white_mangrove_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:white_sakura_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_white_sakura_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:willow_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_willow_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:witch_hazel_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_witch_hazel_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:yellow_birch_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_yellow_birch_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:yellow_sakura_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_yellow_sakura_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:yellow_spruce_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_biomeswevegone_yellow_spruce_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:yucca_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_yucca_sapling"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:zelkova_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_biomeswevegone_zelkova_sapling"
+    },
+    {
+      "offer": {
+        "id": "cluttered:crabapple_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "society:dried_toadstool",
+        "count": 1
+      },
+      "trade_id": "carpenter_full_cluttered_crabapple_sapling"
+    },
+    {
+      "offer": {
+        "id": "cluttered:fluorescent_maple_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "society:dried_blue_roundhead",
+        "count": 1
+      },
+      "trade_id": "carpenter_full_cluttered_fluorescent_maple_sapling"
+    },
+    {
+      "offer": {
+        "id": "cluttered:poplar_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "society:dried_alphacene_mushroom",
+        "count": 1
+      },
+      "trade_id": "carpenter_full_cluttered_poplar_sapling"
+    },
+    {
+      "offer": {
+        "id": "cluttered:sycamore_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "society:dried_glow_shroom",
+        "count": 1
+      },
+      "trade_id": "carpenter_full_cluttered_sycamore_sapling"
+    },
+    {
+      "offer": {
+        "id": "cluttered:willow_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "society:prismatic_shard",
+        "count": 1
+      },
+      "second_request": {
+        "id": "atmospheric:grimwood_sapling",
+        "count": 1
+      },
+      "stage_required": "farming_mastery",
+      "unlock_description": "jei.society_trading.farming_mastery_unlocked",
+      "trade_id": "carpenter_full_cluttered_willow_sapling"
+    },
+    {
+      "offer": {
+        "id": "crabbersdelight:palm_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_crabbersdelight_palm_sapling"
+    },
+    {
+      "offer": {
+        "id": "culturaldelights:avocado_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_culturaldelights_avocado_sapling"
+    },
+    {
+      "offer": {
+        "id": "culturaldelights:lemon_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_culturaldelights_lemon_sapling"
+    },
+    {
+      "offer": {
+        "id": "faunaandorchestra:gingko_biloba_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_faunaandorchestra_gingko_biloba_sapling"
+    },
+    {
+      "offer": {
+        "id": "meadow:alpine_birch_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_meadow_alpine_birch_sapling"
+    },
+    {
+      "offer": {
+        "id": "meadow:yellow_pine_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_meadow_yellow_pine_sapling"
+    },
+    {
+      "offer": {
+        "id": "minecraft:crimson_fungus",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "stage_required": "entered_nether",
+      "unlock_description": "jei.society_trading.entered_nether",
+      "trade_id": "carpenter_full_minecraft_crimson_fungus"
+    },
+    {
+      "offer": {
+        "id": "minecraft:pale_oak_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_full_minecraft_pale_oak_sapling"
+    },
+    {
+      "offer": {
+        "id": "minecraft:poplar_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_minecraft_poplar_sapling"
+    },
+    {
+      "offer": {
+        "id": "minecraft:warped_fungus",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "stage_required": "entered_nether",
+      "unlock_description": "jei.society_trading.entered_nether",
+      "trade_id": "carpenter_full_minecraft_warped_fungus"
+    },
+    {
+      "offer": {
+        "id": "pamhc2trees:apple_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "stage_required": "master_cultivator_unlocked",
+      "unlock_description": "jei.society_trading.advanced_crops_unlocked",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "carpenter_full_pamhc2trees_apple_sapling"
+    },
+    {
+      "offer": {
+        "id": "pamhc2trees:banana_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 1
+      },
+      "numismatics_cost": 4096,
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "carpenter_full_pamhc2trees_banana_sapling"
+    },
+    {
+      "offer": {
+        "id": "pamhc2trees:cherry_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ],
+      "stage_required": "master_cultivator_unlocked",
+      "stage_override": "universal_methods_of_farming",
+      "unlock_description": "jei.society_trading.advanced_crops_unlocked",
+      "trade_id": "carpenter_full_pamhc2trees_cherry_sapling"
+    },
+    {
+      "request": {
+        "id": "society:prismatic_shard",
+        "count": 2
+      },
+      "offer": {
+        "id": "pamhc2trees:cinnamon_sapling",
+        "count": 1
+      },
+      "limit": 1,
+      "trade_id": "carpenter_full_pamhc2trees_cinnamon_sapling"
+    },
+    {
+      "offer": {
+        "id": "pamhc2trees:dragonfruit_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 10
+      },
+      "second_request": {
+        "id": "numismatics:crown",
+        "count": 4
+      },
+      "numismatics_cost": 43008,
+      "stage_required": "master_cultivator_unlocked",
+      "unlock_description": "jei.society_trading.advanced_crops_unlocked",
+      "seasons_required": [
+        "early_winter",
+        "mid_winter",
+        "late_winter"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "carpenter_full_pamhc2trees_dragonfruit_sapling"
+    },
+    {
+      "request": {
+        "id": "society:prismatic_shard",
+        "count": 3
+      },
+      "offer": {
+        "id": "pamhc2trees:hazelnut_sapling",
+        "count": 1
+      },
+      "limit": 1,
+      "trade_id": "carpenter_full_pamhc2trees_hazelnut_sapling"
+    },
+    {
+      "request": {
+        "id": "society:prismatic_shard",
+        "count": 8
+      },
+      "offer": {
+        "id": "pamhc2trees:lemon_sapling",
+        "count": 1
+      },
+      "limit": 1,
+      "trade_id": "carpenter_full_pamhc2trees_lemon_sapling"
+    },
+    {
+      "offer": {
+        "id": "pamhc2trees:lychee_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "carpenter_full_pamhc2trees_lychee_sapling"
+    },
+    {
+      "offer": {
+        "id": "pamhc2trees:mango_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 4
+      },
+      "numismatics_cost": 16384,
+      "stage_required": "master_cultivator_unlocked",
+      "unlock_description": "jei.society_trading.advanced_crops_unlocked",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "carpenter_full_pamhc2trees_mango_sapling"
+    },
+    {
+      "offer": {
+        "id": "pamhc2trees:orange_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 4
+      },
+      "second_request": {
+        "id": "numismatics:crown",
+        "count": 4
+      },
+      "numismatics_cost": 18432,
+      "stage_required": "master_cultivator_unlocked",
+      "unlock_description": "jei.society_trading.advanced_crops_unlocked",
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "carpenter_full_pamhc2trees_orange_sapling"
+    },
+    {
+      "request": {
+        "id": "society:prismatic_shard",
+        "count": 3
+      },
+      "offer": {
+        "id": "pamhc2trees:pawpaw_sapling",
+        "count": 1
+      },
+      "limit": 1,
+      "trade_id": "carpenter_full_pamhc2trees_pawpaw_sapling"
+    },
+    {
+      "offer": {
+        "id": "pamhc2trees:peach_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 4
+      },
+      "numismatics_cost": 16384,
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "carpenter_full_pamhc2trees_peach_sapling"
+    },
+    {
+      "offer": {
+        "id": "pamhc2trees:plum_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 6
+      },
+      "second_request": {
+        "id": "numismatics:crown",
+        "count": 6
+      },
+      "numismatics_cost": 27648,
+      "stage_required": "master_cultivator_unlocked",
+      "unlock_description": "jei.society_trading.advanced_crops_unlocked",
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "carpenter_full_pamhc2trees_plum_sapling"
+    },
+    {
+      "offer": {
+        "id": "pamhc2trees:starfruit_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 20
+      },
+      "second_request": {
+        "id": "society:prismatic_shard",
+        "count": 4
+      },
+      "numismatics_cost": 81920,
+      "stage_required": "master_cultivator_unlocked",
+      "unlock_description": "jei.society_trading.advanced_crops_unlocked",
+      "trade_id": "carpenter_full_pamhc2trees_starfruit_sapling"
+    },
+    {
+      "offer": {
+        "id": "quark:ancient_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "carpenter_full_quark_ancient_sapling"
+    },
+    {
+      "offer": {
+        "id": "quark:blue_blossom_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_quark_blue_blossom_sapling"
+    },
+    {
+      "offer": {
+        "id": "quark:lavender_blossom_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_quark_lavender_blossom_sapling"
+    },
+    {
+      "offer": {
+        "id": "quark:red_blossom_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_quark_red_blossom_sapling"
+    },
+    {
+      "offer": {
+        "id": "quark:yellow_blossom_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_quark_yellow_blossom_sapling"
+    },
+    {
+      "offer": {
+        "id": "vinery:apple_tree_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "carpenter_full_vinery_apple_tree_sapling"
+    },
+    {
+      "offer": {
+        "id": "vinery:dark_cherry_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "carpenter_full_vinery_dark_cherry_sapling"
+    },
+    {
+      "offer": {
+        "id": "windswept:chestnut_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_windswept_chestnut_sapling"
+    },
+    {
+      "offer": {
+        "id": "windswept:flowering_acacia_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "carpenter_full_windswept_flowering_acacia_sapling"
+    },
+    {
+      "offer": {
+        "id": "windswept:holly_sapling",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "carpenter_full_windswept_holly_sapling"
     }
   ],
   "random_sets": [

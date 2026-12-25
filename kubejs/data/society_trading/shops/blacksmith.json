@@ -1,6 +1,8 @@
 {
   "shop_id": "blacksmith",
-  "name": {"translate": "shop.society_trading.blacksmith"},
+  "name": {
+    "translate": "shop.society_trading.blacksmith"
+  },
   "texture": "dialog:textures/portraits/blacksmith",
   "jei_catalyst": {
     "id": "society:villager",
@@ -255,6 +257,126 @@
       },
       "numismatics_cost": 524288,
       "trade_id": "blacksmith_impact_core_for_ancient_coin"
+    },
+    {
+      "offer": {
+        "id": "minecraft:charcoal",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 16,
+      "trade_id": "blacksmith_full_minecraft_charcoal"
+    },
+    {
+      "offer": {
+        "id": "oreganized:lead_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "blacksmith_full_oreganized_lead_ingot"
+    },
+    {
+      "offer": {
+        "id": "oreganized:silver_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "blacksmith_full_oreganized_silver_ingot"
+    },
+    {
+      "offer": {
+        "id": "etcetera:bismuth_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "blacksmith_full_etcetera_bismuth_ingot"
+    },
+    {
+      "offer": {
+        "id": "oreganized:electrum_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "blacksmith_full_oreganized_electrum_ingot"
+    },
+    {
+      "offer": {
+        "id": "mapperbase:steel_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "blacksmith_full_mapperbase_steel_ingot"
+    },
+    {
+      "offer": {
+        "id": "minecraft:anvil",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 4
+      },
+      "numismatics_cost": 2048,
+      "trade_id": "blacksmith_full_minecraft_anvil"
+    },
+    {
+      "offer": {
+        "id": "minecraft:smithing_table",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "blacksmith_full_minecraft_smithing_table"
+    },
+    {
+      "offer": {
+        "id": "minecraft:grindstone",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 128,
+      "trade_id": "blacksmith_full_minecraft_grindstone"
+    },
+    {
+      "offer": {
+        "id": "minecraft:blast_furnace",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "blacksmith_full_minecraft_blast_furnace"
     }
   ]
 }

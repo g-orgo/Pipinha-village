@@ -98,11 +98,6 @@
 		}
 		{
 			id: "0EFE2499355F7A3F"
-			rewards: [{
-				id: "5E6D8521D36E59A3"
-				table_id: 5512012573742825763L
-				type: "random"
-			}]
 			tasks: [{
 				id: "5F0690D1C2ECC26D"
 				item: { components: { "relics:data": { abilities: { abilities: { mold: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 0.18239d }, freeze: { initialValue: 1.3748d }, size: { initialValue: 25.26639d }, stun: { initialValue: 0.04913d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:wool_mitten" }
@@ -113,18 +108,6 @@
 		}
 		{
 			id: "5166B97BE12645D1"
-			rewards: [
-				{
-					id: "073A3666464FAEB9"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "2A8B20D8B1F116AF"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "289EB854028D1370"
 				item: { components: { "relics:data": { abilities: { abilities: { gills: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.02157d } } }, slipping: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 19.06539d }, speed: { initialValue: 0.00506d } } }, swimming: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 31.14963d }, speed: { initialValue: 0.00821d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:amphibian_boot" }
@@ -160,18 +143,6 @@
 		}
 		{
 			id: "0BA55825757FB024"
-			rewards: [
-				{
-					id: "296EEBE9265E3405"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "73922099DE4A64F3"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "56B729AD33C67C65"
 				item: { components: { "relics:data": { abilities: { abilities: { explode: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { capacity: { initialValue: 35.54423d }, damage: { initialValue: 0.4257d }, stun: { initialValue: 0.12552d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:reflection_necklace" }
@@ -182,18 +153,6 @@
 		}
 		{
 			id: "44D54D2BCBE394B8"
-			rewards: [
-				{
-					id: "088B977FBD71AE5D"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "3F73339A28B90E2D"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "221AE78072620385"
 				item: { components: { "relics:data": { abilities: { abilities: { impact: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 4.15086d }, size: { initialValue: 3.6414d } } }, sustainability: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { modifier: { initialValue: 0.5501d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:ice_breaker" }
@@ -204,11 +163,6 @@
 		}
 		{
 			id: "280921A71837871A"
-			rewards: [{
-				id: "2F1C7F43A4386805"
-				table_id: 5512012573742825763L
-				type: "random"
-			}]
 			tasks: [{
 				id: "07CD99FA57BDAEC8"
 				item: { components: { "relics:data": { abilities: { abilities: { skating: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 24.04144d }, speed: { initialValue: 0.00343d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:roller_skates" }
@@ -219,18 +173,6 @@
 		}
 		{
 			id: "0C3DE2F95AD3DA0D"
-			rewards: [
-				{
-					id: "3A4D8D8A34022F78"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "4253271651CB817F"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "2CBF238344FEE7D0"
 				item: { components: { "relics:data": { abilities: { abilities: { slots: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { charm: { initialValue: 1.97914d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:leather_belt" }
@@ -256,18 +198,6 @@
 		}
 		{
 			id: "3DA56D0FAFDAF2FF"
-			rewards: [
-				{
-					id: "18F7227C7AE41567"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "1E50E1CE9B5BE201"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "01D117319838F521"
 				item: { components: { "relics:data": { abilities: { abilities: { heat_resistance: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, pace: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { time: { initialValue: 44.45641d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:magma_walker" }
@@ -278,18 +208,11 @@
 		}
 		{
 			id: "363C3FA4BEC4D2C0"
-			rewards: [
-				{
-					id: "11D371BD79EE78A7"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0F5F499ADA17B174"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "11D371BD79EE78A7"
+				table_id: 3196005534963922433L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2A998FB721EB3824"
 				item: { components: { "relics:data": { abilities: { abilities: { compass: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, trade: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { rolls: { initialValue: 0.01777d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:bastion_ring" }
@@ -300,18 +223,6 @@
 		}
 		{
 			id: "44EEBD490211E551"
-			rewards: [
-				{
-					id: "39FEFABE9E8472C4"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "5902A6925E440912"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "2D5C4B82D75EA99D"
 				item: { components: { "relics:data": { abilities: { abilities: { cloning: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.0796d } } }, mayhem: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { bounces: { initialValue: 2.263d }, chance: { initialValue: 0.11287d }, damage: { initialValue: 0.14404d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:shadow_glaive" }
@@ -342,18 +253,6 @@
 		}
 		{
 			id: "5698496F582D2D7D"
-			rewards: [
-				{
-					id: "1115A13600364604"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "22CBA19F82EF35DC"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "50EF82F013076205"
 				item: { components: { "relics:data": { abilities: { abilities: { phlebotomy: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { attack_speed: { initialValue: 0.00971d }, heal: { initialValue: 2.1E-4d }, movement_speed: { initialValue: 0.02177d } } }, rage: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { dealt_damage: { initialValue: 0.05213d }, duration: { initialValue: 3.55853d }, incoming_damage: { initialValue: 0.04488d } } }, spurt: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 16.23899d }, damage: { initialValue: 0.13554d }, distance: { initialValue: 7.2472d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:rage_glove" }
@@ -364,18 +263,6 @@
 		}
 		{
 			id: "6B5CE2767140AF15"
-			rewards: [
-				{
-					id: "4E871EAD5786D830"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "5CC45CA7220B5003"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "7F4592A5881AE0F5"
 				item: { components: { "relics:data": { abilities: { abilities: { spore_mist: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 5.14839d }, damage: { initialValue: 0.12681d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:spore_sack" }
@@ -386,18 +273,6 @@
 		}
 		{
 			id: "3A243F8D8DA80F76"
-			rewards: [
-				{
-					id: "31CAD23176AA4346"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "044D548D1B18CD98"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "6CC9192B537E198F"
 				item: { components: { "relics:data": { abilities: { abilities: { blink: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 8.71588d }, distance: { initialValue: 22.99518d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:chorus_inhibitor" }
@@ -408,18 +283,11 @@
 		}
 		{
 			id: "112CDD1578C3E293"
-			rewards: [
-				{
-					id: "495C5760CF504D55"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "1EB3454291330791"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "495C5760CF504D55"
+				table_id: 3196005534963922433L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5CAA2D652D6BDD81"
 				item: { components: { "relics:data": { abilities: { abilities: { dissection: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { distance: { initialValue: 21.28304d }, time: { initialValue: 8.92938d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:space_dissector" }
@@ -430,18 +298,6 @@
 		}
 		{
 			id: "19B466150B9315AE"
-			rewards: [
-				{
-					id: "02C583C5FA3934EB"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0EBCC20A48E1B994"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "7322736239F1AAB7"
 				item: { components: { "relics:data": { abilities: { abilities: { teleport: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 98.74995d }, distance: { initialValue: 523.39658d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:magic_mirror" }
@@ -452,18 +308,6 @@
 		}
 		{
 			id: "2F7FDE3DA938F085"
-			rewards: [
-				{
-					id: "263CBB7048408D19"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "3945636D5E1E03B3"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "6AA99D8840BEF093"
 				item: { components: { "relics:data": { abilities: { abilities: { bonfire: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { height: { initialValue: 3.65655d }, speed: { initialValue: 0.02081d }, step: { initialValue: 1.47091d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:blazing_flask" }

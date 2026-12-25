@@ -14,18 +14,6 @@
 	quests: [
 		{
 			id: "2256A02C7FF6F620"
-			rewards: [
-				{
-					id: "285C8B054CABA08A"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0F4D01F29A41D71E"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "096309B81126834C"
 				item: { count: 1, id: "vinery:red_wine" }
@@ -36,11 +24,6 @@
 		}
 		{
 			id: "3438F13EB6D6FD3A"
-			rewards: [{
-				id: "71DB0356828D0116"
-				table_id: 5512012573742825763L
-				type: "random"
-			}]
 			tasks: [{
 				id: "4FEEAF99332683D9"
 				item: { count: 1, id: "vinery:villagers_fright" }
@@ -51,18 +34,6 @@
 		}
 		{
 			id: "73EFBDF628315753"
-			rewards: [
-				{
-					id: "7AF64EFD0337C318"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "51A6A5430354D649"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "50607FB4C505083F"
 				item: { count: 1, id: "vinery:creepers_crush" }
@@ -73,18 +44,6 @@
 		}
 		{
 			id: "0BB56F0444E7EDF3"
-			rewards: [
-				{
-					id: "1A45E79CD857C4CD"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "36D7CA078902EAD5"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "6DC9C72B6F395462"
 				item: { count: 1, id: "vinery:kelp_cider" }
@@ -95,11 +54,6 @@
 		}
 		{
 			id: "4949D7040F1E46C7"
-			rewards: [{
-				id: "2EE8E0930AA165A5"
-				table_id: 5512012573742825763L
-				type: "random"
-			}]
 			tasks: [{
 				id: "27BDB1F4818B9156"
 				item: { count: 1, id: "vinery:chorus_wine" }
@@ -120,18 +74,6 @@
 		}
 		{
 			id: "7FC1972F74B32F80"
-			rewards: [
-				{
-					id: "6EE4D8A20E0AC229"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "57D284118F39BC73"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "6FC78DEC1D72076D"
 				item: { count: 1, id: "vinery:stal_wine" }
@@ -142,18 +84,6 @@
 		}
 		{
 			id: "682B409D092D7A1A"
-			rewards: [
-				{
-					id: "763B92DAC429A945"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "4046DDB84CFC2660"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "677280102632A7BF"
 				item: { count: 1, id: "vinery:chenet_wine" }
@@ -194,18 +124,6 @@
 		}
 		{
 			id: "40C1911E470C61D5"
-			rewards: [
-				{
-					id: "4736117F401CF98B"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0C50FDDF96DE37BF"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "5C1D68C390B1E664"
 				item: { count: 1, id: "vinery:magnetic_wine" }
@@ -216,18 +134,6 @@
 		}
 		{
 			id: "5DFF5343D2945830"
-			rewards: [
-				{
-					id: "0CA9A5F2E28DCE64"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "70A57871B4413877"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "44BBC7116F9B7282"
 				item: { count: 1, id: "vinery:apple_wine" }
@@ -238,18 +144,6 @@
 		}
 		{
 			id: "6C7A3AB4B9DEA9A7"
-			rewards: [
-				{
-					id: "58CDFD6E16D82AA3"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "7B96FF4E1589B704"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "36C8CCACAD0C7F54"
 				item: { count: 1, id: "society:forks_of_blue" }
@@ -275,18 +169,6 @@
 		}
 		{
 			id: "20C3041DDF3590B2"
-			rewards: [
-				{
-					id: "10CBFC008DEEAAE0"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "18AFE679D3CDF096"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "16DFA433E671BCB8"
 				item: { count: 1, id: "vinery:bolvar_wine" }
@@ -297,18 +179,6 @@
 		}
 		{
 			id: "6083301592D71EB9"
-			rewards: [
-				{
-					id: "0268A0B63820697F"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "106C2A2389BE423F"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "0F77FFDB94453B53"
 				item: { count: 1, id: "vinery:cristel_wine" }
@@ -319,18 +189,6 @@
 		}
 		{
 			id: "0CD34DE703A9AC84"
-			rewards: [
-				{
-					id: "4E49AAFCB0A2BBA6"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "2EEB4BAE3C76217F"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "3B460A8459941E82"
 				item: { count: 1, id: "vinery:clark_wine" }
@@ -356,18 +214,6 @@
 		}
 		{
 			id: "246F440BEB8CE29A"
-			rewards: [
-				{
-					id: "4A436DF8218C46D7"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "68E10EB100D42786"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "39B1A71B4840EC2A"
 				item: { count: 1, id: "vinery:bottle_mojang_noir" }
@@ -403,18 +249,6 @@
 		}
 		{
 			id: "48FC913F4C9DA449"
-			rewards: [
-				{
-					id: "6F31F00813FC0734"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "299D15A80F6A0333"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "692A3C3060D3C713"
 				item: { count: 1, id: "vinery:jo_special_mixture" }
@@ -435,18 +269,6 @@
 		}
 		{
 			id: "0A795E2DE1DE906D"
-			rewards: [
-				{
-					id: "639F464B9B99A6DA"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "25559ECCEA3CBCC8"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "0DCD3913B1DFB310"
 				item: { count: 1, id: "vinery:glowing_wine" }
@@ -457,18 +279,6 @@
 		}
 		{
 			id: "012EB2AD32690CED"
-			rewards: [
-				{
-					id: "2AD5DB6BF14162C9"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0887E1FB37841F78"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "6DED75413A240E76"
 				item: { count: 1, id: "vinery:aegis_wine" }
@@ -479,18 +289,6 @@
 		}
 		{
 			id: "70F7C8C8951CBDF1"
-			rewards: [
-				{
-					id: "2AC24605D6DCB6C5"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "3171E3506AF68279"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "4600C9AF105244B6"
 				item: { count: 1, id: "vinery:eiswein" }
@@ -511,18 +309,6 @@
 		}
 		{
 			id: "70E664D2389F628D"
-			rewards: [
-				{
-					id: "0BF89317A54D5300"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "50F1A15D31B54073"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "2460CAE307110F0E"
 				item: { count: 1, id: "society:good_catawba" }
@@ -533,18 +319,6 @@
 		}
 		{
 			id: "13298D80ED38BE30"
-			rewards: [
-				{
-					id: "062C73D54B614255"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "4AED21AAD86EA921"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "1647165DF9095719"
 				item: { count: 1, id: "society:ancient_vespertine" }
@@ -570,18 +344,6 @@
 		}
 		{
 			id: "2A4523F06A0896AB"
-			rewards: [
-				{
-					id: "4CEAE05289DA4248"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "7FE21351C4728ED4"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "6AB0C67E25C4B06B"
 				item: { count: 1, id: "brewery:beer_hops" }
@@ -592,18 +354,6 @@
 		}
 		{
 			id: "5FF4F160CE06D1B9"
-			rewards: [
-				{
-					id: "52EE0443CCC2DDFC"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "466B956B653E1F16"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "4F6937876AF06ADD"
 				item: { count: 1, id: "brewery:beer_oat" }
@@ -614,18 +364,6 @@
 		}
 		{
 			id: "251E5C243DA62A73"
-			rewards: [
-				{
-					id: "06BEF39EA6A013AD"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "4C95190806DB3894"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "446626F79C09EAE2"
 				item: { count: 1, id: "brewery:beer_barley" }
@@ -636,18 +374,6 @@
 		}
 		{
 			id: "0822DC8CBB85EAA4"
-			rewards: [
-				{
-					id: "50DE90A81D27788D"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "45E11D08EC8412DB"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "5AB0F29A8084A9E8"
 				item: { count: 1, id: "brewery:beer_wheat" }
@@ -658,18 +384,6 @@
 		}
 		{
 			id: "4203421E1DC6A07D"
-			rewards: [
-				{
-					id: "1EF2DEE046EFB4C7"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "4968CB17B915494E"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "35159DCA87EB3720"
 				item: { count: 1, id: "brewery:beer_nettle" }
@@ -680,18 +394,6 @@
 		}
 		{
 			id: "23E103B9431729E5"
-			rewards: [
-				{
-					id: "4CE70B70F7B069D9"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "77CC9941EB7D8443"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "1711646301B5BBB0"
 				item: { count: 1, id: "brewery:beer_haley" }
@@ -712,18 +414,6 @@
 		}
 		{
 			id: "29C3F528FEC4D0C7"
-			rewards: [
-				{
-					id: "3A077C84EBAC779D"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0280FEBC2DEC191D"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "69D9A11A299DDC22"
 				item: { count: 1, id: "brewery:whiskey_jojannik" }
@@ -749,11 +439,6 @@
 		}
 		{
 			id: "20F2517A081999C2"
-			rewards: [{
-				id: "1E2B3B9C9F837CE6"
-				table_id: 5512012573742825763L
-				type: "random"
-			}]
 			tasks: [{
 				id: "5AC862C17D9623E3"
 				item: { count: 1, id: "brewery:whiskey_ak" }
@@ -764,18 +449,6 @@
 		}
 		{
 			id: "4041362E384D0744"
-			rewards: [
-				{
-					id: "14BD842E11232678"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "00709DE6AE922487"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "588F67E2C1D9C39F"
 				item: { count: 1, id: "brewery:whiskey_jamesons_malt" }
@@ -786,18 +459,6 @@
 		}
 		{
 			id: "381A3B258ACE31FD"
-			rewards: [
-				{
-					id: "4B23B225AC76F67F"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "1C50C2BF3A37C236"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "3732721665734BF7"
 				item: { count: 1, id: "brewery:whiskey_smokey_reverie" }
@@ -808,18 +469,6 @@
 		}
 		{
 			id: "597C843B42219362"
-			rewards: [
-				{
-					id: "7173B71649590612"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "4321A95AF947AF0B"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "46349E6D0727EA6E"
 				item: { count: 1, id: "brewery:whiskey_lilitusinglemalt" }
@@ -840,18 +489,11 @@
 		}
 		{
 			id: "6327893DC34214E6"
-			rewards: [
-				{
-					id: "50FB50D8E927DC54"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "326F9CEF5F092EA6"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "50FB50D8E927DC54"
+				table_id: 3196005534963922433L
+				type: "random"
+			}]
 			tasks: [{
 				id: "08F4CDB641D728DE"
 				item: { count: 1, id: "brewery:whiskey_carrasconlabel" }
@@ -862,18 +504,6 @@
 		}
 		{
 			id: "6A5A513E8C0455AF"
-			rewards: [
-				{
-					id: "0E398A7ECF7DBC77"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "3AD5A1EBF377BB95"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "59815ADCEF0DF505"
 				item: { count: 1, id: "brewery:whiskey_maggoallan" }
@@ -884,18 +514,6 @@
 		}
 		{
 			id: "580FA272625D0922"
-			rewards: [
-				{
-					id: "1651A667471FEC71"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "1D7930F42FE2F9D5"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "71A678A4807CADA8"
 				item: { count: 1, id: "brewery:dark_brew" }
@@ -916,18 +534,6 @@
 		}
 		{
 			id: "0F80020460034C4F"
-			rewards: [
-				{
-					id: "484723DEF1823B68"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "7101E34851D1A9EE"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "46E78799B9759675"
 				item: { count: 1, id: "herbalbrews:black_tea" }
@@ -948,18 +554,6 @@
 		}
 		{
 			id: "1A920DA6959E83C9"
-			rewards: [
-				{
-					id: "2F6CA0A9B2645BD5"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "5F56992B811B324A"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "468B5A92BD595670"
 				item: { count: 1, id: "herbalbrews:hibiscus_tea" }
@@ -985,18 +579,6 @@
 		}
 		{
 			id: "79E05B6CC5D3B1EB"
-			rewards: [
-				{
-					id: "79D939A9A9807A0D"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "3FD9C7E87D7661F6"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "115CDD32E882E40C"
 				item: { count: 1, id: "herbalbrews:rooibos_tea" }
@@ -1007,18 +589,6 @@
 		}
 		{
 			id: "594A9E5DBA22F02F"
-			rewards: [
-				{
-					id: "69241165E13D692C"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0357A1123068930E"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "50FBE25F23A38346"
 				item: { count: 1, id: "herbalbrews:lavender_tea" }
@@ -1044,18 +614,6 @@
 		}
 		{
 			id: "5CED7458AECD7198"
-			rewards: [
-				{
-					id: "04F453E0AEFC80A2"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "4E528928301AFEB0"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "56FEDBCF12F25A97"
 				item: { count: 1, id: "herbalbrews:milk_coffee" }
@@ -1081,18 +639,6 @@
 		}
 		{
 			id: "4724101E2A82976C"
-			rewards: [
-				{
-					id: "14EB89F48D4511B6"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "14C0636E8DF2A0A2"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "51348BE63BE2E64A"
 				item: { count: 1, id: "herbalbrews:cinnamon_coffee" }
@@ -1103,18 +649,6 @@
 		}
 		{
 			id: "44910762D0BBD07A"
-			rewards: [
-				{
-					id: "562682363AE204A1"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "48FD97C492CEB589"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "06A28C79FC9949E1"
 				item: { count: 1, id: "society:espresso" }
@@ -1125,18 +659,6 @@
 		}
 		{
 			id: "7D0C353A618A2A32"
-			rewards: [
-				{
-					id: "5DCAE999B31DEFDE"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "563E6B8BF8D67C02"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "7556EB83E2856017"
 				item: { count: 1, id: "herbalbrews:chai_tea" }
@@ -1147,18 +669,6 @@
 		}
 		{
 			id: "72FC4C6B7080A8B0"
-			rewards: [
-				{
-					id: "68B7E4D471EFE50F"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "405990443339443B"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "0D4336A4D23A620A"
 				item: { count: 1, id: "society:mocha" }
@@ -1232,26 +742,14 @@
 			]
 			hide_dependency_lines: true
 			id: "25EFF541E1F2C205"
-			rewards: [
-				{
-					id: "0775FBBD966BA91B"
-					item: {
-						count: 1
-						id: "society:broken_clock"
-					}
-					type: "item"
+			rewards: [{
+				id: "0775FBBD966BA91B"
+				item: {
+					count: 1
+					id: "society:broken_clock"
 				}
-				{
-					id: "3AEA3F39A3282FD7"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "24257796E6505482"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			size: 2.0d
 			tasks: [{
 				icon: {
@@ -1292,26 +790,14 @@
 				id: "brewery:netherite_brewingstation"
 			}
 			id: "09ADAEA86CEB55E2"
-			rewards: [
-				{
-					id: "08A1BB76D73E76AA"
-					item: {
-						count: 1
-						id: "society:broken_clock"
-					}
-					type: "item"
+			rewards: [{
+				id: "08A1BB76D73E76AA"
+				item: {
+					count: 1
+					id: "society:broken_clock"
 				}
-				{
-					id: "622FCB3D16F8892D"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "04F98491F7B19449"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			size: 2.0d
 			tasks: [{
 				icon: {
@@ -1407,16 +893,6 @@
 					}
 					type: "item"
 				}
-				{
-					id: "7E78074F898B01D3"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "62AD09BE029A7B13"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
 			]
 			shape: "octagon"
 			size: 3.0d
@@ -1434,18 +910,11 @@
 		}
 		{
 			id: "47DE6A5A64755084"
-			rewards: [
-				{
-					id: "78DAEAE2F429202B"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "121F4DEE8900854D"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "78DAEAE2F429202B"
+				table_id: 3196005534963922433L
+				type: "random"
+			}]
 			tasks: [{
 				id: "24D75B3E19F7C182"
 				item: { count: 1, id: "society:ancient_cider" }
@@ -1456,11 +925,6 @@
 		}
 		{
 			id: "5D6623B36EC39685"
-			rewards: [{
-				id: "2670D560F734F8D2"
-				table_id: 5512012573742825763L
-				type: "random"
-			}]
 			tasks: [{
 				id: "2808E4462151788B"
 				item: { count: 1, id: "society:star_coquito" }
@@ -1481,18 +945,11 @@
 		}
 		{
 			id: "5D95CBE19118EAD4"
-			rewards: [
-				{
-					id: "77A758C7181B30EB"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "06D2FAC97DC89F3A"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "77A758C7181B30EB"
+				table_id: 3196005534963922433L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1A39CD674981C1E7"
 				item: { count: 1, id: "society:nutty_basil" }
@@ -1503,18 +960,6 @@
 		}
 		{
 			id: "0C6E04C2255AD8F8"
-			rewards: [
-				{
-					id: "37FA0C3CB46F0E03"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "79C263825163A822"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "0349F588D5B3740B"
 				item: { count: 1, id: "society:truffle_tea" }
@@ -1525,18 +970,6 @@
 		}
 		{
 			id: "3820DA7C3314E0AD"
-			rewards: [
-				{
-					id: "1F606989272B8252"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0C4AD2FFE628C0F6"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "221FC963177CC334"
 				item: { count: 1, id: "society:beer_attunecore" }
@@ -1547,18 +980,6 @@
 		}
 		{
 			id: "1D2808AF740F8C6A"
-			rewards: [
-				{
-					id: "64CF3B410FD75910"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "12B7E4216C014835"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "787FDBE7E2343906"
 				item: { count: 1, id: "society:bowl_of_soul" }
@@ -1569,18 +990,6 @@
 		}
 		{
 			id: "5447B467AA6BA5F2"
-			rewards: [
-				{
-					id: "5B8CB6DE3393350F"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "145ADD248180F181"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "5DC170DD168FEF42"
 				item: { count: 1, id: "society:violet_moon" }
@@ -1591,11 +1000,6 @@
 		}
 		{
 			id: "67622FAC6D509907"
-			rewards: [{
-				id: "2A12D6E35831C94E"
-				table_id: 5512012573742825763L
-				type: "random"
-			}]
 			tasks: [{
 				id: "2156EC1DBE4BECB0"
 				item: { count: 1, id: "society:sparkling_le_roy" }
@@ -1607,18 +1011,6 @@
 		{
 			id: "1F23B0E775AD060D"
 			optional: true
-			rewards: [
-				{
-					id: "2548D4F240559F66"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "68DD8D703CB8C773"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "3E70B5B8F6D3BFB6"
 				item: { count: 1, id: "society:laputa_franc" }
@@ -1630,18 +1022,6 @@
 		{
 			id: "51CCE1E8F9C7560A"
 			optional: true
-			rewards: [
-				{
-					id: "6F0650EB9B4EF939"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "352DF50706803C96"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
 			tasks: [{
 				id: "5D30D0A1AF9AD89B"
 				item: { count: 1, id: "society:mana_king" }

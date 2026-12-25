@@ -1,0 +1,109 @@
+# Villagers writing to the player, by friendship and about what they did together. Format: see gen_villager_talks.js.
+= Caroline
+low
++ Good day, %s. | Bom dia, %s.
++ %s. The bank opens on time, as always. | %s. O banco abre no horário, como sempre.
++ I see you are awake, %s. That is a start. | Vejo que você já acordou, %s. É um começo.
++ The square was noisy this morning. I have made a note of it. | A praça estava barulhenta hoje cedo. Já anotei.
+* And you, %s? Don't you have work to do? | E você, %s? Não tem trabalho a fazer?
+* This does not concern you, %s. | Isso não diz respeito a você, %s.
+mid
++ Hello, %s. The accounts balanced on the first try. A fine morning. | Olá, %s. As contas fecharam de primeira. Uma bela manhã.
++ I'm having Beef Wellington tonight. I felt someone should know. | Hoje o jantar é Bife Wellington. Achei que alguém deveria saber.
++ Someone offered me candy at the counter, %s. Candy. At a bank. | Me ofereceram bala no balcão, %s. Bala. Num banco.
++ Your farm looks organized from the road, %s. Do keep it that way. | Da estrada, sua fazenda parece organizada, %s. Mantenha assim.
+* You may stay in this conversation, %s. Quietly. | Pode ficar nesta conversa, %s. Em silêncio.
+* %s, don't repeat this at the market. | %s, não repita isso no mercado.
+high
++ Good to see your name here, %s. That is all. | É bom ver seu nome por aqui, %s. É só isso.
++ People say I'm cruel, %s. I prefer punctual. | Dizem que eu sou cruel, %s. Prefiro pontual.
++ I set aside a second cup for tea today, %s. Out of habit, it seems. | Separei uma segunda xícara para o chá hoje, %s. Pelo visto, virou hábito.
++ Veronica made me laugh during work hours. Keep that to yourself, %s. | A Veronica me fez rir em pleno expediente. Guarde isso com você, %s.
+* You were right to come to this valley, %s. I rarely say that. | Você acertou em vir para este vale, %s. Raramente digo isso.
+* %s has my trust. The rest of you, take notes. | %s tem a minha confiança. Os demais, tomem nota.
+bought
++ {item}. The purchase is in the books, %s. Everything adds up. | {item}. A compra está nos livros, %s. Tudo confere.
++ I reviewed your last purchase, %s: {item}. A defensible expense. | Revisei sua última compra, %s: {item}. Um gasto defensável.
++ I trust {item} will pay for itself, %s. Most things should. | Confio que {item} vai se pagar, %s. Quase tudo deveria.
+gift
++ I have been thinking about your gift, %s. {item}. You chose well. | Andei pensando no seu presente, %s. {item}. Você escolheu bem.
++ {item} improved my entire week, %s. Do not let it go to your head. | {item} melhorou minha semana inteira, %s. Não deixe isso subir à cabeça.
+meh
++ I filed your gift under miscellaneous, %s. {item}. Thank you. | Arquivei seu presente em "diversos", %s. {item}. Agradeço.
+bad
++ About {item}, %s. I recorded it as a loss. We move on. | Sobre {item}, %s. Lancei como prejuízo. Seguimos em frente.
+visit
++ Our last conversation was brief and useful, %s. The best kind. | Nossa última conversa foi breve e útil, %s. São as melhores.
++ You stopped by the other day and wasted none of my time, %s. Noted. | Você passou aqui e não desperdiçou meu tempo, %s. Anotado.
+= Veronica
+low
++ Oh. Hello, %s. | Ah. Olá, %s.
++ Um, %s. Such weather. That was small talk. I think it went well. | Hum, %s. Que tempo, hein. Isso foi jogar conversa fora. Acho que deu certo.
++ I relabeled three shelves today. It was a good day. | Refiz as etiquetas de três prateleiras hoje. Foi um bom dia.
++ Good morning, %s. Or afternoon. I was reading. | Bom dia, %s. Ou boa tarde. Eu estava lendo.
+* Oh. %s was reading all this. | Ah. %s estava lendo tudo isso.
+* The books are still here if you need one, %s. | Os livros continuam aqui se precisar de um, %s.
+mid
++ Hi, %s. The new wool arrived and I have touched all of it. For inventory. | Oi, %s. A lã nova chegou e eu já toquei em toda ela. Para o inventário.
++ Someone used a sock as a bookmark, %s. I need a moment. | Usaram uma meia como marcador de página, %s. Preciso de um momento.
++ I set aside a book I think you'd like, %s. No rush. | Separei um livro que acho que combina com você, %s. Sem pressa.
++ Merino for winter, %s. Silk is for people who enjoy shivering. | Merino para o inverno, %s. Seda é para quem gosta de tremer.
+* I think you understand me, %s. | Acho que você me entende, %s.
+* %s, please don't tell anyone I use this chat during work. | %s, por favor, não conte que eu uso o chat no expediente.
+high
++ Hello, %s! I was hoping you'd be around. | Olá, %s! Eu estava torcendo para você estar por aqui.
++ I'm knitting Caroline a scarf, %s. She'll call it impractical and wear it all winter. | Estou tricotando um cachecol para a Caroline, %s. Ela vai dizer que não é prático e usar o inverno inteiro.
++ The new fashion archive arrived, %s. I left the good pages marked for you. | Chegou o novo arquivo de moda, %s. Deixei as melhores páginas marcadas para você.
++ It's quiet at the shop today, %s. The nice kind of quiet. | A loja está quieta hoje, %s. Aquele silêncio bom.
+* I don't talk this much with anyone else, %s. | Eu não falo tanto assim com mais ninguém, %s.
+* %s, there's a chair by the window at the shop. It's yours now. | %s, tem uma cadeira perto da janela na loja. Agora ela é sua.
+bought
++ I hope {item} found a good shelf, %s. With a label. | Espero que {item} tenha encontrado uma boa prateleira, %s. Com etiqueta.
++ I still see the empty spot where {item} was, %s. It's fine. I'll restock. | Ainda olho para o espaço vazio onde ficava {item}, %s. Tudo bem. Eu reponho.
++ You took {item}, %s. I approve. Academically. | Você levou {item}, %s. Eu aprovo. Academicamente.
+gift
++ I keep thinking about {item}, %s. Nobody notices what I like. You did. | Não paro de pensar em {item}, %s. Ninguém repara no que eu gosto. Você reparou.
++ I told Caroline about your gift, %s. {item}. Twice. She was patient. | Contei do seu presente para a Caroline, %s. {item}. Duas vezes. Ela teve paciência.
+meh
++ {item} was a kind thought, %s. I'm deciding where to catalog it. | {item} foi uma gentileza, %s. Estou decidindo onde catalogar.
+bad
++ About {item}, %s. I know you meant well. Let's never mention it again. | Sobre {item}, %s. Sei que a intenção foi boa. Vamos nunca mais tocar no assunto.
+visit
++ I thought of a better answer for our last conversation, %s. It's too late now. | Pensei numa resposta melhor para a nossa última conversa, %s. Agora já passou.
++ It was nice when you stopped by, %s. I even forgot to be nervous. | Foi bom você ter passado aqui, %s. Até esqueci de ficar nervosa.
+= Leon
+low
++ Ah, %s. Another day, another turnip. | Ah, %s. Mais um dia, mais um nabo.
++ Good morning, %s. Or so they tell me. | Bom dia, %s. É o que dizem.
++ The market is open, %s. I am less so. | O mercado está aberto, %s. Eu, nem tanto.
++ The countryside is very quiet at night. Suspiciously quiet. | O campo é muito quieto à noite. Quieto demais.
+* I see you're enjoying the show, %s. | Vejo que você está gostando do espetáculo, %s.
+* %s, tickets are paid at the counter. | %s, o ingresso se paga no balcão.
+mid
++ Hello, %s. I opened a red today. Fruity, slightly dramatic. Like me. | Olá, %s. Abri um tinto hoje. Frutado, levemente dramático. Como eu.
++ Someone put milk in good coffee in front of me, %s. I'm still recovering. | Puseram leite num café bom bem na minha frente, %s. Ainda estou me recuperando.
++ I arranged the carrots by mood today, %s. Nobody noticed. | Arrumei as cenouras por humor hoje, %s. Ninguém percebeu.
++ It smells like fish near the docks, %s. I walked the long way around. | Está cheirando a peixe perto do cais, %s. Dei a volta mais longa.
+* %s gets it. Probably. | %s me entende. Provavelmente.
+* You see what I put up with, %s. | Está vendo o que eu aguento, %s.
+high
++ There you are, %s. The day was missing a decent character. | Aí está você, %s. Faltava um bom personagem neste dia.
++ I sleep better with Aiden's hammering, %s. This stays between us. And this public chat. | Durmo melhor com o martelo do Aiden, %s. Fica entre nós. E este chat público.
++ I wrote a line today, %s: 'Even the mud here waits for someone.' It's a draft. | Escrevi uma frase hoje, %s: "Até a lama daqui espera por alguém." É um rascunho.
++ I almost smiled at a customer today, %s. You're a terrible influence. | Quase sorri para um cliente hoje, %s. Você é péssima influência.
+* I came here for a job and got you people. Thank you, %s. | Vim pelo emprego e ganhei vocês. Obrigado, %s.
+* %s, if I ever leave, pack yourself in the suitcase. | %s, se um dia eu for embora, entra na mala.
+bought
++ {item}, %s. A purchase with a plot. I hope it ends well. | {item}, %s. Uma compra com enredo. Espero que termine bem.
++ The shelf misses {item}, %s. I don't, but the shelf does. | A prateleira sente falta de {item}, %s. Eu não, mas a prateleira sente.
++ No refunds on {item}, %s. Just making conversation. | Não aceito devolução de {item}, %s. Só puxando assunto.
+gift
++ I'm still thinking about {item}, %s. You have taste. It's unsettling. | Ainda estou pensando em {item}, %s. Você tem bom gosto. É perturbador.
++ {item} was the best part of my week, %s. I'll deny it if asked. | {item} foi a melhor parte da minha semana, %s. Se perguntarem, eu nego.
+meh
++ Your gift was a gift, %s. {item}. I'll give it three stars. | Seu presente foi um presente, %s. {item}. Dou três estrelas.
+bad
++ {item}, %s. I've written a poem about the experience. It's a tragedy. | {item}, %s. Escrevi um poema sobre a experiência. É uma tragédia.
+visit
++ Our last chat wasn't boring, %s. From me, that's applause. | Nossa última conversa não foi chata, %s. Vindo de mim, é aplauso.
++ You came by the counter just to talk, %s. How very rural. I didn't hate it. | Você passou no balcão só para conversar, %s. Que coisa mais rural. Não detestei.

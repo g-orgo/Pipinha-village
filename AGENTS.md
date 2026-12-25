@@ -44,11 +44,16 @@ A instância 1.20.1 de origem fica em `../Society: Sunlit Valley` e é só leitu
 - Harmonização entre mods: itens equivalentes de mods diferentes entram nas mesmas receitas,
   tags e lojas; todo insumo novo precisa de uso prático.
 
+# REGRA OBRIGATÓRIA: SÓ INGLÊS E PORTUGUÊS
+
+- O pack só tem `en_us` e `pt_br`. Nunca criar nem atualizar arquivo de outro idioma, mesmo que
+  uma doc antiga fale em 4 ou 6 idiomas.
+
 # REGRA OBRIGATÓRIA: PROTOCOLO DE MODS
 
 - Jar que entra, sai, troca de versão ou vira `.jar.disabled` em `mods/` dispara o protocolo,
   na mesma entrega: checklist em `docs/context/conventions.md`, seção "Protocolo de mods".
-- Atualiza sempre: menu inicial (changelog do FancyMenu nos 4 idiomas), `README.md` e
+- Atualiza sempre: menu inicial (changelog do FancyMenu em inglês e pt-BR), `README.md` e
   `READ_FIRST*.txt` quando o mod é de destaque, `docs/migracao/mods_instalados.tsv`, as
   contagens de jars nas docs, `decisions.md` e `history.md`.
 - O hook local `.claude/hooks/mods_drift.py` (em `.claude/settings.local.json`, fora do git)

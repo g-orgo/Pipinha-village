@@ -1,0 +1,17 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Pipinha's Village: deixa fora da memoria receitas repetidas do Create Hydroponics (solos e areias dos mods de bioma) e avisos de receita desbloqueada"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^create_hydroponics$",
+        "path": "^recipe/plants/(washing|join|harvest|prepare|fill|tilling)/(compat/(?!(86980|87080)/)[0-9]+/.*|(.*/)?(paper|iron)_(biomeswevegone__|biomesoplenty__)?(lush_dirt|lush_farmland|(black|orange|white|blue|pink|purple|windswept)_sand)(_[^/]*)?)\\.json$"
+      },
+      {
+        "path": "^advancement/recipes?/(?!root\\.json$)"
+      }
+    ]
+  }
+}

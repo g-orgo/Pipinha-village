@@ -3,10 +3,18 @@
   "minVersion": "0.8",
   "package": "com.pipinha.curiosfix.mixin",
   "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "wheel.AbstractContainerMenuMixin",
+    "wheel.CurioInventoryCapabilityMixin",
+    "wheel.InventoryMixin",
+    "wheel.SlotMixin"
+  ],
   "client": [
     "CuriosScreenMixin",
     "HumanoidArmorLayerMixin",
-    "ParticleEngineMixin"
+    "ParticleEngineMixin",
+    "wheel.KeyMappingMixin",
+    "wheel.MouseHandlerMixin"
   ],
   "injectors": {
     "defaultRequire": 1

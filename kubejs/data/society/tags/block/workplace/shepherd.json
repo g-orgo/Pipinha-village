@@ -1,0 +1,34 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:hay_block",
+    {
+      "id": "society:feeding_trough",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:feeding_trough",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:water_trough",
+      "required": false
+    },
+    {
+      "id": "quark:feeding_trough",
+      "required": false
+    },
+    {
+      "id": "hearthandharvest:trough",
+      "required": false
+    },
+    {
+      "id": "hearthandharvest:nest",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:chicken_nest",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+= 1E5531421815CDB3 aiden
+You start with a &6Stone Pickaxe&r and a &6Stone Axe&r, and that's a decent start. Every upgrade goes through a &6Smithing Table&r. The first is Copper, made with a &6Brass Coin&r and a Copper Ingot. From Iron onward you'll need a Smithing Template, bought from me, the &6Blacksmith Villager&r. I practically live at that anvil, so come by any time. | Você começa com uma &6Picareta de Pedra&r e um &6Machado de Pedra&r, e tá de bom tamanho. Toda melhoria sai na &6Mesa de Ferraria&r. A primeira é a do Cobre: uma &6Moeda de Latão&r e um Lingote de Cobre. Do Ferro em diante, você precisa de um Modelo de Forjamento comprado de mim, o &6Aldeão Ferreiro&r. Eu passo o dia nessa bigorna, então pode aparecer.
+You can repair tools on an anvil as many times as you like, and enchantments carry over when you upgrade. Throwing away a good tool is a sin, and I don't forgive that. | Dá para consertar ferramenta na bigorna quantas vezes quiser, e os encantamentos passam para a versão nova quando você melhora. Jogar fora ferramenta boa é pecado, e eu não perdoo.
+Not sure how to make something? Search for it in the item list sidebar and &6Left Click&r it. The recipes show up right away, no fuss. | Não sabe fazer alguma coisa? Procure o item na lista lateral e dê &6Clique esquerdo&r nele. As receitas aparecem na hora, sem enrolação.
+
+= 287FFC7E15278504 aiden
+You may notice the tiers of armor and tools have been reshuffled a little. I did that on purpose, so don't blame the forge. | Talvez você repare que os níveis de armadura e ferramenta mudaram um pouco. Mexi nisso de propósito, então não reclama da forja.
+The full path is Stone, &6Copper&r, Iron or &6Silver&r, &6Gold&r or &6Steel&r, &bDiamond&r and then Iridium. Copper can be skipped. | O caminho completo é Pedra, &6Cobre&r, Ferro ou &6Prata&r, &6Ouro&r ou &6Aço&r, &bDiamante&r e depois Irídio. Se o Cobre não te interessar, pode pular.
+Unlike vanilla, the &6Gold&r tools are balanced in between Iron and Diamond. Took a fight to get that, and I still think it was worth it. | Diferente do Minecraft original, as ferramentas de &6Ouro&r ficam equilibradas entre o Ferro e o Diamante. Deu briga para chegar nisso, e ainda acho que valeu.
+
+= 28029230D7FD63D6 aiden
+Wondering why your tools never break? The main tools and armors have &6infinite&r durability when used. Trust the blacksmith on this one, it's a good thing to have. | Estranhou as ferramentas nunca quebrarem? As principais ferramentas e armaduras têm &6durabilidade infinita&r quando usadas. Confia no ferreiro: é coisa boa de ter.
+There's one small tradeoff, and I don't like it: these tools lose 15%% + 15 durability on death. That only applies to what's in your hotbar and your armor. | Tem uma troca pequena, e eu não gosto dela: essas ferramentas perdem 15%% + 15 de durabilidade ao morrer. Isso vale só para o que está na barra de atalhos e na armadura.
+Tools can be repaired on an anvil as many times as you want, at a much lower experience cost. Unbreaking also cuts down how much durability gets lost. | Conserta na bigorna quantas vezes quiser, e sai bem mais barato em experiência. O Unbreaking ainda diminui a durabilidade que se perde, então aprende ele logo.
+
+= 24C86673E1F57A3E aiden
+Your farm won't get far if you stick to those &6Stone Tools&r... | Sua fazenda não vai longe se ficar só nessas &6Ferramentas de Pedra&r...
+Ace, the &6Carpenter&r, can help build a house for a &6Blacksmith&r. Once I have a roof over my head, I'll sell you the Smithing Templates to upgrade your tools to iron. Go see Ace, he's slow but he does it right. | O Ace, &6Carpinteiro&r, pode levantar uma casa para um &6Ferreiro&r. Depois que eu tiver teto em cima da cabeça, vendo os Modelos de Forjamento para você subir suas ferramentas para o ferro. Passa no Ace, ele é lento, mas capricha.
+
+= 07858B887B222BC2 aiden
+While caving, you might come across these rare minerals. Keep your eyes open, they hide better than you'd think. | Quando for explorar cavernas, pode topar com esses minérios raros. Fica de olho, eles se escondem melhor do que parece.
+&6Earth Crystals&r are an important crafting ingredient, so collect as many as you can. | Os &6Earth Crystals&r são um ingrediente importante para fabricação. Junte o máximo que conseguir, porque eu vivo pedindo mais deles.
+Their soft glow gives them away in dark caves. | O brilho suave deles entrega a posição nas cavernas escuras. Bem mais fácil que procurar no escuro.
+
+= 03773C88CA88552A aiden
+&6Geode Nodes&r rarely turn up in caves, but they can drop &6Aquamarine,&r the main material for fishing tools. | Os &6Geode Nodes&r são raros nas cavernas, mas podem soltar &6Aquamarine,&r o material principal das ferramentas de pesca. Os pescadores ficam loucos por ele. Eu prefiro coisa que pega fogo.
+
+= 242D49A4D71EDBEA aiden
+Mining ores in cold biomes or &bWinter&r has a chance to give you &6Frozen Geodes&r. Cold suits me fine, the forge runs hotter. | Minerar em bioma frio ou no &bInverno&r tem chance de sair &6Frozen Geodes&r. Frio para mim é bom, a forja esquenta mais.
+Outside of that, they can drop from &6Slush&r in cold biomes (affected by Fortune), or from frozen zombies in &bWinter&r. A frozen zombie is an odd thing to meet, but the drops are real. | Fora isso, saem também de &6Slush&r em biomas frios (a Fortune afeta), ou de zumbis congelados no &bInverno&r. Zumbi congelado é coisa esquisita de encontrar, mas o lucro é de verdade.
+
+= 0EE5A175B0417403 aiden
+&6Watering Cans&r can be upgraded to hold more water, work faster, and even water an area at once! This is the upgrade I enjoy forging the most. | Os &6Regadores&r podem ser melhorados para guardar mais água, trabalhar mais rápido e ainda regar uma área inteira de uma vez! Essa é a melhoria que eu mais gosto de forjar.
+Hold &6Shift + Right Click&r to charge up the area watering ability. Higher tiers cover bigger areas. Charging takes a moment, but it's worth the wait. | Segure &6Shift + Clique direito&r para carregar a rega em área. Quanto mais alto o nível, maior a área. Carregar leva um tempinho, mas vale a espera.
+
+= 5FBE3685CF008A5A aiden
+Hoes above wood have special abilities! I approve of this one without reservations. | As enxadas acima da madeira ganham habilidades. Essa parte eu aprovo sem reservas.
+&6Shift+Right click&r to till an area | &6Shift+Clique direito&r para arar uma área
+&6Right click crops&r to harvest an area | &6Clique direito nas plantações&r para colher numa área
+&6Left click grass/crops&r to destroy an area (be careful with this one!) | &6Clique esquerdo na grama/plantações&r para destruir uma área. Cuidado com essa, ela não pede licença!
+The higher the tier, the larger the working area. A good tool works for two. | Quanto maior o nível, maior a área de trabalho. Ferramenta boa trabalha por dois.
+
+= 7FFED918C5367350 aiden
+You found a &6Geode&r! Put it in your offhand and right click with a &6Geode Buster&r to open it. Then it's just a matter of luck. | Achou um &6Geode&r! Põe na mão secundária e dá clique direito com um &6Geode Buster&r para abrir. Aí é torcer.
+If you're lucky, you might get a valuable gem. | Se a sorte estiver do seu lado, pode sair uma gema valiosa.
+If not, there's more where that came from! Geode Busters can be bought from me, the &6Blacksmith&r villager. Come by and I'll set one aside for you. | Se não sair, tem muito mais de onde esse veio! Dá para comprar Geode Busters comigo, o &6Ferreiro&r da vila. Chega aqui que eu separo um.
+
+= 0F176FBF01ABB774 aiden
+&6Fire Quartz&r is the gateway to more advanced farming equipment. Without it you're stuck with the basics. | O &6Fire Quartz&r é a chave para os equipamentos de fazenda mais avançados. Sem ele, você fica de fora da parte boa.
+It can be found scattered around the Nether, and it glows brightly. You can spot it from far away, so there's no excuse for walking past it. | Ele fica espalhado pelo Nether e brilha forte. Dá para ver de longe, então não tem desculpa para passar batido.
+
+= 0E4EA6B5E8E6361C aiden
+&6Jade&r can be found by mining &6Omni Geode Nodes&r scattered around the caverns. The deeper you go, the more likely you are to find them. Deeper is where the good material lives. | Dá para achar &6Jade&r minerando &6Omni Geode Nodes&r espalhados pelas cavernas. Quanto mais fundo você desce, mais chance tem de encontrá-los. Fundo é onde mora o bom material.
+It's a crucial crafting mineral used in a variety of useful farming machines. Without Jade my forge goes quiet. | É um mineral essencial para fabricação, usado em várias máquinas úteis da fazenda. Sem Jade, minha forja fica parada.
+
+= 3C61AB99F40B709F aiden
+&6Lead&r is a gritty ore that starts to spawn in the frozen layer. When broken, it releases clouds of brain damage unless it's next to water. I've had that scare, and it wasn't pretty. | &6Lead&r é um minério áspero que começa a aparecer na camada congelada. Quando quebrado, solta nuvens de dano cerebral, a não ser que esteja ao lado de água. Já tomei esse susto, e não foi bonito.
+&oThere may be ways to mitigate this risk... I'm still looking.&r | &oTalvez existam jeitos de diminuir esse risco... eu ainda estou procurando.&r
+Its main use is heavy machinery, especially in the Create mod. I like forging it, but Create is what pays my bills. | Serve principalmente para máquinas pesadas, especialmente no mod Create. Gosto de forjar, mas é o Create que paga as contas.
+
+= 7D25F7C2281DBCD0 aiden
+Expensive and slow, the &6Crystalarium&r duplicates any gem or mineral you put in it. How many days it takes depends on the item inserted. Expensive and slow, I know, but it pays off. | Caro e lento, eu sei, mas o &6Crystalarium&r duplica qualquer gema ou mineral que você colocar dentro. Quantos dias leva depende do item inserido.
+If you don't enjoy mining for crafting minerals, it should be your first purchase. I've lost sleep over these crystals. | Se você não gosta de minerar minerais de fabricação, ele tem que ser sua primeira compra. Já perdi sono por causa desses cristais.
+
+= 4A96DC00D7D0CAD6 aiden
+&6Silver Ore&r is an elusive ore that starts to spawn in the third layer. It hides well, so keep your eyes peeled. | O &6Silver Ore&r é um minério esquivo, que começa a aparecer na terceira camada. Ele se esconde bem, então fique de olho.
+It's used in large amounts for delicate electronics in &6Create&r, and otherwise mostly for decoration. I hate seeing good silver sit on a shelf, but fine. | Vai em grande quantidade nos componentes eletrônicos delicados do &6Create&r. Fora isso, serve mais para enfeitar. Dói ver prata boa parada na vitrine, mas enfim.
+
+= 38AC25E172172654 aiden
+&6Iridium Scrap&r can be combined with &6Bismuth Ingots&r to make &6Iridium Ingots&r, an extremely tough alloy. It's my favorite alloy, and not only because of the price. | Dá para juntar &6Fragmento de Irídio&r com &6Lingotes de Bismuto&r e fazer &6Barras de Irídio&r, uma liga muito resistente. É a minha liga favorita, e não é só pelo preço.
+It goes into some of the strongest machines and armor in Pipinha's Village. When you put on that armor, thank me. | Com ela dá para fazer algumas das máquinas e armaduras mais fortes da Pipinha's Village. Quando vestir a armadura, me agradeça.
+
+= 6C729A76F44E32D0 aiden
+The &6Scribe&r breaks glass quickly and always drops it whole. It can also carve grooves into ice. It has saved me more than once in winter. | O &6Scribe&r quebra vidro rápido e o vidro sempre cai inteiro. Também serve para fazer sulcos no gelo. No inverno já me salvou mais de uma vez.
+Very handy for moving your greenhouse without losing half the afternoon. | Muito útil para mudar a sua estufa de lugar sem perder meia tarde.
+
+= 0E13E56F342F243F aiden
+The &6Black Opal&r upgrade can be used on a &6Crystalarium&r so it produces Pristine versions of whatever mineral or gem it grows. It makes the crystal look like a jewel in a shop window. | A melhoria &6Black Opal&r pode ser usada num &6Crystalarium&r para ele produzir versões Pristine do mineral ou gema que cultiva. Deixa o cristal com cara de joia de vitrine.
+They aren't only worth more, they can also be broken down into several of the basic versions. Watching one of them glow is the part I enjoy. | Elas não só valem mais, como também podem ser desmontadas em várias unidades das versões básicas. Ver uma delas brilhando é a parte que eu mais gosto.
+
+= 3C12A8CA17EACA0B aiden
+Unlocking &6Mining Mastery&r brings mining riches beyond your wildest dreams! I've been saying it for years, and now it's true. | Desbloquear &6Mining Mastery&r traz riquezas da mineração além dos seus sonhos mais loucos! Eu falo isso há anos, e agora é verdade.
+Now Carlos, the &6Trader&r, and I will help you get your mastery equipment, making every mining trip much more valuable. Carlos will charge you a fortune for it, but that's his style. | Agora eu e o Carlos, o &6Comerciante&r, ajudamos você a conseguir seus equipamentos de maestria. Cada viagem de mineração passa a render bem mais. O Carlos vai cobrar caro, mas é o jeito dele.
+
+= 642F0375D7805A1B aiden
+The &6Recycled Core&r is every smith's best friend, doubling the output of all &6Recycling Machine&r recipes. I never throw scrap away without thinking twice because of it. | O &6Recycled Core&r é o melhor amigo de qualquer ferreiro, dobrando o resultado de todas as receitas da &6Recycling Machine&r. Por causa dele, nunca jogo sucata fora sem pensar duas vezes.
+You can buy it from Carlos, the &6Trader&r. He pretends he doesn't have any, but he does. | Dá para comprar com o Carlos, o &6Comerciante&r. Ele finge que não tem, mas tem.
+&oRecipes similar to hook recycling don't double, so don't get your hopes up.&r | &oAs receitas parecidas com a reciclagem de ganchos não dobram, então não se iluda.&r
+
+= 1CA5AF97F26ABC00 aiden
+The &6Galaxy Sword&r is an upgrade to an &6Iridium Sword&r, made with a &dPrismatic Shard&r. If I had time for fights, this would be mine. | A &6Galaxy Sword&r é melhoria da &6Espada de Irídio&r, e sai com um &dPrismatic Shard&r. Se eu tivesse tempo para lutar, essa seria a minha.
+Few weapons rival it in raw power and speed. I've compared it against the others, and it wins every time. | Poucas armas chegam perto dela em força bruta e velocidade. Já comparei com todas as outras, e ela ganhou de todas.
+
+= 23BE07D35DAEA28C aiden
+&6Silver&r is another secondary material, found in the &6Skull Cavern&r. Down there I get chills, but the silver is worth it. | A &6Prata&r é outro material secundário, achado na &6Caverna do Crânio&r. Lá embaixo dá arrepio, mas a prata compensa.
+It's commonly used in sensitive electronic equipment, and it's one of the rarest ores you'll find in the cavern. Write that down, you'll need it. | É muito usada em equipamentos eletrônicos delicados, e está entre os minérios mais raros da caverna. Anota isso, você vai precisar.
+
+= 1A1129507F643085 aiden
+Another important use for &6Silver&r is &6Electron Tubes&r. These little lights provide the signal logic for smarter devices such as &6Brass Funnels&r. I find them cute, but Create is the one who knows how to use them. | Outro uso importante da &6Prata&r são os &6Tubos de Elétron&r. Essas luzinhas dão a lógica de sinal para aparelhos mais espertos, como os &6Funis Bidirecionais de Latão&r. Acho bonitinho, mas quem sabe usar é o Create.
+
+= 01B84BE72772B00B aiden
+Lead is a secondary material, and heavy machinery can't do without it. | O Lead é um material secundário, e as máquinas pesadas não funcionam sem ele. Sem ele, eu fico sem trabalho.
+You'll find it in the &6Skull Cavern&r, and it gets more common the deeper you go. | Dá para achar na &6Caverna do Crânio&r, e ele fica mais comum quanto mais fundo você vai.
+
+= 264888DE7B32E80B aiden
+&6Andesite Alloy&r is a weaker but more flexible material, used to craft common mechanical parts. It isn't pretty, but it's honest work. | A &6Liga de Andesito&r é mais fraca, porém mais flexível, e serve para fabricar peças mecânicas comuns. Não é bonita, mas é trabalho honesto.
+You'll need a lot of it, so it's worth finding cheaper ways to get it. My pockets are proof of that. | Você vai precisar de muita, então vale a pena achar formas mais baratas de conseguir. Meu bolso que o diga.
+
+= 7282287A6621FF82 aiden
+Right click a Blaze or a Blaze Spawner with the empty &6Blaze Burner&r and it fills up. | Clique direito num Blaze ou num Blaze Spawner com o &6Blaze Burner&r vazio, e ele enche.
+Place it under a Basin and Mixer and give it fuel to craft alloys. Keep it fed, or the fire goes out. | Coloque embaixo de uma Bacia e de um Mixer, e dê combustível para fabricar ligas. Mantenha ele abastecido, senão o fogo apaga.
+
+= 018699F88064119B aiden
+The most important alloy for progression is &6Brass&r. It's made of Copper and Zinc, with &6Iridium Scrap&r as the catalyst. Every good forge starts with brass. | A liga mais importante para avançar é o &6Latão&r. Ele é feito de Cobre e Zinco, com &6Fragmento de Irídio&r como catalisador. Toda forja boa começa com latão.
+
+= 4C9E6CB01631C0B6 aiden
+&6Powdered Obsidian&r comes from crushing Obsidian with a pair of &6Crushing Wheels&r. It's the last resource you need for the advanced farming machines. I don't like grinding it, but it's what makes the machines work. | O &6Pó de Obsidiana&r sai de triturar Obsidiana com um par de &6Rodas Moedoras&r. É o último recurso para as máquinas avançadas da fazenda. Moer não é divertido, mas é ele que faz as máquinas funcionarem.
+&oIt can also be used to cut lead, turning Lead Ingots into more Molten Lead than they were originally worth.&r | &oEle também serve para cortar Lead, transformando Lingotes de Lead em mais Molten Lead do que eles valiam originalmente.&r
+
+= 48C83D8D34DBFB4B aiden
+&6Void Steel&r is an optional alloy made from Iridium and Eye of Ender. Skip it if you like, but it's a beauty. | O &6Void Steel&r é uma liga opcional, feita de Irídio e Olho do Ender. Pode pular se quiser, mas é uma beleza de liga.
+It's used to craft machines that run on ender power and teleport things. | Serve para fabricar máquinas movidas a poder do Ender, que teletransportam coisas.
+
+= 140472B5516ED9F1 aiden
+Gold and Silver melt together into &6Electrum&r. It's mainly an ingredient for upgrading tools and armor. | Ouro e Prata se juntam e viram &6Electrum&r. É basicamente um ingrediente para melhorar ferramentas e armaduras.
+The tools deal more damage the faster you are, and the armor pieces make you faster without any effort on your part. Free speed, I like that. | As ferramentas dão mais dano quanto mais rápido você estiver, e as peças de armadura deixam você mais rápido sem esforço. Velocidade de graça, isso me agrada.
+
+= 17D2933C4B133AA8 aiden
+&6Mechanical Drills&r are simple block breakers, and their speed depends on the rotation they get. Build big ones to clear land, or small ones to automate little jobs. | As &6Brocas Mecânicas&r são quebradores de bloco simples, e a velocidade delas depende da rotação que recebem. Dá para montar grandes para limpar terreno, ou pequenas para automatizar tarefas miúdas.
+Once you've crafted one, you can make more with a cheaper recipe. Good, because they add up fast. | Depois de fabricada, dá para duplicar com uma receita mais barata. Ainda bem, porque elas se acumulam rápido.
+
+= 5A9808F763A6B9F8 aiden
+The &6Blunderbuss&r is a ranged mechanical firearm, made for hunting monsters and balloons. | O &6Bacamarte&r é uma arma de fogo mecânica de longo alcance, feita para caçar monstros e balões.
+It has no charging time, so it's perfect for dangerous places like the &6Skull Cavern&r. I'd take it along on any trip down there. | Não precisa carregar, então é perfeita para lugares perigosos como a &6Caverna do Crânio&r. Eu levaria uma em qualquer viagem para lá.
+
+= 7718055315817CB1 aiden
+Lead and Silver ingots can be automated with several machines. Let the machines do the boring part. | Os lingotes de Lead e de Prata podem ser automatizados com várias máquinas. Deixa as máquinas fazerem a parte chata.
+&6Silver&r can be produced from &6Alchemical Varnish&r, a fluid you can farm endlessly. | A &6Prata&r pode ser produzida com o &6Verniz Alquímico&r, um fluido que dá para cultivar sem fim.
+&6Lead&r can be multiplied by adding &6Crushed Obsidian&r. | O &6Lead&r pode ser multiplicado adicionando &6Crushed Obsidian&r.
+
+= 499871FDD2A65F2C aiden
+I'm the &6Blacksmith&r. I sell metals, smithing templates and &6Geode Busters&r for cracking open geodes. Come see what I've got. | Sou o &6Ferreiro&r. Vendo metais, Modelos de Forjamento e &6Geode Busters&r para abrir geodos. Passa aqui e vê o que tenho.
+You'll find me by an &6anvil&r, a &6smithing table&r or a hot furnace. Put one near my house and I'll be happy. | Você me encontra perto de uma &6bigorna&r, uma &6bancada de ferraria&r ou um forno bem quente. Coloque uma perto da minha casa e eu fico feliz.
+
+= 3428ADDC87A77916 aiden
+Finish the &6Boiler Room&r and you get the &6Kinetic Blueprint&r! Took me a while to get over how big that moment feels. | Termine a &6Sala da Caldeira&r e você ganha o &6Projeto Cinético&r! Demorei a acreditar que era tão grande assim.
+With it you craft power sources for the &6Create&r mod, and you can fully automate your farm. Finally, no more hand-cranking. | Com ele você fabrica fontes de energia para o mod &6Create&r e automatiza a fazenda por completo. Chega de girar manivela na mão.
+
+= 48F1059FC059D3E5 aiden
+Every suit of armor starts from a leather or wool base, so pick the one you like and build from there. | Toda armadura começa numa base de couro ou de lã. Escolhe a que você mais gosta e segue daí.
+Want wool clothing too? Talk to Leon at the &6Market&r and get a &6Sewing Table&r. He'll grumble, but he'll sell it. | Quer roupa de lã também? Fala com o Leon, no &6Mercado&r, e consiga uma &6Mesa de Costura&r. Ele vai reclamar, mas vende.
+
+= 7A5974D470C5AA9C aiden
+Now that's a proper suit! &6Gold&r armor beats &6Iron&r in protection and durability, which vanilla doesn't do, I know. &6Steel&r sits on the same step, and both lead up to &bDiamond&r. | Agora sim, isso é armadura de verdade! A de &6Ouro&r supera a de &6Ferro&r em proteção e durabilidade, eu sei que o Minecraft original não faz assim. O &6Aço&r fica no mesmo degrau, e os dois levam ao &bDiamante&r.
+
+= 4C2120EC29BE0E64 aiden
+Feel that weight? &6Iridium&r armor is my answer to vanilla &6Netherite&r, with a little extra protection on top. I'm proud of this one. | Sentiu o peso? A armadura de &6Irídio&r é a minha resposta para a &6Netherite&r do Minecraft original, com um pouco mais de proteção por cima. Esta eu tenho orgulho de forjar.
+
+= 33FD69B12C21E495 aiden
+Looking for &3Neptunium&r? Check Neptune's Bounty, the Crab Traps and Neptuna. | Procurando &3Neptúnio&r? Olha na Recompensa de Netuno, nas Armadilhas de Caranguejo e na Neptuna.
+These pieces give you a boost underwater, in movement and breathing, plus a few useful extras. The sea can have them, I'll keep my forge dry. | As peças dão um impulso debaixo d'água, no movimento e na respiração, e ainda trazem alguns extras úteis. O mar que fique com elas, eu prefiro a forja seca.
+
+= 2C0B9E41D7A35F16 aiden
+Copper is the cheap step between Stone and Iron, and you don't have to take it. Put a stone tool, a &6Brass Coin&r and a Copper Ingot on a &6Smithing Table&r and you're done. | O Cobre é o degrau barato entre a Pedra e o Ferro, e passar por ele é opcional. Coloque uma ferramenta de pedra, uma &6Moeda de Latão&r e um Lingote de Cobre numa &6Mesa de Ferraria&r e pronto.
+If you'd rather skip it, stone tools can go straight to Iron or Silver. Your call, I won't mind. | Se preferir pular, a ferramenta de pedra pode ir direto para o Ferro ou para a Prata. Decisão sua, eu não me importo.
+
+= 32FE1F4EF913EADA aiden
+Gold tools hit harder, dig faster and last longer than Iron. I'm glad I didn't let the vanilla rulebook stop me. &6Steel&r sits on the same step, and both lead to &bDiamond&r. | As ferramentas de &6Ouro&r batem mais forte, cavam mais rápido e duram mais que as de Ferro. Ainda bem que não deixei o Minecraft original me impedir. O &6Aço&r fica no mesmo degrau, e os dois levam ao Diamante.
+
+= 319129CE8210964A aiden
+&6Iridium&r tools and weapons are my take on vanilla &6Netherite&r, with a bit more attack damage and dig speed. Hit something and feel the difference. | As ferramentas e armas de &6Irídio&r são a minha versão da &6Netherite&r do Minecraft original, com um pouco mais de dano de ataque e velocidade de escavação. Bate em alguma coisa e sente a diferença.
+
+= 4EA02089CD02F7C0 aiden
+You'll find &3Neptunium&r in Neptune's Bounty, Crab Traps and Neptuna. Don't waste it on the wrong tool. | Você acha &3Neptúnio&r na Recompensa de Netuno, nas Armadilhas de Caranguejo e na Neptuna. Não desperdiça em ferramenta errada.
+These tools usually cancel the underwater mining penalty, and the weapons hit harder beneath the waves. The ocean is my favorite place to test a blade. | Essas ferramentas costumam anular a penalidade de minerar debaixo d'água, e as armas batem mais forte sob as ondas. O oceano é o meu lugar favorito para testar lâmina.
+
+= 0B85DF081F75ECA7 aiden
+Here's a sword worth the trip. The &dGalaxy Sword&r is one of the strongest blades in the game, and you craft it with a &dPrismatic Shard&r and an &6Iridium Sword&r. | Aqui tem uma espada que vale a viagem. A &dGalaxy Sword&r é uma das lâminas mais fortes do jogo, e você a fabrica com um &dPrismatic Shard&r e uma &6Espada de Irídio&r.
+
+= 33176CD4D28070D3 aiden
+The &6Flamarang&r is what you get when you take a &6Pickarang&r and make it tougher. Lava can't destroy it, which is more than I can say for my apron. | O &6Chamarangue&r é o que sai quando você pega um &6Picarangue&r e deixa ele mais resistente. Lava não destrói esse, e olha que meu avental já não pode dizer o mesmo.
+It also hits harder and lasts longer. | Ele também bate mais forte e dura mais.
+
+= 617AC2E80908BFD7 aiden
+This chapter covers armor, tools, weapons and the rest of the gear you'll need to take over the land. | Este capítulo fala de armaduras, ferramentas, armas e do resto do equipamento para dominar a terra.
+It also shows how the tools evolve, step by step. Take it slow and don't skip the middle parts. | Ele também mostra como as ferramentas evoluem, passo a passo. Vai devagar e não pula as partes do meio.
+
+= 3B30AFF91D59746A aiden
+A &6Pickarangs&r mines at range and brings the drops straight back to you. It handles anything a Diamond Pickaxe, Shovel or Axe can. | O &6Picarangue&r minera à distância e traz os itens de volta direto para você. Dá conta de tudo que uma Picareta, Pá ou Machado de Diamante daria conta.
+
+= 10C0B87E2EA1C8A5 aiden
+Stuck in a ditch? &6Hooks&r get you out fast, and they climb tall mountains too. Keep them in your curio slot and press the hotkey to use them. | Preso num buraco? &6Ganchos&r tiram você de lá rápido, e ainda sobem montanhas altas. Deixa no slot de curio e aperta a tecla para usar.
+You can buy one from the &6Guild&r. Don't say I didn't tell you. | Você pode comprar um na &6Guilda&r. Não diz que eu não avisei.
+
+= 2447ECC5ACB657A7 aiden
+The &6Dragontooth Axe&r only answers to someone with the &6Dragonslayer&r skill from the Adventurer skill tree. | O &6Dragontooth Axe&r só obedece a quem tem a habilidade &6Dragonslayer&r da árvore de habilidades do Aventureiro.
+It's slow, it hits like a truck, and it does everything an axe does. Worth the wait. | É lento, bate que nem caminhão e faz tudo que um machado faz. Vale a espera.
+
+= 702A9E699FC422CC aiden
+The &6Iron Hooks&r carry two hooks, so you can float in the air for a moment. Feels like cheating, and I love it. | Os &6Ganchos de Ferro&r têm dois ganchos, e assim você consegue flutuar no ar por um tempo. Parece trapaça, e eu adoro.
+
+= 1F12BF72B966E0CC aiden
+Tired of paying me to open &6Geodes&r? No hard feelings! I also sell the &6Extractinator&r, and it does the job without me. | Cansou de me pagar para abrir &6Geodes&r? Sem ressentimento! Eu também vendo o &6Extractinator&r, e ele faz o serviço sem mim.
+Right click it with a &6Geode&r and it pops open, free of charge. I'll miss the visits, though! | Clique com o botão direito nele segurando um &6Geode&r e ele abre na hora, de graça. Só vou sentir falta das visitas!
+
+= 5C8CF40663CCE754 aiden
+The &6Diamond Hook&r gives you 2 more hooks, more reach and more speed. If you're going to upgrade a hook, start here. I don't see the point in waiting. | O &6Gancho de Diamante&r dá 2 ganchos a mais, mais alcance e mais velocidade. Se for melhorar algum gancho, começa por ele. Não tem motivo pra esperar.
+
+= 001F144802D59DB4 aiden
+The &6Ender Hook&r is the fastest and reaches the farthest, but it has only one hook. Brilliant for getting around. For building, grab a different one. | O &6Gancho do Ender&r é o mais rápido e o que alcança mais longe, mas tem um gancho só. Ótimo para se deslocar. Para construir, pega outro, esse não foi feito pra isso.
+
+= 4F54E885ECC26922 aiden
+The &6Blaze Hook&r is a straight speed upgrade with two hooks, and I like it a lot. Any mob that crosses the chain catches fire. Nobody asked for my opinion, but I think that's great. | O &6Gancho de Blaze&r é uma melhoria direta de velocidade, com dois ganchos, e eu gosto bastante dele. Qualquer mob que atravessar a corrente pega fogo. Ninguém pediu a minha opinião, mas eu acho ótimo.
+
+= 18274B43429F2808 aiden
+The &6Red Hook&r is a special one: it gives you creative flight inside the small area its hooks mark out. Which, I'll admit, makes it a lousy way to get around. | O &6Gancho Vermelho&r é especial: ele te dá voo criativo dentro da pequena área marcada pelos ganchos. Por isso ele é uma droga para se deslocar, admito.
+Creative flight is rare, though, so this will probably be your first way to get it. Don't waste it. | Voo criativo é raro, então provavelmente é assim que você vai conseguir pela primeira vez. Não desperdiça.
+
+= 4EFD1F876D69591E aiden
+&6Backtanks&r take in air from Create rotation and keep it. Put on a diving helmet and that stored air lets you breathe underwater. It's gears, not magic. | Os &6Backtanks&r recebem ar da rotação do Create e guardam. Com um capacete de mergulho, você respira debaixo d'água com esse ar guardado. Não é mágica, é engrenagem.
+
+= 1BA73EA72B471270 aiden
+The &6Iridium&r Backtank and Diving Helmet let you dive into lava, as long as you have air. You need the full &6Iridium&r set on for that, so don't try it with a piece missing. Lava doesn't forgive. | O Backtank e o Capacete de Mergulho de &6Irídio&r deixam você mergulhar em lava, desde que tenha ar. Para isso, precisa estar com o conjunto completo de &6Irídio&r, sem peça faltando. Lava não perdoa.
+
+= 4BC9FE01DC8D5ADB aiden
+The &6Potato Cannon&r runs on the air in your backtank and fires vegetables at a dangerous speed. Best use of compressed air I've seen, and I've seen a lot of compressed air. | O &6Canhão de Batatas&r usa o ar do seu backtank para disparar legumes numa velocidade perigosa. É o melhor uso de ar comprimido que eu já vi, e olha que eu já vi muito ar comprimido.
+
+= 5E89F151176083E6 aiden
+The &6Extendo-Grip&r uses air to stretch your reach, for placing, breaking and hitting. Good for when you're too lazy to walk up to the block, and I say that with love. | O &6Extendo-Grip&r usa ar para esticar seu alcance, para colocar, quebrar e bater. Serve pra quem tem preguiça de andar até o bloco. Falo com carinho.
+
+= 34206688082CCC57 aiden
+Pickaxes and shovels aren't the only way to mine. These are sidegrades, each with its own effect that makes digging easier, and I have a soft spot for the weird ones. | Picareta e pá não são o único jeito de minerar. Essas são alternativas, cada uma com um efeito que facilita a escavação, e tenho uma fraqueza pelas esquisitas.
+
+= 55A3F4C2B6F3460B aiden
+&6Mining Dynamite&r breaks stone very efficiently and drops every item right on the spot where it hits. Stand back before you use it, and pick up after yourself. | A &6Mining Dynamite&r quebra pedra com muita eficiência e joga todos os itens no chão, exatamente onde explode. Afasta um pouco antes de usar e recolhe a bagunça depois.
+
+= 66510F15A69EBAED aiden
+&6Hammers&r are heavy tools that break several blocks at once, and that's a lot of fun. They need cores to craft, and each upgrade adds range and a better metal tier. | Os &6Martelos&r são ferramentas pesadas que quebram vários blocos de uma vez, e isso é muito bom. Para fabricar, você precisa de núcleos, e cada melhoria aumenta o alcance e sobe o nível do metal.
+Heads up: &l&6they do not pass enchantments to the upgraded tool&r, because of a bug the modpack dev still can't track down. Sorry about that! | Aviso: &l&6eles não passam os encantamentos para a ferramenta melhorada&r, por causa de um bug que o dev do modpack ainda não conseguiu achar. Desculpa aí!
+
+= 6FDA9C1E5D681CDA aiden
+&eElectrum Armor&r makes you a lot faster, which is ideal for long trips. Perfect if you hate walking as much as I do. | A &eArmadura de Electrum&r deixa quem usa muito mais rápido, o que é ideal para viagens longas. Perfeita para quem odeia andar tanto quanto eu.
+
+= 11207C347FC407E1 aiden
+&eElectrum Tools&r hit harder the faster the wearer moves. Pair them with the armor and you can tear through mobs. | As &eFerramentas de Electrum&r batem mais forte quanto mais rápido quem usa estiver se movendo. Combinam com a armadura e atravessam os mobs.
+They also come with &6Fortune III&r built in. Nice touch, I won't argue with it. | Elas também já vêm com &6Fortune III&r. Bom acabamento, não vou reclamar.
+
+= 66D159252C70D5F2 ace
+Nobody builds a farm alone. Your next step is crafting the &6Carpenter Invitation&r. | Ninguém cuida de uma fazenda sozinho. Seu próximo passo é fabricar o &6Convite do Carpinteiro&r.
+With it, I can get you started: I build homes for new villagers, and I sell the materials if you'd rather do it yourself. | Com ele, eu te ajudo a começar: levanto casas para novos aldeões, e vendo os materiais se você preferir fazer por conta própria.
+Talk to me to see what each villager building looks like before you pick one. I don't rush people, and wood even less. | Fale comigo para ver como fica cada construção de aldeão antes de escolher. Não apresso ninguém, e madeira menos ainda.
+
+= 1A4FD076999BF29F ace
+A farmhouse can wait, neighbors can't. Get the first ones to move in, and yes, I count too. | A casa da fazenda pode esperar, vizinho não. Traga os primeiros a morar aqui, e sim, eu também conto.
+The invitations are in my shop: talk to me and pick 'Invite Villagers'. &6Use the invitation&r and that neighbor counts here. | Os convites ficam na minha loja: fale comigo e escolha 'Invite Villagers'. &6Use o convite&r e aquele morador já conta aqui.
+- Right away: &6Leon&r, &6Aiden&r and &6Maria&r. | - De cara: &6Leon&r, &6Aiden&r e &6Maria&r.
+- After inviting Leon: &6Haruna&r, &6Caroline&r and &6Veronica&r. | - Depois de convidar o Leon: &6Haruna&r, &6Caroline&r e &6Veronica&r.
+
+= 382DC5EBB8C7C19E ace
+&6Blueprints&r let you put up a finished building all at once, so you don't have to gather every block by hand. Less sweat, same house. | Os &6Projetos&r deixam você levantar uma construção pronta de uma vez, sem juntar bloco por bloco na mão. Menos suor, mesma casa.
+&6Right click&r a block with one to see the preview, then right click again to open the menu. | &6Clique direito&r num bloco com o projeto para ver a prévia, e clique direito de novo para abrir o menu.
+&6Ctrl + Scroll Wheel&r nudges it in the direction you scroll. The menu rotates, mirrors, and &6builds&r. | &6Ctrl + Roda do mouse&r empurra o projeto no sentido da rolagem. No menu dá para girar, espelhar e &6construir&r.
+
+= 318022FDED8803BD ace
+&6There's no rush in placing villager building blueprints!&r I mean that. Terraforming while you build the farm is already plenty of work. | &6Sem pressa com os projetos de aldeão!&r Estou falando sério. Modelar o terreno enquanto levanta a fazenda já dá trabalho de sobra.
+These blueprints are optional, so place them once you're settled. | Os projetos são opcionais, então coloque quando estiver firme.
+You can always move the &6Villager Home&r block after placing it, if you change your mind about the spot. | Depois de colocar, dá para mover o bloco da &6Casa do Aldeão&r, se mudar de ideia sobre o lugar.
+
+= 2B3BEC36F6C0F6BE ace
+Oak, Dark Oak, Spruce and Pine trees can be tapped with a &6Tapper&r. | Carvalho, Carvalho Escuro, Abeto e Pinheiro podem ser sangrados com um &6Tapper&r.
+The tree decides how many days the tap takes and what it gives you. Plan on waiting, the tree won't hurry. | A árvore decide quantos dias a sangria leva e o que ela rende. Conte com a espera, a árvore não tem pressa.
+
+= 230E02067CBC21CF ace
+&6Pine Tar&r comes from tapping Spruce and Pine. Mostly it goes into advanced farming devices, so keep it for those. | O &6Alcatrão de Pinho&r sai de sangrar Abeto e Pinheiro. Ele vai quase todo para os dispositivos de fazenda avançados, então guarde para eles.
+
+= 55FAFBCDEDDA41A5 ace
+Right click &6Oak Resin&r onto any log in the world and you get &6Treated Logs&r. Same wood, different job. | Clique direito com a &6Resina de Carvalho&r em qualquer tora do mundo e você ganha &6Toras Tratadas&r. Mesma madeira, outro trabalho.
+
+= 546AA268840CA5B3 ace
+Beds keep you stuck in one place. Lovely for keeping your home, awful for everything else. | A cama prende você num lugar só. Ótima para manter sua casa, péssima para o resto.
+The &6Sleeping Bag&r fixes that. You sleep through the night and your spawn stays where it was. Simple, like most good tools. | O &6Saco de Dormir&r resolve isso: você dorme a noite toda e o seu spawn continua onde estava. Simples, como a maioria das boas ferramentas.
+
+= 0462313FFAEC4054 ace
+The &6Electricity Generator&r burns coal and powers certain furniture devices. Simple fuel, simple machine. That's the kind I trust. | O &6Gerador de Eletricidade&r queima carvão e alimenta certos aparelhos de móveis. Combustível simples, máquina simples. É nesse tipo que eu confio.
+What matters most is that it powers the &6Workbench&r, and that one makes furniture blocks you'd have a hard time getting elsewhere. | O que mais importa é que ele alimenta a &6Bancada&r, e ela faz blocos de móveis que são difíceis de conseguir de outro jeito.
+Link the generator to whatever needs power with the &6Electric Wrench&r. Measure twice, wire once. | Ligue o gerador ao que precisa de energia com a &6Chave Elétrica&r. Meça duas vezes, ligue uma.
+
+= 53C771625381F8F8 ace
+&6Lead&r is sturdy enough to build trains. Don't underestimate it, I didn't either. | O &6Chumbo&r é resistente o bastante para montar trens. Não subestime, eu também subestimei.
+Unlike what you may be used to, trains from Create don't need Create progress or power. For once, that's good news. | Diferente do que se costuma ver por aí, os trens do Create não exigem progresso no Create nem energia. Pelo menos uma vez, boa notícia.
+link: More information can be found here. | link: Mais informações podem ser encontradas aqui.
+
+= 458EC4BFA0C47FCB ace
+Leon, at the &6Market&r, trades a &6Mystic Willow Sapling&r. Tap the grown tree and you get a valuable syrup. Pretty tree, too. | O Leon, no &6Mercado&r, troca uma &6Muda de Salgueiro Mística&r. Sangre a árvore crescida e sai um xarope valioso. Árvore bonita, ainda por cima.
+First you need the rare &6Grimwood sapling&r. It's out there in the world, and once in a while it gets dug up when you harvest crops. | Antes, você precisa da rara &6Muda de Árvore-Sombria&r. Ela aparece pelo mundo e, uma vez ou outra, sai da terra quando você colhe a plantação.
+
+= 4FE455E397B5E65D ace
+A basic Tapper is fine until you have a forest's worth of sap. Then the &6Auto-Tapper&r takes over and pumps the fluid out from the bottom of the block. | Um Tapper básico serve até você ter uma floresta inteira de seiva. Depois, o &6Auto-Tapper&r assume e bombeia o fluido para fora pela base do bloco.
+Tapped fluid has to be bottled or used directly. It won't wait for you. | O fluido da sangria precisa ser engarrafado ou usado na hora. Ele não espera você.
+
+= 3B74A3D3DABA26EF ace
+Need blocks for the farm? Look no further than the &6Mechanical Extruder&r. Honest work, and I don't say that about many machines. | Precisa de blocos para a fazenda? Não procure mais: a &6Extrusora Mecânica&r. Trabalho honesto, e eu não digo isso de muitas máquinas.
+It combines the liquids on either side into blocks, and it doesn't use up either one. | Ela junta os líquidos dos dois lados em blocos, e não consome nenhum dos dois.
+
+= 25B8A904433E17B3 ace
+&6Lead Sheets&r get processed into &6Sturdy Sheets&r, a stronger material for train parts. This is the one you'll want. | As &6Chapas de Chumbo&r podem ser processadas em &6Chapas Resistentes&r, um material mais forte para as peças de trem. É esse que você vai querer.
+Trains aren't strictly required to progress, but they're useful for long range transport and automating logistics. I'd still build one. | Trens não são obrigatórios para avançar, mas são úteis para transporte de longa distância e para automatizar a logística. Eu ainda assim montaria um.
+
+= 514F85795846913A ace
+&6Mechanical Saws&r fell whole trees in one go, and can be used in contraptions to collect logs automatically. I cut enough trees by hand to appreciate that. | As &6Serras Mecânicas&r derrubam árvores inteiras de uma vez e podem ser usadas em máquinas para colher toras automaticamente. Eu já cortei árvore demais na mão para não apreciar isso.
+Once crafted, they can be duplicated with a cheaper recipe. | Depois de fabricada, dá para duplicar com uma receita mais barata.
+
+= 523925A720130B12 ace
+Big train network, big server, and you still end up lost between stations? It happens. | Rede de trens grande, servidor grande, e você ainda se perde entre as estações? Acontece.
+The &6Create Railways Navigator&r guides you, planning routes and transfers to whatever destination you pick. | O &6Create Railways Navigator&r guia você, planejando rotas e baldeações até o destino que você escolher.
+
+= 75472A79424BCD40 ace
+&6Hypertubes&r move you around your base with rotational power. Faster than walking, and I walk plenty. | Os &6Hypertubos&r te levam pela base usando força rotacional. Mais rápido que andar, e eu ando bastante.
+The &6Entrance Block&r needs rotational power. Put two of them together with &6Hypertube Blocks&r, and they link up by the same rules as train tracks. | O &6Bloco de Entrada&r precisa de força rotacional. Dois deles se ligam com &6Blocos de Hypertubo&r, seguindo as mesmas regras dos trilhos de trem.
+
+= 31F6C5811A72396C ace
+These are the tools I'd put in the hands of anyone who builds. Monuments to capitalism or a quaint little farm, that's up to you. | Estas são as ferramentas que eu daria na mão de qualquer pessoa que constrói. Monumento ao capitalismo ou fazendinha charmosa, aí é com você.
+All of it is very optional. I raised my first cabin with an axe and stubbornness. | Tudo aqui é bem opcional. Minha primeira cabana eu levantei com um machado e teimosia.
+
+= 5837B77D1243D30F ace
+&6Gadgets&r create, exchange, copy and destroy whole chunks of the world. That's a week of my work in one click. I try not to think about it. | Os &6Gadgets&r criam, trocam, copiam e destroem pedaços inteiros do mundo. É uma semana do meu trabalho num clique. Eu tento não pensar nisso.
+They're extremely powerful once you learn them, but the screen confuses beginners. It confused me. &6Gadgets for Derps&r explains it all in detail. | São poderosos demais depois que você aprende, mas a tela confunde quem está começando. Me confundiu. O &6Gadgets for Derps&r explica tudo em detalhes.
+
+= 23EFDF37F9BCD63B ace
+A &6Copycat Block&r takes the face of whatever block you right click it with. Honest liar, that one. | O &6Imitador de Bloco&r fica com a cara do bloco que você usar nele com o clique direito. É um mentiroso honesto.
+Good for making stairs, ladders and other variants of blocks that never had them, like concrete. | Bom para fazer escadas, escadas de mão e outras variantes de blocos que nunca tiveram isso, como o concreto.
+It also comes in shapes Minecraft doesn't have, such as slopes. A roof finally looks like a roof. | Também vem em formatos que o Minecraft não tem, como rampas. Telhado finalmente com cara de telhado.
+
+= 2193ACEC05CC5B07 ace
+Laying a floor block by block ruins your knees. A &6Construction Wand&r places a whole line or surface at once. | Assentar piso bloco por bloco acaba com o joelho. A &6Varinha de Construção&r coloca uma linha ou uma superfície inteira de uma vez.
+Each tier lasts longer and places more blocks at a time. | Cada nível dura mais e coloca mais blocos por vez.
+
+= 086A3F527E1A973E ace
+Two cores for your wand. The &6Angel Core&r places blocks in midair. No scaffolding, no falling off it. | São dois núcleos para a sua varinha. O &6Núcleo de Anjo&r coloca blocos no ar. Sem andaime, e sem cair do andaime.
+The &6Destruction Core&r voids blocks the same way the wand builds them. Those blocks don't come back, so look before you click. | O &6Núcleo de Destruição&r some com os blocos do mesmo jeito que a varinha constrói. Esses blocos não voltam, então olhe antes de clicar.
+
+= 6DAD35E264D3E056 ace
+The &6Wand of Symmetry&r puts a mirror in the world, and what you place on one side shows up on the other. Without it, my left walls never match the right ones. | A &6Varinha de Simetria&r põe um espelho no mundo, e o que você coloca de um lado aparece do outro. Sem ela, minha parede da esquerda nunca combina com a da direita.
+&6Shift + Right click&r switches the pattern. | &6Shift + Clique direito&r troca o padrão.
+
+= 4EAA3F652AE923B4 ace
+A path with every stone in order looks fake. The &6Trowel&r picks blocks at random from your hotbar. Good for long roads of gravel and stone. | Caminho com pedra toda certinha parece de mentira. A &6Espátula de Construção&r sorteia os blocos da sua barra de atalhos. Boa para estrada comprida de cascalho e pedra.
+
+= 6C1236C00210E5A7 ace
+Had a bad day? The &6Hammer&r crushes stone into other forms: Stone -> Cobblestone -> Gravel. Works better than complaining. | Dia ruim? O &6Martelo&r esmaga a pedra em outras formas: Pedra -> Pedregulho -> Cascalho. Resolve mais do que reclamar.
+The &6Chisel&r is for the good days. It turns a block into its chiseled variant, when there is one. | O &6Cinzel&r é para os dias bons. Transforma o bloco na variante esculpida, quando existe uma.
+
+= 574978CE534E254B ace
+I used to count in steps, and my steps change after lunch. Right click two blocks with the &6Abacus&r and it tells you the distance between them. | Eu media em passos, e o meu passo muda depois do almoço. Clique com o direito em dois blocos com o &6Ábaco&r e ele diz a distância entre eles.
+
+= 7BCC4E221CF97D0B ace
+Not sure which wood to use? Raise it in &6Frames&r first. They hold the place, and you swap each one by right clicking with the final block. | Na dúvida de qual madeira usar? Levante tudo em &6Molduras&r primeiro. Elas guardam o lugar, e você troca cada uma com um clique direito usando o bloco definitivo.
+
+= 12ED0E637AD47FD4 ace
+The &6Workbench&r makes advanced furniture, and the blocks from the furniture catalogs. I make chairs by hand, but I won't judge. | A &6Bancada&r faz móveis avançados, e também os blocos dos catálogos de móveis. Eu faço cadeira na mão, mas não julgo ninguém.
+You buy it from Aiden, the &6Blacksmith&r, and it needs power to run. | Quem vende é o Aiden, o &6Ferreiro&r, e ela precisa de energia para funcionar.
+Burn solid fuel in a generator and connect it to the Workbench with the &6Electric Wrench&r. | Queime combustível sólido num gerador e ligue à Bancada com a &6Chave Elétrica&r.
+
+= 100B4D3BEEE9C433 ace
+Some special furniture made at the &6Workbench&r asks for items from a catalog. | Alguns móveis especiais feitos na &6Bancada&r pedem itens de um catálogo.
+Evelyne, the &6Witch&r, sells the catalogs. Why a witch deals in furniture, I never asked. You place them in the world. | Quem vende os catálogos é a Evelyne, a &6Bruxa&r. Por que uma bruxa mexe com móveis, eu nunca perguntei. Você coloca o catálogo no mundo.
+Right click it with &6Coins&r to buy the crafting items for that set. | Clique com o direito nele com &6Moedas&r na mão para comprar os itens de fabricação daquele conjunto.
+
+= 6933B95631B3A039 ace
+The &6Saw&r cuts logs into any wooden item. If I could take only one tool to the woods, it'd be this one. Also handles those annoying crafts. | A &6Serra&r corta tora em qualquer item de madeira. Se eu pudesse levar uma ferramenta só para o mato, seria ela. Também resolve aquelas fabricações chatas.
+
+= 4A4474120CD64CBD ace
+The &6DIY Workbench&r makes any Furniture Catalog item with very little material. | A &6Bancada DIY&r faz qualquer item do Catálogo de Móveis com pouquíssimo material.
+It's also excruciatingly and unnecessarily expensive. I looked at the price and went back to my handsaw. | Também é dolorosa e desnecessariamente cara. Eu vi o preço e voltei para o meu serrote.
+
+= 3A5DF5AD3C5299DE ace
+Building first and finding out the machine doesn't reach is a classic. Right click certain blocks with the &6Magnifying Glass&r and it shows their working area. Crouch if the block has an inventory. | Construir primeiro e descobrir depois que a máquina não alcança é um clássico. Clique com o direito em certos blocos com a &6Lupa&r e ela mostra a área de trabalho deles. Agache, se o bloco tiver inventário.
+Hold shift over it and the description lists the blocks it works on. | Segure shift com o cursor nela e a descrição lista os blocos em que ela funciona.
+
+= 07D5EB5853F9A357 ace
+I keep my plans on paper, and paper gets wet. The &6Template Manager&r creates and uploads schematics, and they work in other worlds too: design it in creative, auto-build it in survival. | Eu guardo planta em papel, e papel molha. O &6Gerenciador de Modelos&r cria e envia esquemas, e eles servem em outros mundos: projete no criativo e deixe a obra se erguer sozinha na sobrevivência.
+You need a &6Copy-Paste&r gadget for any of this to be useful. | Para isso servir de alguma coisa, você precisa de um gadget &6Copy-Paste&r.
+
+= 54B6F31A66A23AD4 ace
+The blueprints in my Building Shop aren't a trade secret. You can make your own. | Os projetos da minha Loja de Construção não são segredo de ofício. Você pode fazer os seus.
+The &6Scanner&r captures a build. | O &6Digitalizador&r captura uma construção.
+The &6Tablet&r gives you blueprints to use, or to share with other players. | O &6Tablet&r entrega os projetos para usar, ou para compartilhar com outros jogadores.
+Plan it in creative first. It's cheaper to be wrong there. | Planeje no criativo primeiro. Errar lá sai mais barato.
+
+= 4622E3EC44CED1B6 ace
+I go on foot, but not everyone has my patience. Pipinha's Village has plenty of ways to get around, for every type of player. | Eu vou a pé, mas nem todo mundo tem a minha paciência. Pipinha's Village tem muitas formas de se locomover, para todo tipo de jogador.
+This page lists them all. | Esta página lista todas.
+
+= 0C5B1C74E340882B ace
+Wood, iron and a downhill slope. &6Minecarts&r carry items, players and mobs from the early to the middle of the game. | Madeira, ferro e uma ladeira. Os &6carrinhos de mina&r levam itens, jogadores e mobs do início ao meio do jogo.
+Simple but elegant, and there are ways to make them even faster. Hold on to your hat. | Simples, mas elegantes, e tem como deixar ainda mais rápidos. Segure o chapéu.
+
+= 42A10CEE57513522 ace
+A good road pays you back. If a well made path joins two signs, you can fast travel between them. | Estrada bem feita se paga. Se um bom caminho ligar duas placas, dá para viajar rápido de uma até a outra.
+Start and finish the charting with a &6Charting Map&r, and right click the signs to add them to the path. | Comece e termine o traçado com um &6Mapa de Cartografia&r, e clique com o direito nas placas para incluir cada uma no caminho.
+Search &6#path_block&r in JEI for the blocks that count as path. Do the paving right, everyone walks on it. | Procure &6#path_block&r no JEI para ver quais blocos valem como caminho. Capricha no piso, que por ele passa todo mundo.
+
+= 53836B96EE81A695 ace
+Nothing on rails beats a Create train. Big locomotives, made your way, pulling several cars. | Nada sobre trilhos ganha de um trem do Create. Locomotiva grande, feita do seu jeito, puxando vários vagões.
+Tracks and train gear can be crafted without any Create progression. So no excuses. | Trilhos e peças de trem podem ser fabricados sem progresso nenhum no Create. Então não tem desculpa.
+With &6Train Schedules&r they run on their own, carrying items and fluids while you do something else. | Com a &6Programação do Trem&r eles rodam por conta própria, levando itens e fluidos enquanto você faz outra coisa.
+
+= 0E93089181D8EE7B ace
+One cart is a ride, two are a convoy. Link Minecarts with a &6Mob Spring&r or a &6Cart Coupling&r. | Um carrinho é passeio, dois já são comboio. Una os carrinhos de mina com uma &6Mola de Mob&r ou um &6Engate de Carrinho&r.
+
+= 32A9D7283F680AE3 ace
+I tell directions by the moss on the trees. For everyone else there's &6Create Railways Navigator&r, an addon that shows routes and stations in more detail. Perfect for a server railway. | Eu me oriento pelo musgo das árvores. Para o resto das pessoas existe o &6Create Railways Navigator&r, um addon que mostra rotas e estações com mais detalhes. Perfeito para a ferrovia de um servidor.
+
+= 5A0AA87EA971F13F ace
+Highways all over the world, lined with fields of corn. The true capitalist dream. I'd rather have the trail, but I'll build the road. | Rodovias pelo mundo inteiro, com milharal dos dois lados. O verdadeiro sonho capitalista. Eu prefiro a trilha, mas a estrada eu construo.
+Make the car parts at the &6Auto Mechanic Table&r and put them together on an &6Automobile Assembler&r. | Faça as peças do carro na &6Mesa do Mecânico&r e monte tudo na &6Montadora de Automóveis&r.
+&oI recommend off-road wheels. The woods don't have asphalt.&r | &oRecomendo rodas para fora de estrada. No mato não tem asfalto.&r
+
+= 7EE92D71D7478FA4 ace
+Drove into a ditch? A &6Crowbar&r gets you out by taking the whole car apart. Very much a last resort. | Caiu com o carro no buraco? O &6Pé de Cabra&r tira você de lá desmontando o carro inteiro. É o último recurso mesmo.
+The &6Car Key&r is the civilized way: it lets you "park" an Automobility vehicle inside it. Don't ask me how it fits. | A &6Chave do Carro&r é o jeito civilizado: você "estaciona" um veículo do Automobility dentro dela. Não me pergunte como cabe.
+
+= 664E4A3806C40A78 ace
+I'm the &6Carpenter&r, and I run two shops. Have a look, no rush: | Eu sou o &6Carpinteiro&r, e cuido de duas lojas. Olhe com calma:
+- &6Supplies&r, with convenient building blocks and saplings of nearly every tree | - &6Suprimentos&r, com blocos práticos para construir e mudas de quase toda árvore
+- &6Invitations&r, for inviting more villagers | - &6Convites&r, para chamar mais moradores
+I like to work in the shade, so I'm usually standing by a &6tree&r. No trees around? Then by the sawmill. | Gosto de trabalhar na sombra, então costumo ficar perto de uma &6árvore&r. Sem árvore por perto? Aí eu fico na serraria.
+
+= 7591439B35772AB2 ace
+You finished the Crafts Room. Good work, and I don't say that often. The magnificent &6Magic Mirror&r is yours. | Você terminou a Sala de Artesanato. Bom trabalho, e eu não digo isso à toa. O magnífico &6Espelho Mágico&r é seu.
+Use it and it takes you to your bed or spawn, as long as that's within the mirror's range. | Use e ele leva você até a sua cama ou o spawn, desde que esteja no alcance do espelho.
+&6Relic Experience&r upgrades the range. I still walk home, but the mirror looks nice on the wall. | A &6Experiência de Relíquia&r aumenta o alcance. Eu ainda volto para casa a pé, mas o espelho fica bonito na parede.
+

@@ -1,0 +1,266 @@
+= 679F77E46148B5D1 veronica
+The &6Copper Backpack&r you started with fills up in no time on a long trip. I know, I've been there, and I ended up sorting everything on the ground. | A &6Mochila de Cobre&r que você ganhou no começo enche num instante numa viagem longa. Eu sei, já passei por isso e acabei organizando tudo no chão.
+Whenever you like, upgrade to an &6Iron Backpack&r for more room. Don't worry, everything inside stays put. | Quando puder, melhore para uma &6Mochila de Ferro&r e ganhe mais espaço. E não se preocupe: tudo que estiver dentro continua guardado.
+
+= 5AD7C2BCDA001A53 veronica
+I have a soft spot for the &6Canvas Loom&r, an artisan machine that weaves &6Artisan Canvas&r and &6Merino Wool&r in &61&r day. Isn't it lovely? | Tenho uma queda pelo &6Canvas Loom&r, uma máquina de artesão que tece &6Lona Artesã&r e &6Merino Wool&r em &61&r dia. Não é lindo?
+Once you have them, you can sell them, craft them into something useful, or sew them into clothes at a &6Sewing Table&r. I always pick sewing, it's how I unwind. | Depois de pegar tudo, você pode vender, transformar em algo útil ou costurar roupas numa &6Sewing Table&r. Eu sempre escolho costurar, é o meu jeito de relaxar.
+
+= 1E2D2FF9428F96DA veronica
+Look, the &6Sewing Table&r turns Artisan Canvas into clothes and hats when you combine it with other materials. I spent hours testing combinations before I got it right. | Olha, a &6Sewing Table&r transforma a Lona Artesã em roupas e chapéus quando você combina com outros materiais. Passei horas testando combinações até acertar.
+To craft it, you need a &6Sewing Needle&r. And a tip I repeat to everyone: craft it with a &6Chest&r and it keeps its inventory. | Para fabricar, você precisa de uma &6Sewing Needle&r. E um conselho que eu repito para todo mundo: fabrique com um &6Chest&r, que aí ela guarda o que tem dentro.
+
+= 64A93713A3B85B9A veronica
+Is your hotbar looking like a pile of tools tossed on the floor? A &6Toolbelt&r sorts that out: it keeps your tools and you reach them with one key, &6R&r by default. | Sua barra de atalhos parece bagunça de ferramenta jogada no chão? Um &6Toolbelt&r organiza isso: guarda as ferramentas e você acessa tudo com uma tecla só, o &6R&r por padrão.
+By default it only has two slots, but sew in several &6Belt Pouches&r to get more. I usually do that sitting down with a good book beside me. | Por padrão ele só tem dois espaços, mas costure várias &6Bolsas de Esteira&r para ganhar mais. Eu costumo fazer isso sentada, com um bom livro do lado.
+
+= 61501449BF31B773 veronica
+By now your chests are probably overflowing, and I know that mess all too well. Luckily, I, the &6Artisan Villager&r, sell several items that help you get it under control. | A esta altura, seus baús devem estar transbordando, e eu conheço essa bagunça de cor. Por sorte, eu, a &6Artesã&r, vendo vários itens que ajudam a colocar tudo em ordem.
+The most important one is the &6Controller&r, which manages an entire storage system. It took me a while to understand, but I wouldn't go without it now. Its items show up in a &6Crafting Terminal&r placed beside it or linked with &6Cables&r. | O mais importante é a &6Controladora&r, que gerencia um sistema inteiro de armazenamento. Demorei a entender como ela funciona, mas hoje não largo mais. Os itens dela aparecem num &6Terminal de Criação&r colocado ao lado ou conectado com &6Cabos&r.
+
+= 69C3121C90AABBF4 veronica
+Don't be fooled: the &6Controller&r doesn't store any items on its own. I know, I thought it did too, and I lost a whole afternoon looking for them. | Não se engane: a &6Controladora&r não guarda item nenhum sozinha. Eu também achei que guardasse, e perdi uma tarde inteira procurando.
+Existing chests, or inventories like Drawers, can join the network through an &6External Storage&r. And if you'd rather keep everything digital so it's easy to carry, place &64k Storage Blocks&r: they hold up to &64,000&r items on their own. I'm a fan of that part. | Baús que já existem, ou inventários como os Drawers, entram na rede com um &6Armazenamento Externo&r. E se você prefere guardar tudo de forma digital para carregar fácil, coloque &64k Storage Blocks&r: eles aguentam até &64,000&r itens sozinhos. Eu sou fã dessa parte.
+
+= 55D658B5939D9DEB veronica
+The &6Wireless Crafting Grid&r lets you reach your storage network from far away. Every time I see it work, I'm impressed, honestly. | A &6Grade de Fabricação Sem Fio&r deixa você acessar sua rede de armazenamento de longe. Toda vez que vejo funcionando, fico impressionada, sinceramente.
+You'll also need to buy a &6Wireless Transmitter&r and place it somewhere on your network. Want to cover a bigger base? Place several in different areas. If the range still falls short, &6Range Upgrades&r can extend it. I started with just one, and then I couldn't stop. | Você também vai precisar comprar um &6Transmissor sem fio&r e colocá-lo em algum ponto da rede. Quer cobrir uma base maior? Coloque vários em partes diferentes. Se o alcance ainda ficar curto, use &6Aprimoramentos de alcance&r. Eu comecei com um só e depois não parei mais.
+
+= 42C8E1F0D9A5B2BD veronica
+By now your storage situation may be getting dire. I've seen worse bases, but not many. Thankfully, I, the &6Artisan&r, sell tools to get yours in order. | A esta altura, a situação do seu armazenamento deve estar ficando crítica. Já vi bases piores, mas poucas. Ainda bem que eu, a &6Artesã&r, vendo ferramentas para organizar a sua.
+At the end of every season, the &6Book fair&r opens, a special shop with different skill books. I always stop by to see what's changed, and I write it all down, honestly. | No fim de cada estação, a &6Book fair&r abre: uma loja especial com livros de habilidade diferentes. Eu sempre passo lá para ver o que mudou e, sinceramente, anoto tudo.
+
+= 44ACDBB4DE598EA6 veronica
+Think about it: the &6Recycling Machine&r turns what would be junk into useful materials. I had a pile of things I swore were worthless, and it saved them all. | Pensa só: a &6Recycling Machine&r transforma o que seria lixo em material útil. Eu tinha uma pilha de coisas que jurava que não servia para nada, e ela aproveitou todas.
+And that's not all: it doubles the amount of ore you get from raw ore. Double? I didn't believe it the first time I saw it. | E não para por aí: ela ainda dobra a quantidade de minérios que você recebe a partir de minério bruto. Dobrar? Não acreditei na primeira vez que vi.
+
+= 6C95E6AEEC55CFA5 veronica
+&6Bismuth Ingots&r can be turned into a special glass, and that glass forms &6Classic Pipes&r. I find it lovely to watch a clear pipe full of items slipping through. | Com &6Lingotes de Bismuto&r dá para fazer um vidro especial, e esse vidro forma os &6Classic Pipes&r. Acho lindo ver um tubo transparente com itens passando.
+When they get a redstone signal, &6Copper Pipes&r pull items out of inventories and push them into &6Item Pipes&r, which send them off in different directions. I could just sit and watch the route unfold. | Quando recebem um sinal de redstone, os &6Tubos de Cobre&r tiram itens dos inventários e os empurram para os &6Tubos de Itens&r, que os mandam para lados diferentes. Eu fico só olhando o caminho acontecer.
+Different kinds of pipes can build handy systems for moving items around your farm. Arranging them is my favorite part. | Tubos de tipos diferentes formam sistemas práticos para levar itens pela sua fazenda. Organizar tudo isso é a minha parte favorita.
+
+= 4759B2BFFF26E78F veronica
+The &6Artisan Hopper&r is a machine powered by &dSparkstone&r that automates collecting from nearby &6Artisan Machines&r. I was so happy when I found it, I nearly danced. | O &6Artisan Hopper&r é uma máquina movida por &dSparkstone&r que automatiza a coleta das &6Máquinas Artesãs&r vizinhas. Fiquei tão feliz quando descobri que quase dancei.
+Items placed in the inventory above it go straight into any nearby Artisan Machine that accepts them. No filtering needed. What more could I ask for? | Coloque os itens no inventário em cima dele e eles entram direto nas Máquinas Artesãs próximas que aceitam esse item. Sem filtro. O que mais eu poderia pedir?
+It needs sparkstone in its inventory and an inventory below it to deposit items into. Without them, it won't do a thing. | Ele precisa de sparkstone no inventário e de um inventário embaixo para depositar os itens. Sem isso, ele não faz nada.
+
+= 3042AA873F9B60C5 veronica
+&6Networked Pipes&r handle complex logistics: they sort, auto-stock, auto-craft, and retrieve items across pipe networks. I still don't understand half of it, I admit. | Os &6Networked Pipes&r fazem operações logísticas complexas: ordenam, reabastecem sozinhos, fabricam sozinhos e buscam itens nas redes de tubos. Confesso que ainda não entendo metade.
+They take real skill to use, so if you want to master them, check the &6Classic Pipes wiki&r online. It has everything I never found time to memorize. | Exigem muita habilidade, então, se quiser dominá-los, dê uma olhada na &6wiki do Classic Pipes&r na internet. Tem tudo que eu nunca tive tempo de decorar.
+
+= 15061E71D3F55AE8 veronica
+&6Refined Storage systems&r don't handle many different non-stacking item types very well. I know plushies are tempting to dump in all at once, but resist. | Os &6sistemas Refined Storage&r não lidam muito bem com muitos tipos diferentes de itens que não empilham. Eu sei que é tentador jogar tudo lá dentro de uma vez, mas resista.
+Store your plushies in large chests instead of the system. This matters even more on multiplayer servers, where everyone ends up paying for the mess. | Guarde as pelúcias em baús grandes, e não no sistema. Isso vale ainda mais em servidores multiplayer, onde todo mundo acaba pagando pela bagunça.
+
+= 766BAE4A5160FD13 veronica
+&6Refined Storage&r systems are handy, but their limited range gets in the way sometimes. I once got stuck far from base with no access at all. Don't recommend it. | Os sistemas &6Refined Storage&r são práticos, mas o alcance limitado atrapalha às vezes. Uma vez fiquei longe da base sem acesso nenhum. Não recomendo.
+The &6Dimension Card&r gives you access from anywhere once it's placed in a &6Wireless Transmitter&r. That's the trick. | O &6Cartão de Dimensão&r libera o acesso de qualquer lugar, desde que esteja num &6Transmissor sem fio&r. Esse é o truque.
+Your storage system has to stay chunk loaded for this to work. If you don't know how, see the Welcome chapter on &6Claiming Chunks&r! | Seu sistema de armazenamento precisa estar com os chunks carregados para funcionar. Se você não sabe como, veja a missão &6Reivindicando chunks&r, no capítulo Boas-vindas!
+
+= 4575948F05E18615 veronica
+&6Precision Mechanisms&r are technological marvels that work as the "brain" of complex machinery. I'm not really a gear person, but this one won me over. | Os &6Mecanismos de Precisão&r são maravilhas tecnológicas que funcionam como o "cérebro" de máquinas complexas. Não sou de engrenagem, mas esse item me conquistou.
+&6Gold Coins&r are exactly the right size and shape for this device. Place them alongside the regular cogs on a Silver Sheet. I double-checked three times, trust me. | As &6Moedas de Ouro&r têm o tamanho e o formato certos para esse aparelho. Coloque-as ao lado das engrenagens comuns numa Chapa de Prata. Conferi três vezes, pode confiar.
+
+= 065A8A3BFFA00CB7 veronica
+&6Mechanical Arms&r move items to multiple inputs and outputs. They're great for automating specific tasks, and I once spent a whole afternoon just playing with them. | Os &6Braços Mecânicos&r transportam itens para várias entradas e saídas. São ótimos para automatizar tarefas específicas, e uma vez passei a tarde inteira só brincando com eles.
+To see the valid targets, look at the left side of the ponder menu. Whenever I'm unsure, that's where I start. | Para ver os alvos válidos, olhe o lado esquerdo do menu de ponder. Sempre que tenho dúvida, é ali que começo.
+
+= 221306DB217B8F93 veronica
+Finishing the &6Boiler Room&r gets you the blueprints for mechanical power, which lets you automate parts of your farm and move items around with ease. I think every minute of building it is worth it. | Ao concluir a &6Sala da Caldeira&r, você recebe as plantas da energia mecânica, que permitem automatizar partes da fazenda e mover itens com facilidade. Acho que cada minuto de obra vale a pena.
+&oCreate is not required for progression.&r | &oO Create não é necessário para avançar.&r
+
+= 472A339723DE2777 veronica
+Put a &6Tapper&r on an &6Acacia&r tree and you'll have &6Sap&r the next day. I'm clumsy with almost everything, so that felt like a miracle to me. | Coloque um &6Tapper&r numa árvore &6Acacia&r e no dia seguinte você tem &6Seiva&r. Sou desastrada com quase tudo, então isso me pareceu um milagre.
+Smelt it and it becomes &6Rubber&r, a key resource for Create, used in Belts, Funnels, and other items. Remember that one, you'll be needing a lot of it. | Derreta a seiva e ela vira &6Borracha&r, um recurso essencial do Create, usado em Esteiras, Funnels e outros itens. Guarde essa, porque você vai precisar de muita.
+
+= 6A931F456D6FEA3E veronica
+&6Water Wheels&r are the cheapest power, made from simple materials. I'm a sucker for cheap things that work. | As &6Rodas d'Água&r são a energia mais barata, feitas de materiais simples. Eu sou apaixonada por coisa barata que funciona.
+They only turn in flowing water, linked to Belts by &6Shafts&r. Check the flow first, or it just sits there. | Elas só giram em água corrente, ligadas às Esteiras por &6Eixos&r. Confira o fluxo antes, senão ela fica parada.
+
+= 74CB97A6B1ADC2B8 veronica
+&6Mechanical Belts&r can be attached to shafts and move items along when they have power. &6Funnels&r attach to inventories so belts can feed them. It sounds simple, and it is, but it took me a while to get the hang of it. | As &6Esteiras Mecânicas&r podem ser presas a eixos e movem itens quando têm energia. Os &6Funnels&r são presos a inventários para que as esteiras os alimentem. Parece simples, e é, mas levei um tempo para pegar o jeito.
+This is the main way to move items around in Create. Master the belts and the rest of your farm runs on autopilot, which I think is wonderful. | Esse é o principal jeito de mover itens no Create. Quando você domina as esteiras, o resto da fazenda roda no piloto automático, e acho isso maravilhoso.
+
+= 5BAFB04B1F3B8150 veronica
+To move on, you'll have to press ingots into sheets in a &6Mechanical Press&r. I know it's tedious, but nobody gets out of it. | Para avançar, você vai precisar prensar lingotes em chapas numa &6Prensa Mecânica&r. Eu sei que é um trabalho chato, mas ninguém escapa dele.
+
+= 5704D9E5E98945DF veronica
+&6Windmills&r are slower and less space-efficient than Water Wheels, I know. But their real advantage is that they look pretty and need less Lead per unit of stress. For me, beauty counts for a lot. | Os &6Moinhos&r são mais lentos e menos eficientes em espaço que as Rodas d'Água, eu sei. Mas a vantagem deles é ficarem bonitos e exigirem menos Lead por unidade de stress. Para mim, a beleza já conta muito.
+The more &6Windmill Sails&r connected to a &6Windmill Bearing&r, the more stress it outputs. Count the sails before you switch it on, because I've gotten that math wrong before. | Quanto mais &6Velas de Moinho&r ligadas a um &6Rolamento de Moinho&r, mais stress ele entrega. Conte as velas antes de ligar, porque eu já errei essa conta.
+
+= 3D532DC93531B0D0 veronica
+&6Mechanical Crafters&r are automatable Crafting Tables with a few recipes you can only make with them. They're one of my favorites. | Os &6Fabricadores Mecânicos&r são Crafting Tables automatizáveis, com algumas receitas que só saem neles. Estão entre os meus preferidos.
+&oLocometal Boilers take up a lot of pages in JEI. The second task shows all the available ones. Don't panic, the list really is that long.&r | &oAs Locometal Boilers ocupam muitas páginas no JEI. A segunda tarefa mostra todas as disponíveis. Não se assuste, a lista é longa mesmo.&r
+
+= 3C0965E47666E5B3 veronica
+&6Void Motors&r have the same stress capacity and rotation speed as every other Void Motor in their network. It makes me feel calm knowing everything matches. | Os &6Motores do Vazio&r têm a mesma capacidade de stress e a mesma velocidade de rotação que todos os outros Motores do Vazio da rede. Eu fico tranquila sabendo que tudo está igual.
+You set the network's frequency using any item. Pick one, set the frequency, and that's that, no drama. | A rede se configura definindo a frequência com qualquer item. Escolha um, defina a frequência, e pronto, sem drama.
+
+= 5108E61542739DFC veronica
+&6Void Tanks&r make the same fluid available in every other Void Tank on their network. Isn't that handy? I love these. | Os &6Tanques do Vazio&r deixam o mesmo fluido disponível em todos os outros Tanques do Vazio da rede. Não é prático? Adoro esses.
+You configure the network by setting the frequency with any item, just like the motors. Pick an item and set it. I always double-check it. | Você configura a rede definindo a frequência com qualquer item, igual aos motores. Escolha um item e defina. Eu sempre confiro duas vezes.
+
+= 26AF7B63E961DF18 veronica
+&6Ender Drawers&r show the same items as the linked drawer, no matter how far away it is. They make moving items easy, but the cost makes them less convenient than they could be. A shame, because I like the look of them. | As &6Ender Drawers&r mostram os mesmos itens da gaveta conectada à distância, não importa quão longe ela esteja. Dá para transportar itens com facilidade, mas o custo deixa elas menos práticas do que poderiam ser. Uma pena, porque eu gosto do visual.
+They're linked using a Linking Card, so take the card with you when you head out. | Elas se conectam com um Linking Card, então leve o cartão junto na hora de sair.
+
+= 505BE1C2FA826879 veronica
+Items for storing and moving fluids are crafted from Copper, with Oak Resin as the sealant. I always suspect a leak, so check the seal before you trust it. | Os itens que guardam e movem fluidos são fabricados com Cobre, usando Resina de Carvalho como vedante. Eu tenho pavor de vazamento perto dos meus livros, então capricho na vedação.
+
+= 36ACACFB9D5A97F9 veronica
+&6Item Pipes&r move items between inventories more easily than Mechanical Belts. I prefer them, they give me far fewer headaches. | Os &6Tubos de Itens&r movem itens entre inventários de um jeito mais fácil que as Esteiras Mecânicas. Eu prefiro eles, dão muito menos dor de cabeça.
+Place them in a line from one inventory to the other. Then, with a Create Wrench, use &6Shift + Right click&r on the pipe next to the inventory you want to take items out of. A tip from someone who has done it backwards. | Coloque-os em linha, de um inventário até o outro. Depois, com uma Chave-inglesa do Create, use &6Shift + Clique direito&r no tubo ao lado do inventário de onde quer tirar os itens. Dica de quem já fez isso ao contrário.
+&oPipes also cannot automate Artisan Machines&r | &oOs tubos também não conseguem automatizar as Máquinas Artesãs&r
+
+= 45D9A962F73792EA veronica
+&6Item Pipes&r are handy, but slow to move things around, and they lack the filtering of Brass. I know, it's annoying, but that's the truth. | Os &6Tubos de Itens&r são práticos, mas lentos para mover coisas, e não têm o filtro do Brass. Eu sei, é chato, mas é a verdade.
+Slip the &6Advanced Pipe Upgrade&r into an extracting pipe and more items move at once. It also unlocks complex filtering, and that's where it starts to get fun. | Coloque a &6Melhoria de Tubo Avançado&r num tubo de extração e mais itens passam de uma vez. Ela também libera opções de filtro complexas, e aí a coisa fica divertida.
+To set where items go in complex pipe networks, use the &6Filter Destination Tool&r. I once lost items to the wrong destination, so double-check first. | Para definir o destino dos itens em redes de tubos complexas, use a &6Ferramenta de Destino do Filtro&r. Certa vez perdi itens num destino errado, então confira antes.
+
+= 501D5F9B05EF9B3F veronica
+&6Chain Conveyers&r carry rotational energy over longer distances. I like them because they cover distances my patience never could. | Os &6Chain Conveyers&r levam energia rotacional a distâncias maiores. Eu gosto deles porque cobrem distâncias que a minha paciência não aguentaria.
+You can even hitch a ride on them: right-click with a &6Wrench&r! Don't tell Ace I did it. | Dá até para pegar carona neles: clique com o botão direito com uma &6Chave-inglesa&r! Não conte para o Ace que eu fiz isso.
+
+= 3211E60DF860BE29 veronica
+&6Package Frogports&r attach packages to &6Chain Conveyers&r and carry items across your base. I think the name is funny, but they do serious work. | As &6Rã-Portos Transportadoras&r prendem pacotes nos &6Chain Conveyers&r e levam itens pela sua base. Acho o nome engraçado, mas o trabalho delas é sério.
+To turn those items into packages, you'll need a &6Packager&r. It's their partner in crime. | Para transformar esses itens em pacotes, você vai precisar de uma &6Empacotadora&r. Ela é a parceira delas.
+&oPonder both of these blocks to learn more about package logistics&r | &oUse o ponder nesses dois blocos para aprender mais sobre a logística de pacotes&r
+
+= 54B5FB32B885916A veronica
+The &6Bottler&r is a &6Packager&r, but for fluids! I loved that idea, neat liquids are exactly what I want. | A &6Bottler&r é uma &6Empacotadora&r, só que para fluidos! Adorei a ideia, líquido arrumadinho é tudo que eu quero.
+It can be attached to a &6Fluid Tank&r and transported the same way a package can. | Ela pode ser presa a um &6Tanque de Fluidos&r, e o fluido viaja do mesmo jeito que um pacote.
+
+= 49477F09DF6EBA50 veronica
+My shop is small, but it has everything that matters. I, the &6Artisan&r, sell equipment to organize your storage, the &6Refined Storage system&r to keep your items digitally, and every &6Create&r machine you need to progress. | Minha loja é pequena, mas tem tudo que importa. Eu, a &6Artesã&r, vendo equipamentos para organizar seu armazenamento, o &6sistema Refined Storage&r para guardar seus itens digitalmente, e todas as máquinas do &6Create&r de que você precisa para avançar.
+I'm usually beside a &6Create&r machine, taking notes. If there isn't one nearby, look for me by the bookshelves. | Costumo ficar ao lado de uma máquina do &6Create&r, anotando tudo. Se não tiver nenhuma por perto, me procure nas estantes.
+
+= 0E7AAB1F6C287535 veronica
+The &6Book Fair&r shows up at the end of every season. I check the list first thing, before someone else snaps up my book. | A &6Feira do Livro&r aparece no fim de cada estação. Eu confiro a lista logo de manhã, antes que alguém leve o meu livro.
+Skill books you'd normally find out in the world can be bought here at high prices. Part of the stock rotates every season, so keep coming back. | Os livros de habilidade que normalmente você encontra pelo mundo podem ser comprados aqui, por preços altos. Parte do estoque muda a cada estação, então volte sempre.
+
+= 34FCF481CDFD3380 carlos
+Look, the &6Bounty Board&r posts requests for items or tasks, paid in coins or other items. To me, that's a great deal. | Olha só, o &6Quadro de Recompensas&r tem pedidos de itens ou tarefas, pagos em moedas ou outros itens. Para mim, é um ótimo negócio.
+Right-click a completed bounty on the board to finish it. No speeches needed, that's all there is to it. | Clique com o botão direito numa recompensa concluída no quadro para finalizá-la. Não precisa de discurso, é só isso.
+By default, it comes with one of four types of &6Decrees&r, and each one decides which items get requested. If you don't like the request, take it up with the Decree, not with me. | Por padrão, vem um entre quatro tipos de &6Decretos&r, e cada um define quais itens são pedidos. Se o pedido não for do seu agrado, reclame com o Decreto, não comigo.
+
+= 3385C414574E7FE2 carlos
+You can earn &6Prize Tickets&r as a reward from some harder bounties. You won't find them lying around for free, trust me. | Dá para ganhar &6Prize Tickets&r como recompensa de alguns pedidos mais difíceis. Não vai achar isso de graça, pode acreditar.
+Every time you hand one to the &6Prize Machine&r, you get an item. The more you hand in, the better the rewards get, until it loops. Seeing that profit come in makes me happy. | Cada vez que você entrega um na &6Máquina de Prêmios&r, ganha um item. Quanto mais entrega, melhores ficam as recompensas, até o ciclo recomeçar. Ver o lucro chegando me deixa feliz.
+Right-click the &6Prize Machine&r for a hint about the next prize. No hint, no luck, that's my rule. | Clique com o botão direito na &6Máquina de Prêmios&r para ver uma dica do próximo prêmio. Sem dica, sem sorte, essa é a minha regra.
+
+= 3291A30C1D1B009D carlos
+The one thing standing between you and mining riches is the &6Skull Cavern Teleporter&r. I've made plenty down there, but between us, I never stay late. | O que separa você da riqueza das minas é o &6Teletransportador da Caverna do Crânio&r. Já ganhei muito lá embaixo, mas, entre nós, nunca fico até tarde.
+As you mine &6Boulders and Ore&r, ropes lead down to more dangerous and more valuable areas. The deeper you go, the higher the risk and the bigger the prize. | Conforme você minera &6Boulders and Ore&r, cordas levam para áreas mais perigosas e mais valiosas. Quanto mais fundo, maior o risco e maior o prêmio.
+&cStaying in the Skull Cavern overnight is dangerous.&r | &cFicar na Caverna do Crânio durante a noite é perigoso.&r
+&c&lYou will faint and be sent home if you're inside it past 5:50 AM.&r | &c&lVocê vai desmaiar e ser mandado para casa se estiver lá dentro depois das 5:50 da manhã.&r
+&oBe absolutely sure you're ready before going in, with enchanted armor and extra hearts...&r | &oEu só desço com tudo preparado, armadura encantada e corações extras incluídos. Faça igual...&r
+
+= 68915F617033BDF9 carlos
+Every now and then you may stumble on a &6Trial Chamber&r in the Skull Cavern. One ambushed me once, and I wasn't in a good mood about it. | De vez em quando, na Caverna do Crânio, você pode topar com uma &6Trial Chamber&r. Uma já me pegou de surpresa, e não foi de bom humor.
+These dungeons are packed with &6artifacts&r and &6relics&r, and you open them by using a key on a Trial Vault. Worth the trouble, even if I complain about it. | Essas masmorras estão cheias de &6artifacts&r e &6relics&r, e dá para abri-las usando uma chave num Trial Vault. Vale o esforço, mesmo que eu reclame.
+Drinking an &6Ominous Bottle&r gets you better drops from the tougher mobs out of the Trial Spawners. I'd never drink one before closing a deal, but that's your call. | Beber uma &6Ominous Bottle&r garante drops melhores ao enfrentar os mobs mais fortes dos Trial Spawners. Eu nunca beberia uma antes de fechar negócio, mas a decisão é sua.
+
+= 4564673A6912E917 carlos
+Mining Sandstone and the lower types of &6Boulders&r in the Skull Cavern gives a small chance of &6Iridium Scrap&r. Small, I said. The lower you dive, the better the odds it drops. | Minerar Sandstone e os tipos mais baixos de &6Boulders&r na Caverna do Crânio dá uma pequena chance de render &6Fragmento de Irídio&r. Pequena, eu disse. Quanto mais fundo você desce, maior a chance de cair.
+&oYou may even find Iridium Ore on the lowest levels, and then I'll give you a fair price...&r | &oVocê pode até achar Minério de Irídio nos níveis mais baixos, e aí sim eu faço um bom preço...&r
+
+= 6412C4FB8294A6E2 carlos
+&dPrismatic Shards&r are the ultimate form of power in Pipinha's Village. I once offered a fortune for one, and nobody would sell. | Os &dPrismatic Shards&r são a forma máxima de poder em Pipinha's Village. Já ofereci uma fortuna por um, e ninguém quis vender.
+They craft into many of the most powerful items and have various hidden uses. Whoever knows where to look gets rich. | Eles viram muitos dos itens mais poderosos e têm vários usos escondidos. Quem souber onde procurar enriquece.
+They turn up more often the deeper you go in the Skull Cavern, and specific skills can give them to you too. | Aparecem mais quanto mais fundo você vai na Caverna do Crânio, e habilidades específicas também podem dá-los a você.
+
+= 41C453E806763C4F carlos
+I, the &6Trader&r, sell machine upgrades for all sorts of farm goods. They add special effects once they're applied to the machine. Nobody leaves my shop without at least one, I promise. | Eu, o &6Comerciante&r, vendo aprimoramentos de máquina para todo tipo de produto da fazenda. Eles dão efeitos especiais quando aplicados à máquina. Ninguém sai da minha loja sem pelo menos um, eu garanto.
+I also have handy trades for useful but annoying items, like Wither Skeleton Skulls. If you want one, just trade with me. | Também tenho trocas úteis para itens bons, mas chatos de conseguir, como Caveiras de Esqueleto Wither. Se você quer uma, é só trocar comigo.
+
+= 1A81A877A381DB97 carlos
+Reaching the bottom of the &6Skull Cavern&r is no walk in the park. Buy a &6Magic Rope&r from me and it drops you into the next layer right away. | Chegar ao fundo da &6Caverna do Crânio&r não é passeio. Compre uma &6Magic Rope&r comigo e ela leva você para a próxima camada na hora.
+Craft it into a &6Magic Tunnel&r instead, if you prefer a sideways trip to the neighboring caves. I'd take the rope, but I'm a creature of habit. | Se preferir uma viagem de lado para as cavernas vizinhas, fabrique um &6Magic Tunnel&r. Eu ficaria com a corda, mas sou de hábitos.
+
+= 115795B60C6CA0ED carlos
+Mine ore in the Skull Cavern and you might pull out an &6Omni Geodes&r. Lucky you, I'd have kept it for myself. | Minerando minério na Caverna do Crânio, você pode tirar uma &6Omni Geode&r. Sorte sua, eu ficaria com ela para mim.
+Extract them for any tier of mineral, and with some luck &6Iridium Scrap&r and &dPrismatic Shards&r come out too. Never sell a closed geode, that's my golden rule. | Dela pode sair mineral de qualquer nível e, com sorte, &6Fragmento de Irídio&r e &dPrismatic Shards&r. Nunca venda uma geode fechada, essa é a minha regra de ouro.
+
+= 7B26713E5E4E25CB carlos
+Keep going deeper into the Skull Cavern and you'll bump into a &dSparkstone&r. Don't stare at it too long, it's bright enough to blind a merchant. | Indo mais fundo na Caverna do Crânio, você vai esbarrar numa tal de &dSparkstone&r. Não fique olhando muito, ela brilha o bastante para cegar um comerciante.
+Its intense energy can power advanced farm machines, so keep one close if you want your automation running. | Sua energia intensa pode alimentar máquinas avançadas da fazenda, então guarde uma por perto se quiser sua automação funcionando.
+
+= 5A369FC904BCF5EE carlos
+Between you and the mining riches stands the &6Skull Cavern Teleporter&r, and nothing else. I didn't build it, but I do like what it does for my stock. | Entre você e as riquezas da mina só existe o &6Teletransportador da Caverna do Crânio&r. Não fui eu que o construí, mas gosto do que ele faz pelo meu estoque.
+Ropes drop down as you mine &6Boulders and Ore&r, leading to more dangerous and more valuable areas. Choose your path with care. | Cordas descem conforme você minera &6Boulders and Ore&r, levando para áreas mais perigosas e mais valiosas. Escolha o caminho com cuidado.
+&cStaying in the Skull Cavern overnight is dangerous.&r | &cFicar na Caverna do Crânio durante a noite é perigoso.&r
+&c&lYou will faint and be sent home if you're inside it past 5:50 AM.&r | &c&lVocê vai desmaiar e ser mandado para casa se estiver lá dentro depois das 5:50 da manhã.&r
+
+= 6A94BB4CB99D814E carlos
+The first layer of the Skull Cavern is the tame one. Plenty of overworld ores, and hardly any danger, so I'd call it a warm-up. | A primeira camada da Caverna do Crânio é a mais tranquila. Tem bastante minério do mundo principal e quase nenhum perigo, então eu diria que é um aquecimento.
+&oDon't linger here. Cross it as fast as you can...&r | &oNão fique enrolando aqui. Atravesse o mais rápido que puder...&r
+
+= 0DC68C5CF6D82372 carlos
+Layer two is split between the Frozen Caves and the Frozen Maelstrom, two icy biomes. Two things I've learned the hard way: | A segunda camada se divide entre as Frozen Caves e o Frozen Maelstrom, dois biomas congelados. Duas coisas que aprendi do jeito mais difícil:
+- Certain mobs only spawn in certain biomes | - Certos mobs só nascem em certos biomas
+- Blocks you place in the Skull Cavern don't get destroyed overnight. | - Blocos que você coloca na Caverna do Crânio não somem durante a noite.
+Use both to move down faster, because the mobs here are where this layer starts to hurt... | Use as duas coisas para descer mais rápido, porque é aqui que os mobs começam a machucar de verdade...
+
+= 3FA607115DB107D9 carlos
+Layer three is where your survival gets tested. &6Iridium Scrap&r and &6Silver&r start showing up, along with enemies new to you that can finish you off quickly. | A terceira camada é onde a sua sobrevivência é posta à prova. &6Fragmento de Irídio&r e &6Silver&r começam a aparecer, junto com inimigos novos que podem acabar com você rapidinho.
+If you're struggling, don't blame the cave. Upgrade your gear first. Hooks to move faster and bows to hit from afar will carry you here. | Se está apanhando, não culpe a caverna. Melhore o seu equipamento primeiro. Ganchos para se mover mais rápido e arcos para atacar de longe vão carregar você por aqui.
+
+= 2F83B8F22344FAD7 carlos
+Layer four, the last one, is made of the Umbra Barrens and the Blackstone Caves. I've seen grown men cry in there. | A quarta camada, a última, é formada pelos Umbra Barrens e pelas Blackstone Caves. Já vi marmanjo chorar aí dentro.
+Each one has its own set of ores, though a single day may not be enough to mine them properly. Plan your time. | Cada um tem um conjunto próprio de minérios, mas talvez um único dia não baste para minerar tudo direito. Planeje o seu tempo.
+&6Skull Cavern Teleporters&r are also waiting down here. Use one and you leave right away, with no penalty. Smart, isn't it? | Os &6Teletransportadores da Caverna do Crânio&r também esperam lá embaixo. Use um e você sai na hora, sem penalidade. Esperto, não é?
+
+= 7037A26BF990653E carlos
+I, the &6Trader&r, am ready to move into your town. Your work in the &6Skull Cavern&r caught my eye, and I don't impress easily. | Eu, o &6Comerciante&r, estou pronto para me mudar para a sua cidade. Seu trabalho na &6Caverna do Crânio&r chamou a minha atenção, e não me impressiono fácil.
+Forget coins, they mean nothing to me. Bring the specific items I ask for and we'll get along just fine. | Esqueça as moedas, elas não valem nada para mim. Traga os itens específicos que eu pedir e nós vamos nos dar muito bem.
+
+= 55F17BB945CA5BB2 carlos
+The &6Guild&r sells the tools that help you get around the world. I'd say it's the best shop for travelers, but I'm biased. | A &6Guilda&r vende as ferramentas que ajudam você a se virar pelo mundo. Para quem viaja, só perde para a minha loja, mas eu sou suspeito para falar.
+
+= 1348507AE17E187E carlos
+I, the &6Trader&r, sell wares that only take items as payment. Yes, I know it's an odd rule, but it's mine. | Eu, o &6Comerciante&r, vendo mercadorias que só aceitam itens como pagamento. Sei que é uma regra estranha, mas é a minha.
+Visit the &6Skull Cavern&r once and you can call me on the phone. Don't waste the chance. | Visite a &6Caverna do Crânio&r uma vez e você já pode me ligar pelo telefone. Não desperdice a oportunidade.
+I'm always near the chests and barrels. A great trader never takes his eyes off the goods! | Estou sempre perto dos baús e barris. Um grande comerciante nunca tira o olho da mercadoria!
+
+= 146475549DD7BF4A selene
+The last layer of the &6Skull Cavern&r holds two biomes. I have watched mortals wander them for ages. | A última camada da &6Caverna do Crânio&r abriga dois biomas. Já vi mortais vagando por eles há eras.
+One is the &6Umbra Barrens&r, which may look familiar to you from another world, and that does not surprise me at all... | Um deles são os &6Umbra Barrens&r, que talvez lhe pareçam familiares de outro mundo, e isso não me surpreende nem um pouco...
+&oIf you haven't noticed, there is no End in Pipinha's Village.&r | &oSe você ainda não percebeu, não existe End em Pipinha's Village.&r
+
+= 25677844C218103A selene
+The day after every skill tree of yours reaches its maximum, the &6Mastery&r unlocks. Patience, mortal. | No dia seguinte a todas as suas árvores de habilidade chegarem ao máximo, o &6Mastery&r se desbloqueia. Paciência, mortal.
+&6Mastery experience&r comes from most of what feeds the base trees, like harvesting crops or reeling in fish. | A &6experiência de Mastery&r vem da maior parte do que alimenta as árvores básicas, como colher plantações ou pescar.
+Each skill point you spend there lets you choose among 5 masteries. You can take all 5, the only question is which one you crave first. | Cada ponto de habilidade gasto ali deixa você escolher entre 5 masteries. Dá para pegar todas as 5, a dúvida é só qual você deseja primeiro.
+
+= 224AC273D2E3D1D7 selene
+My ancient power flows through the &6Statue of The Moon Gnome&r. A &6Blacksmith&r can forge it from Iridium Ingots, if you can convince one. | Meu poder ancestral flui pela &6Estátua do Gnomo da Lua&r. Um &6Ferreiro&r pode forjá-la com Barras de Irídio, se você conseguir convencer um.
+Right-click it and the Moon Blessing you receive is random and mining related, and it lasts the whole day. Use it wisely. | Clique com o botão direito nela e a Bênção da Lua que você recebe é aleatória e ligada à mineração, e dura o dia inteiro. Use com sabedoria.
+
+= 272D9228BC46AEE0 selene
+You have scoured the lands, pillaged the mines and, to my mild annoyance, cooked far more food than any mortal needs. | Você vasculhou as terras, saqueou as minas e, para minha leve irritação, fez comida demais, mais do que qualquer mortal precisa.
+This insane task is only one step on the road to a perfect capitalist empire. Keep walking. | Essa tarefa insana é só um passo no caminho para um império capitalista perfeito. Continue andando.
+
+= 45120BEE01BB36B4 selene
+This is probably your first and easiest step toward perfection, and you can't skip it. I have seen many try. | Esta provavelmente é a sua primeira e mais fácil etapa rumo à perfeição, e você não pode pulá-la. Já vi muitos tentarem.
+Every room you complete gives its own rewards and merits. Take your time with each one. | Cada sala que você concluir dá suas próprias recompensas e méritos. Aproveite cada uma com calma.
+
+= 5875FF0D35A7E422 selene
+&6Sharestones&r carry you to any other stone of their color. All 4 colors are needed for perfection. | As &6Sharestones&r levam você até qualquer outra pedra da sua cor. As 4 cores são necessárias para a perfeição.
+&oThe other Sharestone quests can be left for later.&r | &oAs outras quests das Sharestones podem ficar para depois.&r
+
+= 769AC695FD3F8DC9 selene
+&6Sharestones&r whisk you off to any other stone of the same color. Perfection requires all 4 of them. | As &6Sharestones&r transportam você para qualquer outra pedra da mesma cor. A perfeição exige as 4.
+&oYou need not read the other Sharestone quests, I'm sure you'll manage.&r | &oVocê não precisa ler as outras quests das Sharestones, tenho certeza de que vai se virar.&r
+
+= 3E074A7E5B773419 selene
+Mortals rush past the &6Sharestones&r, yet all 4 are required for perfection. Each one links to any stone of its color. | Os mortais passam correndo pelas &6Sharestones&r, mas as 4 são exigidas para a perfeição. Cada uma se liga a qualquer pedra da sua cor.
+&oThe other Sharestone quests are not worth your precious time.&r | &oAs outras quests das Sharestones não valem o seu precioso tempo.&r
+
+= 6C342B7B66C29823 selene
+Four stones, one purpose. &6Sharestones&r link to any stone of their color, and perfection asks for all 4. | Quatro pedras, um propósito. As &6Sharestones&r se ligam a qualquer pedra da sua cor, e a perfeição pede todas as 4.
+&oYou may skip the other Sharestone quests. I have said enough already.&r | &oVocê pode pular as outras quests das Sharestones. Já disse o bastante.&r
+
+= 17064AEF4212B5FF selene
+You have done absolutely everything &6Pipinha's Village&r has to offer. Your farm is the envy of every neighbor for miles. | Você fez absolutamente tudo o que &6Pipinha's Village&r tem a oferecer. Sua fazenda é a inveja de todos os vizinhos num raio de quilômetros.
+And yet you feel empty inside. The &dTrophy of Perfection&r grants unlimited &dPrismatic Shards&r, but at this point you can't see what to do with them. | E mesmo assim resta um vazio aí dentro. O &dTrophy of Perfection&r concede &dPrismatic Shards&r ilimitados, mas a esta altura você não vê para que servem.
+...perhaps a speedrun will cure the boredom? | ...talvez uma speedrun cure o tédio?

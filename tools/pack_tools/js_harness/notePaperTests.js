@@ -47,7 +47,7 @@ run('debt payment (smart bin)', 1, function () {
 player = makePlayer([]);
 run('server welcome', 1, function () {
   // Same as in the game: the white sharestone does not exist in 1.21.1 and must not block the notice.
-  try { H.login({ player: player }); } catch (err) { if (String(err).indexOf('white_sharestone') < 0) throw err; }
+  try { H.login({ player: player, server: server }); } catch (err) { if (String(err).indexOf('white_sharestone') < 0) throw err; }
 });
 
 player = makePlayer([]);

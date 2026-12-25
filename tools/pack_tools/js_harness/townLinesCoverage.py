@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-LANGS = ["en_us", "pt_br", "fr_fr", "es_es", "ko_kr", "zh_cn", "th_th"]
+LANGS = ["en_us", "pt_br"]
 TOWN = ROOT / "kubejs/startup_scripts/professions/townLines.js"
 DIALOGS = ROOT / "kubejs/data/dialog/dialogs"
 LANG_DIR = ROOT / "kubejs/assets/dialog/lang"

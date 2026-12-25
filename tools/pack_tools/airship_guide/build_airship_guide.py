@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the "Seu Barco Voador" FTB Quests chapter and the texts of three quests of the Welcome
-chapter (starting boat, /home and void) from content.json. Idempotent; shares the writers of ../pet_guide/build_pet_guide.py.
+chapter (starting boat, /home and void) and of the "Piloto Automático" chapter from content.json. Idempotent; shares the writers of ../pet_guide/build_pet_guide.py.
 The texts live only in content.json: an edit made straight in the lang files is lost on the next run.
 Run from anywhere: python3 -I tools/pack_tools/airship_guide/build_airship_guide.py
 """
@@ -33,6 +33,12 @@ def check(content):
     for quest in content["welcome"]:
         if quest["id"] not in welcome or quest["task"] not in welcome:
             sys.exit("quest %s missing in welcome.snbt" % quest["id"])
+    # The autopilot boxes live in the chapter file (position, tasks, rewards); only their texts come from here.
+    filename = content["autopilot"]["filename"]
+    chapter = (guide.QUESTS / "chapters" / (filename + ".snbt")).read_text(encoding="utf-8")
+    for quest in [content["autopilot"]] + content["autopilot"]["quests"]:
+        if quest["id"] not in chapter:
+            sys.exit("id %s missing in %s.snbt" % (quest["id"], filename))
 
 
 def add_texts(prefix, quest, tasks, loc, snbt):
@@ -54,6 +60,15 @@ def add_texts(prefix, quest, tasks, loc, snbt):
     refs = [put("%sdescription%d" % (base, i + 1), {lang: quest["lines"][lang][i] for lang in LANGS})
             for i in range(len(quest["lines"]["en"]))]
     snbt["quest.%s.quest_desc" % quest["id"]] = "[\n%s\n\t]" % '\n\t\t""\n'.join('\t\t"%s"' % r for r in refs)
+
+
+def chapter_texts(prefix, chapter):
+    """Title and subtitle of a chapter: localizer entries per language and the snbt keys."""
+    loc = {lang: {prefix + "title": chapter["title"][lang], prefix + "subtitle0": chapter["subtitle"][lang]}
+           for lang in LANGS}
+    snbt = {"chapter.%s.title" % chapter["id"]: '"{%stitle}"' % prefix,
+            "chapter.%s.chapter_subtitle" % chapter["id"]: '["{%ssubtitle0}"]' % prefix}
+    return loc, snbt
 
 
 def existing_rewards(text):
@@ -95,10 +110,7 @@ def main():
     check(content)
     chapter, quests = content["chapter"], content["quests"]
     prefix = "ftbquests.chapter.%s." % chapter["filename"]
-    loc = {lang: {prefix + "title": chapter["title"][lang], prefix + "subtitle0": chapter["subtitle"][lang]}
-           for lang in LANGS}
-    snbt = {"chapter.%s.title" % chapter["id"]: '"{%stitle}"' % prefix,
-            "chapter.%s.chapter_subtitle" % chapter["id"]: '["{%ssubtitle0}"]' % prefix}
+    loc, snbt = chapter_texts(prefix, chapter)
     for quest in quests:
         add_texts(prefix, quest, [(t["id"], t["title"]) for t in quest["tasks"] if "title" in t], loc, snbt)
     ids = {quest["key"]: quest["id"] for quest in quests}
@@ -119,6 +131,12 @@ def main():
         loc, snbt = {lang: {} for lang in LANGS}, {}
         add_texts("ftbquests.chapter.welcome.", welcome, [(welcome["task"], welcome["task_title"])], loc, snbt)
         write_lang("ftbquests.chapter.welcome.quest%s." % welcome["id"], loc, snbt)
+    autopilot = content["autopilot"]
+    prefix = "ftbquests.chapter.%s." % autopilot["filename"]
+    loc, snbt = chapter_texts(prefix, autopilot)
+    for quest in autopilot["quests"]:
+        add_texts(prefix, quest, [], loc, snbt)
+    write_lang(prefix, loc, snbt)
     # The chapter order is only set when the chapter is new, so later reorders survive.
     changed = "kept" if old else guide.set_order() or "none"
     print("quests: %d, rewards kept: %d, order changed: %s" % (len(quests), len(kept), changed))

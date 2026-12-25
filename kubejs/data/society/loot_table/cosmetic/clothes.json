@@ -1,0 +1,250 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:white_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:light_gray_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:gray_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:black_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:brown_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:red_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:orange_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:yellow_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:lime_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:green_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:cyan_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:light_blue_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:blue_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:purple_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:magenta_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "etcetera:pink_sweater"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "etcetera:trader_robe"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "candlelight:shirt"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "candlelight:formal_shirt"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "candlelight:trousers_and_vest"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "candlelight:dress"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "candlelight:chefs_jacket"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "candlelight:chefs_pants"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "candlelight:chefs_boots"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "brewery:brewfest_dress"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "brewery:brewfest_blouse"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "brewery:brewfest_regalia"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "brewery:brewfest_trousers"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "brewery:brewfest_shoes"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "brewery:brewfest_boots"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "vinery:winemaker_apron"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "vinery:winemaker_leggings"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "vinery:winemaker_boots"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "beachparty:trunks"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "beachparty:bikini"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "wildernature:fur_cloak"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "windswept:snow_boots"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "sewingkit:wool_shirt"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "sewingkit:wool_pants"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "sewingkit:wool_shoes"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "faunaandorchestra:baseball_jacket"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "faunaandorchestra:tailcoat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 8,
+          "name": "faunaandorchestra:tuxedo"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 8,
+          "name": "faunaandorchestra:white_tuxedo"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "faunaandorchestra:floral_boots"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "faunaandorchestra:fluffy_boots"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "meadow:fur_chestplate"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "meadow:fur_leggings"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "meadow:fur_boots"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "windswept:feather_cloak"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "beachparty:crocs"
+        }
+      ]
+    }
+  ]
+}

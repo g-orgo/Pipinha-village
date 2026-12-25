@@ -1,0 +1,110 @@
+# Conversations between villagers. Format: see gen_villager_talks.js.
+= Ace+Maria friends
+-
+Ace: Maria, I picked too many mossberries again. Want some? | Maria, colhi mossberry demais de novo. Quer um pouco?
+Maria: Always! The last ones didn't even make it home. | Sempre! As últimas nem chegaram em casa.
+Ace: That's what the second basket is for! | Por isso que existe a segunda cesta!
+-
+Maria: Ace, the penguins you found are settling in so well! | Ace, os pinguins que você achou estão se adaptando tão bem!
+Ace: Did they get names yet? | Já têm nome?
+Maria: Seventeen of them. I keep changing my mind. | Dezessete. Eu fico mudando de ideia.
+Ace: Name one after me! The fast one! | Coloca meu nome em um! No mais rápido!
+= Carlos+Evelyne friends
+-
+Carlos: Evelyne! I got a fresh crate of truffle tea, just for you! | Evelyne! Chegou um caixote novinho de chá de trufas, só para você!
+Evelyne: Carlos. No. I still have the last crate. And the one before it. | Carlos. Não. Ainda tenho o último caixote. E o anterior.
+Carlos: More for me then, haha! | Sobra mais para mim, haha!
+-
+Carlos: Evelyne, are you awake? | Evelyne, está acordada?
+Evelyne: Technically. | Tecnicamente.
+Carlos: I traded for some energy drinks today. No tea this time, promise! | Consegui uns energéticos numa troca hoje. Nada de chá desta vez, prometo!
+Evelyne: You are my favorite merchant and I will fight anyone about it. | Você é meu mercador favorito e eu brigo com quem discordar.
+= Maria+Veronica friends
+-
+Veronica: Maria, hypothetically, is the merino wool ready? | Maria, hipoteticamente, a lã de merino já está pronta?
+Maria: Hypothetically it's in a bag with your name on it! | Hipoteticamente está numa sacola com o seu nome!
+Veronica: I'll be there in five minutes. Hypothetically. | Chego em cinco minutos. Hipoteticamente.
+-
+Maria: Veronica, one of my sheep ate a page of your magazine... | Veronica, uma das minhas ovelhas comeu uma página da sua revista...
+Veronica: Which page? | Qual página?
+Maria: The winter coats, I think? | A dos casacos de inverno, acho.
+Veronica: Then she has taste. Give her a pat from me. | Então ela tem bom gosto. Faz um carinho nela por mim.
+= Evelyne+Veronica rivals
+-
+Evelyne: Veronica, my drawers teleport things. Do yours? | Veronica, minhas gavetas teletransportam coisas. As suas também?
+Veronica: Mine keep things where I put them. It's called storage. | As minhas mantêm as coisas onde eu coloquei. Chama-se organização.
+Evelyne: Sounds boring. | Que tédio.
+-
+Evelyne: Veronica... hypothetically, how do you find a thing you lost in your own house? | Veronica... como é que se acha uma coisa perdida dentro da própria casa?
+Veronica: You start with labels. When did you last see it? | Comece por etiquetas. Quando foi a última vez que você viu?
+Evelyne: It was the labels. I lost the labels. | Eram as etiquetas. Eu perdi as etiquetas.
+Veronica: ...I'm coming over. Don't touch anything. | ...Estou indo aí. Não toque em nada.
+= Aiden+Evelyne friends
+-
+Aiden: Morning Evelyne! Coffee's on your doorstep! | Bom dia, Evelyne! O café está na sua porta!
+Evelyne: You again. What occult secret are you after? | Você de novo. Que segredo oculto você quer?
+Aiden: None! You just looked sleepy! | Nenhum! Você só parecia estar com sono!
+-
+Evelyne: Aiden, I drank your coffee and saw through time for a bit. | Aiden, tomei seu café e enxerguei através do tempo por um instante.
+Aiden: Oh, was it the hazelnut? I'm trying a new roast! | Ah, foi o de avelã? Estou testando uma torra nova!
+Evelyne: Never change it. | Nunca mude.
+= Caroline+Haruna friends
+-
+Caroline: Haruna, your shipment arrived. The discreet one. | Haruna, sua encomenda chegou. A discreta.
+Haruna: Thank you for not opening it. | Obrigada por não abrir.
+Caroline: I run a bank. Discretion is the job. | Eu cuido de um banco. Discrição é o trabalho.
+-
+Haruna: Caroline. The tide was good to me today. I set a box aside for you. | Caroline. A maré foi boa comigo hoje. Separei uma caixa para você.
+Caroline: Is anyone bothering you about where you come from? | Alguém está incomodando você com perguntas sobre sua terra?
+Haruna: They wonder. They are kind about it. | Eles ficam curiosos. Mas são gentis.
+Caroline: Good. If that changes, tell me first. | Ótimo. Se isso mudar, fale comigo primeiro.
+= Caroline+Evelyne boss
+-
+Caroline: Evelyne, you slept through the budget meeting. | Evelyne, você dormiu durante a reunião de orçamento.
+Evelyne: I was meditating on the budget. | Eu estava meditando sobre o orçamento.
+Caroline: You were snoring. | Você estava roncando.
+-
+Caroline: Why does the ledger list forty energy drinks as research? | Por que o livro-caixa lista quarenta energéticos como pesquisa?
+Evelyne: I was researching how many it takes. | Eu estava pesquisando quantos eram necessários.
+Caroline: And the conclusion? | E a conclusão?
+Evelyne: Forty-one. | Quarenta e um.
+= Caroline+Maria tense
+-
+Maria: Caroline, did you get to look at my feed budget? | Caroline, conseguiu olhar meu orçamento de ração?
+Caroline: You requested scarves. For the goats. | Você pediu cachecóis. Para as cabras.
+Maria: They get cold! | Elas sentem frio!
+-
+Caroline: Your goats' milk was... good this week. | O leite das suas cabras estava... bom esta semana.
+Maria: Was that a compliment?! From you?! | Isso foi um elogio?! Seu?!
+Caroline: It was a quality report. The scarves are approved. | Foi um relatório de qualidade. Os cachecóis estão aprovados.
+= Aiden+Maria friends
+-
+Maria: Aiden, how are my pails coming along? | Aiden, como estão os meus baldes?
+Aiden: Almost done! I even rounded the edges so nobody gets a scratch! | Quase prontos! Até arredondei as bordas para ninguém se arranhar!
+Maria: The cows send their love! | As vacas mandam um beijo!
+-
+Aiden: Maria, do you want some flowers for your porch? I have plenty! | Maria, quer umas flores para a varanda? Tenho de sobra!
+Maria: That's sweet, but flowers always feel like they want something from me. | Que fofo, mas flor sempre parece que quer alguma coisa de mim.
+Aiden: Fair! How about a new gate hinge? | Justo! E uma dobradiça nova para o portão?
+Maria: Now THAT is romantic. | Isso SIM é gentileza de verdade.
+= Leon+Maria tense
+-
+Maria: Good morning Leon! Lovely day, isn't it? | Bom dia, Leon! Dia lindo, né?
+Leon: It's humid. | Está abafado.
+Maria: ...And sunny! | ...E com sol!
+-
+Leon: Maria. Regarding yesterday. I was tired, and I was curt with you. | Maria. Sobre ontem. Eu estava com sono e fui grosso com você.
+Maria: Oh! I thought you just didn't like me. | Ah! Achei que você só não gostava de mim.
+Leon: I like about four people. You're comfortably on the list. | Eu gosto de umas quatro pessoas. Você está na lista com folga.
+Maria: I'm telling the sheep! | Vou contar para as ovelhas!
+= Carlos+Leon friends
+-
+Carlos: Leon, my friend! Did you finish that novel I traded you? | Leon, meu caro! Já terminou aquele romance que eu te arrumei na troca?
+Leon: Twice. The ending is a tragedy. | Duas vezes. O final é uma tragédia.
+Carlos: Sad, was it? | Triste, é?
+Leon: No, badly written. Bring me the sequel. | Não, mal escrito. Me traz a continuação.
+-
+Carlos: Out on the road I met a theater troupe looking for a stage! | Na estrada eu conheci uma trupe de teatro procurando palco!
+Leon: Here? Actual culture? Don't toy with me, Carlos. | Aqui? Cultura de verdade? Não brinca comigo, Carlos.
+Carlos: I'll bargain with them! What do we have to offer? | Vou negociar com eles! O que a gente tem para oferecer?
+Leon: Turnips. ...We'll workshop it. | Nabos. ...Depois a gente melhora a proposta.

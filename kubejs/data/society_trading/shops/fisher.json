@@ -1,6 +1,8 @@
 {
   "shop_id": "fisher",
-  "name": {"translate": "shop.society_trading.fisher"},
+  "name": {
+    "translate": "shop.society_trading.fisher"
+  },
   "texture": "dialog:textures/portraits/fisher",
   "villager_profession": "fisherman",
   "stage_required": "invited_fisher",
@@ -1371,6 +1373,42 @@
       },
       "numismatics_cost": 32768,
       "trade_id": "fisherman_guide_book_for_neptunium_coin"
+    },
+    {
+      "offer": {
+        "id": "aquaculture:bobber",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 256,
+      "trade_id": "fisher_full_aquaculture_bobber"
+    },
+    {
+      "offer": {
+        "id": "aquaculture:fishing_line",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "trade_id": "fisher_full_aquaculture_fishing_line"
+    },
+    {
+      "offer": {
+        "id": "crabbersdelight:crab_trap",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "fisher_full_crabbersdelight_crab_trap"
     }
   ]
 }

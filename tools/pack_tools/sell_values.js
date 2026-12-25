@@ -69,4 +69,9 @@ console.log(JSON.stringify({
   trades,
   metals: Array.from(global_.createMetalItems || []).map(String),
   rebalanced: rebalanced ? Number(rebalanced[1]) : 0,
+  // Read by villager_catalog.py.
+  meals: ["cooking", "cocktails", "herbalBrews", "brews", "wines"].map((key) =>
+    Array.from(global_[key] || []).map((meal) => String(meal.item))
+  ),
+  duplicates: Object.keys(global_.canonicalItems || {}),
 }));

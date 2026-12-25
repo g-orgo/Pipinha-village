@@ -1,0 +1,34 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:water",
+    {
+      "id": "society:fish_pond",
+      "required": false
+    },
+    {
+      "id": "society:fish_smoker",
+      "required": false
+    },
+    {
+      "id": "crabbersdelight:crab_trap",
+      "required": false
+    },
+    {
+      "id": "aquaculture:tackle_box",
+      "required": false
+    },
+    {
+      "id": "aquaculture:worm_farm",
+      "required": false
+    },
+    {
+      "id": "furniture:copper_fish_tank",
+      "required": false
+    },
+    {
+      "id": "furniture:iron_fish_tank",
+      "required": false
+    }
+  ]
+}

@@ -8,7 +8,7 @@ ROOT="$(cd "$HERE/../../.." && pwd)"
 INSTALL="$HOME/Documentos/curseforge/minecraft/Install"
 WORK="$(mktemp -d)"
 trap 'rm -rf -- "$WORK"' EXIT
-[ $# -gt 0 ] || set -- en_us pt_br zh_cn ko_kr
+[ $# -gt 0 ] || set -- en_us pt_br
 cp "$HERE/NotePaperHarness.java" "$WORK/"
 cp "$HERE/notePaperStubs.js" "$WORK/stubs.js"
 cp "$HERE/notePaperTests.js" "$WORK/tests.js"
@@ -29,7 +29,7 @@ import json, shutil, sys
 from pathlib import Path
 assets, out = Path(sys.argv[1]), Path(sys.argv[2])
 index = json.loads((assets / 'indexes/17.json').read_text())['objects']
-for lang in ('pt_br', 'zh_cn', 'ko_kr', 'es_es', 'fr_fr'):
+for lang in ('pt_br',):
     digest = index[f'minecraft/lang/{lang}.json']['hash']
     shutil.copy(assets / 'objects' / digest[:2] / digest, out / f'mc_{lang}.json')
 PY

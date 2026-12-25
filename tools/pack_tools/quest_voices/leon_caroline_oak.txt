@@ -1,0 +1,264 @@
+= 3F759C6DEEBC61FD leon
+Want to start making money? Then you need a &6Basic Shipping Bin&r. Yeah, it's a box. I was surprised too, but the plain one does the job. | Quer começar a ganhar dinheiro? Então precisa de uma &6Basic Shipping Bin&r. É, é só uma caixa. Eu também achei pouco, mas ela cumpre o serviço.
+Whatever you drop in it that has a sell value gets sold at &66 AM&r, for the price shown in the tooltip. Go to bed and wake up to the money. Hard to find an easier job. | O que você colocar dentro e tiver valor de venda é vendido às &66 da manhã&r, pelo preço que aparece na descrição. Vai dormir e acorda com o dinheiro. Não tem trabalho mais preguiçoso, e eu aprovo.
+
+= 122BB9885C33C85F leon
+Cooking is essential early on. It keeps you alive in the mines and it makes profit, and I know which of those I'd rather talk about. | Cozinhar é essencial no começo. Serve para você não morrer de fome nas minas e, de quebra, para dar lucro. Eu prefiro falar do lucro.
+A few basic dishes can be crafted with &6Earth Crystals&r. Cheap ones, which is how I like them. | Alguns pratos básicos saem de &6Earth Crystals&r. Baratos, do jeito que eu gosto.
+In general, cooked meals are worth &61.2x-2x the sum of their ingredients&r. The complicated ones, with lots of ingredients, get an extra bonus on top. That's why I never sell raw potatoes, if you're asking. | Em geral, prato pronto vale &61.2x-2x a soma dos ingredientes&r. Os complicados, com muitos ingredientes, ainda ganham um bônus extra. Por isso eu não vendo batata crua, se você estava pensando nisso.
+
+= 1AADE5D96B701A97 leon
+Brewing beer is a good way to start on &6Artisan Goods&r. It's the one vice I approve of on this farm. | Fazer cerveja é um bom começo para produzir &6Artisan Goods&r. É o único vício que eu aprovo na fazenda.
+Dried ingredients go in the &6Silo&r to be processed. I've watched people stare at a dried herb for an hour before figuring that out. | Ingrediente seco vai para o &6Silo&r para ser processado. Já vi gente encarar uma erva seca por uma hora antes de descobrir isso.
+Brewing takes attention and it's a bit fiddly. Hold &6W&r while hovering over the Brewingstation to learn how to brew beer. Take your time, the beer will. | A fermentação pede atenção e é um pouco chata. Segure &6W&r com o cursor em cima da Brewingstation para aprender a fazer cerveja. Não tenha pressa, a cerveja também não tem.
+
+= 2DD84A5F127B1463 leon
+Every sellable item in the pack falls into one of four categories. I've memorized them, so you can too: | Todo item vendável do pack cai em uma de quatro categorias. Eu decorei todas, então você também pode:
+- 🔱 &6Farmer&r - Raw crops and cooked meals | - 🔱 &6Fazendeiro&r - Plantações cruas e pratos prontos
+- ✎ &6Artisan&r - Items made in Artisan Machines by hand, such as Preserves, Beer, Wine, Cheese, etc. | - ✎ &6Artesã&r - Itens feitos à mão nas máquinas de artesã, como conservas, cerveja, vinho, queijo etc.
+- 🎣 &6Geologist&r - Ores, gems, and minerals. Anything out of the ground. | - 🎣 &6Geologist&r - Minérios, gemas e minerais. Tudo que sai do chão.
+- 🗡 &6Adventurer&r - Looted artifacts and other rare items. | - 🗡 &6Adventurer&r - Artefatos saqueados e outros itens raros.
+The category only matters for skills, which can raise some of them. I never memorized that part myself, but Caroline did, and she checks. | A categoria só importa para as habilidades, que podem aumentar algumas delas. Essa parte eu nunca decorei, mas a Caroline decorou, e ela confere.
+
+= 166D3A381C5C9A8F leon
+&6Preserve Jars&r turn fruits and vegetables into preserves in &64&r days, and the selling price climbs by more than &63&r times. I'm not complaining about that math. | Os &6Jarros de Conserva&r transformam frutas e legumes em conservas em &64&r dias, e o valor de venda sobe mais de &63&r vezes. Não vou reclamar dessa conta.
+Having many running at once is worth the investment. I have a whole shelf of them and still think it's too few. | Ter vários funcionando ao mesmo tempo compensa o investimento. Eu tenho uma prateleira inteira e ainda acho pouco.
+
+= 6971F0B3FC26D411 leon
+The &6Oil Maker&r is an Artisan Machine that turns rough products into valuable artisanal oil. It's not a con, I checked the prices myself. | A &6Oil Maker&r é uma máquina de Artesã que transforma produto bruto em óleo artesanal, e isso vale bastante. Não é golpe, eu confiro os preços pessoalmente.
+Its best use is making &6Truffle Oil&r. Do the math, I already did it for you. | O melhor uso dela é fazer &6Banha de Trufa&r. Faz a conta, que eu já fiz por você.
+
+= 723A5C8DB06D8C36 leon
+Maybe it's time to open your first Cafe! I can already see the hungry crowd, and I know you'll complain about the hours. | Talvez seja hora de abrir o seu primeiro Café! Já imagino a fila de gente com fome, e sei que você vai reclamar do horário.
+The &6Cafe Manager&r gives you a place where customers come to eat. The menu is fully yours, so you serve whatever your farm does best. | O &6Cafe Manager&r cria um lugar onde os clientes vêm comer. O cardápio é todo seu, então você serve o que a sua fazenda faz de melhor.
+Items sold in your cafe are worth &650%% more&r, and fast service can bring up to &6 100%% more&r in tips. Your skills count too, so the time you put in pays off. I did that math before bed, for once. | Item vendido no café vale &650%% a mais&r, e atendimento rápido rende até &6 100%% a mais&r em gorjeta. Suas habilidades também entram na conta, então o tempo investido vale. Essa conta eu fiz antes de dormir, pela primeira vez.
+
+= 62129A6009E60E0F leon
+Wondering what you can put on your menu? I wondered that too. | Tá se perguntando o que dá para colocar no cardápio? Eu também me perguntei.
+In JEI/EMI's search bar, search for &6#cozycafe:menu_items&r and you'll see everything. If you want one type only, search for it directly: | Na barra de busca do JEI/EMI, pesquise &6#cozycafe:menu_items&r e veja tudo. Se quiser só um tipo, pesquise por ele:
+- &6#cozycafe:drink&r | - &6#cozycafe:drink&r
+- &6#cozycafe:main&r | - &6#cozycafe:main&r
+- &6#cozycafe:dessert&r | - &6#cozycafe:dessert&r
+
+= 7C30FC21953CF7D3 leon
+Main dishes in your &6cafe&r have to be plated before you serve them. I think that's overkill, but customers notice everything. | Prato principal no seu &6café&r tem que ser empratado antes de servir. Acho exagero, mas cliente repara em tudo.
+Plating happens in the &6Plating Station&r. | O empratamento acontece na &6Plating Station&r.
+Dishes that already come in a bowl don't need plating, so if you'd rather not wash dishes, pick those. | Prato que já vem na tigela não precisa de empratamento. Se você preferir não lavar louça, escolha esses.
+
+= 4F698E7353FD76F1 leon
+Batteries are needed to craft the &6Espresso Machine&r, which makes &6Espresso&r and &6Steamed Milk&r. Yes, a coffee machine runs on batteries. Don't ask me why. | Pilhas são necessárias para fabricar a &6Espresso Machine&r, que faz &6Espresso&r e &6Leite Vaporizado&r. Sim, máquina de café precisa de pilha. Não me pergunte por quê.
+Unlike the other Artisan Machines, drinks made with &6Espresso&r count as 🔱 Farmer products. Someday someone will explain that to me. | Diferente das outras máquinas de Artesã, as bebidas feitas com &6Espresso&r são produtos de 🔱 Fazendeiro. Um dia alguém vai me explicar isso.
+
+= 711AC0F5208316D5 leon
+The &6Mincer&r is a kitchen tool for grinding certain items down fine. Chopping, it isn't. | O &6Moedor&r é um utensílio de cozinha para triturar bem fino alguns itens. Cortar, ele não corta.
+When chopping can't get the job done, the Mincer is what you need. I broke a knife trying, so trust me on this one. | Quando cortar não dá conta do recado, o Moedor é o que você precisa. Eu já quebrei uma faca tentando, então acredite em mim.
+
+= 1AA78CF8A14DEE76 leon
+The &6Basic Shipping Bin&r is too simple to sell in bulk once your farm grows. | A &6Basic Shipping Bin&r é simples demais para vender em grande quantidade quando a fazenda cresce.
+The &6Smart Shipping Bin&r fixes a lot of selling trouble, like when there's no room left for the coins. It sells every 5 minutes, so you don't have to babysit it. | A &6Smart Shipping Bin&r resolve muitos problemas de venda, como quando não sobra espaço para as moedas. Ela vende a cada 5 minutos, então você não precisa ficar de olho.
+It deposits the coins straight into your bank account. No account, or the account is at its limit? It spits the coins out. You've been warned. | Ela deposita as moedas direto na sua conta no banco. Se você não tiver conta, ou se ela estiver no limite, ela cospe as moedas para fora. Já avisei.
+A &6Basket&r placed under the output face catches the coins. Put one there, unless you enjoy picking coins off the floor. | Um &6Cesto&r colocado embaixo da face de saída pega as moedas. Ponha um, a não ser que você goste de catar moeda no chão.
+
+= 79C92AEDE15E7E6D leon
+Crops can go into a &6Fermenting Jar&r to raise their value and nutrition. Nutrition is a detail, honestly. The value is what I care about. | As plantações podem ir para um &6Jarro de Fermentação&r, que aumenta o valor e a nutrição delas. A nutrição é detalhe. O valor é o que me importa.
+There are also a few handy farm recipes, like Froglights and Slime Blocks. I can't make those without checking JEI, so don't blame me. | Também existem algumas receitas úteis para a fazenda, como Froglights e Slime Blocks. Eu não faço essas sem consultar o JEI, então não me culpe.
+
+= 25569C0D687E6FA5 leon
+The &6Dehydrator&r dries fruits or vegetables in &61&r day. It's fast, but it doesn't pay as well as other methods. Rush jobs always cost you something. | O &6Dehydrator&r seca frutas ou legumes em &61&r dia. É rápido, mas não rende tanto quanto outros métodos. Pressa sempre custa alguma coisa.
+You buy the first one at my &6Market&r. The others can be crafted with &6Raisins&r, so you don't have to keep buying. | O primeiro você compra no meu &6Mercado&r. Os outros dá para fabricar com &6Raisins&r, então não precisa ficar comprando sempre.
+
+= 08CFE766C9645FC8 leon
+High quality items can bring in a huge profit, but they make automation and storage a pain. I complain about it constantly, and the money keeps coming in. | Item de alta qualidade pode render um lucro enorme, mas atrapalha a automação e o armazenamento. Eu reclamo disso o tempo todo, e o dinheiro continua entrando.
+The &6Quality Washer&r strips quality from the crops you put in and pushes them into the inventory below. Takes the pride out of a fruit, and the fruit never notices. | A &6Quality Washer&r tira a qualidade das plantações que entram nela e empurra os itens para o inventário de baixo. Tira o orgulho da fruta, e a fruta nem percebe.
+
+= 3C9A245CFCD5D8E8 leon
+Wines can be made from three fruits and even some vegetables in a &6Wine Keg&r. Wine's my favorite on the list, though I'm biased. | Vinhos podem ser feitos com três frutas e até alguns legumes em um &6Wine Keg&r. Vinho é o meu favorito da lista, mas eu sou suspeito.
+It takes its time, but it pays a lot more per fruit than preserving. Patience is the price. I think it's worth it. | O processo é demorado, mas rende bem mais por fruta do que fazer conservas. Paciência é o preço, e eu acho que vale.
+
+= 40AD1233DF08EBCC leon
+The &6Aging Cask&r ages items over long stretches and multiplies their selling value by &64&r. It's the best friend of anyone with patience. | O &6Aging Cask&r envelhece os itens por longos períodos e multiplica o valor de venda deles por &64&r. É o melhor amigo de quem tem paciência.
+Wine takes &610&r days to age. Beer, whisky and cheese take less time, and I'm not pretending that doesn't make me happy. | O vinho leva &610&r dias para envelhecer. Cerveja, uísque e queijo levam menos tempo, e não vou fingir que isso não me deixa feliz.
+
+= 506B32619EB8477F leon
+The &6Advanced Wine Keg&r makes winemaking more complicated, but a lot faster. It's a job for people who like trouble. | O &6Advanced Wine Keg&r faz vinho de um jeito mais complicado, mas bem mais rápido. É trabalho para quem gosta de encrenca.
+It makes wine far faster than the basic version, but it needs grape juice to speed up fermentation. The basic one is my favorite, out of pure laziness. | Ele produz vinho bem mais rápido que a versão básica, mas precisa de suco de uva para acelerar a fermentação. A básica é a minha favorita, por pura preguiça.
+&oIt can also be automated without Sparkstone. Even a lazy person can manage that.&r | &oDá para automatizar também, sem precisar de Sparkstone. Até um preguiçoso consegue.&r
+
+= 094497558E9DB19C leon
+&6Advanced Wine Kegs&r need juice, empty wine bottles, and their ingredients to work. Each wine asks for its own juice, and you'll find which one in the JEI recipe: hover over the bar in the middle. | Os &6Advanced Wine Kegs&r precisam de suco, garrafas de vinho vazias e dos ingredientes para funcionar. Cada vinho pede o seu suco, e você acha qual é na receita do JEI: passe o cursor sobre a barra do meio.
+Recipes can use these juices: | As receitas aceitam estes sucos:
+- &cRed&r/&aWhite&r grape juice | - &cSuco de Uva Vermelha&r/&aSuco de Uva Branca&r
+- &cCrimson&r/&aWarped&r grape juice | - &cSuco de Uva Carmesim&r/&aSuco de Uva Distorcida&r
+- &eApple Juice&r (made using an Apple Press) | - &eSuco de Maçã&r (feito na Prensa de Maçã)
+Juices go in the top left slot of the Fermentation Barrel. That's the slot I always forget, so don't feel bad. | Os sucos entram no slot de cima à esquerda do Barril de Fermentação. É o slot que eu sempre esqueço, então não se sinta mal.
+
+= 038D4A6A3CA1C015 leon
+The &6Pickling Can&r is a good way to pickle certain vegetables, and I'll admit it's efficient, which I don't say about much. | O &6Pickling Can&r é um jeito eficiente de fazer conserva de alguns legumes, e eu não costumo elogiar equipamento.
+It needs Salt Layers next to it, made in an &6Evaporator&r. In return it's faster than the other methods, so the salt is worth the trouble. | Ele precisa de Camadas de Sal Alpino vizinhas, produzidas por um &6Evaporator&r. Em troca, faz o trabalho mais rápido que outros métodos, então o sal compensa a dor de cabeça.
+High quality vegetables make high quality pickles, so don't waste your best carrots on it. | Legumes de alta qualidade rendem conservas de alta qualidade, então não desperdice as melhores cenouras.
+
+= 5384CAC9635C71E5 leon
+Grape juice in liquid form can go straight into Advanced Wine Kegs with the &6Juice Inserter&r. A machine that does the fetching for you, my kind of machine. | O suco de uva líquido pode ir direto para os Advanced Wine Kegs com o &6Juice Inserter&r. Uma máquina que faz o trabalho de buscar, do jeito que eu gosto.
+Pump liquids in and it keeps providing juice fluids, nonstop. I like a machine that doesn't need babysitting. | Bombeie líquidos para dentro e ele vai fornecer suco continuamente. Gosto de máquina que não precisa de babá, igual a mim.
+
+= 048655663A5A82FC leon
+The &6Market&r is the most essential supplier on your farm. Seeds, farming supplies and cooking supplies all come from here, from my counter. | O &6Mercado&r é o fornecedor mais essencial da sua fazenda. Sementes, insumos de plantio e de cozinha saem todos daqui, do meu balcão.
+I'm usually leaning by the &6market&r, a &6Shipping Bin&r or a stove. Standing there is already work. | Eu costumo ficar encostado no &6mercado&r, numa &6Caixa de Envio&r ou num fogão. Ficar ali já é trabalho.
+
+= 7B2AB58CA9C1C19B leon
+Thirsty? The &6Barkeeper&r sells nearly every dish and drink there is, plus multiplayer items, like &6Cameras&r and &6Easels&r. Don't ask me why a bar sells easels. | Com sede? O &6Taberneiro&r vende quase todo prato e bebida que existe, além de itens para multiplayer, como &6Câmeras&r e &6Cavaletes&r. Não me pergunte por que um bar vende cavalete.
+
+= 1FFF66E7B3DE1E6D leon
+Cook all dishes from &6Farm and Charm&r. Yes, all of them. I'll wait, and I'll be bored while I wait. | Cozinhe todos os pratos de &6Farm and Charm&r. Todos mesmo. Eu espero, e vou ficar entediado esperando.
+
+= 1280C34AE9A4EE7B leon
+Candlelight is next. Cook every dish from &6Let's Do: Candlelight&r, and I won't say it twice. | Agora é o &6Let's Do: Candlelight&r. Cozinhe todos os pratos dele, e não me faça repetir.
+
+= 7A159242A6B053C8 leon
+Bread isn't a hobby, it's a quest. Cook every dish from &6Let's Do: Bakery&r, and don't stop at the first loaf. | Pão não é hobby, é missão. Cozinhe todos os pratos de &6Let's Do: Bakery&r, e não pare no primeiro pão.
+
+= 44256671D7500BEA leon
+Four mods, four cookbooks, and no nap for me. Cook all dishes from &6Farmer's Delight&r, &6Crabber's Delight&r, &6Veggies's Delight&r and &6Vintage Delight&r. | Quatro mods, quatro livros de receita e eu sem soneca. Cozinhe todos os pratos de &6Farmer's Delight&r, &6Crabber's Delight&r, &6Veggies's Delight&r e &6Vintage Delight&r.
+
+= 22E91DAAE230FF19 leon
+Every winery starts in the vineyard. Plant grapevines on the lattices, then pick the &6Grapes&r once they're ripe. Yes, you'll have to wait. Wine doesn't make itself, I've tried. | Toda vinícola começa no parreiral. Plante videiras nas treliças e colha as &6Uvas&r quando estiverem maduras. Sim, vai ter que esperar. Vinho não se faz sozinho, eu já tentei.
+Grapes and fruit come from the fields, so the &6Winemaker&r works best next to a &6Farmer&r. I won't argue with that one. | Uvas e frutas vêm da lavoura, então o &6Dono de Vinícola&r rende mais ao lado de um &6Fazendeiro&r. Nisso eu não discuto.
+
+= 485072AF01F49763 leon
+Press the grapes into juice, then let it ferment in the &6Fermentation Barrel&r with an empty bottle. Easy, but it still takes a while, so grab a snack. | Esprema as uvas até virar suco e deixe fermentar no &6Barril de Fermentação&r junto com uma garrafa vazia. É fácil, mas leva um tempo, então pegue um lanche.
+Each &6Vinery&r wine recipe asks for different grapes and ingredients, so check the recipe before you start. I learned that the hard way. | Cada receita de vinho do &6Vinery&r pede uvas e ingredientes diferentes, então confira a receita antes de começar. Eu aprendi isso do jeito difícil.
+
+= 5B1F0A3C7D2E4F64 leon
+Sign the &6Winemaker&r contract by clicking the button. It's the first quest in its line, so &c&leverything after it stays locked until you sign.&r You follow &6a single profession&r, unless you buy more slots at the &6Guild&r. Read the fine print, I did. | Assine o contrato de &6Dono de Vinícola&r clicando no botão. Ele é a primeira missão da linha, então &c&ltudo depois dele fica trancado até você assinar.&r Você segue &6uma profissão só&r, a não ser que compre mais vagas na &6Guilda&r. Leia as letras miúdas, eu li.
+The &6Winemaking&r skill tree earns &a50%% more experience&r. The &6Specialty&r skills of every tree follow the Winemaker trade too: better quality wine, extra bottles when winemaking, and extra grapes from the vines. Grapes are the part I like most. | A árvore de &6Vinicultura&r ganha &a50%% a mais de experiência&r. As &6Especialidades&r de todas as árvores também seguem o ofício de Dono de Vinícola: vinhos de mais qualidade, garrafas extras na vinicultura e uvas extras das videiras. Uva é a parte que eu mais curto.
+In the &6Mercantile&r tree, &6Haggle&r makes shops sell these cheaper: grape seeds from the Wandering Winemaker and the &6Vintner&r's goods. Bargaining is my specialty, so trust me on this. | Na árvore &6Mercantil&r, a &6Pechincha&r faz as lojas venderem mais barato: as sementes de uva do Dono de Vinícola Errante e os produtos do &6Vintner&r. Negociar é comigo, pode confiar.
+Once you sign, your &6Phone&r gets a new contact, the &6Vintner&r: grape seeds and fresh grapes of the season. Less running around for supplies, which is good for your health. | Assinado o contrato, o seu &6Telefone&r ganha um contato novo, o &6Vintner&r: sementes de uva e uvas frescas da estação. Menos correria atrás de insumos, que é bom para a sua saúde.
+The contract also brings its own &6talent&r: wine in the machines you fill may age one extra day, and it grows with &6Specialty I and II&r. Whatever you make gets signed and &asells for more&r. The &6Bounty Board&r shows what's in demand this week, so check it before you brew. | O contrato traz ainda um &6talento&r próprio: o vinho das máquinas que você abastece pode envelhecer um dia a mais, e ele cresce com as &6Especialidades I e II&r. O que você faz sai assinado e &avende melhor&r. O &6Quadro de Recompensas&r mostra o que está em alta na semana, então confira antes de engarrafar.
+
+= 395579558A43E479 leon
+Bottle your first wine, then sell it in the &6Shipping Bin&r. Wines do very well there, I've watched the numbers. | Engarrafe o seu primeiro vinho e venda na &6Caixa de Envio&r. Vinho vai muito bem ali, eu já acompanhei os números.
+Keep a few bottles, because some wines get better with time. Which ones? Find out yourself, I'm not your recipe book. | Guarde algumas garrafas, porque alguns vinhos ficam melhores com o tempo. Quais? Descubra sozinho, eu não sou o seu livro de receitas.
+
+= 4AB1091C7A14C042 leon
+The &6Wine Keg&r turns fruit into wine with no juice needed, which is my kind of recipe. | O &6Barril de Vinho&r transforma frutas em vinho sem precisar de suco. Essa é a receita do meu gosto.
+Each bottle you take out of the keg gives experience in the &6Winemaking&r skill tree. I'm not bragging, I'm just being helpful. | Cada garrafa tirada do barril rende experiência na árvore de &6Vinicultura&r. Não estou me gabando, estou só sendo útil.
+
+= 67561B36311854CB leon
+The &6Aging Cask&r ages wines and other goods and greatly raises their value. Build a cellar and let time do the rest. | O &6Barril de Envelhecimento&r envelhece vinhos e outros produtos, e o valor deles sobe muito. Monte uma adega e deixe o tempo trabalhar por você, que é o único funcionário que não reclama.
+
+= 067A0D952D78E540 leon
+Keep 16 bottles of wine in stock, sixteen, not fifteen. | Tenha 16 garrafas de vinho guardadas. Dezesseis, não quinze.
+A full cellar means money for the whole season, guaranteed. I'd know, I hoard wine like a squirrel with nuts. | Adega cheia é dinheiro garantido para a estação inteira. Eu sei, guardo vinho igual esquilo guarda noz.
+
+= 7564EAD68EED5C46 leon
+The &6Ancient Cask&r makes the rarest and most expensive drinks in the valley. Nothing else around here is that fancy, and that's a warning. | O &6Barril Ancestral&r produz as bebidas mais raras e caras do vale. Nada por aqui é tão chique, e isso já é um aviso.
+You need the &6Ancient Aging&r skill from the &6Farming&r skill tree first. Don't let the name fool you, it's for later. | Você precisa da habilidade &6Ancient Aging&r da árvore de &6Farming&r antes. Não se deixe enganar pelo nome: é coisa para mais tarde.
+
+= 3BBAD726303D346F leon
+Every kitchen starts at the &6Cutting Board&r. Place an ingredient on it and cut it with a knife, slowly, the way your grandma would. | Toda cozinha começa na &6Tábua de Corte&r. Coloque um ingrediente nela e corte com uma faca, devagar, do jeito que a sua avó faria.
+Each cut gives experience in the &6Cooking&r skill tree, so every onion you chop is also homework. | Cada corte rende experiência na árvore de &6Culinária&r. Cada cebola picada também é lição de casa.
+
+= 7054C737873985E4 leon
+The &6Cooking Pot&r cooks meals with several ingredients. Set it over a heat source and keep your distance, ideally without burning the kitchen. | A &6Panela&r cozinha refeições com vários ingredientes. Coloque-a sobre uma fonte de calor e saia de perto, de preferência sem queimar a cozinha.
+Ingredients come from the fields, the ranch and the sea, so the &6Cook&r fits any farm. I've never met a farm with nothing to cook. | Ingredientes vêm da lavoura, do rancho e do mar, por isso o &6Cozinheiro&r cabe em qualquer fazenda. Nunca vi fazenda sem nada para cozinhar.
+
+= 5B1F0A3C7D2E4F65 leon
+Sign the &6Cook&r contract by clicking the button. It's the first quest in its line, so &c&leverything after it stays locked until you sign.&r You follow &6a single profession&r, unless you buy more slots at the &6Guild&r. Read the fine print, I did. | Assine o contrato de &6Cozinheiro&r clicando no botão. Ele é a primeira missão da linha, então &c&ltudo depois dele fica trancado até você assinar.&r Você segue &6uma profissão só&r, a não ser que compre mais vagas na &6Guilda&r. Leia as letras miúdas, eu li.
+The &6Cooking&r skill tree earns &a50%% more experience&r. The &6Specialty&r skills of every tree follow the Cook trade too: higher quality crops (the slow growing ones most of all), animal products, fish and wine, twin babies and extra dishes from the Cooking Pot. Every dish you make for the first time pays its &6sell value in coins&r and gives &6Cooking&r experience, so cook something new today. | A árvore de &6Culinária&r ganha &a50%% a mais de experiência&r. As &6Especialidades&r de todas as árvores também seguem o ofício de Cozinheiro: produtos de mais qualidade na lavoura (sobretudo nas plantas de crescimento lento), na criação, na pesca e no vinho, filhotes gêmeos e pratos extras na Panela. Cada prato que você faz pela primeira vez paga o &6valor de venda dele em moedas&r e dá experiência em &6Culinária&r, então cozinhe algo novo hoje.
+In the &6Mercantile&r tree, &6Haggle&r makes shops sell these cheaper: sugar, salt, bottles, lunchboxes, cookbooks, Miracle Potions and the &6Grocer&r's goods. | Na árvore &6Mercantil&r, a &6Pechincha&r faz as lojas venderem mais barato: açúcar, sal, garrafas, marmitas, livros de receita, Poções Milagrosas e os produtos do &6Grocer&r. Barato é sempre bom, principalmente para quem gasta demais.
+Once you sign, your &6Phone&r gets a new contact, the &6Grocer&r: season produce like the one at my &6Market&r, dairy, flour and meat. Less time chasing supplies, more time cooking. | Assinado o contrato, o seu &6Telefone&r ganha um contato novo, o &6Grocer&r: produtos da estação, como os do meu &6Mercado&r, laticínios, farinha e carnes. Menos tempo correndo atrás de insumos, mais tempo cozinhando.
+The contract also brings its own &6talent&r: the good effects of your dishes last longer for whoever eats them. It grows with &6Specialty I and II&r. Whatever you make gets signed and &asells for more&r, and the &6Bounty Board&r shows what's in demand this week. | O contrato traz ainda um &6talento&r próprio: os efeitos bons dos seus pratos duram mais para quem comer. Ele cresce com as &6Especialidades I e II&r. O que você faz sai assinado e &avende melhor&r, e o &6Quadro de Recompensas&r mostra o que está em alta na semana.
+
+= 77F3B2AD2F373995 leon
+Cook 4 dishes, fine, go ahead. Finished dishes are worth far more than their separate ingredients, which is why I keep bugging you about it. | Cozinhe 4 pratos, tá bom, pode ir. Prato pronto vale bem mais que os ingredientes separados, e por isso fico no seu pé.
+Eating a variety of dishes also helps with the &6Spice of Life&r. Mix it up, don't eat the same stew forever. | Comer pratos variados também ajuda no &6Spice of Life&r. Muda o cardápio, não fique só com a mesma sopa para sempre.
+
+= 596C020E3951F2F1 leon
+The &6Skillet&r cooks ingredients one by one, in your hand or over a fire. | A &6Frigideira&r cozinha os ingredientes um por um, na mão ou sobre o fogo. Eu prefiro ela quando a fogueira já está acesa.
+Great for cooking meat and fish in the middle of a work day, when nobody has time for ceremony. | Ótima para carnes e peixes no meio do expediente, quando ninguém tem tempo para cerimônia.
+
+= 48AE3ECA47A7A52B leon
+In your cafe, &6main dishes&r must go through the &6Plating Station&r before serving. | No seu café, os &6pratos principais&r precisam passar pela &6Estação de Empratamento&r antes de servir. Cliente também come com os olhos, capricha.
+Dishes that already come in a bowl do not need a plate, if you prefer not washing dishes! | Pratos que já vêm na tigela não precisam de prato. Ótimo para quem, como eu, odeia lavar louça!
+
+= 63B8857324997ED2 leon
+With the &6Cafe Manager&r, villagers visit your cafe and pay for dishes. | Com o &6Cafe Manager&r, os moradores visitam o seu café e pagam pelos pratos. Sim, eles pagam de verdade, não pense que é de graça.
+Items sold in your cafe are worth &650%% more&r, and fast service earns up to &6100%% more&r in tips. It is the &6Cook&r's way to make money every day. | Itens vendidos no seu café valem &650%% a mais&r, e atendimento rápido rende até &6100%% a mais&r em gorjetas. É assim que o &6Cozinheiro&r ganha dinheiro todo dia, então não deixe a fila crescer.
+No time to grow and raise everything? Call the &6Grocer&r on your &6Phone&r: it sells produce of the season, dairy, flour and meat, so you can focus on cooking and serving. | Sem tempo para plantar e criar tudo? Ligue para o &6Grocer&r pelo seu &6Telefone&r: ele vende produtos da estação, laticínios, farinha e carnes, para você focar em cozinhar e atender.
+
+= 73A85902CE35A43A caroline
+&66&r main tiers of &6Coins&r. Each one can be crafted up or down from the tier before it. Learn the values: | São &66&r níveis principais de &6Moedas&r. Cada um pode ser fabricado a partir do nível anterior, para cima ou para baixo. Aprenda os valores:
+- Copper (&61&r) | - Cobre (&61&r)
+- Zinc (&68&r) | - Zinco (&68&r)
+- Iron (&616&r) | - Ferro (&616&r)
+- Brass (&664&r) | - Latão (&664&r)
+- Gold (&6512&r) | - Ouro (&6512&r)
+- Iridium (&64096&r) | - Irídio (&64096&r)
+I check the change. Always. | Eu confiro o troco. Sempre.
+
+= 77E2AE3656E32182 caroline
+Coins scattered in random chests. I have seen it, and I would rather forget it. The &6Bank Terminal&r is an ATM, and it keeps your coins safe. | Moedas espalhadas em baús aleatórios. Já vi isso, e preferia esquecer. O &6Terminal Bancário&r é um caixa eletrônico e guarda suas moedas com segurança.
+Your money can be reached from any other Bank Terminal, like an Ender Chest. | Seu dinheiro fica acessível em qualquer outro Terminal Bancário, como num Baú do Ender.
+Buy it from me, the &6Banker&r. I do not give discounts. | Compre comigo, a &6Banqueira&r. Não dou desconto.
+
+= 1F0231C09608265D caroline
+You may share a bank account with your friends in multiplayer. Shared money requires order, so follow the steps exactly. | No multiplayer, você pode dividir uma conta bancária com seus amigos. Dinheiro compartilhado exige ordem, então siga os passos à risca.
+Purchase a &6Blaze Banker&r and a &6White ID Card&r + &6White Card&r for each player from the &6Banker&r villager. Each player must right click to bind the ID card and add it to the Blaze Banker. | Compre um &6Blaze Banker&r e um &6Cartão de Identidade Branco&r + &6Cartão Branco&r para cada jogador comigo, a &6Banqueira&r. Cada jogador deve clicar com o botão direito para vincular o cartão de identidade e adicioná-lo ao Blaze Banker.
+Finally, place &6White Card&r into the bottom left slot of the Blaze Banker to bind it. You can then access the account by right clicking a &6Bank Terminal&r with the card. | Por fim, coloque o &6Cartão Branco&r no slot inferior esquerdo do Blaze Banker para vinculá-lo. Depois, acesse a conta clicando com o botão direito em um &6Terminal Bancário&r com o cartão. Não perca o cartão.
+Placing the White Card in your curio slot will allow you to purchase items from villagers using shared funds. | Ao colocar o Cartão Branco no slot de curio, você pode comprar itens dos moradores usando o dinheiro compartilhado.
+
+= 23C02B36014CC450 caroline
+Crossing the whole town for a single purchase is a waste of time, and time is money. | Atravessar a cidade inteira por uma única compra é desperdício de tempo, e tempo é dinheiro.
+Use the &6Phone&r. Right click it and select which villager to trade with. Some shops can only be reached over the phone. | Use o &6Telefone&r. Clique com o botão direito nele e escolha com qual morador negociar. Algumas lojas só atendem por telefone.
+I sell it. I am the &6Banker&r, after all. | Quem vende sou eu. Sou a &6Banqueira&r, afinal.
+
+= 4DB169DA4B4CCFBA caroline
+I am the &6Banker&r. I sell the tools that make managing your money significantly easier. From what I have heard, you need them. | Eu sou a &6Banqueira&r. Vendo as ferramentas que tornam a gestão do seu dinheiro bem mais fácil. Pelo que ouvi dizer, você precisa delas.
+My invitation is sold at the &6Market&r, so invite Leon first. If he is awake. | O meu convite é vendido no &6Mercado&r, então convide o Leon primeiro. Se ele estiver acordado.
+
+= 5B6FD08D6063D6AA caroline
+Bundles are the first large goal of the pack. They require certain items to be submitted, giving small rewards for each bundle, and large rewards when all bundles are completed. | Os pacotes são o primeiro grande objetivo do pack. Eles pedem certos itens, dão pequenas recompensas a cada pacote e recompensas grandes quando todos forem concluídos. Prazo não há. Desculpa também não.
+The most important right now is: | O mais importante agora é:
+link: The Spring Crops Bundle (Click Me) | Pacote de Colheitas da Primavera (Clique aqui)
+Consisting of products that can grow on your farm. | Formado por produtos que podem crescer na sua fazenda. A terra você já tem. O resto é trabalho.
+
+= 44A512703C4A9990 caroline
+By now, your farm should have enough tools to make a steady income. Your next step should be unlocking the Skull Cavern. | Até aqui, sua fazenda já deve ter ferramentas suficientes para render uma renda estável. Seu próximo passo deve ser desbloquear a Caverna do Crânio. Não adie.
+link: Complete the Vault (Click Me) | Complete o Cofre (Clique aqui)
+The rewards on their own will make up for the cost. | As recompensas, sozinhas, pagam o custo. Não estou exagerando, eu conferi as contas.
+
+= 527F7721ED60868C caroline
+There are 3 advanced tiers of &6Coins&r. The first two can be crafted up or down from the previous one. &dPrismatic Coins&r must be traded with &6Bankers&r, which means me. | Existem 3 níveis avançados de &6Moedas&r. Os dois primeiros podem ser fabricados a partir do nível anterior, para cima ou para baixo. &dMoedas Prismáticas&r precisam ser trocadas com uma &6Banqueira&r, ou seja, comigo.
+These are their values: | Estes são os valores:
+- Neptunium (&632,768&r) | - Netúnio (&632,768&r)
+- Ancient (&6262,144&r) | - Ancestral (&6262,144&r)
+- Prismatic (&616,252,928&r) | - Prismático (&616,252,928&r)
+These coins are needed for very late game items. Don't expect to need them anytime soon. | Essas moedas são necessárias para itens do fim do jogo. Não espere precisar delas tão cedo, e nem pense em pedir desconto.
+
+= 4633C0427ACA18D3 caroline
+I sell management tools to make your finances easier to handle. I am the &6Banker&r, not a lender. Do not confuse the two. | Eu vendo ferramentas de gestão para facilitar suas finanças. Sou a &6Banqueira&r, não empresto dinheiro. Não confunda.
+I remain beside the &6Bank Terminal&r, a vendor or a safe. Money should not be left unattended. | Permaneço ao lado do &6Terminal Bancário&r, de um vendedor automático ou de um cofre. Dinheiro não se deixa sozinho.
+
+= 33338792EF0994BD caroline
+Some villagers only answer the phone. I, the &6Banker&r, can put you through to them, and to anyone else you have unlocked. | Alguns moradores só atendem por telefone. Eu, a &6Banqueira&r, faço a ligação com eles, e com qualquer outro que você já tenha desbloqueado.
+Be brief. The line is mine. | Seja breve. A linha é minha.
+
+= 0A1FA99B227284C7 caroline
+Sixteen million coins. 16. The &6Golden Clock&r is one of the most excruciatingly and unnecessarily expensive items there is. I approve of it. | São 16 milhões de moedas. O &6Relógio Dourado&r é um dos itens mais dolorosa e desnecessariamente caros que existem. Eu aprovo.
+It randomly progresses every artisan machine in the 5x5x5 area centered around it. | Ele faz avançar, de forma aleatória, todas as máquinas artesanais na área de 5x5x5 em volta dele.
+You hardly need the money at this point. I have seen your balance. It is... respectable. | A esta altura, você nem precisa do dinheiro. Eu vi o seu saldo. É... respeitável.
+
+= 4B9634D942E590AB caroline
+Purchasing the Vault gives you a &6Skull Cavern Teleporter&r, your gateway to obtaining &dPrismatic Shards&r. | Comprar o Cofre lhe dá um &6Teletransportador da Caverna do Crânio&r, sua porta de entrada para obter &dEstilhaços Prismáticos&r.
+Place it down and right click to enter, but be sure to come prepared! Mobs in the Skull Cavern have twice as much health and damage... | Coloque-o no chão e clique com o botão direito para entrar, mas venha preparado! Os monstros da Caverna do Crânio têm o dobro de vida e de dano... Não diga que não avisei.
+&oThe &6Skull Cavern Teleporter&r&o can also be bought from the &6Guild&r&o if it is lost somehow.&r | &oO &6Teletransportador da Caverna do Crânio&r&o também pode ser comprado na &6Guilda&r&o se for perdido de algum jeito.&r
+
+= 7B2EB2B56F155E49 wise_oak
+You drill into an oak, hang a bucket on it and call what drips out &6Oak Resin&r. I call it family, Soft One. | Você fura um carvalho, pendura um balde e chama o que pinga de &6Resina de Carvalho&r. Eu chamo de família, Ser Mole.
+You use it to seal the things that hold your fluids. My cousins bleed so that your pipes do not. | Ela serve de vedante em muitos dos itens que lidam com fluidos. Meus primos vazam para que os seus canos não vazem.
+
+= 0C5EB5F66FB04A29 wise_oak
+Not every mushroom bows to your &6Mushroom Soil&r, Soft One. The stubborn ones ask for the power of the &6Mossberry&r, which makes the &6Mushroom Log&r. | Nem todo cogumelo se rende ao seu &6Solo Rico em Cogumelos&r, Ser Mole. Os teimosos pedem o poder da &6Mossberry&r, que serve para fazer o &6Mushroom Log&r.
+It draws from the trees around it, and every 4 days it forms different mushrooms, depending on which of my brothers stand nearby. | Ele puxa a força das árvores em volta e, a cada 4 dias, forma cogumelos diferentes, conforme quais dos meus irmãos estão por perto.
+The more trees nearby, the more they affect the quantity and the quality. For once, leaving the axe at home pays off. | O número de árvores próximas muda a quantidade e a qualidade. Pela primeira vez, deixar o machado em casa dá lucro.
+

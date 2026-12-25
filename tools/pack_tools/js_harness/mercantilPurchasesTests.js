@@ -47,3 +47,16 @@ var m3 = shopMenu('ThinShopMenu');
 P.containerMenu = m3; m3.selected = offer('minecraft:apple', 1, 4);
 tick(); give('minecraft:apple', 1); tick(); give('minecraft:apple', 1); tick(); give('minecraft:apple', 1); tick(); give('minecraft:apple', 1); tick();
 check('four 4-spur buys equal one 16-spur buy: 8 XP (got ' + xp() + ')', xp() === 8);
+
+// The villager who runs the shop remembers the purchase: the portrait on the shop tells who it is.
+check('shops without a villager are not remembered (got ' + REMEMBERED + ')', REMEMBERED.length === 0);
+var m4 = shopMenu();
+P.containerMenu = m4; m4.texture = 'dialog:textures/portraits/trader'; m4.selected = offer('minecraft:apple', 1, 0);
+var before = xp();
+tick(); tick(); check('looking is not buying', REMEMBERED.length === 0);
+give('minecraft:apple', 1); tick();
+check('barter is remembered, without XP (got ' + REMEMBERED + ')', REMEMBERED.join() === 'trader bought minecraft:apple' && xp() === before);
+m4.selected = offer('numismatics:crown', 1, 512); tick(); give('numismatics:crown', 1); tick();
+check('coin exchange is not remembered', REMEMBERED.length === 1);
+m4.selected = offer('minecraft:apple', 1, 40); tick(); give('minecraft:apple', 1); tick();
+check('paid purchase is remembered and gives XP', REMEMBERED.length === 2 && xp() > before);

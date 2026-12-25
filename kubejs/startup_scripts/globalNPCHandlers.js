@@ -107,6 +107,7 @@ const UNIVERSAL_LOVED = [
     "crabbersdelight:pearl_block"
 ]
 
+// What the relationship tips promise (relationshipTips.js) has to match this table.
 const villagerSpecificGifts = new Map([
     ["shepherd", {
         loved: ["society:mossberry", "society:spider_silk", "society:mocha", "society:dirty_chai", "society:merino_wool"],
@@ -117,7 +118,7 @@ const villagerSpecificGifts = new Map([
     }],
     ["banker", {
         loved: ["society:legendary_ink", "wildernature:bison_horn", "candlelight:beef_wellington", "society:aged_goat_cheese_block", "meadow:goat_cheese_wheel"],
-        liked: ["society:truffle_oil", "meadow:goat_cheese_slice", "society:mystic_syrup", "windswept:goat_stew", "society:ancient_vespertine"],
+        liked: ["society:truffle_oil", "meadow:goat_cheese_slice", "society:mystic_syrup", "windswept:goat_stew", "society:ancient_vespertine", "#society:goat_products"],
         neutral: ["#society:dish"],
         disliked: ["#society:farmer_product"],
         hated: ["society:energy_drink", "supplementaries:candy"],
@@ -148,11 +149,11 @@ const villagerSpecificGifts = new Map([
         liked: ["society:tubasmoke_stick", "society:energy_drink", "supplementaries:antique_ink", "farmersrespite:coffee", "untitledduckmod:duck_feather"],
         neutral: [],
         disliked: [],
-        hated: ["herbalbrews:milk_coffee", "society:death_liquid"],
+        hated: ["herbalbrews:milk_coffee", "society:death_liquid", "#minecraft:fishes"],
     }],
     ["librarian", {
-        loved: ["#society:clothing"],
-        liked: ["supplementaries:antique_ink", "#society:dish", "society:prismatic_shard", "kaleidoscope_cookery:oolong", "society:sunlit_pearl", "vinery:jellie_wine", "society:bowl_of_soul"],
+        loved: ["#society:clothing", "society:fine_wool", "society:merino_wool", "society:aged_sheep_cheese_block", "society:double_aged_sheep_cheese_block"],
+        liked: ["supplementaries:antique_ink", "#society:dish", "society:prismatic_shard", "kaleidoscope_cookery:oolong", "society:sunlit_pearl", "vinery:jellie_wine", "society:bowl_of_soul", "#society:sheep_products"],
         neutral: ["minecraft:rabbit_foot", "crabbersdelight:pearl_block"],
         disliked: ["#vinery:red_wine", "#vinery:white_wine"],
         hated: ["society:tubasmoke_stick", "society:tubasmoke_carton"],
@@ -188,14 +189,18 @@ const includesItemOrHasTag = (array, item) => {
     return result;
 }
 
+// An item named in the table beats a broad tag: Tubasmoke is also a #society:dish, but Veronica hates it.
+// Among tags, hated comes before neutral, so a fish that is also a farmer product is still a fish.
+const GIFT_REACTION_ORDER = ["loved", "liked", "hated", "neutral", "disliked"];
+
 global.getVillagerGiftResult = (npcId, gift) => {
     const giftDefs = villagerSpecificGifts.get(npcId)
+    let byItem, byTag;
     if (giftDefs) {
-        if (includesItemOrHasTag(giftDefs.loved, gift)) return "loved";
-        if (includesItemOrHasTag(giftDefs.liked, gift)) return "liked";
-        if (includesItemOrHasTag(giftDefs.neutral, gift)) return "neutral";
-        if (includesItemOrHasTag(giftDefs.disliked, gift)) return "disliked";
-        if (includesItemOrHasTag(giftDefs.hated, gift)) return "hated";
+        byItem = GIFT_REACTION_ORDER.find((reaction) => giftDefs[reaction].some((entry) => entry.equals(gift)));
+        if (byItem) return byItem;
+        byTag = GIFT_REACTION_ORDER.find((reaction) => includesItemOrHasTag(giftDefs[reaction], gift));
+        if (byTag) return byTag;
     }
     if (includesItemOrHasTag(UNIVERSAL_HATED, gift)) return "hated";
     if (includesItemOrHasTag(UNIVERSAL_DISLIKED, gift)) return "disliked";
@@ -203,3 +208,25 @@ global.getVillagerGiftResult = (npcId, gift) => {
     if (includesItemOrHasTag(UNIVERSAL_LOVED, gift)) return "loved";
     return "neutral"
 }
+
+// Keeps the last thing the player did with a villager, for server_scripts/npcs/villagerChat.js to bring up.
+// kind: "bought", "visit" or a gift reaction. stack: the item bought or given, read before it is used up.
+const VILLAGER_GIFT_MEMORY = { loved: "gift", liked: "gift", neutral: "meh", disliked: "bad", hated: "bad" };
+const $VillagerMemorySerializer = Java.loadClass("net.minecraft.network.chat.Component$Serializer");
+
+global.rememberVillager = (player, npcId, kind, stack) => {
+    const slot = VILLAGER_GIFT_MEMORY[kind] || kind;
+    let data, memory;
+    if (!global.villagerTalks.recent[npcId]) return; // the wise oak does not chat
+    try {
+        data = player.persistentData.getCompound("villagerChat");
+        memory = data.getCompound(`recent_${npcId}`);
+        memory.putInt(`${slot}_day`, global.getDay(player.level));
+        if (stack) memory.putString(`${slot}_item`, $VillagerMemorySerializer.toJson(stack.getHoverName(), player.server.registryAccess()));
+        data.put(`recent_${npcId}`, memory);
+        player.persistentData.put("villagerChat", data);
+        console.info(`[villagerChat] ${player.username}: ${npcId} remembers ${slot}`);
+    } catch (err) {
+        console.error(`[villagerChat] could not remember ${kind} for ${npcId}: ${err}`);
+    }
+};

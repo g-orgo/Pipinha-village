@@ -22,8 +22,8 @@ narrator:0
 particles:0
 reducedDebugInfo:false
 renderClouds:"false"
-renderDistance:12
-simulationDistance:14
+renderDistance:16
+simulationDistance:20
 screenEffectScale:1.0
 soundDevice:""
 autoJump:false
@@ -188,7 +188,6 @@ key_key.refinedstorage.clear_crafting_grid_matrix_to_inventory:key.keyboard.unkn
 key_key.refinedstorage.open_wireless_grid:key.keyboard.unknown
 key_key.refinedstorage.open_portable_grid:key.keyboard.unknown
 key_key.refinedstorage.open_wireless_autocrafting_monitor:key.keyboard.unknown
-key_accessories.key.open_accessories_screen:key.keyboard.h
 key_key.libtooltips.expand:key.keyboard.left.shift
 key_key.toms_storage.open_terminal:key.keyboard.e
 key_key.togglecleanview:key.keyboard.unknown
@@ -333,7 +332,7 @@ key_key.stardew_fishing.minigame_button:key.mouse.left
 key_simulated.keyinfo.rotate_mode:key.keyboard.tab
 key_simulated.keyinfo.scroll_up:key.keyboard.unknown
 key_simulated.keyinfo.scroll_down:key.keyboard.unknown
-key_key.relics.active_abilities_list:key.keyboard.left.alt
+key_key.relics.active_abilities_list:key.keyboard.unknown
 key_key.relics.research_relic:key.keyboard.left.shift
 key_railways.keyinfo.bogey_menu:key.keyboard.left.alt
 key_railways.keyinfo.cycle_menu:key.keyboard.left.alt
@@ -428,6 +427,7 @@ key_key.jade.show_recipes:key.keyboard.keypad.3
 key_key.jade.show_uses:key.keyboard.keypad.4
 key_key.jade.narrate:key.keyboard.keypad.5
 key_key.jade.show_details:key.keyboard.left.shift
+key_key.pipinha_curiosfix.curio_wheel:key.keyboard.left.alt
 key_key.parcool.fast_move:key.keyboard.left.control
 key_key.parcool.crawl:key.keyboard.c
 key_key.parcool.hang:key.mouse.right
@@ -478,11 +478,11 @@ key_key.punchy_moves.emote.hello:key.keyboard.unknown
 key_key.punchy_moves.emote.hello_b:key.keyboard.unknown
 key_key.punchy_moves.emote.cool_emote:key.keyboard.unknown
 key_key.punchy_moves.emote.shuuba_dance:key.keyboard.unknown
-soundCategory_master:0.5055187637969095
-soundCategory_music:0.10328638497652576
+soundCategory_master:1.0
+soundCategory_music:0.3028169014084507
 soundCategory_record:0.307511737089202
 soundCategory_weather:0.5023474178403756
-soundCategory_block:1.0
+soundCategory_block:0.6079812206572769
 soundCategory_hostile:0.25704225352112675
 soundCategory_neutral:0.1056338028169014
 soundCategory_player:0.5
@@ -496,4 +496,4 @@ modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
 musicToast:"never"
-musicFrequency:"DEFAULT"
+musicFrequency:"FREQUENT"

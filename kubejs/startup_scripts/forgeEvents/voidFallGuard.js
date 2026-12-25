@@ -7,6 +7,7 @@ console.info("[SOCIETY] voidFallGuard.js loaded");
 // - a tamed animal hurt by the void below the world takes no damage and is reported to
 //   global.runtime.voidFallOnPet (voidFall.js), which brings it back on the next server tick.
 //   Wild mobs die as in vanilla.
+// - the same goes for the villagers (Easy NPC humanoids), which go back to their villager home.
 // - after the teleport (VOID_FALL_GUARD_TAG on the player) the landing does no damage.
 //
 // Startup scripts share one scope: names carry the VOID_FALL_GUARD / voidFallGuard prefix
@@ -16,6 +17,7 @@ var VOID_FALL_GUARD_PRIORITY = Java.loadClass("net.neoforged.bus.api.EventPriori
 var VOID_FALL_GUARD_VOID = Java.loadClass("net.minecraft.world.damagesource.DamageTypes").FELL_OUT_OF_WORLD;
 var VOID_FALL_GUARD_FALL = Java.loadClass("net.minecraft.tags.DamageTypeTags").IS_FALL;
 var VOID_FALL_GUARD_TAMEABLE = Java.loadClass("com.evandev.redomesticate.util.TameableUtils");
+var VOID_FALL_GUARD_NPCS = ["easy_npc:humanoid", "easy_npc:humanoid_slim"];
 var VOID_FALL_GUARD_HORSE = Java.loadClass("net.minecraft.world.entity.animal.horse.AbstractHorse");
 var voidFallGuardFailed = false;
 
@@ -34,10 +36,11 @@ function voidFallGuardIsTamed(entity) {
     || (entity instanceof VOID_FALL_GUARD_HORSE && entity.isTamed());
 }
 
-// True when voidFall.js will take care of the animal.
+// True when voidFall.js will take care of the animal or villager.
 function voidFallGuardPet(entity) {
   if (entity == null || entity.level.isClientSide() || entity.y >= entity.level.getMinBuildHeight()) return false;
-  if (!voidFallGuardIsTamed(entity) || !global.runtime || !global.runtime.voidFallOnPet) return false;
+  if (VOID_FALL_GUARD_NPCS.indexOf(String(entity.type)) < 0 && !voidFallGuardIsTamed(entity)) return false;
+  if (!global.runtime || !global.runtime.voidFallOnPet) return false;
   global.runtime.voidFallOnPet(entity);
   return true;
 }

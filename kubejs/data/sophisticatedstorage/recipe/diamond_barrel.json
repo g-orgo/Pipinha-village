@@ -1,1 +1,22 @@
-{"neoforge:conditions": [{"type": "neoforge:false"}]}
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:diamond_barrel"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "society:diamond_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "sophisticatedstorage:gold_barrel"
+  },
+  "addition": {
+    "item": "minecraft:diamond_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:diamond_barrel"
+  }
+}

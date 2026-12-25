@@ -79,21 +79,14 @@
 				id: "supplementaries:present_purple"
 			}
 			id: "3889A9F0A1CF45FF"
-			rewards: [
-				{
-					id: "4897B3F9C4577A1D"
-					item: {
-						count: 1
-						id: "extractinator:extractinator"
-					}
-					type: "item"
+			rewards: [{
+				id: "4897B3F9C4577A1D"
+				item: {
+					count: 1
+					id: "extractinator:extractinator"
 				}
-				{
-					id: "3EA0314837EC1C3E"
-					table_id: 5512012573742825763L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			shape: "none"
 			tasks: [
 				{
@@ -125,27 +118,15 @@
 				id: "supplementaries:present_light_blue"
 			}
 			id: "52A3D52D6251EDB6"
-			rewards: [
-				{
-					count: 5
-					id: "13E35DB7EB1B7401"
-					item: {
-						count: 1
-						id: "society:omni_geode"
-					}
-					type: "item"
+			rewards: [{
+				count: 5
+				id: "13E35DB7EB1B7401"
+				item: {
+					count: 1
+					id: "society:omni_geode"
 				}
-				{
-					id: "4DBCB189D15B6F51"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "7F3DBCD7760B26DC"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			shape: "none"
 			tasks: [
 				{
@@ -172,26 +153,14 @@
 				id: "supplementaries:present_blue"
 			}
 			id: "0B45A918213371FA"
-			rewards: [
-				{
-					id: "6E3C4F2F04BA9298"
-					item: {
-						count: 1
-						id: "society:relic_trove"
-					}
-					type: "item"
+			rewards: [{
+				id: "6E3C4F2F04BA9298"
+				item: {
+					count: 1
+					id: "society:relic_trove"
 				}
-				{
-					id: "429BCCEB40D28B40"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0D59D5F4AA62CF11"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			shape: "none"
 			tasks: [
 				{
@@ -337,11 +306,6 @@
 				{
 					id: "48BAC688C950212A"
 					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "35A4699D2805074C"
-					table_id: 4282236232565288978L
 					type: "random"
 				}
 			]

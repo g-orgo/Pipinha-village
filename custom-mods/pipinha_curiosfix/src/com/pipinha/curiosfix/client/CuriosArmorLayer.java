@@ -13,6 +13,7 @@ import net.minecraft.client.model.HumanoidArmorModel;
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.model.geom.builders.CubeDeformation;
 import net.minecraft.client.model.geom.builders.LayerDefinition;
+import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.entity.EquipmentSlot;
@@ -52,6 +53,7 @@ public final class CuriosArmorLayer {
     private static final float LAYER_STEP = 0.25F;
 
     private static LivingEntity armorPassEntity;
+    private static MultiBufferSource armorPassBuffer;
     private static LivingEntity overrideEntity;
     private static EquipmentSlot overrideSlot;
     private static ItemStack overrideStack;
@@ -59,17 +61,30 @@ public final class CuriosArmorLayer {
     private static final Map<Integer, HumanoidModel<LivingEntity>> LAYER_MODELS = new HashMap<>();
     private static final Set<Item> LOGGED_PIECES = new HashSet<>();
     private static boolean loggedHat;
+    private static boolean loggedBuffer;
 
     private CuriosArmorLayer() {
     }
 
-    public static void beginArmorPass(LivingEntity entity) {
+    public static void beginArmorPass(LivingEntity entity, MultiBufferSource buffer) {
         armorPassEntity = entity;
+        armorPassBuffer = buffer;
     }
 
     public static void endArmorPass() {
         armorPassEntity = null;
+        armorPassBuffer = null;
         clearOverride();
+    }
+
+    /** The buffer the current armor layer draws to (the shadow one in the Iris shadow pass), or null outside it. */
+    public static MultiBufferSource armorPassBuffer(MultiBufferSource main) {
+        if (armorPassBuffer != null && armorPassBuffer != main && !loggedBuffer) {
+            loggedBuffer = true;
+            LOGGER.info(PREFIX + "Etcetera armor kept in the layer buffer {} instead of the main one (first time)",
+                    armorPassBuffer.getClass().getName());
+        }
+        return armorPassBuffer;
     }
 
     /** True while the armor layer of this entity is rendering: Simple Hats must not hide the helmet. */

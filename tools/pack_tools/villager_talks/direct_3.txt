@@ -1,0 +1,109 @@
+# Villagers writing to the player, by friendship and about what they did together. Format: see gen_villager_talks.js.
+= Haruna
+low
++ Hello, %s. | Olá, %s.
++ %s. The wind changed today. | %s. O vento mudou hoje.
++ The water is calm. It is a good day. | A água está calma. É um bom dia.
++ I am still learning the words here, %s. Good morning is a nice one. | Ainda estou aprendendo as palavras daqui, %s. Bom dia é uma bonita.
+* ...Hello, %s. | ...Olá, %s.
+* You read quietly, %s. | Você lê em silêncio, %s.
+mid
++ Good morning, %s. The fish were talkative today. | Bom dia, %s. Os peixes estavam falantes hoje.
++ I smoked too much salmon again, %s. The house smells very good. | Defumei salmão demais de novo, %s. A casa está muito cheirosa.
++ I found a shell with a song inside, %s. It is a short song. | Achei uma concha com uma canção dentro, %s. É uma canção curta.
++ A gull followed me home, %s. I did not invite it. It stayed for dinner. | Uma gaivota me seguiu até em casa, %s. Eu não convidei. Ela ficou para o jantar.
+* You may sit with us, %s. | Pode se sentar com a gente, %s.
+* I do not mind when %s listens. | Não me incomoda quando %s escuta.
+high
++ I am glad you are here, %s. The tide is glad too. | Que bom que você está aqui, %s. A maré também acha.
++ The magic dust from the sea smells like my home, %s. Now this town does too. | A poeira mágica do mar tem o cheiro da minha casa, %s. Agora esta cidade também tem.
++ I will sing by the water tonight, %s. The sea will know it is for my friends. | Vou cantar perto da água hoje à noite, %s. O mar vai saber que é para as minhas amizades.
++ I dreamed of deep water, %s. You were there. You were not afraid. | Sonhei com águas fundas, %s. Você estava lá. Sem medo nenhum.
+* Where I come from, we have a word for someone like you, %s. It means harbor. | Na minha terra existe uma palavra para alguém como você, %s. Quer dizer porto.
+* %s, the tide always brings you at a good hour. | %s, a maré sempre traz você em boa hora.
+bought
++ {item} is with you now, %s. May it bring good waters. | {item} está com você agora, %s. Que traga boas águas.
++ I thought about {item}, %s. You chose with patience. | Pensei em {item}, %s. Você escolheu com paciência.
++ Take care of {item}, %s. Things from my shop miss the sea. | Cuide bem de {item}, %s. O que sai da minha loja sente falta do mar.
+gift
++ I look at the sea and remember {item}, %s. Thank you. | Olho para o mar e me lembro de {item}, %s. Agradeço.
++ In my home, a gift like {item} is sung about, %s. I am writing the song. | Na minha terra, um presente como {item} vira canção, %s. Estou escrevendo a canção.
+meh
++ {item} was a kind gift, %s. I am still learning what it is for. | {item} foi um presente gentil, %s. Ainda estou aprendendo para que serve.
+bad
++ {item}, %s. The sea did not want it either. | {item}, %s. O mar também não quis.
+visit
++ I remember our last words, %s. They were good words. | Eu me lembro da nossa última conversa, %s. Foram boas palavras.
++ You visited, and the day was less long, %s. | Você me visitou, e o dia ficou menos comprido, %s.
+= Evelyne
+low
++ %s! I know Caroline sent you to spy on me. Tell her I'm awake! | %s! Eu sei que a Caroline mandou você me espionar. Diz que eu estou acordada!
++ Good night, %s! Or morning. The cauldron doesn't have a clock. | Boa noite, %s! Ou bom dia. O caldeirão não tem relógio.
++ If you saw a green light last night, %s, no you didn't. | Se você viu uma luz verde ontem à noite, %s, não viu, não.
++ Something in my house is humming, %s. It's probably fine. | Tem alguma coisa zumbindo na minha casa, %s. Não deve ser nada.
+* Who let %s into the chat? | Quem deixou %s entrar no chat?
+* Zzz... huh? %s? Not asleep! | Zzz... hã? %s? Não estava dormindo!
+mid
++ Hi %s! Third energy drink of the day. I can hear colors! | Oi, %s! Terceiro energético do dia. Estou ouvindo cores!
++ Someone called me a 'pointy hat witch' today, %s. Me! With this hair! | Me chamaram de "bruxa de chapéu pontudo" hoje, %s. Eu! Com este cabelo!
++ The potion exploded, %s, but in a good way. The curtains disagree. | A poção explodiu, %s, mas de um jeito bom. As cortinas discordam.
++ I took a nap standing up, %s. New personal record! | Cochilei em pé, %s. Novo recorde pessoal!
+* %s is on my side. I can feel it. In the bones. | %s está do meu lado. Eu sinto. Nos ossos.
+* You didn't see me yawn, %s. | Você não me viu bocejar, %s.
+high
++ %s! The crystal ball said you'd be here! Or it was a reflection! | %s! A bola de cristal disse que você estaria aqui! Ou foi reflexo!
++ I saw your aura this morning, %s. Very shiny. Ten out of ten. | Vi sua aura hoje cedo, %s. Bem brilhante. Nota dez.
++ If I vanish into another dimension, %s, the cauldron eats at eight. | Se eu sumir em outra dimensão, %s, o caldeirão come às oito.
++ I put a tiny protection spell on your gate, %s. The sparkles are normal. | Pus um feitiço de proteção pequenininho no seu portão, %s. O brilho é normal.
+* I'd stay awake for you, %s. That's my highest honor. | Eu ficaria acordada por você, %s. É a minha maior honraria.
+* %s, you're my favorite test subject! And friend! Mostly friend! | %s, você é minha cobaia favorita! E amizade! Principalmente amizade!
+bought
++ If {item} starts glowing, %s, that's normal. If it starts talking, be polite. | Se {item} começar a brilhar, %s, é normal. Se começar a falar, seja gentil.
++ {item}, %s! The stars said you'd take that one! I asked them after. | {item}, %s! Os astros disseram que você ia levar! Perguntei depois.
++ I hope {item} is behaving, %s. It never did here. | Espero que {item} esteja se comportando, %s. Aqui nunca se comportou.
+gift
++ {item}, %s! I stayed awake a whole hour just to enjoy it! | {item}, %s! Fiquei uma hora inteira acordada só para aproveitar!
++ Your gift had good energy, %s. {item}. I checked. Twice. With a pendulum. | Seu presente tinha uma energia boa, %s. {item}. Eu conferi. Duas vezes. Com pêndulo.
+meh
++ I put {item} next to the cauldron, %s. They're getting to know each other. | Pus {item} do lado do caldeirão, %s. Eles estão se conhecendo.
+bad
++ {item}, %s. The cauldron spat it out. The cauldron eats everything. | {item}, %s. O caldeirão cuspiu. E o caldeirão come de tudo.
+visit
++ I dreamed about our last talk, %s. Or I slept through it. Good talk! | Sonhei com a nossa última conversa, %s. Ou dormi durante. Foi ótima!
++ The house spirits liked your visit, %s. They told me to say hi! | Os espíritos da casa gostaram da sua visita, %s. Mandaram um oi!
+= Carlos
+low
++ Hello there, %s! A fine day for the road! | Olá, %s! Belo dia para a estrada!
++ First rule of the road, %s: never trade your boots! | Primeira regra da estrada, %s: nunca troque suas botas!
++ My cart squeaks in three languages, %s! | Minha carroça range em três idiomas, %s!
++ Greetings, %s! This town has good air and good people! | Saudações, %s! Esta cidade tem bom ar e boa gente!
+* Come closer, %s, stories are free today! | Chega mais, %s, hoje história é de graça!
+* %s! A new face for my stories! | %s! Gente nova para as minhas histórias!
+mid
++ %s, my friend! I can smell somebody's stew from here. What a town! | Salve, %s! Dá para sentir o cheiro do ensopado de alguém daqui. Que cidade!
++ Nobody dances in this town, %s! I danced alone at the square. A success! | Ninguém dança nesta cidade, %s! Dancei sem par na praça. Um sucesso!
++ I once traded a spoon for a boat, %s. The boat sank. Great spoon! | Já troquei uma colher por um barco, %s. O barco afundou. Que colher boa!
++ Truffle tea and a sunset, %s. Not even a king trades better! | Chá de trufas e pôr do sol, %s. Nem rei faz troca melhor!
+* Ask %s, a person of good business! | Pergunta para %s, que é gente de bons negócios!
+* %s, I'd give you a discount, if I used money! | %s, eu até daria desconto, se usasse dinheiro!
+high
++ %s! The road is long, but it always bends back to you all! | %s! A estrada é longa, mas sempre faz a curva de volta para vocês!
++ I've crossed a hundred towns, %s. This is the one I dream about! | Já passei por cem cidades, %s. É com esta que eu sonho!
++ I saw a gnome near my cart, %s. It saw me too. I didn't sleep! | Vi um gnomo perto da minha carroça, %s. Ele também me viu. Não dormi!
++ I tell your stories in every town, %s! You're a little taller in them! | Conto suas histórias em toda cidade, %s! Nelas você tem uns centímetros a mais!
+* The best thing I ever got on the road was your friendship, %s. | A melhor coisa que a estrada me deu foi a sua amizade, %s.
+* A toast to %s! With truffle tea, of course! | Um brinde a %s! Com chá de trufas, claro!
+bought
++ {item}, %s! That was a trade worth telling on the road! | {item}, %s! Essa troca vale ser contada na estrada!
++ I miss {item} already, %s! But a trade is a trade! | Já sinto falta de {item}, %s! Mas troca é troca!
++ I carried {item} across three valleys, %s. It was waiting for you! | Carreguei {item} por três vales, %s. Estava esperando você!
+gift
++ A gift, with nothing in return, %s! {item}! I'm still amazed! | Um presente, sem nada em troca, %s! {item}! Ainda não acredito!
++ {item}, %s! Now that's a chapter for my stories! | {item}, %s! Isso rende um capítulo nas minhas histórias!
+meh
++ {item} rides in my cart now, %s. Someone, somewhere, needs it! | {item} agora viaja na minha carroça, %s. Alguém, em algum lugar, precisa!
+bad
++ I tried to trade {item}, %s. Three towns said no! | Tentei trocar {item}, %s. Três cidades disseram não!
+visit
++ Good conversation the other day, %s! The road teaches you to value those! | Que boa conversa a nossa, %s! A estrada ensina a dar valor a isso!
++ You stopped to hear an old story, %s. That's worth more than coins! | Você parou para ouvir uma história velha, %s. Isso vale mais que moeda!

@@ -1,6 +1,6 @@
 # Backup das configurações (atalhos + resourcepacks + vídeo/geral)
 
-> Padrão definido pelo dono (última troca em 2026-12-13). Gerado em 2026-12-14 a partir de
+> Padrão definido pelo dono (última troca em 2026-12-24). Gerado em 2026-12-24 a partir de
 > `tools/pack_tools/options_canonical.txt` por `tools/pack_tools/restore_options.py --md`.
 > Quando o options.txt for resetado por erro, restaurar com `restore_options.py --apply`
 > (jogo fechado). Para mudar o padrão: ajustar no jogo, fechar e rodar `--save` e `--md`.
@@ -9,8 +9,8 @@
 
 - lang: `en_us`
 - guiScale: `3`
-- renderDistance: `9`
-- simulationDistance: `12`
+- renderDistance: `12`
+- simulationDistance: `14`
 - graphicsMode: `1`
 - maxFps: `260`
 - gamma: `0.0`
@@ -21,48 +21,62 @@
 - chatVisibility: `0`
 - mouseSensitivity: `0.3204225352112676`
 
-## Resource packs (38, base em cima, topo embaixo)
+## Resource packs (52, base em cima, topo embaixo)
 
 1. `vanilla`
 2. `vanillabackport`
 3. `pamhc2trees`
 4. `minecraft`
-5. `mod_resources`
-6. `mod/punchy:resourcepacks/punchy`
-7. `file/pipinha_overrides.zip`
-8. `file/glow_up-1.0-1.21.zip`
-9. `file/MobCrates_26.3_v2.4.zip`
-10. `file/JadeStardewValleyTheme.zip`
-11. `file/Stardew_plaques v1.0.zip`
-12. `file/Better_Cats_V0.09.zip`
-13. `file/DerpWood.zip`
-14. `file/Create_Style_for_Refined_Storage.zip`
-15. `moonlight:merged_pack`
-16. `generated/fragmentum_layer`
-17. `file/CreateSophBackpacks.zip`
-18. `file/EatAnimation Farmer\u0027s Delight\u0027s Compat 1.20-26.x.zip`
-19. `file/Enhanced Audio Ambience r2.zip`
-20. `file/SocietyCoins.zip`
-21. `vinery:bushy_leaves`
-22. `eatinganimations_compat`
-23. `scholar:colored_books`
-24. `supplementaries:darker_ropes`
-25. `file/Fairy Wings Elytra.zip`
-26. `file/Lopy-Create-Pipez.zip`
-27. `file/updated_aquaculture-1.1.zip`
-28. `vanillabackport:freshly_animated`
-29. `file/Fluid-Foolish-1.0.1.zip`
-30. `mod/culturaldelights:resourcepacks/supplementaries`
-31. `file/§l3D§f+Ladders+v1.2(mc-1.21).zip`
-32. `file/FA+Classic_Horses-v1.5.zip`
-33. `file/FA-Objects-v2.1.3.zip`
-34. `file/FreshAnimations_v1.10.4.zip`
-35. `file/Better+Lanterns+v1.2(mc-1.21).zip`
-36. `file/Drigo-3D-Lantern-s-x-Punchy.zip`
-37. `file/farmers-delight-x-punchy-1.0.0.zip`
-38. `scholar:chiseled_bookshelf_colored_books`
+5. `biomeswevegone`
+6. `biomesoplenty`
+7. `mod/punchy:resourcepacks/punchy`
+8. `generated/fragmentum_layer`
+9. `mod_resources`
+10. `moonlight:merged_pack`
+11. `eatinganimations_compat`
+12. `mod/culturaldelights:resourcepacks/supplementaries`
+13. `file/6Immersive8_6Interfaces8.zip`
+14. `file/6Immersive_Interfaces_Modded.zip`
+15. `file/Better+Lanterns+v1.2(mc-1.21).zip`
+16. `file/CreateSophBackpacks.zip`
+17. `file/Create_Style_for_Refined_Storage.zip`
+18. `file/Drigo-3D-Lantern-s-x-Punchy.zip`
+19. `file/EatAnimation Farmer\u0027s Delight\u0027s Compat 1.20-26.x.zip`
+20. `file/Enhanced Audio Ambience r2.zip`
+21. `file/FA+Classic_Horses-v1.5.zip`
+22. `file/FA-Objects-v2.1.3.zip`
+23. `file/Fancy Crops v1.3.zip`
+24. `file/Fluid-Foolish-1.0.1.zip`
+25. `file/FreshAnimations_v1.10.4.zip`
+26. `file/HyperPunchy-v2.8.zip`
+27. `file/JadeStardewValleyTheme.zip`
+28. `file/MobCrates_26.3_v2.4.zip`
+29. `file/RAYs_3D_Ladders_v2.5.zip`
+30. `file/SocietyCoins.zip`
+31. `file/Stardew_plaques v1.0.zip`
+32. `file/farmers-delight-x-punchy-1.0.0.zip`
+33. `file/glow_up-1.0-1.21.zip`
+34. `file/pipinha_overrides.zip`
+35. `file/updated_aquaculture-1.1.zip`
+36. `file/§6Immersive_Interfaces_Farmersdelight1.20-26.x.zip`
+37. `file/§6Immersive_Interfaces_Quark1.20-26.x.zip`
+38. `file/§6Immersive_Interfaces_Sophisticated_B_1.20-26.x.zip`
+39. `file/§6Immersive§8_§6Interfaces§8_§6Accesories§8.zip`
+40. `file/§6Immersive§8_§6Interfaces§8_§6cosmetic§8_§6armor§8_§6rework.zip`
+41. `supplementaries:darker_ropes`
+42. `scholar:colored_books`
+43. `scholar:chiseled_bookshelf_colored_books`
+44. `vinery:bushy_leaves`
+45. `mod/meadow:resourcepacks/betterleaves`
+46. `mod/meadow:resourcepacks/connectedtexturesupport`
+47. `mod/minecraft_cursor:resourcepacks/cursors_extended`
+48. `file/Extra Flowery GUI.zip`
+49. `file/Overgrown Flowery Cursors.zip`
+50. `file/Overgrown Flowery GUI.zip`
+51. `file/Overgrown Flowery Hotbar.zip`
+52. `file/HeartCrosshair.zip`
 
-## key (214 ativos, 98 sem tecla)
+## key (213 ativos, 103 sem tecla)
 
 - attack: **Botão esq. mouse**
 - use: **Botão dir. mouse**
@@ -97,7 +111,6 @@
 - rehooked fire hook key: **Botão mouse 4**
 - rehooked retract hook key: **c + Shift**
 - rehooked remove all hooks key: **Espaço**
-- replaymod playeroverview: **b**
 - replaymod lighting: **z**
 - replaymod quickmode: **q**
 - replaymod thumbnail: **n**
@@ -121,8 +134,6 @@
 - scholar remove page left: **delete + Shift**
 - scholar insert empty page right: **insert + Alt**
 - scholar remove page right: **delete + Alt**
-- cinematic sit: **Botão dir. mouse**
-- cinematic look: **Alt esq.**
 - plonk place: **r**
 - punchy open main menu: **f8**
 - punchy inspect: **n**
@@ -141,14 +152,16 @@
 - trashslot delete: **delete**
 - trashslot delete all: **delete + Shift**
 - sophisticatedbackpacks open backpack: **b**
-- sophisticatedbackpacks toggle upgrade 1: **z + Alt**
 - sophisticatedbackpacks toggle upgrade 2: **x + Alt**
+- sophisticatedbackpacks toggle upgrade 1: **z + Alt**
 - carry desc: **Shift esq.**
+- kjgrass config: **g**
 - hypertube tube escape: **Shift esq.**
 - moreoverlays lightoverlay desc: **f7**
 - moreoverlays chunkbounds desc: **f9**
 - pipinha freelook free look: **Alt esq.**
 - toastcontrol clear: **j**
+- freecam toggle: **f4**
 - buildinggadgets2 settings menu: **g**
 - buildinggadgets2 undo: **u**
 - sophisticatedcore sort: **Botão meio mouse**
@@ -185,7 +198,6 @@
 - refinedstorage quartz arsenal open wireless crafting grid: **g + Control**
 - food animation: **u**
 - stardew fishing minigame button: **Botão esq. mouse**
-- relics active abilities list: **Alt esq.**
 - relics research relic: **Shift esq.**
 - ok zoomer zoom: **z**
 - legendarysurvivaloverhaul added desc: **Shift esq.**
@@ -276,10 +288,11 @@
 - let it walk lean mode: **Tab**
 - punchy triggerable punchy sword inspect rework: **g**
 - punchy triggerable punchy sword inspect old: **j**
+- punchy triggerable hyperpunchy map look: **g**
 - punchy moves camera editor: **f7**
 - punchy moves emote menu: **e**
 
-Sem tecla: `playerlist`, `socialInteractions`, `spectatorOutlines`, `saveToolbarActivator`, `loadToolbarActivator`, `modernfix config`, `replaymod settings`, `replaymod marker`, `replaymod positiononlykeyframe`, `replaymod bothkeyframes`, `exposure camera controls`, `refinedstorage focus search bar`, `refinedstorage clear crafting grid matrix to inventory`, `refinedstorage open wireless grid`, `refinedstorage open portable grid`, `refinedstorage open wireless autocrafting monitor`, `togglecleanview`, `shouldersurfing toggle third person front`, `shouldersurfing toggle third person back`, `shouldersurfing toggle camera coupling`, `shouldersurfing toggle x offset presets`, `shouldersurfing toggle y offset presets`, `shouldersurfing toggle z offset presets`, `shouldersurfing enter first person`, `shouldersurfing enter third person front`, `shouldersurfing enter third person back`, `shouldersurfing enter shoulder surfing`, `open muffler gui`, `craftingtweaks rotate`, `craftingtweaks rotate counter clockwise`, `craftingtweaks balance`, `craftingtweaks spread`, `craftingtweaks clear`, `craftingtweaks force clear`, `craftingtweaks compress stack`, `craftingtweaks decompress one`, `craftingtweaks decompress stack`, `craftingtweaks decompress all`, `craftingtweaks refill last`, `craftingtweaks refill last stack`, `craftingtweaks transfer stack`, `trashslot toggle lock`, `sophisticatedbackpacks inventory interaction`, `sophisticatedbackpacks tool swap`, `sophisticatedbackpacks toggle upgrade 3`, `sophisticatedbackpacks toggle upgrade 4`, `sophisticatedbackpacks toggle upgrade 5`, `buildinggadgets2 anchor`, `buildinggadgets2 range`, `jei previousPage`, `jei nextPage`, `jei toggleBookmarkOverlay`, `jei showRecipe2`, `jei showUses2`, `jei transferRecipeGui`, `jei maxTransferRecipeGui`, `jei shareToChat`, `jei toggleCheatMode`, `jei toggleEditMode`, `jei recipeForward`, `jei copy recipe id`, `solonion open food book`, `ok zoomer decrease zoom`, `ok zoomer increase zoom`, `ok zoomer reset zoom`, `spatial-gui open config`, `spatial-gui reload profiles`, `spatial-gui open editor`, `observable profile`, `createrailwaysnavigator route overlay options`, `ftbteams open gui`, `ftbchunks toggle minimap`, `ftbchunks claim manager`, `golemoverhaul netherite golem summon`, `ftbquests quests`, `ftbquests cycle pinned tracker`, `smallships ship sail`, `kubejs kubedex`, `toolbelt open`, `toolbelt cycle left`, `toolbelt cycle right`, `raws visual keybinder switch to preset 1`, `raws visual keybinder switch to preset 2`, `raws visual keybinder switch to preset 3`, `raws visual keybinder switch to preset 4`, `raws visual keybinder switch to preset 5`, `parcool dodge`, `botania corporea request`, `aero cam sync toggle`, `aero cam sync open config`, `aero cam sync add mainhand item client`, `pickup item`, `punchy moves camera toggle v`, `punchy moves free camera`, `punchy moves emote hello`, `punchy moves emote hello b`, `punchy moves emote cool emote`, `punchy moves emote shuuba dance`
+Sem tecla: `playerlist`, `socialInteractions`, `spectatorOutlines`, `saveToolbarActivator`, `loadToolbarActivator`, `modernfix config`, `replaymod playeroverview`, `replaymod settings`, `replaymod marker`, `replaymod positiononlykeyframe`, `replaymod bothkeyframes`, `exposure camera controls`, `refinedstorage focus search bar`, `refinedstorage clear crafting grid matrix to inventory`, `refinedstorage open wireless grid`, `refinedstorage open portable grid`, `refinedstorage open wireless autocrafting monitor`, `togglecleanview`, `shouldersurfing toggle third person front`, `shouldersurfing toggle third person back`, `shouldersurfing toggle camera coupling`, `shouldersurfing toggle x offset presets`, `shouldersurfing toggle y offset presets`, `shouldersurfing toggle z offset presets`, `shouldersurfing enter first person`, `shouldersurfing enter third person front`, `shouldersurfing enter third person back`, `shouldersurfing enter shoulder surfing`, `open muffler gui`, `craftingtweaks rotate`, `craftingtweaks rotate counter clockwise`, `craftingtweaks balance`, `craftingtweaks spread`, `craftingtweaks clear`, `craftingtweaks force clear`, `craftingtweaks compress stack`, `craftingtweaks decompress one`, `craftingtweaks decompress stack`, `craftingtweaks decompress all`, `craftingtweaks refill last`, `craftingtweaks refill last stack`, `craftingtweaks transfer stack`, `trashslot toggle lock`, `sophisticatedbackpacks inventory interaction`, `sophisticatedbackpacks tool swap`, `sophisticatedbackpacks toggle upgrade 4`, `sophisticatedbackpacks toggle upgrade 3`, `sophisticatedbackpacks toggle upgrade 5`, `freecam playerControl`, `freecam tripodReset`, `freecam configGui`, `buildinggadgets2 anchor`, `buildinggadgets2 range`, `jei previousPage`, `jei nextPage`, `jei toggleBookmarkOverlay`, `jei showRecipe2`, `jei showUses2`, `jei transferRecipeGui`, `jei maxTransferRecipeGui`, `jei shareToChat`, `jei toggleCheatMode`, `jei toggleEditMode`, `jei recipeForward`, `jei copy recipe id`, `solonion open food book`, `relics active abilities list`, `ok zoomer decrease zoom`, `ok zoomer increase zoom`, `ok zoomer reset zoom`, `spatial-gui open config`, `spatial-gui reload profiles`, `spatial-gui open editor`, `observable profile`, `createrailwaysnavigator route overlay options`, `ftbteams open gui`, `ftbchunks toggle minimap`, `ftbchunks claim manager`, `golemoverhaul netherite golem summon`, `ftbquests quests`, `ftbquests cycle pinned tracker`, `smallships ship sail`, `kubejs kubedex`, `toolbelt open`, `toolbelt cycle left`, `toolbelt cycle right`, `raws visual keybinder switch to preset 1`, `raws visual keybinder switch to preset 2`, `raws visual keybinder switch to preset 3`, `raws visual keybinder switch to preset 4`, `raws visual keybinder switch to preset 5`, `parcool dodge`, `botania corporea request`, `aero cam sync toggle`, `aero cam sync open config`, `aero cam sync add mainhand item client`, `pickup item`, `punchy moves camera toggle v`, `punchy moves free camera`, `punchy moves emote hello`, `punchy moves emote hello b`, `punchy moves emote cool emote`, `punchy moves emote shuuba dance`
 
 ## simplemagnets (0 ativos, 1 sem tecla)
 

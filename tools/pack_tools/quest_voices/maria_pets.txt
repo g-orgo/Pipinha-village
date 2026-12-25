@@ -1,0 +1,435 @@
+= 6B4F994116C4DE02 maria
+Some animals of the valley become &6companions&r, and many others can be tamed or befriended. Each box in this chapter is one of my little friends, so get to know them! Nothing here gives a reward, it is only for you to meet them. | Uns bichos do vale viram &6companheiros&r, e muitos outros podem ser domados ou virar amigos. Cada caixa deste capítulo é um desses bichinhos que eu conheço de perto. Nada aqui dá recompensa, é só para você fazer amizade com eles!
+A box is completed when you get the animal's &6spawn egg&r, or when you pet, tame or befriend it. Any of them does the trick, so pick the way you like best. | Uma caixa fica completa quando você pega o &6ovo de spawn&r do bichinho, ou quando faz carinho, doma ou faz amizade com ele. Qualquer um desses serve, escolha o seu jeito.
+The &6valley companions&r sit in the boxes around this one and earn companion hearts. Pet them with a right click and an empty hand, once a day: every pet adds affection, and 100 affection is 1 heart, up to 10 hearts. A hungry or crowded animal loses affection, so keep them fed and give them room. | Os &6companheiros do vale&r ficam nas caixas em volta desta e ganham corações de companheiro. Dê carinho com botão direito e mão vazia, uma vez por dia: cada carinho soma afeição, e 100 de afeição vira 1 coração, até 10 corações. Animal com fome ou apertado perde afeição, então alimente e dê espaço para eles.
+From &65 hearts&r a companion gains bonuses that grow until &610 hearts&r. Its max health also rises: 4 points per heart, up to 40. | Com &65 corações&r o companheiro começa a ganhar bônus, que crescem até os &610 corações&r. A vida máxima dele também sobe: 4 pontos por coração, até 40.
+At &610 hearts&r it gives you a gift, only once. Enjoy it, because there is no second one. | Aos &610 corações&r ele te dá um presente, uma vez só. Aproveite, porque não tem segunda.
+Companion spawn eggs are made at a crafting table: 4 coins, 3 Bone Blocks, 1 egg and a mineral of each animal. Write it down, because the mineral changes from one animal to the next. | Ovos de spawn de companheiro saem na bancada: 4 moedas, 3 Blocos de Osso, 1 ovo e um mineral de cada bichinho. Anote direitinho, porque o mineral muda de um bichinho para o outro.
+The animals further down the chapter are the ones you can tame, but they get no companion bonuses. Each one has its own use, and I explain it in its box. | Mais abaixo tem os bichos que dá para domar. Eles não ganham bônus de companheiro, mas cada um tem a sua utilidade, e eu explico na caixa de cada um.
+Every animal of the valley can be tamed. Farm animals, dogs, cats and small critters are tamed by &6petting&r: right click with an empty hand, and once is enough. Mounts and big animals keep their own way, and the ones with no way of their own accept the treat shown in their box: each try uses one and works 1 time in 3. Tamed, it follows you, never despawns and takes a &6Collar Tag&r with pet enchantments. Each box tells what the animal is good for. Right click with an empty hand to switch between follow, stay and wander; mounts and the orchestra musicians keep their own click. On valley companions, the first click of the day is the petting. While you ride, the animals that follow you wait out of sight and come back at your feet when you get off. | Todo bichinho do vale pode ser domado. Bicho de fazenda, cachorro, gato e os pequenos são domados com &6carinho&r: botão direito com a mão vazia, e uma vez basta. Montaria e bicho grande têm jeito próprio, e quem não tem jeito aceita o petisco mostrado na caixa dele: cada tentativa gasta um e dá certo 1 vez em 3. Domado, ele segue você, nunca some do mundo e aceita uma &6Etiqueta de Coleira&r com encantamentos de pet. Cada caixa conta para que serve o bichinho. Com a mão vazia, o botão direito troca entre seguir, ficar e passear; montarias e músicos da orquestra mantêm o clique próprio. Nos companheiros do vale, o primeiro clique do dia é o carinho. Quando você monta, os bichos que te seguem esperam fora de vista e voltam aos seus pés quando você desce.
+
+= 48A39EF43A6ED258 maria
+The wolf is the classic companion, and I have lost count of the ones I petted. Tame it by &6petting&r: right click with an empty hand. | O lobo é o companheiro clássico, e eu já perdi a conta de quantos fiz carinho. Dê &6carinho&r: botão direito com a mão vazia, e ele já vem abanando o rabo.
+From &65 hearts&r it gains up to &6+4 attack&r and &6+8 armor&r at 10 hearts. It fights at your side like nobody else. | Com &65 corações&r ele ganha até &6+4 de ataque&r e &6+8 de armadura&r aos 10 corações. Na briga, ninguém fica tão perto de você quanto ele.
+Every dog of the valley scares &6skeletons&r away within &66 blocks&r (strays, bogged and wither skeletons too). From 5 hearts the radius grows 2 blocks per heart: &68 blocks&r at 5 and &618 blocks&r at 10. That is why my garden never goes without a dog nearby. | Todo cão do vale espanta &6esqueletos&r num raio de &66 blocos&r, inclusive os errantes, os do pântano e os wither. A partir de 5 corações o raio cresce 2 blocos por coração: &68 blocos&r aos 5 e &618 blocos&r aos 10. Por isso a minha horta nunca fica sem cachorro por perto.
+Gift at 10 hearts: a hat or a fossil. A wolf tamed by you also puts on &6Wolf Armor&r once, if it has none. | Aos 10 corações ele te entrega um chapéu ou um fóssil. Um lobo domado por você também veste uma &6Armadura de Lobo&r, uma vez só, se ainda não tiver nenhuma.
+Spawn egg: crafting table with &6Thunder Egg&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Quer um lobo seu? Na bancada: &6Thunder Egg&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+
+= 3FB74D5F629E5B76 maria
+Look at this little Quark shiba, small and full of courage! It stole a carrot from my basket while I looked away. Tame it by &6petting&r: right click with an empty hand, and it is yours. | Olha esse cãozinho do Quark, pequeno e cheio de coragem! Já roubou uma cenoura da minha cesta enquanto eu olhava para o outro lado. Dome com &6carinho&r: botão direito com a mão vazia, e ele já é seu.
+With &65 hearts&r it fights better: up to &6+4 attack&r and &6+8 armor&r at 10 hearts. | Com &65 corações&r ele já luta melhor: sobe até &6+4 de ataque&r e &6+8 de armadura&r aos 10 corações.
+Every dog of the valley scares &6skeletons&r away within &66 blocks&r, the strays, bogged and wither ones too. From 5 hearts the radius grows 2 blocks per heart: &68 blocks&r at 5 and &618 blocks&r at 10. It barks at a skeleton from far off, and that calms me down. | Todo cachorro do vale espanta &6esqueletos&r num raio de &66 blocos&r, até os errantes, os do pântano e os wither. A partir de 5 corações o raio cresce 2 blocos por coração: &68 blocos&r aos 5 e &618 blocos&r aos 10. Ele late para esqueleto de longe, e isso me tranquiliza.
+Gift at 10 hearts: a hat. He will look adorable in it! | Aos 10 corações ele te dá um chapéu. Vai ficar uma gracinha nele!
+Spawn egg: crafting table with &6Hematite&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Para ter um igual, leve à bancada &6Hematite&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+
+= 181896459F921040 maria
+A hound from the Nether, from Quark: grumpy face, soft heart. Tame it by &6petting&r: right click with an empty hand. | Um cão do Nether, do Quark: cara brava, coração mole. Dome com &6carinho&r: botão direito com a mão vazia, e ele logo mostra o lado manso.
+From &65 hearts&r it gains up to &6+4 attack&r and &6+8 armor&r at 10 hearts. | Com &65 corações&r ele ganha até &6+4 de ataque&r e &6+8 de armadura&r aos 10 corações.
+Every dog of the valley scares &6skeletons&r away within &66 blocks&r (strays, bogged and wither skeletons too). From 5 hearts the radius grows 2 blocks per heart: &68 blocks&r at 5 and &618 blocks&r at 10. He is not scared of anything, which is useful for a farmer. | Todo cachorro do vale espanta &6esqueletos&r num raio de &66 blocos&r, até os errantes, os do pântano e os wither. A partir de 5 corações o raio cresce 2 blocos por coração: &68 blocos&r aos 5 e &618 blocos&r aos 10. Ele não tem medo de nada, e para quem cuida de horta isso é ouro.
+Gift at 10 hearts: a hat, to match his attitude. | Aos 10 corações ele te dá um chapéu, combinando com a cara dele.
+Spawn egg: crafting table with &6Tigerseye&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Olho de Tigre&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+
+= 25D4764B77361CBA maria
+A farm dog from Wildernature, as loyal as they come. It barks at the birds that go after my corn. Tame it by &6petting&r: right click with an empty hand. | Um cão de fazenda do Wildernature, leal como poucos. Ele late para os pássaros que vêm atrás do meu milho. Dome com &6carinho&r: botão direito com a mão vazia.
+From &65 hearts&r it gains up to &6+4 attack&r and &6+8 armor&r at 10 hearts. | Com &65 corações&r ele ganha até &6+4 de ataque&r e &6+8 de armadura&r aos 10 corações.
+Every dog of the valley is a skeleton's worst enemy: within &66 blocks&r it scares them off, strays, bogged and wither skeletons too. From 5 hearts the radius grows 2 blocks per heart: &68 blocks&r at 5 and &618 blocks&r at 10. | Todo cachorro do vale é inimigo de esqueleto: num raio de &66 blocos&r ele espanta os esqueletos, até os errantes, os do pântano e os wither. A partir de 5 corações o raio cresce 2 blocos por coração: &68 blocos&r aos 5 e &618 blocos&r aos 10.
+Gift at 10 hearts: a fossil. A farm dog prefers a fossil to a real bone, you will see. | Aos 10 corações ele te dá um fóssil. Cachorro de fazenda acha fóssil melhor que osso de verdade, pode acreditar.
+Spawn egg: crafting table with &6Aquamarine&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Quer um cão de fazenda? Na bancada: &6Aquamarine&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+
+= 350DFEA0CE57756A maria
+This is the horse for long roads. To tame it, ride it until hearts appear. | Esse é o cavalo das estradas longas, e não tem coisa melhor do que um galope pelo vale. Para domar, monte nele até aparecerem os corações.
+From &65 hearts&r it gains speed and jump, up to &6+20%% speed&r and &6+20%% jump&r at 10 hearts. | Depois de &65 corações&r ele fica mais rápido e salta mais alto, até &6+20%% de velocidade&r e &6+20%% de pulo&r aos 10 corações.
+While riding, hold &6Left Alt&r to look around without turning the horse (free look). | Enquanto estiver montando, segure &6Alt esquerdo&r para olhar em volta sem virar o cavalo (câmera livre).
+Gift at 10 hearts: a &6Saddle&r. He already knows you will need one. | Aos 10 corações ele te dá uma &6Sela&r. Ele já sabe que você vai precisar.
+Spawn egg: crafting table with &6Jagoite&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Cavalo novo? Na bancada: &6Jagoite&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+
+= 0E8CF01014C8ED14 maria
+Carry it in a &6Bucket of Water&r. Underwater it fights drowned and fish by your side. Tame it by &6petting&r: right click with an empty hand. | Esse bichinho rosa é o meu xodó debaixo d'água. Leve num &6balde d'água&r: na água ele luta contra afogados e peixes ao seu lado. Dome com &6carinho&r: botão direito com a mão vazia.
+From &65 hearts&r it gains up to &6+2 attack&r and &6+15%% speed&r at 10 hearts. | A partir de &65 corações&r ele ganha até &6+2 de ataque&r e &6+15%% de velocidade&r aos 10 corações.
+Gift at 10 hearts: a hat or a swim ring. He is stubborn, but he has good taste. | Aos 10 corações ele te dá um chapéu ou uma boia. É teimoso, mas tem bom gosto.
+Spawn egg: crafting table with &6Pure Obsidian&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn na bancada: &6Pure Obsidian&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+
+= 4E83174CE115538A maria
+This big friend from the snow already stole a &6Raw Cod&r from my basket and never said sorry. Tame it with &6Raw Cod&r. | Esse amigão da neve já roubou um &6Bacalhau Cru&r da minha cesta e nem pediu desculpas. Dome com &6Bacalhau Cru&r.
+From &65 hearts&r it gains up to &6+4 attack&r and &6+6 armor&r at 10 hearts. | Com &65 corações&r ele ganha até &6+4 de ataque&r e &6+6 de armadura&r aos 10 corações.
+Gift at 10 hearts: a hat. I have no idea where he gets it in the middle of the snow. | Aos 10 corações ele te dá um chapéu. Não faço ideia de onde ele tira isso no meio da neve.
+Spawn egg: crafting table with &6Opal&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Opal&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+
+= 232FAB1EF5F6945A maria
+A honey-loving bear from Buzzier Bees. It once tried to take the honey from my basket and nearly knocked the hive over. Tame it with &6Sweet Berries&r. | Um urso que não dispensa um pote de mel, do Buzzier Bees. Uma vez tentou pegar o meu mel da cesta e quase derrubou a colmeia. Dome com &6Bagas Doces&r.
+From &65 hearts&r it gains up to &6+4 attack&r and &6+6 armor&r at 10 hearts. | Com &65 corações&r ele ganha até &6+4 de ataque&r e &6+6 de armadura&r aos 10 corações.
+Gift at 10 hearts: a &6Beemonican Seal&r. A heavy gift, literally. | Aos 10 corações ele te dá um &6Beemonican Seal&r. Presente pesado, no sentido mais literal.
+Spawn egg: crafting table with &6Beemonican Seal&r, 4 &6Ancient Coins&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Beemonican Seal&r, 4 &6Moedas Antigas&r, 3 Blocos de Osso e um ovo.
+
+= 1F0FAD7E407A83A9 maria
+Cats think the house belongs to them, and they are right. Tame it by &6petting&r: right click with an empty hand. Phantoms keep away from cats, and a cat sleeping on your bed may leave you a present in the morning. | Gato acha que a casa é dele, e não está errado. Dome com &6carinho&r: botão direito com a mão vazia. Phantom foge de gato, e um gato que dorme na sua cama pode deixar um presentinho para você de manhã.
+From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts. | Com &65 corações&r ele fica mais rápido, até &6+20%% de velocidade&r aos 10 corações.
+Cats scare &6creepers&r away within &66 blocks&r. From 5 hearts the radius grows 2 blocks per heart: &68 blocks&r at 5 and &618 blocks&r at 10. A creeper does not come near a cat, and that is a fact I stand by. | Gato espanta &6creepers&r num raio de &66 blocos&r. A partir de 5 corações o raio cresce 2 blocos por coração: &68 blocos&r aos 5 e &618 blocos&r aos 10. Creeper não chega perto de gato, e isso eu garanto.
+Gift at 10 hearts: a hat or a fossil, as the cat pleases. | Aos 10 corações ele te traz um chapéu ou um fóssil, do jeito dele.
+Spawn egg: crafting table with &6Nekoite&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Nekoite&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+
+= 354D481CFF63F72C maria
+This small, shy hedgehog from Wildernature curls up at the slightest noise. Tame it by &6petting&r: right click with an empty hand, slowly, so it does not roll up. | Esse ouriço tímido do Wildernature se enrola com qualquer barulho. Dome com &6carinho&r: botão direito com a mão vazia, devagar, para ele não se encolher.
+From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts (flight speed too, if you fly). | Com &65 corações&r ele anda mais rápido, até &6+20%% de velocidade&r aos 10 corações. Se você voa, a velocidade de voo sobe junto.
+Gift at 10 hearts: a hat. Do not ask me how he carries it. | Aos 10 corações ele te dá um chapéu. Não me pergunte como ele consegue carregar isso.
+Spawn egg: crafting table with &6Wheel Of Adaptation&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Wheel Of Adaptation&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+
+= 3ADFE08DDB8E65DA maria
+Give it an item in your hand and it brings back every copy it finds nearby. It loves music blocks, and I always catch it dancing next to them. | Dê um item na mão dele e ele traz todas as cópias que achar por perto. Ele adora blocos musicais, e eu sempre pego ele dançando do lado deles.
+From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts (flight speed too, if you fly). | Com &65 corações&r ele ganha até &6+20%% de velocidade&r aos 10 corações (de voo também, se voar).
+Gift at 10 hearts: a hat. | Aos 10 corações ele te dá um chapéu.
+Spawn egg: crafting table with &6Celestine&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Celestine&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+
+= 66D2698A1FA73C57 maria
+This nosy ferret from Critters and Companions poked its snout into my basket and came out with a carrot. Tame it by &6petting&r: right click with an empty hand. | Esse furão do Critters and Companions é curioso demais: enfiou o focinho na minha cesta e saiu com uma cenoura. Dome com &6carinho&r: botão direito com a mão vazia.
+From &65 hearts&r it gains up to &6+2 attack&r and &6+15%% speed&r at 10 hearts. | Com &65 corações&r ele ganha até &6+2 de ataque&r e &6+15%% de velocidade&r aos 10 corações.
+Gift at 10 hearts: a Jumping Spider spawn egg. | Aos 10 corações ele te dá um ovo de spawn de Aranha Saltadora.
+Spawn egg: crafting table with &6Glitched VHS&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Fita VHS Corrompida&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+
+= 03DEDE9731E24183 maria
+This parrot loves the sound of its own voice and begs for cookies all day. Tame it by &6petting&r: right click with an empty hand. Never give it a cookie! | Esse papagaio adora ouvir a própria voz e vive pedindo biscoito. Dome com &6carinho&r: botão direito com a mão vazia. Nunca dê biscoito para ele!
+Once tamed, it sits on your shoulder and copies the sounds of nearby monsters. A free warning, and it makes me laugh every time. | Domado, ele fica no seu ombro e imita o som dos monstros por perto. Um aviso de graça, e ainda me faz rir toda vez.
+
+= 3A924EFB429FED78 maria
+The ocelot is skittish, and I don't blame her: she runs from everyone. Tame it by &6petting&r: right click with an empty hand. Sneak up to her, no sprinting, or she runs off again. | A jaguatirica é arisca, e eu não a culpo: ela foge de todo mundo. Dome com &6carinho&r: botão direito com a mão vazia. Chegue agachado, sem correr, senão ela sai de novo.
+Once tamed, she stops running from you and, like cats, scares &6creepers&r away. | Domada, ela para de fugir de você e, como os gatos, espanta &6creepers&r.
+
+= 7A4BC47465B34503 maria
+Wild foxes run from everyone, so sneak up and tame one by &6petting&r: right click with an empty hand. | Raposa selvagem foge de todo mundo, então chegue agachado e dome com &6carinho&r: botão direito com a mão vazia.
+A baby from two foxes bred with &6sweet berries&r is born trusting you. A trusting fox defends you and loves to carry items in its mouth. | O filhote de duas raposas cruzadas com &6Bagas Doces&r já nasce confiando em você. Uma raposa de confiança te defende e adora carregar itens na boca.
+
+= 137FF8E197C9D53C maria
+Tame it by riding it until hearts appear, and it will carry you without a fuss. While riding, hold &6Left Alt&r to look around without turning the donkey (free look). | Dome montando nele até aparecerem corações, e ele carrega você sem reclamar. Enquanto estiver montando, segure &6Alt esquerdo&r para olhar em volta sem virar o burro (câmera livre).
+Put a &6Chest&r on it to carry 15 stacks of items. Bred with a horse, it gives a mule. | Coloque um &6Baú&r nele para levar 15 pilhas de itens. Cruzado com cavalo, nasce uma mula.
+
+= 5A0EEE6562112771 maria
+Born from a horse and a donkey, and I love her stubbornness. Tame it by riding it until hearts appear. While riding, hold &6Left Alt&r to look around without turning the mule (free look). | Nasce do cruzamento de cavalo com burro, e eu adoro a teimosia dela. Dome montando nela até aparecerem corações. Enquanto estiver montando, segure &6Alt esquerdo&r para olhar em volta sem virar a mula (câmera livre).
+She carries a &6Chest&r like the donkey, but she cannot have foals. | Ela leva um &6Baú&r como o burro, mas não tem filhotes.
+
+= 4E9B756A65B89AD4 maria
+Tame it by riding it until hearts appear. The llamas of the wandering trader count too, so no need to steal one. | Dome montando nela até aparecerem corações. As lhamas do mercador ambulante também contam, então nem precisa roubar uma.
+Give it a &6Chest&r and a &6Carpet&r, and lead one with a &6Lead&r: the others follow in a caravan. | Dê um &6Baú&r e um &6Tapete&r, e puxe uma com a &6Corda&r: as outras seguem em caravana.
+
+= 53BC0BBC564412AE maria
+No taming needed: just put a &6Saddle&r on it. It carries two riders and dashes forward. While riding, hold &6Left Alt&r to look around without turning the camel (free look). | Não precisa domar: é só colocar a &6Sela&r. Leva duas pessoas e dá uma arrancada. Enquanto estiver montando, segure &6Alt esquerdo&r para olhar em volta sem virar o camelo (câmera livre).
+The &6Camel Husk&r of the desert works the same and eats &6Rabbit's Foot&r. | O &6Camelo Mumificado&r do deserto funciona igual e come &6Pé de Coelho&r.
+
+= 2A22693422EE7D17 maria
+This nautilus lives in the deep and looks at me like I am the strange one. To tame it, give it a &6Pufferfish&r or a &6Bucket of Pufferfish&r, and it is yours. | Esse náutilo vive lá no fundo e me olha como se eu fosse a estranha da história. Para domar, dê um &6Baiacu&r ou um &6Balde com Baiacu&r, e ele é seu.
+Then put a &6Saddle&r on it, and it takes you under the sea, with a dash. The zombie nautilus comes with a drowned riding on top. While riding, hold &6Left Alt&r to look around without turning your mount (free look). | Depois coloque a &6Sela&r, e ele te leva debaixo d'água com uma arrancada. O náutilo zumbi vem com um afogado montado em cima. Enquanto estiver montando, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre).
+
+= 5EC29AFDBE20BBEE maria
+Ah, the Happy Ghast! Put a block of &6Dried Ghast&r in the water and wait: a little ghast is born and grows into your friend. It loves &6Snowballs&r, so keep a few handy. | Ah, o Ghast Feliz! Coloque um bloco de &6Ghast Seco&r na água e espere: nasce um ghastinho que cresce e vira seu amigo. Ele adora &6Bolas de Neve&r, então tenha algumas por perto.
+Put a &6Harness&r on it to fly with your friends. While riding, hold &6Left Alt&r to look around without turning your mount (free look). | Coloque um &6Arreio&r nele para voar com os amigos. Enquanto estiver montando, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre).
+
+= 15ABFF30F95EADA1 maria
+The scorpion is a tricky one. Win its trust little by little, and finish the taming with a &6Fermented Spider Eye&r. | O escorpião é desconfiado. Ganhe a confiança dele aos poucos e termine a doma com um &6Olho de Aranha Fermentado&r.
+Once tamed, it sits when you tell it to, and its sting is poisonous, so keep your distance from the wild ones. | Domado, ele senta quando você manda, e a ferroada dele envenena. Cuidado com os selvagens, e mantenha distância deles.
+
+= 55185DC57EDED459 maria
+Ducks are my favorite noise in the morning. Tame it by &6petting&r: right click with an empty hand. | Pato é o barulho que eu mais gosto de manhã. Dome com &6carinho&r: botão direito com a mão vazia.
+Once tamed, it fishes all by itself. Carry it around in a &6Duck Sack&r. | Domado, ele pesca sozinho. Leve ele no &6Saco de Pato&r, e ele vai quietinho com você.
+
+= 110B2983ED2A7A45 maria
+This goose once chased me across the whole pasture, and I still have not forgiven it. Tame it by &6petting&r: right click with an empty hand. | Esse ganso já me perseguiu pelo pasto inteiro, e até hoje não esqueci. Dome com &6carinho&r: botão direito com a mão vazia.
+Once tamed, it follows you and scares off the monsters around. Now it chases monsters, not me. | Domado, ele te segue e intimida os monstros por perto. Agora ele corre atrás de monstro, e não de mim.
+
+= 7CE269ADEA2460C8 maria
+Frostbiter is a proud one, and it will only accept you after you offer it &6Holly Berries&r a few times. Be patient, it may take a few tries. | Mordigelo é orgulhoso, e só aceita você depois de ganhar algumas &6Azevinhos&r. Tenha paciência, pode levar algumas tentativas.
+Put a &6Saddle&r on it and guide it with a &6Holly Berries on a Stick&r. It drops horns and gives milk. While riding, hold &6Left Alt&r to look around without turning your mount (free look). | Coloque a &6Sela&r e guie com uma &6Vara com Azevinho&r. Ele solta chifres e dá leite. Enquanto estiver montando, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre).
+
+= 30A7BAA7AF791393 maria
+Red pandas are sweet, but they will not come near you empty-handed. Lure it with &6Sweet Berries&r, and tame it with &6petting&r: right click with an empty hand. | Panda-vermelho é uma graça, mas não chega perto de mão vazia. Atraia com &6Bagas Doces&r e dome com &6carinho&r: botão direito com a mão vazia.
+Once tamed, it runs after you, and naps the moment you stop. Such a lazy little thing. | Domado, ele corre atrás de você e tira uma soneca assim que você para. Que preguiçoso mais fofo.
+
+= 46B84873E7AA9767 maria
+This tiny snow bird is so small that I nearly missed it on the first day. Tame it by &6petting&r: right click with an empty hand. | Esse passarinho da neve é tão pequeno que quase não o vi no primeiro dia. Dome com &6carinho&r: botão direito com a mão vazia.
+Once tamed, it flies after you wherever you go, even to the far end of the valley. | Domado, ele voa atrás de você aonde for, até a ponta mais distante do vale.
+
+= 0CAAF6281B2B2635 maria
+A ladybug is good luck in my garden. Tame it by &6petting&r: right click with an empty hand. | A joaninha dá sorte para a minha horta. Dome com &6carinho&r: botão direito com a mão vazia.
+Once tamed, it gives off a healing aura, so the whole field stays a little healthier. | Domada, ela solta uma aura que cura, e o campo inteiro fica um pouco mais saudável.
+
+= 03B38AF7A1CA1A48 maria
+The roly-poly rolls into a ball at the slightest touch, so be gentle. Lure it with &6Mushrooms&r, and tame it with &6petting&r: right click with an empty hand. | O tatuzinho se enrola na bolinha ao menor toque, então seja gentil. Atraia com &6Cogumelos&r e dome com &6carinho&r: botão direito com a mão vazia.
+Put a &6Chest&r on a tamed one, and it carries items for you, slowly and surely. | Coloque um &6Baú&r nele já domado, e ele carrega itens para você, devagarinho e sem falhar.
+
+= 5333D675E9C5369B maria
+Snails are slow, but they never forget a face. Lure it with &6Leaves&r, and tame it with &6petting&r: right click with an empty hand. | Caracol é lento, mas nunca esquece uma cara. Atraia com &6Folhas&r e dome com &6carinho&r: botão direito com a mão vazia.
+Use a &6Glass Bottle&r on it to collect &6Snail Slime&r, and do it gently. | Use um &6Frasco de Vidro&r nele para pegar &6Gosma de Caracol&r, e faça com calma.
+
+= 5E3FD2CE963BA0CE maria
+This stag beetle has the biggest horns I have ever seen. Tame it by &6petting&r: right click with an empty hand. | Esse besouro-veado tem os maiores chifres que já vi. Dome com &6carinho&r: botão direito com a mão vazia.
+Once tamed, it fights by your side. I would trust it with my garden. | Domado, ele luta ao seu lado. Eu confiaria a minha horta a ele.
+
+= 7C1C7B9AE139DF40 maria
+The stick bug is so hard to spot among the twigs that I always end up looking twice. Tame it by &6petting&r: right click with an empty hand. | O bicho-pau é difícil de achar no meio dos galhos, e eu sempre olho duas vezes. Dome com &6carinho&r: botão direito com a mão vazia.
+Once tamed, it follows you around. Easy to keep, since it never makes a sound. | Domado, ele te segue por aí. Fácil de manter, porque nunca faz barulho.
+
+= 6B19BF8484432947 maria
+The acorn weevil looks harmless, but it is a little warrior. Tame it by &6petting&r: right click with an empty hand. | O gorgulho parece inofensivo, mas é um guerreirinho. Dome com &6carinho&r: botão direito com a mão vazia.
+Once tamed, it attacks your enemies from a distance. Keep it close to the rows of corn. | Domado, ele ataca seus inimigos de longe. Deixe por perto das fileiras de milho.
+
+= 003377D7813A7DFC maria
+Penguins love music, but only the babies can learn it. Play the &6Flute&r near a baby penguin, and it will pick up the tune. The adults say they are too old for music, and I do not argue with them. | Pinguim adora música, mas só os filhotes aprendem. Toque a &6Flauta&r perto de um pinguinzinho e ele pega a melodia. Os adultos dizem que já estão velhos para isso, e eu não discuto com eles.
+Only about 1 in 3 has the talent, so keep trying. Call a tamed musician back with a &6Whistle&r, and carry it in a &6Briefcase&r. | Só mais ou menos 1 em cada 3 tem talento, então insista. Chame um músico domado de volta com o &6Apito&r, e leve ele numa &6Maleta&r.
+
+= 7F846C3950533683 maria
+The mantis is a calm musician who plays the &6Violin&r. Play it near the mantis to teach it music. | O louva-a-deus é um músico calmo, e o instrumento dele é o &6Violino&r. Toque por perto para ensinar música a ele.
+Only about 1 in 3 has the talent, so keep trying. Call a tamed musician back with a &6Whistle&r, and carry it in a &6Briefcase&r. | Só mais ou menos 1 em cada 3 tem talento, então insista. Chame um músico domado de volta com o &6Apito&r, e leve ele numa &6Maleta&r.
+
+= 507D6DEB530D6B8D maria
+The macaw is a showy one, and she plays the &6Double Bass&r. Wild macaws ask riddles and pay the answer with a feather, which I think is fair. | A arara é exibida, e a instrumentista toca o &6Contrabaixo&r. As araras selvagens fazem charadas e pagam a resposta com uma pena, o que eu acho justo.
+Play her instrument near her to teach it music. Only about 1 in 3 has the talent, so keep trying. Call a tamed musician back with a &6Whistle&r, and carry it in a &6Briefcase&r. | Toque o instrumento dela por perto para ensinar música. Só mais ou menos 1 em cada 3 tem talento, então insista. Chame um músico domado de volta com o &6Apito&r, e leve ele numa &6Maleta&r.
+
+= 710E93F24F2BBAFE maria
+The beaver has a talent for the &6Saxophone&r, and it plays with its whole heart. Play it near the beaver to teach it music. | O castor tem talento para o &6Saxofone&r, e toca com o coração inteiro. Toque por perto para ensinar música a ele.
+Only about 1 in 3 has the talent, so keep trying. Call a tamed musician back with a &6Whistle&r, and carry it in a &6Briefcase&r. | Só mais ou menos 1 em cada 3 tem talento, então insista. Chame um músico domado de volta com o &6Apito&r, e leve ele numa &6Maleta&r.
+
+= 034271E79166090F maria
+The sea lion keeps a steady beat on the &6Drum&r, and it never misses one. Play it near the sea lion to teach it music. | O leão-marinho mantém o ritmo no &6Tambor&r, e nunca erra uma batida. Toque por perto para ensinar música a ele.
+Only about 1 in 3 has the talent, so keep trying. Call a tamed musician back with a &6Whistle&r, and carry it in a &6Briefcase&r. | Só mais ou menos 1 em cada 3 tem talento, então insista. Chame um músico domado de volta com o &6Apito&r, e leve ele numa &6Maleta&r.
+
+= 58B7A9407E93302E maria
+The lemur has a clever ear for the &6Oboe&r. It sings out its tunes with a bit of drama. Play it near the lemur to teach it music. | O lêmure tem ouvido para o &6Oboé&r, e canta as melodias com um pouco de drama. Toque por perto para ensinar música a ele.
+Only about 1 in 3 has the talent, so keep trying. Call a tamed musician back with a &6Whistle&r, and carry it in a &6Briefcase&r. | Só mais ou menos 1 em cada 3 tem talento, então insista. Chame um músico domado de volta com o &6Apito&r, e leve ele numa &6Maleta&r.
+
+= 7AA804869DC7C0F6 maria
+This red panda plays in the orchestra, and it takes its job very seriously. Its instrument is the &6Keytar&r, and it turns &6Bamboo&r into &6Sharp Bamboo&r with its paws. Play its instrument near it to teach it music. | Esse panda-vermelho toca na orquestra e leva o trabalho muito a sério. O instrumento dele é o &6Keytar&r, e ele transforma &6Bambu&r em &6Bambu Afiado&r com as patas. Toque o instrumento dele por perto para ensinar música.
+Only about 1 in 3 has the talent, so keep trying. Call a tamed musician back with a &6Whistle&r, and carry it in a &6Briefcase&r. | Só mais ou menos 1 em cada 3 tem talento, então insista. Chame um músico domado de volta com o &6Apito&r, e leve ele numa &6Maleta&r.
+
+= 0D29281FD84CCD06 maria
+Madame Butterfly is elegant and a bit dramatic, and she loves a show. Lure her with the &6Offering for M. Butterfly&r, then play the &6Cello&r for her. | Madame Borboleta é elegante e um pouco dramática, e adora um espetáculo. Atraia com a &6Oferenda para M. Borboleta&r e depois toque o &6Violoncelo&r para ela.
+Once she is with you, she conducts the butterflies around her, and the whole garden looks like a ballet. | Com ela ao seu lado, ela rege as borboletas em volta, e o jardim inteiro vira balé.
+
+= 605A3DB021F4A005 maria
+Find a choir of 5 frogs or more, and give the &6Baton&r to the frog who conducts. It is the best seat in the house, I promise. | Ache um coral com 5 sapos ou mais e entregue a &6Batuta&r ao sapo que rege. É o melhor lugar da casa, pode acreditar.
+From then on, that quirky frog is the conductor of your orchestra. | A partir daí, esse sapo excêntrico vira o regente da sua orquestra.
+
+= 745E12F1496AAA8E maria
+Rabbits are my weakness. Tame it by &6petting&r: right click with an empty hand. The carrot is for breeding, so keep it for later. | Coelho é a minha fraqueza. Dome com &6carinho&r: botão direito com a mão vazia. A cenoura é para cruzar, então guarde para depois.
+With affection, it brings you a &6Rabbit's Foot&r and &6Fine Wool&r. Lucky, soft, and mine. | Com afeição, ele te traz um &6Pé de Coelho&r e &6Lã Fina&r. Sorte e maciez, tudo na mesma casa.
+
+= 4D020AF53048B9EB maria
+The frog hops around my garden at dusk, and I love its croak. Tame it by &6petting&r: right click with an empty hand. | O sapo pula pela minha horta no fim do dia, e eu adoro o coaxar dele. Dome com &6carinho&r: botão direito com a mão vazia.
+With affection, it brings &6Frog Legs&r and &6Sap&r. It also eats the small slimes and spits out a &6Slimeballs&r. Neat, if a bit gross. | Com afeição, ele traz &6Coxa de Rã&r e &6Seiva&r. Também come os slimes pequenos e solta &6Bola de Slime&r. Bem útil, mesmo sendo meio nojento.
+
+= 7D07451F33AF864E maria
+The crow is clever, and it keeps watch over my fields. Tame it by &6petting&r: right click with an empty hand. | O corvo é esperto, e cuida dos meus campos como um vigia. Dome com &6carinho&r: botão direito com a mão vazia.
+Once tamed, it rides on your shoulder like a parrot, and it caws when danger comes close. Watch out, it is a bit of a gossip. | Domado, ele vai no seu ombro, como o papagaio, e grasna quando um perigo chega perto. Cuidado, ele é um fofoqueiro.
+
+= 367D33FEB1D7C90B maria
+This cow gives me the best milk in the valley, and she knows it. Tame it by &6petting&r: right click with an empty hand. | Essa vaca me dá o melhor leite do vale, e ela sabe disso. Dome com &6carinho&r: botão direito com a mão vazia.
+She gives &6Milk&r with the &6Milk Pail&r, and once tamed she follows you all the way to the barn. | Ela dá &6Leite&r com o &6Balde de Leite&r, e domada segue você até o celeiro.
+
+= 60D0D04231C25779 maria
+The mooshroom is my favorite cow in the mushroom field. Tame it by &6petting&r: right click with an empty hand. | O mooshroom é a minha vaca favorita do campo de cogumelos. Dome com &6carinho&r: botão direito com a mão vazia.
+It gives &6Milk&r, and with affection it finds &6Truffles&r. Use a &6Bowl&r on it to get mushroom stew, which I eat every winter. | Ele dá &6Leite&r e, com afeição, acha &6Trufas&r. Uma &6Tigela&r nele vira ensopado de cogumelo, que eu como todo inverno.
+
+= 48710754E517BF8D maria
+This pig loves to dig, and it finds &6Truffles&r for you when it likes you. Tame it by &6petting&r: right click with an empty hand. | Esse porquinho adora fuçar, e acha &6Trufas&r para você quando gosta de você. Dome com &6carinho&r: botão direito com a mão vazia.
+With affection, it digs up &6Truffles&r. With a &6Saddle&r and a &6Carrot on a Stick&r, it becomes a mount. While riding, hold &6Left Alt&r to look around without turning your mount (free look). | Com afeição, ele fuça &6Trufas&r. Com &6Sela&r e &6Vara com Cenoura&r, vira montaria. Enquanto estiver montando, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre).
+
+= 3861BE4428797177 maria
+Sheep are the softest part of my farm. Tame it by &6petting&r: right click with an empty hand. | Ovelha é a parte mais macia da minha fazenda. Dome com &6carinho&r: botão direito com a mão vazia.
+Shear it for wool, use a bucket on it for &6Sheep Milk&r, and with affection it brings &6Fine Wool&r. | Tosa com a tesoura para lã, use o balde para tirar &6Leite de Ovelha&r, e com afeição ela traz &6Lã Fina&r.
+
+= 75C199E0A9952048 maria
+Chickens are the first thing I see when I wake up. Tame it by &6petting&r: right click with an empty hand. | Galinha é a primeira coisa que vejo quando acordo. Dome com &6carinho&r: botão direito com a mão vazia.
+It lays eggs, and with affection it lays &6Large Eggs&r. Breakfast is sorted! | Ela bota ovos e, com afeição, &6Ovos Grandes&r. Café da manhã resolvido!
+
+= 67C62E53FD17AC23 maria
+This goat is a bit of a rascal, and it headbutts everything it sees. Tame it by &6petting&r: right click with an empty hand. | Essa cabra é danadinha, e dá cabeçada em tudo que vê. Dome com &6carinho&r: botão direito com a mão vazia.
+Use a &6Milk Pail&r for &6Goat Milk&r. When it headbutts, it may drop a &6Goat Horn&r, so keep your eyes open. | Use o &6Balde de Leite&r para tirar &6Leite de Cabra&r. Quando ela dá cabeçada, pode soltar um &6Chifre de Cabra&r, então fique de olho.
+
+= 4520DD204F2E7E17 maria
+Bats are shy, and I only see them at dusk. Tame it by &6petting&r: right click with an empty hand. | Morcego é tímido, e eu só vejo no fim do dia. Dome com &6carinho&r: botão direito com a mão vazia.
+With affection, it brings &6Passion Fruit&r. Sweet fruit from a sweet little bat. | Com afeição, ele traz &6Maracujá&r. Fruta doce de um morcego doce.
+
+= 0A38C32A6C0A2331 maria
+Bees are the best helpers in my garden. Tame it by &6petting&r: right click with an empty hand. | Abelha é a melhor ajudante da minha horta. Dome com &6carinho&r: botão direito com a mão vazia.
+It pollinates the crops it passes by, and it fills the hives with honey. My kind of worker! | Ela poliniza as plantações por onde passa, e enche as colmeias de mel. Trabalhadora do jeito que eu gosto!
+
+= 4259B4E591AE0952 maria
+Turtles are slow and patient, and I admire that. Tame it by &6petting&r: right click with an empty hand. | Tartaruga é lenta e paciente, e eu admiro isso. Dome com &6carinho&r: botão direito com a mão vazia.
+With affection, it brings a &6Turtle Eggs&r and a &6Dragonfly Wings&r. When the baby grows up, it drops a &6Turtle Scute&r. | Com afeição, ela traz um &6Ovo de Tartaruga&r e uma &6Asa de Libélula&r. Quando o filhote cresce, solta uma &6Escama de Tartaruga&r.
+
+= 7201D9ACFD2DAC26 maria
+Pandas are so round and funny, and they always look like they are about to fall over. Tame it with &6Sugar Cane&r. | Panda é tão redondo e engraçado, parece que vai cair a qualquer momento. Dome com &6Cana-de-Açúcar&r.
+With affection, it brings &6Oranges&r. A baby that sneezes drops a &6Slimeball&r, so keep a bucket ready. | Com afeição, ele traz &6Laranjas&r. Filhote que espirra solta &6Bola de Slime&r, então deixe um balde por perto.
+
+= 79C6272D7F3AA36E maria
+Dolphins are my favorite swimmers. Tame it with &6Dried Kelp&r. | Golfinho é o meu nadador favorito. Dome com &6Algas Secas&r.
+Swim close to it and you get a &6Dolphin's Grace&r. Give it fish, and it leads you to a treasure. Trust the dolphin, it knows where the good stuff is. | Nadar perto dele dá uma &6Dádiva Marinha&r, e com peixe ele leva você até um tesouro. Confie no golfinho, ele sabe onde estão as coisas boas.
+
+= 502C5ACC41C89777 maria
+The squid is shy, and it squirts ink whenever I get too close. Tame it by &6petting&r: right click with an empty hand. | A lula é tímida, e solta tinta sempre que chego perto demais. Dome com &6carinho&r: botão direito com a mão vazia.
+A &6Milk Pail&r gets you the &6Ink Sacs&r, and with affection it brings &6Antique Ink&r. Ink with history! | O &6Balde de Leite&r tira a &6Bolsa de Tinta&r, e com afeição ela traz &6Tinta Antiga&r. Tinta com história!
+
+= 48937E5E5ABA6B3E maria
+The glow squid lights up the dark water like a little lantern. Tame it by &6petting&r: right click with an empty hand. | A lula-brilhante ilumina a água escura como uma lanterninha. Dome com &6carinho&r: botão direito com a mão vazia.
+A &6Milk Pail&r gets you the &6Glow Ink Sacs&r, and with affection it brings &6Legendary Ink&r. A treasure for any scribe. | O &6Balde de Leite&r tira a &6Bolsa de Tinta Brilhante&r, e com afeição ela traz &6Tinta Lendária&r. Um tesouro para qualquer escriba.
+
+= 2A6AD09B34353D26 maria
+The armadillo rolls up in a ball when it feels scared, and I understand it completely. Tame it by &6petting&r: right click with an empty hand. | O tatu se enrola numa bolinha quando sente medo, e eu entendo bem. Dome com &6carinho&r: botão direito com a mão vazia.
+Brush it with a &6Brush&r to get &6Armadillo Scutes&r, which makes the &6Wolf Armor&r. Be gentle with the brush, please. | Escove com o &6Pincel&r para tirar &6Escama de Tatu&r, que faz a &6Armadura de Lobo&r. Escove com jeitinho, por favor.
+
+= 5BC6CFF0A226515F maria
+This sniffer digs through the ground like it is looking for a lost necklace. Tame it with a &6Moss Block&r. | Esse farejador fuça o chão como se procurasse um colar perdido. Dome com um &6Bloco de Musgo&r.
+It sniffs out old seeds, and with affection it brings &6Artifact Shards&r and a &6Sniffer Egg&r. Treasure hunter, that one. | Ele fareja sementes antigas e, com afeição, traz &6Fragmentos de Artefato&r e um &6Ovo de Farejador&r. Caçador de tesouro, esse aí.
+
+= 103A7D70BC9934F2 maria
+The strider walks across lava as if it were a puddle, and it always looks a bit surprised by the heat. Tame it with a &6Crimson Fungus&r. | O marchador anda sobre a lava como se fosse uma poça, e sempre parece surpreso com o calor. Dome com um &6Fungo Carmesim&r.
+With a &6Saddle&r and a &6Warped Fungus on a Stick&r, it carries you across the lava. While riding, hold &6Left Alt&r to look around without turning your mount (free look). | Com uma &6Sela&r e uma &6Vara com Fungo Distorcido&r, ele leva você por cima da lava. Enquanto estiver montando, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre).
+
+= 7DB892628987C76B maria
+The moobloom is a flower cow, and I think it is the prettiest animal on the farm. Tame it by &6petting&r: right click with an empty hand. | A florivaca é uma vaca com flores, e acho o animal mais bonito da fazenda. Dome com &6carinho&r: botão direito com a mão vazia.
+It gives &6Amethyst Milk&r with the bucket and, with affection, the &6Totem of Glowth&r. | Ela dá &6Leite de Ametista&r com o balde e, com afeição, o &6Totem do Brilho&r.
+
+= 185AAD8298006233 maria
+The snow pig is fluffy and cold to the touch, and it loves to dig up &6Truffles&r. Tame it by &6petting&r: right click with an empty hand. | O porco da neve é fofinho e gelado ao toque, e adora fuçar &6Trufas&r. Dome com &6carinho&r: botão direito com a mão vazia.
+With affection, it digs up &6Truffles&r, just like the regular pig. | Com afeição, ele fuça &6Trufas&r, igual ao porco comum.
+
+= 51949971F1E01210 maria
+The water buffalo loves to wallow in the mud, and it is calmer than it looks. Tame it by &6petting&r: right click with an empty hand. | O búfalo-d'água adora se afundar na lama, e é mais calmo do que parece. Dome com &6carinho&r: botão direito com a mão vazia.
+Use a &6Milk Pail&r on it for &6Buffalo Milk&r. | Use o &6Balde de Leite&r nele para tirar &6Leite de Búfala&r.
+
+= 51CFED5AEFDECBC2 maria
+The highland cattle has that big fringe that makes it look like a rock star. Tame it by &6petting&r: right click with an empty hand. | O iaque tem aquela franja enorme que faz parecer uma estrela do rock. Dome com &6carinho&r: botão direito com a mão vazia.
+Use a &6Milk Pail&r for &6Milk&r and shears for wool. The dark and warped variants count too. | Use o &6Balde de Leite&r para tirar &6Leite&r e a tesoura para lã. As variantes sombria e distorcida contam junto.
+
+= 0AC6822565D0B6D6 maria
+The chapple is a fluffy little friend that loves apples. Tame it by &6petting&r: right click with an empty hand. | O brahmaçã é um amiguinho fofo que adora maçãs. Dome com &6carinho&r: botão direito com a mão vazia.
+It lays &6Apples&r every so often. Lays them! And you can shear it too. | De tempos em tempos ela bota &6Maçãs&r. Bota! E também dá para tosquiar.
+
+= 11E9241D2D228614 maria
+The bison is big, strong, and a little grumpy until you offer it a snack. Tame it with an &6Apple&r. | O bisão é grande, forte e meio ranzinza até você oferecer um lanche. Dome com uma &6Maçã&r.
+Use a &6Milk Pail&r on it for &6Buffalo Milk&r. | Use o &6Balde de Leite&r nele para tirar &6Leite de Búfala&r.
+
+= 3B61250814C5134C maria
+The minisheep is tiny and so cute I could cry. Tame it by &6petting&r: right click with an empty hand. | A mini ovelha é minúscula e tão fofa que me dá vontade de chorar. Dome com &6carinho&r: botão direito com a mão vazia.
+Use a bucket on it for &6Sheep Milk&r, and with affection it brings &6Fine Wool&r. | Use o balde nela para tirar &6Leite de Ovelha&r e, com afeição, ela traz &6Lã Fina&r.
+
+= 5F3A6D74B5373F58 maria
+The deer is graceful and gentle, and it lives in the forest near my house. Tame it with an &6Apple&r. | O cervo é elegante e gentil, e vive na floresta perto da minha casa. Dome com uma &6Maçã&r.
+With affection, it brings dried fruits like blueberries, strawberries and other sweet berries. | Com afeição, ele traz frutinhas secas: mirtilo, morango, bagas doces e outras.
+
+= 7C3CAB5C225719CA maria
+The cassowary is a fierce bird, and I would not turn my back on it. Tame it with &6Sweet Berries&r. | O casuar é uma ave brava, e eu não daria as costas para ela. Dome com &6Bagas Doces&r.
+Once tamed, it fights at your side against whoever attacks you. | Domado, ele briga do seu lado contra quem atacar você.
+
+= 18362280BD4E74AC maria
+The beaver is a little engineer, always gnawing on wood. Tame it by &6petting&r: right click with an empty hand. | O castor é um pequeno engenheiro, sempre roendo madeira. Dome com &6carinho&r: botão direito com a mão vazia.
+Give it logs, and it gnaws the bark and gives you &6Stripped Logs&r. | Dê toras para ele, e ele rói a casca e devolve &6Troncos Descascados&r.
+
+= 6A939C743A7228BC maria
+The elephant is huge, but it is gentle with me. Tame it with a &6Hay Bale&r. | O elefante é enorme, mas comigo é gentil. Dome com um &6Fardo de Feno&r.
+You can ride it, and once tamed it charges whoever attacks you. | Dá para montar, e domado ele investe contra quem atacar você.
+
+= 1CB2606907846CD6 maria
+The giraffe is so tall it sees the whole farm from up there. Tame it with &6Leaves&r. | A girafa é tão alta que vê a fazenda inteira lá de cima. Dome com &6Folhas&r.
+You can ride it, and it runs in bursts. From up high, it reaches the acacia leaves. | Dá para montar e ela corre em arrancadas. Do alto, alcança as folhas das acácias.
+
+= 2241D48BD94E1431 maria
+The hippo looks lazy, but it is strong and not to be messed with. Tame it with a &6Melon Slice&r. | O hipopótamo parece preguiçoso, mas é forte e não se deve mexer com ele. Dome com uma &6Fatia de Melancia&r.
+Once tamed, it bites whoever attacks you. | Domado, ele morde quem atacar você.
+
+= 7E7E4E803D6571FE maria
+The lion is a pouncing hunter, and the lioness is just as skilled. Tame it with &6Steak&r. | O leão é um caçador de bote, e a leoa é igualmente habilidosa. Dome com &6Filé&r.
+Once tamed, it attacks whoever attacks you. The lioness counts too and is tamed the same way. | Domado, ele ataca quem atacar você. A leoa também conta e se doma do mesmo jeito.
+
+= 42FA42470529C95D maria
+The raccoon is a sneaky little thief, and it loves to rummage through bags. Tame it by &6petting&r: right click with an empty hand. | O guaxinim é um ladrãozinho esperto, e adora revirar sacolas. Dome com &6carinho&r: botão direito com a mão vazia.
+With affection, it finds &6Scavenged Food Bags&r, &6Trash Bags&r and even an &6Artifact Trove&r. | Com afeição, ele acha &6Saco de Comida&r, &6Saco de Lixo&r e até &6Tesouro de Artefatos&r.
+
+= 56EE22F9BC0C9111 maria
+The squirrel is always busy, running up and down the trees. Tame it by &6petting&r: right click with an empty hand. | O esquilo está sempre ocupado, subindo e descendo as árvores. Dome com &6carinho&r: botão direito com a mão vazia.
+With affection, it gathers wild berries for you, like salmonberry and boysenberry. | Com afeição, ele junta frutinhas silvestres para você, como salmonberry e boysenberry.
+
+= 037A3F72ADEB17C0 maria
+The swift fox is quick and shy, and it does not trust anyone easily. Tame it by &6petting&r: right click with an empty hand. | A raposa-veloz é rápida e tímida, e não confia em qualquer um. Dome com &6carinho&r: botão direito com a mão vazia.
+Whoever earns its trust gets a gift every now and then. | Quem ganha a confiança dela recebe presentes de vez em quando.
+
+= 17633E40D8FB7D5E maria
+The otter is my favorite swimmer on the river. Tame it by &6petting&r: right click with an empty hand. | A lontra é a minha nadadora favorita do rio. Dome com &6carinho&r: botão direito com a mão vazia.
+It hunts fish in the river and cracks shellfish floating on its back. | Ela caça peixes no rio e quebra mariscos boiando de barriga para cima.
+
+= 1641FE6C605599E4 maria
+The dumbo octopus is round and soft, with ears like a cartoon, and it floats around the deep sea like a balloon. Tame it by &6petting&r: right click with an empty hand. | O polvo-dumbo é redondinho e macio, com orelhas de desenho animado, e flutua pelo fundo do mar como um balão. Dome com &6carinho&r: botão direito com a mão vazia.
+Near it, you get air bubbles underwater. It fits in a bucket. | Perto dele, você ganha bolhas de ar debaixo d'água. Cabe num balde.
+
+= 039119DCEAB868F8 maria
+The sea bunny is a sea slug with bunny ears, and I think it is the cutest thing in the ocean. Tame it by &6petting&r: right click with an empty hand. | O coelho-do-mar é uma lesma-do-mar com orelhas de coelho, e acho a coisa mais fofa do oceano. Dome com &6carinho&r: botão direito com a mão vazia.
+A &6Glass Bottle&r gets you &6Sea Bunny Slime&r. It fits in a bucket. | Um &6Frasco de Vidro&r tira a &6Gosma de Coelho-do-Mar&r. Cabe num balde.
+
+= 47F485C070CAEFB5 maria
+The leaf insect looks exactly like a leaf, so I always have to look twice. Tame it by &6petting&r: right click with an empty hand. | O inseto-folha parece uma folha de verdade, então eu sempre preciso olhar duas vezes. Dome com &6carinho&r: botão direito com a mão vazia.
+It is a companion: once tamed, it follows you and never despawns. | É um bicho de companhia: domado, segue você e nunca some do mundo.
+
+= 447A38475908BEF2 maria
+Butterflies are my favorite visitors in the garden, so pretty and so light. Tame it by &6petting&r: right click with an empty hand. | Borboletas são minhas visitas favoritas no jardim, tão bonitas e tão leves. Dome com &6carinho&r: botão direito com a mão vazia.
+It is a companion: once tamed, it follows you and never despawns. | É um bicho de companhia: domado, segue você e nunca some do mundo.
+
+= 19D40D0DC63240D3 maria
+The emperor penguin is tall and proud, and it looks like it wears a tuxedo. Tame it with a &6Snowball&r. | O pinguim-imperador é alto e orgulhoso, e parece que usa smoking. Dome com uma &6Bola de Neve&r.
+Adults do not learn music, but they breed with fish, and the chicks are little penguins that can learn the &6Flute&r. | Os adultos não aprendem música, mas cruzam com peixe, e os filhotes são pinguinzinhos que aprendem a &6Flauta&r.
+
+= 5BD60DC8674FFEBD maria
+The fiddler crab is a little musician, and it waves its big claw like a conductor. Tame it by &6petting&r: right click with an empty hand. | O caranguejo violinista é um pequeno músico, e acena com a pinça grande como um maestro. Dome com &6carinho&r: botão direito com a mão vazia.
+It dances when music plays nearby. The &6Fiddler Crab Shell&r brews a &6Potion of Resilience&r. | Ele dança quando toca música por perto. A &6Casca de Caranguejo Violinista&r vira &6Poção de Resiliência&r.
+
+= 71ED907267717B78 maria
+The oretoise is a turtle made of stone, and it is slow but very strong. Tame it with a &6Melon Slice&r. | A pedraruga é uma tartaruga de pedra, lenta, mas muito forte. Dome com uma &6Fatia de Melancia&r.
+Break the ore from its shell to get the ore. &6Glow Berries&r make it grow back. | Quebre o minério do casco para ganhar o minério. &6Bagas Brilhantes&r fazem ele crescer de novo.
+
+= 42F867F215874DC7 maria
+This deer is a companion, and it always stays close to home. Tame it with an &6Apple&r. | Esse cervo é um companheiro, e sempre fica perto de casa. Dome com uma &6Maçã&r.
+Once tamed, it follows you and never despawns. | Domado, segue você e nunca some do mundo.
+
+= 6FE50EEAC2BFFBCA maria
+The boar is a stout, grumpy little companion. Tame it with a &6Brown Mushroom&r. | O javali é um companheiro baixinho e meio ranzinza. Dome com um &6Cogumelo Marrom&r.
+It is a companion: once tamed, it follows you and never despawns. | É um bicho de companhia: domado, segue você e nunca some do mundo.
+
+= 2AC9C3D0971C7A68 maria
+This crab digs in the sand, and it is always hiding somewhere on the beach. Tame it by &6petting&r: right click with an empty hand. | Esse caranguejo cava na areia, e vive se escondendo pela praia. Dome com &6carinho&r: botão direito com a mão vazia.
+It fits in a bucket. | Cabe num balde.
+
+= 174D55E31983631E maria
+The snail is slow and carries its house on its back, and I respect that a lot. Tame it by &6petting&r: right click with an empty hand. | O caracol é lento e carrega a casa nas costas, e eu respeito muito isso. Dome com &6carinho&r: botão direito com a mão vazia.
+With affection, it brings &6Snail Shell Pieces&r and a few &6Strawberries&r. | Com afeição, ele traz &6Pedaço de concha de caracol&r e um &6Morango&r.
+
+= 1E0F2F60BECE7BC2 maria
+The turkey struts around the farm like it owns the place. Tame it by &6petting&r: right click with an empty hand. | O peru anda pela fazenda como se fosse dono do lugar. Dome com &6carinho&r: botão direito com a mão vazia.
+With affection, it brings some &6Large Turkey Eggs&r and some &6Elder Feathers&r. | Com afeição, ele traz um &6Ovo de peru&r e uma &6Pena Antiga&r.
+
+= 36B168BF3CC42425 maria
+The butterfly flies from flower to flower, and everywhere it lands, the plants grow stronger. Tame it by &6petting&r: right click with an empty hand. | A borboleta voa de flor em flor, e onde pousa, as plantas ficam mais fortes. Dome com &6carinho&r: botão direito com a mão vazia.
+It fertilizes the plants it passes by, like bone meal. | Ela fertiliza as plantas por onde passa, como farinha de osso.
+
+= 514FB526D8EC5609 maria
+The moth flies toward the light at night, always hoping to find a lantern. Tame it by &6petting&r: right click with an empty hand. | A mariposa voa atrás da luz à noite, sempre esperando encontrar uma lanterna. Dome com &6carinho&r: botão direito com a mão vazia.
+It is a calm little companion. | É um bichinho calmo de companhia.
+
+= 6AC91A81F65CB617 maria
+The cochineal is a tiny bug with a big personality, and it jumps further than you would expect. Tame it with &6Sugar&r. | A cochonilha é um inseto minúsculo com personalidade enorme, e pula mais longe do que você imagina. Dome com &6Açúcar&r.
+With a &6Saddle&r, it becomes a mount that jumps far. With affection, it brings &6Carmine Husks&r. While riding, hold &6Left Alt&r to look around without turning your mount (free look). | Com &6Sela&r, vira montaria que salta longe. Com afeição, traz &6Casca de Carmim&r. Montando nela, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre).
+
+= 7A65158F13A57530 maria
+The box turtle is a little home-body, and it carries its shell like a suitcase. Tame it by &6petting&r: right click with an empty hand. | A tartaruga-de-caixa é caseira, e carrega a casca como uma maleta. Dome com &6carinho&r: botão direito com a mão vazia.
+It is a companion: once tamed, it follows you and never despawns. | É um bicho de companhia: domado, segue você e nunca some do mundo.
+
+= 21D5A5D0E96EC78B maria
+The arrau turtle is big and wise, and it has walked the river banks of the Amazon for ages. Tame it by &6petting&r: right click with an empty hand. | A tartaruga-da-amazônia é grande e sábia, e anda pelas margens do rio há muito tempo. Dome com &6carinho&r: botão direito com a mão vazia.
+It is a companion: once tamed, it follows you and never despawns. | É um bicho de companhia: domado, segue você e nunca some do mundo.
+
+= 6B3D0A1C8D8AA2FB maria
+The starshell turtle has a shell full of stars, and it is the most dreamy turtle I know. Tame it by &6petting&r: right click with an empty hand. | A tartaruga-estrelada tem uma casca cheia de estrelas, e é a tartaruga mais sonhadora que conheço. Dome com &6carinho&r: botão direito com a mão vazia.
+It is a companion: once tamed, it follows you and never despawns. | É um bicho de companhia: domado, segue você e nunca some do mundo.
+
+= 1BC4D73235F525BC maria
+This crab is a shiny little companion that scuttles along the beach at my side. Tame it by &6petting&r: right click with an empty hand. | Esse caranguejo é um companheiro brilhante que anda de lado pela praia ao meu lado. Dome com &6carinho&r: botão direito com a mão vazia.
+It is a companion: once tamed, it follows you and never despawns. | É um bicho de companhia: domado, segue você e nunca some do mundo.
+
+= 210E28A3EDE9FE72 maria
+The snuffle is a fluffy friend with a messy coat, and it is hard to keep it looking neat. Tame it by &6petting&r: right click with an empty hand. | O snuffle é um amigo fofinho com pelagem bagunçada, e é difícil deixar ele arrumado. Dome com &6carinho&r: botão direito com a mão vazia.
+Shear it to take off its coat. &6Slimeballs&r and &6Magma Cream&r change its hairstyle. With affection, it brings &6Fine Wool&r. | Tosque para tirar a pelagem; &6Bola de Slime&r e &6Creme de Magma&r mudam o penteado. Com afeição, traz &6Lã Fina&r.

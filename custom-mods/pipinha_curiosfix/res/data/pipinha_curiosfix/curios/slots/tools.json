@@ -1,0 +1,7 @@
+{
+  "size": 6,
+  "order": 1000,
+  "icon": "minecraft:item/empty_slot_pickaxe",
+  "render_toggle": false,
+  "validators": ["curios:none"]
+}

@@ -1,0 +1,377 @@
+= 472F40ECF199DD42 maria
+Here the crops are fussier than in regular Minecraft. They need water, and the water next to them won't reach the soil on its own, so don't count on it. | Aqui as plantas são mais exigentes que no Minecraft normal. Elas precisam de água, e a água do lado não chega à terra sozinha, então não conte com isso.
+Water them every day with a &6Watering Can&r. I do it first thing in the morning, before my coffee goes cold, and my little sprouts thank me for it. | Regue todo dia com um &6Regador&r. Eu faço isso logo de manhã, antes que o café esfrie, e minhas mudinhas agradecem.
+At &66 AM&r the farmland dries out and the crops grow. If the soil is dry at that hour, they die, and I still remember the first batch I lost that way. | Às &66 da manhã&r a terra seca e as plantas crescem. Se o solo estiver seco nessa hora, elas morrem, e até hoje lembro da primeira leva que perdi assim.
+
+= 7D1394F6356086D0 maria
+Oh, if you have &6Savannas&r or &6Jungles&r nearby, you're lucky! For crops they count as &6Summer&r, only the season is shown as "Wet Season" and "Dry Season". | Ah, se você tem &6Savanas&r ou &6Selvas&r por perto, tem sorte! Para as plantas elas contam como &6Verão&r, só que a estação aparece como "Estação Chuvosa" e "Estação Seca".
+Set up a second farm there and forget about seasons. I have one like that myself, and I wouldn't trade it for anything. | Monte uma segunda fazenda ali e esqueça das estações. Eu tenho uma assim e não trocaria por nada.
+Frozen biomes follow the same rule, but they count as &6Winter&r. Snow lovers will enjoy that, and I've long since stopped leaving the house out there without a coat. | Os biomas congelados seguem a mesma regra, só que contam como &6Inverno&r. Quem gosta de neve vai adorar, e eu há muito tempo nem saio de casa nessas bandas sem casaco.
+
+= 3E08F21BA8F69499 maria
+The more villagers like you, the more at home they feel in town. Leon only warmed up to me after plenty of gifts, and he still grumbles about it. | Quanto mais os moradores gostam de você, mais em casa eles se sentem na cidade. O Leon só ficou simpático comigo depois de muito presente, e até hoje resmunga sobre isso.
+Hold &6Shift + Right Click&r on a villager to give a gift, but only once every 4 days. Nobody enjoys a present that comes out of obligation, so take it easy. | Segure &6Shift + Clique direito&r num morador para dar um presente, mas só uma vez a cada 4 dias. Ninguém gosta de presente dado por obrigação, então pegue leve.
+Anything with a sell value works as a gift, so the list is long. Search &6#villager_gift&r in JEI or EMI and pick your favorite. | Qualquer coisa com valor de venda serve de presente, então a lista é grande. Busque &6#villager_gift&r no JEI ou no EMI e escolha o seu favorito.
+
+= 6ADD884F3FFE5D42 maria
+Your farming life starts at the &6Market&r. Leon sells the basic seeds, and he does it with the face of someone who'd rather be asleep. | Sua vida no campo começa no &6Mercado&r. O Leon vende as sementes básicas com cara de quem preferia estar dormindo.
+Each crop only grows in certain seasons. Don't argue with a summer seed in the middle of winter, the item's tooltip shows which seasons work. | Cada planta só cresce em certas estações. Não adianta teimar com semente de verão no meio do inverno, a descrição do item mostra quais são as certas.
+By default, each season lasts &64 weeks (28 days)&r, but you can pick a different length. Hot biomes are always Summer and cold ones are always Winter, no arguing. | Por padrão, cada estação dura &64 semanas (28 dias)&r, mas você pode escolher outro tamanho. Biomas quentes são sempre Verão e os frios são sempre Inverno, sem discussão.
+Equip the Calendar and the top left corner of your screen shows the week and the season, like &6First week, Winter&r. I check it every single morning. | Equipe o Calendário e o canto superior esquerdo da tela mostra a semana e a estação, tipo &6Primeira semana, Inverno&r. Eu olho para ele todo santo dia.
+
+= 0A39B0C0A77E57B0 maria
+Once you've picked a spot, the first step is preparing a field of farmland. Don't rush it, badly tilled soil causes headaches later. | Escolhido o lugar, o primeiro passo é preparar um campo de terra arada. Não tenha pressa, terra mal arada dá dor de cabeça depois.
+When the crops are fully grown, &6Right Click&r to harvest them and keep the seed. Hoes can do a whole area at once, and I could watch them work for hours. | Quando as plantas estiverem bem crescidas, dê &6Clique direito&r para colher sem perder a semente. As enxadas fazem uma área inteira de uma vez, e eu fico vendo elas trabalharem por horas.
+
+= 596D2298299CCEED maria
+The &6Farmer's Almanac&r is every farmer's bedside book. It covers crops and farm animals in detail, and you'll need it to decide what to focus on each season. | O &6Farmer's Almanac&r é o livro de cabeceira de qualquer agricultor. Ele traz tudo sobre plantas e animais, e você precisa dele para decidir no que focar a cada estação.
+Leon sells it at the &6Market&r, but I sell it too, as the &6Shepherd&r. Buy it from me, with Leon's permission. | O Leon vende no &6Mercado&r, mas eu também vendo, como a &6Pastora&r. Pode comprar comigo mesmo, com licença do Leon.
+
+= 057A1891E5864EBF maria
+Buying seeds for crops that need them eats your profit alive, you know. The &6Seed Maker&r turns crops into seeds for free, and I've been doing it since I arrived. | Comprar semente das plantas que precisam dela come o seu lucro inteiro, sabia? A &6Seed Maker&r transforma plantas em sementes de graça, e eu faço isso desde que cheguei.
+A crop of any quality turns into the lowest-quality seed you put in the &6Seed Maker&r, and it takes &61&r day. So one weak seed spoils the whole batch. | Uma planta de qualquer qualidade vira semente da pior qualidade que você pôs na &6Seed Maker&r, em &61&r dia. Ou seja, uma semente fraca estraga o lote todo.
+Quality seeds have a better chance of quality crops, so it pays to make good seeds. I'm picky about this, and I've never regretted it. | Sementes de qualidade têm mais chance de dar plantas de qualidade, então vale caprichar nas boas. Sou exigente nisso e nunca me arrependi.
+
+= 6EEBD017839FF628 maria
+Raising farm animals in this pack takes care, money and attention. Anyone who says otherwise has never had a cow in the backyard. | Criar animais de fazenda neste modpack exige cuidado, dinheiro e atenção. Quem diz o contrário nunca teve uma vaca no quintal.
+For the basic supplies, you'll need a &6Shepherd&r. That's me, and I talk a lot, so brace yourself. | Para os suprimentos básicos, você vai precisar de uma &6Pastora&r. Essa sou eu, e falo bastante, então prepare o ouvido.
+
+= 2C3FD9E2DA520620 maria
+Every farm animal needs &6Animal Feed&r regularly to produce. Feed them once per Minecraft day, without fail, because I once saw a cow stage a protest. | Todo animal de fazenda precisa de &6Animal Feed&r com frequência para produzir. Alimente todos uma vez por dia do Minecraft, sem falhar, porque já vi uma vaca fazer greve.
+If an animal goes too long without food, it'll give you the silent treatment. And a sulking animal doesn't make good products, trust me. | Se um animal passa tempo demais sem comer, ele fica de cara fechada para você. E bicho emburrado não produz coisa boa, pode acreditar.
+
+= 3D324E99DF28D224 maria
+Farm animals need love and attention! You can pet each one once a day, and you get a bonus if you hand-feed them. I make my rounds right after the plants. | Animal de fazenda precisa de carinho e atenção! Dá para acariciar cada um uma vez por dia, e ganha um bônus se alimentar na mão. Faço a minha ronda logo depois das plantas.
+But don't pack them in. With more than 6 or so walled in or crowded together, they lose happiness, and I once watched a sheep pout over a rude neighbor. | Mas não empilhe bicho. Com mais de uns 6 presos ou amontoados juntos, eles perdem felicidade, e já vi uma ovelha amuada por causa de um vizinho mal-educado.
+Want to know how much an animal likes you? Right click it with an empty hand. | Quer saber o quanto um animal gosta de você? Dê clique direito nele com a mão vazia.
+
+= 6D534E699BF820CE maria
+Hand-feeding animals wears you out when the farm already keeps you busy every day. I've been doing it since the start, so I know. | Alimentar bicho na mão cansa muito quando a fazenda já te ocupa todo dia. Eu fiz isso desde o começo, então sei bem.
+A &6Feeding Trough&r does that for you, for every animal in range, as long as it has Animal Feed inside. Set it up and go do something else, I'll keep an eye on it. | Um &6Comedouro&r faz isso por você, para todos os animais no alcance, desde que tenha Animal Feed dentro. Coloque e vá cuidar de outra coisa, que eu fico de olho.
+
+= 45739CCE73037CBB maria
+Chickens lay eggs, but more slowly when their affection is low. They aren't being difficult on purpose, they're just sad, poor things. | As Galinhas botam ovos, mas mais devagar quando o afeto está baixo. Não é maldade, elas só estão tristes, coitadas.
+With high affection, they lay bigger eggs. That's why my henhouse is the fanciest around, and anyone who's jealous will have to live with it. | Com afeto alto elas botam ovos maiores. Por isso meu galinheiro é o mais chique da região, e quem tiver inveja que aguente.
+
+= 5B5A764F0E02E5FF maria
+Cows, Sheep, Goats, Wooly Cows and Water Buffalos can all be milked. I'm completely smitten with the Water Buffalo, it has such a wise look. | Vacas, Ovelhas, Cabras, Wooly Cows e Búfalos-d'água dão leite, e todos podem ser ordenhados. Sou apaixonada pelo búfalo-d'água, ele tem um olhar tão sábio.
+To milk them you need a special &6Milk Pail&r for collecting. A regular bucket won't do, trust me, I tried. | Para ordenhar você precisa de um &6Milk Pail&r especial para coletar o leite. Balde comum não serve, pode confiar, eu já tentei.
+How much milk you get depends on how much the animal likes you, so give it a pet before you milk it. | A quantidade de leite depende de quanto o animal gosta de você, então faça um carinho antes de ordenhar.
+
+= 3719F024051F60DA maria
+&6Truffles&r are valuable, and Pigs find them once they have at least 5 hearts of affection. I don't eat meat, but I'll always praise a pig that finds a truffle. | &6Trufas&r valem muito, e os Porcos só as encontram quando têm pelo menos 5 corações de afeto. Eu não como carne, mas sempre elogio um porco que acha trufa.
+
+= 729467D224F25987 maria
+There's no reason at all to kill the animals you love and look after. Not on my farm, anyway. | Não tem motivo nenhum para abater os animais que você ama e cuida. Pelo menos não na minha fazenda.
+With &6Magic Shears&r, right click and take their drops with otherworldly magic. It's far kinder, and nobody gets hurt. | Com as &6Magic Shears&r, dê clique direito e pegue os itens deles com uma magia de outro mundo. É muito mais gentil, e ninguém sai ferido.
+The animal has to like you enough for this, and it only works once a day. Be patient, the ones who like you give their best. | O bicho precisa gostar bastante de você para isso, e só funciona uma vez por dia. Tenha paciência, quem gosta de você dá o melhor de si.
+
+= 1A300B5030B2A1C1 maria
+Turning eggs into Mayonnaise is a good way to get more profit from chickens. Idle eggs earn nothing, so I turn all of mine into mayonnaise. | Transformar ovo em Mayonnaise é um bom jeito de lucrar mais com as galinhas. Ovo parado não dá dinheiro nenhum, então eu transformo todos os meus em maionese.
+You can do this with a &6Mayonnaise Machine&r in &61&r day. It's quicker than I expected, and it impresses me every time. | Dá para fazer isso com a &6Mayonnaise Machine&r em &61&r dia. É mais rápido do que eu esperava, e eu fico impressionada toda vez.
+&oThe ingredients for it are in the farming quest line, so have a look there before you start building.&r | &oOs ingredientes dela estão na linha de missões de agricultura, dá uma olhada lá antes de montar a sua.&r
+
+= 75181B22DAF5E9A6 maria
+Milk can be pressed into cheese in an &6Artisan Cheese Press&r. I'm no artisan myself, and the result still impressed me. | O leite pode virar queijo numa &6Artisan Cheese Press&r. Artesã mesmo eu não sou, mas o resultado me impressionou.
+&oThe ingredients are in the farming quest line, go and fetch them.&r | &oOs ingredientes estão na linha de missões de agricultura, vai lá buscar.&r
+
+= 0E68DD5DFB2DFD97 maria
+Fruit trees grow fruit slowly, and you pick it by hand. I spend hours watching mine and waiting for the next harvest. | Árvore frutífera cria fruta devagar, e você colhe na mão. Eu passo horas olhando as minhas, esperando a próxima safra.
+Basic ones you buy from Leon at the &6Market&r, but the advanced ones are deep in the &6Skull Cavern&r. Don't ask me what it's like down there, I've never gone that deep. | As básicas você compra com o Leon, no &6Mercado&r, mas as mais avançadas ficam lá no fundo da &6Caverna do Crânio&r. Não me pergunte como é lá embaixo, eu nunca desci tanto.
+Want to move a fruit? Break it with &6Shears&r and plant it under other leaves. I ruined one that way once, so pay attention. | Quer mudar uma fruta de lugar? Quebre ela com &6Shears&r e coloque embaixo de outras folhas. Eu já estraguei uma assim, então presta atenção.
+
+= 66DEF5ED5F277804 maria
+Bone Meal won't make your crops grow, so forget that idea and look for more advanced options, even if they cost more. I wasted a lot of thinking on that at first. | A Bone Meal não faz as plantas crescerem, então esquece essa ideia e procure opções mais avançadas, mesmo que sejam mais caras. No começo eu quebrei a cabeça com isso.
+
+= 649860C19CAE0F17 maria
+Don't fill your farm with nameless livestock, you know. I name even my chickens, and every animal likes you a lot more once it has a name. | Não encha a fazenda de bicho sem nome, sabia? Eu dou nome até para as galinhas, e cada animal passa a gostar bem mais de você depois de batizado.
+
+= 3E4F57BA2601FD6F maria
+Animals notice how they are treated, and they can really come to like you! But mistreat them, and their produce pays the price. | Os animais percebem como são tratados, e podem gostar muito de você! Mas, se forem maltratados, quem paga a conta é a produção deles.
+Right click an animal with an empty hand and you can see how it feels. I do this before I even say hello to the chickens. | Dê clique direito num animal com a mão vazia e você vê como ele está se sentindo. Eu faço isso antes mesmo de cumprimentar as galinhas.
+- Smiles (☺) show the animal is happy! It will produce quality items. | - Carinhas felizes (☺) mostram que o animal está contente! Ele vai produzir itens de qualidade.
+- Frowns (☹) show the animal is sad, which gives it a chance to skip producing that day. | - Carinhas tristes (☹) mostram que o animal está chateado, e isso dá a ele uma chance de não produzir naquele dia.
+For the full story on an animal's mood, right click it with a &6Mood Scanner&r, bought from me, your Pastora. I adore a good gadget. | Para ver os detalhes do humor de um animal, dê clique direito nele com um &6Digitalizador de Humor&r, comprado comigo, a Pastora. Adoro um bom aparelho.
+
+= 6F3FC6227213B886 maria
+Your crops come in 3 quality tiers: &7Iron&r, &6Gold&r, and &dIridium&r, and each one looks like a little treasure to me. | Suas plantas vêm em 3 níveis de qualidade: &7Iron&r, &6Gold&r e &dIridium&r, e cada um deles parece um tesouro para mim.
+The value goes up with each tier, and the tooltip shows it, so I always check it before I sell. | O valor sobe a cada nível, e a descrição do item mostra isso. Antes de vender, eu sempre confiro.
+
+= 54B618CF0AB9DC20 maria
+Watering your crops every morning gets old fast, my dear, and my back agrees with me. | Regar as plantas todo dia cansa, e minhas costas concordam comigo.
+&6Sprinklers&r do that job for you, keeping farmland hydrated in a radius around them, so you can sit down with a tea. | Os &6Sprinklers&r fazem esse trabalho por você, mantendo a terra hidratada num raio em volta deles, e aí você pode sentar com um chá.
+The basic Iron tier covers a 3x3 area centered on it, which I think is perfect for a small patch. | O nível Iron, o básico, cobre uma área de 3x3 com ele no centro, o que acho perfeito para uma horta pequena.
+If you right click one with a stick, it will accept decoration. I like to think they are happier with a bit of flair. | Se você der clique direito num deles com um graveto, ele passa a aceitar decoração. Acho que eles gostam de um pouco de charme.
+
+= 1D5820FBDD8EB900 maria
+&6Fertilizer&r is a huge step up for how much your farm produces, and I admit I am a little jealous of anyone who already has it. | O &6Fertilizer&r é um grande salto na produção da sua fazenda, e confesso que tenho inveja de quem já tem o seu.
+Just right click the farmland to get the effects, and the crops will thank you for it. | É só dar clique direito na terra arada para ganhar os efeitos, e as plantas vão agradecer.
+
+= 473D0A5E8D57CD4B maria
+&6Mushroom Soil&r grows mushroom colonies whenever you plant mushrooms on it, and it does the job without any fuss. | O &6Solo Rico em Cogumelos&r cria colônias de cogumelos sempre que você planta cogumelos nele, sem nenhuma frescura.
+When you break the colonies, they drop a handful of mushrooms, so you can farm them. Mushrooms are my favorite little surprise. | Quando você quebra as colônias, elas largam um punhado de cogumelos, e assim dá para cultivar. Cogumelo é a minha surpresa favorita.
+
+= 572D70993411EA53 maria
+&6Organic Mash&r is hard to come by, and I guard my jars like treasure, because it makes any crop grow instantly. It is a byproduct of producing &6Vinegar&r. | O &6Organic Mash&r é difícil de achar, e eu guardo meus potes como tesouro, porque ele faz qualquer planta crescer na hora. Ele sai como subproduto ao fazer &6Vinagre&r.
+You can use it to make crops grow in an instant, or to turn small mushrooms into big ones, and I have never once wasted a drop. | Dá para usar para fazer plantas crescerem na hora, e também para transformar cogumelos pequenos em grandes. Eu nunca desperdicei uma gota.
+
+= 07938A28F31B7473 maria
+&6Plant Nutrients&r come from Weak Fertilizer and are the stepping stone to more advanced versions of them. Keep your Weak Fertilizer close, I always say that! | O &6Fertilizante para Plantas&r sai do Weak Fertilizer e é a escada para fabricar versões mais avançadas deles. Guarde o seu Weak Fertilizer como se fosse ouro, sempre digo isso!
+
+= 291360E395E2BA29 maria
+With &6Enriched Bonemeal&r you can grow crops such as Glowberries, Lavender, and Hibiscus, and the lavender alone makes my whole garden smell wonderful. | Com o &6Enriched Bonemeal&r você faz crescer plantas como Glowberries, Lavanda e Hibiscus, e só a lavanda já deixa o meu jardim com um cheiro maravilhoso.
+
+= 6F8709C925DE7237 maria
+As you wander around the world, you may notice &6Butterflies&r and &6Moths&r fluttering about, and I always stop to say hello. | Andando pelo mundo, você pode notar &6Borboletas&r e &6Mariposas&r voando por aí, e eu sempre paro para dar um oi.
+With a &6Catching Net&r, you can pick them up and collect each different kind, which is my favorite hobby. | Com uma &6Catching Net&r, dá para pegar cada tipo e completar a coleção, e esse é o meu passatempo preferido.
+They will never be the most profitable part of your farm, but a sanctuary for these little creatures brings unique benefits. Bless them. | Elas nunca vão ser a parte mais lucrativa da fazenda, mas um santuário para esses bichinhos traz benefícios únicos. Que sejam abençoados.
+
+= 7ADD57C8AF4092B2 maria
+Butterflies and Moths have a weakness for a good brew, just like Leon! Use it to lure them to your base. | Borboletas e Mariposas não resistem a uma boa bebida, igualzinho ao Leon! Use isso para atrair todas para a sua base.
+Right click a &6Butterfly Drip-Lure&r to fill it. Different types of brews attract different kinds, so try them all! | Dê clique direito num &6Butterfly Drip-Lure&r para enchê-lo. Cada tipo de bebida atrai um tipo diferente, então experimente todas!
+
+= 1571D0424A7A34D1 maria
+&6Butterfly Feeders&r can be placed and filled with Sugar Water. Butterflies get stronger from it and trust the players around them more, which warms my heart. | Os &6Butterfly Feeders&r podem ser enchidos com Sugar Water. As borboletas ficam mais fortes com isso e passam a confiar mais nos jogadores por perto, e meu coração derrete.
+
+= 4DC073ABF3D72467 maria
+The Butterfly and Moth handbook shows where to find every single variant that exists, and I read it in bed like a novel. | O manual de Borboletas e Mariposas mostra onde encontrar cada variante que existe, e eu leio na cama como se fosse um romance.
+The spawn of each variant depends on the biome's &6Temperature&r and &6Humidity&r, so the climate of a place decides who visits. | O aparecimento de cada variante depende da &6Temperatura&r e da &6Umidade&r do bioma, então o clima de cada lugar decide quem aparece.
+It also works as a way to view your collection outside of the quest book, but it has to be in your inventory for every catch, so keep it in hand, deal? | Ele também serve para ver sua coleção fora do livro de missões, mas precisa estar no seu inventário em cada captura, então mantenha ele sempre na mão, combinado?
+
+= 3B6640956F047EC8 maria
+Butterflies and Moths produce &6Butterfly Amber&r and &6Moth Pollen&r, respectively, and I collect both while humming a little song. | Borboletas e Mariposas produzem &6Âmbar de Borboleta&r e &6Moth Pollen&r, respectivamente, e eu coleto os dois cantarolando.
+The rate depends on two things. Other butterflies and moths nearby lower it, and unique flowers nearby raise it, because even butterflies care about their neighbors. | A taxa depende de duas coisas. Outras borboletas e mariposas por perto a diminuem, e flores diferentes por perto a aumentam, porque até borboleta se importa com a vizinhança.
+Every now and then a flower gets eaten, so a lush garden needs a bit of work, and I sigh just thinking about it. | De vez em quando uma flor é comida, então manter um jardim exuberante dá um pouco de trabalho, e eu suspiro só de pensar nisso.
+
+= 51772B6C1CD5DD1E maria
+&6Mossberries&r are the jewels of Autumn, and my favorite thing in the whole valley! They rarely grow on trees, and they drop when you chop one. | As &6Mossberries&r são as joias do Outono, e a minha coisa favorita no vale inteiro! Elas raramente crescem nas árvores, e caem quando você corta uma.
+Unlike other berries, you can't farm them like crops. I've tried. Twice. I cried both times. | Diferente das outras frutinhas, não dá para cultivar como plantação. Eu já tentei. Duas vezes. Chorei nas duas.
+
+= 17C8B0197B8636E7 maria
+&6Caterpillar Eggs&r need a safe place to hatch and metamorphose, and they are so fragile that I worry every time. | Os &6Ovos de Lagarta&r precisam de um lugar seguro para eclodir e se transformar, e eu fico preocupada toda vez, de tão frágeis que são.
+The &6Caterpillar Box&r handles all of this for you. Eggs placed inside will eventually become beautiful Butterflies and Moths that fly out of the top block. | A &6Caixa de Lagarta&r faz tudo isso por você. Os ovos colocados dentro viram, com o tempo, borboletas e mariposas lindas, que saem voando pelo bloco de cima.
+Some Butterflies are so rare they are hard to get. Careful breeding can complete your collection or bring in some income, so grab your little notebook. | Algumas borboletas são tão raras que são difíceis de conseguir. Uma criação cuidadosa pode completar sua coleção ou render uma graninha, então pegue seu caderninho.
+
+= 263CCA4D2EAF2629 maria
+When two different Butterflies or Moths share an area, they might lay &6Caterpillar Eggs&r, and to me that feels like matchmaking. | Quando duas borboletas ou mariposas diferentes ficam na mesma área, elas podem botar &6Ovos de Lagarta&r, e para mim isso é quase um casamento arranjado.
+These eggs follow the same mechanics as amber and pollen, so there is no secret to learn here. | Esses ovos seguem as mesmas regras do âmbar e do pólen, então não tem segredo nenhum.
+The type and size of the egg depend on the closest Butterfly or Moth, and two different parents will make a third type of butterfly, which thrills me. | O tipo e o tamanho do ovo dependem da borboleta ou mariposa mais próxima, e dois pais diferentes geram um terceiro tipo de borboleta, o que me emociona.
+
+= 3492FA6A5DFCC390 maria
+&6Gold Sprinklers&r are a direct upgrade from the iron tier, with a larger radius, and I swapped mine out the moment I could. | Os &6Gold Sprinklers&r são uma melhoria direta do nível Iron, com raio maior, e eu troquei os meus assim que pude.
+
+= 2746CBE8BDA47E40 maria
+&6Diamond Sprinklers&r cost far more than the previous tier, but they work in a significant area, and my wallet still hurts just thinking about them. | Os &6Diamond Sprinklers&r custam bem mais que o nível anterior, mas trabalham numa área considerável, e meu bolso ainda dói só de lembrar.
+
+= 1D21615AEE411491 maria
+More effective fertilizers can be crafted using &6Plant Nutrients&r, and any good farmer stockpiles them. I do too, without a shred of shame. | Fertilizantes mais eficientes podem ser fabricados com &6Fertilizante para Plantas&r, e todo bom agricultor faz estoque deles. Eu faço também, sem a menor vergonha.
+
+= 4E5BF157FDA7490A maria
+Infused with the energy of &dSparkstone&r, the &6Cornucopia&r makes nearby fruit trees drop their fruit in a large radius around you when used. It is my favorite tool by far. | Carregada com a energia da &dSparkstone&r, a &6Cornucopia&r faz as árvores frutíferas por perto largarem seus frutos num raio grande ao seu redor quando é usado. Essa é a minha ferramenta preferida, de longe.
+
+= 4D1F2652FD9DEF69 maria
+The &6Auto-Grabber&r is a machine powered by &dSparkstone&r that collects from your husbandry animals, so your hands get a well deserved rest. | O &6Auto-Grabber&r é uma máquina movida a &dSparkstone&r que coleta dos animais de criação, então suas mãos ganham um merecido descanso.
+Unlike the Create Deployers, these use the Husbandry skills you have unlocked, and the animals never lose happiness from being harvested, thank goodness. | Diferente dos Implantadores do Create, esses aparelhos usam as habilidades de Husbandry que você desbloqueou, e os animais não perdem felicidade na coleta, graças aos céus.
+It needs sparkstone in its inventory, and an inventory below it to deposit the items. Get that right first, trust me. | Ele precisa de sparkstone no inventário e de um inventário embaixo para depositar os itens. Acerte isso primeiro, confie em mim.
+Add Magic Shears to harvest meat automatically, though if you don't pet your animals daily, their affection drops. I never eat meat myself, so this part is hard for me. | Dá para melhorar com Magic Shears para colher carne automaticamente, mas se você não acariciar os animais todo dia, o afeto deles diminui. Eu nunca como carne, então essa parte mexe comigo.
+
+= 4092A4464F986217 maria
+The &6Auto-Cheese Press&r is an automated &6Artisan Cheese Press&r, and hoppers can put items in and take them out, which saves me so much running around. | A &6Prensa de Queijo Automática&r é uma versão automatizada da &6Artisan Cheese Press&r. Funis podem inserir e retirar itens dela, e isso me poupa de correr de um lado para o outro.
+Unlike the base version, it needs &6Rennet&r to make cheese and does not carry over quality, so the cheesemaker in me is a little offended. | Diferente da versão básica, ela precisa de &6Coalho&r para produzir queijos e não mantém a qualidade, e a artesã que há em mim fica um pouco ofendida.
+
+= 5558DB4DE54C890D maria
+The &6Ancient Fruit&r is an extremely valuable farmland crop, and it takes a long time to grow, so patience is part of the deal. | A &6Ancient Fruit&r é uma planta de terra arada extremamente valiosa, e demora bastante para crescer, então paciência faz parte do acordo.
+Upgrading a &6Seed Maker&r with an &6Ancient Cog&r gives you a chance to get its seed with every harvest, a lovely gift from the ancients. | Melhorar uma &6Seed Maker&r com uma &6Ancient Cog&r dá uma chance de conseguir a semente dela a cada colheita, um presente e tanto dos antigos.
+
+= 72CCDB6B078E8908 maria
+&6Ancient Fruits&r take an excruciatingly long time to grow, so I say: gather seeds in the first few harvests before you chase profit. | As &6Ancient Fruits&r demoram uma eternidade para crescer, então eu digo: junte sementes nas primeiras colheitas antes de correr atrás do lucro.
+
+= 003782D1F1A74349 maria
+&6Growth Obelisks&r are a farmer's best friend, using Ribbit magic to grow crops in a wide area around them every morning at 7am. I give them a hug on my way to the field. | Os &6Growth Obelisks&r são o melhor amigo de qualquer fazendeiro. Eles usam magia Ribbit para fazer as plantas crescerem numa área grande ao redor deles, todo dia às 7h da manhã. Eu dou um abraço neles a caminho do campo.
+Every time they work, they consume 1 &6Spark-Gro&r, a delicate mix of fertilizers and &6Sparkstone&r, so keep an eye on the supply, please. | Toda vez que trabalham, gastam 1 &6Spark-Gro&r, uma mistura delicada de fertilizantes e &6Sparkstone&r. Fique de olho no estoque, por favor.
+
+= 3979B0AD660A33D2 maria
+Unlocking &6Husbandry Mastery&r allows you to upgrade the production of your animals significantly, and my cows have been waiting for it for years. | Desbloquear o &6Husbandry Mastery&r permite melhorar bastante a produção dos seus animais, e minhas vaquinhas esperam por isso há anos.
+
+= 76A60EE6F3E0FF72 maria
+Unlocking &6Adventuring Mastery&r lets you take your beloved pets on grand adventures without fear of losing them, and I would happily tag along. | Desbloquear o &6Adventuring Mastery&r permite levar seus bichinhos queridos em grandes aventuras sem medo de perdê-los, e eu iria junto com todo prazer.
+It also opens more enchanting options past the skill tree enchantments. | Também abre mais opções de encantamento além dos encantamentos da árvore de habilidades.
+Once unlocked, certain items can be bought from the &6Guild&r and from the &6Witch&r, Evelyne. | Depois de desbloquear, alguns itens podem ser comprados na &6Guild&r e com a &6Bruxa&r Evelyne.
+
+= 505C0E636F881791 maria
+&6Animal Crackers&r are mystical foods that make farm animals produce double when one of them eats one, and I toss a few to my flock with a wink. | &6Animal Crackers&r são comidas místicas que fazem os animais de fazenda produzirem o dobro quando um deles come uma. Eu jogo alguns para as minhas ovelhas com uma piscadinha.
+They can be found randomly throughout the world while you do your daily farming, so keep your eyes open on your walks. | Dá para encontrá-las por acaso pelo mundo enquanto você cuida da fazenda no dia a dia, então fique de olho nos passeios.
+
+= 06308BDE5F4EC0D2 maria
+Farm animals are picky about their homes and their food, and I understand them completely. The &6Witch&r, Evelyne, sells ancient magic that shrinks them into a plushie, giving them a luxurious home. | Animais de fazenda são exigentes com a casa e a comida, e eu os entendo muito bem. A &6Bruxa&r, Evelyne, vende magia antiga que os encolhe numa pelúcia, dando a eles um lar de luxo.
+Plushies imbued with a &6Sunlit Crystal&r have special effects, and to me they are simply adorable. | As pelúcias imbuídas com um &6Sunlit Crystal&r têm efeitos especiais, e para mim elas são simplesmente fofíssimas.
+&oBoth the plushie and the animal must be at max affection, so shower them with love.&r | &oTanto a pelúcia quanto o animal precisam estar com o afeto no máximo, então dê todo o carinho que puder.&r
+
+= 40845F4C88AD03CB maria
+Unlocking &6Farming Mastery&r gives you powerful new plants to grow, which you can buy at the &6Market&r with &6Prismatic Shards&r, and my garden got a lot greener. | Desbloquear o &6Farming Mastery&r dá plantas poderosas novas para cultivar, que você compra no &6Mercado&r com &6Prismatic Shards&r, e meu jardim ficou bem mais verde.
+
+= 76672EF7299492DF maria
+&6Sparkpods&r are rough, otherworldly fruits you can buy at the &6Market&r, and I always think they fell from a faraway star. | As &6Sparkpods&r são frutas rústicas de outro mundo que você pode comprar no &6Mercado&r, e eu sempre acho que caíram de uma estrela distante.
+They are full of energy and can be mashed into &6Sparkstone&r in a few different ways, a very practical little source. | Elas são cheias de energia e podem ser esmagadas até virar &6Sparkstone&r de várias maneiras, uma fonte bem prática.
+Unlike most of my babies, they cannot be cultivated with a &6Seed Maker&r... | Ao contrário da maioria das minhas plantinhas, elas não podem ser cultivadas com uma &6Seed Maker&r...
+
+= 1301B3E1ABF40A99 maria
+The &6Market&r will stock new crops after one full year of playtime, and I can barely wait to see the new shelves. | O &6Mercado&r vai ter plantas novas depois de um ano inteiro de jogo, e mal vejo a hora de ver as prateleiras novas.
+The &6Starfruit Sapling&r can be obtained with &dPrismatic Shards&r, though the price is a hefty one, and I have winced at it myself. | A &6Starfruit Sapling&r pode ser obtida com &dPrismatic Shards&r, mas por um preço salgado, e eu já fiz careta por causa disso.
+It is the most valuable tree fruit in the game, and it can be made into the expensive brew &6Star Coquito&r, which I would love to taste one day. | É a fruta de árvore mais valiosa do jogo, e pode virar a bebida cara &6Star Coquito&r, que eu adoraria provar um dia.
+
+= 6635A53C7AF81CB3 maria
+The final tier of Sprinkler, the &6Iridium Sprinkler&r, has the widest range of all, and I would happily let it water my whole backyard. | O último nível de Sprinkler, o &6Iridium Sprinkler&r, tem o maior alcance de todos, e eu deixaria ele regar o quintal inteiro.
+
+= 52A790F80019F520 maria
+&6Hyper Fertilizer&r is the fastest and most expensive of them all, shortening grow times by 3 days, so my money goes right back into the soil. | O &6Hyper Fertilizer&r é o mais rápido e o mais caro de todos, encurtando o tempo de crescimento em 3 dias, então meu dinheiro volta direto para a terra.
+It suits painfully slow crops, or it can turn quick growers into a daily harvest, and that makes me give a little smile. | Ele serve para plantas que crescem devagar demais, ou para transformar as de crescimento rápido numa colheita diária, e isso me faz dar um sorrisinho.
+
+= 35A8A8F8898AE3E5 maria
+&6Pristine Quality Fertilizer&r gives the highest chance of quality possible, so your best crops might finally look like the ones on the postcards. | O &6Pristine Quality Fertilizer&r dá a maior chance de qualidade possível, então suas melhores plantas podem finalmente ficar com cara de cartão-postal.
+Combined with iridium quality seeds, it practically guarantees high quality crops, and I will not hide my pride. | Junto com sementes de qualidade Iridium, ele praticamente garante plantas de alta qualidade, e eu não escondo meu orgulho.
+
+= 33BD4404990D4D89 maria
+Sweet little &6Garden Pots&r grow planted crops indoors during any season, a cheap and decorative alternative to &6Greenhouse Glass&r, and they look adorable on a windowsill. | Os fofinhos &6Garden Pots&r fazem as plantas crescerem dentro de casa em qualquer estação, uma alternativa barata e decorativa ao &6Vidro de Estufa&r, e ficam uma graça na janela.
+The catch? Sprinklers can't water them, but Garden Pots never dry out, so your crop never breaks. A &6Deluxe Hydrating Fertilizer&r keeps them watered forever, and that is a promise from me. | O porém? Sprinklers não conseguem regá-los, mas os Garden Pots nunca secam, e a sua plantação nunca se estraga. Um &6Deluxe Hydrating Fertilizer&r deixa eles regados para sempre, e isso é uma promessa minha.
+
+= 6A580C44B2AEF52F maria
+The &6Mechanical Harvesters&r are the ultimate way to collect crops, and they can make your whole farm automatic, though I still like visiting my fields by hand. | As &6Colheitadeiras Mecânicas&r são o jeito máximo de colher, e podem deixar sua fazenda totalmente automática, mas eu ainda gosto de visitar meus campos à mão.
+Once crafted, you can make more of them with a cheaper recipe, so do not be shy about making duplicates. | Depois de fabricada, dá para fazer outras com uma receita mais barata, então não tenha vergonha de fazer mais.
+
+= 3CF0897E67574877 maria
+Hi there, I'm the &6Shepherd&r, and I'm the one who gets your animals started! I sell &6Animal Feed&r and can hand you crates of some basic farm animals. | Oi, eu sou a &6Pastora&r, e sou quem dá o pontapé inicial nos seus animais! Eu vendo &6Ração Animal&r e entrego caixas com alguns animais de fazenda básicos.
+Look for me near the animals. If there are none around, I'll be by the hay or the &6Feeding Trough&r! | Me procure perto dos bichos. Se não tiver nenhum por aqui, eu fico do lado do feno ou do &6Comedouro&r!
+
+= 262E7E71CF6AD26A maria
+Leon sells the seeds at the &6Market&r after your first year, so pop by his stall and say hello from me. | O Leon vende as sementes no &6Mercado&r depois do seu primeiro ano, então passe no balcão dele e manda um oi meu.
+You'll need to find a &dPrismatic Shard&r deep in the Skull Cavern to craft their workstation, and it is no Sunday stroll, trust me. | Você vai precisar achar um &dPrismatic Shard&r lá no fundo da Caverna do Crânio para fabricar a bancada dele, e não é passeio de domingo, acredite.
+
+= 0FF95378E683DF5E maria
+Leon has this one at the &6Market&r after your first year, and it is worth the wait, I promise. | O Leon tem esta no &6Mercado&r depois do seu primeiro ano, e vale a espera, eu garanto.
+You'll need to find a &dPrismatic Shard&r deep in the Skull Cavern to craft their workstation, so pack a good lunch for that trip. | Você vai precisar achar um &dPrismatic Shard&r lá no fundo da Caverna do Crânio para fabricar a bancada dele, então leve um lanche bem caprichado nessa viagem.
+
+= 18E4EF841B0D1DC7 maria
+Leon has the seeds at the &6Market&r once your first year is over. Say hi to him, he's grumpy but fair. | O Leon tem as sementes no &6Mercado&r quando o seu primeiro ano acabar. Dá um oi pra ele, é resmungão mas justo.
+To craft his workstation, you'll need a &dPrismatic Shard&r from deep in the Skull Cavern. Only thinking about that cavern gives me shivers. | Para fabricar a bancada dele, você vai precisar de um &dPrismatic Shard&r lá no fundo da Caverna do Crânio. Só de pensar nessa caverna eu já sinto arrepios.
+
+= 56865D2E8C786C7D maria
+Seeds? Ask Leon at the &6Market&r after your first year. I always tell him he's the only one who gives a fair price. | Sementes? Peça ao Leon no &6Mercado&r depois do seu primeiro ano. Eu sempre digo a ele que é o único que dá preço justo.
+His workstation needs a &dPrismatic Shard&r from the depths of the Skull Cavern, so never go down there on an empty stomach. | A bancada dele pede um &dPrismatic Shard&r das profundezas da Caverna do Crânio, então nunca desça lá de barriga vazia.
+
+= 3A1EFD1023C8C09B maria
+Fruit tree saplings wait at the &6Market&r after your first year, and Leon wraps one up for you with a smile. | As mudas de árvore frutífera esperam no &6Mercado&r depois do seu primeiro ano, e o Leon embrulha uma para você com um sorriso.
+To make his workstation you need a &dPrismatic Shard&r from the Skull Cavern. My little apple tree in the backyard never lets me forget how hard that trip is. | Para fazer a bancada dele, você precisa de um &dPrismatic Shard&r da Caverna do Crânio. Minha macieira do quintal nunca me deixa esquecer como essa viagem é difícil.
+
+= 12716A71DB8FB7B8 maria
+Want a fruit tree? Visit Leon at the &6Market&r once your first year is up, and tell him the sapling comes with a hug from me. | Quer uma árvore frutífera? Passe no &6Mercado&r com o Leon quando o primeiro ano acabar, e diga que a muda vai com um abraço meu.
+Craft his workstation with a &dPrismatic Shard&r from the Skull Cavern, and be brave, because that place is no picnic. | Fabrique a bancada dele com um &dPrismatic Shard&r da Caverna do Crânio, e leve coragem junto, porque aquilo não é piquenique.
+
+= 3E57558B04952D59 maria
+Looking for a fruit tree? Leon sells the saplings at the &6Market&r after your first year, and every coin is worth it. | Procurando uma árvore frutífera? O Leon vende as mudas no &6Mercado&r depois do seu primeiro ano, e cada moeda vale a pena.
+The &dPrismatic Shard&r for his workstation hides deep in the Skull Cavern, a place I only visit with a warm cup of tea in my hands. | O &dPrismatic Shard&r da bancada dele fica escondido no fundo da Caverna do Crânio, um lugar que eu só visito com uma xícara de chá quentinho na mão.
+
+= 6C656EEBAD2B5DAF maria
+Leon is always happy to chat about his saplings at the &6Market&r, so ask away after your first year. | O Leon adora falar das mudas dele no &6Mercado&r, então pode perguntar à vontade depois do seu primeiro ano.
+To craft his workstation, go hunt a &dPrismatic Shard&r in the Skull Cavern. Your back will thank you for the rest afterwards. | Para fabricar a bancada dele, vá caçar um &dPrismatic Shard&r na Caverna do Crânio. Suas costas vão agradecer o descanso depois.
+
+= 071B9936A0F6425F maria
+After your first year you can buy fruit tree saplings at the &6Market&r, where Leon stands behind the counter. Give him a friendly wave. | Depois do seu primeiro ano, você pode comprar mudas de árvores frutíferas no &6Mercado&r, onde o Leon fica atrás do balcão. Acena pra ele com carinho.
+His workstation needs a &dPrismatic Shard&r from the Skull Cavern, so pack patience along with your snacks. | A bancada dele precisa de um &dPrismatic Shard&r da Caverna do Crânio, então leve paciência junto com os lanches.
+
+= 1D39A308673157BA maria
+Sapling hunters, listen up: Leon sells fruit trees at the &6Market&r after your first year. I think he already likes you. | Caçadores de mudas, atenção: o Leon vende árvores frutíferas no &6Mercado&r depois do seu primeiro ano. Acho que ele já gosta de você.
+You'll need a &dPrismatic Shard&r from deep in the Skull Cavern for his workstation. I held my breath the first time I went down there. | Você vai precisar de um &dPrismatic Shard&r lá no fundo da Caverna do Crânio para a bancada dele. Eu prendi a respiração na primeira vez que desci.
+
+= 7ED74D28362C25CE maria
+Fruit trees are a long-term investment, and the &6Market&r carries their saplings once your first year is complete. | Árvores frutíferas são investimento de longo prazo, e o &6Mercado&r vende as mudas quando o seu primeiro ano termina.
+Leon needs a &dPrismatic Shard&r from the Skull Cavern to build his workstation, and I always say he owes me a cup of tea for that. | O Leon precisa de um &dPrismatic Shard&r da Caverna do Crânio para montar a bancada, e eu sempre digo que ele me deve um chá por causa disso.
+
+= 34AD1E2CEE6966B5 maria
+Your first year ends, the &6Market&r opens, and Leon offers fruit tree saplings. Let the orchard dreams begin! | Seu primeiro ano acaba, o &6Mercado&r abre, e o Leon oferece mudas de árvores frutíferas. Que comecem os sonhos do pomar!
+Craft his workstation with a &dPrismatic Shard&r from the Skull Cavern. I still have the scar from the wrong turn I took down there. | Fabrique a bancada dele com um &dPrismatic Shard&r da Caverna do Crânio. Ainda tenho a cicatriz da curva errada que peguei lá embaixo.
+
+= 455F9A4D9B1FF43E maria
+Seeds for &bAncient Fruit&r turn up from several sources, and I won't spoil the hunt. Keep your eyes open and have fun! | Sementes de &bAncient Fruit&r aparecem em várias fontes, e eu não vou estragar a caça. Fique de olho aberto e divirta-se!
+
+= 751852642BED95D0 maria
+Give the &5Prize Machine&r a spin, that little thing is my favorite gamble! | Dê uma chance à &5Máquina de Prêmios&r, aquela maquininha é minha aposta favorita!
+A fruit tree sapling can come out of it, and I clap every time one does. | Uma muda de árvore frutífera pode sair dela, e eu bato palminhas toda vez que sai uma.
+
+= 449B0ECBBD4E743D maria
+Keep an eye on the &5Prize Machine&r, because a fruit tree sapling can come out as a reward. | Fique de olho na &5Máquina de Prêmios&r, porque uma muda de árvore frutífera pode sair como recompensa.
+My fingers are crossed for you! | Estou de dedos cruzados por você!
+
+= 354AB867025A3019 maria
+Cinnamon Tree Saplings have a rare chance to drop from &bWinter Zombies&r, so keep swinging! | Cinnamon Tree Saplings podem cair, com chance rara, dos &bZumbis de Inverno&r, então continue batendo!
+Those icy zombies give me chills, so I wish you patience. | Esses zumbis gelados me dão arrepio, então tenho que desejar paciência a você.
+
+= 5C6688D9ADAB129D maria
+After your first year, the &6Market&r has the seeds, and Leon, the seller, keeps a fine collection to show you. | Depois do seu primeiro ano, o &6Mercado&r tem as sementes, e o Leon, o vendedor, tem uma coleção bonita para mostrar.
+For his workstation, a &dPrismatic Shard&r from the Skull Cavern is a must. Bring a friend, because that cavern is spooky! | Para a bancada dele, um &dPrismatic Shard&r da Caverna do Crânio é obrigatório. Leve um amigo, porque aquela caverna é assustadora!
+
+= 4CE5E17948C31E2A maria
+Seeds wait for you at the &6Market&r once your first year is up. Leon has a soft spot for new farmers, and so do I. | As sementes esperam por você no &6Mercado&r quando o primeiro ano acabar. O Leon tem um carinho especial por fazendeiros novos, e eu também.
+Craft his workstation with a &dPrismatic Shard&r found deep in the Skull Cavern, and remember that I believe in you. | Fabrique a bancada dele com um &dPrismatic Shard&r encontrado no fundo da Caverna do Crânio, e lembre que eu acredito em você.
+
+= 530890B3F0CE32B1 maria
+Your first year is done, and the &6Market&r's seed shelf is yours to explore. Leon waits behind it with a sly smile. | Seu primeiro ano terminou, e a prateleira de sementes do &6Mercado&r é sua para explorar. O Leon espera atrás dela com um sorrisinho esperto.
+Craft his workstation with a &dPrismatic Shard&r from the Skull Cavern, which I consider a true rite of passage. | Fabrique a bancada dele com um &dPrismatic Shard&r da Caverna do Crânio, que eu considero uma verdadeira prova de iniciação.
+
+= 7CBAF0748446A0C2 maria
+Collect crops from every season plus animal products, and the Pantry is complete! I cheered when mine finished. The reward is a building holding &648 Greenhouse Glass&r, which lets crops of any season grow when the glass sits at most 16 blocks above them. | Colha plantas de todas as estações e produtos dos animais, e a Copa fica completa! Eu comemorei quando a minha terminou. A recompensa é um prédio com &648 Vidro de Estufa&r, que deixa plantas de qualquer estação crescerem quando o vidro fica no máximo 16 blocos acima delas.
+If you'd rather build your own greenhouse, you can take the glass itself instead, and I'll admire your handiwork from afar. | Se preferir montar sua própria estufa, pode receber só o vidro, e eu vou admirar seu trabalho de longe.
+
+= 4A3D0ECF43D497AD maria
+Every farmer starts with a hoe and a good crop, so grab yours and get dirt under your nails. Plant, water and harvest your first crops, and I'll be cheering from the fence. | Todo fazendeiro começa com uma enxada e uma boa safra, então pegue a sua e suje as unhas de terra. Plante, regue e colha suas primeiras culturas, e eu vou torcer da cerca.
+Each crop has its own season, so check the season first, or your seeds will sulk. | Cada cultura tem a sua estação, então confira a estação antes de plantar, ou suas sementes vão ficar emburradas.
+
+= 5B1F0A3C7D2E4F61 maria
+This button signs the &6Farmer&r contract, the first step of its line, so &c&leverything after it stays locked until you sign.&r You follow &6a single profession&r, unless you buy more slots at the &6Guild&r. | Este botão assina o contrato de &6Fazendeiro&r, o primeiro passo da linha, então &c&ltudo depois dele fica trancado até você assinar.&r Só &6uma profissão&r por vez, a não ser que compre mais vagas na &6Guilda&r.
+Plant your heart in the &6Farming&r tree, which earns &a50%% more experience&r. The &6Specialty&r skills of every tree follow the Farmer trade: bigger harvests, extra seeds, farmland that stays moist longer, plus fertilizer from animals and fishing. | Plante o coração na árvore de &6Farming&r, que ganha &a50%% a mais de experiência&r. As &6Especialidades&r de todas as árvores seguem o ofício de Fazendeiro: colheita maior, sementes extras, terra arada que fica molhada por mais tempo, e fertilizante da criação e da pesca.
+In the &6Mercantile&r tree, &6Haggle&r makes shops cut prices on seeds, saplings, fertilizers, farm tools and the &6Farm Co-op&r's goods. Ask nicely, friend, that's my secret. | A &6Pechincha&r, da árvore &6Mercantil&r, faz as lojas baratearem sementes, mudas, fertilizantes, ferramentas de fazenda e os produtos do &6Farm Co-op&r. Pergunte com educação, esse é o meu segredo.
+Sign it and your &6Phone&r gets a fresh contact, the &6Farm Co-op&r, which sells fertilizers in bulk and bone meal. Fewer trips for supplies means more time with the crops. | Assinou? Seu &6Telefone&r ganha um contato novo, o &6Farm Co-op&r, que vende fertilizantes em grande quantidade e farinha de osso. Menos viagens atrás de insumos quer dizer mais tempo com as plantas.
+This contract hands you a &6talent&r too: every seed you plant also sows the soil around it, and it grows with &6Specialty I and II&r. Whatever you craft gets signed and &asells for more&r. Check the &6Bounty Board&r to see what is hot this week. | Este contrato também traz um &6talento&r: cada semente plantada semeia também a terra ao redor, e ele cresce com as &6Especialidades I e II&r. O que você fabrica sai assinado e &avende melhor&r. Dê uma olhada no &6Quadro de Recompensas&r para ver o que está em alta nesta semana.
+
+= 628376D35C63F871 maria
+Put your leftovers to work: the &6Seed Maker&r turns part of your harvest into fresh seeds. | Deixe as sobras trabalhando: a &6Máquina de Sementes&r transforma parte da colheita em sementes novas.
+That way your fields keep growing without you opening your wallet at the shop. My wallet thanks me every single season. | Assim a lavoura continua crescendo sem você abrir a carteira na loja. Minha carteira agradece em todas as estações.
+
+= 388B7AC34F183492 maria
+Honestly, one fruit is cheap, but a jar of preserves is pure gold. Let the &6Preserves Jar&r turn your extra harvest into real profit. | Sinceramente, uma fruta sozinha vale pouco, mas um pote de conservas vale ouro. Deixe o &6Pote de Conservas&r transformar sua sobra em lucro de verdade.
+Processed goods rake in more at the &6Shipping Bin&r, where they fetch the better price. I always grin at that. | Os produtos processados rendem mais na &6Caixa de Envio&r, onde saem por um preço melhor. Eu dou um sorrisinho sempre que vejo isso.
+
+= 6EE15AF255859EE6 maria
+Happy animals give more and better products, and it's no mystery why. &6Animal Feed&r is made from what your fields grow, so your crops feed your animals too. | Animais felizes dão mais e produtos melhores, e não é mistério nenhum. A &6Ração Animal&r é feita com o que sua lavoura produz, então a lavoura alimenta os bichos também.
+A daily meal keeps their mood up, and I'd know, because I spoil my sheep rotten. | Uma refeição por dia mantém o humor deles lá em cima, e eu sei bem disso, porque mimo minhas ovelhas demais.
+
+= 58A7FD66EAB3C2F7 maria
+Grab a &6Milk Pail&r and you're ready to milk cows and goats, my favorite morning chore. | Pegue um &6Balde de Ordenha&r e pronto, dá para ordenhar vacas e cabras, minha tarefa favorita de manhã.
+Milk, eggs and wool hold up any rancher's wallet, so I always keep a tidy stock of them. | Leite, ovos e lã sustentam a carteira de qualquer rancheiro, então eu sempre mantenho um estoque arrumadinho deles.
+
+= 5B1F0A3C7D2E4F62 maria
+Press this button to sign the &6Rancher&r contract. Everything on the rancher line waits behind it, so &c&leverything after it stays locked until you sign.&r You follow &6a single profession&r, unless you buy extra slots at the &6Guild&r. | Aperte este botão para assinar o contrato de &6Rancheiro&r. Tudo da linha de rancheiro espera por ele, então &c&lo resto fica trancado até você assinar.&r Fique com &6uma profissão&r, a não ser que compre vagas extras na &6Guilda&r.
+Your &6Husbandry&r tree gains &a50%% more experience&r, and every tree's &6Specialty&r skills follow the Rancher trade: more animal products, twin babies on the ranch, and extra feed from the fields. | Sua árvore de &6Husbandry&r ganha &a50%% a mais de experiência&r, e as &6Especialidades&r de todas as árvores seguem o ofício de Rancheiro: mais produtos dos animais, gêmeos na criação e ração extra vinda da lavoura.
+In the &6Mercantile&r tree, &6Haggle&r cuts shop prices on animal feed, livestock, care tools, Miracle Potions and the &6Feed Store&r's goods. Yes, I bargain hard. | Na árvore &6Mercantil&r, a &6Pechincha&r deixa mais baratos a ração, os animais, as ferramentas de cuidado, as Poções Milagrosas e os produtos do &6Feed Store&r. Eu negocio com unhas e dentes.
+Once signed, your &6Phone&r gets a fresh contact, the &6Feed Store&r, which sells feed in bulk, hay and grain. Less running around for supplies, more time for the animals. | Assinado, seu &6Telefone&r ganha um contato novo, o &6Feed Store&r, que vende ração em grande quantidade, feno e grãos. Menos corrida atrás de insumo, mais tempo para os animais.
+Still on top of that, the contract gives you a &6talent&r: a daily petting reaches nearby animals of the same kind and boosts their affection. It grows with &6Specialty I and II&r. Whatever you make is signed and &asells for more&r. Check the &6Bounty Board&r too. | Ainda por cima, o contrato dá um &6talento&r: o carinho do dia alcança os animais iguais por perto e rende mais afeição. Ele cresce com as &6Especialidades I e II&r. O que você faz sai assinado e &avende melhor&r. O &6Quadro de Recompensas&r mostra o que está em alta na semana, então dê uma olhada.
+
+= 2F304AC4BE932E53 maria
+A &6Feeding Trough&r fills up nearby animals on its own, so you get to relax a little. | Um &6Comedouro&r alimenta os animais por perto sem ajuda nenhuma, então você pode relaxar um pouquinho.
+Think bigger: with it, a herd that would wear anyone out becomes a happy, manageable crowd. | Pense grande: com ele, um rebanho que cansaria qualquer um vira uma turma feliz e fácil de cuidar.
+
+= 242F2DECF4CB1F2C maria
+Those eggs deserve more than breakfast, so drop them in the &6Mayonnaise Machine&r and turn them into something far pricier. | Esses ovos merecem mais do que um café da manhã, então coloque-os na &6Máquina de Maionese&r e transforme-os em algo bem mais caro.
+A good egg makes a good mayo, and the quality carries straight over, which makes me very happy. | Ovo bom faz maionese boa, e a qualidade passa direto para o produto, o que me deixa muito feliz.
+
+= 4AA0016E87063724 maria
+The &6Cheese Press&r turns milk into cheese, and honestly, it's one of the most profitable goods on the ranch. I'd know, I make cheese all the time. | A &6Prensa de Queijo&r transforma leite em queijo, e sinceramente, é um dos produtos mais rentáveis do rancho. Eu sei bem, faço queijo o tempo todo.
+Let the cheese rest a while and the aged version is worth even more, so patience pays. | Deixe o queijo descansar um tempo e a versão envelhecida vale ainda mais, então paciência compensa.
+
+= 1E770B7E4C47E045 maria
+My arms get tired fast with a watering can, so an &6Iron Sprinkler&r keeps the soil wet while you tend to everything else. | Meus braços cansam rápido com o regador, então um &6Aspersor de Ferro&r mantém a terra molhada enquanto você cuida do resto.
+Then take your crops to the &6Shipping Bin&r. It is the easiest money in the valley, and I love simple things. | Depois, leve as colheitas para a &6Caixa de Envio&r. É o dinheiro mais fácil do vale, e eu adoro as coisas simples.
+
+= 671D48C83400A1F2 maria
+Upgrade to the &6Gold Sprinkler&r and watch it cover a much bigger area. My cabbages would clap if they could. | Passe para o &6Aspersor de Ouro&r e veja ele cobrir uma área bem maior. Meus repolhos aplaudiriam se pudessem.
+With watering solved, your farm is only limited by the land you own, so dream big and plant a little more. | Com a irrigação resolvida, a fazenda só é limitada pelo terreno que você tem, então sonhe grande e plante um pouco mais.

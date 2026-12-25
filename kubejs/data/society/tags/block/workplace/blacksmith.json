@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:anvil",
+    "minecraft:smithing_table",
+    "minecraft:blast_furnace",
+    "minecraft:grindstone",
+    {
+      "id": "farm_and_charm:tool_rack",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:workbench",
+      "required": false
+    }
+  ]
+}

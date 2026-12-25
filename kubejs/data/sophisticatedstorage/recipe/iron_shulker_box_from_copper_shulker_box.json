@@ -1,1 +1,22 @@
-{"neoforge:conditions": [{"type": "neoforge:false"}]}
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:iron_shulker_box"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "society:iron_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "sophisticatedstorage:copper_shulker_box"
+  },
+  "addition": {
+    "item": "minecraft:iron_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:iron_shulker_box"
+  }
+}

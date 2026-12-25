@@ -17,6 +17,9 @@ console.info("[SOCIETY] voidFall.js loaded");
 // - A mount left in the middle of the fall is watched until it stops, and comes back too.
 // - A tamed animal that falls alone is reported by the guard on its first void damage (no
 //   search per tick) and goes to the nearest ground, or to its owner.
+// - A villager (Easy NPC humanoid) is reported the same way and goes back to its villager home
+//   (global.runtime.villagerHomeSpot, villagerHomeMechanics.js), or to the nearest ground if the
+//   home cannot be found.
 // - Items, wild mobs and empty vehicles nobody was riding keep falling.
 // - Flying players (creative, spectator) are left alone.
 // - Dimensions with a roof (Nether, Skull Cavern): the highest safe floor under the roof.
@@ -53,6 +56,7 @@ const VOID_FALL_MOUNT_MAX_SPEED = 16;
 // Boats break and animals are hurt by fallDistance; far below zero, no landing counts.
 const VOID_FALL_NO_FALL = -10000;
 const VOID_FALL_LIVING = Java.loadClass("net.minecraft.world.entity.LivingEntity");
+const VOID_FALL_NPCS = ["easy_npc:humanoid", "easy_npc:humanoid_slim"];
 const VOID_FALL_VEHICLE = Java.loadClass("net.minecraft.world.entity.vehicle.VehicleEntity");
 const VOID_FALL_HORSE = Java.loadClass("net.minecraft.world.entity.animal.horse.AbstractHorse");
 const VOID_FALL_TAMEABLE = Java.loadClass("com.evandev.redomesticate.util.TameableUtils");
@@ -61,7 +65,7 @@ const VOID_FALL_TAMEABLE = Java.loadClass("com.evandev.redomesticate.util.Tameab
 const voidFallStates = {};
 // Mount or pet UUID -> { entity, y, landed, still }: falling after a rescue, no landing damage.
 const voidFallHeld = {};
-// Pet UUID -> entity, reported by the guard and handled in the next server tick.
+// Pet or villager UUID -> entity, reported by the guard and handled in the next server tick.
 let voidFallPets = {};
 let voidFallPetFailed = false;
 
@@ -400,6 +404,27 @@ const voidFallWatchMount = (player, mount, state) => {
   return false;
 };
 
+const voidFallSendHome = (npc) => {
+  let from = voidFallAt(npc);
+  let spot = null;
+  try {
+    spot = global.runtime.villagerHomeSpot ? global.runtime.villagerHomeSpot(npc) : null;
+  } catch (err) {
+    console.error(`[voidfall] home of ${npc.uuid} failed: ${err}`);
+  }
+  // Out of an empty boat or cart, which keeps falling.
+  if (npc.isPassenger()) npc.stopRiding();
+  if (!spot) {
+    voidFallSendLoose(npc, null, "villager, home not found");
+    return;
+  }
+  // The path it was walking before the fall would lead it away from the home.
+  npc.getNavigation().stop();
+  voidFallMove(npc, spot);
+  console.info(`[voidfall] ${String(npc.type)} ${npc.uuid} ${String(npc.level.dimension)} ${from} -> `
+    + `${spot.map((v) => Math.round(v)).join(" ")} (villager home)`);
+};
+
 const voidFallRescuePet = (entity, server) => {
   let root = entity.getRootVehicle();
   let id = voidFallOwner(entity);
@@ -408,6 +433,10 @@ const voidFallRescuePet = (entity, server) => {
   if (entity.isRemoved() || !entity.isAlive() || voidFallHasPlayer(root) || !voidFallIsMount(root)) return;
   if (root.onGround() && voidFallSubLevel(root)) return;
   if (root.y >= root.level.getMinBuildHeight()) return;
+  if (VOID_FALL_NPCS.indexOf(String(entity.type)) >= 0) {
+    voidFallSendHome(entity);
+    return;
+  }
   server.players.forEach((player) => {
     if (String(player.uuid) === id) owner = player;
   });

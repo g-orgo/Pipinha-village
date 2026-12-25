@@ -62,6 +62,9 @@ def load_shop_offers():
     for path in glob.glob(os.path.join(SHOPS, "*.json")):
         with open(path, encoding="utf8") as handle:
             for trade in json.load(handle).get("trades", []):
+                # villager_catalog.py already leaves the demand products out of its offers.
+                if "_full_" in trade["trade_id"]:
+                    continue
                 offered.add(trade["offer"]["id"])
     return offered
 

@@ -118,16 +118,6 @@
 					silent: true
 					type: "command"
 				}
-				{
-					id: "1CE44FB393910C5B"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "605436E75808D8E9"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
 			]
 			shape: "none"
 			tasks: [{

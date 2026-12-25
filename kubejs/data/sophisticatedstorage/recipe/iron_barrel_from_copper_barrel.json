@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:iron_barrel"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "society:iron_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "sophisticatedstorage:copper_barrel"
+  },
+  "addition": {
+    "item": "minecraft:iron_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:iron_barrel"
+  }
+}

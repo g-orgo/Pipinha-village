@@ -9,5 +9,6 @@
   "pipinha.home.lost": "Não deu para achar a sua casa. Use /sethome para escolher outro lugar.",
   "pipinha.home.not_standing": "Fique de pé no chão ou num convés para definir a sua casa.",
   "pipinha.home.welcome": "Lar, doce lar.",
-  "pipinha.home.error": "Algo deu errado com a sua casa. Tente de novo."
+  "pipinha.home.error": "Algo deu errado com a sua casa. Tente de novo.",
+  "biome.pipinha.vacuo": "Vácuo"
 }

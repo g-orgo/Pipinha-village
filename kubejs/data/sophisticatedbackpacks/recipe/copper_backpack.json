@@ -1,28 +1,22 @@
 {
-  "type": "sophisticatedbackpacks:backpack_upgrade",
-  "conditions": [
+  "neoforge:conditions": [
     {
       "type": "sophisticatedcore:item_enabled",
       "itemRegistryName": "sophisticatedbackpacks:copper_backpack"
     }
   ],
-  "key": {
-    "B": {
-      "item": "sophisticatedbackpacks:backpack"
-    },
-    "C": {
-      "item": "minecraft:copper_block"
-    },
-    "c": {
-      "item": "numismatics:crown"
-    }
+  "type": "sophisticatedbackpacks:smithing_backpack_upgrade",
+  "template": {
+    "item": "numismatics:cog"
   },
-  "pattern": [
-    "cCc",
-    "CBC",
-    "CCC"
-  ],
+  "base": {
+    "item": "sophisticatedbackpacks:backpack"
+  },
+  "addition": {
+    "item": "minecraft:copper_block"
+  },
   "result": {
+    "count": 1,
     "id": "sophisticatedbackpacks:copper_backpack"
   }
 }

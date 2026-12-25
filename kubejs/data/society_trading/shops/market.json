@@ -1,6 +1,8 @@
 {
   "shop_id": "market",
-  "name": {"translate": "shop.society_trading.market"},
+  "name": {
+    "translate": "shop.society_trading.market"
+  },
   "texture": "dialog:textures/portraits/market",
   "entity": "farmingforblockheads:merchant",
   "villager_profession": "farmer",
@@ -2259,6 +2261,111 @@
       },
       "numismatics_cost": 256,
       "trade_id": "leatherworker_iron_sewing_needle_for_cog"
+    },
+    {
+      "offer": {
+        "id": "farmersrespite:tea_seeds",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 12
+      },
+      "numismatics_cost": 12,
+      "seasons_required": [
+        "early_spring",
+        "mid_spring",
+        "late_spring",
+        "early_summer",
+        "mid_summer",
+        "late_summer",
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "market_full_farmersrespite_tea_seeds"
+    },
+    {
+      "offer": {
+        "id": "kaleidoscope_cookery:chili_seed",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 12
+      },
+      "numismatics_cost": 12,
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer",
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "market_full_kaleidoscope_cookery_chili_seed"
+    },
+    {
+      "offer": {
+        "id": "hearthandharvest:sunflower_seeds",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 12
+      },
+      "numismatics_cost": 12,
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "market_full_hearthandharvest_sunflower_seeds"
+    },
+    {
+      "offer": {
+        "id": "hearthandharvest:cotton_seeds",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 12
+      },
+      "numismatics_cost": 12,
+      "trade_id": "market_full_hearthandharvest_cotton_seeds"
+    },
+    {
+      "offer": {
+        "id": "atmospheric:aloe_kernels",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 12
+      },
+      "numismatics_cost": 12,
+      "trade_id": "market_full_atmospheric_aloe_kernels"
+    },
+    {
+      "offer": {
+        "id": "biomeswevegone:pale_pumpkin_seeds",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 2
+      },
+      "numismatics_cost": 32,
+      "seasons_required": [
+        "early_autumn",
+        "mid_autumn",
+        "late_autumn"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "market_full_biomeswevegone_pale_pumpkin_seeds"
     }
   ]
 }

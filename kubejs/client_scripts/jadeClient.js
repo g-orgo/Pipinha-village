@@ -19,6 +19,7 @@ try {
   $DewdropConfig = null;
 }
 const Vec2 = Java.loadClass("net.minecraft.world.phys.Vec2");
+const $JadeMob = Java.loadClass("net.minecraft.world.entity.Mob");
 
 global.runtime["JadePlushieClientCallback"] = (tooltip, accessor, pluginConfig) => {
   if (!global.plushies.includes(accessor.getBlock().id)) return;
@@ -320,7 +321,35 @@ global.runtime["JadeSocietyCropClientCallback"] = (
   } 
 };
 
+global.runtime["JadePetOwnerClientCallback"] = (tooltip, accessor, pluginConfig) => {
+  const owner = global.nbtStr(accessor.getServerData().get("petOwner"));
+  if (owner === "") return;
+  tooltip.add(Component.translatable("jade.owner", owner));
+};
+
+global.runtime["JadeVillagerHomeClientCallback"] = (tooltip, accessor, pluginConfig) => {
+  if (accessor.getBlock().id !== "society:villager_home") return;
+  const type = global.nbtStr(accessor.getServerData().get("type"));
+  if (type === "") return;
+  tooltip.add(
+    Component.translatable(
+      "jade.society.villager_home",
+      Component.translatable(`dialog.npc.${type}.name`).gold()
+    )
+  );
+};
+
 JadeEvents.onClientRegistration((e) => {
+  e.entity("society:pet_owner_jade", $JadeMob).tooltip(
+    (tooltip, accessor, pluginConfig) => {
+      global.runtime["JadePetOwnerClientCallback"](tooltip, accessor, pluginConfig);
+    }
+  );
+  e.block("society:villager_home_jade", $Block).tooltip(
+    (tooltip, accessor, pluginConfig) => {
+      global.runtime["JadeVillagerHomeClientCallback"](tooltip, accessor, pluginConfig);
+    }
+  );
   e.block("society:plushie_jade", $Block).tooltip(
     (tooltip, accessor, pluginConfig) => {
       global.runtime["JadePlushieClientCallback"](tooltip, accessor, pluginConfig);

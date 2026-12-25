@@ -26,26 +26,14 @@
 				id: "supplementaries:present_red"
 			}
 			id: "7CE6C320CC9F9B87"
-			rewards: [
-				{
-					id: "3F382B3123CA893C"
-					item: {
-						count: 1
-						id: "simplehats:hatbag_epic"
-					}
-					type: "item"
+			rewards: [{
+				id: "3F382B3123CA893C"
+				item: {
+					count: 1
+					id: "simplehats:hatbag_epic"
 				}
-				{
-					id: "1260B87E3E9C09EB"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "1F97118306497ACA"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			shape: "none"
 			tasks: [{
 				count: 4L
@@ -62,27 +50,15 @@
 				id: "supplementaries:present_orange"
 			}
 			id: "6541E0430F050B7D"
-			rewards: [
-				{
-					count: 24
-					id: "2B9244C2AEEF15F7"
-					item: {
-						count: 1
-						id: "sunrisegardening:high_quality_fertilizer"
-					}
-					type: "item"
+			rewards: [{
+				count: 24
+				id: "2B9244C2AEEF15F7"
+				item: {
+					count: 1
+					id: "sunrisegardening:high_quality_fertilizer"
 				}
-				{
-					id: "6FC008BEE1A3173A"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "609A454803DD2E16"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			shape: "none"
 			tasks: [{
 				count: 2L
@@ -98,26 +74,14 @@
 				id: "supplementaries:present_yellow"
 			}
 			id: "5629152AF2F5D6EE"
-			rewards: [
-				{
-					id: "4A564B58A7CFA60B"
-					item: {
-						count: 1
-						id: "society:charging_rod"
-					}
-					type: "item"
+			rewards: [{
+				id: "4A564B58A7CFA60B"
+				item: {
+					count: 1
+					id: "society:charging_rod"
 				}
-				{
-					id: "165667F5E62B82D2"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "5C3B50843EDCE506"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			shape: "none"
 			tasks: [{
 				count: 4L

@@ -4,12 +4,308 @@
 	order_index: 21
 	rewards: [
 		{
+			id: "290019FAC2984EE0"
+			item: {
+				count: 1
+				id: "etcetera:white_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "26F8789EA8FDE3BD"
+			item: {
+				count: 1
+				id: "etcetera:light_gray_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "6D1F774D7F3416B0"
+			item: {
+				count: 1
+				id: "etcetera:gray_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "1EEA0B070E12046A"
+			item: {
+				count: 1
+				id: "etcetera:black_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "4AD92F039B933666"
+			item: {
+				count: 1
+				id: "etcetera:brown_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "68E8ECDEAEB6AED8"
+			item: {
+				count: 1
+				id: "etcetera:red_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "5097046CE8D29056"
+			item: {
+				count: 1
+				id: "etcetera:orange_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "3949B4B4818B9C14"
+			item: {
+				count: 1
+				id: "etcetera:yellow_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "79CE81A152FC88D5"
+			item: {
+				count: 1
+				id: "etcetera:lime_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "1B1B6ADD24031F10"
+			item: {
+				count: 1
+				id: "etcetera:green_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "00690FE498528EDA"
+			item: {
+				count: 1
+				id: "etcetera:cyan_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "7FAB4F690A1F092B"
+			item: {
+				count: 1
+				id: "etcetera:light_blue_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "4B308249352FFB0F"
+			item: {
+				count: 1
+				id: "etcetera:blue_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "4852939E0478489D"
+			item: {
+				count: 1
+				id: "etcetera:purple_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "550163A87FBCB913"
+			item: {
+				count: 1
+				id: "etcetera:magenta_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "3C68F682F357B65F"
+			item: {
+				count: 1
+				id: "etcetera:pink_sweater"
+			}
+			weight: 0.156f
+		}
+		{
+			id: "4708373795275E2D"
+			item: {
+				count: 1
+				id: "etcetera:trader_robe"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "15483B119B07A3CC"
+			item: {
+				count: 1
+				id: "candlelight:shirt"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "7BE57FECC5FA3A14"
+			item: {
+				count: 1
+				id: "candlelight:formal_shirt"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "48C58BEC27849155"
+			item: {
+				count: 1
+				id: "candlelight:trousers_and_vest"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "08E63CB4B1FCED71"
+			item: {
+				count: 1
+				id: "candlelight:dress"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "0B11B36C256DF0F4"
+			item: {
+				count: 1
+				id: "candlelight:chefs_jacket"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "4F8EE0278A0D09AD"
+			item: {
+				count: 1
+				id: "candlelight:chefs_pants"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "33D22866B42C5445"
+			item: {
+				count: 1
+				id: "candlelight:chefs_boots"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "3A9D9CCCDCFACA5F"
+			item: {
+				count: 1
+				id: "brewery:brewfest_dress"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "069ACF5A76A5DF33"
+			item: {
+				count: 1
+				id: "brewery:brewfest_blouse"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "6C1FF26E36D8B4BC"
+			item: {
+				count: 1
+				id: "brewery:brewfest_regalia"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "0BE2EF49AE6C9582"
+			item: {
+				count: 1
+				id: "brewery:brewfest_trousers"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "55F76B33F93D9147"
+			item: {
+				count: 1
+				id: "brewery:brewfest_shoes"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "057696A721C25B94"
+			item: {
+				count: 1
+				id: "brewery:brewfest_boots"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "0B7E39D5B1796196"
+			item: {
+				count: 1
+				id: "vinery:winemaker_apron"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "6585E03AE1942D79"
+			item: {
+				count: 1
+				id: "vinery:winemaker_leggings"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "22E5D16F93E9F73C"
+			item: {
+				count: 1
+				id: "vinery:winemaker_boots"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "5C52007A68B6A73D"
+			item: {
+				count: 1
+				id: "beachparty:trunks"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "064F5B8761164444"
+			item: {
+				count: 1
+				id: "beachparty:bikini"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "35F7F306F2C7385D"
+			item: {
+				count: 1
+				id: "wildernature:fur_cloak"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "513B130CD40BD0FB"
+			item: {
+				count: 1
+				id: "windswept:snow_boots"
+			}
+			weight: 2.5f
+		}
+		{
 			id: "5046CE416B218007"
 			item: {
 				count: 1
 				id: "simplehats:hatbag_common"
 			}
-			weight: 16.0f
+			weight: 3.125f
 		}
 		{
 			id: "2558121AA45F1B77"
@@ -17,7 +313,591 @@
 				count: 1
 				id: "simplehats:hatbag_uncommon"
 			}
-			weight: 4.0f
+			weight: 1.562f
+		}
+		{
+			id: "2803759D46054448"
+			item: {
+				count: 1
+				id: "etcetera:white_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "11D3A6A45292DFB2"
+			item: {
+				count: 1
+				id: "etcetera:light_gray_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "7E7D5414DB0C2DDF"
+			item: {
+				count: 1
+				id: "etcetera:gray_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "090548A473B31A65"
+			item: {
+				count: 1
+				id: "etcetera:black_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "52AB2073DBFB9F16"
+			item: {
+				count: 1
+				id: "etcetera:brown_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "416A8771787FA123"
+			item: {
+				count: 1
+				id: "etcetera:red_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "1AE0FD8B7CB26FE5"
+			item: {
+				count: 1
+				id: "etcetera:orange_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "3F6704D53A3587B0"
+			item: {
+				count: 1
+				id: "etcetera:yellow_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "4036CFA415FBD967"
+			item: {
+				count: 1
+				id: "etcetera:lime_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "12ED2261FFD397FF"
+			item: {
+				count: 1
+				id: "etcetera:green_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "3B749E9A0574DCDD"
+			item: {
+				count: 1
+				id: "etcetera:cyan_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "3CBFCCDA4F33AC8C"
+			item: {
+				count: 1
+				id: "etcetera:light_blue_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "3E9AF95E39DF8AFA"
+			item: {
+				count: 1
+				id: "etcetera:blue_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "35FEA487D3E41B12"
+			item: {
+				count: 1
+				id: "etcetera:purple_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "1398910125009EE4"
+			item: {
+				count: 1
+				id: "etcetera:magenta_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "6FF9945E3143A320"
+			item: {
+				count: 1
+				id: "etcetera:pink_hat"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "1129E64B6E902131"
+			item: {
+				count: 1
+				id: "railways:white_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "582B26727AA8B406"
+			item: {
+				count: 1
+				id: "railways:light_gray_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "697A3780D92BF9B5"
+			item: {
+				count: 1
+				id: "railways:gray_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "69D55F6FB658E506"
+			item: {
+				count: 1
+				id: "railways:black_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "74C9571903EF41E7"
+			item: {
+				count: 1
+				id: "railways:brown_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "441DE68726FB9CFD"
+			item: {
+				count: 1
+				id: "railways:red_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "76BCE9D90011818A"
+			item: {
+				count: 1
+				id: "railways:orange_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "6AAA1DB730E73A56"
+			item: {
+				count: 1
+				id: "railways:yellow_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "31FB3EC6EC55EAEB"
+			item: {
+				count: 1
+				id: "railways:lime_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "183C95E49F99A48B"
+			item: {
+				count: 1
+				id: "railways:green_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "4FA96A8CF05CBD50"
+			item: {
+				count: 1
+				id: "railways:cyan_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "19AAF8356C1719DC"
+			item: {
+				count: 1
+				id: "railways:light_blue_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "64A8B61A37345A0F"
+			item: {
+				count: 1
+				id: "railways:blue_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "64908C58C32ED27B"
+			item: {
+				count: 1
+				id: "railways:purple_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "46BA44D835233126"
+			item: {
+				count: 1
+				id: "railways:magenta_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "2CDF7170C80BA844"
+			item: {
+				count: 1
+				id: "railways:pink_conductor_cap"
+			}
+			weight: 0.098f
+		}
+		{
+			id: "4C41D415C9601800"
+			item: {
+				count: 1
+				id: "candlelight:cooking_hat"
+			}
+			weight: 1.562f
+		}
+		{
+			id: "2B498ED23B071229"
+			item: {
+				count: 1
+				id: "candlelight:flower_crown"
+			}
+			weight: 1.562f
+		}
+		{
+			id: "5BD88846CC294A42"
+			item: {
+				count: 1
+				id: "brewery:brewfest_hat"
+			}
+			weight: 0.781f
+		}
+		{
+			id: "0B4EEB6D15B1CCEE"
+			item: {
+				count: 1
+				id: "brewery:brewfest_hat_red"
+			}
+			weight: 0.781f
+		}
+		{
+			id: "19C4F7D86886A2FB"
+			item: {
+				count: 1
+				id: "vinery:straw_hat"
+			}
+			weight: 0.521f
+		}
+		{
+			id: "6BB5B032765F8248"
+			item: {
+				count: 1
+				id: "youkaishomecoming:straw_hat"
+			}
+			weight: 0.521f
+		}
+		{
+			id: "21BD56FA27B5AC33"
+			item: {
+				count: 1
+				id: "hearthandharvest:farmers_hat"
+			}
+			weight: 0.521f
+		}
+		{
+			id: "615294CBB43B987B"
+			item: {
+				count: 1
+				id: "beachparty:beach_hat"
+			}
+			weight: 1.562f
+		}
+		{
+			id: "1B74D88577980CDD"
+			item: {
+				count: 1
+				id: "herbalbrews:top_hat"
+			}
+			weight: 1.562f
+		}
+		{
+			id: "6E8046AA89C25AD2"
+			item: {
+				count: 1
+				id: "herbalbrews:witch_hat"
+			}
+			weight: 1.562f
+		}
+		{
+			id: "219BA95F4540917D"
+			item: {
+				count: 1
+				id: "wildernature:stylin_purple_hat"
+			}
+			weight: 1.562f
+		}
+		{
+			id: "79F33B87AA567925"
+			item: {
+				count: 1
+				id: "windswept:lavender_crown"
+			}
+			weight: 1.562f
+		}
+		{
+			id: "59B124A9010435A4"
+			item: {
+				count: 1
+				id: "windswept:antler_helmet"
+			}
+			weight: 1.562f
+		}
+		{
+			id: "6C0501CF8795C6BB"
+			item: {
+				count: 1
+				id: "crittersandcompanions:acorn_hat"
+			}
+			weight: 1.562f
+		}
+		{
+			id: "4F66EDA75BF88CE4"
+			item: {
+				count: 1
+				id: "candlelight:necktie"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "52176D73EBBF5A98"
+			item: {
+				count: 1
+				id: "crabbersdelight:pearl_necklace"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "1957D3AB664E5E77"
+			item: {
+				count: 1
+				id: "beachparty:sunglasses"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "02BD77C9AB4C09E3"
+			item: {
+				count: 1
+				id: "beachparty:swim_wings"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "33E44E82859BA9D5"
+			item: {
+				count: 1
+				id: "beachparty:rubber_ring_axolotl"
+			}
+			weight: 0.174f
+		}
+		{
+			id: "49C8FAE46A936272"
+			item: {
+				count: 1
+				id: "beachparty:rubber_ring_blue"
+			}
+			weight: 0.174f
+		}
+		{
+			id: "2C29F229F45BFF83"
+			item: {
+				count: 1
+				id: "beachparty:rubber_ring_pelican"
+			}
+			weight: 0.174f
+		}
+		{
+			id: "333F69939314D1AD"
+			item: {
+				count: 1
+				id: "beachparty:rubber_ring_pink"
+			}
+			weight: 0.174f
+		}
+		{
+			id: "7878F3B7F7EC6343"
+			item: {
+				count: 1
+				id: "beachparty:rubber_ring_stripped"
+			}
+			weight: 0.174f
+		}
+		{
+			id: "7476FCE3BB2E2300"
+			item: {
+				count: 1
+				id: "botania:cosmetic_puffy_scarf"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "7DA4DBB73E7D51C0"
+			item: {
+				count: 1
+				id: "botania:cosmetic_black_bowtie"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "37EA873F5F7D7F02"
+			item: {
+				count: 1
+				id: "botania:cosmetic_black_tie"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "7246C35143FBF6E1"
+			item: {
+				count: 1
+				id: "botania:cosmetic_red_glasses"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "54A877816B3EA15F"
+			item: {
+				count: 1
+				id: "botania:cosmetic_orange_shades"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "0481D8259808CBB9"
+			item: {
+				count: 1
+				id: "botania:cosmetic_groucho_glasses"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "5123592D1959B312"
+			item: {
+				count: 1
+				id: "botania:cosmetic_engineer_goggles"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "6407D7603E04BCBD"
+			item: {
+				count: 1
+				id: "botania:cosmetic_eyepatch"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "55F11DA2189346F4"
+			item: {
+				count: 1
+				id: "botania:cosmetic_cat_ears"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "4BA7F9407E727D4D"
+			item: {
+				count: 1
+				id: "botania:cosmetic_red_ribbons"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "632741C2333D586E"
+			item: {
+				count: 1
+				id: "botania:cosmetic_polka_dotted_bows"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "6C835C854B85D701"
+			item: {
+				count: 1
+				id: "botania:cosmetic_pink_flower_bud"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "0B5DA0DAF14D45BF"
+			item: {
+				count: 1
+				id: "botania:cosmetic_blue_butterfly"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "300C654D36123846"
+			item: {
+				count: 1
+				id: "botania:cosmetic_four_leaf_clover"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "44A43CC09B7EC8FE"
+			item: {
+				count: 1
+				id: "botania:cosmetic_witch_pin"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "2AD95E582A177221"
+			item: {
+				count: 1
+				id: "botania:cosmetic_devil_horns"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "2BA8DC0137AA4F0B"
+			item: {
+				count: 1
+				id: "botania:cosmetic_devil_tail"
+			}
+			weight: 0.87f
+		}
+		{
+			id: "7D83C4AF9ABCB217"
+			item: {
+				count: 1
+				id: "botania:cosmetic_unicorn_horn"
+			}
+			weight: 0.87f
 		}
 	]
 }

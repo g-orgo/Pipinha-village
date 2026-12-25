@@ -10,7 +10,7 @@ This version only exists because we wanted Create Aeronautics in the pack, and i
 ### Dedication
 This pack is dedicated to the Society: Sunlit Valley team. Everything that brings the village to life, from shops and professions to the economy, quests and villagers, was designed and built by them. Our part is the port to Minecraft 1.21.1, adding what makes sense in this version, like Create itself in version 6 and Create Aeronautics.
 
-To make the most of what 1.21.1 brings, play on the floating islands map: the "Floating Islands" world type is now the default when creating a world. You start aboard an airship and explore the cities in the sky with it.
+To make the most of what 1.21.1 brings, every new world is a floating islands map: "Floating Islands" is now the only world type. You start aboard an airship and explore the cities in the sky with it.
 
 ### New
 + Create Aeronautics: physics-based contraptions, from cars and boats to planes and airships (Simulated, Aeronautics and Offroad)
@@ -20,7 +20,7 @@ To make the most of what 1.21.1 brings, play on the floating islands map: the "F
 + Let it Walk!: walking machines for Create, with legs driven by Sable physics, plus a remote control to pilot them from afar
 + Skybound Anchor: a block that keeps your airship level, with no rotation or fuel; sold by the Artisan and already in the Floating Islands starting boat
 + Starting boat: in Floating Islands you start on the deck of a ready-made airship, parked over the void and above the islands around it, with 20 oak wood in your inventory
-+ "Your Airship" chapter in the quest book: from the first takeoff to the autopilot
++ "Your Airship" and "Autopilot" chapters in the quest book: from the first takeoff to a boat that flies itself
 + /sethome and /home: mark your home on the ground or on an airship and come back to it from anywhere
 + Create Aeronautics: FTB Chunks: a claim block protects your airship and shows it on the map
 + Create: Components and Additions: brass gearbox, basin and chain drives, plus inverted clutch and gearshift
@@ -51,6 +51,7 @@ To make the most of what 1.21.1 brings, play on the floating islands map: the "F
 + CreateBetterFps: more performance with Create machines
 + Rare cities: new worlds, Floating Islands included, have one city near the start and the others at least 2,000 blocks apart, with plenty of biomes to explore along the way
 + Sounds: new sound effects for everyday actions and improved vanilla sounds, configurable
++ Sound Physics Perfected: sound echoes in caves and rooms and comes through walls muffled
 + Hanging ladders: ladders can hang without a wall behind them, attached to the ladder above
 + Starting note: you begin with a note that tells you where the nearest town is
 + Decocraft and Decocraft Nature: over 3,000 decorative blocks and items for the house and the garden
@@ -66,7 +67,9 @@ To make the most of what 1.21.1 brings, play on the floating islands map: the "F
 + FTB Ultimine: no longer works on trees or crops
 + Trees: no piece of the trunk stays floating after you cut one down
 + Minecraft 1.21.1 with NeoForge 21.1.265
-+ Iris now comes with the Complementary Reimagined shader on, and Distant Horizons at radius 100
++ Iris now comes with the Complementary Reimagined shader on, and Distant Horizons shows the far terrain
++ Shops: with a discount, each item shows up only once, with the old price struck through beside the new one
++ Villagers: they stroll more, visit their trade now and then and give you room when you stand right by them
 + Some key binds were renamed (ParCool, Refined Storage, Relics and Punchy): set them again in Controls if needed
 + Worlds from the 1.20.1 edition are converted on a copy, and blocks from mods that did not come along disappear
 + Item list (EMI with JEI): it loads without stopping on an error and shows the Chipped recipes again
@@ -76,6 +79,7 @@ To make the most of what 1.21.1 brings, play on the floating islands map: the "F
 - Splendid Slimes and Create: Splendid Cogs, along with their quests, offers and recipes
 - Mods without a 1.21.1 version, such as Species, Quark Delight and Refined Storage Addons
 - Cinematic Interactions and Hands-On (Delight, Furniture and Let's Do): stations open their normal screen again, with no camera scene
+- Sound Physics Remastered: Sound Physics Perfected takes its place
 
 ### In progress
 + Shops, professions, economy, eating animations and quests from the 1.20.1 edition are being brought over step by step

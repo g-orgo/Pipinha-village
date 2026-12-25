@@ -40,7 +40,7 @@
 	#Hides the sleep overlay while in bed
 	hideSleepOverlay = true
 	#A list of custom GUI layer ids to hide
-	additionalLayerIds = ["legendarysurvivaloverhaul:health_overhaul", "legendarysurvivaloverhaul:thirst", "legendarysurvivaloverhaul:body_damage", "legendarysurvivaloverhaul:cold_hunger", "legendarysurvivaloverhaul:wetness", "create:toolbox", "create:remaining_air", "farmersdelight:comfort", "farmersdelight:nourishment", "brewinandchewin:intoxication", "parcool:hud.stamina.host"]
+	additionalLayerIds = ["legendarysurvivaloverhaul:health_overhaul", "legendarysurvivaloverhaul:thirst", "legendarysurvivaloverhaul:temperature", "legendarysurvivaloverhaul:body_damage", "legendarysurvivaloverhaul:cold_hunger", "legendarysurvivaloverhaul:wetness", "create:toolbox", "create:remaining_air", "farmersdelight:comfort", "farmersdelight:nourishment", "brewinandchewin:intoxication", "parcool:hud.stamina.host"]
 
 [reveal]
 	#Reveals the HUD while player health is below % (0 = disabled)

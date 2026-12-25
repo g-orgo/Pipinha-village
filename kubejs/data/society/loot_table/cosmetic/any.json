@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "weight": 45,
+          "value": "society:cosmetic/clothes"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 20,
+          "value": "society:cosmetic/hat"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 35,
+          "value": "society:cosmetic/accessory"
+        }
+      ]
+    }
+  ]
+}

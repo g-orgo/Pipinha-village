@@ -1,0 +1,146 @@
+{
+	autofocus_id: "007C4A4A05C279ED"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "autopilot"
+	group: "457DCF55318282CA"
+	icon: {
+		id: "aeronautics:aviators_goggles"
+	}
+	id: "2D6B91F04C8E37A5"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "aeronautics:propeller_bearing"
+			}
+			id: "007C4A4A05C279ED"
+			rewards: [{
+				count: 2
+				id: "3492D94EF94AB99B"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "1B8A71E632F3A00C"
+				item: { count: 1, id: "aeronautics:propeller_bearing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["007C4A4A05C279ED"]
+			icon: {
+				id: "simulated:altitude_sensor"
+			}
+			id: "5AFB032F4009F7F1"
+			rewards: [{
+				count: 2
+				id: "14591C69DF20CEC2"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1B81DD3412DB07AE"
+				item: { count: 1, id: "simulated:altitude_sensor" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5AFB032F4009F7F1"]
+			icon: {
+				id: "aeronautics:adjustable_burner"
+			}
+			id: "3648901C2C4BC350"
+			rewards: [{
+				count: 3
+				id: "67B3C591E70A3B7A"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7C1BA19E063DFB3E"
+				item: { count: 1, id: "aeronautics:adjustable_burner" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["007C4A4A05C279ED"]
+			icon: {
+				id: "simulated:navigation_table"
+			}
+			id: "3C1098C6EE7B276C"
+			rewards: [{
+				count: 4
+				id: "50CEC5A84B88D2A3"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "618040A62370BFB7"
+				item: { count: 1, id: "simulated:navigation_table" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3C1098C6EE7B276C"
+				"3648901C2C4BC350"
+			]
+			icon: {
+				id: "aeronautics:aviators_goggles"
+			}
+			id: "294F7F4305312611"
+			rewards: [{
+				id: "072EB14B1D1DA057"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [
+				{
+					id: "4C2B36CB1888B92A"
+					item: { count: 1, id: "simulated:navigation_table" }
+					type: "item"
+				}
+				{
+					id: "36D5BD5017CE74EA"
+					item: { count: 1, id: "simulated:altitude_sensor" }
+					type: "item"
+				}
+				{
+					id: "14903B3C7D389E8B"
+					item: { count: 1, id: "create:redstone_link" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,6 +1,8 @@
 {
   "shop_id": "shepherd",
-  "name": {"translate": "shop.society_trading.shepherd"},
+  "name": {
+    "translate": "shop.society_trading.shepherd"
+  },
   "texture": "dialog:textures/portraits/shepherd",
   "villager_profession": "shepherd",
   "stage_required": "invited_shepherd",
@@ -819,6 +821,126 @@
       },
       "numismatics_cost": 196608,
       "trade_id": "shepherd_friendship_necklace_for_sun"
+    },
+    {
+      "offer": {
+        "id": "minecraft:hay_block",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 13
+      },
+      "numismatics_cost": 207,
+      "trade_id": "shepherd_full_minecraft_hay_block"
+    },
+    {
+      "offer": {
+        "id": "untitledduckmod:goose_spawn_egg",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 1
+      },
+      "numismatics_cost": 4096,
+      "trade_id": "shepherd_full_untitledduckmod_goose_spawn_egg"
+    },
+    {
+      "offer": {
+        "id": "autumnity:turkey_spawn_egg",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 1
+      },
+      "numismatics_cost": 4096,
+      "trade_id": "shepherd_full_autumnity_turkey_spawn_egg"
+    },
+    {
+      "offer": {
+        "id": "wildernature:minisheep_spawn_egg",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "numismatics_cost": 8192,
+      "trade_id": "shepherd_full_wildernature_minisheep_spawn_egg"
+    },
+    {
+      "offer": {
+        "id": "meadow:highland_wooly_cow_spawn_egg",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "numismatics_cost": 8192,
+      "trade_id": "shepherd_full_meadow_highland_wooly_cow_spawn_egg"
+    },
+    {
+      "offer": {
+        "id": "wildernature:deer_spawn_egg",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "numismatics_cost": 8192,
+      "trade_id": "shepherd_full_wildernature_deer_spawn_egg"
+    },
+    {
+      "offer": {
+        "id": "meadow:water_buffalo_spawn_egg",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 4
+      },
+      "numismatics_cost": 16384,
+      "trade_id": "shepherd_full_meadow_water_buffalo_spawn_egg"
+    },
+    {
+      "offer": {
+        "id": "wildernature:bison_spawn_egg",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 4
+      },
+      "numismatics_cost": 16384,
+      "trade_id": "shepherd_full_wildernature_bison_spawn_egg"
+    },
+    {
+      "offer": {
+        "id": "minecraft:mooshroom_spawn_egg",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:neptunium_coin",
+        "count": 1
+      },
+      "numismatics_cost": 32768,
+      "trade_id": "shepherd_full_minecraft_mooshroom_spawn_egg"
+    },
+    {
+      "offer": {
+        "id": "buzzier_bees:moobloom_spawn_egg",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:neptunium_coin",
+        "count": 1
+      },
+      "numismatics_cost": 32768,
+      "trade_id": "shepherd_full_buzzier_bees_moobloom_spawn_egg"
     }
   ]
 }

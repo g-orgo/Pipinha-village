@@ -37,8 +37,8 @@ cada item.
     1 morador por casa, golens nas ruas.
   - `kubejs/server_scripts/sunlitTownsLoot.js`: GERADO pelo `loot.py`; pools extras de loot via LootJS,
     filtrados pelo registro real.
-  - `kubejs/server_scripts/sunlitTownsCheck.js`: confere estados de bloco das paletas ao carregar o mundo e
-    exporta o registro real em `kubejs/exported/sunlit_registry.json`.
+  - `TownPaletteCheck` (`custom-mods/pipinha_society`): confere os estados de bloco das paletas ao carregar o
+    mundo, em segundo plano, com cache em `local/pipinha_cache/town_palettes.txt`.
 - Saves do usuario: `saves/Solamente unicamente` (ativo) e `saves/Nosso mapa`.
 
 ## Pedidos do usuario nesta rodada e estado
@@ -81,7 +81,7 @@ B. Teste em jogo (pedir ao usuario) e conferir `[Sunlit Towns]` no log:
    - baus com itens (LootJS) e sem erro "Couldn't parse element loot_tables:sunlit";
    - casas viradas para a rua (log "virada para a rua"; antes falhava por metodo ambiguo, ja corrigido);
    - parques no nivel certo; portoes; cebola ausente; interiores densos; armor stands; lotes e fazenda;
-   - `INVALIDO` do sunlitTownsCheck tem que ser 0.
+   - `[Sunlit Towns] INVALID` (`TownPaletteCheck`, no `pipinha_society`) não pode aparecer no `latest.log`.
 C. Pendencias conhecidas (melhorias, fazer depois de A e B):
    - `POI data mismatch` no log ao mover/trocar blocos de profissao (so ruido).
    - Fazenda 6x6 raramente cabe dentro da cidade (tambem existe como scattered no campo).

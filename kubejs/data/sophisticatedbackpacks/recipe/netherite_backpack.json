@@ -1,31 +1,22 @@
 {
-  "type": "sophisticatedbackpacks:backpack_upgrade",
-  "conditions": [
+  "neoforge:conditions": [
     {
       "type": "sophisticatedcore:item_enabled",
       "itemRegistryName": "sophisticatedbackpacks:netherite_backpack"
     }
   ],
-  "key": {
-    "B": {
-      "item": "sophisticatedbackpacks:diamond_backpack"
-    },
-    "D": {
-      "item": "minecraft:netherite_ingot"
-    },
-    "s": {
-      "item": "minecraft:netherite_upgrade_smithing_template"
-    },
-    "p": {
-      "item": "society:prismatic_shard"
-    }
+  "type": "sophisticatedbackpacks:smithing_backpack_upgrade",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
   },
-  "pattern": [
-    "sDs",
-    "sBs",
-    "sps"
-  ],
+  "base": {
+    "item": "sophisticatedbackpacks:diamond_backpack"
+  },
+  "addition": {
+    "item": "minecraft:netherite_ingot"
+  },
   "result": {
+    "count": 1,
     "id": "sophisticatedbackpacks:netherite_backpack"
   }
 }

@@ -1,0 +1,23 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.society.mixin.compat",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DewDropInvoker",
+    "DewDropMixin",
+    "SereneSeasonsModifierMixin",
+    "SereneSeasonsUtilMixin",
+    "ShopDataMixin",
+    "ShopOfferMixin"
+  ],
+  "client": [
+    "CurrentSeasonMixin",
+    "SeasonComponentMixin",
+    "SereneSeasonsHelperMixin",
+    "ShopScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

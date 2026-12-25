@@ -1,0 +1,251 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 96,
+          "name": "simplehats:hatbag_common"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 48,
+          "name": "simplehats:hatbag_uncommon"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:white_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:light_gray_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:gray_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:black_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:brown_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:red_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:orange_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:yellow_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:lime_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:green_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:cyan_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:light_blue_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:blue_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:purple_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:magenta_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "etcetera:pink_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:white_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:light_gray_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:gray_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:black_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:brown_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:red_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:orange_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:yellow_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:lime_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:green_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:cyan_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:light_blue_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:blue_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:purple_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:magenta_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 3,
+          "name": "railways:pink_conductor_cap"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 48,
+          "name": "candlelight:cooking_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 48,
+          "name": "candlelight:flower_crown"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 24,
+          "name": "brewery:brewfest_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 24,
+          "name": "brewery:brewfest_hat_red"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "vinery:straw_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "youkaishomecoming:straw_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 16,
+          "name": "hearthandharvest:farmers_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 48,
+          "name": "beachparty:beach_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 48,
+          "name": "herbalbrews:top_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 48,
+          "name": "herbalbrews:witch_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 48,
+          "name": "wildernature:stylin_purple_hat"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 48,
+          "name": "windswept:lavender_crown"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 48,
+          "name": "windswept:antler_helmet"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 48,
+          "name": "crittersandcompanions:acorn_hat"
+        }
+      ]
+    }
+  ]
+}

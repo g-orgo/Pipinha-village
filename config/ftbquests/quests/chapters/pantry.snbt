@@ -120,27 +120,15 @@
 				id: "supplementaries:present_orange"
 			}
 			id: "2074A4FFF17266DB"
-			rewards: [
-				{
-					count: 3
-					id: "761491DBA60727EF"
-					item: {
-						count: 1
-						id: "society:preserves_jar"
-					}
-					type: "item"
+			rewards: [{
+				count: 3
+				id: "761491DBA60727EF"
+				item: {
+					count: 1
+					id: "society:preserves_jar"
 				}
-				{
-					id: "07673C1BFA105F53"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "6101BA38C9A0EBEC"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			shape: "none"
 			tasks: [
 				{
@@ -227,11 +215,6 @@
 				{
 					id: "2C1E87E8A024BE36"
 					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "02C58CD1330099E1"
-					table_id: 4282236232565288978L
 					type: "random"
 				}
 			]

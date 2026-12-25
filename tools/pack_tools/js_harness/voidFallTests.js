@@ -163,6 +163,27 @@
   level = makeLevel('minecraft:overworld', -64, 384, 384, false); n = makeMount('minecraft:cat', Living, level, -129, 'nobody');
   damaged(n, 'out_of_world'); tick([q]); check('no ground and owner away: top of the column', n.y === 320 && n.x === 10.5);
 
+  // Villagers (Easy NPC humanoids) go back to their villager home.
+  level = isle(); q = makePlayer('neighbour', level, 70); q.ground = true;
+  function villager(type) {
+    var v = makeMount(type, Living, level, -129);
+    v.halts = 0; v.getNavigation = function () { return { stop: function () { v.halts++; } }; };
+    v.stopRiding = function () { leave(v); };
+    return v;
+  }
+  global.runtime.villagerHomeSpot = function (v) { return v.homeless ? null : [40.5, 75.25, 8.5]; };
+  m = villager('easy_npc:humanoid'); n = villager('easy_npc:humanoid_slim');
+  check('villagers: void damage blocked', !damaged(m, 'out_of_world') && !damaged(n, 'out_of_world') && m.tps === 0);
+  tick([q]); check('villagers: at the home next tick', m.tps === 1 && m.x === 40.5 && m.y === 75.25 && m.z === 8.5 && n.y === 75.25 && m.halts === 1 && m.speed === 0);
+  tick([q], 5); check('villager: one trip only', m.tps === 1);
+  check('villager: /kill kept', (m.y = -129, damaged(m, 'generic_kill')));
+  m = villager('easy_npc:humanoid'); m.homeless = true; damaged(m, 'out_of_world'); tick([q]);
+  check('villager with no home found: nearest ground', m.tps === 1 && m.y === 70);
+  m = villager('easy_npc:humanoid'); s2 = makeMount('minecraft:boat', Vehicle, level, -129); ride(m, s2); damaged(m, 'out_of_world'); tick([q]);
+  check('villager in an empty boat: goes home without it', m.y === 75.25 && !m.vehicle && s2.tps === 0);
+  m = villager('easy_npc:humanoid'); m.ship = makeShip(0); m.ground = true; damaged(m, 'out_of_world'); tick([q]);
+  check('villager on a deck below the world: stays', m.tps === 0);
+
   level = isle(); q = makePlayer('faller', level, -121); m = makeMount('minecraft:wolf', Living, level, -110, 'faller');
   n = makeMount('minecraft:cow', Living, level, -110); s2 = makeMount('minecraft:wolf', Living, level, 70, 'faller'); tick([q]);
   check('tamed animal falling with the player goes to the ground too', q.y === 320 && m.y === 70 && m.tps === 1);

@@ -516,6 +516,7 @@
   "jei.society.tea_drying": "Place block and wait...",
   "jade.society.working_block_entity.progress": "Progress: %s/%s ",
   "jade.society.crop_growth": "Growth: %s/%s Days",
+  "jade.society.villager_home": "Home of %s",
   "jade.society.crop_growth.mature": "Mature",
   "jade.society.crop_growth.stop": "Cannot grow",
   "jade.society.crop_growth.need_stem": "Requires Grapevine Stem",

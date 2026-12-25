@@ -25,7 +25,7 @@ DIALOG_DIR = ROOT / "kubejs/data/dialog/dialogs"
 LANG_DIR = ROOT / "kubejs/assets/dialog/lang"
 TOWN_LINES = ROOT / "kubejs/startup_scripts/professions/townLines.js"
 
-LANGS = ["en_us", "pt_br", "fr_fr", "es_es", "ko_kr", "zh_cn", "th_th"]
+LANGS = ["en_us", "pt_br"]
 BEGIN = "// BEGIN GENERATED (tools/pack_tools/gen_profession_dialogs.py)"
 END = "// END GENERATED"
 

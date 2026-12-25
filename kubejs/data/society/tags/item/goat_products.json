@@ -1,0 +1,20 @@
+{
+  "values": [
+    {"id": "society:goat_milk", "required": false},
+    {"id": "society:large_goat_milk", "required": false},
+    {"id": "meadow:wooden_goat_milk_bucket", "required": false},
+    {"id": "hearthandharvest:goat_milk_bottle", "required": false},
+    {"id": "hearthandharvest:goat_milk_bucket", "required": false},
+    {"id": "hearthandharvest:goat_milk_crate", "required": false},
+    {"id": "meadow:goat_cheese_slice", "required": false},
+    {"id": "meadow:goat_cheese_wheel", "required": false},
+    {"id": "meadow:piece_of_goat_cheese", "required": false},
+    {"id": "hearthandharvest:goat_cheese_slice", "required": false},
+    {"id": "hearthandharvest:goat_cheese_wheel", "required": false},
+    {"id": "hearthandharvest:unripe_goat_cheese_wheel", "required": false},
+    {"id": "society:aged_goat_cheese_block", "required": false},
+    {"id": "society:double_aged_goat_cheese_block", "required": false},
+    {"id": "windswept:goat_stew", "required": false},
+    {"id": "minecraft:goat_horn", "required": false}
+  ]
+}

@@ -1,1 +1,22 @@
-{"neoforge:conditions": [{"type": "neoforge:false"}]}
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:diamond_shulker_box"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "society:diamond_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "sophisticatedstorage:gold_shulker_box"
+  },
+  "addition": {
+    "item": "minecraft:diamond_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:diamond_shulker_box"
+  }
+}

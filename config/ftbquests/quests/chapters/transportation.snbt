@@ -38,11 +38,6 @@
 					type: "item"
 				}
 				{
-					id: "52AFB478A57CEFF5"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
 					id: "3A00AB9B9CA97C14"
 					table_id: 4282236232565288978L
 					type: "random"
@@ -103,16 +98,6 @@
 					}
 					type: "item"
 				}
-				{
-					id: "1C355F0DE8624590"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "47241F743993593B"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
 			]
 			tasks: [
 				{
@@ -161,26 +146,14 @@
 		{
 			dependencies: ["0C5B1C74E340882B"]
 			id: "0E93089181D8EE7B"
-			rewards: [
-				{
-					id: "06EF0D97322F3322"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
+			rewards: [{
+				id: "06EF0D97322F3322"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
 				}
-				{
-					id: "1DB39E29AB261ECC"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "1C08A0D511890B9A"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "429E9537297CFBE7"
 				item: { count: 1, id: "create:minecart_coupling" }
@@ -222,26 +195,14 @@
 		{
 			dependencies: ["4622E3EC44CED1B6"]
 			id: "164AAAAD6433695A"
-			rewards: [
-				{
-					id: "7C5E169D6A011082"
-					item: {
-						count: 1
-						id: "numismatics:sun"
-					}
-					type: "item"
+			rewards: [{
+				id: "7C5E169D6A011082"
+				item: {
+					count: 1
+					id: "numismatics:sun"
 				}
-				{
-					id: "31DE440DA34A291C"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "06B261924956A90D"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "3196A1C9052406E5"
 				item: { count: 1, id: "minecraft:elytra" }
@@ -256,26 +217,14 @@
 				id: "automobility:automobile"
 			}
 			id: "5A0AA87EA971F13F"
-			rewards: [
-				{
-					id: "492229A259CB9D08"
-					item: {
-						count: 1
-						id: "automobility:crowbar"
-					}
-					type: "item"
+			rewards: [{
+				id: "492229A259CB9D08"
+				item: {
+					count: 1
+					id: "automobility:crowbar"
 				}
-				{
-					id: "5957A4948FF3122A"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "4432B35652AF5F1A"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "29CBF324286184CF"
@@ -294,27 +243,15 @@
 		{
 			dependencies: ["5A0AA87EA971F13F"]
 			id: "7EE92D71D7478FA4"
-			rewards: [
-				{
-					count: 4
-					id: "1A1E459CA9590744"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+			rewards: [{
+				count: 4
+				id: "1A1E459CA9590744"
+				item: {
+					count: 1
+					id: "numismatics:cog"
 				}
-				{
-					id: "111C14BA7EF0FA88"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "312C9D59F356C4E0"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "432843CD0D8D95EB"
 				item: { count: 1, id: "society:car_key" }
@@ -345,26 +282,14 @@
 		{
 			dependencies: ["2D553026BFCB2CF0"]
 			id: "5A3012C1FA5184A2"
-			rewards: [
-				{
-					id: "4C05B5511873BBB8"
-					item: {
-						count: 1
-						id: "minecraft:lightning_rod"
-					}
-					type: "item"
+			rewards: [{
+				id: "4C05B5511873BBB8"
+				item: {
+					count: 1
+					id: "minecraft:lightning_rod"
 				}
-				{
-					id: "45ABD25C2A811762"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "113D495C98A44E65"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "30129B11B2BDBC67"
 				item: { count: 1, id: "gag:energized_hearthstone" }
@@ -376,26 +301,14 @@
 		{
 			dependencies: ["71C32483EE2418CA"]
 			id: "562817C23134A26D"
-			rewards: [
-				{
-					id: "03C15EF769AAA96F"
-					item: {
-						count: 1
-						id: "whimsy_deco:oak_desk_mirror"
-					}
-					type: "item"
+			rewards: [{
+				id: "03C15EF769AAA96F"
+				item: {
+					count: 1
+					id: "whimsy_deco:oak_desk_mirror"
 				}
-				{
-					id: "6A27F0F128EBF7AB"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "14FCBE95D8259B71"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "197B39D3BB77E368"
 				item: { components: { "relics:data": { abilities: { abilities: { teleport: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 60.56326d }, distance: { initialValue: 834.15232d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:magic_mirror" }
@@ -424,26 +337,14 @@
 				"71C32483EE2418CA"
 			]
 			id: "693FFA0C3FD1A078"
-			rewards: [
-				{
-					id: "479E0222D6A2709B"
-					item: {
-						count: 1
-						id: "simplerecall:recall_potion"
-					}
-					type: "item"
+			rewards: [{
+				id: "479E0222D6A2709B"
+				item: {
+					count: 1
+					id: "simplerecall:recall_potion"
 				}
-				{
-					id: "01FB8BFF4AE9AC41"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "67DE8123302C1566"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "03CB0C77931D1C07"
 				item: { components: { "ftbfiltersystem:filter": "or(item(waystones:red_sharestone)item(waystones:purple_sharestone)item(waystones:blue_sharestone)item(waystones:green_sharestone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -455,26 +356,14 @@
 		{
 			dependencies: ["71C32483EE2418CA"]
 			id: "12FC0701CC742176"
-			rewards: [
-				{
-					id: "4754C31F1F92BAB5"
-					item: {
-						count: 1
-						id: "simplerecall:recall_potion"
-					}
-					type: "item"
+			rewards: [{
+				id: "4754C31F1F92BAB5"
+				item: {
+					count: 1
+					id: "simplerecall:recall_potion"
 				}
-				{
-					id: "16EF8D0E9F0F6971"
-					table_id: 3196005534963922433L
-					type: "random"
-				}
-				{
-					id: "0355AFA728B76AF0"
-					table_id: 4282236232565288978L
-					type: "random"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "591E4BAA778640F1"
 				item: { count: 1, id: "simplerecall:recall_potion" }

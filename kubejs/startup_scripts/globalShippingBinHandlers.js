@@ -469,24 +469,10 @@ global.processValueOutput = (
     if (hasRoom) {
       // Mercantil tree XP for the bin owner (mercantilGlobals.js).
       if (player) global.grantMercantilXp(server, player, value);
-      if (!block.level.hasNeighborSignal(block.pos) && player) {
-        server.runCommandSilent(
-          `playsound etcetera:item.handbell.ring block @a ${player.x} ${player.y} ${player.z} 0.3`
-        );
-        let customName = global.getShippingBinName(block.getEntityData().data, true);
-        let finalName = customName ? ` ${customName} ` : "";
-        server.runCommandSilent(
-          global.getEmbersTextAPICommand(
-            player.username,
-            `{anchor:"TOP_LEFT",background:1,color:"#FFFFFF",size:1,offsetY:36,offsetX:6,typewriter:1,align:"TOP_LEFT"}`,
-            160,
-            Text.translatable(
-              "society.shipping_bin.goods_sold",
-              finalName,
-              global.formatPrice(value.toFixed()),
-            ).toJson()
-          )
-        );
+      // A redstone signal mutes the smart bin. The basic bin sells in the morning, when the popup always comes.
+      if (player && (!extenalOutput || !block.level.hasNeighborSignal(block.pos))) {
+        // Bell, earnings popup, days to the next season and, in the morning, friendship tip (morningReport.js)
+        global.queueMorningSale(server, player, value, global.getShippingBinName(block.getEntityData().data, true));
       }
       if (extenalOutput) {
         let facing = block.properties.get("facing");
@@ -538,6 +524,7 @@ global.processValueOutput = (
     }
 
     if (!hasRoom && player) {
+      global.noteFullBin(server, player);
       server.runCommandSilent(
         `playsound stardew_fishing:fish_escape block @a ${player.x} ${player.y} ${player.z} 0.3`
       );

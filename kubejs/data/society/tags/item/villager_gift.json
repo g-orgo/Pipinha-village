@@ -2,6 +2,8 @@
   "values": [
     "#society:clothing",
     "#society:sellable",
-    "#minecraft:flowers"
+    "#minecraft:flowers",
+    "#society:sheep_products",
+    "#society:goat_products"
   ]
 }

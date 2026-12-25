@@ -3,6 +3,9 @@ package com.pipinha.curiosfix.mixin;
 import java.util.List;
 import java.util.Optional;
 
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
+import com.pipinha.curiosfix.wheel.ToolSlots;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
@@ -14,6 +17,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 import top.theillusivec4.curios.client.gui.CuriosScreen;
+import top.theillusivec4.curios.common.inventory.CurioSlot;
 
 /**
  * Curios draws its slot tooltip with the 4-argument GuiGraphics.renderTooltip overload (no ItemStack),
@@ -35,5 +39,17 @@ public abstract class CuriosScreenMixin {
         Slot hovered = ((AbstractContainerScreen<?>) (Object) this).getSlotUnderMouse();
         ItemStack stack = hovered != null ? hovered.getItem() : ItemStack.EMPTY;
         graphics.renderTooltip(font, lines, image, stack, mouseX, mouseY);
+    }
+
+    /** The tools slots are inactive on purpose (storage only), so they skip the red "Inactive Slot" line. */
+    @WrapOperation(
+            method = {
+                    "render(Lnet/minecraft/client/gui/GuiGraphics;IIF)V",
+                    "renderTooltip(Lnet/minecraft/client/gui/GuiGraphics;II)V"},
+            at = @At(
+                    value = "INVOKE",
+                    target = "Ltop/theillusivec4/curios/common/inventory/CurioSlot;isActiveState()Z"))
+    private boolean pipinha$toolsAreNotInactive(CurioSlot slot, Operation<Boolean> original) {
+        return ToolSlots.ID.equals(slot.getIdentifier()) || original.call(slot);
     }
 }

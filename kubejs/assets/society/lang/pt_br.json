@@ -512,6 +512,7 @@
   "jei.society.tea_drying": "Posicione o bloco e espere...",
   "jade.society.working_block_entity.progress": "Progresso: %s%s",
   "jade.society.crop_growth": "Crescimento: %s/%s Dias",
+  "jade.society.villager_home": "Casa de %s",
   "jade.society.crop_growth.mature": "Maduro",
   "jade.society.crop_growth.stop": "Não pode crescer",
   "jade.society.crop_growth.need_stem": "Requer Caula de Videira",

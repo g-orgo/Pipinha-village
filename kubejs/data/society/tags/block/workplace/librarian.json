@@ -1,0 +1,71 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "create:mechanical_press",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_mixer",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_crafter",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_saw",
+      "required": false
+    },
+    {
+      "id": "create:deployer",
+      "required": false
+    },
+    {
+      "id": "create:millstone",
+      "required": false
+    },
+    {
+      "id": "create:crushing_wheel",
+      "required": false
+    },
+    {
+      "id": "create:depot",
+      "required": false
+    },
+    {
+      "id": "create:basin",
+      "required": false
+    },
+    {
+      "id": "create:steam_engine",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_arm",
+      "required": false
+    },
+    {
+      "id": "create:stock_ticker",
+      "required": false
+    },
+    {
+      "id": "create:packager",
+      "required": false
+    },
+    "minecraft:bookshelf",
+    "minecraft:lectern",
+    {
+      "id": "refinedstorage:controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:crafting_grid",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:grid",
+      "required": false
+    }
+  ]
+}

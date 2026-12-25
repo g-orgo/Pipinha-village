@@ -23,10 +23,9 @@
           "weight": 8
         },
         {
-          "type": "item",
-          "name": "simplehats:hatbag_rare",
-          "entryName": "hatbag_rare",
-          "weight": 16
+          "type": "minecraft:loot_table",
+          "weight": 16,
+          "value": "society:cosmetic/any"
         },
         {
           "type": "stardew_fishing:optional",

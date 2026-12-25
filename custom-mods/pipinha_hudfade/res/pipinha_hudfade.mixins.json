@@ -5,7 +5,9 @@
   "compatibilityLevel": "JAVA_21",
   "client": [
     "RenderSystemMixin",
-    "RenderEventHandlerMixin"
+    "RenderEventHandlerMixin",
+    "RenderTemperatureGuiMixin",
+    "RenderWetnessGuiMixin"
   ],
   "injectors": {
     "defaultRequire": 1

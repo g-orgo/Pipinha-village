@@ -26,7 +26,7 @@ QUESTS = ROOT / "config/ftbquests/quests"
 LOCALIZER = ROOT / "kubejs/assets/ftbquestlocalizer/lang"
 JS = ROOT / "kubejs/server_scripts/entities/petGuideQuests.js"
 GROUP = "457DCF55318282CA"  # Tutorial
-ORDER = ["companheiros", "airship", "getting_started", "ii__building_up_the_farm",
+ORDER = ["companheiros", "airship", "getting_started", "ii__building_up_the_farm", "autopilot",
          "iii__advanced_farming", "iv__prismatic_farming", "ivi__mechanical_farming", "profissoes", "botania"]
 COINS = {"crown": {"en": "Crowns", "pt": "Moedas de Ouro"},
          "ancient": {"en": "Ancient Coins", "pt": "Moedas Antigas"}}

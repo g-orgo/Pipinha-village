@@ -13,9 +13,9 @@
 // hostile mob is removed, with no exceptions (the owner's decision). Turning it on also
 // clears the ones already loaded; the ones in unloaded chunks go away when those chunks load.
 //
-// The button texture follows the active resource packs: with Excalibur selected
-// it uses hostile_spawns_excalibur.png, otherwise the vanilla styled
-// hostile_spawns.png (both from sunlit_tools/gen_hostile_toggle_icons.py).
+// The button frame is the game's own button, so it always follows the active resource
+// packs. Only the face on it is ours, with one palette per interface pack: Flowery GUI,
+// Excalibur or vanilla (tools/pack_tools/gen_hostile_toggle_icons.py).
 //
 // Inside functions only `var` (Rhino "redeclaration of var" bug, see
 // replayViewerButton.js). Top level names carry the HOSTILE_TOGGLE / hostileToggle
@@ -28,6 +28,7 @@ var HOSTILE_TOGGLE_LOCK_BUTTON = "net.minecraft.client.gui.components.LockIconBu
 var HOSTILE_TOGGLE_CYCLE_BUTTON = "net.minecraft.client.gui.components.CycleButton";
 var HOSTILE_TOGGLE_DIFFICULTY = "net.minecraft.world.Difficulty";
 var HOSTILE_TOGGLE_SIZE = 20;
+var HOSTILE_TOGGLE_ICON_SIZE = 16;
 var hostileToggleUiFailed = false;
 var hostileToggleCreate = null;
 
@@ -56,32 +57,33 @@ function hostileToggleClient() {
   return Java.loadClass("net.minecraft.client.Minecraft").getInstance();
 }
 
-// 1.21 buttons draw GUI atlas sprites (textures/gui/sprites/<folder>/<state>[_highlighted].png),
-// cut from the old 64x64 sheets; returns the sprite folder for the active style.
+// The face is a GUI atlas sprite (textures/gui/sprites/<folder>/<state>.png); returns the
+// folder for the active style. Selected packs come lowest first, so the last match is on top.
 function hostileToggleTexture() {
-  var excalibur = false;
+  var folder = "hostile_spawns";
   hostileToggleClient().getResourcePackRepository().getSelectedIds().forEach((id) => {
-    if (String(id).toLowerCase().indexOf("excalibur_v1") >= 0) excalibur = true;
+    var name = String(id).toLowerCase();
+    if (name.indexOf("excalibur_v") >= 0) folder = "hostile_spawns_excalibur";
+    else if (name.indexOf("flowery gui") >= 0) folder = "hostile_spawns_flowery";
   });
-  return excalibur ? "hostile_spawns_excalibur" : "hostile_spawns";
+  return folder;
 }
 
 function hostileToggleButton(texture, state, key, onPress) {
   var Tooltip = Java.loadClass("net.minecraft.client.gui.components.Tooltip");
-  var ImageButton = Java.loadClass("net.minecraft.client.gui.components.ImageButton");
-  var WidgetSprites = Java.loadClass("net.minecraft.client.gui.components.WidgetSprites");
+  var SpriteIconButton = Java.loadClass("net.minecraft.client.gui.components.SpriteIconButton");
   var ResourceLocation = Java.loadClass("net.minecraft.resources.ResourceLocation");
-  var sprites = new WidgetSprites(
-    ResourceLocation.fromNamespaceAndPath("kubejs", texture + "/" + state),
-    ResourceLocation.fromNamespaceAndPath("kubejs", texture + "/" + state + "_highlighted")
-  );
+  var icon = ResourceLocation.fromNamespaceAndPath("kubejs", texture + "/" + state);
   var label = Component.translatable(key);
-  var button = new ImageButton(0, 0, HOSTILE_TOGGLE_SIZE, HOSTILE_TOGGLE_SIZE, sprites, onPress, label);
+  var button = SpriteIconButton.builder(label, onPress, true)
+    .size(HOSTILE_TOGGLE_SIZE, HOSTILE_TOGGLE_SIZE)
+    .sprite(icon, HOSTILE_TOGGLE_ICON_SIZE, HOSTILE_TOGGLE_ICON_SIZE)
+    .build();
   button.setTooltip(Tooltip.create(label));
   return button;
 }
 
-// Two image buttons on the same spot, only the one matching the state is visible.
+// Two icon buttons on the same spot, only the one matching the state is visible.
 function hostileTogglePair(event, isOff, onChange) {
   var texture = hostileToggleTexture();
   var pair = { on: null, off: null };

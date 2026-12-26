@@ -16,7 +16,9 @@
     "ListEmiIngredientAccessor",
     "ModelBakeEventHelperMixin",
     "ResourcePackGeoRegistryMixin",
-    "TagEmiIngredientAccessor"
+    "SpriteContentsMixin",
+    "TagEmiIngredientAccessor",
+    "TextureAtlasMixin"
   ],
   "injectors": {
     "defaultRequire": 1

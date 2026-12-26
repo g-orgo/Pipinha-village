@@ -1486,7 +1486,18 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 #### 2026-12-26: o que encheu a RAM às 14:07 (análise pedida pelo dono)
 - **Achado**: não houve um vazamento único; a soma não cabe no PC. No fim, o jogo tinha 11,0 GB na RAM e 0,3 no swap (heap de 6,7 reservado, cerca de 4,6 fora dele) e o resto do PC usava 3,8, de 15,5 GB.
 - **Heap**: cheio logo ao entrar no mundo. Às 14:03:35 o Full GC só baixou de 6812 para 5298 MB, e às 14:07:53 de 6290 para 5939.
-- **O que subiu até o fim**: a memória fora do heap, cerca de 1,1 GB em 4 minutos, com o heap já no teto. Quem aloca segue em aberto: o `mem_recorder.py` não estava ligado.
+- **O que subiu até o fim**: a memória fora do heap, cerca de 1,1 GB em 4 minutos, com o heap já no teto. O gravador não estava ligado nesse dia; agora fica sempre ligado (ver a entrada seguinte).
 - **Distant Horizons**: não é a causa principal. Sem ele, em 2026-12-25 às 11:55, a RAM encheu igual. O heap vivo era de 4,9 a 5,4 GB sem ele e de 5,2 a 5,9 com ele, em sessões diferentes.
 - **Sessão das 13:00**: o resto do PC usava 6,9 GB, contra 3,8 às 14:07.
 - **Vulkan**: não entra. O caminho Vulkan do Distant Horizons depende do Minecraft 26.2 ou mais novo, e o Iris ainda não tem suporte.
+
+#### 2026-12-26: jars embutidos e cópias de textura saem da RAM, e o gravador fica sempre ligado (cobrança do dono)
+- **Pedido**: o agente não pode depender de o dono lembrar de ligar o gravador; ele é quem tem que saber o que ocupa RAM além do necessário.
+- **Como foi achado**: o core dump do `OutOfMemoryError` de 2026-12-25 (cortado em 3,8 GB, só com parte do heap) e os três `logs/mem/*-heap.txt`.
+- **Jars embutidos (heap)**: a maior parte do 1 GB de `byte[]` é zip. O carregador abre cada jar embutido (`META-INF/jarjar`) através do zip do mod pai, e o Java guarda o jar inteiro na memória, 3 cópias de cada no core. O `NestedJars` grava cada um uma vez em `.cache/pipinha_nested_jars` e troca a cópia por leitura do arquivo.
+- **Texturas (fora do heap)**: o atlas de blocos tem 16384x8192, e as 99 mil imagens, com 4 cópias reduzidas cada, ficavam na RAM depois de ir para a placa de vídeo. As reduzidas das não animadas são liberadas (`SpriteContentsMixin`, `TextureAtlasMixin`); a cheia fica, porque mods leem os pixels dela. O Decocraft responde por cerca de um terço das texturas dos jars.
+- **Distant Horizons**: o heap de 2026-12-25 às 17:06, com ele, tinha 396 mil `PalettedContainer`, contra 170 mil sem ele. Fica como está.
+- **Gravador**: serviço de usuário `pipinha-mem-recorder` (`install_mem_recorder.sh`), que liga com o PC. O retrato do heap sai aos 15 min ou assim que a RAM chega a 90%, o que vier antes. Guarda as 20 últimas sessões. `JDK_JAVA_OPTIONS=-XX:NativeMemoryTracking=summary` no flatpak do CurseForge separa a memória nativa do Java.
+- **Verificação**: carregador real com os 137 jars embutidos do pack: 274 cópias e 255 MB a menos no heap, 28.999 arquivos com o mesmo conteúdo, também depois de uma thread interrompida. A parte das texturas só foi compilada, com os nomes conferidos no jar do jogo. Nada visto no jogo; o log diz os números em `[memFix] nested jars` e `[memFix] ... reduced textures`.
+- **Em aberto**: o que cresce fora do heap durante a sessão.
+- **Reverter**: tirar a thread `nestedJars` do `Society.java` e os dois mixins do `society.memory.mixins.json`, e recompilar; `systemctl --user disable --now pipinha-mem-recorder`; `flatpak override --user --unset-env=JDK_JAVA_OPTIONS com.overwolf.curseforge`.

@@ -4,9 +4,11 @@
 Every second: RSS and system memory. Every 5 s and at each jump: RSS split by kind of mapping.
 At a jump (JUMP_MB within JUMP_WINDOW s) it also asks the JVM, through its attach socket, for the heap
 numbers and a thread dump, which show what was running. Nothing is changed in the game.
-Once, HISTOGRAM_AT seconds after the start, it asks for the class histogram of live objects (the game stops for a few seconds).
-Output: logs/mem/<start>.tsv, <start>-jumpN.txt and <start>-heap.txt. Compare the times with logs/latest.log.
-  python3 -I tools/pack_tools/mem_recorder.py <instance dir> [hours to wait for games, default 12]
+Once, HISTOGRAM_AT seconds after the start or as soon as the PC reaches CRITICAL_PCT of RAM, it asks for the class
+histogram of live objects (the game stops for about 2 s) and for the JVM's own native memory summary.
+Output: logs/mem/<start>.tsv, <start>-jumpN.txt and <start>-heap.txt, last KEEP sessions. Compare the times with logs/latest.log.
+It runs all the time as the user service pipinha-mem-recorder (install: tools/pack_tools/install_mem_recorder.sh).
+  python3 -I tools/pack_tools/mem_recorder.py <instance dir> [hours to wait for games, default: forever]
 """
 import os
 import re
@@ -20,6 +22,8 @@ from pathlib import Path
 JUMP_MB, JUMP_WINDOW, JUMP_PAUSE, MAX_JUMPS = 500, 10, 20, 12
 SPLIT_EVERY = 5
 HISTOGRAM_AT, HISTOGRAM_LINES = 900, 400
+CRITICAL_PCT = 90       # the game may be closed at 95%, so the picture is taken before that
+KEEP = 20               # sessions kept in logs/mem
 HEAP_END = 0x800000000   # zero-based compressed oops: the heap ends at 32 GB, class space comes after
 KINDS = ["heap", "class", "code", "arena", "anon", "nvidia", "file", "shm"]
 
@@ -48,6 +52,17 @@ def status(pid):
 def system():
     d = dict(re.findall(r"^(\w+):\s+(\d+)", Path("/proc/meminfo").read_text(), re.M))
     return (int(d["MemTotal"]) - int(d["MemAvailable"])) // 1024, (int(d["SwapTotal"]) - int(d["SwapFree"])) // 1024
+
+
+def total_ram():
+    return int(re.search(r"^MemTotal:\s+(\d+)", Path("/proc/meminfo").read_text(), re.M)[1]) // 1024
+
+
+def prune(out):
+    """Drops the recordings of the oldest sessions."""
+    for old in sorted(out.glob("????-??-??_??-??-??.tsv"))[:-KEEP]:
+        for f in out.glob(old.stem + "*"):
+            f.unlink()
 
 
 def split(pid, xmx):
@@ -108,7 +123,7 @@ def ask_jvm(pid, ns, *command, timeout=10):
 def record(pid, xmx, out):
     stamp = time.strftime("%Y-%m-%d_%H-%M-%S")
     recent, last_maps, last_split, last_jump, jumps = deque(), {}, 0, 0, 0
-    begin, histogram_done = time.time(), False
+    begin, histogram_done, ram = time.time(), False, total_ram()
     with open(out / f"{stamp}.tsv", "w", buffering=1) as f:
         f.write(f"# pid {pid} xmx {xmx >> 20} MB\ntime\trss\tswap\tsys_used\tsys_swap\t" + "\t".join(KINDS) + "\n")
         while True:
@@ -134,18 +149,19 @@ def record(pid, xmx, out):
                     with open(out / f"{stamp}-jump{jumps}.txt", "w", buffering=1) as j:
                         j.write(f"{row[0]} +{grown} MB in {JUMP_WINDOW} s, rss {row[1]} swap {row[2]}\n{parts}\n\nmappings that grew:\n")
                         j.writelines(f"+{d} MB at {a:x} (now {mb}) {n}\n" for d, a, mb, n in big[:25] if d > 0)
-                        for command in (("jcmd", "GC.heap_info"), ("threaddump",)):
+                        for command in (("jcmd", "GC.heap_info"), ("jcmd", "VM.native_memory summary"), ("threaddump",)):
                             try:
                                 j.write(f"\n== {' '.join(command)}\n{ask_jvm(pid, st['ns'], *command)}\n")
                             except OSError as err:
                                 j.write(f"\n== {command}: {err}\n")
                 if parts:
                     last_maps = maps
-                if not histogram_done and now - begin >= HISTOGRAM_AT:
+                if not histogram_done and (now - begin >= HISTOGRAM_AT or used * 100 >= ram * CRITICAL_PCT):
                     histogram_done = True
                     try:
                         text = ask_jvm(pid, st["ns"], "jcmd", "GC.class_histogram", timeout=120).splitlines()
                         text = text[:HISTOGRAM_LINES] + text[-1:]
+                        text += ["", "== native memory of the JVM", ask_jvm(pid, st["ns"], "jcmd", "VM.native_memory summary")]
                     except OSError as err:
                         text = [f"histogram failed: {err}"]
                     (out / f"{stamp}-heap.txt").write_text(f"{row[0]}\n" + "\n".join(text) + "\n")
@@ -157,13 +173,14 @@ def record(pid, xmx, out):
 
 def main():
     root = Path(sys.argv[1]).resolve()
-    until = time.time() + float(sys.argv[2] if len(sys.argv) > 2 else 12) * 3600
+    until = time.time() + float(sys.argv[2]) * 3600 if len(sys.argv) > 2 else float("inf")
     marker = (sys.argv[3] if len(sys.argv) > 3 else root.name).encode()
     out = root / "logs/mem"
     out.mkdir(parents=True, exist_ok=True)
     while time.time() < until:
         game = find_game(marker)
         if game:
+            prune(out)
             record(*game, out)
         time.sleep(3)
 

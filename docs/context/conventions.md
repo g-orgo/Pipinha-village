@@ -208,6 +208,7 @@ Meta: rodar com 6 GB dedicados, num PC de 16 GB. Os casos que geraram estas regr
 - **Cache de mod nosso tem fim**: mapa ou lista estática é esvaziada quando o evento, o mundo ou o recarregamento acaba, e nunca guarda o objeto do evento.
 - **Entrou ou atualizou mod**: contar receitas, modelos e blocos que ele traz. Se for EMI, ModernFix, Blueprint, Punchy, GeckoLib ou KubeJS/Rhino, conferir as linhas `[memFix]` no log: as correções são `required: false` e param de valer sem erro visível se o mod mudar por dentro. A do KubeJS não escreve no log.
 - **Medir antes de concluir**: heap vivo é o que sobra depois do `Pause Full` no `pipinha-gc.log`; `logs/mem/*-heap.txt` diz quais classes ocupam; `[ramWatch]` no `latest.log` mostra a RAM do PC. Baixar o `-Xmx` sem reduzir o heap vivo piora as travadas.
+- **Gravador sempre ligado**: o serviço `pipinha-mem-recorder` grava toda sessão em `logs/mem/`. Nunca pedir ao dono para ligar medição: conferir `systemctl --user is-active pipinha-mem-recorder` e ler os arquivos.
 - **Argumentos de Java somem do perfil**: o `javaArgsOverride` do CurseForge já voltou a `null` mais de uma vez, sem causa conhecida. Conferir antes de medir.
 
 #### Mods fora do pack

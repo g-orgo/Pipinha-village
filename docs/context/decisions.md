@@ -1475,3 +1475,18 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Ajuste (mesmo dia, pedido do dono)**: o raio passou de 0,75 para 2 blocos, igual ao da regra geral. A exceção do timão e do ofício deixou de existir e o código dela saiu (`SAME_PLACE`, `isBesideWork`, `isBesideHelm`). Só diálogo ou loja aberta segura o morador.
 - **Verificação**: jar compilado. Não visto no jogo; log `[npcsAboard] Haruna: giving way to a player at <posição>`.
 - **Reverter**: pelo git (o commit `caf6a86ba` tem a versão com 0,75) e recompilar.
+
+#### 2026-12-26: animal domado sem dono volta a ter dono (relato do dono)
+- **Relato**: o tooltip mostra o dono do animal domado, mas o renomeado perde.
+- **Causa**: não é o nome. Até 2026-12-23 a doma por carinho chamava `player.getUUID()`, que falha no KubeJS 7, depois de marcar o animal como domado: ele ficava `RedomesticateTamed=1` sem `RedomesticateOwner`. O backup de 2026-12-23 mostra os mesmos animais já sem dono e ainda sem nome; a etiqueta veio em 2026-12-24. A ovelha domada em 2026-12-26 tem dono.
+- **Decisão**: o primeiro jogador que clica com o botão direito num animal domado e sem dono (com a mão vazia ou qualquer item) vira o dono (`petTaming.js`, chamado em `petFirstInteraction.js`). Só para animais de `#society:tame_by_petting`; quem já tem dono não muda. Na doma, o dono passa a ser gravado antes da marca de domado.
+- **Verificação**: `run_pet_adopt.sh`, no Rhino do pack. Não visto no jogo; log `[SOCIETY] pet-adopt`.
+- **Reverter**: tirar `adoptOwnerless` dos dois scripts.
+
+#### 2026-12-26: o que encheu a RAM às 14:07 (análise pedida pelo dono)
+- **Achado**: não houve um vazamento único; a soma não cabe no PC. No fim, o jogo tinha 11,0 GB na RAM e 0,3 no swap (heap de 6,7 reservado, cerca de 4,6 fora dele) e o resto do PC usava 3,8, de 15,5 GB.
+- **Heap**: cheio logo ao entrar no mundo. Às 14:03:35 o Full GC só baixou de 6812 para 5298 MB, e às 14:07:53 de 6290 para 5939.
+- **O que subiu até o fim**: a memória fora do heap, cerca de 1,1 GB em 4 minutos, com o heap já no teto. Quem aloca segue em aberto: o `mem_recorder.py` não estava ligado.
+- **Distant Horizons**: não é a causa principal. Sem ele, em 2026-12-25 às 11:55, a RAM encheu igual. O heap vivo era de 4,9 a 5,4 GB sem ele e de 5,2 a 5,9 com ele, em sessões diferentes.
+- **Sessão das 13:00**: o resto do PC usava 6,9 GB, contra 3,8 às 14:07.
+- **Vulkan**: não entra. O caminho Vulkan do Distant Horizons depende do Minecraft 26.2 ou mais novo, e o Iris ainda não tem suporte.

@@ -45,8 +45,9 @@ console.info("[SOCIETY] petTaming.js loaded");
     if (target instanceof TAMABLE_ANIMAL) {
       target.tame(player);
     } else {
-      target["redomesticate$setTame"](true);
+      // Owner first: if it fails, the mob must not stay tamed with nobody owning it.
       target["redomesticate$setTameOwnerUUID"](player.uuid);
+      target["redomesticate$setTame"](true);
       target["redomesticate$setCommand"](COMMAND_WANDER);
       if (target instanceof FOX) target.setSitting(false);
       target.setPersistenceRequired();
@@ -56,6 +57,18 @@ console.info("[SOCIETY] petTaming.js loaded");
     target.setLastHurtByMob(null);
     target.getNavigation().stop();
     level.spawnParticles("minecraft:heart", true, target.x, target.y + target.getBbHeight(), target.z, 0.4, 0.3, 0.4, 7, 0.1);
+  };
+
+  // Until 2026-12-23 tame() failed between marking the mob as tamed and writing the owner, so animals
+  // tamed before that are saved as tamed with no owner: no owner line in the tooltip, no mode wheel.
+  // The first real player who right clicks one, with any item, becomes its owner.
+  const adoptOwnerless = (player, target) => {
+    if (target instanceof TAMABLE_ANIMAL || !global.checkEntityTag(target, TAG)) return;
+    if (!TAMEABLE_UTILS.isTamed(target) || TAMEABLE_UTILS.getOwnerUUIDOf(target) != null) return;
+    target["redomesticate$setTameOwnerUUID"](player.uuid);
+    target.setPersistenceRequired();
+    UNIVERSAL_AI.applyPetAI(target);
+    if (DEBUG) console.info(`[SOCIETY] pet-adopt: player=${player.username} target=${target.type} owner=${TAMEABLE_UTILS.getOwnerUUIDOf(target)}`);
   };
 
   // Every animal of the pack (vanilla and mods) can be petted and shows the hearts HUD: any
@@ -85,6 +98,17 @@ console.info("[SOCIETY] petTaming.js loaded");
   global.petTaming = {
     tag: TAG,
     isWild: isWild,
+    // Never throws: a failure here must not block the click.
+    adoptOwnerless: (player, target) => {
+      try {
+        adoptOwnerless(player, target);
+      } catch (err) {
+        if (!errorLogged) {
+          errorLogged = true;
+          console.error(`[SOCIETY] petTaming adopt failed on ${target.type}: ${err}`);
+        }
+      }
+    },
     onClick: (player, target, hand, item, level) => {
       let empty = false;
       try {

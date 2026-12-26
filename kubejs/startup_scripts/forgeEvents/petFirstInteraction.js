@@ -67,6 +67,8 @@ NativeEvents.onEvent(PET_FIRST_PRIORITY.HIGHEST, ENTITY_INTERACT_EVENT, (e) => {
       if (PET_FIRST_DEBUG) console.info(`[SOCIETY] carry-on pickup: player=${player.username} target=${target.type}`);
       return;
     }
+    // Before the owner checks below, so this same click already counts as the owner's.
+    if (global.petTaming) global.petTaming.adoptOwnerless(player, target);
     // A right click never changes the owned pet's mode; only Shift + mouse wheel does (petModeWheel.js).
     // Empty hand: cancelled, so Redomesticate's own cycle (Mob.interact) never runs.
     if (hand === "MAIN_HAND" && item.isEmpty() && global.isModePetOf(player, target)) {

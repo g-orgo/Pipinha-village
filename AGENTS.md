@@ -22,6 +22,12 @@ A instância 1.20.1 de origem fica em `../Society: Sunlit Valley` e é só leitu
 - Se a melhor opção é clara e a mudança é reversível, aplicar e relatar.
 - Perguntar só quando for gosto do dono ou quando uma regra deste arquivo exigir autorização.
 
+# REGRA OBRIGATÓRIA: O KILL-RAM-98 NUNCA É O CULPADO
+
+- O `kill-ram-98` é um script do dono que cumpre a missão dele: eliminar o que ameaça a RAM do PC.
+  Nunca tratá-lo como causa de crash, nem propor desligar, afrouxar ou contornar.
+- Se ele fechou o jogo, o problema é o que encheu a RAM. A análise e a correção são sobre isso.
+
 # REGRA OBRIGATÓRIA: OPTIONS E RESOURCE PACKS
 
 - NUNCA modificar `options.txt`, atalhos, idioma, guiScale, renderDistance, volume, nem

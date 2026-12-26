@@ -93,6 +93,9 @@ global.autoClaimChunk = (player, block) => {
 
   // Perk groups, one per species group. Each entry: attribute id, amount at full
   // affection, operation. Amounts are multiplied by the affection fraction.
+  // The numbers are written in the "Companheiros" quest boxes: keep them equal to "groups" of
+  // tools/pack_tools/pet_guide/content.json. The other half of the progression (effects for the
+  // owner, daily finds, toretoise ore) is in petTraits.js.
   const PERK_GROUPS = [
     {
       types: ["minecraft:wolf", "quark:shiba", "quark:foxhound", "wildernature:dog", "wildernature:red_wolf"],
@@ -109,6 +112,49 @@ global.autoClaimChunk = (player, block) => {
       ],
     },
     {
+      types: ["wildernature:lion", "wildernature:lioness"],
+      perks: [
+        { attr: "generic.attack_damage", amount: 5, op: "ADD_VALUE" },
+        { attr: "generic.armor", amount: 6, op: "ADD_VALUE" },
+      ],
+    },
+    {
+      types: ["wildernature:hippo", "wildernature:elephant", "wildernature:bison"],
+      perks: [
+        { attr: "generic.attack_damage", amount: 4, op: "ADD_VALUE" },
+        { attr: "generic.armor", amount: 10, op: "ADD_VALUE" },
+      ],
+    },
+    {
+      types: ["wildernature:cassowary", "wildernature:scorpion", "crittersandcompanions:stag_beetle", "faunaandorchestra:mantis"],
+      perks: [
+        { attr: "generic.attack_damage", amount: 3, op: "ADD_VALUE" },
+        { attr: "generic.armor", amount: 5, op: "ADD_VALUE" },
+      ],
+    },
+    {
+      types: [
+        "quark:toretoise", "aquaculture:box_turtle", "aquaculture:arrau_turtle", "aquaculture:starshell_turtle",
+        "crittersandcompanions:snail", "crittersandcompanions:roly_poly", "crittersandcompanions:weevil",
+        "minecraft:armadillo", "quark:crab", "youkaishomecoming:crab", "crabbersdelight:crab", "youkaishomecoming:boar",
+      ],
+      perks: [{ attr: "generic.armor", amount: 10, op: "ADD_VALUE" }],
+    },
+    {
+      types: ["minecraft:donkey", "minecraft:mule", "minecraft:llama", "minecraft:trader_llama"],
+      perks: [
+        { attr: "generic.movement_speed", amount: 0.15, op: "ADD_MULTIPLIED_BASE" },
+        { attr: "generic.armor", amount: 8, op: "ADD_VALUE" },
+      ],
+    },
+    {
+      types: [
+        "minecraft:camel", "minecraft:camel_husk", "minecraft:nautilus", "minecraft:zombie_nautilus",
+        "minecraft:strider", "windswept:frostbiter", "wildernature:giraffe", "atmospheric:cochineal",
+      ],
+      perks: [{ attr: "generic.movement_speed", amount: 0.25, op: "ADD_MULTIPLIED_BASE" }],
+    },
+    {
       types: ["minecraft:horse"],
       perks: [
         { attr: "generic.movement_speed", amount: 0.2, op: "ADD_MULTIPLIED_BASE" },
@@ -116,13 +162,26 @@ global.autoClaimChunk = (player, block) => {
       ],
     },
     {
-      types: ["minecraft:axolotl", "crittersandcompanions:ferret"],
+      types: [
+        "minecraft:axolotl", "crittersandcompanions:ferret", "crittersandcompanions:otter", "minecraft:fox",
+        "wildernature:swift_fox", "untitledduckmod:goose",
+      ],
       perks: [
         { attr: "generic.attack_damage", amount: 2, op: "ADD_VALUE" },
         { attr: "generic.movement_speed", amount: 0.15, op: "ADD_MULTIPLIED_BASE" },
       ],
     },
     {
+      types: [
+        "minecraft:cat", "minecraft:ocelot", "minecraft:allay", "minecraft:parrot", "minecraft:bee", "minecraft:dolphin",
+        "minecraft:happy_ghast", "wildernature:hedgehog", "wildernature:beaver", "hearthandharvest:crow",
+        "crittersandcompanions:ladybug", "crittersandcompanions:stick_bug", "crittersandcompanions:leaf_insect",
+        "crittersandcompanions:dumbo_octopus", "crittersandcompanions:sea_bunny", "youkaishomecoming:deer",
+        "longwings:butterfly", "longwings:moth", "faunaandorchestra:butterfly", "faunaandorchestra:emperor_penguin",
+        "faunaandorchestra:penguin", "faunaandorchestra:macaw", "faunaandorchestra:beaver", "faunaandorchestra:sea_lion",
+        "faunaandorchestra:lemur", "faunaandorchestra:red_panda", "faunaandorchestra:madame_butterfly",
+        "faunaandorchestra:quirky_frog",
+      ],
       perks: [
         { attr: "generic.movement_speed", amount: 0.2, op: "ADD_MULTIPLIED_BASE" },
         { attr: "generic.flying_speed", amount: 0.2, op: "ADD_MULTIPLIED_BASE" },
@@ -886,16 +945,21 @@ global.handleHusbandryBase = (hand, player, item, target, level, server) => {
       let mood = global.getOrFetchMood(level, target, day, player, false, true);
       let lostProduce = mood < 64 && Math.random() < mood / 64;
       handlePet(name, data, mood, day, peckish, hungry, eventData);
+      // Farm animals too: some of them (goose, bison, mounts) are in a perk group.
+      if (global.applyAffectionPerks) {
+        try {
+          global.applyAffectionPerks(target, player, server);
+        } catch (error) {
+          console.error("[SOCIETY] applyAffectionPerks: " + error);
+        }
+      }
       if (pet) {
+        // Gift at 10 hearts (server_scripts/entities/animalPet.js).
+        if (global.runtime.petGift) global.runtime.petGift(player, target);
         // Candied Animal Feed works on every pet and tamed animal too (once a day, like on farm animals).
         if (item.id === "society:candied_animal_feed") handleFeed(data, day, eventData);
-        if (global.applyAffectionPerks) {
-          try {
-            global.applyAffectionPerks(target, player, server);
-          } catch (error) {
-            console.error("[SOCIETY] applyAffectionPerks: " + error);
-          }
-        }
+        // Daily finds of a tamed pet (petTraits.js); farm animals have global.handleSpecialHarvest below.
+        if (global.petTraits) global.petTraits.dailyFinds(eventData, day, handleSpecialItem);
         return;
       }
       if (item.hasTag("society:animal_feed") && !pet)
@@ -1138,6 +1202,7 @@ global.handleHusbandryBase = (hand, player, item, target, level, server) => {
   const $TamableAnimal = Java.loadClass("net.minecraft.world.entity.TamableAnimal");
   const $AbstractHorse = Java.loadClass("net.minecraft.world.entity.animal.horse.AbstractHorse");
   const $TameableUtils = Java.loadClass("com.evandev.redomesticate.util.TameableUtils");
+  const $PetFollow = Java.loadClass("com.pipinha.deerfix.PetFollow");
   // Mobs whose owner click cycles wander (0), sit (1) and follow (2); the tag is built by
   // tools/pack_tools/pet_guide/build_pet_guide.py.
   const COMMAND_WHITELIST = "redomesticate:command_whitelist";
@@ -1182,7 +1247,7 @@ global.handleHusbandryBase = (hand, player, item, target, level, server) => {
     if (global.checkEntityTag(pet, COMMAND_WHITELIST)) {
       return Number(pet["redomesticate$getCommand"]()) === COMMAND_FOLLOW;
     }
-    return pet instanceof $TamableAnimal && !pet.isOrderedToSit();
+    return pet instanceof $TamableAnimal && !pet.isOrderedToSit() && !$PetFollow.isWandering(pet);
   };
 
   // Following dogs of one owner within a radius of a point, in the given level.

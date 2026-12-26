@@ -222,6 +222,14 @@ global.createMetalStageValue = (itemValue, itemId, stages) => {
   return itemValue;
 };
 
+// Longwings 1.21.1 keeps species and size in its own components, not in custom data. Same defaults as the mod.
+global.getLongwingData = (stack) => {
+  const components = Java.loadClass("com.cicada.longwings.component.LongwingsComponents");
+  const variant = stack.get(components.VARIANT);
+  const size = stack.get(components.SIZE);
+  return { variant: variant ? String(variant) : "monarch", size: size ? Number(size) : 1 };
+};
+
 global.processShippingBinInventory = (
   inventory,
   inventorySlots,
@@ -239,21 +247,20 @@ global.processShippingBinInventory = (
   const binSeason = global.shippingBinLevel ? global.getSeasonFromLevel(global.shippingBinLevel) : undefined;
   let slotItem;
   let isSellable;
-  let isLongwing
+  let isLongwing;
+  let longwing;
   for (let i = 0; i < inventorySlots; i++) {
     slotItem = inventory.getStackInSlot(i).item;
     isLongwing = ["longwings:moth", "longwings:butterfly"].includes(slotItem.id);
-    isSellable = global.trades.has(String(slotItem.id)) || isLongwing;
+    longwing = isLongwing ? global.getLongwingData(inventory.getStackInSlot(i)) : undefined;
+    isSellable = global.trades.has(isLongwing ? `longwings:variant/${longwing.variant}` : String(slotItem.id));
     if (isSellable) {
       let trade = global.trades.get(String(slotItem.id));
       let quality = undefined;
       let doubleQuality = false;
       let slotStack = inventory.getStackInSlot(i);
       let slotNbt = slotStack.customData;
-      let variant = global.getCustomString(slotNbt, "variant");
-      if (slotNbt && isLongwing && variant) {
-        trade = global.trades.get(`longwings:variant/${variant}`);
-      }
+      if (isLongwing) trade = global.trades.get(`longwings:variant/${longwing.variant}`);
       quality = global.getQualityLevel(slotStack) || undefined;
       // UPDATE CACHING METHOD WHEN ADDING STAGES
       if (
@@ -292,13 +299,7 @@ global.processShippingBinInventory = (
       }
       itemValue = global.createMetalStageValue(itemValue, slotItem.id, stages);
       if (isLongwing) {
-        let size = 1.0;
-        if (slotNbt.contains("nbt")) {
-          let storedSize = global.getCustomNumber(slotNbt, "size");
-          if (storedSize) {
-            size = storedSize;
-          }
-        }
+        let size = longwing.size;
         if (stages.toString().includes("the_metamorphosize")) {
           itemValue += (Math.round((size / 0.01) * 4) * 3);
         } else {

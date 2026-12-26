@@ -7,11 +7,12 @@
 // NOTE: no Item.exists() check here on purpose (see globalRegistryFoodPrices.js).
 // Every id below was checked against the mod jars (models and crafting recipes) instead.
 
+// Only lists that addPriceTooltips.js reads, otherwise the block sells without showing its price. global.mushrooms
+// stays out for that reason: its mushrooms are also in global.crops, with the same value.
 const storageBlock_lists = [
   global.crops,
   global.fruits,
   global.animalProducts,
-  global.mushrooms,
   global.herbalBrews,
   global.artisanGoods,
   global.miscGeologist,

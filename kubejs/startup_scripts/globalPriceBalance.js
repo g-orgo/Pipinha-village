@@ -85,6 +85,8 @@ const applyPriceBalance = () => {
     "farmersrespite:green_tea_leaves",
     "farmersrespite:yellow_tea_leaves",
     "farmersrespite:coffee_berries",
+    // duplicate priced as farm_and_charm:corn before this cut
+    "hauntedharvest:corn",
   ];
 
   const NORMAL_CROPS = [
@@ -115,6 +117,11 @@ const applyPriceBalance = () => {
     "kaleidoscope_cookery:green_chili",
     "culturaldelights:white_eggplant",
     "minersdelight:cave_carrot",
+    // duplicates priced as their originals before this cut
+    "hearthandharvest:peanut",
+    "culturaldelights:cucumber",
+    "youkaishomecoming:cucumber",
+    "culturaldelights:eggplant",
   ];
 
   // Caixas/sacos/fardos que não seguem o nome do item base.

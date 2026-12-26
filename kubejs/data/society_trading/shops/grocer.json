@@ -1,6 +1,8 @@
 {
   "shop_id": "grocer",
-  "name": {"translate": "shop.society_trading.grocer"},
+  "name": {
+    "translate": "shop.society_trading.grocer"
+  },
   "texture": "farmersdelight:textures/block/cabbage_crate_top",
   "jei_catalyst": {
     "id": "farmersdelight:cabbage_crate"
@@ -241,7 +243,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 144,
+      "numismatics_cost": 126,
       "trade_id": "grocer_butter_x2"
     },
     {
@@ -253,7 +255,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 130,
+      "numismatics_cost": 113,
       "trade_id": "grocer_butter_x2_mercantil_1",
       "stage_required": "mercantil_kitchen_1",
       "stage_removed": "mercantil_kitchen_2",
@@ -268,7 +270,7 @@
         "id": "numismatics:cog",
         "count": 2
       },
-      "numismatics_cost": 122,
+      "numismatics_cost": 111,
       "trade_id": "grocer_butter_x2_mercantil_2",
       "stage_required": "mercantil_kitchen_2",
       "stage_removed": "mercantil_kitchen_3",
@@ -2473,6 +2475,510 @@
         "late_winter"
       ],
       "trade_id": "grocer_ginger_x4_mercantil_3",
+      "stage_required": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "minecraft:sugar",
+        "count": 16
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 192,
+      "trade_id": "grocer_sugar_x16"
+    },
+    {
+      "offer": {
+        "id": "minecraft:sugar",
+        "count": 16
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 173,
+      "trade_id": "grocer_sugar_x16_mercantil_1",
+      "stage_required": "mercantil_kitchen_1",
+      "stage_removed": "mercantil_kitchen_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "minecraft:sugar",
+        "count": 16
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 163,
+      "trade_id": "grocer_sugar_x16_mercantil_2",
+      "stage_required": "mercantil_kitchen_2",
+      "stage_removed": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "minecraft:sugar",
+        "count": 16
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 144,
+      "trade_id": "grocer_sugar_x16_mercantil_3",
+      "stage_required": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "meadow:alpine_salt",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 9
+      },
+      "numismatics_cost": 138,
+      "trade_id": "grocer_alpine_salt_x8"
+    },
+    {
+      "offer": {
+        "id": "meadow:alpine_salt",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 9
+      },
+      "numismatics_cost": 138,
+      "trade_id": "grocer_alpine_salt_x8_mercantil_1",
+      "stage_required": "mercantil_kitchen_1",
+      "stage_removed": "mercantil_kitchen_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "meadow:alpine_salt",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 9
+      },
+      "numismatics_cost": 138,
+      "trade_id": "grocer_alpine_salt_x8_mercantil_2",
+      "stage_required": "mercantil_kitchen_2",
+      "stage_removed": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "meadow:alpine_salt",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 9
+      },
+      "numismatics_cost": 138,
+      "trade_id": "grocer_alpine_salt_x8_mercantil_3",
+      "stage_required": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "minecraft:glass_bottle",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 46,
+      "trade_id": "grocer_glass_bottle_x8"
+    },
+    {
+      "offer": {
+        "id": "minecraft:glass_bottle",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 46,
+      "trade_id": "grocer_glass_bottle_x8_mercantil_1",
+      "stage_required": "mercantil_kitchen_1",
+      "stage_removed": "mercantil_kitchen_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "minecraft:glass_bottle",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 46,
+      "trade_id": "grocer_glass_bottle_x8_mercantil_2",
+      "stage_required": "mercantil_kitchen_2",
+      "stage_removed": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "minecraft:glass_bottle",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 3
+      },
+      "numismatics_cost": 46,
+      "trade_id": "grocer_glass_bottle_x8_mercantil_3",
+      "stage_required": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "bakery:jar",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 12
+      },
+      "numismatics_cost": 12,
+      "trade_id": "grocer_jar_x8"
+    },
+    {
+      "offer": {
+        "id": "bakery:jar",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 12
+      },
+      "numismatics_cost": 11,
+      "trade_id": "grocer_jar_x8_mercantil_1",
+      "stage_required": "mercantil_kitchen_1",
+      "stage_removed": "mercantil_kitchen_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "bakery:jar",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 12
+      },
+      "numismatics_cost": 10,
+      "trade_id": "grocer_jar_x8_mercantil_2",
+      "stage_required": "mercantil_kitchen_2",
+      "stage_removed": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "bakery:jar",
+        "count": 8
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 12
+      },
+      "numismatics_cost": 9,
+      "trade_id": "grocer_jar_x8_mercantil_3",
+      "stage_required": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "farmersdelight:cooking_pot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 10
+      },
+      "numismatics_cost": 640,
+      "trade_id": "grocer_cooking_pot_x1"
+    },
+    {
+      "offer": {
+        "id": "farmersdelight:cooking_pot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 10
+      },
+      "numismatics_cost": 576,
+      "trade_id": "grocer_cooking_pot_x1_mercantil_1",
+      "stage_required": "mercantil_kitchen_1",
+      "stage_removed": "mercantil_kitchen_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "farmersdelight:cooking_pot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 10
+      },
+      "numismatics_cost": 544,
+      "trade_id": "grocer_cooking_pot_x1_mercantil_2",
+      "stage_required": "mercantil_kitchen_2",
+      "stage_removed": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "farmersdelight:cooking_pot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 10
+      },
+      "numismatics_cost": 480,
+      "trade_id": "grocer_cooking_pot_x1_mercantil_3",
+      "stage_required": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "kaleidoscope_cookery:pot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 11
+      },
+      "numismatics_cost": 704,
+      "trade_id": "grocer_pot_x1"
+    },
+    {
+      "offer": {
+        "id": "kaleidoscope_cookery:pot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 11
+      },
+      "numismatics_cost": 634,
+      "trade_id": "grocer_pot_x1_mercantil_1",
+      "stage_required": "mercantil_kitchen_1",
+      "stage_removed": "mercantil_kitchen_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "kaleidoscope_cookery:pot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 11
+      },
+      "numismatics_cost": 598,
+      "trade_id": "grocer_pot_x1_mercantil_2",
+      "stage_required": "mercantil_kitchen_2",
+      "stage_removed": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "kaleidoscope_cookery:pot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 11
+      },
+      "numismatics_cost": 528,
+      "trade_id": "grocer_pot_x1_mercantil_3",
+      "stage_required": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "kaleidoscope_cookery:stockpot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 512,
+      "trade_id": "grocer_stockpot_x1"
+    },
+    {
+      "offer": {
+        "id": "kaleidoscope_cookery:stockpot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 461,
+      "trade_id": "grocer_stockpot_x1_mercantil_1",
+      "stage_required": "mercantil_kitchen_1",
+      "stage_removed": "mercantil_kitchen_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "kaleidoscope_cookery:stockpot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 435,
+      "trade_id": "grocer_stockpot_x1_mercantil_2",
+      "stage_required": "mercantil_kitchen_2",
+      "stage_removed": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "kaleidoscope_cookery:stockpot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 384,
+      "trade_id": "grocer_stockpot_x1_mercantil_3",
+      "stage_required": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "solonion:lunchbag",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 192,
+      "trade_id": "grocer_lunchbag_x1"
+    },
+    {
+      "offer": {
+        "id": "solonion:lunchbag",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 173,
+      "trade_id": "grocer_lunchbag_x1_mercantil_1",
+      "stage_required": "mercantil_kitchen_1",
+      "stage_removed": "mercantil_kitchen_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "solonion:lunchbag",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 163,
+      "trade_id": "grocer_lunchbag_x1_mercantil_2",
+      "stage_required": "mercantil_kitchen_2",
+      "stage_removed": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "solonion:lunchbag",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 3
+      },
+      "numismatics_cost": 144,
+      "trade_id": "grocer_lunchbag_x1_mercantil_3",
+      "stage_required": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "solonion:lunchbox",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 3
+      },
+      "numismatics_cost": 12288,
+      "trade_id": "grocer_lunchbox_x1"
+    },
+    {
+      "offer": {
+        "id": "solonion:lunchbox",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 3
+      },
+      "numismatics_cost": 11059,
+      "trade_id": "grocer_lunchbox_x1_mercantil_1",
+      "stage_required": "mercantil_kitchen_1",
+      "stage_removed": "mercantil_kitchen_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "solonion:lunchbox",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 3
+      },
+      "numismatics_cost": 10445,
+      "trade_id": "grocer_lunchbox_x1_mercantil_2",
+      "stage_required": "mercantil_kitchen_2",
+      "stage_removed": "mercantil_kitchen_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "solonion:lunchbox",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 3
+      },
+      "numismatics_cost": 9216,
+      "trade_id": "grocer_lunchbox_x1_mercantil_3",
       "stage_required": "mercantil_kitchen_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
     }

@@ -14,7 +14,8 @@ console.info("[SOCIETY] chestRulesLoot.js loaded");
 // the hundreds of Simple Hats never crowd out the rest; color variants of a piece share one weight. Hat bags
 // that town tables roll become a cosmetic of any type too (owner request, 2026-12-24).
 // Utility slots (dyes, cards, calendars, hooks...), backpacks and block items stay out (see cosmeticDeny*).
-// Combat armor (a set at least as strong as leather) only up to gold, and always enchanted (owner, 2026-12-22).
+// Combat armor (a set at least as strong as leather) only up to gold, very rare and well enchanted, by the
+// rules of rareGearLoot.js (owner, 2026-12-22 and 2026-12-26).
 // The pick goes mod first, then item, so a mod with hundreds of hats does not crowd out the rest;
 // rarer items weigh less.
 // Clothing (owner request, 2026-12-21): any chest may get one piece of clothing that suits the climate
@@ -67,7 +68,6 @@ const CHEST_RULES = {
   // allowed only up to maxCombatSetDefense (gold = 11), with no toughness or knockback resistance
   combatSetDefense: 7,
   maxCombatSetDefense: 11,
-  combatEnchantLevels: [5, 20],
   // Curios slots that are tools or pack utilities, not something worn
   cosmeticDenySlots: ["chat_color", "card", "bank_meter", "calendarslot", "crafting_on_a_stick", "hook", "fish_radar"],
   cosmeticDenyIds: ["minecraft:lantern", "minecraft:soul_lantern", "meadow:oil_lantern", "minecraft:elytra"],
@@ -125,8 +125,6 @@ const $ChestRulesCurios = Java.loadClass("top.theillusivec4.curios.api.CuriosApi
 const $ChestRulesEquipable = Java.loadClass("net.minecraft.world.item.Equipable");
 const $ChestRulesArmorItem = Java.loadClass("net.minecraft.world.item.ArmorItem");
 const $ChestRulesBlockItem = Java.loadClass("net.minecraft.world.item.BlockItem");
-const $ChestRulesEnch = Java.loadClass("net.minecraft.world.item.enchantment.EnchantmentHelper");
-const $ChestRulesOptional = Java.loadClass("java.util.Optional");
 let chestRulesCosmeticCache = null;
 
 const chestRulesInt = (rnd, lo, hi) => (hi <= lo ? lo : lo + rnd.nextInt(hi - lo + 1));
@@ -289,19 +287,27 @@ const chestRulesWeighted = (list, rnd, weightOf) => {
 };
 
 // One random cosmetic [id, weight, enchant], type first, then mod, then item, or null.
+// Combat armor passes the rare gear roll, or another cosmetic is picked in its place.
 const chestRulesCosmetic = (context, rnd) => {
   let groups = chestRulesCosmeticGroups(context.getLevel());
   let types = Object.keys(groups).filter((type) => groups[type].length > 0);
   let type = null;
+  let pick = null;
+  let gearAllowed = rareGearRoll(rnd);
+  let guard = 0;
   if (!types.length) return null;
-  type = chestRulesWeighted(types, rnd, (k) => CHEST_RULES.cosmeticTypes[k]);
-  return chestRulesWeighted(chestRulesWeighted(groups[type], rnd, (g) => g.weight).items, rnd, (it) => it[1]);
+  while (guard++ < 20) {
+    type = chestRulesWeighted(types, rnd, (k) => CHEST_RULES.cosmeticTypes[k]);
+    pick = chestRulesWeighted(chestRulesWeighted(groups[type], rnd, (g) => g.weight).items, rnd, (it) => it[1]);
+    if (gearAllowed || !pick[2]) return pick;
+  }
+  return null;
 };
 
 const chestRulesCosmeticStack = (context, rnd, cosmetic) => {
   let s = Item.of(cosmetic[0], 1);
   if (!cosmetic[2]) return s;
-  return $ChestRulesEnch.enchantItem(rnd, s, chestRulesInt(rnd, CHEST_RULES.combatEnchantLevels[0], CHEST_RULES.combatEnchantLevels[1]), context.getLevel().registryAccess(), $ChestRulesOptional.empty());
+  return rareGearEnchant(s, rnd, context.getLevel());
 };
 
 // Swaps each Simple Hats bag the table rolled for a cosmetic of any type. Returns the new ids.

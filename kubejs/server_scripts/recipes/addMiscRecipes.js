@@ -834,7 +834,7 @@ ServerEvents.recipes((e) => {
     l: "#society:raw_logs",
   });
   e.shaped("sunrisegardening:gold_sprinkler", ["fef", " s ", " G "], {
-    G: "minecraft:gold_block",
+    G: "minecraft:gold_ingot",
     s: "sunrisegardening:iron_sprinkler",
     f: "society:fire_quartz",
     e: "society:earth_crystal",
@@ -862,7 +862,7 @@ ServerEvents.recipes((e) => {
     ["nDn", " s ", " b "],
     {
       s: "sunrisegardening:gold_sprinkler",
-      D: "minecraft:diamond_block",
+      D: "minecraft:diamond",
       b: "society:battery",
       n: "aquaculture:neptunium_nugget",
     }

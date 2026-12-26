@@ -13,7 +13,7 @@
     "item": "sophisticatedstorage:limited_gold_barrel_2"
   },
   "addition": {
-    "item": "minecraft:diamond_block"
+    "item": "minecraft:diamond"
   },
   "result": {
     "count": 1,

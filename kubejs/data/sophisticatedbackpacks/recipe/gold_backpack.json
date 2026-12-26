@@ -13,7 +13,7 @@
     "item": "sophisticatedbackpacks:iron_backpack"
   },
   "addition": {
-    "item": "minecraft:gold_block"
+    "item": "minecraft:gold_ingot"
   },
   "result": {
     "count": 1,

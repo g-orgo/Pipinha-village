@@ -13,7 +13,7 @@
     "item": "sophisticatedstorage:limited_copper_barrel_3"
   },
   "addition": {
-    "item": "minecraft:iron_block"
+    "item": "minecraft:iron_ingot"
   },
   "result": {
     "count": 1,

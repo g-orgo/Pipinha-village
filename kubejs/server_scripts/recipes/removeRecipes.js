@@ -629,6 +629,9 @@ ServerEvents.recipes((e) => {
     // VegiesDelight
     "vintagedelight:cooking/shakshouka",
     "moredelight:cutting/sliced_bread",
+    // Cinnamon (sells for 160) comes from its tree, not from any jungle log (sells for 2) and a knife
+    "culturaldelights:cutting/jungle_log_cinnamon",
+    "culturaldelights:cutting/jungle_wood_cinnamon",
     "everycomp:db/betterarcheology/rotten_beam",
     // Botania
     "botania:mana_infusion/mana_diamond_block",

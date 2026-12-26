@@ -12,6 +12,7 @@ global.relationshipTips = [
   { id: "villager_friendship_hearts" },
   { id: "villager_friendship_profession" },
   { id: "villager_space" },
+  { id: "villager_doorway" },
   { id: "villager_chat" },
   { id: "villager_return" },
   { id: "sneak_gifts", key: "sunlit.tip.sneak_gifts" },

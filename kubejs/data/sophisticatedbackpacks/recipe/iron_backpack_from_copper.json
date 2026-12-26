@@ -13,7 +13,7 @@
     "item": "sophisticatedbackpacks:copper_backpack"
   },
   "addition": {
-    "item": "minecraft:iron_block"
+    "item": "minecraft:iron_ingot"
   },
   "result": {
     "count": 1,

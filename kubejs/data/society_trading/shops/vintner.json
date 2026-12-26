@@ -1,6 +1,8 @@
 {
   "shop_id": "vintner",
-  "name": {"translate": "shop.society_trading.vintner"},
+  "name": {
+    "translate": "shop.society_trading.vintner"
+  },
   "texture": "vinery:textures/item/red_grape",
   "jei_catalyst": {
     "id": "vinery:red_grape"
@@ -14,10 +16,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 4
+        "id": "numismatics:sprocket",
+        "count": 10
       },
-      "numismatics_cost": 256,
+      "numismatics_cost": 160,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -34,10 +36,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 4
+        "id": "numismatics:sprocket",
+        "count": 10
       },
-      "numismatics_cost": 230,
+      "numismatics_cost": 144,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -57,10 +59,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 4
+        "id": "numismatics:sprocket",
+        "count": 10
       },
-      "numismatics_cost": 218,
+      "numismatics_cost": 136,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -80,10 +82,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 4
+        "id": "numismatics:sprocket",
+        "count": 10
       },
-      "numismatics_cost": 192,
+      "numismatics_cost": 120,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -102,10 +104,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 4
+        "id": "numismatics:sprocket",
+        "count": 10
       },
-      "numismatics_cost": 256,
+      "numismatics_cost": 160,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -122,10 +124,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 4
+        "id": "numismatics:sprocket",
+        "count": 10
       },
-      "numismatics_cost": 230,
+      "numismatics_cost": 144,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -145,10 +147,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 4
+        "id": "numismatics:sprocket",
+        "count": 10
       },
-      "numismatics_cost": 218,
+      "numismatics_cost": 136,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -168,10 +170,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:cog",
-        "count": 4
+        "id": "numismatics:sprocket",
+        "count": 10
       },
-      "numismatics_cost": 192,
+      "numismatics_cost": 120,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -190,10 +192,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 512,
+      "numismatics_cost": 384,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -210,10 +212,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 461,
+      "numismatics_cost": 346,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -233,10 +235,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 435,
+      "numismatics_cost": 326,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -256,10 +258,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 384,
+      "numismatics_cost": 288,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -278,10 +280,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 512,
+      "numismatics_cost": 384,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -298,10 +300,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 461,
+      "numismatics_cost": 346,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -321,10 +323,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 435,
+      "numismatics_cost": 326,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -344,10 +346,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 384,
+      "numismatics_cost": 288,
       "seasons_required": [
         "early_spring",
         "mid_spring",
@@ -366,10 +368,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 512,
+      "numismatics_cost": 384,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -383,10 +385,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 461,
+      "numismatics_cost": 346,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -403,10 +405,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 435,
+      "numismatics_cost": 326,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -423,10 +425,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 384,
+      "numismatics_cost": 288,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -442,10 +444,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 512,
+      "numismatics_cost": 384,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -459,10 +461,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 461,
+      "numismatics_cost": 346,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -479,10 +481,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 435,
+      "numismatics_cost": 326,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -499,10 +501,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 384,
+      "numismatics_cost": 288,
       "seasons_required": [
         "early_summer",
         "mid_summer",
@@ -518,10 +520,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 512,
+      "numismatics_cost": 384,
       "seasons_required": [
         "early_winter",
         "mid_winter",
@@ -535,10 +537,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 461,
+      "numismatics_cost": 346,
       "seasons_required": [
         "early_winter",
         "mid_winter",
@@ -555,10 +557,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 435,
+      "numismatics_cost": 326,
       "seasons_required": [
         "early_winter",
         "mid_winter",
@@ -575,10 +577,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 384,
+      "numismatics_cost": 288,
       "seasons_required": [
         "early_winter",
         "mid_winter",
@@ -594,10 +596,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 512,
+      "numismatics_cost": 384,
       "seasons_required": [
         "early_winter",
         "mid_winter",
@@ -611,10 +613,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 461,
+      "numismatics_cost": 346,
       "seasons_required": [
         "early_winter",
         "mid_winter",
@@ -631,10 +633,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 435,
+      "numismatics_cost": 326,
       "seasons_required": [
         "early_winter",
         "mid_winter",
@@ -651,10 +653,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 384,
+      "numismatics_cost": 288,
       "seasons_required": [
         "early_winter",
         "mid_winter",
@@ -1317,6 +1319,118 @@
         "late_winter"
       ],
       "trade_id": "vintner_taiga_grapes_white_x8_mercantil_3",
+      "stage_required": "mercantil_wine_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "society:wine_keg",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 5
+      },
+      "numismatics_cost": 2560,
+      "trade_id": "vintner_wine_keg_x1"
+    },
+    {
+      "offer": {
+        "id": "society:wine_keg",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 5
+      },
+      "numismatics_cost": 2304,
+      "trade_id": "vintner_wine_keg_x1_mercantil_1",
+      "stage_required": "mercantil_wine_1",
+      "stage_removed": "mercantil_wine_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "society:wine_keg",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 5
+      },
+      "numismatics_cost": 2176,
+      "trade_id": "vintner_wine_keg_x1_mercantil_2",
+      "stage_required": "mercantil_wine_2",
+      "stage_removed": "mercantil_wine_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "society:wine_keg",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 5
+      },
+      "numismatics_cost": 1920,
+      "trade_id": "vintner_wine_keg_x1_mercantil_3",
+      "stage_required": "mercantil_wine_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "society:aging_cask",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "numismatics_cost": 8192,
+      "trade_id": "vintner_aging_cask_x1"
+    },
+    {
+      "offer": {
+        "id": "society:aging_cask",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "numismatics_cost": 7373,
+      "trade_id": "vintner_aging_cask_x1_mercantil_1",
+      "stage_required": "mercantil_wine_1",
+      "stage_removed": "mercantil_wine_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "society:aging_cask",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "numismatics_cost": 6963,
+      "trade_id": "vintner_aging_cask_x1_mercantil_2",
+      "stage_required": "mercantil_wine_2",
+      "stage_removed": "mercantil_wine_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "society:aging_cask",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "numismatics_cost": 6144,
+      "trade_id": "vintner_aging_cask_x1_mercantil_3",
       "stage_required": "mercantil_wine_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
     }

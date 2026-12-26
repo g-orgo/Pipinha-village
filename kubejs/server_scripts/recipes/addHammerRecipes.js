@@ -21,7 +21,7 @@ ServerEvents.recipes((e) => {
             ? "minecraft:netherite_upgrade_smithing_template"
             : `society:${material}_upgrade_smithing_template`,
           `justhammers:${materials[materialIndex - 1]}_${core}hammer`,
-          `minecraft:${material}_block`
+          `minecraft:${material}${material === "diamond" ? "" : "_ingot"}`
         );
       });
     }

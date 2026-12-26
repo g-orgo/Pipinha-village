@@ -1,6 +1,8 @@
 {
   "shop_id": "farm_coop",
-  "name": {"translate": "shop.society_trading.farm_coop"},
+  "name": {
+    "translate": "shop.society_trading.farm_coop"
+  },
   "texture": "sunrisegardening:textures/item/weak_fertilizer",
   "jei_catalyst": {
     "id": "sunrisegardening:weak_fertilizer"
@@ -14,10 +16,10 @@
         "count": 8
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 512,
+      "numismatics_cost": 384,
       "trade_id": "farm_coop_weak_fertilizer_x8"
     },
     {
@@ -26,10 +28,10 @@
         "count": 8
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 461,
+      "numismatics_cost": 346,
       "trade_id": "farm_coop_weak_fertilizer_x8_mercantil_1",
       "stage_required": "mercantil_farming_1",
       "stage_removed": "mercantil_farming_2",
@@ -41,10 +43,10 @@
         "count": 8
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 435,
+      "numismatics_cost": 326,
       "trade_id": "farm_coop_weak_fertilizer_x8_mercantil_2",
       "stage_required": "mercantil_farming_2",
       "stage_removed": "mercantil_farming_3",
@@ -56,10 +58,10 @@
         "count": 8
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 384,
+      "numismatics_cost": 288,
       "trade_id": "farm_coop_weak_fertilizer_x8_mercantil_3",
       "stage_required": "mercantil_farming_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -70,10 +72,10 @@
         "count": 8
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 512,
+      "numismatics_cost": 384,
       "trade_id": "farm_coop_low_quality_fertilizer_x8"
     },
     {
@@ -82,10 +84,10 @@
         "count": 8
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 461,
+      "numismatics_cost": 346,
       "trade_id": "farm_coop_low_quality_fertilizer_x8_mercantil_1",
       "stage_required": "mercantil_farming_1",
       "stage_removed": "mercantil_farming_2",
@@ -97,10 +99,10 @@
         "count": 8
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 435,
+      "numismatics_cost": 326,
       "trade_id": "farm_coop_low_quality_fertilizer_x8_mercantil_2",
       "stage_required": "mercantil_farming_2",
       "stage_removed": "mercantil_farming_3",
@@ -112,10 +114,10 @@
         "count": 8
       },
       "request": {
-        "id": "numismatics:crown",
-        "count": 1
+        "id": "numismatics:cog",
+        "count": 6
       },
-      "numismatics_cost": 384,
+      "numismatics_cost": 288,
       "trade_id": "farm_coop_low_quality_fertilizer_x8_mercantil_3",
       "stage_required": "mercantil_farming_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -127,9 +129,9 @@
       },
       "request": {
         "id": "numismatics:cog",
-        "count": 4
+        "count": 3
       },
-      "numismatics_cost": 256,
+      "numismatics_cost": 192,
       "trade_id": "farm_coop_hydrating_fertilizer_x8"
     },
     {
@@ -139,9 +141,9 @@
       },
       "request": {
         "id": "numismatics:cog",
-        "count": 4
+        "count": 3
       },
-      "numismatics_cost": 230,
+      "numismatics_cost": 173,
       "trade_id": "farm_coop_hydrating_fertilizer_x8_mercantil_1",
       "stage_required": "mercantil_farming_1",
       "stage_removed": "mercantil_farming_2",
@@ -154,9 +156,9 @@
       },
       "request": {
         "id": "numismatics:cog",
-        "count": 4
+        "count": 3
       },
-      "numismatics_cost": 218,
+      "numismatics_cost": 163,
       "trade_id": "farm_coop_hydrating_fertilizer_x8_mercantil_2",
       "stage_required": "mercantil_farming_2",
       "stage_removed": "mercantil_farming_3",
@@ -169,9 +171,9 @@
       },
       "request": {
         "id": "numismatics:cog",
-        "count": 4
+        "count": 3
       },
-      "numismatics_cost": 192,
+      "numismatics_cost": 144,
       "trade_id": "farm_coop_hydrating_fertilizer_x8_mercantil_3",
       "stage_required": "mercantil_farming_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
@@ -341,6 +343,286 @@
       },
       "numismatics_cost": 663,
       "trade_id": "farm_coop_bone_meal_x16_mercantil_3",
+      "stage_required": "mercantil_farming_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "society:preserves_jar",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 12
+      },
+      "numismatics_cost": 768,
+      "trade_id": "farm_coop_preserves_jar_x1"
+    },
+    {
+      "offer": {
+        "id": "society:preserves_jar",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 12
+      },
+      "numismatics_cost": 691,
+      "trade_id": "farm_coop_preserves_jar_x1_mercantil_1",
+      "stage_required": "mercantil_farming_1",
+      "stage_removed": "mercantil_farming_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "society:preserves_jar",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 12
+      },
+      "numismatics_cost": 653,
+      "trade_id": "farm_coop_preserves_jar_x1_mercantil_2",
+      "stage_required": "mercantil_farming_2",
+      "stage_removed": "mercantil_farming_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "society:preserves_jar",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 12
+      },
+      "numismatics_cost": 576,
+      "trade_id": "farm_coop_preserves_jar_x1_mercantil_3",
+      "stage_required": "mercantil_farming_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "society:seed_maker",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 9
+      },
+      "numismatics_cost": 4608,
+      "trade_id": "farm_coop_seed_maker_x1"
+    },
+    {
+      "offer": {
+        "id": "society:seed_maker",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 9
+      },
+      "numismatics_cost": 4147,
+      "trade_id": "farm_coop_seed_maker_x1_mercantil_1",
+      "stage_required": "mercantil_farming_1",
+      "stage_removed": "mercantil_farming_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "society:seed_maker",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 9
+      },
+      "numismatics_cost": 3917,
+      "trade_id": "farm_coop_seed_maker_x1_mercantil_2",
+      "stage_required": "mercantil_farming_2",
+      "stage_removed": "mercantil_farming_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "society:seed_maker",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 9
+      },
+      "numismatics_cost": 3456,
+      "trade_id": "farm_coop_seed_maker_x1_mercantil_3",
+      "stage_required": "mercantil_farming_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "society:dehydrator",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 4
+      },
+      "numismatics_cost": 15360,
+      "trade_id": "farm_coop_dehydrator_x1"
+    },
+    {
+      "offer": {
+        "id": "society:dehydrator",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 4
+      },
+      "numismatics_cost": 13824,
+      "trade_id": "farm_coop_dehydrator_x1_mercantil_1",
+      "stage_required": "mercantil_farming_1",
+      "stage_removed": "mercantil_farming_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "society:dehydrator",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 4
+      },
+      "numismatics_cost": 13056,
+      "trade_id": "farm_coop_dehydrator_x1_mercantil_2",
+      "stage_required": "mercantil_farming_2",
+      "stage_removed": "mercantil_farming_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "society:dehydrator",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 4
+      },
+      "numismatics_cost": 11520,
+      "trade_id": "farm_coop_dehydrator_x1_mercantil_3",
+      "stage_required": "mercantil_farming_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "farm_and_charm:pitchfork",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 7
+      },
+      "numismatics_cost": 27648,
+      "trade_id": "farm_coop_pitchfork_x1"
+    },
+    {
+      "offer": {
+        "id": "farm_and_charm:pitchfork",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 7
+      },
+      "numismatics_cost": 24883,
+      "trade_id": "farm_coop_pitchfork_x1_mercantil_1",
+      "stage_required": "mercantil_farming_1",
+      "stage_removed": "mercantil_farming_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "farm_and_charm:pitchfork",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 7
+      },
+      "numismatics_cost": 23501,
+      "trade_id": "farm_coop_pitchfork_x1_mercantil_2",
+      "stage_required": "mercantil_farming_2",
+      "stage_removed": "mercantil_farming_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "farm_and_charm:pitchfork",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 7
+      },
+      "numismatics_cost": 20736,
+      "trade_id": "farm_coop_pitchfork_x1_mercantil_3",
+      "stage_required": "mercantil_farming_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
+        "id": "create:mechanical_harvester",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:neptunium_coin",
+        "count": 12
+      },
+      "numismatics_cost": 393216,
+      "trade_id": "farm_coop_mechanical_harvester_x1"
+    },
+    {
+      "offer": {
+        "id": "create:mechanical_harvester",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:neptunium_coin",
+        "count": 12
+      },
+      "numismatics_cost": 353894,
+      "trade_id": "farm_coop_mechanical_harvester_x1_mercantil_1",
+      "stage_required": "mercantil_farming_1",
+      "stage_removed": "mercantil_farming_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "create:mechanical_harvester",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:neptunium_coin",
+        "count": 12
+      },
+      "numismatics_cost": 334234,
+      "trade_id": "farm_coop_mechanical_harvester_x1_mercantil_2",
+      "stage_required": "mercantil_farming_2",
+      "stage_removed": "mercantil_farming_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "create:mechanical_harvester",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:neptunium_coin",
+        "count": 12
+      },
+      "numismatics_cost": 294912,
+      "trade_id": "farm_coop_mechanical_harvester_x1_mercantil_3",
       "stage_required": "mercantil_farming_3",
       "unlock_description": "jei.society_trading.mercantil_discount_3"
     }

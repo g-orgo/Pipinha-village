@@ -7,7 +7,6 @@ import java.util.EnumSet;
 import java.util.List;
 import java.util.Map;
 import java.util.WeakHashMap;
-import java.util.function.BooleanSupplier;
 import javax.annotation.Nullable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.LivingEntity;
@@ -20,17 +19,15 @@ import org.slf4j.Logger;
 
 /**
  * Respects the space of the players, on land and on a contraption. When a player stops within two blocks of the
- * NPC, it walks away at once and no goal brings it back until the place has been free for some seconds. It stays
- * where it is beside the blocks of its trade or at the helm, unless the player stops in its very place, and while
- * someone near has a dialog or shop open. Maria on a horse wants more space, five blocks, and gets off to leave.
+ * NPC, it walks away at once and no goal brings it back until the place has been free for some seconds, busy at its
+ * trade or at the helm included. It only stays while someone near has a dialog or shop open. Maria on a horse wants
+ * more space, five blocks, and gets off to leave.
  */
 final class GiveWayGoal extends AboardGoal {
     private static final Logger LOGGER = LogUtils.getLogger();
     private static final double SPACE = 2.0;
     static final double MOUNTED_SPACE = 5.0;
     private static final double SPACE_HEIGHT = 2.0;
-    // In the place of the NPC, one inside the other: the bodies are 0.6 wide, plus a little for who is off center.
-    private static final double SAME_PLACE = 0.75;
     // Standing still beside the NPC: within STILL_DISTANCE of the same point for STILL_TICKS. Just enough to tell who
     // stopped from who passes by, even sneaking or changing direction.
     private static final int STILL_TICKS = 5;
@@ -38,8 +35,6 @@ final class GiveWayGoal extends AboardGoal {
     // How long the NPC stays away (10 seconds), and waits to try again when it could not leave (3 seconds).
     private static final int AVOID_TICKS = 200;
     private static final int RETRY_TICKS = 60;
-    // Beside its point of interest the NPC stays, and this is how often it checks that it is still there.
-    private static final int INTEREST_TICKS = 20;
     // How far someone with a dialog or shop open still holds the NPC, a bit over the reach of a click.
     private static final double TALK_DISTANCE = 5.0;
     // The NPC stops outside the space, not at its border: how much farther it goes, and looks for a spot.
@@ -52,7 +47,6 @@ final class GiveWayGoal extends AboardGoal {
 
     private final Map<Player, Stay> stays = new WeakHashMap<>();
     private int nextTryTick;
-    private int nextInterestTick;
     private boolean leaving;
     private boolean walkingAside;
     private boolean landing;
@@ -70,8 +64,8 @@ final class GiveWayGoal extends AboardGoal {
         this.setFlags(EnumSet.of(Flag.MOVE));
     }
 
-    /** Called every tick, whether this goal is running or not. Only asks for the interest when it would leave. */
-    void watch(BooleanSupplier atInterest) {
+    /** Called every tick, whether this goal is running or not. */
+    void watch() {
         SubLevel ship = this.ship();
         if (this.avoided != null && ship != this.avoidedShip) {
             this.avoided = null;
@@ -91,8 +85,6 @@ final class GiveWayGoal extends AboardGoal {
             this.leaving = false;
         } else if (this.leaving || this.walkingAside || this.mob.tickCount < this.nextTryTick) {
             // Already leaving, or waiting to try again.
-        } else if (mount == null && !this.isPlayerNear(deck, feet, SAME_PLACE) && this.staysAt(atInterest)) {
-            // Busy, and the player is only beside it.
         } else {
             this.leaving = true;
             this.avoid(ship, feet);
@@ -114,18 +106,6 @@ final class GiveWayGoal extends AboardGoal {
         if (!this.walkingAside && !this.mob.getNavigation().isDone() && target != null && this.avoids(target)) {
             this.mob.getNavigation().stop();
         }
-    }
-
-    /** Whether its trade or the helm holds the NPC here, looked up again only every INTEREST_TICKS. */
-    private boolean staysAt(BooleanSupplier atInterest) {
-        if (this.mob.tickCount < this.nextInterestTick) {
-            return true;
-        }
-        if (!atInterest.getAsBoolean()) {
-            return false;
-        }
-        this.nextInterestTick = this.mob.tickCount + INTEREST_TICKS;
-        return true;
     }
 
     /** Leaves a place to the players until it has been free of them for AVOID_TICKS. */

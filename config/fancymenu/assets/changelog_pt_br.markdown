@@ -70,7 +70,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Minecraft 1.21.1 com NeoForge 21.1.265
 + Iris já vem com o shader Complementary Reimagined ligado, e o Distant Horizons mostra o terreno distante
 + Lojas: quem tem desconto vê cada item uma vez só, com o preço antigo riscado ao lado do novo
-+ Moradores: passeiam mais, visitam o próprio ofício de vez em quando e abrem espaço na hora quando você para a até 2 blocos; no ofício ou no timão, só se você parar bem no lugar deles, e em conversa não saem
++ Moradores: passeiam mais, visitam o próprio ofício de vez em quando e abrem espaço na hora quando você para a até 2 blocos, até no ofício e no timão, menos em conversa
 + Moradores animados como outros jogadores, com poses no próprio ofício: a Haruna segura o timão, e a Maria às vezes monta num cavalo domado
 + Itens que caem no vazio sobem até a sua altura e flutuam com fogo azul
 + Lojas da estação: móveis e enfeites no Carpinteiro, roupas na Pastora, peças de navio na Pescadora e equipamento de viagem na Guilda

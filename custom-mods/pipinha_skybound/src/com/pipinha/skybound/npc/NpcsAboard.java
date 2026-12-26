@@ -56,7 +56,7 @@ public final class NpcsAboard {
         StationSync.set(mob, helm != null && helm.station() != null ? helm.station() : atWork);
         GiveWayGoal space = findGoal(mob, GiveWayGoal.class);
         if (space != null) {
-            space.watch(() -> workplace != null && workplace.isBesideWork() || helm != null && helm.isBesideHelm());
+            space.watch();
         }
         if (mob.tickCount % CHECK_INTERVAL_TICKS != 0) {
             return;

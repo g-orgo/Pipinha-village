@@ -70,7 +70,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Minecraft 1.21.1 with NeoForge 21.1.265
 + Iris now comes with the Complementary Reimagined shader on, and Distant Horizons shows the far terrain
 + Shops: with a discount, each item shows up only once, with the old price struck through beside the new one
-+ Villagers: they stroll more, visit their trade now and then and make room right away when you stop within 2 blocks; at their trade or at the helm, only if you stop right where they stand, and never in a conversation
++ Villagers: they stroll more, visit their trade now and then and make room right away when you stop within 2 blocks, even at their trade or at the helm, except in a conversation
 + Villagers are animated like other players, with poses at their trade: Haruna holds the helm, and Maria sometimes sits on a tamed horse
 + Items that fall into the void rise back to your height and float in blue fire
 + Seasonal shops: furniture and decoration at the Carpenter, clothes at the Shepherd, ship parts at the Fisher and travel gear at the Guild

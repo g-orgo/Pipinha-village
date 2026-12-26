@@ -59,7 +59,6 @@ final class WorkplaceGoal extends AboardGoal {
     private static final double SAME_PLACE = 0.8;
     private static final double NEAR = 1.2;
     private static final double CENTERED = 0.25;
-    private static final int WORK_REACH = 2;
     private static final float MAX_FACING_PITCH = 40.0F;
 
     /** What to stay beside, and where. The lower rank is preferred. */
@@ -359,15 +358,6 @@ final class WorkplaceGoal extends AboardGoal {
 
     private float yawTo(Vec3 point) {
         return (float) (Mth.atan2(point.z - this.mob.getZ(), point.x - this.mob.getX()) * Mth.RAD_TO_DEG) - 90.0F;
-    }
-
-    /** Visiting something of the trade, or with a block of it within reach whatever the reason to be there. */
-    boolean isBesideWork() {
-        if (this.arrived) {
-            return true;
-        }
-        Deck deck = new Deck(this.ship(), this.mob);
-        return !this.workBlocks(deck, deck.cellOf(this.mob), WORK_REACH, WORK_REACH).isEmpty();
     }
 
     /** What the hands do at the block being visited, or null while the villager is not facing one. */

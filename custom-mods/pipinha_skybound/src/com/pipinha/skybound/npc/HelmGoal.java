@@ -15,8 +15,8 @@ import org.slf4j.Logger;
 
 /**
  * Haruna's place on a contraption with a helm: in front of it, facing it, as if she were steering. It comes before
- * anything else she does aboard, open edge included. She does not go to a helm with a player beside it, but once there
- * she stays, unless the player stops in her very place: see GiveWayGoal.
+ * anything else she does aboard, open edge included. She does not go to a helm with a player beside it, and leaves
+ * it to a player who stops there: see GiveWayGoal.
  */
 final class HelmGoal extends AboardGoal {
     private static final Logger LOGGER = LogUtils.getLogger();
@@ -24,7 +24,6 @@ final class HelmGoal extends AboardGoal {
     private static final String PLAYER_NEAR = "the helm is left to a player";
     private static final int SEARCH_INTERVAL_TICKS = 40;
     private static final int GIVE_UP_TICKS = 200;
-    private static final double BESIDE = 2.5;
     private static final double NEAR = 1.2;
     private static final double CENTERED = 0.25;
 
@@ -60,18 +59,6 @@ final class HelmGoal extends AboardGoal {
         return HARUNA.equals(NpcsAboard.villagerId(this.mob));
     }
 
-    /** Haruna in the place of the pilot or right beside it. */
-    boolean isBesideHelm() {
-        SubLevel ship = this.isHaruna() ? this.ship() : null;
-        if (ship == null) {
-            return false;
-        }
-        Deck deck = new Deck(ship, this.mob);
-        BlockPos cell = deck.cellOf(this.mob);
-        return deck.helms().stream().map(deck::pilotSpot)
-                .anyMatch(pilotSpot -> pilotSpot != null && pilotSpot.closerThan(cell, BESIDE));
-    }
-
     private boolean findHelm(SubLevel ship) {
         Deck deck = new Deck(ship, this.mob);
         BlockPos cell = deck.cellOf(this.mob);
@@ -85,7 +72,7 @@ final class HelmGoal extends AboardGoal {
                 continue;
             }
             boolean arrived = pilotSpot.equals(cell);
-            // At the helm already, a player beside her does not matter.
+            // At the helm already, who only passes by does not matter: GiveWayGoal tells who stopped.
             if (!arrived && this.space.isPlayerNear(deck, Vec3.atBottomCenterOf(pilotSpot))) {
                 this.space.avoid(ship, Vec3.atBottomCenterOf(pilotSpot));
             }

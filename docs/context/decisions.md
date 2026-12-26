@@ -1351,9 +1351,9 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 #### 2026-12-25: moradores respeitam o espaço do jogador e passeiam mais (pedido do dono)
 - **Pedido**: a regra da Haruna de dar lugar ao jogador vale para todo NPC, com 2 blocos em vez de 5; depois de algum tempo disputando o espaço, o NPC sai e evita a área por 10 segundos. Ninguém precisa encarar a bancada o tempo todo, menos a Haruna no leme de uma contraption.
 - **Espaço** (`pipinha_skybound`, `GiveWayGoal`): jogador parado a até 2 blocos e o NPC sai na hora; quem só passa andando não dispara. Parado é 5 ticks (0,25 s) sem sair de 0,25 bloco, medido em relação ao convés na contraption. A área fica proibida para todos os destinos dele até passar 10 segundos sem jogador nela. Os 3 segundos de espera não valem: o dono recusou duas vezes.
-- **Ponto de interesse** (pedido do dono, mesmo dia): em visita ao ofício, com um bloco dele a até 2 blocos, ou no leme (Haruna), o NPC não sai do lugar.
+- **Ponto de interesse** (pedido do dono, mesmo dia): em visita ao ofício, com um bloco dele a até 2 blocos, ou no leme (Haruna), o NPC não sai do lugar. **Revogado em 2026-12-26.**
 - **Diálogo e loja**: com uma tela aberta a até 5 blocos, a regra não existe; se ele já estava saindo, para. A contagem recomeça ao fechar.
-- **Haruna**: no leme ela fica, mesmo com jogador ao lado (dentro dela, sai: ver 2026-12-26). Se o jogador já está no leme quando ela decide ir, ela não vai até lá.
+- **Haruna**: no leme ela fica, mesmo com jogador ao lado (revogado em 2026-12-26: com jogador parado a até 2 blocos, ela sai). Se o jogador já está no leme quando ela decide ir, ela não vai até lá.
 - **Ofício** (`WorkplaceGoal`): visita de 10 a 25 segundos, encarando o bloco, e passeio livre de 45 a 120 segundos. Substitui a regra "perto de bloco do ofício sempre olha para ele", do mesmo dia.
 - **Verificação**: jar compilado. Não visto no jogo; log `[npcsAboard] <nome>: giving way to a player at <posição>`.
 - **Reverter**: tempos e distâncias são constantes no topo de `GiveWayGoal.java` e `WorkplaceGoal.java`.
@@ -1472,5 +1472,6 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Relato**: parado dentro da Haruna no timão, ela não saiu. O log confirma: às 11:27:31 "at the helm" e nenhum "giving way" dela.
 - **Causa**: a exceção do ponto de interesse (2026-12-25) valia a qualquer distância, até com um dentro do outro.
 - **Decisão** (`pipinha_skybound`, `GiveWayGoal`): parado a até 0,75 bloco do centro do morador (`SAME_PLACE`), a exceção do timão e do ofício não vale, para todos os moradores. Ao lado, ele continua no lugar. Com diálogo ou loja aberta, nada muda.
+- **Ajuste (mesmo dia, pedido do dono)**: o raio passou de 0,75 para 2 blocos, igual ao da regra geral. A exceção do timão e do ofício deixou de existir e o código dela saiu (`SAME_PLACE`, `isBesideWork`, `isBesideHelm`). Só diálogo ou loja aberta segura o morador.
 - **Verificação**: jar compilado. Não visto no jogo; log `[npcsAboard] Haruna: giving way to a player at <posição>`.
-- **Reverter**: tirar a condição com `SAME_PLACE` do `watch` e recompilar.
+- **Reverter**: pelo git (o commit `caf6a86ba` tem a versão com 0,75) e recompilar.

@@ -1,0 +1,204 @@
+{
+  "sources": [
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/health/bud_full",
+      "sprite": "colorfulhearts:heart/health/full_13471416"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/health/bud_full",
+      "sprite": "colorfulhearts:heart/health/hardcore_full_13471416"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/health/bud_full_blinking",
+      "sprite": "colorfulhearts:heart/health/full_blinking_13471416"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/health/bud_full_blinking",
+      "sprite": "colorfulhearts:heart/health/hardcore_full_blinking_13471416"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/health/bud_half",
+      "sprite": "colorfulhearts:heart/health/half_13471416"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/health/bud_half",
+      "sprite": "colorfulhearts:heart/health/hardcore_half_13471416"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/health/bud_half_blinking",
+      "sprite": "colorfulhearts:heart/health/half_blinking_13471416"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/health/bud_half_blinking",
+      "sprite": "colorfulhearts:heart/health/hardcore_half_blinking_13471416"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/bud_full",
+      "sprite": "colorfulhearts:heart/absorbing/full_15191130"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/bud_full",
+      "sprite": "colorfulhearts:heart/absorbing/hardcore_full_15191130"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/bud_full_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/full_blinking_15191130"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/bud_full_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/hardcore_full_blinking_15191130"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/bud_half",
+      "sprite": "colorfulhearts:heart/absorbing/half_15191130"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/bud_half",
+      "sprite": "colorfulhearts:heart/absorbing/hardcore_half_15191130"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/bud_half_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/half_blinking_15191130"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/bud_half_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/hardcore_half_blinking_15191130"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/poisoned/bud_full",
+      "sprite": "colorfulhearts:heart/absorbing/poisoned/full_10529350"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/poisoned/bud_full",
+      "sprite": "colorfulhearts:heart/absorbing/poisoned/hardcore_full_10529350"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/poisoned/bud_full_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/poisoned/full_blinking_10529350"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/poisoned/bud_full_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/poisoned/hardcore_full_blinking_10529350"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/poisoned/bud_half",
+      "sprite": "colorfulhearts:heart/absorbing/poisoned/half_10529350"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/poisoned/bud_half",
+      "sprite": "colorfulhearts:heart/absorbing/poisoned/hardcore_half_10529350"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/poisoned/bud_half_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/poisoned/half_blinking_10529350"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/poisoned/bud_half_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/poisoned/hardcore_half_blinking_10529350"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/withered/bud_full",
+      "sprite": "colorfulhearts:heart/absorbing/withered/full_7890010"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/withered/bud_full",
+      "sprite": "colorfulhearts:heart/absorbing/withered/hardcore_full_7890010"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/withered/bud_full_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/withered/full_blinking_7890010"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/withered/bud_full_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/withered/hardcore_full_blinking_7890010"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/withered/bud_half",
+      "sprite": "colorfulhearts:heart/absorbing/withered/half_7890010"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/withered/bud_half",
+      "sprite": "colorfulhearts:heart/absorbing/withered/hardcore_half_7890010"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/withered/bud_half_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/withered/half_blinking_7890010"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/withered/bud_half_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/withered/hardcore_half_blinking_7890010"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/frozen/bud_full",
+      "sprite": "colorfulhearts:heart/absorbing/frozen/full_8244715"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/frozen/bud_full",
+      "sprite": "colorfulhearts:heart/absorbing/frozen/hardcore_full_8244715"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/frozen/bud_full_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/frozen/full_blinking_8244715"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/frozen/bud_full_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/frozen/hardcore_full_blinking_8244715"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/frozen/bud_half",
+      "sprite": "colorfulhearts:heart/absorbing/frozen/half_8244715"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/frozen/bud_half",
+      "sprite": "colorfulhearts:heart/absorbing/frozen/hardcore_half_8244715"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/frozen/bud_half_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/frozen/half_blinking_8244715"
+    },
+    {
+      "type": "single",
+      "resource": "colorfulhearts:heart/absorbing/frozen/bud_half_blinking",
+      "sprite": "colorfulhearts:heart/absorbing/frozen/hardcore_half_blinking_8244715"
+    }
+  ]
+}

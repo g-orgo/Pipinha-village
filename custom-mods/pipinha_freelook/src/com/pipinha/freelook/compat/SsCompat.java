@@ -1,6 +1,8 @@
 package com.pipinha.freelook.compat;
 
+import com.github.exopandora.shouldersurfing.client.InputHandler;
 import com.github.exopandora.shouldersurfing.client.ShoulderSurfing;
+import net.minecraft.client.KeyMapping;
 import net.neoforged.fml.ModList;
 
 /**
@@ -24,5 +26,10 @@ public final class SsCompat {
 
     public static boolean isFreeLooking() {
         return isLoaded() && ShoulderSurfing.getInstance().isFreeLooking();
+    }
+
+    /** The key that switches between first person and the shoulder camera. Only call when the mod is loaded. */
+    public static KeyMapping toggleFirstPersonKey() {
+        return InputHandler.TOGGLE_FIRST_PERSON;
     }
 }

@@ -19,7 +19,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 /**
- * Draws Curios clothing (head, body, feet) as an extra layer after the regular armor, and marks the
+ * Draws Curios clothing (head, body, legs, feet) as an extra layer after the regular armor, and marks the
  * armor pass so Simple Hats stops hiding the helmet (see CuriosArmorLayer).
  */
 @Mixin(HumanoidArmorLayer.class)
@@ -56,18 +56,23 @@ public abstract class HumanoidArmorLayerMixin {
             LivingEntity entity, float limbSwing, float limbSwingAmount, float partialTick, float ageInTicks,
             float netHeadYaw, float headPitch, CallbackInfo ci) {
         try {
-            for (int s = 0; s < CuriosArmorLayer.CURIO_SLOTS.length; s++) {
-                EquipmentSlot slot = CuriosArmorLayer.ARMOR_SLOTS[s];
-                List<ItemStack> pieces = CuriosArmorLayer.visiblePieces(entity, CuriosArmorLayer.CURIO_SLOTS[s], slot);
+            for (EquipmentSlot slot : CuriosArmorLayer.ARMOR_SLOTS) {
+                List<ItemStack> pieces = CuriosArmorLayer.visiblePieces(entity, slot);
+                int index = 0;
                 // The piece worn in the regular slot (or its Cosmetic Armor look) keeps the vanilla model.
                 int layer = entity.getItemBySlot(slot).isEmpty() ? 0 : 1;
                 for (ItemStack piece : pieces) {
-                    HumanoidModel model = layer == 0 ? getArmorModel(slot) : CuriosArmorLayer.layerModel(layer);
+                    HumanoidModel model = layer == 0 ? getArmorModel(slot) : CuriosArmorLayer.layerModel(slot, layer);
+                    float scale = slot == EquipmentSlot.HEAD ? CuriosArmorLayer.headScale(index) : 1.0F;
+                    poseStack.pushPose();
+                    poseStack.scale(scale, scale, scale);
                     CuriosArmorLayer.setOverride(entity, slot, piece);
                     renderArmorPiece(poseStack, buffer, entity, slot, light, model, limbSwing, limbSwingAmount,
                             partialTick, ageInTicks, netHeadYaw, headPitch);
                     CuriosArmorLayer.clearOverride();
+                    poseStack.popPose();
                     layer++;
+                    index++;
                 }
             }
         } finally {

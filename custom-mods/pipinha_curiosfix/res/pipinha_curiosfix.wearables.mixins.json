@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.curiosfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ConductorCapLayerMixin",
+    "FurCloakItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

@@ -632,6 +632,364 @@ global.husbandryForagingDefinitions = [
       },
     ],
   },
+  {
+    animal: "minecraft:cow",
+    forages: [
+      {
+        item: "farm_and_charm:fertilizer",
+        countMult: 2,
+        chance: 0.5,
+        minHearts: 4,
+        hasQuality: false,
+      },
+      {
+        item: "farm_and_charm:fertilizer",
+        countMult: 4,
+        chance: 0.5,
+        minHearts: 8,
+        hasQuality: false,
+      },
+    ],
+  },
+  {
+    animal: "minecraft:goat",
+    forages: [
+      {
+        item: "minecraft:amethyst_shard",
+        countMult: 2,
+        chance: 0.3,
+        minHearts: 5,
+        hasQuality: false,
+      },
+      {
+        item: "minecraft:amethyst_shard",
+        countMult: 4,
+        chance: 0.3,
+        minHearts: 9,
+        hasQuality: false,
+      },
+    ],
+  },
+  {
+    animal: "meadow:water_buffalo",
+    forages: [
+      {
+        item: "meadow:alpine_salt",
+        countMult: 2,
+        chance: 0.4,
+        minHearts: 4,
+        hasQuality: false,
+      },
+      {
+        item: "meadow:alpine_salt",
+        countMult: 4,
+        chance: 0.4,
+        minHearts: 8,
+        hasQuality: false,
+      },
+    ],
+  },
+  {
+    animal: "meadow:wooly_cow",
+    forages: [
+      {
+        item: "society:fine_wool",
+        countMult: 1,
+        chance: 0.25,
+        minHearts: 4,
+        hasQuality: true,
+      },
+    ],
+  },
+  {
+    animal: "wildernature:bison",
+    forages: [
+      {
+        item: "society:fine_wool",
+        countMult: 1,
+        chance: 0.2,
+        minHearts: 5,
+        hasQuality: true,
+      },
+      {
+        item: "minecraft:leather",
+        countMult: 3,
+        chance: 0.3,
+        minHearts: 7,
+        hasQuality: false,
+      },
+    ],
+  },
+  {
+    animal: "etcetera:chapple",
+    forages: [
+      {
+        item: "minecraft:apple",
+        countMult: 2,
+        chance: 0.5,
+        minHearts: 3,
+        hasQuality: false,
+      },
+      {
+        item: "minecraft:golden_apple",
+        countMult: 1,
+        chance: 0.1,
+        minHearts: 9,
+        hasQuality: false,
+      },
+    ],
+  },
+  // Daily finds of the pets that are not farm animals (global.petTraits.dailyFinds): only a tamed one,
+  // on the first petting of the day. More hearts unlock more rolls.
+  {
+    animal: "hearthandharvest:crow",
+    forages: [
+      {
+        item: "minecraft:gold_nugget",
+        countMult: 3,
+        chance: 0.5,
+        minHearts: 5,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+      {
+        item: "minecraft:gold_nugget",
+        countMult: 6,
+        chance: 0.5,
+        minHearts: 8,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+      {
+        item: "minecraft:emerald",
+        countMult: 1,
+        chance: 0.2,
+        minHearts: 10,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+    ],
+  },
+  {
+    animal: "minecraft:bee",
+    forages: [
+      {
+        item: "minecraft:honeycomb",
+        countMult: 2,
+        chance: 0.5,
+        minHearts: 5,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+      {
+        item: "minecraft:honey_bottle",
+        countMult: 1,
+        chance: 0.5,
+        minHearts: 8,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+    ],
+  },
+  {
+    animal: "minecraft:fox",
+    forages: [
+      {
+        item: "minecraft:sweet_berries",
+        countMult: 4,
+        chance: 0.5,
+        minHearts: 5,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+      {
+        item: "minecraft:rabbit_hide",
+        countMult: 2,
+        chance: 0.4,
+        minHearts: 7,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+      {
+        item: "minecraft:rabbit_foot",
+        countMult: 1,
+        chance: 0.15,
+        minHearts: 10,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+    ],
+  },
+  {
+    animal: "minecraft:armadillo",
+    forages: [
+      {
+        item: "minecraft:armadillo_scute",
+        countMult: 1,
+        chance: 0.5,
+        minHearts: 5,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+      {
+        item: "minecraft:armadillo_scute",
+        countMult: 2,
+        chance: 0.5,
+        minHearts: 9,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+    ],
+  },
+  {
+    animal: "wildernature:hedgehog",
+    forages: [
+      {
+        itemPool: ["minecraft:brown_mushroom", "minecraft:red_mushroom"],
+        countMult: 2,
+        chance: 0.5,
+        minHearts: 5,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+    ],
+  },
+  {
+    animal: "wildernature:beaver",
+    forages: [
+      {
+        itemPool: ["minecraft:oak_log", "minecraft:birch_log", "minecraft:spruce_log"],
+        countMult: 4,
+        chance: 0.6,
+        minHearts: 5,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+    ],
+  },
+  {
+    animal: "crittersandcompanions:otter",
+    forages: [
+      {
+        item: "crittersandcompanions:clam",
+        countMult: 1,
+        chance: 0.5,
+        minHearts: 5,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+      {
+        item: "crabbersdelight:pearl",
+        countMult: 1,
+        chance: 0.25,
+        minHearts: 9,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+    ],
+  },
+  {
+    animal: "crittersandcompanions:stick_bug",
+    forages: [
+      {
+        item: "minecraft:stick",
+        countMult: 8,
+        chance: 0.6,
+        minHearts: 5,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+      {
+        item: "minecraft:apple",
+        countMult: 2,
+        chance: 0.4,
+        minHearts: 8,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+    ],
+  },
+  {
+    animal: "crittersandcompanions:leaf_insect",
+    forages: [
+      {
+        itemPool: ["minecraft:oak_sapling", "minecraft:birch_sapling", "minecraft:cherry_sapling"],
+        countMult: 2,
+        chance: 0.5,
+        minHearts: 5,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+    ],
+  },
+  {
+    animal: "faunaandorchestra:butterfly",
+    forages: [
+      {
+        itemPool: ["minecraft:poppy", "minecraft:dandelion", "minecraft:cornflower", "minecraft:allium"],
+        countMult: 3,
+        chance: 0.6,
+        minHearts: 5,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+    ],
+  },
+  {
+    animal: "youkaishomecoming:boar",
+    forages: [
+      {
+        item: "society:truffle",
+        countMult: 1,
+        chance: 0.3,
+        minHearts: 5,
+        hasQuality: true,
+        tamedOnly: true,
+      },
+    ],
+  },
+  {
+    animal: "youkaishomecoming:crab",
+    forages: [
+      {
+        item: "minecraft:clay_ball",
+        countMult: 4,
+        chance: 0.6,
+        minHearts: 5,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+      {
+        item: "minecraft:nautilus_shell",
+        countMult: 1,
+        chance: 0.15,
+        minHearts: 9,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+    ],
+  },
+  {
+    animal: "crabbersdelight:crab",
+    forages: [
+      {
+        item: "crabbersdelight:clam",
+        countMult: 1,
+        chance: 0.5,
+        minHearts: 5,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+      {
+        item: "crabbersdelight:pearl",
+        countMult: 1,
+        chance: 0.25,
+        minHearts: 8,
+        hasQuality: false,
+        tamedOnly: true,
+      },
+    ],
+  },
 ];
 
 const cowMilk = { sm: "society:milk", lg: "society:large_milk" };

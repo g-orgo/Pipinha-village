@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.pipinha.freelook.mixin.freecam",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "FreeCameraMixin",
+    "GameRendererMixin",
+    "MinecraftMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

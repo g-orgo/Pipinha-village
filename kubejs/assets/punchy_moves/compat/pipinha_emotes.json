@@ -1,0 +1,79 @@
+{
+  "format_version": 2,
+  "emotes": {
+    "entries": [
+      {
+        "id": "quark_no",
+        "display_name": "No",
+        "animation": "pipinha_emote_no",
+        "face": "determined"
+      },
+      {
+        "id": "quark_yes",
+        "display_name": "Yes",
+        "animation": "pipinha_emote_yes",
+        "face": "happy"
+      },
+      {
+        "id": "quark_wave",
+        "display_name": "Wave",
+        "animation": "pipinha_emote_wave",
+        "face": "happy"
+      },
+      {
+        "id": "quark_salute",
+        "display_name": "Salute",
+        "animation": "pipinha_emote_salute",
+        "face": "determined"
+      },
+      {
+        "id": "quark_cheer",
+        "display_name": "Cheer",
+        "animation": "pipinha_emote_cheer",
+        "face": "excited"
+      },
+      {
+        "id": "quark_clap",
+        "display_name": "Clap",
+        "animation": "pipinha_emote_clap",
+        "face": "joyful"
+      },
+      {
+        "id": "quark_think",
+        "display_name": "Think",
+        "animation": "pipinha_emote_think",
+        "face": "curious"
+      },
+      {
+        "id": "quark_point",
+        "display_name": "Point",
+        "animation": "pipinha_emote_point",
+        "face": "determined"
+      },
+      {
+        "id": "quark_shrug",
+        "display_name": "Shrug",
+        "animation": "pipinha_emote_shrug",
+        "face": "bored"
+      },
+      {
+        "id": "quark_headbang",
+        "display_name": "Headbang",
+        "animation": "pipinha_emote_headbang",
+        "face": "excited"
+      },
+      {
+        "id": "quark_weep",
+        "display_name": "Weep",
+        "animation": "pipinha_emote_weep",
+        "face": "crying"
+      },
+      {
+        "id": "quark_facepalm",
+        "display_name": "Facepalm",
+        "animation": "pipinha_emote_facepalm",
+        "face": "shut"
+      }
+    ]
+  }
+}

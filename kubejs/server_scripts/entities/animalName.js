@@ -11,7 +11,7 @@ ItemEvents.entityInteracted((e) => {
   if (hand == "MAIN_HAND") {
     const data = target.persistentData;
     if (item === "minecraft:name_tag" && item.has(DataComponents.CUSTOM_NAME) && !target.customName) {
-      data.affection = (data.affection || 0) + (player.stages.has("no_name_for_the_sheep") ? 200 : 100);
+      data.putInt("affection", data.getInt("affection") + (player.stages.has("no_name_for_the_sheep") ? 200 : 100));
       server.runCommandSilent(
         `playsound minecraft:entity.allay.item_given block @a ${player.x} ${player.y} ${player.z}`
       );

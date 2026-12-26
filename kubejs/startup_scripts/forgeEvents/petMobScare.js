@@ -5,7 +5,8 @@ console.info("[SOCIETY] petMobScare.js loaded");
 // Pack: every dog of the pack scares skeletons (wither skeletons, strays and bogged
 // included) and cats scare creepers, within 6 blocks plus 2 blocks per heart from
 // 5 hearts on: 8 blocks at 5 hearts, 18 blocks at 10 hearts.
-// It is the same AvoidEntityGoal vanilla uses, added to each skeleton and creeper
+// Lions scare zombies (husks and drowned included) and ocelots scare creepers, with the same radius.
+// It is the same AvoidEntityGoal vanilla uses, added to each skeleton, creeper and zombie
 // when it joins a server level. The quest chapter "Companheiros" documents these numbers.
 (function () {
   const $AvoidEntityGoal = Java.loadClass("net.minecraft.world.entity.ai.goal.AvoidEntityGoal");
@@ -13,6 +14,7 @@ console.info("[SOCIETY] petMobScare.js loaded");
   const $LivingEntity = Java.loadClass("net.minecraft.world.entity.LivingEntity");
   const $AbstractSkeleton = Java.loadClass("net.minecraft.world.entity.monster.AbstractSkeleton");
   const $Creeper = Java.loadClass("net.minecraft.world.entity.monster.Creeper");
+  const $Zombie = Java.loadClass("net.minecraft.world.entity.monster.Zombie");
   const $WeakHashMap = Java.loadClass("java.util.WeakHashMap");
   const $JoinEvent = Java.loadClass("net.neoforged.neoforge.event.entity.EntityJoinLevelEvent");
 
@@ -27,7 +29,8 @@ console.info("[SOCIETY] petMobScare.js loaded");
   const SPRINT_SPEED = 1.2;
 
   const DOG_TYPES = ["minecraft:wolf", "quark:shiba", "quark:foxhound", "wildernature:dog"];
-  const CAT_TYPES = ["minecraft:cat"];
+  const CAT_TYPES = ["minecraft:cat", "minecraft:ocelot"];
+  const LION_TYPES = ["wildernature:lion", "wildernature:lioness"];
 
   // Mobs that already got the goal in this session; weak keys, so unloaded mobs are dropped.
   const handled = new $WeakHashMap();
@@ -76,6 +79,7 @@ console.info("[SOCIETY] petMobScare.js loaded");
       entity = e.getEntity();
       if (entity instanceof $AbstractSkeleton) types = DOG_TYPES;
       else if (entity instanceof $Creeper) types = CAT_TYPES;
+      else if (entity instanceof $Zombie) types = LION_TYPES;
       else return;
       if (handled.containsKey(entity)) return;
       handled.put(entity, true);

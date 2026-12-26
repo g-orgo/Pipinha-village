@@ -6,13 +6,17 @@ license="All Rights Reserved"
 modId="pipinha_freelook"
 version="1.0.0"
 displayName="Pipinha's Village Free Look"
-description="Client-only free look while riding: hold the Free Look key to look around with the camera while the player keeps the original heading, aim and crosshair."
+description="Client-only free look while riding: hold the Free Look key to look around with the camera while the player keeps the original heading, aim and crosshair. Also makes the Freecam camera behave like spectator mode: no HUD, no sounds and no collision."
 
 [[mixins]]
 config="pipinha_freelook.mixins.json"
 
 [[mixins]]
 config="pipinha_freelook.shouldersurfing.mixins.json"
+
+[[mixins]]
+config="pipinha_freelook.freecam.mixins.json"
+requiredMods=["freecam"]
 
 [[dependencies.pipinha_freelook]]
 modId="neoforge"
@@ -32,5 +36,19 @@ side="CLIENT"
 modId="shouldersurfing"
 type="optional"
 versionRange="[1.21.1-5.3,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.pipinha_freelook]]
+modId="freecam"
+type="optional"
+versionRange="[1.2,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.pipinha_freelook]]
+modId="parcool"
+type="optional"
+versionRange="[4.0,)"
 ordering="AFTER"
 side="CLIENT"

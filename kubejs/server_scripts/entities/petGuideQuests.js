@@ -146,6 +146,8 @@ console.info("[SOCIETY] petGuideQuests.js loaded");
       done = String(player.persistentData.getString(DONE_KEY));
       if (done.split("|").indexOf(questId) !== -1) return;
       type = String(target.type);
+      // Petting an animal that only an item tames is not enough: its box says how to tame it.
+      if (global.petTaming && global.petTaming.needsItem(target) && !ownedBy(target, player)) return;
       if (!INTERACT_ONLY[type] && target.persistentData.getInt("affection") <= 0 && !ownedBy(target, player)) return;
       server.runCommandSilent(`ftbquests change_progress ${player.username} complete ${questId}`);
       console.info("[SOCIETY] petGuideQuests: " + player.username + " completed " + questId + " (" + type + ")");

@@ -24,11 +24,12 @@ public record CurioTakePayload(String slotId, int index) implements CustomPacket
         return TYPE;
     }
 
-    /** Registers both wheel payloads. */
+    /** Registers the wheel payloads. */
     public static void register(RegisterPayloadHandlersEvent event) {
         event.registrar("1")
                 .playToServer(TYPE, STREAM_CODEC, CurioTakePayload::handle)
-                .playToServer(CurioReturnPayload.TYPE, CurioReturnPayload.STREAM_CODEC, CurioReturnPayload::handle);
+                .playToServer(CurioReturnPayload.TYPE, CurioReturnPayload.STREAM_CODEC, CurioReturnPayload::handle)
+                .playToServer(HorseWhistlePayload.TYPE, HorseWhistlePayload.STREAM_CODEC, HorseWhistlePayload::handle);
     }
 
     /** Runs on the server thread (the registrar default). */

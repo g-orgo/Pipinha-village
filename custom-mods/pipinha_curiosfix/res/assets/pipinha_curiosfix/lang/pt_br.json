@@ -3,6 +3,22 @@
   "key.pipinha_curiosfix.curio_wheel": "Roda do Curios (segurar, a pé)",
   "curios.identifier.tools": "Ferramentas",
   "gui.pipinha_curiosfix.wheel.page": "%s/%s (role para trocar de página)",
+  "gui.pipinha_curiosfix.wheel.hint": "Solte %s: escolher | Clique direito: sair",
   "gui.pipinha_curiosfix.wheel.return": "Devolver itens aos slots do Curios",
-  "message.pipinha_curiosfix.wheel.slot_taken": "Este slot da hotbar está ocupado. Escolha um vazio"
+  "message.pipinha_curiosfix.wheel.slot_taken": "Este slot da hotbar está ocupado. Escolha um vazio",
+  "gui.pipinha_curiosfix.wheel.horse_whistle": "Assoviar (chama o cavalo)",
+  "gui.pipinha_curiosfix.wheel.pet.follow": "Seguir",
+  "gui.pipinha_curiosfix.wheel.pet.wander": "Passear",
+  "gui.pipinha_curiosfix.wheel.pet.stay": "Ficar parado",
+  "gui.pipinha_curiosfix.wheel.pet.attack": "Atacar alvo",
+  "gui.pipinha_curiosfix.wheel.pet.whistle": "Assoviar",
+  "gui.pipinha_curiosfix.wheel.pet.hint": "Solte %s e o botão: escolher | Clique direito: sair",
+  "subtitles.pipinha_curiosfix.whistle": "Assovio",
+  "gui.pipinha_curiosfix.wheel.pet.health": "Vida",
+  "gui.pipinha_curiosfix.wheel.pet.affection": "Afeição: %s/10",
+  "gui.pipinha_curiosfix.wheel.aim_hint": "Clique esquerdo: atacar | Clique direito: sair",
+  "message.pipinha_curiosfix.wheel.no_target": "Nenhum mob selvagem na mira a até %s blocos",
+  "message.pipinha_curiosfix.whistle.no_horse": "Você ainda não tem um cavalo para chamar",
+  "message.pipinha_curiosfix.whistle.not_found": "Sem resposta... seu cavalo não ouviu o assovio",
+  "message.pipinha_curiosfix.whistle.ridden": "Outra pessoa está montada no seu cavalo"
 }

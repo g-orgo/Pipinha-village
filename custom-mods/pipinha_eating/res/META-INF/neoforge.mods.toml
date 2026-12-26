@@ -7,10 +7,13 @@ modId="pipinha_eating"
 version="1.0.0"
 displayName="Pipinha's Village Eating"
 displayTest="IGNORE_ALL_VERSION"
-description="Third person eating and drinking animations, and hotbar switching while a food is being eaten."
+description="Third person eating and drinking animations, and hotbar switching while a food is being eaten. Chat emotes shared with the emote menu."
 
 [[mixins]]
 config="pipinha_eating.mixins.json"
+
+[[mixins]]
+config="pipinha_eating.emotes.mixins.json"
 
 [[dependencies.pipinha_eating]]
 modId="neoforge"

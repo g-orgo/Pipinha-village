@@ -5,9 +5,12 @@ import com.pipinha.curiosfix.client.QuarkButtonsOnTop;
 import com.pipinha.curiosfix.client.TrashSlotCompat;
 import com.pipinha.curiosfix.client.TrashSlotDiagnostics;
 import com.pipinha.curiosfix.client.wheel.CurioWheelEvents;
+import com.pipinha.curiosfix.client.wheel.PetWheelEvents;
 import com.pipinha.curiosfix.wheel.CurioTakePayload;
 import com.pipinha.curiosfix.wheel.HandLinks;
+import com.pipinha.curiosfix.wheel.HorseWhistle;
 import com.pipinha.curiosfix.wheel.ToolSlots;
+import com.pipinha.curiosfix.wheel.WheelSounds;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
@@ -22,11 +25,17 @@ public class CuriosFix {
     public CuriosFix(IEventBus modBus) {
         modBus.addListener(CurioTakePayload::register);
         HandLinks.register(modBus);
+        WheelSounds.register(modBus);
         NeoForge.EVENT_BUS.register(ToolSlots.class);
         NeoForge.EVENT_BUS.register(HandLinks.class);
+        NeoForge.EVENT_BUS.register(HorseWhistle.class);
         if (FMLEnvironment.dist == Dist.CLIENT) {
             modBus.addListener(CurioWheelEvents::registerKey);
             NeoForge.EVENT_BUS.register(CurioWheelEvents.class);
+            // The pet orders run in the pack's KubeJS scripts, over Redomesticate pets.
+            if (ModList.get().isLoaded("redomesticate") && ModList.get().isLoaded("kubejs")) {
+                NeoForge.EVENT_BUS.register(PetWheelEvents.class);
+            }
             modBus.addListener(this::onClientSetup);
         }
     }

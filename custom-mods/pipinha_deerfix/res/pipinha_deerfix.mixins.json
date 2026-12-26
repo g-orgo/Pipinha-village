@@ -5,9 +5,18 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "AvoidEntityGoalAccessor",
+    "BisonEntityMixin",
+    "CassowaryEntityMixin",
     "DeerAvoidEntityGoalMixin",
     "DeerEntityMixin",
-    "DeerFollowLeaderGoalMixin"
+    "DeerFollowLeaderGoalMixin",
+    "ElephantEntityMixin",
+    "ElephantReturnGoalMixin",
+    "FollowOwner2GoalMixin",
+    "FollowOwnerGoalMixin",
+    "HippoEntityMixin",
+    "LionEntityMixin",
+    "LionReturnGoalMixin"
   ],
   "injectors": {
     "defaultRequire": 1

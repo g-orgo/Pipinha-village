@@ -99,25 +99,29 @@ public final class HandLinks {
         return false;
     }
 
-    /** Shows one Curios item in the selected hotbar slot, which must be empty. */
+    /** Shows one Curios item in the selected hotbar slot, which must be empty or already show another one. */
     static void take(Player player, String slotId, int index) {
         reconcile(player);
         IDynamicStackHandler stacks = find(player, slotId, index);
-        if (stacks == null || stacks.getStackInSlot(index).isEmpty() || isLinked(player, slotId, index)) {
+        if (stacks == null || ClothingSlots.contains(slotId) || stacks.getStackInSlot(index).isEmpty() || isLinked(player, slotId, index)) {
             return;
         }
         Inventory inventory = player.getInventory();
         int hotbar = inventory.selected;
-        if (!inventory.getItem(hotbar).isEmpty()) {
+        List<Link> links = new ArrayList<>(player.getData(LINKS));
+        // A linked item is also in its Curios slot, so it can be replaced. Without that slot the hotbar has the only copy.
+        boolean replaced = links.removeIf(link -> link.hotbar() == hotbar
+                && find(player, link.slotId(), link.index()) != null);
+        if (!replaced && !inventory.getItem(hotbar).isEmpty()) {
             player.displayClientMessage(Component.translatable("message.pipinha_curiosfix.wheel.slot_taken"), true);
             return;
         }
         ItemStack stack = stacks.getStackInSlot(index);
         inventory.setItem(hotbar, stack);
         player.getData(SHARED)[hotbar] = stack;
-        List<Link> links = new ArrayList<>(player.getData(LINKS));
         links.add(new Link(hotbar, slotId, index));
         player.setData(LINKS, List.copyOf(links));
+        LOGGER.info("[CuriosFix/Wheel] took {}[{}] into hotbar {} replaced={}", slotId, index, hotbar, replaced);
     }
 
     /** Frees every linked hotbar slot. The items are already in their Curios slots. */

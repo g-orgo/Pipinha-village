@@ -4,7 +4,8 @@
   "package": "com.pipinha.curiosfix.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "SimpleHatsCuriosCompatMixin"
+    "SimpleHatsCuriosCompatMixin",
+    "SimpleHatsHatLayerMixin"
   ],
   "injectors": {
     "defaultRequire": 0

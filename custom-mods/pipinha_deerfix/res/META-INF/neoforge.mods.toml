@@ -6,7 +6,7 @@ license="All Rights Reserved"
 modId="pipinha_deerfix"
 version="1.0.0"
 displayName="Pipinha's Village Tame Deer"
-description="Tamed Wilder Nature deer (husbandry affection, or born from a tamed parent) no longer flee from players nor join herd panics. Wild deer keep their behaviour."
+description="Tamed Wilder Nature deer (husbandry affection, or born from a tamed parent) no longer flee from players nor join herd panics. Wild deer keep their behaviour. Tamed lions, elephants, bison, hippos and cassowaries no longer treat players as a threat nor walk back to their group, and the warning calls of lions and cassowaries have an interval."
 
 [[mixins]]
 config="pipinha_deerfix.mixins.json"
@@ -36,5 +36,12 @@ side="BOTH"
 modId="kubejs"
 type="required"
 versionRange="[2101.7,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.pipinha_deerfix]]
+modId="redomesticate"
+type="required"
+versionRange="[2,)"
 ordering="AFTER"
 side="BOTH"

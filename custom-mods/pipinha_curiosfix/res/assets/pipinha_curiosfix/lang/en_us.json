@@ -3,6 +3,22 @@
   "key.pipinha_curiosfix.curio_wheel": "Curios Wheel (hold, on foot)",
   "curios.identifier.tools": "Tools",
   "gui.pipinha_curiosfix.wheel.page": "%s/%s (scroll to change page)",
+  "gui.pipinha_curiosfix.wheel.hint": "Release %s: choose | Right click: exit",
   "gui.pipinha_curiosfix.wheel.return": "Return items to their Curios slots",
-  "message.pipinha_curiosfix.wheel.slot_taken": "This hotbar slot is taken. Pick an empty one"
+  "message.pipinha_curiosfix.wheel.slot_taken": "This hotbar slot is taken. Pick an empty one",
+  "gui.pipinha_curiosfix.wheel.horse_whistle": "Whistle (calls your horse)",
+  "gui.pipinha_curiosfix.wheel.pet.follow": "Follow",
+  "gui.pipinha_curiosfix.wheel.pet.wander": "Wander",
+  "gui.pipinha_curiosfix.wheel.pet.stay": "Stay still",
+  "gui.pipinha_curiosfix.wheel.pet.attack": "Attack target",
+  "gui.pipinha_curiosfix.wheel.pet.whistle": "Whistle",
+  "gui.pipinha_curiosfix.wheel.pet.hint": "Release %s and the button: choose | Right click: exit",
+  "subtitles.pipinha_curiosfix.whistle": "Whistle",
+  "gui.pipinha_curiosfix.wheel.pet.health": "Health",
+  "gui.pipinha_curiosfix.wheel.pet.affection": "Affection: %s/10",
+  "gui.pipinha_curiosfix.wheel.aim_hint": "Left click: attack | Right click: exit",
+  "message.pipinha_curiosfix.wheel.no_target": "No wild mob in the crosshair within %s blocks",
+  "message.pipinha_curiosfix.whistle.no_horse": "You have no horse to call yet",
+  "message.pipinha_curiosfix.whistle.not_found": "No answer... your horse did not hear the whistle",
+  "message.pipinha_curiosfix.whistle.ridden": "Someone else is riding your horse"
 }

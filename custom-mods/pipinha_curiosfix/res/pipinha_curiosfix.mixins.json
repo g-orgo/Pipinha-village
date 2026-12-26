@@ -11,6 +11,7 @@
   ],
   "client": [
     "CuriosScreenMixin",
+    "CustomHeadLayerMixin",
     "HumanoidArmorLayerMixin",
     "ParticleEngineMixin",
     "wheel.KeyMappingMixin",

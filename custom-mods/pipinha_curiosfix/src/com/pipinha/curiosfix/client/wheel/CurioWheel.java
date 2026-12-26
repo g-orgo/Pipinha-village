@@ -5,9 +5,11 @@ import java.util.List;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import com.mojang.logging.LogUtils;
+import com.pipinha.curiosfix.wheel.ClothingSlots;
 import com.pipinha.curiosfix.wheel.CurioReturnPayload;
 import com.pipinha.curiosfix.wheel.CurioTakePayload;
 import com.pipinha.curiosfix.wheel.HandLinks;
+import com.pipinha.curiosfix.wheel.HorseWhistlePayload;
 import com.pipinha.curiosfix.wheel.ToolSlots;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
@@ -60,6 +62,11 @@ public final class CurioWheel {
         return active;
     }
 
+    /** True from the opening until the key goes up, so the click that left the wheel opens nothing else. */
+    static boolean isSpent() {
+        return spent;
+    }
+
     /** Called once per client tick. */
     public static void tick(Minecraft mc) {
         LocalPlayer player = mc.player;
@@ -71,13 +78,13 @@ public final class CurioWheel {
             }
             refresh(player);
             page = Math.min(page, pageCount() - 1);
-            if (isEmpty()) {
-                active = false;
-            } else if (!held) {
+            if (!held) {
                 int hovered = hovered();
                 LOGGER.info("[CuriosFix/Wheel] release: hovered={} canReturn={} returnHovered={} openTicks={}",
                         hovered, canReturn, returnHovered(), openTicks);
-                if (hovered >= 0) {
+                if (hovered == whistleSlice()) {
+                    PacketDistributor.sendToServer(new HorseWhistlePayload());
+                } else if (hovered >= 0) {
                     Entry picked = pageEntries().get(hovered);
                     PacketDistributor.sendToServer(new CurioTakePayload(picked.slotId(), picked.index()));
                 } else if (returnHovered()) {
@@ -94,19 +101,19 @@ public final class CurioWheel {
         } else if (!spent && player != null && canStayOpen(mc, player) && isIdle(mc, player)) {
             refresh(player);
             page = 0;
-            if (!isEmpty()) {
-                open(mc);
-            }
+            open(mc);
         }
+    }
+
+    /** A right click while the wheel is open: closes it, and nothing happens when the key goes up. */
+    static void leave() {
+        LOGGER.info("[CuriosFix/Wheel] left with a right click");
+        active = false;
     }
 
     private static void refresh(LocalPlayer player) {
         entries = collect(player);
         canReturn = HandLinks.hasLinks(player);
-    }
-
-    private static boolean isEmpty() {
-        return entries.isEmpty() && !canReturn;
     }
 
     private static void open(Minecraft mc) {
@@ -131,20 +138,20 @@ public final class CurioWheel {
 
     private static boolean isIdle(Minecraft mc, LocalPlayer player) {
         // On ropes and ladders Alt is the rope camera lock; with a schematic it is Create's tool menu.
-        return !player.isUsingItem() && !mc.options.keyAttack.isDown() && !mc.options.keyUse.isDown()
+        return !PetWheel.isBusy() && !player.isUsingItem() && !mc.options.keyAttack.isDown() && !mc.options.keyUse.isDown()
                 && !player.onClimbable()
                 && !BuiltInRegistries.ITEM.getKey(player.getMainHandItem().getItem()).toString().equals("create:schematic");
     }
 
     /**
      * Equipped items not yet in the hotbar: tools first, then the other slots in Curios order.
-     * Never the cosmetic stacks.
+     * Never the clothing slots nor the cosmetic stacks.
      */
     private static List<Entry> collect(LocalPlayer player) {
         List<Entry> tools = new ArrayList<>();
         List<Entry> others = new ArrayList<>();
         CuriosApi.getCuriosInventory(player).ifPresent(inventory -> inventory.getCurios().forEach((id, handler) -> {
-            if (!handler.isVisible()) {
+            if (!handler.isVisible() || ClothingSlots.contains(id)) {
                 return;
             }
             IDynamicStackHandler stacks = handler.getStacks();
@@ -168,6 +175,11 @@ public final class CurioWheel {
 
     public static List<Entry> pageEntries() {
         return entries.subList(page * PAGE_SIZE, Math.min(entries.size(), (page + 1) * PAGE_SIZE));
+    }
+
+    /** The last slice of every page calls the horse, so the wheel opens even with nothing equipped. */
+    public static int whistleSlice() {
+        return pageEntries().size();
     }
 
     /** True while the center of the wheel offers to return all items. */
@@ -197,10 +209,10 @@ public final class CurioWheel {
         }
     }
 
-    /** Index on the current page under the pointer, or -1 near the center. Item 0 is centered at the top. */
+    /** Slice under the pointer (an item of the page or whistleSlice), or -1 near the center. Slice 0 is at the top. */
     public static int hovered() {
-        int count = pageEntries().size();
-        if (count == 0 || Math.hypot(pointerX, pointerY) < DEAD_ZONE) {
+        int count = whistleSlice() + 1;
+        if (Math.hypot(pointerX, pointerY) < DEAD_ZONE) {
             return -1;
         }
         double turn = (Math.atan2(pointerY, pointerX) + Math.PI / 2D) / (Math.PI * 2D);
@@ -212,7 +224,7 @@ public final class CurioWheel {
         return active && mapping != KEY && !isMovement(mapping);
     }
 
-    private static boolean isMovement(KeyMapping mapping) {
+    static boolean isMovement(KeyMapping mapping) {
         Options options = Minecraft.getInstance().options;
         return mapping == options.keyUp || mapping == options.keyDown || mapping == options.keyLeft
                 || mapping == options.keyRight || mapping == options.keyJump || mapping == options.keyShift

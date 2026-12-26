@@ -69,9 +69,9 @@ NativeEvents.onEvent(PET_FIRST_PRIORITY.HIGHEST, ENTITY_INTERACT_EVENT, (e) => {
     }
     // Before the owner checks below, so this same click already counts as the owner's.
     if (global.petTaming) global.petTaming.adoptOwnerless(player, target);
-    // A right click never changes the owned pet's mode; only Shift + mouse wheel does (petModeWheel.js).
+    // A right click never changes the owned pet's mode; the pet wheel does (hold Shift + right click, client_scripts/petWheel.js).
     // Empty hand: cancelled, so Redomesticate's own cycle (Mob.interact) never runs.
-    if (hand === "MAIN_HAND" && item.isEmpty() && global.isModePetOf(player, target)) {
+    if (hand === "MAIN_HAND" && item.isEmpty() && !global.keepsOwnClick(target) && global.isModePetOf(player, target)) {
       e.setCanceled(true);
       e.setCancellationResult(PET_FIRST_RESULT.PASS);
     }
@@ -88,11 +88,17 @@ NativeEvents.onEvent(PET_FIRST_PRIORITY.HIGHEST, ENTITY_INTERACT_EVENT, (e) => {
       e.setCanceled(true);
       e.setCancellationResult(PET_FIRST_RESULT.SUCCESS);
     }
+    // Petting a wild big animal gives hearts but does not tame it: say which item does.
+    if (taming === "none" && global.petTaming && hand === "MAIN_HAND" && item.isEmpty()) global.petTaming.hintItem(player, target);
     shouldPetFirst = global.sunlitShouldPetFirst(hand, player, item, target, level);
     // Every animal of the pack: husbandry animals, pets and any other animal (petTaming.js).
     pettable = global.isPettableAnimal(target);
     if (pettable) {
       console.info(`[SOCIETY] pet-first check: target=${target.type} hand=${hand} day=${global.getDay(level)} last=${target.persistentData.getInt("ageLastPet")} item=${item.id} should=${shouldPetFirst}`);
+    }
+    // Any other click of the owner still counts as company (server_scripts/entities/petBond.js).
+    if (!shouldPetFirst && taming === "none" && hand === "MAIN_HAND" && global.runtime.petBond) {
+      global.runtime.petBond.act(player, target, "click");
     }
     // An empty-hand click after today's petting only shows the hearts HUD. Redomesticate and
     // vanilla consume the owner's click on a tamed animal (sit, follow) before animalBase.js

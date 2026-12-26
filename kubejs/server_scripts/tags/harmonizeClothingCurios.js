@@ -1,5 +1,6 @@
 // Clothing from any mod can also be worn in the matching Curios slot, the same way it is worn
-// in the regular armor slot: head -> curios:head, chest -> curios:body, feet -> curios:feet.
+// in the regular armor slot: head -> curios:head, chest -> curios:body, legs -> curios:legs,
+// feet -> curios:feet.
 // Real armor stays out: every vanilla piece (leather, chainmail, iron, gold, diamond, netherite,
 // turtle, copper from VanillaBackport) and the armor sets of other mods.
 // Curios does not read the item's armor attributes, so clothing in a Curios slot gives no
@@ -8,7 +9,7 @@
 // Logs the tagged and skipped items to logs/kubejs/server.log on every tag load.
 const PIPINHA_CLOTHING_CURIOS_DEBUG = true;
 
-const PIPINHA_CLOTHING_CURIOS_SLOTS = { head: "curios:head", chest: "curios:body", feet: "curios:feet" };
+const PIPINHA_CLOTHING_CURIOS_SLOTS = { head: "curios:head", chest: "curios:body", legs: "curios:legs", feet: "curios:feet" };
 
 // Whole namespaces whose wearables are armor or functional gear, not clothing.
 const PIPINHA_ARMOR_NAMESPACES = ["minecraft", "botania", "create", "aquaculture", "mapperbase", "oreganized", "geckojs"];

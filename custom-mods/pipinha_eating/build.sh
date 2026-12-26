@@ -27,6 +27,8 @@ CP="$CP:/opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.ja
 CP="$CP:/mods/player-animation-lib-forge-2.0.4+1.21.1.jar"
 CP="$CP:/mods/geckolib-neoforge-1.21.1-4.9.3.jar"
 CP="$CP:/mods/kaleidoscope_ImmersiveEating-neoforge1.21.1-1.5.6.jar"
+CP="$CP:/mods/punchy-moves-1.0.8-neoforge-1.21.1.jar"
+CP="$CP:/mods/Quark-4.1-488.jar"
 
 docker exec "$NAME" sh -c "
     set -eu
@@ -38,5 +40,7 @@ docker exec "$NAME" sh -c "
     chmod -R a+rwX /src/out
 "
 
-cp "$MOD_DIR/out/pipinha_eating-1.0.0.jar" "$OUT_JAR"
+# Swap with mv: writing over a jar the running game has open crashes it.
+cp "$MOD_DIR/out/pipinha_eating-1.0.0.jar" "$OUT_JAR.tmp"
+mv -f "$OUT_JAR.tmp" "$OUT_JAR"
 echo "Installed $OUT_JAR"

@@ -46,6 +46,8 @@ GROUPS = {
             "farm_coop_weak_fertilizer_x8", "farm_coop_low_quality_fertilizer_x8",
             "farm_coop_hydrating_fertilizer_x8", "farm_coop_strong_fertilizer_x1",
             "farm_coop_deluxe_hydrating_fertilizer_x1", "farm_coop_bone_meal_x16",
+            "farm_coop_preserves_jar_x1", "farm_coop_seed_maker_x1", "farm_coop_dehydrator_x1",
+            "farm_coop_pitchfork_x1", "farm_coop_mechanical_harvester_x1",
         ],
     },
     "husbandry": {
@@ -60,10 +62,14 @@ GROUPS = {
         "feed_store": [
             "feed_store_animal_feed_x16", "feed_store_animal_feed_x64",
             "feed_store_hay_block_x1", "feed_store_wheat_x16",
+            "feed_store_millstone_x1", "feed_store_milk_pail_x1",
+            "feed_store_magic_shears_x1", "feed_store_mood_scanner_x1", "feed_store_feeding_trough_x1",
+            "feed_store_loom_x1", "feed_store_cheese_press_x1", "feed_store_mayonnaise_machine_x1",
         ],
     },
     "breeding": {
         "shepherd": ["shepherd_miracle_potion_for_cog"],
+        "feed_store": ["feed_store_miracle_potion_x1"],
     },
     "fishing": {
         "fisher": [
@@ -81,6 +87,9 @@ GROUPS = {
         "bait_shop": [
             "bait_shop_worm_x16", "bait_shop_minnow_x4", "bait_shop_leech_x1",
             "bait_shop_crab_trap_bait_x16", "bait_shop_fishing_line_x4",
+            "bait_shop_fishing_rod_x1", "bait_shop_crab_trap_x1", "bait_shop_worm_farm_x1",
+            "bait_shop_tackle_box_x1", "bait_shop_fish_radar_x1", "bait_shop_fish_pond_x1",
+            "bait_shop_fish_smoker_x1",
         ],
     },
     "wine": {
@@ -98,7 +107,7 @@ GROUPS = {
             "vintner_red_grape_x8", "vintner_white_grape_x8", "vintner_savanna_grapes_red_x8",
             "vintner_savanna_grapes_white_x8", "vintner_jungle_grapes_red_x8",
             "vintner_jungle_grapes_white_x8", "vintner_taiga_grapes_red_x8",
-            "vintner_taiga_grapes_white_x8",
+            "vintner_taiga_grapes_white_x8", "vintner_wine_keg_x1", "vintner_aging_cask_x1",
         ],
     },
     "kitchen": {
@@ -122,6 +131,9 @@ GROUPS = {
             "grocer_eggplant_x4", "grocer_cranberry_x4", "grocer_barley_x8",
             "grocer_beetroot_x4", "grocer_pumpkin_x1", "grocer_cabbage_x2",
             "grocer_sweet_potato_x4", "grocer_ginger_x4",
+            "grocer_sugar_x16", "grocer_alpine_salt_x8", "grocer_glass_bottle_x8", "grocer_jar_x8",
+            "grocer_cooking_pot_x1", "grocer_pot_x1", "grocer_stockpot_x1",
+            "grocer_lunchbag_x1", "grocer_lunchbox_x1",
         ],
     },
 }

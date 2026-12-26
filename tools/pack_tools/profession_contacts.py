@@ -9,6 +9,10 @@ sell_value is the final one (sell_values.js, needs node). Items with a FIXED pri
 use that price, so FIXED is only for goods the shipping bin does not buy. The coin
 request is never worth less than the cost (coin_request in shop_prices.py).
 
+An item that a general shop also sells costs at most (1 - CONTACT_DISCOUNT) of the
+cheapest unit price there, never below its best sale value, and asks for the same
+second item. A machine no general shop sells is FIXED at 1.5 times its recipe or more.
+
 Run from the instance root. Order matters: run this generator first, then
 mercantil_discounts.py, because the generator rewrites the base shop files and
 mercantil_discounts.py adds the discounted copies on top of them:
@@ -19,14 +23,16 @@ Idempotent: the shop files are rebuilt from scratch on every run.
 """
 import argparse
 import json
+import math
 import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from shop_prices import SellValues, coin_request
+from shop_prices import SellValues, coin_request, coin_value
 
 SHOPS = Path("kubejs/data/society_trading/shops")
+CONTACT_DISCOUNT = 0.25
 SEASONS = {
     "Sp": ["early_spring", "mid_spring", "late_spring"],
     "Su": ["early_summer", "mid_summer", "late_summer"],
@@ -61,6 +67,11 @@ SHOP_SPECS = {
             ("minecraft:beetroot", 4, "Au", None), ("minecraft:pumpkin", 1, "Au", None),
             ("farmersdelight:cabbage", 2, "AuWi", None), ("veggiesdelight:sweet_potato", 4, "Au", None),
             ("snowyspirit:ginger", 4, "Wi", None),
+            ("minecraft:sugar", 16, ALL, None), ("meadow:alpine_salt", 8, ALL, None),
+            ("minecraft:glass_bottle", 8, ALL, None), ("bakery:jar", 8, ALL, None),
+            ("farmersdelight:cooking_pot", 1, ALL, 640), ("kaleidoscope_cookery:pot", 1, ALL, 704),
+            ("kaleidoscope_cookery:stockpot", 1, ALL, 512),
+            ("solonion:lunchbag", 1, ALL, None), ("solonion:lunchbox", 1, ALL, None),
         ],
     },
     "bait_shop": {
@@ -72,6 +83,10 @@ SHOP_SPECS = {
             ("aquaculture:worm", 16, ALL, 256), ("aquaculture:minnow", 4, ALL, None),
             ("aquaculture:leech", 1, ALL, None), ("crabbersdelight:crab_trap_bait", 16, ALL, 96),
             ("aquaculture:fishing_line", 4, ALL, 64),
+            ("minecraft:fishing_rod", 1, ALL, None), ("crabbersdelight:crab_trap", 1, ALL, None),
+            ("aquaculture:worm_farm", 1, ALL, None), ("aquaculture:tackle_box", 1, ALL, None),
+            ("society:fish_radar", 1, ALL, None), ("society:fish_pond", 1, ALL, None),
+            ("society:fish_smoker", 1, ALL, None),
         ],
     },
     "farm_coop": {
@@ -86,6 +101,9 @@ SHOP_SPECS = {
             ("sunrisegardening:strong_fertilizer", 1, ALL, 192),
             ("sunrisegardening:deluxe_hydrating_fertilizer", 1, ALL, 512),
             ("minecraft:bone_meal", 16, ALL, None),
+            ("society:preserves_jar", 1, ALL, 768), ("society:seed_maker", 1, ALL, 4608),
+            ("society:dehydrator", 1, ALL, None), ("farm_and_charm:pitchfork", 1, ALL, None),
+            ("create:mechanical_harvester", 1, ALL, None),
         ],
     },
     "feed_store": {
@@ -96,6 +114,11 @@ SHOP_SPECS = {
         "entries": [
             ("society:animal_feed", 16, ALL, 256), ("society:animal_feed", 64, ALL, 1024),
             ("minecraft:hay_block", 1, ALL, None), ("minecraft:wheat", 16, ALL, None),
+            ("kaleidoscope_cookery:millstone", 1, ALL, 96),
+            ("society:milk_pail", 1, ALL, None), ("society:magic_shears", 1, ALL, None),
+            ("society:miracle_potion", 1, ALL, None), ("society:mood_scanner", 1, ALL, None),
+            ("society:feeding_trough", 1, ALL, None), ("society:loom", 1, ALL, 192),
+            ("society:cheese_press", 1, ALL, 512), ("society:mayonnaise_machine", 1, ALL, 896),
         ],
     },
     "vintner": {
@@ -104,7 +127,8 @@ SHOP_SPECS = {
         "jei": "vinery:red_grape",
         "stage": "profession_winemaker",
         "entries": [
-            ("vinery:red_grape_seeds", 1, "SpAu", 256), ("vinery:white_grape_seeds", 1, "SpAu", 256),
+            # 160: with Haggle, the Wandering Winemaker sells these two for 192 in coins.
+            ("vinery:red_grape_seeds", 1, "SpAu", 160), ("vinery:white_grape_seeds", 1, "SpAu", 160),
             ("vinery:savanna_grape_seeds_red", 1, "SpSu", 512),
             ("vinery:savanna_grape_seeds_white", 1, "SpSu", 512),
             ("vinery:jungle_grape_seeds_red", 1, "Su", 512),
@@ -115,6 +139,8 @@ SHOP_SPECS = {
             ("vinery:savanna_grapes_red", 8, "SpSu", None), ("vinery:savanna_grapes_white", 8, "SpSu", None),
             ("vinery:jungle_grapes_red", 8, "Su", None), ("vinery:jungle_grapes_white", 8, "Su", None),
             ("vinery:taiga_grapes_red", 8, "Wi", None), ("vinery:taiga_grapes_white", 8, "Wi", None),
+            ("society:wine_keg", 1, ALL, 2560),
+            ("society:aging_cask", 1, ALL, 8192),
         ],
     },
 }
@@ -124,23 +150,58 @@ def seasons_for(code):
     return [s for pair in re.findall(r"..", code) for s in SEASONS[pair]]
 
 
-def build_trades(shop_id, entries, values):
+def general_trades():
+    """Cheapest coin trade of each item in the shops open to every player."""
+    best = {}
+    for path in SHOPS.glob("*.json"):
+        if path.stem in SHOP_SPECS:
+            continue
+        for trade in json.loads(path.read_text(encoding="utf-8"))["trades"]:
+            offer = trade["offer"]
+            if "_mercantil_" in trade.get("trade_id", "") or offer.get("components"):
+                continue
+            prices = [p for p in (trade.get("numismatics_cost"), coin_value([trade["request"]])) if p]
+            if not prices:
+                continue
+            unit = min(prices) / offer.get("count", 1)
+            if offer["id"] not in best or unit < best[offer["id"]][0]:
+                best[offer["id"]] = (unit, trade)
+    return best
+
+
+def old_trades(shop_id):
+    path = SHOPS / f"{shop_id}.json"
+    if not path.exists():
+        return {}
+    return {t["trade_id"]: t for t in json.loads(path.read_text(encoding="utf-8"))["trades"]}
+
+
+def build_trades(shop_id, entries, values, general):
     trades = []
+    old = old_trades(shop_id)
     for item, count, code, fixed in entries:
-        if fixed is None:
-            if not values.base(item):
-                sys.exit(f"missing sell value for {item}")
-            cost = values.price(item, count)
-        else:
-            cost = fixed
-        trade = {
-            "offer": {"id": item, "count": count},
-            "request": coin_request(cost),
-            "numismatics_cost": cost,
-        }
+        trade_id = f"{shop_id}_{item.split(':', 1)[1]}_x{count}"
+        prices = [fixed] if fixed is not None else [values.price(item, count)] if values.base(item) else []
+        extra = None
+        if item in general:
+            unit, source = general[item]
+            prices.append(math.ceil(unit * count * (1 - CONTACT_DISCOUNT)))
+            extra = source.get("second_request")
+            if extra and count != 1:
+                sys.exit(f"{item} asks for a second item, sell it one at a time")
+        if not prices:
+            sys.exit(f"missing price for {item}")
+        cost = max(min(prices), values.best_resale(item, count))
+        trade = {"offer": {"id": item, "count": count}}
+        # Coins already in the file stay while the price is the same.
+        same = old.get(trade_id, {}).get("numismatics_cost") == cost
+        trade["request"] = old[trade_id]["request"] if same else coin_request(cost)
+        if extra:
+            trade["second_request"] = extra
+        trade["numismatics_cost"] = cost
         if code is not None:
             trade["seasons_required"] = seasons_for(code)
-        trade["trade_id"] = f"{shop_id}_{item.split(':', 1)[1]}_x{count}"
+        trade["trade_id"] = trade_id
         trades.append(trade)
     ids = [t["trade_id"] for t in trades]
     if len(ids) != len(set(ids)):
@@ -154,8 +215,9 @@ def main():
     args = parser.parse_args()
 
     values = SellValues()
+    general = general_trades()
     for shop_id, spec in SHOP_SPECS.items():
-        trades = build_trades(shop_id, spec["entries"], values)
+        trades = build_trades(shop_id, spec["entries"], values, general)
         shop = {
             "shop_id": shop_id,
             "name": {"translate": spec["name"]},

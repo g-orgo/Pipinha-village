@@ -23,14 +23,17 @@ var CLASSES = {
   'net.minecraft.world.InteractionResult': { SUCCESS: 'SUCCESS', PASS: 'PASS' },
 };
 var Java = { loadClass: function (n) { return CLASSES[n] || Other; } };
-var Platform = { isLoaded: function () { return false; } };
-var Text = { translatable: function () { return { green: function () { return ''; }, gold: function () { return ''; } }; } };
+var Platform = { isLoaded: function () { return false; }, isClientEnvironment: function () { return false; } };
+var Text = { translatable: function (key) { return { green: function () { return key; }, gold: function () { return key; } }; } };
+var Item = { of: function (id) { return { getHoverName: function () { return id; } }; } };
+var STATUS = null;
 var CLICK = null;
 var NativeEvents = { onEvent: function (p, c, fn) { CLICK = fn; } };
 var global = {
   runtime: {},
   checkEntityTag: function (t, tag) { return tag === 'society:tame_by_petting' && t.tagged; },
   isModePetOf: function (p, t) { return t.tamed && t.owner === p.uuid; },
+  keepsOwnClick: function (t) { return !!t.mount; },
   petModeKeepAfterClick: function () {},
   sunlitShouldPetFirst: function () { return false; },
 };
@@ -49,7 +52,7 @@ function mob(tamed, owner, vanilla) {
 function click(uuid, target, itemId, fake) {
   var level = { isClientSide: function () { return false; }, getLevelData: function () { return { getGameTime: function () { return 1; } }; }, spawnParticles: function () {} };
   var item = { id: itemId || 'minecraft:air', isEmpty: function () { return !itemId; } };
-  var player = { uuid: uuid, username: uuid, level: level, server: {}, isFake: function () { return !!fake; }, getItemInHand: function () { return item; }, setStatusMessage: function () {} };
+  var player = { uuid: uuid, username: uuid, level: level, server: {}, isFake: function () { return !!fake; }, getItemInHand: function () { return item; }, setStatusMessage: function (m) { STATUS = m; } };
   var ev = { canceled: false, getEntity: function () { return player; }, getTarget: function () { return target; }, getHand: function () { return 'MAIN_HAND'; }, setCanceled: function (v) { ev.canceled = v; }, setCancellationResult: function () {} };
   CLICK(ev);
   return ev;

@@ -31,23 +31,23 @@
     "lines": {
       "en": [
         "Some animals of the valley become &6companions&r, and many others can be tamed or befriended. Each box of this chapter introduces one of them. Nothing here gives a reward: it is only for you to know your animals.",
-        "A box is completed when you get the animal's &6spawn egg&r, or when you pet, tame or befriend one.",
+        "A box is completed when you get the animal's &6spawn egg&r, or when you pet, tame or befriend one. A big animal that asks for a treat only counts once it is tamed.",
         "The &6valley companions&r are the boxes around this one, and they get companion hearts. &6Petting&r: right click with an empty hand, once a day. Each pet raises affection, and 100 affection is 1 heart, up to 10 hearts. A hungry or crowded animal loses affection.",
         "From &65 hearts&r a companion gains bonuses that grow until &610 hearts&r. Its max health also rises: 4 points per heart, up to 40.",
         "At &610 hearts&r it gives you a gift, only once.",
         "Companion spawn eggs are made at a crafting table: 4 coins, 3 Bone Blocks, 1 egg and a mineral of each animal.",
-        "The boxes further down show the other animals you can tame. They do not get companion bonuses, but each one has its own use.",
-        "Every animal of the valley can be tamed. Farm animals, dogs, cats and small critters are tamed by &6petting&r: right click with an empty hand, and once is enough. Mounts and big animals keep their own way, and the ones with no way of their own accept the treat shown in their box: each try uses one and works 1 time in 3. Tamed, it follows you, never despawns and takes a &6Collar Tag&r with pet enchantments. Each box tells what the animal is good for. Right click it with an empty hand to switch between follow, stay and wander; mounts and the orchestra musicians keep their own click. On valley companions, the first click of the day is the petting. While you ride, the animals that follow you wait out of sight and come back at your feet when you get off."
+        "The boxes further down show the other animals you can tame. They do not give the 10 heart gift, but they grow with affection too: fighting, speed, armor, effects for you or finds. Each box says which.",
+        "Every animal of the valley can be tamed. Farm animals, dogs, cats and small critters are tamed by &6petting&r: right click with an empty hand, and once is enough. Mounts and big animals keep their own way, and the ones with no way of their own accept the treat shown in their box: each try uses one and works 1 time in 3. Tamed, it never despawns, follows you when you pick &6Follow&r on its wheel (hold Shift + right click) and takes a &6Collar Tag&r with pet enchantments. Each box tells what the animal is good for. Look at it, hold &6Shift&r and right click to open its wheel: follow, wander, stay still or attack target, with its health and affection hearts. The center is &6Whistle&r, and it calls the pet back to you. Attack target sends it at the mob in your crosshair; only pets that fight have it. Horses and their kin and the orchestra musicians do not take these orders. On valley companions, the first click of the day is the petting. While you ride, the animals that follow you wait out of sight and come back at your feet when you get off."
       ],
       "pt": [
         "Alguns animais do vale viram &6companheiros&r, e muitos outros podem ser domados ou virar amigos. Cada caixa deste capítulo apresenta um deles. Nada aqui dá recompensa: é só para você conhecer seus bichos.",
-        "A caixa se completa quando você pega o &6ovo de spawn&r do animal, ou quando faz carinho, doma ou faz amizade com um deles.",
+        "A caixa se completa quando você pega o &6ovo de spawn&r do animal, ou quando faz carinho, doma ou faz amizade com um deles. Bicho grande que pede petisco só conta depois de domado.",
         "Os &6companheiros do vale&r são as caixas em volta desta, e ganham corações de companheiro. &6Carinho&r: botão direito com a mão vazia, uma vez por dia. Cada carinho dá afeição, e 100 de afeição é 1 coração, até 10 corações. Animal com fome ou apertado perde afeição.",
         "A partir de &65 corações&r o companheiro ganha bônus que crescem até os &610 corações&r. A vida máxima também sobe: 4 pontos por coração, até 40.",
         "Aos &610 corações&r ele te dá um presente, uma vez só.",
         "Ovos de spawn de companheiro saem na bancada: 4 moedas, 3 Blocos de Osso, 1 ovo e um mineral próprio de cada animal.",
-        "As caixas mais abaixo mostram os outros animais que dá para domar. Eles não ganham os bônus de companheiro, mas cada um tem sua utilidade.",
-        "Todo animal do vale pode ser domado. Animais de fazenda, cães, gatos e bichos pequenos são domados com &6carinho&r: botão direito com a mão vazia, e uma vez basta. Montarias e bichos grandes mantêm o jeito próprio, e quem não tem jeito próprio aceita o petisco da caixa dele: cada tentativa gasta um e dá certo 1 vez em 3. Domado, ele segue você, não some do mundo e aceita a &6Etiqueta de Coleira&r com encantamentos de pet. Cada caixa diz para que serve o animal. Botão direito com a mão vazia troca entre seguir, ficar e passear; montarias e músicos da orquestra mantêm o clique próprio. Nos companheiros do vale, o primeiro clique do dia é o carinho. Enquanto você monta, os animais que te seguem esperam fora de vista e voltam aos seus pés quando você desce."
+        "As caixas mais abaixo mostram os outros animais que dá para domar. Eles não dão o presente dos 10 corações, mas também crescem com o afeto: luta, velocidade, armadura, efeitos para você ou achados. A caixa de cada um diz o quê.",
+        "Todo animal do vale pode ser domado. Animais de fazenda, cães, gatos e bichos pequenos são domados com &6carinho&r: botão direito com a mão vazia, e uma vez basta. Montarias e bichos grandes mantêm o jeito próprio, e quem não tem jeito próprio aceita o petisco da caixa dele: cada tentativa gasta um e dá certo 1 vez em 3. Domado, ele não some do mundo, segue você quando você escolhe &6Seguir&r na roda dele (segure Shift + clique direito) e aceita a &6Etiqueta de Coleira&r com encantamentos de pet. Cada caixa diz para que serve o animal. Olhe para ele, segure &6Shift&r e clique com o botão direito para abrir a roda dele: seguir, passear, ficar parado ou atacar um alvo, com os corações de vida e de afeto à mostra. No centro fica &6Assobio&r, e ele volta para você. &6Atacar alvo&r manda o pet no mob selvagem da mira, a até 15 blocos; só pets de briga têm essa opção. Cavalos e parentes e os músicos da orquestra não aceitam essas ordens. Nos companheiros do vale, o primeiro clique do dia é o carinho. Enquanto você monta, os animais que te seguem esperam fora de vista e voltam aos seus pés quando você desce."
       ]
     }
   },
@@ -118,6 +118,52 @@
       "bonus": {
         "en": "From &65 hearts&r it gains up to &6+20% speed&r at 10 hearts (flying speed too, if it flies).",
         "pt": "A partir de &65 corações&r ganha até &6+20% de velocidade&r aos 10 corações (de voo também, se voar)."
+      }
+    },
+    "lion": {
+      "bonus": {
+        "en": "From &65 hearts&r it gains up to &6+5 attack&r and &6+6 armor&r at 10 hearts.",
+        "pt": "A partir de &65 corações&r ganha até &6+5 de ataque&r e &6+6 de armadura&r aos 10 corações."
+      },
+      "scare": {
+        "en": "The king of the valley scares &6zombies&r away (husks and drowned too) within &66 blocks&r. From 5 hearts the radius grows 2 blocks per heart: &68 blocks&r at 5 hearts and &618 blocks&r at 10.",
+        "pt": "O rei do vale espanta &6zumbis&r (também os do deserto e os afogados) num raio de &66 blocos&r. A partir de 5 corações o raio cresce 2 blocos por coração: &68 blocos&r aos 5 e &618 blocos&r aos 10."
+      }
+    },
+    "heavy": {
+      "bonus": {
+        "en": "From &65 hearts&r it gains up to &6+4 attack&r and &6+10 armor&r at 10 hearts.",
+        "pt": "A partir de &65 corações&r ganha até &6+4 de ataque&r e &6+10 de armadura&r aos 10 corações."
+      }
+    },
+    "fighter": {
+      "bonus": {
+        "en": "From &65 hearts&r it gains up to &6+3 attack&r and &6+5 armor&r at 10 hearts.",
+        "pt": "A partir de &65 corações&r ganha até &6+3 de ataque&r e &6+5 de armadura&r aos 10 corações."
+      }
+    },
+    "shell": {
+      "bonus": {
+        "en": "From &65 hearts&r it gains up to &6+10 armor&r at 10 hearts.",
+        "pt": "A partir de &65 corações&r ganha até &6+10 de armadura&r aos 10 corações."
+      }
+    },
+    "pack": {
+      "bonus": {
+        "en": "From &65 hearts&r it gains up to &6+15% speed&r and &6+8 armor&r at 10 hearts.",
+        "pt": "A partir de &65 corações&r ganha até &6+15% de velocidade&r e &6+8 de armadura&r aos 10 corações."
+      }
+    },
+    "rider": {
+      "bonus": {
+        "en": "From &65 hearts&r it gains up to &6+25% speed&r at 10 hearts.",
+        "pt": "A partir de &65 corações&r ganha até &6+25% de velocidade&r aos 10 corações."
+      }
+    },
+    "farm": {
+      "bonus": {
+        "en": "More hearts, more finds: each one asks for a minimum, shown in JEI on the animal's spawn egg. From &65 hearts&r it also accepts the &6Magic Shears&r.",
+        "pt": "Mais corações, mais achados: cada um pede um mínimo, que aparece no JEI pelo ovo de spawn do animal. A partir de &65 corações&r ele também aceita a &6Tesoura Mágica&r."
       }
     }
   },
@@ -351,7 +397,11 @@
         "en": "Gift at 10 hearts: a hat.",
         "pt": "Presente aos 10 corações: um chapéu."
       },
-      "entity": "wildernature:hedgehog"
+      "entity": "wildernature:hedgehog",
+      "trait": {
+        "en": "On the daily petting it may find 2 &6Mushrooms&r (5 hearts).",
+        "pt": "No carinho do dia pode achar 2 &6Cogumelos&r (5 corações)."
+      }
     },
     {
       "key": "allay",
@@ -374,7 +424,8 @@
         "en": "Gift at 10 hearts: a hat.",
         "pt": "Presente aos 10 corações: um chapéu."
       },
-      "entity": "minecraft:allay"
+      "entity": "minecraft:allay",
+      "aura": "minecraft:haste"
     },
     {
       "key": "ferret",
@@ -442,7 +493,9 @@
           "Dome com &6carinho&r: botão direito com a mão vazia. Nunca dê biscoito!",
           "Domado, ele vai no seu ombro e imita o som dos monstros por perto: um aviso de graça."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:speed"
     },
     {
       "key": "ocelot",
@@ -470,6 +523,11 @@
           "Dome com &6carinho&r: botão direito com a mão vazia. Ela foge: chegue agachado, sem correr.",
           "Domada, ela para de fugir de você e, como os gatos, assusta creepers."
         ]
+      },
+      "perk": "nimble",
+      "trait": {
+        "en": "Like cats, it scares &6creepers&r away: &68 blocks&r at 5 hearts and &618 blocks&r at 10.",
+        "pt": "Como os gatos, espanta &6creepers&r: &68 blocos&r aos 5 corações e &618 blocos&r aos 10."
       }
     },
     {
@@ -498,6 +556,11 @@
           "Raposa selvagem foge: chegue agachado e dome com &6carinho&r, botão direito com a mão vazia. O filhote de duas raposas cruzadas com &6Bagas Doces&r já nasce confiando em você.",
           "Uma raposa de confiança te defende e adora carregar itens na boca."
         ]
+      },
+      "perk": "hunter",
+      "trait": {
+        "en": "On the daily petting it may find &6Sweet Berries&r (5 hearts), &6Rabbit Hide&r (7) and a &6Rabbit's Foot&r (10).",
+        "pt": "No carinho do dia pode achar &6Bagas Doces&r (5 corações), &6Pele de Coelho&r (7) e &6Pé de Coelho&r (10)."
       }
     },
     {
@@ -526,7 +589,8 @@
           "Dome montando nele até aparecerem corações. Montado, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre).",
           "Coloque um &6Baú&r nele para levar 15 pilhas de itens. Cruzado com cavalo, nasce uma mula."
         ]
-      }
+      },
+      "perk": "pack"
     },
     {
       "key": "mule",
@@ -554,7 +618,8 @@
           "Nasce do cruzamento de cavalo com burro. Dome montando nela até aparecerem corações. Montado, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre).",
           "Leva um &6Baú&r como o burro, mas não tem filhotes."
         ]
-      }
+      },
+      "perk": "pack"
     },
     {
       "key": "llama",
@@ -585,7 +650,8 @@
           "Dome montando nela até aparecerem corações. As lhamas do mercador ambulante também contam.",
           "Dê um &6Baú&r e um &6Tapete&r, e puxe uma com a &6Corda&r: as outras seguem em caravana."
         ]
-      }
+      },
+      "perk": "pack"
     },
     {
       "key": "camel",
@@ -616,7 +682,8 @@
           "Não precisa domar: é só colocar a &6Sela&r. Leva duas pessoas e dá uma arrancada. Montado, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre).",
           "O &6Camelo Mumificado&r do deserto funciona igual e come &6Pé de Coelho&r."
         ]
-      }
+      },
+      "perk": "rider"
     },
     {
       "key": "nautilus",
@@ -647,7 +714,8 @@
           "Dome com um &6Baiacu&r ou um &6Balde com Baiacu&r.",
           "Depois coloque a &6Sela&r para andar debaixo d'água, com arrancada. O náutilo zumbi vem com um afogado montado. Montado, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre)."
         ]
-      }
+      },
+      "perk": "rider"
     },
     {
       "key": "happy_ghast",
@@ -675,7 +743,9 @@
           "Coloque um bloco de &6Ghast Seco&r na água e espere: nasce um ghastinho que cresce amigo. Ele adora &6Bolas de Neve&r.",
           "Coloque um &6Arreio&r nele para voar com os amigos. Montado, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre)."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:slow_falling"
     },
     {
       "key": "scorpion",
@@ -703,7 +773,8 @@
           "Ganhe a confiança dele aos poucos e finalize a doma com um &6Olho de Aranha Fermentado&r.",
           "Domado, ele senta quando você manda, e a ferroada dele envenena."
         ]
-      }
+      },
+      "perk": "fighter"
     },
     {
       "key": "duck",
@@ -731,7 +802,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Domado, ele pesca sozinho. Leve ele no &6Saco de Pato&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "goose",
@@ -753,13 +825,14 @@
       "lines": {
         "en": [
           "Tame it by &6petting&r: right click with an empty hand.",
-          "A tamed goose follows you and scares off the monsters around."
+          "A tamed goose can follow you and scares off the monsters around."
         ],
         "pt": [
           "Dome com &6carinho&r: botão direito com a mão vazia.",
-          "Domado, ele te segue e intimida os monstros por perto."
+          "Domado, ele pode te seguir e intimida os monstros por perto."
         ]
-      }
+      },
+      "perk": "hunter"
     },
     {
       "key": "frostbiter",
@@ -787,7 +860,8 @@
           "Dê &6Azevinho&r até ele aceitar você: pode levar algumas tentativas.",
           "Coloque a &6Sela&r e guie com &6Azevinho na Vara&r. Ele solta os chifres e dá leite. Montado, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre)."
         ]
-      }
+      },
+      "perk": "rider"
     },
     {
       "key": "red_panda",
@@ -815,7 +889,8 @@
           "&6Bagas Doces&r atraem e o &6carinho&r doma: botão direito com a mão vazia.",
           "Domado, ele corre atrás de você e tira uma soneca quando você para."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "shima_enaga",
@@ -843,7 +918,8 @@
           "Um passarinho da neve. Dome com &6carinho&r: botão direito com a mão vazia.",
           "Domado, ele voa atrás de você aonde for."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "ladybug",
@@ -871,7 +947,9 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Domada, ela solta uma aura que cura."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:regeneration"
     },
     {
       "key": "roly_poly",
@@ -899,7 +977,9 @@
           "&6Cogumelos&r atraem e o &6carinho&r doma: botão direito com a mão vazia.",
           "Coloque um &6Baú&r nele domado e ele carrega itens para você."
         ]
-      }
+      },
+      "perk": "shell",
+      "aura": "minecraft:haste"
     },
     {
       "key": "snail",
@@ -927,7 +1007,9 @@
           "&6Folhas&r atraem e o &6carinho&r doma: botão direito com a mão vazia.",
           "Use um &6Frasco de Vidro&r nele para pegar &6Gosma de Caracol&r."
         ]
-      }
+      },
+      "perk": "shell",
+      "aura": "minecraft:resistance"
     },
     {
       "key": "stag_beetle",
@@ -955,7 +1037,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Domado, ele luta ao seu lado."
         ]
-      }
+      },
+      "perk": "fighter"
     },
     {
       "key": "stick_bug",
@@ -977,12 +1060,17 @@
       "lines": {
         "en": [
           "Hard to spot among the twigs. Tame it by &6petting&r: right click with an empty hand.",
-          "A tamed one follows you around."
+          "A tamed one can follow you around."
         ],
         "pt": [
           "Difícil de achar no meio dos galhos. Dome com &6carinho&r: botão direito com a mão vazia.",
-          "Domado, ele te segue por aí."
+          "Domado, ele pode te seguir por aí."
         ]
+      },
+      "perk": "nimble",
+      "trait": {
+        "en": "On the daily petting it may find &6Sticks&r (5 hearts) and &6Apples&r (8).",
+        "pt": "No carinho do dia pode achar &6Gravetos&r (5 corações) e &6Maçãs&r (8)."
       }
     },
     {
@@ -1011,7 +1099,9 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Domado, ele ataca seus inimigos de longe."
         ]
-      }
+      },
+      "perk": "shell",
+      "aura": "minecraft:strength"
     },
     {
       "key": "penguin",
@@ -1039,7 +1129,9 @@
           "Só os filhotes aprendem: toque a &6Flauta&r perto de um pinguinzinho. Os adultos dizem que já estão velhos para música.",
           "Toque o instrumento dele por perto para ensinar música: só 1 em cada 3, mais ou menos, tem talento. Chame um músico domado de volta com o &6Apito&r e leve ele numa &6Maleta&r."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:dolphins_grace"
     },
     {
       "key": "mantis",
@@ -1067,7 +1159,9 @@
           "O instrumento dele é o &6Violino&r.",
           "Toque o instrumento dele por perto para ensinar música: só 1 em cada 3, mais ou menos, tem talento. Chame um músico domado de volta com o &6Apito&r e leve ele numa &6Maleta&r."
         ]
-      }
+      },
+      "perk": "fighter",
+      "aura": "minecraft:strength"
     },
     {
       "key": "macaw",
@@ -1095,7 +1189,9 @@
           "O instrumento dela é o &6Contrabaixo&r. Arara selvagem faz charadas e paga a resposta com uma pena.",
           "Toque o instrumento dele por perto para ensinar música: só 1 em cada 3, mais ou menos, tem talento. Chame um músico domado de volta com o &6Apito&r e leve ele numa &6Maleta&r."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:luck"
     },
     {
       "key": "beaver",
@@ -1123,7 +1219,9 @@
           "O instrumento dele é o &6Saxofone&r.",
           "Toque o instrumento dele por perto para ensinar música: só 1 em cada 3, mais ou menos, tem talento. Chame um músico domado de volta com o &6Apito&r e leve ele numa &6Maleta&r."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:haste"
     },
     {
       "key": "sea_lion",
@@ -1151,7 +1249,9 @@
           "O instrumento dele é o &6Tambor&r.",
           "Toque o instrumento dele por perto para ensinar música: só 1 em cada 3, mais ou menos, tem talento. Chame um músico domado de volta com o &6Apito&r e leve ele numa &6Maleta&r."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:water_breathing"
     },
     {
       "key": "lemur",
@@ -1179,7 +1279,9 @@
           "O instrumento dele é o &6Oboé&r.",
           "Toque o instrumento dele por perto para ensinar música: só 1 em cada 3, mais ou menos, tem talento. Chame um músico domado de volta com o &6Apito&r e leve ele numa &6Maleta&r."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:jump_boost"
     },
     {
       "key": "fauna_red_panda",
@@ -1207,7 +1309,9 @@
           "O panda-vermelho da orquestra. O instrumento dele é o &6Keytar&r, e o &6Bambu&r vira Bambu Afiado nas patas dele.",
           "Toque o instrumento dele por perto para ensinar música: só 1 em cada 3, mais ou menos, tem talento. Chame um músico domado de volta com o &6Apito&r e leve ele numa &6Maleta&r."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:speed"
     },
     {
       "key": "madame_butterfly",
@@ -1235,7 +1339,9 @@
           "Atraia ela com a &6Oferenda para M. Borboleta&r e depois toque o &6Violoncelo&r para ela.",
           "Ela rege as borboletas em volta dela."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:slow_falling"
     },
     {
       "key": "quirky_frog",
@@ -1263,7 +1369,9 @@
           "Ache um coral com 5 sapos ou mais e entregue a &6Batuta&r ao sapo que rege.",
           "Ele vira o regente da sua orquestra."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:jump_boost"
     },
     {
       "key": "rabbit",
@@ -1291,7 +1399,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia. A cenoura é para cruzar.",
           "Com afeição, traz &6Pé de Coelho&r e &6Lã Fina&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "frog",
@@ -1319,7 +1428,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Com afeição, traz &6Coxa de Rã&r e &6Seiva&r. Come slimes pequenos e solta &6Bola de Slime&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "crow",
@@ -1347,6 +1457,11 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Domado, vai no seu ombro, como o papagaio, e grasna quando um perigo chega perto."
         ]
+      },
+      "perk": "nimble",
+      "trait": {
+        "en": "On the daily petting it may find shiny things: &6Gold Nuggets&r (5 hearts, more at 8) and an &6Emerald&r (10).",
+        "pt": "No carinho do dia pode achar coisas brilhantes: &6Pepitas de Ouro&r (5 corações, mais aos 8) e uma &6Esmeralda&r (10)."
       }
     },
     {
@@ -1369,12 +1484,17 @@
       "lines": {
         "en": [
           "Tame it by &6petting&r: right click with an empty hand.",
-          "Gives &6Milk&r with the &6Milk Pail&r. Tamed, it follows you to the barn."
+          "Gives &6Milk&r with the &6Milk Pail&r. Tamed, it can follow you to the barn."
         ],
         "pt": [
           "Dome com &6carinho&r: botão direito com a mão vazia.",
-          "Dá &6Leite&r com o &6Balde de Leite&r. Domada, segue você até o celeiro."
+          "Dá &6Leite&r com o &6Balde de Leite&r. Domada, pode seguir você até o celeiro."
         ]
+      },
+      "perk": "farm",
+      "trait": {
+        "en": "On the daily petting it may find &6Fertilizer&r (4 hearts, more at 8).",
+        "pt": "No carinho do dia pode achar &6Fertilizante&r (4 corações, mais aos 8)."
       }
     },
     {
@@ -1403,7 +1523,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Dá &6Leite&r e, com afeição, acha &6Trufas&r. Uma &6Tigela&r tira ensopado de cogumelo."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "pig",
@@ -1431,7 +1552,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Com afeição, fuça &6Trufas&r. Com &6Sela&r e &6Vara com Cenoura&r, vira montaria. Montado, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre)."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "sheep",
@@ -1459,7 +1581,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Dá lã na tesoura, &6Leite de Ovelha&r no balde e, com afeição, &6Lã Fina&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "chicken",
@@ -1487,7 +1610,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Bota ovos e, com afeição, &6Ovos Grandes&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "goat",
@@ -1515,6 +1639,11 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Dá &6Leite de Cabra&r com o &6Balde de Leite&r. Quando dá cabeçada, pode soltar um &6Chifre de Cabra&r."
         ]
+      },
+      "perk": "farm",
+      "trait": {
+        "en": "On the daily petting it may find &6Amethyst Shards&r in the rocks (5 hearts, more at 9).",
+        "pt": "No carinho do dia pode achar &6Fragmentos de Ametista&r nas pedras (5 corações, mais aos 9)."
       }
     },
     {
@@ -1543,7 +1672,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Com afeição, traz &6Maracujá&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "bee",
@@ -1571,6 +1701,11 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Poliniza as plantações por onde passa e enche colmeias de mel."
         ]
+      },
+      "perk": "nimble",
+      "trait": {
+        "en": "On the daily petting it may give &6Honeycomb&r (5 hearts) and a &6Honey Bottle&r (8).",
+        "pt": "No carinho do dia pode dar &6Favo de Mel&r (5 corações) e &6Frasco de Mel&r (8)."
       }
     },
     {
@@ -1599,7 +1734,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Com afeição, traz &6Ovo de Tartaruga&r e &6Asa de Libélula&r. O filhote solta &6Escama de Tartaruga&r ao crescer."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "panda",
@@ -1627,7 +1763,8 @@
           "Dome com &6Cana-de-Açúcar&r.",
           "Com afeição, traz &6Laranjas&r. Filhote que espirra solta &6Bola de Slime&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "dolphin",
@@ -1655,7 +1792,9 @@
           "Dome com &6Algas Secas&r.",
           "Nadar perto dele dá &6Dádiva Marinha&r, e com peixe ele leva você até um tesouro."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:dolphins_grace"
     },
     {
       "key": "squid",
@@ -1683,7 +1822,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "O &6Balde de Leite&r tira &6Bolsa de Tinta&r. Com afeição, traz &6Tinta Antiga&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "glow_squid",
@@ -1711,7 +1851,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "O &6Balde de Leite&r tira &6Bolsa de Tinta Brilhante&r. Com afeição, traz &6Tinta Lendária&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "armadillo",
@@ -1739,6 +1880,11 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Escove com o &6Pincel&r para tirar &6Escama de Tatu&r, que faz a armadura de lobo."
         ]
+      },
+      "perk": "shell",
+      "trait": {
+        "en": "On the daily petting it may drop 1 &6Armadillo Scute&r (5 hearts) and 2 more (9).",
+        "pt": "No carinho do dia pode soltar 1 &6Escama de Tatu&r (5 corações) e mais 2 (9)."
       }
     },
     {
@@ -1767,7 +1913,8 @@
           "Dome com um &6Bloco de Musgo&r.",
           "Fareja sementes antigas no chão e, com afeição, traz &6Fragmentos de Artefato&r e &6Ovo de Farejador&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "strider",
@@ -1795,7 +1942,9 @@
           "Dome com um &6Fungo Carmesim&r.",
           "Com &6Sela&r e &6Vara com Fungo Distorcido&r, leva você por cima da lava. Montado, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre)."
         ]
-      }
+      },
+      "perk": "rider",
+      "aura": "minecraft:fire_resistance"
     },
     {
       "key": "moobloom",
@@ -1823,7 +1972,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Dá &6Leite de Ametista&r com o balde e, com afeição, o &6Totem do Brilho&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "snow_pig",
@@ -1851,7 +2001,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Com afeição, fuça &6Trufas&r, como o porco comum."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "water_buffalo",
@@ -1879,6 +2030,11 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Dá &6Leite de Búfala&r com o &6Balde de Leite&r."
         ]
+      },
+      "perk": "farm",
+      "trait": {
+        "en": "On the daily petting it may find &6Alpine Salt&r (4 hearts, more at 8).",
+        "pt": "No carinho do dia pode achar &6Sal Alpino&r (4 corações, mais aos 8)."
       }
     },
     {
@@ -1912,7 +2068,12 @@
         "meadow:umbra_cow",
         "meadow:warped_cow",
         "meadow:wooly_sheep"
-      ]
+      ],
+      "perk": "farm",
+      "trait": {
+        "en": "On the daily petting it may find &6Fine Wool&r (4 hearts).",
+        "pt": "No carinho do dia pode achar &6Lã Fina&r (4 corações)."
+      }
     },
     {
       "key": "chapple",
@@ -1940,6 +2101,11 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Bota &6Maçãs&r de tempos em tempos e pode ser tosquiada."
         ]
+      },
+      "perk": "farm",
+      "trait": {
+        "en": "On the daily petting it may find &6Apples&r (3 hearts) and a &6Golden Apple&r (9).",
+        "pt": "No carinho do dia pode achar &6Maçãs&r (3 corações) e uma &6Maçã Dourada&r (9)."
       }
     },
     {
@@ -1968,6 +2134,11 @@
           "Dome com uma &6Maçã&r.",
           "Dá &6Leite de Búfala&r com o &6Balde de Leite&r."
         ]
+      },
+      "perk": "heavy",
+      "trait": {
+        "en": "On the daily petting it may find &6Fine Wool&r (5 hearts) and &6Leather&r (7).",
+        "pt": "No carinho do dia pode achar &6Lã Fina&r (5 corações) e &6Couro&r (7)."
       }
     },
     {
@@ -1996,7 +2167,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Dá &6Leite de Ovelha&r no balde e, com afeição, &6Lã Fina&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "deer",
@@ -2024,7 +2196,8 @@
           "Dome com uma &6Maçã&r.",
           "Com afeição, traz frutinhas secas (mirtilo, morango, bagas doces e outras)."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "cassowary",
@@ -2052,7 +2225,8 @@
           "Dome com &6Bagas Doces&r.",
           "Ave brava: domada, briga do seu lado contra quem atacar você."
         ]
-      }
+      },
+      "perk": "fighter"
     },
     {
       "key": "wild_beaver",
@@ -2080,6 +2254,11 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Dê toras: ele rói a casca e devolve &6Troncos Descascados&r."
         ]
+      },
+      "perk": "nimble",
+      "trait": {
+        "en": "On the daily petting it may find 4 &6Logs&r of oak, birch or spruce (5 hearts).",
+        "pt": "No carinho do dia pode achar 4 &6Troncos&r de carvalho, bétula ou pinheiro (5 corações)."
       }
     },
     {
@@ -2108,7 +2287,8 @@
           "Dome com um &6Fardo de Feno&r.",
           "Dá para montar, e domado ele investe contra quem atacar você."
         ]
-      }
+      },
+      "perk": "heavy"
     },
     {
       "key": "giraffe",
@@ -2136,7 +2316,8 @@
           "Dome com &6Folhas&r.",
           "Dá para montar e ela corre em arrancadas. Do alto, alcança as folhas das acácias."
         ]
-      }
+      },
+      "perk": "rider"
     },
     {
       "key": "hippo",
@@ -2164,7 +2345,8 @@
           "Dome com uma &6Fatia de Melancia&r.",
           "Forte e bravo: domado, morde quem atacar você."
         ]
-      }
+      },
+      "perk": "heavy"
     },
     {
       "key": "lion",
@@ -2195,7 +2377,8 @@
       },
       "also": [
         "wildernature:lioness"
-      ]
+      ],
+      "perk": "lion"
     },
     {
       "key": "raccoon",
@@ -2223,7 +2406,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Com afeição, acha &6Saco de Comida&r, &6Saco de Lixo&r e até &6Tesouro de Artefatos&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "squirrel",
@@ -2251,7 +2435,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Com afeição, junta frutinhas silvestres (salmonberry e boysenberry) para você."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "swift_fox",
@@ -2279,7 +2464,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Quem ganha a confiança dela recebe presentes de vez em quando."
         ]
-      }
+      },
+      "perk": "hunter"
     },
     {
       "key": "otter",
@@ -2307,6 +2493,11 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Caça peixes no rio e quebra mariscos boiando de barriga para cima."
         ]
+      },
+      "perk": "hunter",
+      "trait": {
+        "en": "On the daily petting it may find a &6Clam&r (5 hearts) and a &6Pearl&r (9).",
+        "pt": "No carinho do dia pode achar um &6Marisco&r (5 corações) e uma &6Pérola&r (9)."
       }
     },
     {
@@ -2335,7 +2526,9 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Perto dele, você ganha bolhas de ar debaixo d'água. Cabe num balde."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:water_breathing"
     },
     {
       "key": "sea_bunny",
@@ -2363,7 +2556,9 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Um &6Frasco de Vidro&r tira a &6Gosma de Coelho-do-Mar&r. Cabe num balde."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:luck"
     },
     {
       "key": "leaf_insect",
@@ -2385,12 +2580,17 @@
       "lines": {
         "en": [
           "Tame it by &6petting&r: right click with an empty hand.",
-          "A companion animal: tamed, it follows you and never despawns."
+          "A companion animal: tamed, it can follow you and never despawns."
         ],
         "pt": [
           "Dome com &6carinho&r: botão direito com a mão vazia.",
-          "Bicho de companhia: domado, segue você e nunca some do mundo."
+          "Bicho de companhia: domado, pode seguir você e nunca some do mundo."
         ]
+      },
+      "perk": "nimble",
+      "trait": {
+        "en": "On the daily petting it may find &6Saplings&r of oak, birch or cherry (5 hearts).",
+        "pt": "No carinho do dia pode achar &6Mudas&r de carvalho, bétula ou cerejeira (5 corações)."
       }
     },
     {
@@ -2413,12 +2613,17 @@
       "lines": {
         "en": [
           "Tame it by &6petting&r: right click with an empty hand.",
-          "A companion animal: tamed, it follows you and never despawns."
+          "A companion animal: tamed, it can follow you and never despawns."
         ],
         "pt": [
           "Dome com &6carinho&r: botão direito com a mão vazia.",
-          "Bicho de companhia: domado, segue você e nunca some do mundo."
+          "Bicho de companhia: domado, pode seguir você e nunca some do mundo."
         ]
+      },
+      "perk": "nimble",
+      "trait": {
+        "en": "On the daily petting it may find 3 &6Flowers&r (5 hearts).",
+        "pt": "No carinho do dia pode achar 3 &6Flores&r (5 corações)."
       }
     },
     {
@@ -2447,7 +2652,9 @@
           "Dome com uma &6Bola de Neve&r.",
           "Os adultos não aprendem música, mas cruzam com peixe: os filhotes são pinguinzinhos que aprendem a &6Flauta&r."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:resistance"
     },
     {
       "key": "quark_crab",
@@ -2475,7 +2682,9 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Dança quando toca música por perto. A &6Casca de Caranguejo Violinista&r vira Poção de Resiliência."
         ]
-      }
+      },
+      "perk": "shell",
+      "aura": "quark:resilience"
     },
     {
       "key": "toretoise",
@@ -2497,12 +2706,17 @@
       "lines": {
         "en": [
           "Tame it with a &6Melon Slice&r.",
-          "Break the ore on its shell to get the ore. &6Glow Berries&r make it grow back."
+          "Hit the ore on its shell with a pickaxe to get the ore; hold &6Shift&r if it is yours. &6Glow Berries&r make it grow back."
         ],
         "pt": [
           "Dome com uma &6Fatia de Melancia&r.",
-          "Quebre o minério do casco para ganhar o minério. &6Bagas Brilhantes&r fazem ele crescer de novo."
+          "Bata no minério do casco com a picareta para ganhar o minério; se ela for sua, segure &6Shift&r. &6Bagas Brilhantes&r fazem ele crescer de novo."
         ]
+      },
+      "perk": "shell",
+      "trait": {
+        "en": "More hearts, more ore: each mining gives the ore &62 times&r at 5 hearts, &63 times&r at 7 and &64 times&r at 9. From 5 hearts the daily petting also makes a bare shell grow a new ore.",
+        "pt": "Mais corações, mais minério: cada mineração rende o minério &62 vezes&r aos 5 corações, &63 vezes&r aos 7 e &64 vezes&r aos 9. A partir de 5 corações, o carinho do dia também faz nascer minério novo no casco vazio."
       }
     },
     {
@@ -2525,13 +2739,15 @@
       "lines": {
         "en": [
           "Tame it with an &6Apple&r.",
-          "A companion animal: tamed, it follows you and never despawns."
+          "A companion animal: tamed, it can follow you and never despawns."
         ],
         "pt": [
           "Dome com uma &6Maçã&r.",
-          "Bicho de companhia: domado, segue você e nunca some do mundo."
+          "Bicho de companhia: domado, pode seguir você e nunca some do mundo."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:luck"
     },
     {
       "key": "youkai_boar",
@@ -2553,12 +2769,17 @@
       "lines": {
         "en": [
           "Tame it with a &6Brown Mushroom&r.",
-          "A companion animal: tamed, it follows you and never despawns."
+          "A companion animal: tamed, it can follow you and never despawns."
         ],
         "pt": [
           "Dome com um &6Cogumelo Marrom&r.",
-          "Bicho de companhia: domado, segue você e nunca some do mundo."
+          "Bicho de companhia: domado, pode seguir você e nunca some do mundo."
         ]
+      },
+      "perk": "shell",
+      "trait": {
+        "en": "On the daily petting it may find &6Truffles&r, like the pig (5 hearts).",
+        "pt": "No carinho do dia pode achar &6Trufas&r, como o porco (5 corações)."
       }
     },
     {
@@ -2587,6 +2808,11 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Cava na areia e cabe num balde."
         ]
+      },
+      "perk": "shell",
+      "trait": {
+        "en": "On the daily petting it may find &6Clay Balls&r (5 hearts) and a &6Nautilus Shell&r (9).",
+        "pt": "No carinho do dia pode achar &6Bolas de Argila&r (5 corações) e uma &6Concha de Náutilo&r (9)."
       }
     },
     {
@@ -2615,7 +2841,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Com afeição, traz &6Pedaço de Concha de Caracol&r e &6Morango&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "autumn_turkey",
@@ -2643,7 +2870,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Com afeição, traz &6Ovo Grande de Peru&r e &6Pena Antiga&r."
         ]
-      }
+      },
+      "perk": "farm"
     },
     {
       "key": "longwing_butterfly",
@@ -2671,7 +2899,9 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Fertiliza as plantas por onde passa, como farinha de osso."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:jump_boost"
     },
     {
       "key": "moth",
@@ -2699,7 +2929,9 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Voa atrás da luz à noite: um bichinho calmo de companhia."
         ]
-      }
+      },
+      "perk": "nimble",
+      "aura": "minecraft:night_vision"
     },
     {
       "key": "cochineal",
@@ -2727,7 +2959,8 @@
           "Dome com &6Açúcar&r.",
           "Com &6Sela&r, vira montaria que salta longe. Com afeição, traz &6Casca de Carmim&r. Montado, segure &6Alt esquerdo&r para olhar em volta sem virar a montaria (câmera livre)."
         ]
-      }
+      },
+      "perk": "rider"
     },
     {
       "key": "box_turtle",
@@ -2749,13 +2982,15 @@
       "lines": {
         "en": [
           "Tame it by &6petting&r: right click with an empty hand.",
-          "A companion animal: tamed, it follows you and never despawns."
+          "A companion animal: tamed, it can follow you and never despawns."
         ],
         "pt": [
           "Dome com &6carinho&r: botão direito com a mão vazia.",
-          "Bicho de companhia: domado, segue você e nunca some do mundo."
+          "Bicho de companhia: domado, pode seguir você e nunca some do mundo."
         ]
-      }
+      },
+      "perk": "shell",
+      "aura": "minecraft:resistance"
     },
     {
       "key": "arrau_turtle",
@@ -2777,13 +3012,15 @@
       "lines": {
         "en": [
           "Tame it by &6petting&r: right click with an empty hand.",
-          "A companion animal: tamed, it follows you and never despawns."
+          "A companion animal: tamed, it can follow you and never despawns."
         ],
         "pt": [
           "Dome com &6carinho&r: botão direito com a mão vazia.",
-          "Bicho de companhia: domado, segue você e nunca some do mundo."
+          "Bicho de companhia: domado, pode seguir você e nunca some do mundo."
         ]
-      }
+      },
+      "perk": "shell",
+      "aura": "minecraft:water_breathing"
     },
     {
       "key": "starshell_turtle",
@@ -2805,13 +3042,15 @@
       "lines": {
         "en": [
           "Tame it by &6petting&r: right click with an empty hand.",
-          "A companion animal: tamed, it follows you and never despawns."
+          "A companion animal: tamed, it can follow you and never despawns."
         ],
         "pt": [
           "Dome com &6carinho&r: botão direito com a mão vazia.",
-          "Bicho de companhia: domado, segue você e nunca some do mundo."
+          "Bicho de companhia: domado, pode seguir você e nunca some do mundo."
         ]
-      }
+      },
+      "perk": "shell",
+      "aura": "minecraft:night_vision"
     },
     {
       "key": "crabbers_crab",
@@ -2833,12 +3072,17 @@
       "lines": {
         "en": [
           "Tame it by &6petting&r: right click with an empty hand.",
-          "A companion animal: tamed, it follows you and never despawns."
+          "A companion animal: tamed, it can follow you and never despawns."
         ],
         "pt": [
           "Dome com &6carinho&r: botão direito com a mão vazia.",
-          "Bicho de companhia: domado, segue você e nunca some do mundo."
+          "Bicho de companhia: domado, pode seguir você e nunca some do mundo."
         ]
+      },
+      "perk": "shell",
+      "trait": {
+        "en": "On the daily petting it may find a &6Clam&r (5 hearts) and a &6Pearl&r (8).",
+        "pt": "No carinho do dia pode achar um &6Marisco&r (5 corações) e uma &6Pérola&r (8)."
       }
     },
     {
@@ -2867,7 +3111,8 @@
           "Dome com &6carinho&r: botão direito com a mão vazia.",
           "Tosquie para tirar a pelagem; &6Bola de Slime&r e &6Creme de Magma&r mudam o penteado. Com afeição, traz &6Lã Fina&r."
         ]
-      }
+      },
+      "perk": "farm"
     }
   ],
   "taming": {
@@ -3081,5 +3326,75 @@
     "faunaandorchestra:red_panda",
     "faunaandorchestra:madame_butterfly",
     "faunaandorchestra:quirky_frog"
-  ]
+  ],
+  "auras": {
+    "line": {
+      "en": "From &65 hearts&r it gives you &6{e}&r while you are within &68 blocks&r of it, and up to &618 blocks&r at 10 hearts.",
+      "pt": "A partir de &65 corações&r ele te dá &6{e}&r enquanto você está a até &68 blocos&r dele, e a até &618 blocos&r aos 10 corações."
+    },
+    "level": {
+      "en": " At 10 hearts the effect goes up to level II.",
+      "pt": " Aos 10 corações o efeito sobe para o nível II."
+    },
+    "leveled": [
+      "minecraft:speed",
+      "minecraft:haste",
+      "minecraft:jump_boost",
+      "minecraft:luck"
+    ],
+    "names": {
+      "minecraft:speed": {
+        "en": "Speed",
+        "pt": "Velocidade"
+      },
+      "minecraft:haste": {
+        "en": "Haste",
+        "pt": "Pressa"
+      },
+      "minecraft:jump_boost": {
+        "en": "Jump Boost",
+        "pt": "Supersalto"
+      },
+      "minecraft:luck": {
+        "en": "Luck",
+        "pt": "Sorte"
+      },
+      "minecraft:regeneration": {
+        "en": "Regeneration",
+        "pt": "Regeneração"
+      },
+      "minecraft:resistance": {
+        "en": "Resistance",
+        "pt": "Resistência"
+      },
+      "minecraft:strength": {
+        "en": "Strength",
+        "pt": "Força"
+      },
+      "minecraft:water_breathing": {
+        "en": "Water Breathing",
+        "pt": "Respiração Aquática"
+      },
+      "minecraft:dolphins_grace": {
+        "en": "Dolphin's Grace",
+        "pt": "Dádiva Marinha"
+      },
+      "minecraft:night_vision": {
+        "en": "Night Vision",
+        "pt": "Visão Noturna"
+      },
+      "minecraft:slow_falling": {
+        "en": "Slow Falling",
+        "pt": "Queda Lenta"
+      },
+      "minecraft:fire_resistance": {
+        "en": "Fire Resistance",
+        "pt": "Resistência ao Fogo"
+      },
+      "quark:resilience": {
+        "en": "Resilience",
+        "pt": "Resiliência"
+      }
+    }
+  }
 }

@@ -32,7 +32,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Sodium + Iris instead of Embeddium + Oculus: shaders and performance on the new version
 + Free look: hold left Alt while mounted on a horse or another mount to look around without turning the character
 + Auto Hide HUD: the interface hides itself when it is not in use
-+ Clothing from any mod goes in the Curios head, body and feet slots
++ Clothing from any mod goes in the Curios head, body, legs and feet slots, and everything you wear shows at the same time, even two hats
 + Lanterns and hot or cold items count in either hand and also in Curios
 + Hostile mobs only spawn below level 50 or in other dimensions, so the overworld surface is calmer
 + Towns with the classic street layout from 1.20.1
@@ -61,7 +61,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + KJ Foliage: stylized grass that bends as you walk through it
 + Fancy World Animations: doors, trapdoors, chests, bells, lanterns and other blocks move with animations
 + Having a Blast: in explosions, blocks fly, bounce and pop into their drops
-+ Freecam: detach the camera with F4 to see your build from afar
++ Freecam: detach the camera with F4 to see your build from afar, like a spectator: no interface, no noise, and through blocks and airships
 + Minecraft Cursor and Smooth Swapping: the cursor changes with what you point at, and items slide around the inventory
 
 ### Changed
@@ -70,13 +70,20 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Minecraft 1.21.1 with NeoForge 21.1.265
 + Iris now comes with the Complementary Reimagined shader on, and Distant Horizons shows the far terrain
 + Shops: with a discount, each item shows up only once, with the old price struck through beside the new one
-+ Villagers: they stroll more, visit their trade now and then and make room right away when you stop within 2 blocks, even at their trade or at the helm, except in a conversation
++ Villagers: they stroll more, visit their trade now and then and make room right away when you stop within 2 blocks, even at their trade or at the helm, except in a conversation; they also no longer stand around in doors and gates
 + Villagers are animated like other players, with poses at their trade: Haruna holds the helm, and Maria sometimes sits on a tamed horse
-+ Items that fall into the void rise back to your height and float in blue fire
++ Items you drop into the void, or that fall from what you break, chop down or defeat, come right back and float beside you in blue fire
++ Vacuum: there are no seasons between the islands anymore, and out there Distant Horizons sees up to 500 chunks; near an island it goes back to the distance you picked
++ Hearts: extra health makes the sprout grow, with a bud on the second row and an open flower on the third; from there on only the color changes, and absorption hearts follow the same idea
 + Seasonal shops: furniture and decoration at the Carpenter, clothes at the Shepherd, ship parts at the Fisher and travel gear at the Guild
 + Upgrades for chests, drawers and backpacks are now sold at the Market, and the printer at the Artisan
 + Backpacks, chests, barrels and shulker boxes level up at the smithing table and keep their contents
-+ Curios wheel: hold Left Alt on foot to use an equipped item
++ Curios wheel: hold Left Alt on foot to use an equipped item (clothes and hats stay out of it)
++ Pet command wheel: hold Shift and right click any pet of yours to follow, wander, stay still or attack one or several targets in a queue; the whistle in the center calls it back to you, and a following pet teleports to you when it is far
++ Life with your animals: staying close, riding, being followed, giving orders and interacting give Husbandry experience, and nearly all of it raises affection too
++ Every animal grows with affection: from 5 hearts on, lions, elephants and other fighters get stronger, mounts run faster, the toretoise gives up to 4 times more ore, and many animals give you effects or bring you finds on the daily petting
++ Whistle in the Curios wheel: brings the last horse you rode to where you stand
++ The Curios, pet and emote (E key) wheels work the same way: hold to open, release to choose and right click to leave; in the emote one, scroll to change the page
 + The portable engine handles 8 times more load
 + Some key binds were renamed (ParCool, Refined Storage, Relics and Punchy): set them again in Controls if needed
 + Worlds from the 1.20.1 edition are converted on a copy, and blocks from mods that did not come along disappear

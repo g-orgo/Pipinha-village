@@ -640,12 +640,12 @@
       },
       "lines": {
         "en": [
-          "&aThrowing yourself into the void does not kill you&r, and you lose nothing. Below the world you come back at the top of the sky, over the same spot, and fall again. &6Items&r that fall rise back to your height and float there with blue fire: pick them up before they vanish, like any dropped item.",
+          "&aThrowing yourself into the void does not kill you&r, and you lose nothing. Below the world you come back at the top of the sky, over the same spot, and fall again. &6Items&r you drop, or that fall from what you break or defeat, come right back and float beside you with blue fire: pick them up before they vanish, like any dropped item.",
           "That landing does not hurt, whatever the height. Steer while you fall to land on an island, or use &6/home&r to go back.",
           "&cOnly the void is safe.&r A normal fall, from the boat straight down to an island, still hurts and can kill."
         ],
         "pt": [
-          "&aSe jogar no vazio não mata você&r, e você não perde nada. Abaixo do mundo você volta no alto do céu, em cima do mesmo ponto, e cai de novo. &6Itens&r que caem sobem até a sua altura e flutuam ali com fogo azul: pegue antes que sumam, como qualquer item no chão.",
+          "&aSe jogar no vazio não mata você&r, e você não perde nada. Abaixo do mundo você volta no alto do céu, em cima do mesmo ponto, e cai de novo. &6Itens&r que você deixa cair, ou que caem do que você quebra ou derrota, logo voltam e flutuam do seu lado com fogo azul: pegue antes que sumam, como qualquer item no chão.",
           "Esse pouso não machuca, de qualquer altura. Vá se guiando durante a queda para pousar numa ilha, ou use &6/home&r para voltar.",
           "&cSó o vazio é seguro.&r Uma queda comum, do barco direto para uma ilha, ainda machuca e pode matar."
         ]

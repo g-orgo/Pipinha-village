@@ -32,7 +32,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Sodium + Iris no lugar de Embeddium + Oculus: shaders e desempenho na versão nova
 + Câmera livre: segure Alt esquerdo montado num cavalo ou outra montaria para olhar em volta sem virar o personagem
 + Auto Hide HUD: a interface some sozinha quando não está em uso
-+ Roupas de qualquer mod vestem nos slots de cabeça, corpo e pés do Curios
++ Roupas de qualquer mod vestem nos slots de cabeça, corpo, pernas e pés do Curios, e tudo o que você veste aparece ao mesmo tempo, até dois chapéus
 + Lanternas e itens quentes ou frios contam em qualquer mão e também no Curios
 + Mobs hostis só nascem abaixo do nível 50 ou em outras dimensões, então a superfície do overworld fica mais tranquila
 + Cidades com o traçado de ruas clássico da 1.20.1
@@ -61,7 +61,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + KJ Foliage: grama estilizada, que se dobra quando você passa
 + Fancy World Animations: portas, alçapões, baús, sinos, lanternas e outros blocos se mexem com animação
 + Having a Blast: nas explosões, os blocos voam, quicam e estouram nos itens deles
-+ Freecam: solte a câmera com F4 para ver a construção de longe
++ Freecam: solte a câmera com F4 para ver a construção de longe, como um espectador: sem interface, sem barulho e atravessando blocos e naves
 + Minecraft Cursor e Smooth Swapping: o cursor muda conforme o que você aponta, e os itens deslizam no inventário
 
 ### Mudou
@@ -70,13 +70,20 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Minecraft 1.21.1 com NeoForge 21.1.265
 + Iris já vem com o shader Complementary Reimagined ligado, e o Distant Horizons mostra o terreno distante
 + Lojas: quem tem desconto vê cada item uma vez só, com o preço antigo riscado ao lado do novo
-+ Moradores: passeiam mais, visitam o próprio ofício de vez em quando e abrem espaço na hora quando você para a até 2 blocos, até no ofício e no timão, menos em conversa
++ Moradores: passeiam mais, visitam o próprio ofício de vez em quando e abrem espaço na hora quando você para a até 2 blocos, até no ofício e no timão, menos em conversa; também não ficam mais parados em portas e portões
 + Moradores animados como outros jogadores, com poses no próprio ofício: a Haruna segura o timão, e a Maria às vezes monta num cavalo domado
-+ Itens que caem no vazio sobem até a sua altura e flutuam com fogo azul
++ Itens que você deixa cair no vazio, ou que caem do que você quebra, derruba ou derrota, logo voltam e flutuam do seu lado com fogo azul
++ Vácuo: entre as ilhas não há mais estação, e ali o Distant Horizons enxerga até 500 chunks; perto de uma ilha volta a distância que você escolheu
++ Corações: a vida extra faz o broto crescer, com botão na segunda fileira e flor aberta na terceira; dali em diante só a cor muda, e os corações de absorção seguem a mesma ideia
 + Lojas da estação: móveis e enfeites no Carpinteiro, roupas na Pastora, peças de navio na Pescadora e equipamento de viagem na Guilda
 + Melhorias de baú, gaveta e mochila agora são vendidas no Mercado, e a impressora na Artesã
 + Mochilas, baús, barris e caixas de shulker sobem de nível na mesa de ferraria, sem perder o conteúdo
-+ Roda do Curios: segure Alt esquerdo a pé para usar um item equipado
++ Roda do Curios: segure Alt esquerdo a pé para usar um item equipado (roupas e chapéus ficam fora dela)
++ Roda de comandos do pet: segure Shift e clique com o botão direito em qualquer pet seu para seguir, passear, ficar parado ou mandar atacar um ou vários alvos em fila; o assobio no centro chama ele de volta, e quem segue se teletransporta quando fica longe
++ Convivência com os bichos: ficar perto, cavalgar, ser seguido, dar ordens e interagir rendem experiência de Husbandry, e quase tudo isso também aumenta o afeto
++ Todo animal evolui com o afeto: a partir de 5 corações, leões, elefantes e outros bichos de briga ficam mais fortes, montarias correm mais, a pedraruga rende até 4 vezes mais minério e muitos bichos te dão efeitos ou trazem achados no carinho do dia
++ Assobio na roda do Curios: traz o último cavalo que você montou até onde você está
++ Rodas do Curios, dos animais e de emotes (tecla E) funcionam igual: segure para abrir, solte para escolher e clique com o direito para sair; na de emotes, role o mouse para trocar de página
 + O motor portátil aguenta 8 vezes mais carga
 + Alguns atalhos mudaram de nome (ParCool, Refined Storage, Relics e Punchy): refaça no menu de controles se precisar
 + Mundos da edição 1.20.1 são convertidos numa cópia, e blocos de mods que não vieram somem na conversão

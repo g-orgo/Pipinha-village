@@ -1501,3 +1501,223 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Verificação**: carregador real com os 137 jars embutidos do pack: 274 cópias e 255 MB a menos no heap, 28.999 arquivos com o mesmo conteúdo, também depois de uma thread interrompida. A parte das texturas só foi compilada, com os nomes conferidos no jar do jogo. Nada visto no jogo; o log diz os números em `[memFix] nested jars` e `[memFix] ... reduced textures`.
 - **Em aberto**: o que cresce fora do heap durante a sessão.
 - **Reverter**: tirar a thread `nestedJars` do `Society.java` e os dois mixins do `society.memory.mixins.json`, e recompilar; `systemctl --user disable --now pipinha-mem-recorder`; `flatpak override --user --unset-env=JDK_JAVA_OPTIONS com.overwolf.curseforge`.
+
+#### 2026-12-26: subir de nível pede lingote, não bloco (pedido do dono)
+- **Pedido**: mochila e outros itens pediam bloco do minério para evoluir; tem que ser lingote.
+- **Decisão**: toda melhoria da smithing table que pedia bloco de metal passa a pedir 1 lingote (1 diamante no nível de diamante, que não tem lingote): mochilas, baús, barris, barris limitados e caixas de shulker, martelos (`addHammerRecipes.js`) e varinhas de construção (`addToolRecipes.js`). Substitui o custo em bloco dos registros anteriores. Template e item anterior não mudam.
+- **Irrigadores** (complemento do mesmo dia, pedido do dono): a receita de bancada que evolui o irrigador anterior pede 1 lingote de ouro (ouro) e 1 diamante (diamante) no lugar do bloco (`addMiscRecipes.js`). A receita direta, com troncos e sem o irrigador anterior, continua com bloco, porque não é evolução.
+- **Fora**: as outras receitas de bancada que usam bloco, como máquinas e a estação de cerveja de cobre (4 blocos), e o Machado Dente de Dragão, que pede bloco de osso.
+
+#### 2026-12-26: ferramenta e armadura raras no loot, e bem encantadas (pedido do dono)
+- **Pedido**: apareciam ferramentas demais nos loots. Os encantamentos bons ficam, quase sempre com Remendo e mais algum, mas achar ferramenta ou parte de armadura tem que ser bem raro.
+- **Antes**: 34% do sorteio básico e 49% do rico das cidades eram equipamento, fora o item utilitário fixo de cada baú, as tabelas dos mods e a armadura que saía como cosmético.
+- **Decisão**: `loot/rareGearLoot.js` roda depois de todas as tabelas. Contêiner que sorteou equipamento tem 2% de chance de ficar com uma peça só; ela perde maldição e ganha Remendo (90%) e pelo menos mais um encantamento. A armadura sorteada como cosmético (`chestRulesLoot.js`) segue a mesma chance, e outro cosmético entra no lugar. Substitui o "1 equipamento em todo baú" das cidades. Regras em `conventions.md`, seção Cidades.
+- **Fora**: baú bônus, roupa, acessório, élitro, armadura de animal, relíquia, livro encantado, ferramenta sem durabilidade (chave do Create), drop de mob e venda de NPC.
+- **Dica nova**: `loot_rare_gear`.
+- **Verificação**: lógica no Rhino do pack com stubs (2% e 90% medidos em 40 mil sorteios) e assinaturas conferidas nos jars. Não visto no jogo.
+- **Reverter**: apagar `rareGearLoot.js` e voltar `chestRulesLoot.js` pelo git. Valores em `RARE_GEAR` no topo do script.
+
+#### 2026-12-26: leão com intervalo no rugido, e bicho grande domado obedece (relato do dono)
+- **Relato**: o leão repetia o som de aviso sem parar, e depois de "domado" não aceitava os modos do Redomesticate.
+- **Causa**: (1) no Wilder Nature 1.1.8 o aviso repete a cada 2 s, o rugido a cada 1,5 s, e cada leão do bando ruge junto. (2) O leão não estava domado: no save todos têm `RedomesticateTamed = 0`. Ele só é domado com Filé, mas o carinho mostrava corações e concluía a missão dele. (3) Mesmo domado, ele não seguiria: a IA do mod mira o jogador mais próximo (o dono incluso), volta para o centro do bando e dorme. (4) A missão "Companheiros" ainda ensinava o modo no clique de mão vazia, que virou Shift + roda.
+- **Decisão**: `pipinha_deerfix` ganhou mixins para leão, elefante, bisão, hipopótamo e casuar: domado, não trata jogador como ameaça nem volta para o bando; o leão que segue não dorme. O som de aviso de leão e casuar tem intervalo de 10 a 15 s, dividido pelos da mesma espécie a até 24 blocos (`WildPet.tryWarnCall`). Carinho em bicho grande selvagem diz qual item doma, e a missão desses só conclui domando. A roda de modos passou a valer para montaria domada pelo Redomesticate. A doma por item dos grandes foi mantida (opção recomendada, aplicada sem resposta do dono). Textos da missão corrigidos e dica `big_animal_taming`.
+- **Fora**: o ataque do leão selvagem continua igual, só o som mudou. Cavalos e parentes e músicos seguem sem modo.
+- **Verificação**: fora do jogo. Bytecode dos dois mods, alvos dos mixins conferidos no jar instalado, jar compilado, `run_pet_adopt.sh` sem falhas. Exige reiniciar o jogo; não visto no jogo.
+
+#### 2026-12-26: loja da profissão vale mais a pena que a loja comum (pedido do dono)
+- **Relato**: como Rancheiro, comprar ração com a Maria valia mais que no Feed Store, que também não vendia nada para avançar na área.
+- **Causa**: o preço unitário era igual ao das lojas comuns (16 por ração). Na Pechincha I o arredondamento deixava a Maria mais barata (14 contra 14,4).
+- **Decisão**: nas 5 lojas de profissão, item que outra loja vende sai 25% mais barato, com piso na melhor revenda. Ração, minhoca, adubos, feno, manteiga e sementes de uva baixaram.
+- **Itens novos**: Feed Store com moedor do Kaleidoscope Cookery (era o do Create, trocado a pedido do dono; 96, valor fixo; a manivela do Create que o girava saiu junto), balde, tesoura mágica, Poção Milagrosa, leitor de humor, cocho, tear, prensa de queijo e máquina de maionese. Farm Co-op com jarra de conserva, Seed Maker, desidratador, forcado e colheitadeira. Bait Shop com vara, armadilha, minhocário, caixa de pesca, radar, lago e defumador de peixe. Vintner com barril e barrica. Grocer com açúcar, sal, garrafa, pote, três panelas e marmitas.
+- **Máquina sem preço em outra loja**: valor fixo de pelo menos 1,5 vez os insumos da receita. Continua dando para fabricar.
+- **Limite**: no sal alpino com Pechincha III, Grocer e Mercado empatam, porque os dois já estão no valor da melhor revenda. Uva, trigo e hortaliças do Grocer, que nenhuma loja comum vende, ficaram com o preço de antes.
+- **Textos**: missões de contrato das 5 profissões, dica `phone_contacts` e descrição das 5 lojas.
+- **Verificação**: `check_shops.py` com 0 erros, comparação com todas as lojas comuns nos 4 níveis de Pechincha, em conta e em moeda. Não visto no jogo.
+- **Reverter**: voltar pelo git `profession_contacts.py`, `mercantil_discounts.py` e os 5 JSON.
+
+#### 2026-12-26: morador não fica parado em porta nem portão (pedido do dono)
+- **Pedido**: a regra que tira o morador de lugar ruim (borda aberta) também vale para portas e portões.
+- **Decisão** (`pipinha_skybound`, pacote `npc`): vão é a célula da porta ou do portão, aberto ou fechado, e a célula logo antes e logo depois dela no sentido da passagem (`Deck.isDoorway`). Nenhum destino do pacote (passeio a bordo, ofício, abrir espaço) cai num vão, e a Maria não monta em cavalo parado num. Quem para num vão por 1 segundo sai (`GiveWayGoal`), em terra e a bordo; se não houver para onde ir, tenta de novo a cada 10 segundos. Passar continua liberado.
+- **Exceções**: conversa ou loja aberta, a Haruna no timão e NPC configurado para ficar imóvel.
+- **Blocos**: `DoorBlock`, `FenceGateBlock`, tags `minecraft:doors` e `minecraft:fence_gates`, portas curtas e altas do Dramatic Doors e os 4 portões de estaca do Cluttered (fora das tags). Alçapão não conta.
+- **Dica nova**: `villager_doorway`; changelog do menu atualizado.
+- **Verificação**: jar compilado. Não visto no jogo; log `[npcsAboard] <nome>: leaving the doorway at <posição>`.
+- **Reverter**: pelo git e recompilar.
+
+#### 2026-12-26: blocos de metal e lingotes com preço de venda (pedido do dono)
+- **Pedido**: blocos de metal e lingotes de chumbo, prata e bismuto vendem na caixa de envio e mostram o valor, sem que comprar na loja e revender dê lucro.
+- **Regra**: minério bruto x 1,35 por lingote, liga pela soma dos lingotes, bloco por 9 lingotes, com teto na compra mais barata (ver `conventions.md`).
+- **Lingotes**: bismuto 43, chumbo 65, prata 85 (86 daria lucro: o Ferreiro vende a 128 e o bônus máximo é x 1,5).
+- **Blocos puros**: cobre 45, ferro 99, zinco 99, ouro 198, bismuto 387, chumbo 585, prata 765. Cobre, ferro, zinco e ouro já pagavam e não mostravam o valor.
+- **Ligas**: netherite 38412 (4 fragmentos e 4 bismutos por lingote), aço do vazio 38412 (o olho de ender não tem preço), aço 297 (3 ferros por lingote), ferro fundido 144 (o lingote já valia 16), ferro industrial 5 (1 ferro faz 2 blocos).
+- **Presos no teto**: latão 144, porque o Bibliotecário vende o lingote a 24, e electrum 765, porque a prata de 128 vira electrum só com mana. Os dois valem menos que os insumos da receita: vender o bloco não compensa, usar sim.
+- **Caixas de cogumelo e fungo (Hearth and Harvest)**: o preço ia para `global.mushrooms`, que o tooltip não lê. Agora vão para `global.crops`, e as de cogumelo marrom e vermelho passam pelo corte de colheita fácil, como as outras caixas: de 72 para 24 (9 cogumelos valem 27). As de fungo seguem em 144.
+- **Verificação**: valores finais por `sell_values.js`, `check_shops.py` e os cenários de `createMetalsTests.js` no Rhino do pack, e conta de revenda pelas lojas e receitas. Não visto no jogo.
+- **Reverter**: tirar as entradas de `global.ore` em `globalRegistry.js` e devolver `global.mushrooms` à lista de `globalRegistryStorageBlockPrices.js`.
+
+#### 2026-12-26: item do vazio volta mais cedo e para perto do jogador (pedido do dono)
+- **Pedido**: o item voltava longe do jogador e demorava; com uns 5 blocos de queda no vazio já deve voltar, para perto dele.
+- **Causa**: o item só virava 20 blocos abaixo do fundo do mundo e subia na própria coluna, sem andar para os lados.
+- **Decisão** (`pipinha_skybound`, `VoidItems`): vira com 5 blocos de queda se não há bloco nem contraption abaixo dele (`overVoid`), ou 5 blocos abaixo do fundo do mundo. Sobe até a altura do jogador, vai até 1,5 bloco dele e flutua. Enquanto o jogador anda ou o barco se move, o item acompanha; depois que chega, fica parado ali. Bloco no caminho é atravessado, e se o lugar ao lado está ocupado ele vai até o jogador. Substitui o "não vai na horizontal" de 2026-12-25.
+- **Quem recebe**: quem jogou o item ou, se ninguém jogou, o jogador mais próximo.
+- **Textos**: missão "Cair no Vazio", dica `void_items` e changelog do menu.
+- **Verificação**: assinaturas conferidas nos jars e jar compilado. Não visto no jogo; o log `[voiditem]` mostra a posição e os ticks do primeiro item.
+- **Reverter**: pelo git e recompilar.
+
+#### 2026-12-26: regen também limpa o mapa do FTB (pedido do dono)
+- **Pedido**: o regen deve apagar as partes do mapa do FTB que não serão mantidas, e o `Floating Islands` recebe só essa limpeza, sem regen novo.
+- **Decisão**: `tools/pack_tools/clean_ftb_map.py` apaga do mapa cada chunk fora da lista de mantidos, que volta a ficar como nunca explorado. O `regen_chunks.py` chama no fim, em qualquer modo, e passou a abortar com o jogo aberto. Os plots do Sable ficam. Se outro save usa o mesmo mapa (save copiado), o mapa não é limpo e o script avisa.
+- **Floating Islands** (jogo fechado): a lista de mantidos veio do `--dry` no backup do regen de 2026-12-25 (os mesmos 3174 chunks), e o que foi mapeado depois do regen ficou. 5102 chunks mantidos no mapa, 27831 apagados.
+- **Verificação**: regen completo numa cópia, chunks mantidos idênticos pixel a pixel, restauração do backup testada. Não visto no jogo.
+- **Reverter**: com o jogo fechado, extrair `saves/Floating Islands mapa-ftb backup-antes-limpeza-1.21.1-2026-12-26_*.zip` na raiz da instância.
+
+#### 2026-12-26: morador que cede o lugar a bordo sai andando na hora (relato do dono)
+- **Relato**: com o jogador parado ao lado, a Haruna solta o timão mas fica um tempo parada antes de se afastar. Vale para todos os NPCs.
+- **Causa**: em contraption, o Sable arredonda os pontos do caminho e o jogo não percebe que ela já está no primeiro; ver `erros-comuns.md`. No log de 2026-12-26, 3 saídas do timão ficaram 5,2 s no lugar.
+- **Decisão** (`pipinha_skybound`, `AboardGoal.passReachedNode`): ao abrir espaço a bordo, a distância é medida até o lugar real do ponto e o caminho avança. Em terra nada muda. No mesmo dia, a pedido do dono, a correção passou para a classe base e vale também para ir ao timão (`HelmGoal`), ir ao ofício (`WorkplaceGoal`) e passear a bordo (`DeckStrollGoal`). A ida da Maria até o cavalo (`RideGoal`) também recebeu a correção.
+- **Verificação**: regra de chegada conferida no bytecode do jogo e do Sable, jar compilado. Não visto no jogo.
+- **Reverter**: pelo git e recompilar.
+
+#### 2026-12-26: pets de briga atacam de verdade (pedido do dono)
+- **Pedido**: lobo, leão e outros animais que atacam, no modo seguir, devem atacar o que o dono bate e quem vier atrás do dono.
+- **Causa**: ver [[erros-comuns]], "Pets de briga nunca atacavam".
+- **Decisão**: `petAssistOwner.js` lê o autor do dano por `getActual` e, a cada 10 ticks, manda os pets sem briga contra o mob que tem o jogador como alvo. No `pipinha_deerfix`, a meta de seguir espera a briga acabar (até 24 blocos do dono) e o hipopótamo com alvo fica com ameaça 100.
+- **Fora**: creeper e ghast continuam poupados, como no lobo vanilla, e a abelha não é mandada, porque morre ao ferroar.
+- **Dica nova**: `pet_fighters`.
+- **Verificação**: script no Rhino do pack com entidades falsas (a versão antiga falha, a nova passa) e jar compilado. Não visto no jogo; logs `[petassist]`.
+- **Reverter**: pelo git e recompilar.
+
+#### 2026-12-26: roda de comandos dos pets e assobio (pedido do dono)
+- **Pedido**: o Shift + roda do mouse para trocar o modo do pet sai; no lugar, segurar Shift + clique direito no pet do dono abre uma roda com seguir, passear, ficar parado e atacar alvo, com o assobio no centro; e um assobio na roda do Curios traz o último cavalo montado.
+- **Causa**: a roda do mouse era pouco visível e não dava como mandar um pet atacar; o cavalo perdido longe do dono não tinha como voltar.
+- **Decisão**: um toque rápido de Shift + clique direito com as mãos vazias segue como Carry On; segurar o botão por 5 ticks abre a roda. A roda alcança 15 blocos, assim o pet pode ser chamado para fora da briga. O assobio só funciona pelo clique esquerdo no centro, então abrir a roda só para olhar não faz nada. A ordem de atacar aceita creeper e ghast (a defesa automática continua poupando os dois), nunca domado, jogador ou morador do easy_npc. O alvo fica até morrer, até o pet receber outra ordem ou até o assobio; depois do assobio, o pet ignora brigas por 10 segundos. Cavalo é movido, nunca copiado, e é achado mesmo com o chunk descarregado; a âncora do Horseman vai junto. A corneta de cobre do Horseman troca o UUID do cavalo: aí o assobio traz o cavalo do dono mais próximo. Código: `pipinha_curiosfix` (`PetWheel`, `PetMarks`, `HorseWhistle`), `petModeWheel.js`, `petAssistOwner.js` e `client_scripts/petWheel.js`.
+- **Fora**: cavalos e parentes e os músicos da orquestra não têm roda de pet.
+- **Dica nova**: `pet_wheel` e `horse_whistle`; a dica `big_animal_taming` foi corrigida (saiu o Shift + roda do mouse).
+- **Verificação**: comandos testados no Rhino do pack com entidades falsas, jar compilado e código conferido por bytecode. Não visto no jogo. Nos logs, procurar `[PetWheel]`, `[HorseWhistle]` e `[petassist]`.
+- **Reverter**: pelo git e recompilar `pipinha_curiosfix`.
+
+#### 2026-12-26: morador a bordo sem rastreio do Sable abre espaço (pedido do dono)
+- **Pedido**: Aiden e Veronica ficaram parados perto do jogador às 14:52 e 14:53 ("nowhere to step aside to"); todos os NPCs devem respeitar o espaço.
+- **Causa**: ver [[erros-comuns]], "NPC a bordo tratado como em terra".
+- **Decisão** (`pipinha_skybound`, `AboardGoal`): quando o Sable não rastreia o NPC e não há chão do mundo sob os pés, o mod procura a contraption com bloco até 2 abaixo dele. Vale para todos os objetivos do pacote `npc`. Ao abrir espaço, uma busca só cobre todos os lugares possíveis, em vez de 6 por amostra; em lugar apertado vale a borda dos 2 blocos (5 com a Maria montada), sem a folga de 1.
+- **Verificação**: bytecode do Sable, blocos e entidades do save e jar compilado. Não visto no jogo; logs `[npcsAboard]` "on a deck Sable does not track" e "nowhere to step aside to", agora com o lugar.
+- **Reverter**: pelo git e recompilar.
+
+#### 2026-12-26: lingotes de liga vendem e o item mostra o que a caixa paga (pedido do dono)
+- **Pedido**: preço para os lingotes de netherite, aço, latão, electrum e aço do vazio, e o valor do item igual ao da caixa de envio.
+- **Lingotes**: 1/9 do bloco. Netherite 4268, aço do vazio 4268, electrum 85, aço 33, latão 16. No bônus máximo (x 1,5) o latão paga 24, igual à compra no Bibliotecário, e a prata de 128 que vira electrum paga 128: empatam, sem lucro.
+- **Causa do valor errado**: o tooltip lia as listas e a caixa lia `global.trades`. Agora os dois leem `global.trades`.
+- **Vale o que a caixa pagava**: picles 216, fruta ancestral do Quark 128 e sacos de chá verde, oolong, branco e amarelo 126 (9 folhas de 14).
+- **Nenhum dos dois números servia**: milho do Haunted Harvest (mostrava 5, pagava 28) vale 9; amendoim do Hearth and Harvest (5 e 24) vale 16; pepinos do Cultural Delights e do Youkai (16 e 72) valem 48; berinjela do Cultural Delights (24 e 42) vale 28. São duplicados que escaparam do corte de colheita e agora valem o mesmo que o original.
+- **Bebidas (54)**: mostravam o bônus de fazendeiro e a caixa paga o de artesão. O item mostra o de artesão.
+- **Bônus**: assinatura, demanda da semana, `industrial_miner`, -30% de metal artificial e arredondamento por unidade entram no valor mostrado.
+- **Borboletas e mariposas**: espécie e tamanho são componentes do Longwings na 1.21.1 e o script lia o custom data. Caixa e tooltip usam `global.getLongwingData`.
+- **Verificação**: todos os itens de `global.trades` comparados com o tooltip, `check_shops.py`, e a conta da caixa contra a do tooltip no Rhino do pack. Não visto no jogo.
+- **Reverter**: pelo git.
+
+#### 2026-12-26: roda do pet com as quatro ordens em todo animal, seguir igual para todos e assobio novo (pedido do dono)
+
+- **Causa**: `petAssistOwner.js` e `petModeWheel.js` gravavam em `global.petAssist` e `global.petApplyMode`. Script de servidor não pode gravar em `global`, e os dois paravam de carregar ali. Sem resposta do servidor, a roda mostrava "não passeia", "não luta" e zero corações para todo pet, e seguir, parar, assobiar e atacar não faziam nada. O teste antigo não pegou porque o `global` dele aceitava escrita.
+- **Decisão**: as funções ficam em `global.runtime`. Nenhuma opção da roda some mais: "passear" vale para todo pet (nos `TamableAnimal` fora da whitelist, por uma marca lida no `FollowOwnerGoalMixin`) e "atacar alvo" também (`PetStrike`, meta de prioridade -1, dano do próprio animal ou 2). Entrar na briga sozinho continua só para quem tem ataque próprio. O seguir de todos é o `PetFollow` do `pipinha_deerfix`: acima de 5 blocos volta andando, acima de 12 teleporta; no assobio vem andando de até 24.
+- **Visual e som**: ícone do assobio é uma nota, a mão de "ficar parado" foi redesenhada com o contorno inteiro (estava cortada na borda) e o som é um assovio próprio de 2 s, nas duas rodas (`tools/pack_tools/pet_wheel_assets`). A roda do pet diz embaixo que o clique esquerdo escolhe.
+- **Fora**: cavalos e parentes e os músicos da orquestra seguem sem roda de pet.
+- **Verificação**: `js_harness/run_pet_orders.sh` (Rhino do pack, com `global` travado) e `check_global_writes.py`; jars compilados. Não visto no jogo.
+
+#### 2026-12-26: Vácuo sem estação e com o Distant Horizons a 500 chunks (pedido do dono)
+- **Pedido**: no Vácuo não há estação, e o limite de visão do DH vai a 500 (quem usa mais não é afetado), voltando ao valor do jogador só quando ele se aproxima demais de uma ilha.
+- **Estação** (`pipinha_skybound`, pacote `vacuum`): somem a linha da estação na tela e no minimapa, a data nos dois calendários, o calor e o frio de estação e o cartão do Legendary Survival, a cor de estação em grama e folhas e o gelo de inverno na água do barco. No KubeJS, `global.getSeasonFromBiome` responde `none`, então animal a bordo não sente frio de inverno.
+- **O que segue a data do mundo**: plantação e pesca a bordo e os dias até a próxima estação no relatório da manhã. Mantém a decisão de 2026-12-24: sem isso, a plantação do barco pararia ou cresceria o ano todo.
+- **Distant Horizons**: `VacuumSight` e `LodDistance` usam a API do DH, que não grava nada no `DistantHorizons.toml`. O DH refaz todos os LODs quando o raio muda, então sobe com 48 blocos de Vácuo em volta do jogador e só volta quando ele sai do Vácuo, a uns 40 blocos da costa.
+- **Custo**: quem usa menos de 500 passa a gastar mais memória e processador no Vácuo.
+- **Verificação**: compila, e os alvos dos mixins foram conferidos nos jars do Serene Seasons, SeasonHUD e Legendary Survival. Não visto no jogo; logs `[vacuo] Distant Horizons distance`.
+- **Reverter**: tirar os mixins novos do `pipinha_skybound.vacuum.mixins.json`, `VacuumSight` e `LodDistance`, e recompilar.
+
+#### 2026-12-26: conviver com os bichos rende husbandry e afeição (pedido do dono)
+- **Pedido**: ficar perto dos animais, interagir, dar ordens, cavalgar e ser seguido devem dar pontos de husbandry, e ser seguido, interagir e cavalgar também aumentam a afinidade.
+- **Decisão**: `petBond.js` olha cada jogador a cada 10 segundos e paga a cada minuto somado; ordens da roda e cliques pagam na hora, com espera. Valores em [[conventions]]. Só conta animal domado pelo próprio jogador, e o XP por minuto não multiplica pelo número de animais.
+- **Limites**: afeição da convivência até 10 por animal por dia, igual a um carinho simples, para o carinho diário continuar valendo. Ficar perto dá só XP. Pegar no colo não conta.
+- **Verificação**: `js_harness/run_pet_bond.sh` e `run_pet_orders.sh`, no Rhino do pack. Não visto no jogo; logs `[petBond]`.
+- **Reverter**: apagar `petBond.js` e as chamadas a `petBond` em `petModeWheel.js` e `petFirstInteraction.js`.
+
+#### 2026-12-26: corações extras crescem como flor (pedido do dono)
+- **Pedido**: os ícones do Colorful Hearts devem seguir o padrão do pack. O broto, que é o coração base, aumenta de estágio até +2 barras e só depois troca de cor.
+- **Decisão**: fileira 1 é o broto do `Overgrown Flowery Hotbar`, sem mudança; a 2 é o broto com botão, a 3 é a flor aberta, e da 4 em diante a flor muda de cor. A absorção segue a mesma regra a partir do broto amarelo.
+- **Aplicado**: `tools/pack_tools/gen_heart_flowers.py` gera `kubejs/assets/colorfulhearts` e `kubejs/assets/minecraft/atlases/gui.json`. O mod usa um desenho só e troca a cor; o `gui.json` troca o desenho da primeira cor da lista pelo botão.
+- **Cores**: as listas de `config/colorfulhearts.toml` passam para a paleta do pack. As duas primeiras são o botão e a flor da mesma cor, com um dígito de diferença porque o mod usa a cor como nome do sprite. Mudou a config, rodar o gerador de novo.
+- **Limite**: com veneno, wither ou gelo o mod só alterna dois desenhos, então ali a vida vai do broto ao botão e recomeça.
+- **Verificação**: os 232 sprites que o mod pede existem, e as barras foram conferidas em imagem (`--preview`), com a mesma conta de cor e de fileiras do mod. Não visto no jogo.
+- **Reverter**: apagar `kubejs/assets/colorfulhearts` e `kubejs/assets/minecraft/atlases/gui.json`, e voltar o `colorfulhearts.toml`.
+
+#### 2026-12-26: roupas fora da roda do Curios, slot de pernas e tudo visível ao mesmo tempo (pedido do dono)
+- **Pedido**: slots cosméticos fora da roda do Curios, um dos dois slots de pé vira slot de pernas, e itens em todos os slots equipados e visíveis juntos (com dois chapéus, um anulava o outro).
+- **Roda**: "cosméticos" são os slots de roupa (`head`, `body`, `legs`, `feet`). A coluna cosmética do Curios já não entrava. A regra fica em `ClothingSlots` e vale na tela e no servidor. `back`, `chat_color` e os demais continuam na roda.
+- **Pernas**: slot `legs` em `kubejs/data/society/curios`, `feet` com tamanho 1 no `curios-common.toml`, e calças de roupa na tag `curios:legs` pelo `harmonizeClothingCurios.js`. Item que estava no segundo slot de pé volta ao inventário pelo próprio Curios.
+- **Causa do "anula"**: equipar funcionava, o desenho é que não. O `HatLayer` do Simple Hats desenha só o primeiro chapéu. O manto de pele sumia com qualquer peitoral. Boné de condutor, chapéu de fazendeiro, capacete de coco e roupa em outros slots (biquíni no cinto) não eram desenhados.
+- **Decisão** (`pipinha_curiosfix`): `SimpleHatsHatLayerMixin`, `CustomHeadLayerMixin`, `ConductorCapLayerMixin` e `FurCloakItemMixin`; o `CuriosArmorLayer` olha todos os slots do Curios. Cada peça extra de cabeça é 3% maior, para não piscar. O olho do slot continua escondendo a peça.
+- **Verificação**: jar compilado e alvos dos mixins conferidos no bytecode. Não visto no jogo; logs `[CuriosFix/Armor]`.
+- **Reverter**: pelo git e recompilar `pipinha_curiosfix`.
+
+#### 2026-12-26: freecam se comporta como espectador (pedido do dono)
+- **Pedido**: no freecam, nada de interface (hotbar, vida, fome, temperatura), nada de som e a câmera atravessa blocos.
+- **Causa**: a câmera do Freecam é um `LocalPlayer` que roda o tick inteiro de jogador. O `ignoreAll` do `config/freecam.json5` já estava ligado, mas só vale para a colisão do Minecraft; o Sable colide a câmera com as naves por conta própria e toca o som de queda no impacto (`sable$computeCollisionEffects`). O Freecam também mostra o HUD do jogador de propósito.
+- **Decisão** (`pipinha_freelook`, sem jar novo): `FreeCameraMixin` dá à câmera um tick só de movimento, sem física nem sons, e `isSpectator` verdadeiro; `GameRendererMixin` pula o HUD inteiro e os avisos (que aparecem ao sair), por fora do Gnetum (prioridade 2000); `MinecraftMixin` e `FreecamCompat` impedem o corpo parado de usar item, largar item (Q), trocar de mão (F) e começar ação do ParCool. Velocidade e tecla não mudaram.
+- **Sair pela perspectiva** (pedido do dono, mesmo dia): F5 (`keyTogglePerspective`) e mouse5 (`toggle_first_person` do Shoulder Surfing) saem do freecam. O `FreecamCompat` consome o clique no `ClientTickEvent.Pre` com prioridade `HIGHEST`, antes de o Shoulder Surfing e o jogo lerem as teclas, então a perspectiva de antes volta sem ser trocada.
+- **Verificação**: jar compilado e alvos dos mixins conferidos no bytecode. Não visto no jogo.
+- **Reverter**: pelo git e recompilar `pipinha_freelook`.
+
+#### 2026-12-26: todo animal evolui com a afeição (pedido do dono)
+- **Pedido**: leão ficar mais forte com afinidade, como o lobo; tartaruga de minério render mais; todos os animais com a mesma importância, únicos ou com características igualmente boas.
+- **Causa**: só 12 companheiros tinham bônus. E o bônus estava quebrado: o port perdeu a linha `types` do último grupo de `PERK_GROUPS`, então gato, ouriço, allay e todo animal fora da lista davam `Cannot call method "indexOf" of undefined`.
+- **Atributos (valor aos 10 corações)**: leão e leoa +5 ataque e +6 armadura; elefante, hipopótamo e bisão +4 e +10; casuar, escorpião, besouro e louva-a-deus +3 e +5; raposas, lontra e ganso +2 e +15% de velocidade; tartarugas, caranguejos, tatu, caracol, tatuzinho, gorgulho e javali +10 armadura; burro, mula e lhamas +15% de velocidade e +8 armadura; demais montarias +25% de velocidade; bichos ágeis +20%.
+- **Susto**: leão espanta zumbis e jaguatirica espanta creepers, com o raio dos cães e gatos.
+- **Efeito no dono**: 28 tipos, um efeito cada. Velocidade, Pressa, Supersalto e Sorte vão a nível II aos 10 corações; nos outros só o alcance cresce.
+- **Achados**: 13 pets e 6 bichos de fazenda que só davam leite ou nada (vaca, cabra, búfala, vaca lanosa, bisão, chapple).
+- **Pedraruga**: 1, 2 e 3 sorteios extras do minério aos 5, 7 e 9 corações, com a mesma picareta (Fortuna vale), e o carinho do dia faz nascer minério no casco vazio. Domada, só se minera com Shift (`swingThroughPets` do Redomesticate).
+- **Verificação**: `run_pet_progress.sh` e `run_pet_bond.sh` no Rhino do pack; atributos de cada mod, itens e textos conferidos nos jars. Não visto no jogo; logs `[petTraits]`.
+- **Reverter**: apagar `petTraits.js` e `petAuras.js` e desfazer, pelo git, `PERK_GROUPS`, `husbandryDefinitions.js` e `petMobScare.js`.
+
+#### 2026-12-26: só volta do vazio o item que veio de um jogador (pedido do dono)
+- **Pedido**: o dono recebia drops aleatórios (cascalho, mudas de abeto) sem ter largado nada.
+- **Causa**: o `VoidItems` devolvia qualquer item sobre o vazio e, sem dono, mandava para o jogador mais próximo. Folha que se decompõe e bloco que cai da ilha não têm dono. O log de 2026-12-26, 17:20, mostra um `terrain_slabs:gravel_slab` voltando assim.
+- **Decisão** (`pipinha_skybound`, `VoidItems`): o item ganha a marca `pipinhaVoidItemFromPlayer` ao nascer quando vem de um jogador: largado, inventário cheio, morte, bloco quebrado (e o conteúdo dele), colheita e tosquia com o clique, e criatura em que um jogador bateu. O resto cai e some, como no jogo comum. Máquina (`FakePlayer`) não conta como jogador.
+- **Limite**: os itens de árvore derrubada pelo Falling Trees nasciam depois, sem autor, e se perdiam fora da ilha; resolvido na entrada "madeira cortada na beirada volta do vazio".
+- **Textos**: missão "Cair no Vazio" e changelog do menu; a dica `void_items` já dizia "deixou um item cair" e continua certa.
+- **Verificação**: jar compilado, só a classe `VoidItems` mudou. Não visto no jogo; o log `[voiditem]` mostra o primeiro item que voltou e o primeiro que foi deixado cair.
+- **Reverter**: pelo git e recompilar.
+
+#### 2026-12-26: vazio das ilhas como mar de fumaça (pedido do dono, em teste)
+- **Pedido**: o vazio como um "mar" de fumaça, com volutas; fina em volta das ilhas próximas, para ver por baixo delas, e densa nas distantes e no próprio vazio.
+- **Decisão** (`pipinha_skybound`, pacote `voidfog`): `VoidSmoke` desenha fumaça volumétrica por pixel no mesmo ponto da névoa de 2026-12-24, sobre a imagem pronta e com a profundidade do jogo e dos LODs. `void_smoke` calcula numa imagem menor e `void_smoke_blend` leva para a tela sem serrilhar as ilhas. As volutas vêm de um ruído 3D (`SmokeNoise`) feito em segundo plano; os ~4 s até ficar pronto mostram a névoa lisa.
+- **Forma**: teto no Y 52, ou 12 blocos abaixo dos olhos. A superfície do mar afunda perto do jogador (até 36 blocos) e sobe até o nível do mar de nuvens a 210 (eram 70 e 520 antes do teste do dono).
+- **Cor**: dia, pôr do sol e noite, com a cor da névoa do jogo no horizonte e no fundo.
+- **Opções**: `config/pipinha_skybound-client.toml` ou Mods > Pipinha Skybound > Configurar: `style` (`SMOKE` ou `FOG`, a névoa lisa) e `quality` (`LOW`, `MEDIUM`, `HIGH`).
+- **Ajuste**: constantes no começo de `void_smoke.fsh` (`NEAR`, `FAR`, `VEIL`, `DENSITY`, `SOFT`); altura, vento e cores em `VoidSmoke.java`. `BROAD`, `CURL` e `WISP` são iguais nos dois.
+- **Fora**: fumaça reagindo ao barco ou às ilhas e sombra das ilhas nela.
+- **Verificação**: jar compilado; os shaders reais renderizados fora do jogo, numa cena sintética, na RTX 3060. Custo com a tela cheia de fumaça em 1920x1080: 1,1 ms (`LOW`), 2,0 ms (`MEDIUM`) e 2,6 ms (`HIGH`). Não visto no jogo; os logs `[voidsmoke]` mostram o início e o custo de um quadro real.
+- **Ajuste depois do primeiro teste do dono**: o vazio saiu liso no jogo porque o shader lia o ruído 3D como zero; reproduzido fora do jogo sem a textura, com o mesmo azul e a mesma faixa no horizonte. A causa exata da ligação perdida não foi isolada: agora `SmokeVolume.bind` liga a textura e o sampler direto no OpenGL depois do `apply` do shader, logo antes do desenho (`VoidSmoke.drawMarch`), e o log `[voidsmoke] noise texture` mostra o que ficou ligado. O dono pediu o vazio denso como nuvem e o fundo das ilhas visível só de perto: `NEAR`, `FAR`, `FLOOR`, `DENSITY` e as luzes mudaram. Shaders conferidos fora do jogo; a ligação ainda não foi vista no jogo.
+- **Reverter**: `style = "FOG"`, ou pelo git e recompilar.
+
+#### 2026-12-26: fila de ataques do pet (pedido do dono)
+- **Pedido**: na mira de "Atacar alvo", poder marcar mais de um mob, que vão entrando numa fila, até o clique direito fechar; a dica da tela diz "sair", não "cancelar".
+- **Decisão**: a mira (`PetAim`, `pipinha_curiosfix`) não fecha mais no clique esquerdo. O servidor guarda a fila de cada pet (`petAssistOwner.js`): alvo morto, perdido ou em outra dimensão passa para o próximo ainda alcançável. Todo alvo da fila tem marca. O mesmo alvo não entra duas vezes. Reabrir a mira com o pet em ordem soma à fila; seguir, passear, ficar parado ou o assobio esvaziam.
+- **Alcance**: a ordem de atacar aceita o pet a até 64 blocos do dono (`PET_ATTACK_RANGE` em `petModeWheel.js`), porque ele se afasta lutando com a mira aberta; as outras seguem em 16. O alvo continua a até 15 blocos do dono.
+- **Verificação**: `js_harness/run_pet_orders.sh` e `run_pet_bond.sh` sem falha; jar compilado, só `PetAim` e os dois idiomas mudaram. Não visto no jogo; os logs `[petassist] queued` e `next in queue` mostram a fila.
+- **Reverter**: pelo git e recompilar.
+
+#### 2026-12-26: madeira cortada na beirada volta do vazio (pedido do dono)
+- **Pedido**: a madeira de árvore cortada na beirada da ilha volta para quem cortou; folha que se decompõe e cascalho que despenca continuam sem voltar.
+- **Achado**: o `TreeEntity` do Falling Trees guarda quem cortou (`owner`) e solta tudo no próprio último tick. Além dele, `treeLeftovers.js` quebrava os troncos que sobram 1 tick depois do corte sem dizer quem foi.
+- **Decisão**: `FelledTrees` (`pipinha_skybound`, pacote `voiditem`) sabe qual árvore está no meio do tick; o item que nasce ali ganha a marca do `VoidItems` e o cortador como dono. `treeLeftovers.js` quebra as sobras em nome do jogador, e tronco quebrado por jogador volta para ele, não para o mais próximo. Mudas e outros drops da árvore derrubada vêm junto.
+- **Limite**: árvore cortada abaixo de y 2 e sem chão embaixo pode cair até o jogo apagá-la, antes de soltar os itens.
+- **Textos**: missão "Cair no Vazio" e changelog do menu; a dica `void_items` continua certa.
+- **Verificação**: bytecode do Falling Trees 0.14.0, TreeChop 0.19.3 e Minecraft; jar compilado. Não visto no jogo; os logs `[voiditem] first felled tree` e `[treeleft]` mostram os dois caminhos.
+- **Reverter**: apagar `FelledTrees.java`, desfazer `VoidItems.java` e `treeLeftovers.js` pelo git e recompilar.
+
+#### 2026-12-26: todas as rodas do pack com segurar, soltar e clique direito para sair (pedido do dono)
+- **Pedido**: o menu de emotes do E funciona como as outras rodas (segurar, soltar para fazer, rolar para trocar de página) com o visual do Punchy; a roda dos animais deixa de pedir o clique esquerdo, que fica só para marcar alvos; toda roda avisa que o clique direito sai.
+- **Decisão, roda dos animais** (`PetWheel`): ela abre com Shift + botão direito e fica aberta enquanto um dos dois estiver segurado. Soltar os dois escolhe. Para sair, soltar só o botão e clicar com o direito, com o Shift ainda segurado; assim nada depende de tempo. Nada fica destacado até o mouse andar 8 pixels, então abrir só para ver vida e afeição não assovia.
+- **Decisão, emotes** (`pipinha_eating`, `EmoteWheelScreenMixin`, `EmoteWheel`): o emote feito é sempre o destacado no último quadro; o X do centro só fecha; os botões "<" e ">" saíram, porque clique não faz nada ali. A repetição da tecla segurada é descartada (`EmoteKeyRepeatMixin`): ela fecharia o menu e, depois do clique direito, abriria o terminal sem fio do Tom's Storage, que também usa o E.
+- **Curios**: clique direito sai sem usar nem devolver itens.
+- **Fora**: menus radiais de outros mods (Create, Building Gadgets, ToolBelt, Crafting on a Stick, Controllable).
+- **Verificação**: jars compilados, alvos dos mixins conferidos no bytecode e lógica da roda dos animais testada com classes falsas. Não visto no jogo; nos logs, `[EmoteWheel]`, `[PetWheel]` e `[CuriosFix/Wheel]`.
+- **Reverter**: pelo git e recompilar os dois mods.

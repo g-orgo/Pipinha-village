@@ -1,0 +1,82 @@
+function order(pet, action, target) {
+  var data = { action: action, uuid: pet.uuid, target: target || 0 };
+  RECEIVE({ player: ME, data: { getString: function (k) { return data[k]; }, getInt: function (k) { return data[k]; } } });
+}
+function tick() { TICKS.forEach(function (fn) { fn({ server: { tickCount: 1, players: [ME] } }); }); }
+check('both scripts load with a read-only global', !!RECEIVE && !!global.runtime.petAssist && !!global.runtime.petApplyMode);
+var lion = animal(1, 'lion', 'p1', 0, true, false);
+var cow = animal(2, 'cow', 'p1', 0, false, false);
+var other = animal(3, 'otherTamable', 'p1', null, false, true);
+var zombie = animal(9, 'zombie', null, 0, true, false);
+[lion, cow, other].forEach(function (pet) {
+  order(pet, 'open');
+  var state = SENT['society.pet_wheel'];
+  check(pet.uuid + ': wheel gets its answer', state && state.uuid === pet.uuid && state.hearts === 7);
+  [['wander', 0], ['stay', 1], ['follow', 2]].forEach(function (mode) {
+    order(pet, mode[0]);
+    order(pet, 'open');
+    check(pet.uuid + ': ' + mode[0], SENT['society.pet_wheel'].mode === mode[1]);
+  });
+  order(pet, 'stay');
+  order(pet, 'attack', 9);
+  tick();
+  check(pet.uuid + ': attacks on command, even from stay', pet === lion ? pet.target === zombie : STRIKES[pet.uuid] === zombie);
+  order(pet, 'whistle');
+  tick();
+  order(pet, 'open');
+  check(pet.uuid + ': whistle ends the fight and calls it', pet.target === null && !STRIKES[pet.uuid]
+    && CALLS[CALLS.length - 1] === pet.uuid && SENT['society.pet_wheel'].mode === 2);
+});
+for (var i = 0; i < 201; i++) tick();
+ME.isAlive = function () { return true; };
+HURT({ getEntity: function () { return ME; }, getSource: function () { return { getActual: function () { return zombie; } }; } });
+check('lion defends the owner by itself', lion.target === zombie);
+check('cow does not join by itself', !STRIKES.cow && cow.target === null);
+order(cow, 'attack', 9);
+order(cow, 'stay');
+tick();
+check('stay ends the cow attack', !STRIKES.cow);
+lion.isBaby = function () { return true; };
+order(lion, 'whistle');
+order(lion, 'attack', 9);
+check('a lion cub attacks on command too', STRIKES.lion === zombie);
+lion.isBaby = function () { return false; };
+order(lion, 'whistle');
+[lion, cow].forEach(function (pet) {
+  var n = pet.id * 100, mobs = [0, 1, 2, 3].map(function (i) { return animal(n + i, pet.uuid + 'Mob' + i, null, 0, true, false); });
+  var on = function () { return mobs.map(function (m) { return MARKS[m.id] ? 1 : 0; }).join(''); };
+  var fights = function () { return pet === lion ? pet.target : STRIKES[pet.uuid]; };
+  order(pet, 'whistle');
+  mobs.forEach(function (m) { order(pet, 'attack', m.id); });
+  tick();
+  check(pet.uuid + ': queue keeps the first target and marks all', fights() === mobs[0] && on() === '1111');
+  order(pet, 'attack', mobs[2].id);
+  check(pet.uuid + ': same target is not queued twice', MESSAGE === 'society.pet_wheel.already_queued');
+  mobs[0].alive = false;
+  tick();
+  check(pet.uuid + ': goes to the second when the first dies', fights() === mobs[1] && on() === '0111');
+  mobs[2].alive = false;
+  mobs[1].alive = false;
+  tick();
+  check(pet.uuid + ': skips a queued target that is already dead', fights() === mobs[3] && on() === '0001');
+  pet.away = 40;
+  mobs[0].alive = true;
+  order(pet, 'attack', mobs[0].id);
+  check(pet.uuid + ': queues while the pet is away', MESSAGE === 'society.pet_wheel.queued' && on() === '1001');
+  pet.away = 0;
+  order(pet, 'follow');
+  tick();
+  check(pet.uuid + ': follow empties the queue and its marks', !fights() && on() === '0000');
+  order(pet, 'attack', mobs[3].id);
+  order(pet, 'attack', mobs[0].id);
+  order(pet, 'stay');
+  tick();
+  check(pet.uuid + ': stay empties the queue and its marks', !fights() && on() === '0000');
+  order(pet, 'attack', mobs[3].id);
+  mobs[3].alive = false;
+  tick();
+  tick();
+  check(pet.uuid + ': an empty queue ends the order', on() === '0000' && !STRIKES[pet.uuid]);
+  mobs.forEach(function (m) { m.alive = false; });
+});
+check('no script error', ERRORS === 0);

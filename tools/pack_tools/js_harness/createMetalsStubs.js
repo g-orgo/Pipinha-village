@@ -14,6 +14,7 @@ function check(name, ok) {
 var global = {};
 // Minimal Map-like object with the methods the scripts use (Rhino has no Map in this scope).
 global.trades = new Map();
+global.ore = [];
 global.getConfiguredValue = function (value, mult) { return Math.round(value); };
 // Mimics the CompoundTag methods used by the scripts (contains / getByte / getInt).
 function makeNbt(values) {

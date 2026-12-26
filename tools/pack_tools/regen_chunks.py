@@ -33,6 +33,9 @@ Para cada chunk apagado tambem some a entrada em entities/ e poi/ (senao village
 antigos e pontos de trabalho fantasmas ficariam no chunk novo). Arquivo .mca que fica sem
 chunk nenhum e removido.
 
+- NO FIM (qualquer modo, 2026-12-26): clean_ftb_map.py apaga do mapa do FTB Chunks os chunks que nao foram
+  mantidos, com copia antes em saves/. Waypoints e claims ficam.
+
 Uso: python3 regen_chunks.py "Solito solamente" --so-claims-estrito [--dry]
      (outros modos: [--radius N] [--so-jogadores] [--baus] [--fazendas] [--so-forceload]
                     [--politica-solo] [--apenas-forceload] [--so-predio])
@@ -67,6 +70,7 @@ from regen_continuity import grow, is_plot, island_guard, is_islands_world
 from send_to_bed import send_to_bed
 from move_pets import move_pets
 from fix_cut_houses import cleared_lots
+from clean_ftb_map import clean_map, require_game_closed
 
 RADIUS = 5
 MIN_INHABITED = 12000  # ticks = 10 min
@@ -327,6 +331,8 @@ def main():
     global RADIUS, MIN_INHABITED
     save = sys.argv[1]
     dry = '--dry' in sys.argv
+    if not dry:
+        require_game_closed(save)
     baus, fazendas, so_forceload = '--baus' in sys.argv, '--fazendas' in sys.argv, '--so-forceload' in sys.argv
     if '--politica-solo' in sys.argv:
         RADIUS, MIN_INHABITED, baus, so_forceload = 0, float('inf'), True, True
@@ -475,6 +481,8 @@ def main():
               '"saves/<save>" scan --png <arquivo>.png (casas cortadas na borda dos claims)')
     # Every mode (2026-11-11, owner's request): players wake up in their bed, inside kept terrain
     send_to_bed(save, dry)
+    # Every mode (2026-12-26, owner's request): the FTB map forgets the terrain that was not kept
+    clean_map(save, keep, dry)
 
 
 if __name__ == '__main__':

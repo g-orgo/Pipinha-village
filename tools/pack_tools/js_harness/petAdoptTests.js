@@ -20,3 +20,17 @@ t = mob(false, null); click('broken', t);
 check('failed taming does not leave a tamed animal without owner', !t.tamed);
 FAIL_AI = true; t = mob(true, null); click('p1', t);
 check('a failure while adopting does not break the click', t.owner === 'p1');
+FAIL_AI = false;
+var HINT = 'society.husbandry.tame_by_item_hint';
+function lion(tamed, owner) { var l = mob(tamed, owner); l.type = 'wildernature:lion'; l.tagged = false; return l; }
+STATUS = null; t = lion(false, null); click('p1', t);
+check('petting a wild lion does not tame it and names the item', !t.tamed && STATUS === HINT);
+STATUS = null; click('p1', lion(true, 'p1'));
+check('no hint on a tamed lion', STATUS === null);
+STATUS = null; click('p1', lion(false, null), 'minecraft:cooked_beef');
+check('no hint while offering an item', STATUS === null);
+STATUS = null; t = mob(false, null); t.tagged = false; click('p1', t);
+check('no hint on a mob without a taming item', STATUS === null);
+check('needsItem only for item-tamed mobs', global.petTaming.needsItem(lion(false, null)) && !global.petTaming.needsItem(t));
+t = lion(true, 'p1'); t.mount = true; ev = click('p1', t);
+check("a mount keeps its owner's empty-hand click", ev.canceled === false);

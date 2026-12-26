@@ -56,7 +56,8 @@ public final class NpcsAboard {
         StationSync.set(mob, helm != null && helm.station() != null ? helm.station() : atWork);
         GiveWayGoal space = findGoal(mob, GiveWayGoal.class);
         if (space != null) {
-            space.watch();
+            // The pilot keeps the helm, wherever it was built.
+            space.watch(helm != null && helm.station() != null);
         }
         if (mob.tickCount % CHECK_INTERVAL_TICKS != 0) {
             return;

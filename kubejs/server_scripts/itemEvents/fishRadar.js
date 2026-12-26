@@ -8,7 +8,8 @@ ItemEvents.rightClicked("society:fish_radar", (e) => {
   function playerTell(x) {
     player.tell(x);
   }
-  player.tell(global.getSeasonFromBiome(level, player.pos))
+  const season = global.getSeasonFromBiome(level, player.pos);
+  if (season !== "none") player.tell(season);
   let fish = [];
   player.tell(
     Text.of("=====[ ").gray()

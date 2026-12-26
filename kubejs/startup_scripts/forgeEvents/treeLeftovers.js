@@ -17,11 +17,12 @@ function treeLeftError(where, err) {
   console.error("[treeleft] " + where + " failed (logged once): " + err);
 }
 
-function treeLeftSweep(level, logs, target) {
+function treeLeftSweep(level, logs, target, player) {
   var broken = 0;
   logs.forEach((pos) => {
     if (!level.getBlock(pos).hasTag("minecraft:logs")) return;
-    level["destroyBlock(net.minecraft.core.BlockPos,boolean)"](pos, true);
+    // With the player as the breaker, wood that falls into the void comes back to them (VoidItems).
+    level["destroyBlock(net.minecraft.core.BlockPos,boolean,net.minecraft.world.entity.Entity)"](pos, true, player);
     broken++;
   });
   if (broken > 0) console.info("[treeleft] " + broken + " leftover logs broken, tree cut at " + target);
@@ -31,16 +32,18 @@ NativeEvents.onEvent(TREE_LEFT_PRIORITY.HIGHEST, Java.loadClass("ht.treechop.api
   var level = null;
   var target = null;
   var logs = [];
+  var player = null;
   try {
     level = e.getLevel();
     if (level.isClientSide()) return;
     target = e.getChoppedBlockPos().immutable();
+    player = e.getPlayer();
     e.getFellData().getTree().streamLogs().toList().forEach((pos) => {
       if (pos.getY() >= target.getY()) logs.push(pos.immutable());
     });
     level.getServer().scheduleInTicks(1, () => {
       try {
-        treeLeftSweep(level, logs, target.toShortString());
+        treeLeftSweep(level, logs, target.toShortString(), player);
       } catch (err) {
         treeLeftError("sweep", err);
       }

@@ -17,7 +17,9 @@ global.getSeasonFromLevel = (level) => {
   return seasonName(SeasonHelper.getSeasonState(level).getSeason())
 }
 
+// The void between the islands has no season.
 global.getSeasonFromBiome = (level, pos) => {
+  if (level.getBiome(pos).toString().includes("pipinha:vacuo")) return "none";
   return global.getSeasonFromLevel(level);
 }
 

@@ -4,10 +4,15 @@
   "package": "com.pipinha.skybound.vacuum.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "SeasonRainMixin"
+    "SeasonRainMixin",
+    "SurvivalSeasonMixin"
   ],
   "client": [
-    "ClientRainMixin"
+    "CalendarFaceMixin",
+    "ClientRainMixin",
+    "SeasonClientMixin",
+    "SeasonColorMixin",
+    "SeasonHudMixin"
   ],
   "injectors": {
     "defaultRequire": 1

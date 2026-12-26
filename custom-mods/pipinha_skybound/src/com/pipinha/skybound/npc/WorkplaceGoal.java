@@ -222,14 +222,14 @@ final class WorkplaceGoal extends AboardGoal {
         return false;
     }
 
-    /** A free cell at one side of the target, never at an open edge nor in the way of who steers. */
+    /** A free cell at one side of the target, never at an open edge, in a doorway nor in the way of who steers. */
     @Nullable
     private BlockPos spotBeside(Deck deck, Target target, List<BlockPos> helms) {
         for (int dy : new int[] {0, -1, -2, 1}) {
             for (Direction side : Direction.Plane.HORIZONTAL) {
                 BlockPos spot = target.pos.relative(side).above(dy);
-                if (deck.canStandOnShore(spot) && deck.openSides(spot) == 0 && !this.isTaken(deck, spot)
-                        && !this.space.avoids(spot)
+                if (deck.canStandOnShore(spot) && deck.openSides(spot) == 0 && !deck.isDoorway(spot)
+                        && !this.isTaken(deck, spot) && !this.space.avoids(spot)
                         && helms.stream().noneMatch(helm -> helm.closerThan(spot, HELM_DISTANCE))) {
                     return spot;
                 }
@@ -288,6 +288,7 @@ final class WorkplaceGoal extends AboardGoal {
         if (this.place == null) {
             return;
         }
+        this.passReachedNode();
         Deck deck = new Deck(this.placeShip, this.mob);
         Target target = this.place.target;
         Vec3 station = Vec3.atBottomCenterOf(this.place.spot);

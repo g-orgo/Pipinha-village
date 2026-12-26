@@ -4,6 +4,7 @@ import com.mojang.logging.LogUtils;
 import com.pipinha.skybound.PipinhaSkybound;
 import dev.ryanhcode.sable.api.sublevel.SubLevelContainer;
 import java.util.concurrent.atomic.AtomicBoolean;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.QuartPos;
 import net.minecraft.core.SectionPos;
@@ -12,6 +13,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.ChunkPos;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.Climate;
 import net.minecraft.world.level.chunk.LevelChunk;
@@ -45,6 +47,14 @@ public final class VacuumBiome {
     private static final AtomicBoolean LOGGED = new AtomicBoolean();
 
     private VacuumBiome() {
+    }
+
+    public static boolean isVacuum(Level level, BlockPos pos) {
+        return level.getBiome(pos).is(KEY);
+    }
+
+    public static boolean isVacuum(Holder<?> biome) {
+        return biome.unwrapKey().filter(KEY::equals).isPresent();
     }
 
     @SubscribeEvent

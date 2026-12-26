@@ -49,6 +49,7 @@ final class DeckStrollGoal extends AboardGoal {
 
     @Override
     public void tick() {
+        this.passReachedNode();
         if (this.mob.tickCount < this.nextCheckTick || !this.mob.getNavigation().isDone()) {
             return;
         }
@@ -71,7 +72,7 @@ final class DeckStrollGoal extends AboardGoal {
                 this.leaveEdge(deck, cell, openSides);
             }
         } else if (this.mob.getRandom().nextInt(STROLL_CHANCE) == 0) {
-            this.walkToRandom(deck.spotsAround(this.anchor, RADIUS, HEIGHT, 1));
+            this.walkToRandom(deck.outOfTheWay(deck.spotsAround(this.anchor, RADIUS, HEIGHT, 1), GiveWayGoal.SPACE));
         }
     }
 

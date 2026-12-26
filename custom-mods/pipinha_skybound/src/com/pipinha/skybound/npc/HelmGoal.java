@@ -138,6 +138,7 @@ final class HelmGoal extends AboardGoal {
         if (ship == null) {
             return;
         }
+        this.passReachedNode();
         Deck deck = new Deck(ship, this.mob);
         if (this.mob.tickCount % 20 == 0 && !this.spot.equals(deck.pilotSpot(this.helm))) {
             this.lost = true; // moved, broken or boxed in: search again

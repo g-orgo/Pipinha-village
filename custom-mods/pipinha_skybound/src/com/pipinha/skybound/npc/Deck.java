@@ -7,17 +7,24 @@ import dev.ryanhcode.sable.sublevel.plot.PlotChunkHolder;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.function.Predicate;
 import javax.annotation.Nullable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.FluidTags;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.DoorBlock;
+import net.minecraft.world.level.block.FenceGateBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.chunk.LevelChunk;
@@ -34,11 +41,23 @@ import net.minecraft.world.phys.Vec3;
 final class Deck {
     // How many blocks are searched for something to stand on (or lean against) beside a spot, from the feet down.
     private static final int FALL_DEPTH = 4;
+    // How many blocks below the feet still count as the floor someone is on.
+    static final int FLOOR_DEPTH = 2;
 
     // Whether the block's "facing" points at the pilot. The wheel faces who placed it, the walker controls look ahead.
     private static final Map<ResourceLocation, Boolean> HELMS = Map.of(
             ResourceLocation.fromNamespaceAndPath("simulated", "steering_wheel"), true,
             ResourceLocation.fromNamespaceAndPath("let_it_walk", "pilot_controls"), false);
+
+    // The doors of Dramatic Doors are neither DoorBlock nor in the tag of the game.
+    private static final TagKey<Block> SHORT_DOORS = doorTag("short_doors");
+    private static final TagKey<Block> TALL_DOORS = doorTag("tall_doors");
+    // The same goes for the picket gates of Cluttered.
+    private static final Set<ResourceLocation> PICKET_GATES = Set.of(
+            ResourceLocation.fromNamespaceAndPath("cluttered", "chalcedony_picket_fence_gate"),
+            ResourceLocation.fromNamespaceAndPath("cluttered", "deep_chalcedony_picket_fence_gate"),
+            ResourceLocation.fromNamespaceAndPath("cluttered", "marble_picket_fence_gate"),
+            ResourceLocation.fromNamespaceAndPath("cluttered", "wooden_picket_fence_gate"));
 
     @Nullable
     private final SubLevel ship;
@@ -52,6 +71,10 @@ final class Deck {
         this.plot = ship == null ? null : ship.getPlot();
         this.level = mob.level();
         this.context = new PathfindingContext(mob.level(), mob);
+    }
+
+    private static TagKey<Block> doorTag(String name) {
+        return TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("dramaticdoors", name));
     }
 
     Vec3 toWorld(Vec3 local) {
@@ -80,6 +103,19 @@ final class Deck {
     BlockState stateAt(BlockPos pos) {
         LevelChunk chunk = this.chunkAt(new ChunkPos(pos));
         return chunk == null ? null : chunk.getBlockState(pos);
+    }
+
+    /** Whether there is a block to stand on right under the feet, given in world coordinates. */
+    boolean hasFloorUnder(Vec3 feet) {
+        Vec3 local = this.toLocal(feet);
+        for (int down = 0; down < FLOOR_DEPTH; down++) {
+            BlockPos pos = BlockPos.containing(local.x, local.y - 0.1 - down, local.z);
+            BlockState state = this.stateAt(pos);
+            if (state != null && !state.getCollisionShape(this.level, pos).isEmpty()) {
+                return true;
+            }
+        }
+        return false;
     }
 
     boolean canStand(BlockPos pos) {
@@ -150,7 +186,36 @@ final class Deck {
         return true;
     }
 
-    /** Spots around a cell with fewer open sides than the limit, clipped to the contraption when there is one. */
+    /** Whether who stands here is in the way of a door or gate, open or closed: in it, or right before or behind it. */
+    boolean isDoorway(BlockPos pos) {
+        if (isDoor(this.stateAt(pos))) {
+            return true;
+        }
+        for (Direction side : Direction.Plane.HORIZONTAL) {
+            BlockPos beside = pos.relative(side);
+            // One up as well, for a door at the top of a step.
+            if (this.isDoorAcross(beside, side) || this.isDoorAcross(beside.above(), side)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** Whether there is a door here that is crossed in this direction. Beside its hinges nobody is in the way. */
+    private boolean isDoorAcross(BlockPos pos, Direction side) {
+        BlockState state = this.stateAt(pos);
+        return isDoor(state) && state.getOptionalValue(BlockStateProperties.HORIZONTAL_FACING)
+                .map(facing -> facing.getAxis() == side.getAxis()).orElse(true);
+    }
+
+    private static boolean isDoor(@Nullable BlockState state) {
+        return state != null && (state.getBlock() instanceof DoorBlock || state.getBlock() instanceof FenceGateBlock
+                || state.is(BlockTags.DOORS) || state.is(BlockTags.FENCE_GATES)
+                || state.is(SHORT_DOORS) || state.is(TALL_DOORS)
+                || PICKET_GATES.contains(BuiltInRegistries.BLOCK.getKey(state.getBlock())));
+    }
+
+    /** Spots out of the way of doors around a cell with fewer open sides than the limit, clipped to the contraption when there is one. */
     List<BlockPos> spotsAround(BlockPos center, int radius, int height, int openSidesLimit) {
         List<BlockPos> spots = new ArrayList<>();
         BlockPos first = center.offset(-radius, -height, -radius);
@@ -170,11 +235,39 @@ final class Deck {
             }
         }
         for (BlockPos pos : BlockPos.betweenClosed(first, last)) {
-            if (this.canStand(pos) && this.openSides(pos) < openSidesLimit) {
+            if (this.canStand(pos) && this.openSides(pos) < openSidesLimit && !this.isDoorway(pos)) {
                 spots.add(pos.immutable());
             }
         }
         return spots;
+    }
+
+    /**
+     * The spots where who stays does not block the players: neither on a step (a staircase, the top of a railing, of a
+     * piece of furniture or of the helm itself) nor in the space of the pilot of a helm.
+     */
+    List<BlockPos> outOfTheWay(List<BlockPos> spots, double helmSpace) {
+        List<Vec3> pilots = new ArrayList<>();
+        for (BlockPos helm : this.helms()) {
+            BlockPos pilot = this.pilotSpot(helm);
+            if (pilot != null) {
+                pilots.add(Vec3.atBottomCenterOf(pilot));
+            }
+        }
+        List<BlockPos> free = new ArrayList<>(spots);
+        free.removeIf(spot -> this.isStep(spot) || pilots.stream()
+                .anyMatch(pilot -> GiveWayGoal.isWithin(Vec3.atBottomCenterOf(spot), pilot, helmSpace)));
+        return free;
+    }
+
+    /** Whether the way goes one block down right beside this spot. */
+    private boolean isStep(BlockPos pos) {
+        for (Direction side : Direction.Plane.HORIZONTAL) {
+            if (this.canStand(pos.relative(side).below())) {
+                return true;
+            }
+        }
+        return false;
     }
 
     List<BlockPos> helms() {

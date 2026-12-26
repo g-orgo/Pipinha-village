@@ -6,6 +6,7 @@ import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.BufferBuilder;
 import com.mojang.blaze3d.vertex.BufferUploader;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
+import com.mojang.blaze3d.vertex.MeshData;
 import com.mojang.blaze3d.vertex.Tesselator;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import com.mojang.logging.LogUtils;
@@ -38,7 +39,7 @@ import org.lwjgl.opengl.GL30;
 import org.slf4j.Logger;
 
 /**
- * Layer of fog over the void of the floating islands, always below the player. It is drawn over the finished image,
+ * Smoke or plain fog over the void of the floating islands, always below the player. It is drawn over the finished image,
  * after the shader pack, because Iris turns the Distant Horizons fog off and each pack has its own.
  */
 @EventBusSubscriber(modid = PipinhaSkybound.ID, value = Dist.CLIENT)
@@ -101,6 +102,10 @@ public final class VoidFog {
                 && (living.hasEffect(MobEffects.BLINDNESS) || living.hasEffect(MobEffects.DARKNESS))) {
             return;
         }
+        if (VoidFogConfig.STYLE.get() == VoidFogConfig.Style.SMOKE && VoidSmoke.ready()) {
+            VoidSmoke.draw(event, strength, lodDepth);
+            return;
+        }
         draw(event, (float) camera.getPosition().y, strength, lodDepth);
         if (!logged) {
             logged = true;
@@ -110,15 +115,7 @@ public final class VoidFog {
 
     private static void draw(RenderLevelStageEvent event, float eyeY, float strength, int lodDepth) {
         RenderTarget target = Minecraft.getInstance().getMainRenderTarget();
-        INVERSE.set(event.getProjectionMatrix()).mul(event.getModelViewMatrix()).invert();
-        shader.safeGetUniform("InverseView").set(INVERSE);
-        shader.safeGetUniform("HasLods").set(lodDepth >= 0 ? 1.0F : 0.0F);
-        if (lodDepth >= 0) {
-            boolean zeroToOne = LodDepth.zeroToOne();
-            shader.safeGetUniform("InverseLodView").set(LodDepth.INVERSE);
-            shader.safeGetUniform("LodDepthRange")
-                    .set(zeroToOne ? 1.0F : 2.0F, zeroToOne ? 0.0F : -1.0F, LodDepth.farDepth());
-        }
+        setDepth(shader, event, lodDepth);
         float[] color = RenderSystem.getShaderFogColor();
         shader.safeGetUniform("VoidColor").set(color[0], color[1], color[2]);
         shader.safeGetUniform("EyeY").set(eyeY);
@@ -129,10 +126,7 @@ public final class VoidFog {
         if (framebuffer < 0) {
             framebuffer = GlStateManager.glGenFramebuffers();
         }
-        GlStateManager._glBindFramebuffer(GL30.GL_FRAMEBUFFER, framebuffer);
-        GlStateManager._glFramebufferTexture2D(GL30.GL_FRAMEBUFFER, GL30.GL_COLOR_ATTACHMENT0, GL30.GL_TEXTURE_2D,
-                target.getColorTextureId(), 0);
-        GlStateManager._viewport(0, 0, target.width, target.height);
+        bindColor(framebuffer, target.getColorTextureId(), target.width, target.height);
 
         RenderSystem.disableDepthTest();
         RenderSystem.depthMask(false);
@@ -141,16 +135,7 @@ public final class VoidFog {
         RenderSystem.blendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA,
                 GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ZERO,
                 GlStateManager.DestFactor.ONE);
-        RenderSystem.setShader(() -> shader);
-        RenderSystem.setShaderTexture(0, target.getDepthTextureId());
-        RenderSystem.setShaderTexture(1, lodDepth >= 0 ? lodDepth : target.getDepthTextureId());
-
-        BufferBuilder quad = Tesselator.getInstance().begin(VertexFormat.Mode.QUADS, DefaultVertexFormat.POSITION);
-        quad.addVertex(-1.0F, -1.0F, 0.0F);
-        quad.addVertex(1.0F, -1.0F, 0.0F);
-        quad.addVertex(1.0F, 1.0F, 0.0F);
-        quad.addVertex(-1.0F, 1.0F, 0.0F);
-        BufferUploader.drawWithShader(quad.buildOrThrow());
+        fillScreen(shader, target, lodDepth);
 
         RenderSystem.defaultBlendFunc();
         RenderSystem.disableBlend();
@@ -158,6 +143,42 @@ public final class VoidFog {
         RenderSystem.depthMask(true);
         RenderSystem.enableDepthTest();
         target.bindWrite(true);
+    }
+
+    /** What the shaders need to turn both depths into positions. */
+    static void setDepth(ShaderInstance shader, RenderLevelStageEvent event, int lodDepth) {
+        INVERSE.set(event.getProjectionMatrix()).mul(event.getModelViewMatrix()).invert();
+        shader.safeGetUniform("InverseView").set(INVERSE);
+        shader.safeGetUniform("HasLods").set(lodDepth >= 0 ? 1.0F : 0.0F);
+        if (lodDepth >= 0) {
+            boolean zeroToOne = LodDepth.zeroToOne();
+            shader.safeGetUniform("InverseLodView").set(LodDepth.INVERSE);
+            shader.safeGetUniform("LodDepthRange")
+                    .set(zeroToOne ? 1.0F : 2.0F, zeroToOne ? 0.0F : -1.0F, LodDepth.farDepth());
+        }
+    }
+
+    static void bindColor(int framebuffer, int texture, int width, int height) {
+        GlStateManager._glBindFramebuffer(GL30.GL_FRAMEBUFFER, framebuffer);
+        GlStateManager._glFramebufferTexture2D(GL30.GL_FRAMEBUFFER, GL30.GL_COLOR_ATTACHMENT0, GL30.GL_TEXTURE_2D,
+                texture, 0);
+        GlStateManager._viewport(0, 0, width, height);
+    }
+
+    static void fillScreen(ShaderInstance shader, RenderTarget target, int lodDepth) {
+        RenderSystem.setShader(() -> shader);
+        RenderSystem.setShaderTexture(0, target.getDepthTextureId());
+        RenderSystem.setShaderTexture(1, lodDepth >= 0 ? lodDepth : target.getDepthTextureId());
+        BufferUploader.drawWithShader(screenQuad());
+    }
+
+    static MeshData screenQuad() {
+        BufferBuilder quad = Tesselator.getInstance().begin(VertexFormat.Mode.QUADS, DefaultVertexFormat.POSITION);
+        quad.addVertex(-1.0F, -1.0F, 0.0F);
+        quad.addVertex(1.0F, -1.0F, 0.0F);
+        quad.addVertex(1.0F, 1.0F, 0.0F);
+        quad.addVertex(-1.0F, 1.0F, 0.0F);
+        return quad.buildOrThrow();
     }
 
     @EventBusSubscriber(modid = PipinhaSkybound.ID, value = Dist.CLIENT)
@@ -178,6 +199,7 @@ public final class VoidFog {
             event.registerShader(new ShaderInstance(event.getResourceProvider(),
                     ResourceLocation.fromNamespaceAndPath(PipinhaSkybound.ID, "void_fog"),
                     DefaultVertexFormat.POSITION), loaded -> shader = loaded);
+            VoidSmoke.registerShaders(event);
         }
     }
 }

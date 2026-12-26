@@ -99,10 +99,10 @@ final class RideGoal extends AboardGoal {
         return false;
     }
 
-    /** Not where a player would make her get off right away. */
+    /** Not where a player or a doorway would make her get off right away. */
     private boolean canGetOn(Deck deck, Horse candidate) {
         return this.canCarry(candidate) && !candidate.isBaby() && !candidate.isVehicle() && !candidate.isPassenger()
-                && !this.space.avoids(deck.cellOf(candidate))
+                && !this.space.avoids(deck.cellOf(candidate)) && !deck.isDoorway(deck.cellOf(candidate))
                 && !this.space.isPlayerNear(deck, deck.toLocal(candidate.position()), GiveWayGoal.MOUNTED_SPACE);
     }
 
@@ -169,6 +169,7 @@ final class RideGoal extends AboardGoal {
         if (this.riding || this.horse == null || this.spot == null) {
             return;
         }
+        this.passReachedNode();
         Deck deck = new Deck(this.ship(), this.mob);
         if (this.mob.tickCount % 20 == 0 && !this.canGetOn(deck, this.horse)) {
             this.lost = true;

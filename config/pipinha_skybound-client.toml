@@ -1,0 +1,7 @@
+[void_fog]
+	#SMOKE is the sea of clouds, FOG is the flat and lighter layer.
+	#Allowed Values: SMOKE, FOG
+	style = "SMOKE"
+	#Cost of the sea of clouds on the graphics card. FOG ignores it.
+	#Allowed Values: LOW, MEDIUM, HIGH
+	quality = "MEDIUM"

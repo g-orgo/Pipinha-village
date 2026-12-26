@@ -2,50 +2,184 @@ package com.pipinha.skybound.voiditem;
 
 import com.mojang.logging.LogUtils;
 import com.pipinha.skybound.PipinhaSkybound;
+import dev.ryanhcode.sable.Sable;
+import dev.ryanhcode.sable.companion.math.BoundingBox3d;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.phys.Vec3;
+import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.common.util.FakePlayer;
+import net.neoforged.neoforge.event.entity.EntityJoinLevelEvent;
+import net.neoforged.neoforge.event.entity.living.LivingDropsEvent;
+import net.neoforged.neoforge.event.entity.player.AttackEntityEvent;
+import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
+import net.neoforged.neoforge.event.level.BlockDropsEvent;
+import net.neoforged.neoforge.event.level.BlockEvent;
+import net.neoforged.neoforge.event.server.ServerStoppedEvent;
 import net.neoforged.neoforge.event.tick.EntityTickEvent;
 import org.slf4j.Logger;
 
 /**
- * Items never get lost in the void: below the world they turn around, rise in the same column to the height of the
- * player who threw them (or of the nearest one) and float there until picked up, with the blue flames of the void
- * fishing rod of FTB Skies 2. The state is in the entity, never in the item stack.
+ * Items that came from a player never get lost in the void: after a short fall with nothing below, they turn around, come back to the player
+ * who threw them (or to the nearest one) and float beside them until picked up, with the blue flames of the void
+ * fishing rod of FTB Skies 2. Whatever the world drops by itself (leaves that decay, gravel that falls off an island)
+ * is left to fall. The state is in the entity, never in the item stack.
  */
 @EventBusSubscriber(modid = PipinhaSkybound.ID)
 public final class VoidItems {
-    /** Blocks under the bottom of the world where a falling item turns around. The game deletes it at 64. */
-    private static final int CATCH_DEPTH = 20;
+    /** Blocks an item falls, with only void below, before it turns around. */
+    private static final float CATCH_FALL = 5.0F;
+    /** The same under the bottom of the world, however it got there. The game deletes it at 64. */
+    private static final int CATCH_DEPTH = 5;
     /** From here every item turns around, even one lying on a contraption that sinks. */
     private static final int LAST_DEPTH = 56;
     /** Blocks per tick: a slower item is lying on a deck below the world, not falling. */
     private static final double FALLING = 0.5;
     private static final double PLAYER_FALLING = 0.6;
-    private static final double MAX_SPEED = 1.2;
-    private static final double MIN_SPEED = 0.1;
-    private static final double SLOWDOWN = 0.08;
+    private static final double MAX_SPEED = 2.0;
+    private static final double MIN_SPEED = 0.15;
+    private static final double SLOWDOWN = 0.25;
     /** Above the feet, inside the pickup box. */
     private static final double ABOVE_FEET = 0.5;
+    /** Blocks from the player where the item stops: just outside the pickup box. */
+    private static final double BESIDE = 1.5;
+    /** The item only moves sideways once it is this close to the height of the player, clear of the island. */
+    private static final double LEVEL_WITH = 0.5;
+    private static final double ARRIVED = 0.1;
     private static final int SYNC_TICKS = 5;
     private static final int FLAME_TICKS = 20;
 
     private static final String STATE = "pipinhaVoidItem";
+    private static final String FROM_PLAYER = "pipinhaVoidItemFromPlayer";
+    /** Blocks around what a player just broke, hit or used where the items that show up are theirs. */
+    private static final double HAND_REACH = 3.0;
+    /** Around the body of a player: thrown, dropped on death or given with the inventory full. */
+    private static final double BODY_REACH = 0.3;
     private static final int FREE = 0;
     private static final int RISING = 1;
     private static final int FLOATING = 2;
 
     private static final Logger LOGGER = LogUtils.getLogger();
     private static boolean logged;
+    private static boolean loggedLeft;
+    private static boolean loggedTree;
+
+    /** Last thing a player broke, hit or used: what it drops shows up in the same tick. */
+    private static ServerLevel handLevel;
+    private static Vec3 handSpot = Vec3.ZERO;
+    private static long handTick;
 
     private VoidItems() {
+    }
+
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void onBreak(BlockEvent.BreakEvent event) {
+        remember(event.getPlayer(), Vec3.atCenterOf(event.getPos()));
+    }
+
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void onUseBlock(PlayerInteractEvent.RightClickBlock event) {
+        remember(event.getEntity(), Vec3.atCenterOf(event.getPos()));
+    }
+
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void onUseEntity(PlayerInteractEvent.EntityInteract event) {
+        remember(event.getEntity(), event.getTarget().position());
+    }
+
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void onAttack(AttackEntityEvent event) {
+        remember(event.getEntity(), event.getTarget().position());
+    }
+
+    @SubscribeEvent
+    public static void onBlockDrops(BlockDropsEvent event) {
+        if (isPlayer(event.getBreaker())) {
+            event.getDrops().forEach(VoidItems::mark);
+            // Wood goes back to whoever cut it, not to the nearest player.
+            if (event.getState().is(BlockTags.LOGS)) {
+                event.getDrops().forEach(item -> item.setThrower(event.getBreaker()));
+            }
+        }
+    }
+
+    @SubscribeEvent
+    public static void onLivingDrops(LivingDropsEvent event) {
+        if (event.isRecentlyHit() || isPlayer(event.getSource().getEntity()) || isPlayer(event.getEntity())) {
+            event.getDrops().forEach(VoidItems::mark);
+        }
+    }
+
+    @SubscribeEvent
+    public static void onItemJoin(EntityJoinLevelEvent event) {
+        if (!(event.getEntity() instanceof ItemEntity item) || !(event.getLevel() instanceof ServerLevel level)) {
+            return;
+        }
+        Entity cutter = FelledTrees.cutter(level);
+        if (isPlayer(cutter)) {
+            item.setThrower(cutter);
+            mark(item);
+            if (!loggedTree) {
+                loggedTree = true;
+                LOGGER.info("[voiditem] first felled tree, its items belong to {}: {} at {}", cutter.getScoreboardName(),
+                        item.getItem(), item.position());
+            }
+        } else if (!fromPlayer(item)
+                && (isPlayer(item.getOwner()) || item.getTarget() != null
+                || !event.loadedFromDisk() && (byHand(item, level) || atBody(item, level)))) {
+            mark(item);
+        }
+    }
+
+    private static void remember(Player player, Vec3 spot) {
+        if (isPlayer(player) && player.level() instanceof ServerLevel level) {
+            handLevel = level;
+            // Blocks of a contraption live far away, but their items show up in the world.
+            handSpot = Sable.HELPER.projectOutOfSubLevel(level, spot);
+            handTick = level.getGameTime();
+        }
+    }
+
+    private static boolean byHand(ItemEntity item, ServerLevel level) {
+        return handLevel == level && handTick == level.getGameTime()
+                && Sable.HELPER.projectOutOfSubLevel(level, item.position()).closerThan(handSpot, HAND_REACH);
+    }
+
+    private static boolean atBody(ItemEntity item, ServerLevel level) {
+        for (Player player : level.players()) {
+            if (player.getBoundingBox().inflate(BODY_REACH).contains(item.position())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** Machines act through fake players. */
+    private static boolean isPlayer(Entity entity) {
+        return entity instanceof Player && !(entity instanceof FakePlayer);
+    }
+
+    private static void mark(ItemEntity item) {
+        item.getPersistentData().putBoolean(FROM_PLAYER, true);
+    }
+
+    private static boolean fromPlayer(ItemEntity item) {
+        return item.getPersistentData().getBoolean(FROM_PLAYER);
+    }
+
+    @SubscribeEvent
+    public static void onServerStopped(ServerStoppedEvent event) {
+        handLevel = null;
     }
 
     @SubscribeEvent
@@ -60,13 +194,40 @@ public final class VoidItems {
             rise(item, level);
         } else if (state == FLOATING) {
             if (item.tickCount % FLAME_TICKS == 0) {
-                level.sendParticles(ParticleTypes.SOUL_FIRE_FLAME, item.getX(), item.getY() + 0.1, item.getZ(),
-                        1, 0.15, 0.05, 0.15, 0.01);
+                smallFlame(item, level);
             }
         } else if (item.getY() < bottom - LAST_DEPTH
-                || item.getY() < bottom - CATCH_DEPTH && item.getDeltaMovement().y < -FALLING) {
-            turnAround(item, bottom);
+                || item.getY() < bottom - CATCH_DEPTH && item.getDeltaMovement().y < -FALLING
+                || item.fallDistance >= CATCH_FALL && item.getDeltaMovement().y < 0.0 && fromPlayer(item)
+                && overVoid(item, level, bottom)) {
+            if (fromPlayer(item)) {
+                turnAround(item, bottom);
+            } else if (!loggedLeft) {
+                loggedLeft = true;
+                LOGGER.info("[voiditem] first item left to the void, not from a player: {} at {}", item.getItem(),
+                        item.position());
+            }
         }
+    }
+
+    /** No block and no contraption from the item down to the end of the world. */
+    private static boolean overVoid(ItemEntity item, ServerLevel level, int bottom) {
+        BlockPos.MutableBlockPos pos = item.blockPosition().mutable();
+        int surface = level.getHeight(Heightmap.Types.WORLD_SURFACE, pos.getX(), pos.getZ());
+        if (surface > bottom) {
+            if (surface <= pos.getY()) {
+                return false;
+            }
+            // The surface is above the item (a bridge, the edge of an island): look below it.
+            for (; pos.getY() >= bottom; pos.move(0, -1, 0)) {
+                if (!level.getBlockState(pos).isAir()) {
+                    return false;
+                }
+            }
+        }
+        BoundingBox3d below = new BoundingBox3d(item.getX() - 0.5, bottom - LAST_DEPTH, item.getZ() - 0.5,
+                item.getX() + 0.5, item.getY(), item.getZ() + 0.5);
+        return !Sable.HELPER.getAllIntersecting(level, below).iterator().hasNext();
     }
 
     private static void turnAround(ItemEntity item, int bottom) {
@@ -75,7 +236,7 @@ public final class VoidItems {
         }
         item.getPersistentData().putInt(STATE, RISING);
         item.setNoGravity(true);
-        move(item, 0.0);
+        move(item, Vec3.ZERO);
         item.hasImpulse = true;
     }
 
@@ -83,19 +244,39 @@ public final class VoidItems {
         Player player = target(item, level);
         // Nobody to go to, or a player in the middle of a fall: wait.
         if (player == null || falling(player)) {
-            move(item, 0.0);
+            move(item, Vec3.ZERO);
             return;
         }
-        double height = player.getY() + ABOVE_FEET;
-        if (item.verticalCollision && !item.verticalCollisionBelow && !passCeiling(item, level, height)) {
-            return;
+        if (item.tickCount % FLAME_TICKS == 0) {
+            smallFlame(item, level);
         }
-        double left = height - item.getY();
-        if (left <= 0.05) {
+        Vec3 way = spotBeside(item, player, level).subtract(item.position());
+        if (way.y > LEVEL_WITH) {
+            way = new Vec3(0.0, way.y, 0.0);
+        }
+        double left = way.length();
+        if (left <= ARRIVED) {
             arrive(item, level);
             return;
         }
-        move(item, Math.min(left, Math.clamp(left * SLOWDOWN, MIN_SPEED, MAX_SPEED)));
+        // Blocks on the way are crossed: the game would stop the item or push it out of them.
+        if (item.horizontalCollision || item.verticalCollision || !level.noCollision(item)) {
+            Vec3 next = item.position().add(way.scale(Math.min(left, 1.0) / left));
+            item.setPos(next.x, next.y, next.z);
+            move(item, Vec3.ZERO);
+            item.hasImpulse = true;
+            return;
+        }
+        move(item, way.scale(Math.min(left, Math.clamp(left * SLOWDOWN, MIN_SPEED, MAX_SPEED)) / left));
+    }
+
+    /** A step away from the player, on the side the item comes from, or the player itself when a block is there. */
+    private static Vec3 spotBeside(ItemEntity item, Player player, ServerLevel level) {
+        Vec3 center = player.position().add(0.0, ABOVE_FEET, 0.0);
+        Vec3 side = new Vec3(item.getX() - center.x, 0.0, item.getZ() - center.z);
+        double distance = side.length();
+        Vec3 spot = distance <= BESIDE ? center.add(side) : center.add(side.scale(BESIDE / distance));
+        return level.noCollision(item, item.getBoundingBox().move(spot.subtract(item.position()))) ? spot : center;
     }
 
     private static Player target(ItemEntity item, ServerLevel level) {
@@ -111,36 +292,21 @@ public final class VoidItems {
                 && player.getKnownMovement().y < -PLAYER_FALLING;
     }
 
-    /**
-     * Something was built or drifted over the column: the item goes on from the first free block above it.
-     * Returns false when that is over the height of the player: it is ground, and the item is left on it.
-     */
-    private static boolean passCeiling(ItemEntity item, ServerLevel level, double height) {
-        BlockPos.MutableBlockPos pos = item.blockPosition().above().mutable();
-        while (pos.getY() < level.getMaxBuildHeight() && !level.getBlockState(pos).getCollisionShape(level, pos).isEmpty()) {
-            pos.move(0, 1, 0);
-        }
-        item.setPos(item.getX(), pos.getY(), item.getZ());
-        item.hasImpulse = true;
-        if (pos.getY() <= height) {
-            return true;
-        }
-        item.getPersistentData().remove(STATE);
-        item.setNoGravity(false);
-        item.setDeltaMovement(Vec3.ZERO);
-        flames(item, level);
-        return false;
-    }
-
     private static void arrive(ItemEntity item, ServerLevel level) {
         item.getPersistentData().putInt(STATE, FLOATING);
-        move(item, 0.0);
+        move(item, Vec3.ZERO);
         item.hasImpulse = true;
         flames(item, level);
         if (!logged) {
             logged = true;
-            LOGGER.info("[voiditem] first item back from the void: {} at y {}", item.getItem(), item.getY());
+            LOGGER.info("[voiditem] first item back from the void: {} at {}, {} ticks after it dropped", item.getItem(),
+                    item.position(), item.tickCount);
         }
+    }
+
+    private static void smallFlame(ItemEntity item, ServerLevel level) {
+        level.sendParticles(ParticleTypes.SOUL_FIRE_FLAME, item.getX(), item.getY() + 0.1, item.getZ(),
+                1, 0.15, 0.05, 0.15, 0.01);
     }
 
     /** Same burst and sound as the void fishing rod when its hook stops. */
@@ -153,8 +319,8 @@ public final class VoidItems {
                 0.6F, 0.85F);
     }
 
-    private static void move(ItemEntity item, double speed) {
-        item.setDeltaMovement(0.0, speed, 0.0);
+    private static void move(ItemEntity item, Vec3 speed) {
+        item.setDeltaMovement(speed);
         if (item.tickCount % SYNC_TICKS == 0) {
             item.hasImpulse = true;
         }

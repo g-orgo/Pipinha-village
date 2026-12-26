@@ -3,6 +3,7 @@ package com.pipinha.skybound;
 import com.pipinha.skybound.kinetic.ContraptionStress;
 import com.pipinha.skybound.npc.NpcsAboard;
 import com.pipinha.skybound.npc.client.NpcAvatar;
+import com.pipinha.skybound.voidfog.VoidFogConfig;
 import java.util.function.Supplier;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
@@ -58,6 +59,9 @@ public class PipinhaSkybound {
             }
         }
         container.registerConfig(ModConfig.Type.COMMON, SkyboundConfig.SPEC);
+        if (FMLEnvironment.dist.isClient()) {
+            VoidFogConfig.register(container);
+        }
     }
 
     private static void addToCreativeTab(BuildCreativeModeTabContentsEvent event) {

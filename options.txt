@@ -23,7 +23,7 @@ particles:0
 reducedDebugInfo:false
 renderClouds:"false"
 renderDistance:12
-simulationDistance:20
+simulationDistance:14
 screenEffectScale:1.0
 soundDevice:""
 autoJump:false

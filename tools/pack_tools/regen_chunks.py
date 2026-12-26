@@ -63,7 +63,7 @@ Uso: python3 regen_chunks.py "Solito solamente" --so-claims-estrito [--dry]
 import sys, os, glob, gzip, json, re, struct, zlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from nbtmini import NBTReader
-from regen_continuity import grow, is_plot, island_guard
+from regen_continuity import grow, is_plot, island_guard, is_islands_world
 from send_to_bed import send_to_bed
 from move_pets import move_pets
 from fix_cut_houses import cleared_lots
@@ -349,7 +349,7 @@ def main():
     guarded = island_guard(save, claimed(save)[0], region_chunks(save).__contains__)
     # Every mode (2026-11-18, owner's request): tamed animals outside their owner's claims go into them first,
     # so new terrain is never born on top of them (the mare Epona suffocated after the strict regen)
-    moved_pets = move_pets(save, dry)
+    moved_pets = move_pets(save, dry, guarded)
     keep, centers = (set(), []) if apenas_forceload or so_claims else keep_set(save)
     claims, loaded = claimed(save)
     reason = {c: 'player' for c in keep}
@@ -369,7 +369,9 @@ def main():
     # Brewery rope knot reads the block at 0,0,0, so a missing origin chunk is generated synchronously before
     # the first tick. With Lithosphere that took minutes and the world load sat at 0%.
     # A full chunk needs its neighbours up to light, so the whole 5x5 around the origin stays.
-    for ox in range(-2, 3):
+    # Not in the floating islands world: the start island is always at 0,0, and the old chunks would be a square
+    # hole in the middle of the new one (2026-12-25).
+    for ox in () if is_islands_world(save) else range(-2, 3):
         for oz in range(-2, 3):
             keep.add((ox, oz))
             reason.setdefault((ox, oz), 'origem_ali')

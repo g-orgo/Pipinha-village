@@ -1353,7 +1353,7 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Espaço** (`pipinha_skybound`, `GiveWayGoal`): jogador parado a até 2 blocos e o NPC sai na hora; quem só passa andando não dispara. Parado é 5 ticks (0,25 s) sem sair de 0,25 bloco, medido em relação ao convés na contraption. A área fica proibida para todos os destinos dele até passar 10 segundos sem jogador nela. Os 3 segundos de espera não valem: o dono recusou duas vezes.
 - **Ponto de interesse** (pedido do dono, mesmo dia): em visita ao ofício, com um bloco dele a até 2 blocos, ou no leme (Haruna), o NPC não sai do lugar.
 - **Diálogo e loja**: com uma tela aberta a até 5 blocos, a regra não existe; se ele já estava saindo, para. A contagem recomeça ao fechar.
-- **Haruna**: no leme ela fica, mesmo com jogador ao lado. Se o jogador já está no leme quando ela decide ir, ela não vai até lá.
+- **Haruna**: no leme ela fica, mesmo com jogador ao lado (dentro dela, sai: ver 2026-12-26). Se o jogador já está no leme quando ela decide ir, ela não vai até lá.
 - **Ofício** (`WorkplaceGoal`): visita de 10 a 25 segundos, encarando o bloco, e passeio livre de 45 a 120 segundos. Substitui a regra "perto de bloco do ofício sempre olha para ele", do mesmo dia.
 - **Verificação**: jar compilado. Não visto no jogo; log `[npcsAboard] <nome>: giving way to a player at <posição>`.
 - **Reverter**: tempos e distâncias são constantes no topo de `GiveWayGoal.java` e `WorkplaceGoal.java`.
@@ -1457,3 +1457,20 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Sem dica, de propósito**: correções internas, memória, e o que o Welcome já explica (estações).
 - **Verificação**: `gen_quest_voices.py --check` e `check_relationship_tips.js` sem erro; chaves iguais em inglês e português. Não visto no jogo.
 - **Reverter**: pelo git.
+
+#### 2026-12-25: `Floating Islands` regenerado com as ilhas novas (pedido do dono)
+- **Pedido**: "Sim! regenere", depois das três correções propostas.
+- **Correções**: `VacuumBiome` não toca em chunk que tem bloco (ilha antiga mantida não vira Vácuo); `send_to_bed.py` deixa no lugar quem tem a cama a bordo; `move_pets.py` não move animal que já está em ilha mantida.
+- **Origem**: no mundo das ilhas os 5x5 chunks de 0,0 deixam de ser guardados, porque virariam um quadrado do terreno antigo no meio da ilha inicial nova.
+- **Seed trocada** (`2724514437746096037`): com a seed original uma ilha nova nasceria por cima da ilha do dono e em volta do barco, com paredes cortadas. A escolhida teve o menor contato entre cerca de 11 mil: 7% dos pontos em volta das ilhas mantidas, contra cerca de 33%. Nenhuma outra dimensão tinha terreno gerado, então nada mais emenda.
+- **Aplicado** (jogo fechado): backup `saves/Floating Islands backup-antes-regen-1.21.1-2026-12-25.zip` (`unzip -t` ok); LOD em `saves/Floating Islands dh_backup 2026-12-25/`; datapack `pipinha_ilhas_layout_antigo` tirado; `regen_chunks.py --so-claims-estrito`: 3174 chunks preservados (3 ilhas e o barco), 128859 apagados, 20 animais levados para os claims.
+- **Verificação**: ensaio numa cópia; chunks mantidos idênticos byte a byte, barco intacto, 7 moradores no lugar (o oitavo era uma cópia da Artesã caída em y -325). Não visto no jogo.
+- **Risco**: a ilha do norte (-496, -976) encosta em terreno novo no oeste e no sul, onde pode haver parede cortada.
+- **Reverter**: repor o zip.
+
+#### 2026-12-26: jogador dentro do morador ocupado também ganha espaço (relato do dono)
+- **Relato**: parado dentro da Haruna no timão, ela não saiu. O log confirma: às 11:27:31 "at the helm" e nenhum "giving way" dela.
+- **Causa**: a exceção do ponto de interesse (2026-12-25) valia a qualquer distância, até com um dentro do outro.
+- **Decisão** (`pipinha_skybound`, `GiveWayGoal`): parado a até 0,75 bloco do centro do morador (`SAME_PLACE`), a exceção do timão e do ofício não vale, para todos os moradores. Ao lado, ele continua no lugar. Com diálogo ou loja aberta, nada muda.
+- **Verificação**: jar compilado. Não visto no jogo; log `[npcsAboard] Haruna: giving way to a player at <posição>`.
+- **Reverter**: tirar a condição com `SAME_PLACE` do `watch` e recompilar.

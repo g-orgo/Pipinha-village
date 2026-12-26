@@ -27,6 +27,7 @@ import org.slf4j.Logger;
 /**
  * Gives the void between the floating islands its own biome, pipinha:vacuo (datapack pipinha_ilhas).
  * It is applied when a chunk loads and not by the biome source, so chunks generated before it get it too.
+ * A chunk with any block keeps its own biome: a regen may keep an old island where the current layout has only void.
  */
 @EventBusSubscriber(modid = PipinhaSkybound.ID)
 public final class VacuumBiome {
@@ -60,7 +61,7 @@ public final class VacuumBiome {
             return;
         }
         Holder<Biome> vacuum = level.registryAccess().registryOrThrow(Registries.BIOME).getHolder(KEY).orElse(null);
-        if (vacuum == null) {
+        if (vacuum == null || hasBlocks(chunk)) {
             return;
         }
         Climate.Sampler sampler = level.getChunkSource().randomState().sampler();
@@ -79,6 +80,15 @@ public final class VacuumBiome {
             LOGGER.info("[vacuo] void biome applied, first chunk {} (block {}, {})", pos,
                     SectionPos.sectionToBlockCoord(pos.x), SectionPos.sectionToBlockCoord(pos.z));
         }
+    }
+
+    private static boolean hasBlocks(LevelChunk chunk) {
+        for (LevelChunkSection section : chunk.getSections()) {
+            if (!section.hasOnlyAir()) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** One bit for each 4x4 block column of the chunk that is far from every island. */

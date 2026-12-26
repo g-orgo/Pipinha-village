@@ -142,8 +142,9 @@ def _label(e, own, names):
                                       names.get(own, own))
 
 
-def move_pets(save, dry=False):
-    """Returns the UUIDs (int arrays as tuples) of the animals moved (or that would be, with dry)."""
+def move_pets(save, dry=False, safe=()):
+    """Returns the UUIDs (int arrays as tuples) of the animals moved (or that would be, with dry).
+    safe: chunks outside the claims that the regen keeps anyway (whole islands); their animals stay there."""
     base = save if os.path.isdir(save) else os.path.join(SAVES, save)
     tag = '[dry] ' if dry else ''
     claims, names = team_claims(base)
@@ -162,7 +163,7 @@ def move_pets(save, dry=False):
     from regen_chunks import player_animal  # lazy: regen_chunks imports this module
     # Player animal with no owner at all (Society affection, name tag, lead): '' = any team's claim, nearest
     claims[''], names[''] = set().union(*claims.values()), 'sem dono'
-    herd, movers, inside = {}, [], 0
+    herd, movers, inside, kept = {}, [], 0, 0
     for p, i, e in roots:
         own = owner_of(e)
         living = 'Health' in e and not e['id'][1].startswith('easy_npc:')
@@ -177,6 +178,8 @@ def move_pets(save, dry=False):
         if c in claims.get(own, ()):
             herd.setdefault(own, []).append((e['id'][1], x, z))
             inside += 1
+        elif c in safe:
+            kept += 1
         else:
             movers.append((p, i, e, own))
     spots, used, moved, stuck = {}, [], set(), {'sem_claim': 0, 'sem_lugar': 0}
@@ -230,7 +233,7 @@ def move_pets(save, dry=False):
                     sys.exit('move_pets: chunk de entidades grande demais, nada foi gravado')
         for p, reg in dirty.items():
             _write_region(p, reg['raw'], reg['blobs'], reg['dirty'])
-    print(f'{tag}animais do jogador: movidos={len(moved)} ja_em_claim={inside} '
+    print(f'{tag}animais do jogador: movidos={len(moved)} ja_em_claim={inside} em_ilha_mantida={kept} '
           f'sem_claim_do_dono={stuck["sem_claim"]} sem_lugar_seguro={stuck["sem_lugar"]}')
     return moved
 

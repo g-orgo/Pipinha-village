@@ -106,4 +106,4 @@ Save: `saves/Solito solamente`. Backup `saves/Solito solamente backup-antes-erro
   4. Lojas: Mercado (armazenamento), Artesã (impressora), Carpinteiro e Pastora (estação), Pescadora e Guilda.
   5. Mundo novo de ilhas: ilhas massivas, vazios grandes e biomas variados.
 - Depois: `grep -nE "npcsAboard|npcAnim|endsea|voiditem" logs/latest.log` e `grep -n "Failed parsing shops" logs/latest.log` (deve vir vazio).
-- **Ainda em aberto:** antes do regen do `Floating Islands` com o formato novo, corrigir o `VacuumBiome` sobre ilhas antigas e a posição que o `send_to_bed.py` grava para cama a bordo.
+- `Floating Islands` regenerado em 2026-12-25 com o formato novo e seed nova (ver `docs/context/decisions.md`). Falta o dono abrir e olhar as emendas da ilha do norte.

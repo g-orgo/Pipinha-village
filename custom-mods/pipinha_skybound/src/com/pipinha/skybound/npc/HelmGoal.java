@@ -16,7 +16,7 @@ import org.slf4j.Logger;
 /**
  * Haruna's place on a contraption with a helm: in front of it, facing it, as if she were steering. It comes before
  * anything else she does aboard, open edge included. She does not go to a helm with a player beside it, but once there
- * she stays: see GiveWayGoal.
+ * she stays, unless the player stops in her very place: see GiveWayGoal.
  */
 final class HelmGoal extends AboardGoal {
     private static final Logger LOGGER = LogUtils.getLogger();

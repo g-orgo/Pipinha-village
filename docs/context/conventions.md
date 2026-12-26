@@ -60,7 +60,7 @@ time_call = "overworld.getLevelData().getGameTime()"   # getGameTime() não exis
 #### Saves e regen
 
 - Regen de chunk de save ativo só roda com o jogo fechado, e sempre com backup antes. O backup vai para `saves/` com o nome do save, a versão e a data.
-- Só o save `Solito solamente` é regenerado. O save `Nosso mapa` não entra nessa regra.
+- São regenerados o `Solito solamente` e, desde 2026-12-25, o `Floating Islands`. O save `Nosso mapa` não entra nessa regra.
 - Mantém-se sempre o chunk de cada jogador e o chunk da cama e do spawn dele.
 - Mantém-se todo chunk com claim do FTB Chunks, com forceload incluso.
 - Mantém-se o chunk que tem animal do jogador: carinho do Society, dono ou domado, golem feito pelo jogador, animal na guia, nome dado com name tag ou passageiro de um desses. NPC de cidade e nome gerado não contam.
@@ -70,8 +70,8 @@ time_call = "overworld.getLevelData().getGameTime()"   # getGameTime() não exis
 - Casa não pode ficar cortada. Quando um chunk é mantido, o prédio que cruza a borda também é mantido.
 - O regen começa com `--dry` para conferir os números. Depois, é preciso informar quantos chunks foram preservados e apagados em cada save e onde ficou o backup.
 - Nether e End não são tocados.
-- Antes de apagar, o regen leva cada animal domado que está fora dos claims do dono para dentro deles (`move_pets.py`), num lugar seguro, com a âncora do Horseman junto. Animal do jogador sem dono vai para o claim mais próximo. Dono sem claim: o animal fica e o relatório diz.
-- O regen termina mandando cada jogador para a cama com `send_to_bed.py`. Quem não tem cama fica onde está. Os animais não vão para a cama.
+- Antes de apagar, o regen leva cada animal domado que está fora dos claims do dono para dentro deles (`move_pets.py`), num lugar seguro, com a âncora do Horseman junto. Animal do jogador sem dono vai para o claim mais próximo. Dono sem claim: o animal fica e o relatório diz. Animal numa ilha mantida não é movido.
+- O regen termina mandando cada jogador para a cama com `send_to_bed.py`. Quem não tem cama, ou tem a cama a bordo de uma contraption, fica onde está. Os animais não vão para a cama.
 - A primeira entrada depois de um regen espera a geração em volta dos chunks com forceload, então pode demorar.
 - O mapa de LOD do Distant Horizons (`data/DistantHorizons.sqlite`) sai do save antes do regen, senão mostra as cidades antigas de longe.
 - Se a worldgen mudar a altura do mundo (mod/datapack que sobrescreve `data/minecraft/dimension_type/overworld.json`), os chunks mantidos precisam ser convertidos para a altura nova: em 2026-12-14 o Lithosphere (576) saiu e o `height_576_to_384.py` ajustou os 47 chunks mantidos do `Solito solamente` (seções vazias fora, heightmaps de 10 para 9 bits, `PostProcessing` em 24). Sem isso o chunk antigo não encaixa na altura nova.

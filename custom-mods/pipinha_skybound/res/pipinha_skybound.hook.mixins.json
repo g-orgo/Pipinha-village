@@ -6,6 +6,7 @@
   "mixins": [
     "HookEntityMixin",
     "PlayerHookHandlerMixin",
+    "ServerHookHandlerMixin",
     "VectorHelperMixin"
   ],
   "client": [

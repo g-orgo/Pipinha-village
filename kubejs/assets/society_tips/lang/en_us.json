@@ -159,6 +159,7 @@
 	"society_tips.tip.void_liquids": "Water and lava never fall into the void: they end at the limit of the island, with small blue flames under the last block.",
 	"society_tips.tip.shared_stamina": "Parkour and the paraglider spend the same stamina bar. Climb less before you glide, and pick the stamina skills in the Parkour and Husbandry trees to make the bar bigger.",
 	"society_tips.tip.creative_buttons": "The buttons that switch game mode, day, night and rain, in the corner of the inventory, only show up in creative mode. In survival, no more changing the weather by accident.",
+	"society_tips.tip.hook_swap": "With every hook in use, the next shot moves the one closest to where you aim. On a tie, the oldest goes.",
 	"society_tips.tip.ship_hook": "Your hook also grabs flying boats and anything else built with physics. Even with the boat moving, it pulls you in and carries you along.",
 	"society_tips.tip.void_smoke": "The void is a sea of smoke, so thick that the bottom of the islands barely shows through. If the game slows down there, lower the smoke quality in Mods > Pipinha Skybound > Config.",
 	"society_tips.tip.storage_smithing": "Backpacks, chests and barrels level up at the Smithing Table, and everything inside stays put.",

@@ -1864,3 +1864,8 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Quadro**: `BountyBoardMixin` (`pipinha_society`) segura a troca de papéis enquanto alguém lê, e enche o quadro antes de abrir a tela no primeiro clique do dia. Papel vencido ainda sai.
 - **Maria**: ficava presa entre a porta fechada e as persianas da casa. Quem para numa porta fechada a abre para sair, destino que falhou não se repete, e passeio que termina num vão é cortado antes dele (`GiveWayGoal`). A Maria faz rondas (`WorkplaceGoal`): 6 a 12 s com cada animal, 2 a 6 s até o próximo. O carinho dela é só visual.
 - **Verificação**: compilação, alvos dos mixins no bytecode, sintaxe dos scripts e testes `pet_bond`, `pet_orders` e `pet_adopt`. Não visto no jogo.
+
+#### 2026-12-27: disparo com todos os ganchos em uso solta o mais próximo do alvo (pedido do dono)
+- **Causa**: o ReHooked soltava sempre o primeiro gancho da lista.
+- **Decisão** (`pipinha_skybound`, `HookSwap`, `ServerHookHandlerMixin`): sai o gancho mais perto do ponto mirado (ou do fim do alcance). Diferença de até 1 bloco conta como empate e sai o mais antigo. Gancho voando vale pelo ponto onde vai prender; gancho voltando sai antes de todos.
+- **Verificação**: regra testada com números e mixin aplicado à classe real. Não visto no jogo; cada troca grava `[hookSwap]` no log.

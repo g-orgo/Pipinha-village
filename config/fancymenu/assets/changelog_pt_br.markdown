@@ -88,6 +88,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + O parkour e o paraglider agora gastam a mesma barra de estamina; as habilidades de estamina, nas árvores de Parkour e de Criação, e os Stamina Vessels aumentam a barra
 + Os únicos ganchos agora são os que você veste no slot do Curios, do de madeira ao melhor: os do ParCool e do Critters and Companions saíram das receitas e das lojas
 + O gancho agora prende em barcos voadores e em qualquer construção com física, puxa você até lá e acompanha o movimento; antes isso travava o jogo
++ Com todos os ganchos em uso, o próximo disparo move o mais próximo do alvo, e não mais sempre o primeiro
 + Habilidade nova na árvore de Parkour: High Jump, depois do Fast Feet IV, é comprada uma única vez e faz você pular 2 blocos de altura, ou 3 com o pulo carregado
 + Rodas do Curios, dos animais e de emotes (tecla E) funcionam igual: segure para abrir, solte para escolher e clique com o direito para sair; na de emotes, role o mouse para trocar de página
 + O motor portátil aguenta 8 vezes mais carga

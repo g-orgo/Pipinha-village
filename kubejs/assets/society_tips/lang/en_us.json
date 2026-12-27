@@ -157,6 +157,7 @@
 	"society_tips.tip.void_items": "Dropped an item into the void? It slowly drifts back and stops beside you in blue fire, waiting for you to grab it.",
 	"society_tips.tip.void_weather": "Far from the islands it never rains and there are no seasons: out there the biome is the Vacuum.",
 	"society_tips.tip.void_liquids": "Water and lava never fall into the void: they end at the limit of the island, with small blue flames under the last block.",
+	"society_tips.tip.ship_hook": "Your hook also grabs flying boats and anything else built with physics. Even with the boat moving, it pulls you in and carries you along.",
 	"society_tips.tip.void_smoke": "The void is a sea of smoke, so thick that the bottom of the islands barely shows through. If the game slows down there, lower the smoke quality in Mods > Pipinha Skybound > Config.",
 	"society_tips.tip.storage_smithing": "Backpacks, chests and barrels level up at the Smithing Table, and everything inside stays put.",
 	"society_tips.tip.storage_market": "Upgrades for chests, drawers and backpacks are at Leon's counter, in the Market.",

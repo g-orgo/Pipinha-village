@@ -1817,3 +1817,13 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Textos**: dica `void_items` e changelog do menu.
 - **Verificação**: tempo da volta simulado fora do jogo (3 a 6 s para item 6 a 12 blocos abaixo), empurrão conferido no bytecode do `ItemEntity`, jar compilado. Não visto no jogo.
 - **Reverter**: pelo git e recompilar.
+
+#### 2026-12-27: ganchos do ReHooked prendem em contraption do Sable (pedido do dono)
+- **Pedido**: o gancho pegar nas contraptions. Ao tentar, o jogo caiu.
+- **Causa**: o `clip` do Sable devolve o ponto atingido no plot (a uns 20 milhões de blocos) e o ReHooked usava esse ponto como posição e velocidade do gancho. O gancho voou para lá, o servidor parou esperando chunk e a RAM foi a 100%.
+- **Decisão** (`pipinha_skybound`, pacote `hook`, `pipinha_skybound.hook.mixins.json`): o gancho vive em coordenada do mundo, e só o bloco preso fica em coordenada do plot. O ponto preso é sincronizado em relação ao bloco (`PIPINHA$GRIP`), o gancho acompanha a pose da contraption a cada tick e é desenhado na pose do quadro.
+- **Jogador**: com todos os ganchos presos na mesma contraption ele vira "tracked" no Sable, que o carrega junto. O pulo para soltar desconta o movimento da contraption, que o Sable já mantém.
+- **Solta sozinho**: se o bloco quebra ou se a contraption some, sem ler bloco no plot vazio.
+- **Limite**: com ganchos em contraptions diferentes, ou um nela e outro no chão, o jogador só é puxado para o meio, sem ser carregado.
+- **Verificação**: causa lida no `latest.log` de 02:41; build; os 4 mixins aplicados às 5 classes do ReHooked com o Mixin 0.8.7 e verificador de bytecode. Não visto no jogo; o log `[shipHook]` marca cada gancho preso.
+- **Reverter**: tirar o bloco `[[mixins]]` do `pipinha_skybound.hook.mixins.json` no `neoforge.mods.toml` do mod e recompilar (o travamento volta).

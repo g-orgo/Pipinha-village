@@ -92,6 +92,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + With every hook in use, the next shot moves the one closest to the target, no longer always the first
 + The Bounty Board only asks for what you already grow, raise or make, and has new contracts to give gifts to villagers you know
 + Each Botania cosmetic only fits its proper slot, and the cosmetics and clothes that had no price can now be sold
++ The 18 Botania shields, like the Chilean Shield, show on the chest at the size of the Witch Pin
 + Inventory and chests are bigger on screen, with the camera closer to your character
 + With shaders on, names behind blocks are no longer covered by a black box
 + New skill in the Parkour tree: High Jump, after Fast Feet IV, is bought once and lets you jump 2 blocks high, or 3 with a charged jump

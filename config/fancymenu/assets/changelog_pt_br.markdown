@@ -85,6 +85,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Assobio na roda do Curios: traz o seu cavalo até onde você está, com prioridade para os que estão com sela
 + Livro de missões mais leve: Boas-vindas só tem o essencial, com Companheiros e Profissões logo ao lado, e o resto fica nos Guias, liberado conforme você avança
 + Paraglider e Gancho de Madeira agora fazem parte do Capítulo I e são exigidos para abrir o Capítulo II; o gancho tem receita, e Deep Breath, na árvore de Parkour, aumenta a estamina do parkour e do paraglider
++ Os únicos ganchos agora são os que você veste no slot do Curios, do de madeira ao melhor: os do ParCool e do Critters and Companions saíram das receitas e das lojas
 + Habilidade nova na árvore de Parkour: High Jump, depois do Fast Feet IV, é comprada uma única vez e faz você pular 3 blocos de altura
 + Rodas do Curios, dos animais e de emotes (tecla E) funcionam igual: segure para abrir, solte para escolher e clique com o direito para sair; na de emotes, role o mouse para trocar de página
 + O motor portátil aguenta 8 vezes mais carga

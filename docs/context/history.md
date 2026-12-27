@@ -312,3 +312,4 @@ Log append-only das unidades concluídas na 1.21.1. Cada linha é uma unidade. O
 - 2026-12-27: High Jump na árvore de Parkour (compra única, depois do Fast Feet IV) faz pular 3 blocos; ver `decisions.md`. Não visto no jogo.
 - 2026-12-27: fogo azul dos líquidos só na face inferior do último bloco, com vazio direto embaixo, e não mais nas laterais da queda (`pipinha_skybound`, `VoidLiquidFlames`); dica `void_liquids` corrigida; ver `decisions.md`. Exige reiniciar o jogo; não visto no jogo.
 - 2026-12-27: item que cai no vazio volta flutuando devagar, com arranque e chegada suaves (`pipinha_skybound`, `VoidItems`); dica `void_items` e changelog corrigidos; ver `decisions.md`. Exige reiniciar o jogo; não visto no jogo.
+- 2026-12-27: ganchos do ParCool e do Critters and Companions desativados, só o do ReHooked fica; ver `decisions.md`. Não visto no jogo.

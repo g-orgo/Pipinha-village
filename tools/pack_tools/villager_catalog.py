@@ -84,7 +84,7 @@ EXTRAS = {
         ("smallships:iron_scantlings", 1024, None, ())],
     "guild": [
         ("comforts:sleeping_bag_white", 512, None, ()), ("meadow:climbing_rope", 256, None, ()),
-        ("gag:escape_rope", 512, None, ()), ("crittersandcompanions:grappling_hook", 4096, None, ()),
+        ("gag:escape_rope", 512, None, ()),
         ("smallships:cannon", 2048, None, ()), ("smallships:cannon_ball", 64, None, ())],
     "market": [
         ("farmersrespite:tea_seeds", 12, None, SPRING + SUMMER + AUTUMN),

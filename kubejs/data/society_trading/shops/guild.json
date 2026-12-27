@@ -347,18 +347,6 @@
     },
     {
       "offer": {
-        "id": "crittersandcompanions:grappling_hook",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 1
-      },
-      "numismatics_cost": 4096,
-      "trade_id": "guild_full_crittersandcompanions_grappling_hook"
-    },
-    {
-      "offer": {
         "id": "smallships:cannon",
         "count": 1
       },

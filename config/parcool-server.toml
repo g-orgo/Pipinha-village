@@ -1,5 +1,5 @@
 		[action.parcool.grapple]
-			available = true
+			available = false
 			# Default: 0
 			# Range: 0 ~ 32767
 			cost_start = 0

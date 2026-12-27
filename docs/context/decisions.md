@@ -1787,6 +1787,12 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Verificação**: atributos conferidos no bytecode, ids e dependências, `check_shops.py`. Não visto no jogo.
 - **Reverter**: pelo git (`getting_started`, `ii__building_up_the_farm`, `parkour/definitions.json`, `addToolRecipes.js`, `guild.json`).
 
+#### 2026-12-27: só o gancho do ReHooked (pedido do dono)
+- **Pedido**: desabilitar o gancho do ParCool e o do Critters and Companions.
+- **Decisão**: os dois itens e o `parcool:hook` (peça que só servia para o do ParCool) em `global.removedItems` (receita, JEI, tags, loot), o do Critters fora da Guilda e de `villager_catalog.py`. `action.parcool.grapple` com `available = false` em `config/parcool-server.toml` e no `serverconfig` do Solito solamente. O do Critters não tem opção: `itemEvents/removedHooks.js` cancela o uso. A tirolesa do ParCool continua.
+- **Verificação**: `check_shops.py` e itens nos saves (nenhum jogador tem). Não visto no jogo.
+- **Reverter**: pelo git, e `available = true` no save.
+
 #### 2026-12-27: High Jump na árvore de Parkour (pedido do dono)
 - **Pedido**: uma melhoria comprada uma única vez que faz o jogador pular 3 blocos.
 - **Decisão**: nó `high_jump` depois do Fast Feet IV. `minecraft:generic.jump_strength` +0,28 (0,42 para 0,70 = 3,12 blocos) e `fall_reduction` +2, para o próprio pulo não machucar, nem o carregado. Limite de 13 para 14 pontos e um 13º nível (25000 XP).

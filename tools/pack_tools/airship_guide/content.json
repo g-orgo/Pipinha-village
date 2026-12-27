@@ -585,13 +585,13 @@
       "lines": {
         "en": [
           "In a &6Floating Islands&r world you start on the deck of an airship. It is ready to fly: the &6Your Airship&r chapter explains how.",
-          "&e&lAvoid drastic changes.&r Adding parts on the outside is fine. Taking apart the hull, the balloon, the engine or the mechanism can make the boat tip over or fall, and in Floating Islands there is only void between one island and the next. For bigger ideas, &abuild a second boat&r.",
-          "&e&lBeware of too many boats.&r Every boat or machine you assemble and set loose in the world keeps the piece of the world it is in &6loaded and running&r, even when you are far away, and takes that along as it moves. Each one weighs on the game all the time: &ado not leave 20 of them active at once&r. Disassemble the ones you are not using."
+          "&e&lAvoid drastic changes.&r Adding parts on the outside is fine, but taking apart the hull, the balloon, the engine or the mechanism can make the boat tip over or fall into the void between islands. For bigger ideas, &abuild a second boat&r.",
+          "&e&lBeware of too many boats.&r Every boat or machine assembled and set loose keeps the piece of the world around it &6loaded and running&r wherever it goes, even when you are far away, and weighs on the game all the time. &aDo not leave 20 active at once&r: disassemble the ones you do not use."
         ],
         "pt": [
           "Num mundo de &6Ilhas Flutuantes&r você começa no convés de um barco voador. Ele está pronto para voar: o capítulo &6Seu Barco Voador&r explica como.",
-          "&e&lEvite mudanças drásticas.&r Acrescentar peças por fora é tranquilo. Já desmontar o casco, o balão, o motor ou o mecanismo pode fazer o barco tombar ou cair, e nas Ilhas Flutuantes só existe vazio entre uma ilha e outra. Para ideias maiores, &aconstrua um segundo barco&r.",
-          "&e&lCuidado com barcos demais.&r Todo barco ou máquina que você monta e solta no mundo mantém &6carregado e funcionando&r o pedaço do mundo onde está, mesmo com você longe, e leva isso junto quando anda. Cada um pesa no jogo o tempo todo: &anão deixe 20 deles ativos ao mesmo tempo&r. Desmonte os que não estiver usando."
+          "&e&lEvite mudanças drásticas.&r Acrescentar peças por fora é tranquilo, mas desmontar o casco, o balão, o motor ou o mecanismo pode fazer o barco tombar ou cair no vazio entre as ilhas. Para ideias maiores, &aconstrua um segundo barco&r.",
+          "&e&lCuidado com barcos demais.&r Todo barco ou máquina montado e solto mantém &6carregado e funcionando&r o pedaço do mundo por onde passa, mesmo com você longe, e pesa no jogo o tempo todo. &aNão deixe 20 ativos ao mesmo tempo&r: desmonte os que não usa."
         ]
       }
     },
@@ -612,14 +612,14 @@
       },
       "lines": {
         "en": [
-          "Open the chat and type &6/sethome&r to mark the place where you are standing as your home. From then on, &6/home&r brings you back to it from anywhere.",
-          "It also works on a &6boat or airship&r: the home stays on it, even after it flies away. Each player has one home, and using &6/sethome&r again changes the place.",
-          "&aDo this right at the start.&r In &6Floating Islands&r your first trip will most likely be a jump from the boat to the nearest island. Use &6/sethome&r on the deck before you jump, and &6/home&r takes you back to the boat."
+          "Type &6/sethome&r in the chat to mark your home where you stand. From then on, &6/home&r brings you back from anywhere.",
+          "It also works on a &6boat or airship&r: the home moves along with it. Each player has one home, and using &6/sethome&r again changes the place.",
+          "&aDo this right at the start.&r In &6Floating Islands&r the first trip is usually a jump from the boat to the nearest island. Use &6/sethome&r on the deck first, and &6/home&r takes you back."
         ],
         "pt": [
-          "Abra o chat e digite &6/sethome&r para marcar como casa o lugar onde você está. Daí em diante, &6/home&r traz você de volta de onde estiver.",
-          "Também funciona em cima de um &6barco ou estrutura voadora&r: a casa fica nele, mesmo depois que ele sair voando. Cada jogador tem uma casa, e usar &6/sethome&r de novo troca o lugar.",
-          "&aFaça isso logo no começo.&r Nas &6Ilhas Flutuantes&r, a sua primeira viagem muito provavelmente vai ser se jogar do barco para a ilha mais próxima. Use &6/sethome&r no convés antes de pular, e &6/home&r leva você de volta ao barco."
+          "Digite &6/sethome&r no chat para marcar sua casa onde você está. Depois, &6/home&r traz você de volta de qualquer lugar.",
+          "Também funciona num &6barco ou estrutura voadora&r: a casa vai junto com ele. Cada jogador tem uma casa, e usar &6/sethome&r de novo troca o lugar.",
+          "&aFaça isso logo no começo.&r Nas &6Ilhas Flutuantes&r, a primeira viagem costuma ser um pulo do barco para a ilha mais próxima. Use &6/sethome&r no convés antes, e &6/home&r leva você de volta."
         ]
       }
     },
@@ -640,13 +640,13 @@
       },
       "lines": {
         "en": [
-          "&aThrowing yourself into the void does not kill you&r, and you lose nothing. Below the world you come back at the top of the sky, over the same spot, and fall again. &6Items&r you drop, or that fall from what you break or defeat, come right back and float beside you with blue fire: pick them up before they vanish, like any dropped item.",
-          "That landing does not hurt, whatever the height. Steer while you fall to land on an island, or use &6/home&r to go back.",
+          "&aThe void does not kill you&r, and you lose nothing: you come back at the top of the sky, over the same spot, and fall again. &6Items&r you drop, or that come from what you break, chop down or defeat, return to your side with blue fire. Pick them up before they vanish, like any dropped item.",
+          "That landing does not hurt, whatever the height. Steer the fall to an island, or use &6/home&r.",
           "&cOnly the void is safe.&r A normal fall, from the boat straight down to an island, still hurts and can kill."
         ],
         "pt": [
-          "&aSe jogar no vazio não mata você&r, e você não perde nada. Abaixo do mundo você volta no alto do céu, em cima do mesmo ponto, e cai de novo. &6Itens&r que você deixa cair, ou que caem do que você quebra ou derrota, logo voltam e flutuam do seu lado com fogo azul: pegue antes que sumam, como qualquer item no chão.",
-          "Esse pouso não machuca, de qualquer altura. Vá se guiando durante a queda para pousar numa ilha, ou use &6/home&r para voltar.",
+          "&aO vazio não mata você&r, e você não perde nada: volta no alto do céu, sobre o mesmo ponto, e cai de novo. &6Itens&r que você deixa cair, ou que vêm do que você quebra, derruba ou derrota, voltam para o seu lado com fogo azul. Pegue antes que sumam, como qualquer item no chão.",
+          "Esse pouso não machuca, de qualquer altura. Guie a queda até uma ilha, ou use &6/home&r.",
           "&cSó o vazio é seguro.&r Uma queda comum, do barco direto para uma ilha, ainda machuca e pode matar."
         ]
       }

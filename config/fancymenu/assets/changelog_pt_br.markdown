@@ -61,7 +61,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + KJ Foliage: grama estilizada, que se dobra quando você passa
 + Fancy World Animations: portas, alçapões, baús, sinos, lanternas e outros blocos se mexem com animação
 + Having a Blast: nas explosões, os blocos voam, quicam e estouram nos itens deles
-+ Freecam: solte a câmera com F4 para ver a construção de longe, como um espectador: sem interface, sem barulho e atravessando blocos e naves
++ Freecam: solte a câmera com F4 para ver a construção de longe, como um espectador: sem interface, sem barulho e atravessando blocos e naves. O seu corpo fica parado, e segurar E ainda abre a roda de emotes
 + Minecraft Cursor e Smooth Swapping: o cursor muda conforme o que você aponta, e os itens deslizam no inventário
 
 ### Mudou
@@ -82,7 +82,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Roda de comandos do pet: segure Shift e clique com o botão direito em qualquer pet seu para seguir, passear, ficar parado ou mandar atacar um ou vários alvos em fila; o assobio no centro chama ele de volta, e quem segue se teletransporta quando fica longe
 + Convivência com os bichos: ficar perto, cavalgar, ser seguido, dar ordens e interagir rendem experiência de Husbandry, e quase tudo isso também aumenta o afeto
 + Todo animal evolui com o afeto: a partir de 5 corações, leões, elefantes e outros bichos de briga ficam mais fortes, montarias correm mais, a pedraruga rende até 4 vezes mais minério e muitos bichos te dão efeitos ou trazem achados no carinho do dia
-+ Assobio na roda do Curios: traz o último cavalo que você montou até onde você está
++ Assobio na roda do Curios: traz o seu cavalo até onde você está, com prioridade para os que estão com sela
 + Rodas do Curios, dos animais e de emotes (tecla E) funcionam igual: segure para abrir, solte para escolher e clique com o direito para sair; na de emotes, role o mouse para trocar de página
 + O motor portátil aguenta 8 vezes mais carga
 + Alguns atalhos mudaram de nome (ParCool, Refined Storage, Relics e Punchy): refaça no menu de controles se precisar

@@ -1665,6 +1665,15 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Verificação**: jar compilado e alvos dos mixins conferidos no bytecode. Não visto no jogo.
 - **Reverter**: pelo git e recompilar `pipinha_freelook`.
 
+#### 2026-12-26: no freecam o corpo não recebe comando nenhum (pedido do dono)
+- **Pedido**: no freecam o personagem ficava se movendo; ele tem que ficar estático e sem receber comandos, fora as animações do Punchy, e segurar E tem que abrir a roda de emotes.
+- **Causa**: o corpo não andava. O Freecam já troca a entrada dele por uma vazia, mas o Punchy! Moves (`LocomotionController.direction`) lê W/A/S/D direto do teclado quando o corpo está parado, e tocava a caminhada enquanto a câmera voava. Pelo mesmo motivo, mover a câmera cancelava o emote.
+- **Decisão** (`pipinha_freelook`): `KeyMappingMixin` mostra como soltas, para todos os mods, as teclas de andar, pular, agachar, correr, atacar, usar e as do gancho (`rehooked`); só o tick da câmera as lê (`FreecamCompat.mutesKey`, `setCameraReading`). `FreecamCompat.holdStill` zera a entrada depois de todos os mods e corta o embalo no chão, na água e no voo criativo. Números e roda do mouse não trocam o item da mão (`InventoryMixin`). `ControlsUtilMixin` solta os comandos do Create (trem, controle remoto), que leem o teclado cru.
+- **Roda de emotes**: não precisou de mudança em `pipinha_eating`; o E é tratado em `KeyboardHandler.keyPress`, fora do bloqueio.
+- **Limites**: no ar o corpo termina de cair; agachado continua agachado; naves e veículos seguem levando o corpo. Inventário, chat e menus abrem como antes.
+- **Verificação**: jar compilado e alvos dos mixins conferidos no bytecode. Não visto no jogo.
+- **Reverter**: pelo git e recompilar `pipinha_freelook`.
+
 #### 2026-12-26: todo animal evolui com a afeição (pedido do dono)
 - **Pedido**: leão ficar mais forte com afinidade, como o lobo; tartaruga de minério render mais; todos os animais com a mesma importância, únicos ou com características igualmente boas.
 - **Causa**: só 12 companheiros tinham bônus. E o bônus estava quebrado: o port perdeu a linha `types` do último grupo de `PERK_GROUPS`, então gato, ouriço, allay e todo animal fora da lista davam `Cannot call method "indexOf" of undefined`.
@@ -1721,3 +1730,49 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Fora**: menus radiais de outros mods (Create, Building Gadgets, ToolBelt, Crafting on a Stick, Controllable).
 - **Verificação**: jars compilados, alvos dos mixins conferidos no bytecode e lógica da roda dos animais testada com classes falsas. Não visto no jogo; nos logs, `[EmoteWheel]`, `[PetWheel]` e `[CuriosFix/Wheel]`.
 - **Reverter**: pelo git e recompilar os dois mods.
+
+#### 2026-12-26: cada ilha com a fumaça na altura da própria borda (pedido do dono)
+- **Pedido**: a fumaça estava baixa demais e numa altura só. De longe só o topo da ilha deve aparecer; da borda para baixo ela quase some, e acima há só uma neblina leve. Líquidos ainda apareciam caindo das ilhas.
+- **Altura**: `IslandGroundMixin` lê o chão de cada seção de LOD que o Distant Horizons vai desenhar (sem árvores, plantas e líquidos) e guarda em `IslandHeights`, em células de 16 blocos. `IslandField` mistura a altura das bordas em volta sobre o vazio, e `IslandMap` leva o resultado à placa de vídeo em dois quadrados (4 km fino, 16 km grosso), refeitos em segundo plano quando o jogador anda ou chegam LODs. Substitui o teto fixo no Y 58.
+- **Shader** (`void_smoke.fsh`): a fumaça para 2 blocos abaixo da borda (`BELOW_RIM`), desce até 20 no vazio aberto (`SAG`, `OPEN`), fica rala até 10 blocos do jogador e fecha a 72 (`NEAR`, `FAR`). `GLIMPSE` é 0,06 e `MIST` é a neblina leve acima da borda. Os raios também sobem, porque a ilha vizinha pode ser mais alta que o jogador.
+- **Líquidos nos LODs**: `HangingLiquids` só apagava a queda com ar embaixo dela; a que ia até o fundo do mundo ficava. Agora usa o ar de cima da ilha quando não há ar embaixo.
+- **Ajuste depois do teste do dono**: algumas ilhas ainda mostravam a encosta. Vista da altura das bordas, a fumaça é cruzada de raspão e o cálculo passava por cima dela: agora `void_smoke.fsh` cobre também pelo ponto que o pixel mostra, se ele está abaixo da borda. Saliências, ruínas e pedaços soltos perto da ilha não puxam mais a altura (`IslandHeights.rim`, `IslandField.dropPieces`). Medido com os LODs reais do `Floating Islands` em 10 posições: a pior encosta descoberta foi de 0,287% para 0,008% da tela.
+- **Sem o Distant Horizons**: não há mapa das ilhas, e a fumaça fica numa altura só, perto do Y 42.
+- **Verificação**: jar compilado; o mapa feito pelas classes reais e os shaders reais renderizados fora do jogo, com ilhas do Y 66 ao 130. Não visto no jogo; os logs `[voidsmoke] smoke follows the islands` e `[voidliquid]` mostram se ligou.
+- **Reverter**: pelo git e recompilar.
+
+#### 2026-12-26: fundo das ilhas dentro da fumaça e líquidos que acabam na beirada (pedido do dono)
+- **Pedido**: logo abaixo da superfície, a fumaça em volta das ilhas tão espessa que o fundo delas mal apareça (mas ainda apareça); líquido que vaza da ilha some, com foguinho onde acaba, visto de perto. Troca o "fundo visível só de perto" do teste anterior.
+- **Fumaça**: teto no Y 58 (era 52; `SEA` e `FLOOR` compensam, então o mar aberto fica na mesma altura). `SHROUD` é a fumaça extra só na frente do que está dentro dela, e `GLIMPSE` (0,10) é quanto da ilha ainda aparece; longe, nada.
+- **Brilho** (pedido depois do teste): o mar cansava a vista quando o vazio enche a tela, então as cores de `VoidSmoke` ficaram mais foscas de dia, no pôr do sol e à noite (uns 15% menos luz e menos contraste), e o horizonte usa 90% da cor da névoa.
+- **Líquidos** (`voidliquid`): `FlowingFluidMixin` impede o líquido de correr para um lugar sem chão. Chão é bloco sólido a até 32 blocos abaixo, ou em qualquer altura acima do Y 52. As quedas que já existiam saem quando o chunk carrega (`VoidLiquids`), e a fonte fica. Vale para água, lava e líquidos de mods, nas dimensões de ilhas; blocos de barco ficam fora. `VoidLiquidFlames` solta o fogo azul a até 3 chunks do jogador.
+- **LODs**: `HangingLiquids` troca por ar, só no desenho, as quedas já gravadas pelo Distant Horizons.
+- **Efeito**: roda d'água ou bomba que usava uma queda para fora da ilha perde a água.
+- **Verificação**: jar compilado e shaders renderizados fora do jogo. Líquidos, foguinho e LODs não foram vistos no jogo; logs `[voidliquid]`.
+- **Reverter**: tirar `voidliquid`, `HangingLiquids`, `HangingLiquidMixin` e as entradas nos mixins e recompilar. As quedas removidas voltam quando a fonte é atualizada.
+
+#### 2026-12-26: afeição dos animais sobe três vezes mais rápido (pedido do dono)
+- **Pedido**: estava muito difícil subir a afinidade com os animais.
+- **Causa**: carinho do dia valia 10 e a convivência no máximo 10, para 1000 pontos (10 corações): 50 dias no melhor caso de um pet, 100 só com carinho.
+- **Decisão**: carinho 30, convivência até 30 por dia (seguir 3, cavalgar 5, ordem ou clique 3), ração comum 20 e de mana 50 (na mão e, a de mana, no cocho), Auto-Petter 15 (segue metade do carinho). São uns 17 dias com convivência e 34 só com carinho. Filhote segue em dobro; com `fostering` o multiplicador foi de 10 para 4, porque 10 sobre a base nova daria 3 corações por dia (fica 120, era 100).
+- **Não mudou**: corações exigidos, prêmios, ração cristalizada (1 coração), ordenha e as perdas (fome 15, aperto 25, tesoura mágica, coletora).
+- **Verificação**: `js_harness/run_pet_bond.sh`. Não visto no jogo.
+- **Reverter**: `PETTING_AFFECTION` e `handleFeed` (`zz_port_globals_misc.js`), `petBond.js`, `autoPetter.js` e `feedingTrough.js`.
+
+#### 2026-12-26: itens do Curios que não apareciam no personagem (relato do dono)
+- **Causa 1**: mochila, suéter e sapatos estavam com a visibilidade do slot desligada. O botão do Curios é um ponto de 4 pixels no canto do slot, e no Immersive Interfaces ligado e desligado eram dois marrons quase iguais.
+- **Causa 2**: o broche e o brasão do Botania são desenhados rente à pele, então qualquer roupa os cobria.
+- **Causa 3**: nenhum mod do pack desenha a lanterna do Curios.
+- **Decisão**: ponto do slot escondido em vermelho (`gui/curios/inventory.png` no `pipinha_overrides.zip`); acessórios do Botania por cima da roupa vestida (`BotaniaAccessoryMixin`, `BotaniaPendantMixin`, `AccessoryDepth`); lanterna pendurada na frente do cinto (`LanternRenderer`), tudo no `pipinha_curiosfix`. No save `Floating Islands`, os três slots foram religados, com backup.
+- **Continua sem desenho**: cartão do banco e os slots `tools`, que só guardam.
+- **Limite conhecido**: o suéter do Etcetera tem modelo próprio, mais justo que um peitoral comum; com peitoral visível no slot normal, ele fica por baixo.
+- **Verificação**: jar compilado, alvos dos mixins conferidos no bytecode, save relido. Não visto no jogo; logs `[CuriosFix/Accessory]`.
+- **Reverter**: pelo git e recompilar `pipinha_curiosfix`; o save, pelo zip `backup-antes-mostrar-curios-2026-12-26`.
+
+#### 2026-12-26: o assobio do cavalo prioriza quem está com sela (pedido do dono)
+- **Pedido**: "o 'chamar cavalo' deve priorizar cavalos que estão com sela".
+- **Decisão** (`HorseWhistle`, `pipinha_curiosfix`): a ordem é o último montado, se estiver com sela; o cavalo do dono com sela carregado mais próximo; o com sela mais próximo em área descarregada; e, sem nenhum selado, o último montado e depois o mais próximo, como antes. Na mesma etapa, a dimensão do jogador vem primeiro.
+- **Como**: o dado `pipinha_horse_whistle` ganhou a lista `saddled` (dono, dimensão e posição de cada montaria com sela), atualizada quando ela carrega, descarrega, é montada ou morre. Selado que não aparece em 5 segundos sai da lista e a chamada passa para o próximo. Cavalo com sela que outro jogador está montando é pulado, a não ser que seja o último montado (aí vale o aviso de sempre).
+- **Limite conhecido**: cavalo com sela em área que não carrega desde esta mudança só entra na lista quando a área carregar uma vez. O último montado de saves antigos conta como selado até carregar.
+- **Textos**: dica `horse_whistle`, missão da roda do Curios e linha do menu inicial.
+- **Verificação**: jar compilado e bytecode. Não visto no jogo; logs `[HorseWhistle]`.

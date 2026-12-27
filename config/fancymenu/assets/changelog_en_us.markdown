@@ -61,7 +61,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + KJ Foliage: stylized grass that bends as you walk through it
 + Fancy World Animations: doors, trapdoors, chests, bells, lanterns and other blocks move with animations
 + Having a Blast: in explosions, blocks fly, bounce and pop into their drops
-+ Freecam: detach the camera with F4 to see your build from afar, like a spectator: no interface, no noise, and through blocks and airships
++ Freecam: detach the camera with F4 to see your build from afar, like a spectator: no interface, no noise, and through blocks and airships. Your body stays put, and holding E still opens the emote wheel
 + Minecraft Cursor and Smooth Swapping: the cursor changes with what you point at, and items slide around the inventory
 
 ### Changed
@@ -82,7 +82,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Pet command wheel: hold Shift and right click any pet of yours to follow, wander, stay still or attack one or several targets in a queue; the whistle in the center calls it back to you, and a following pet teleports to you when it is far
 + Life with your animals: staying close, riding, being followed, giving orders and interacting give Husbandry experience, and nearly all of it raises affection too
 + Every animal grows with affection: from 5 hearts on, lions, elephants and other fighters get stronger, mounts run faster, the toretoise gives up to 4 times more ore, and many animals give you effects or bring you finds on the daily petting
-+ Whistle in the Curios wheel: brings the last horse you rode to where you stand
++ Whistle in the Curios wheel: brings your horse to where you stand, saddled ones first
 + The Curios, pet and emote (E key) wheels work the same way: hold to open, release to choose and right click to leave; in the emote one, scroll to change the page
 + The portable engine handles 8 times more load
 + Some key binds were renamed (ParCool, Refined Storage, Relics and Punchy): set them again in Controls if needed

@@ -1,0 +1,50 @@
+{
+	"id": "fisher_profession_shop_fisher",
+	"title": "fisher, which shop to open: fisher",
+	"description": "dialog.npc.fisher.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.fisher.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.fisher.profession_shop_line"
+				}
+			],
+			"portraits": [
+				{
+					"path": "fisher.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			],
+			"options": [
+				{
+					"text": {
+						"translate": "dialog.npc.fisher.profession_shop_own"
+					},
+					"target": "end",
+					"commands": [
+						"dialogshop shop fisher"
+					]
+				},
+				{
+					"text": {
+						"translate": "dialog.npc.fisher.profession_shop_fisher"
+					},
+					"target": "end",
+					"commands": [
+						"dialogshop shop bait_shop"
+					]
+				}
+			]
+		},
+		{
+			"id": "end"
+		}
+	]
+}

@@ -3,9 +3,15 @@
   "name": {
     "translate": "shop.society_trading.grocer"
   },
-  "texture": "farmersdelight:textures/block/cabbage_crate_top",
+  "texture": "dialog:textures/portraits/trader",
   "jei_catalyst": {
-    "id": "farmersdelight:cabbage_crate"
+    "id": "society:villager",
+    "components": {
+      "minecraft:custom_data": {
+        "type": "trader"
+      },
+      "minecraft:custom_model_data": 8
+    }
   },
   "stage_required": "profession_cook",
   "selector_weight": -94,

@@ -1,0 +1,16 @@
+{
+  "greeting": {
+    "shepherd": ["You came! Did you eat? Is it for my shop, or for the supplies I set aside for your work?", "Que bom que você veio! Já comeu? É para ver a minha loja ou os insumos que eu separei para o seu trabalho?"],
+    "fisher": ["The shop is open. I also set some fishing supplies aside for you. Which will it be?", "A loja está aberta. Também separei insumos de pesca para você. O que vai ser?"],
+    "trader": ["Best shop in town, at your service. And the kitchen supplies? I picked every one of them myself. What'll it be?", "A melhor loja da vila, às suas ordens. E os insumos da cozinha? Escolhi um por um. O que vai ser?"],
+    "carpenter": ["Need something from the shop? The supplies for your winery are ready too.", "Precisa de algo da loja? Os insumos da sua vinícola também estão prontos."]
+  },
+  "own_shop": ["Visit the shop", "Ver a loja"],
+  "professions": {
+    "farmer": {"shop": "farm_coop", "option": ["Farm supplies", "Insumos da lavoura"]},
+    "rancher": {"shop": "feed_store", "option": ["Ranch supplies", "Insumos do rancho"]},
+    "fisher": {"shop": "bait_shop", "option": ["Fishing supplies", "Insumos de pesca"]},
+    "winemaker": {"shop": "vintner", "option": ["Winery supplies", "Insumos da vinícola"]},
+    "cook": {"shop": "grocer", "option": ["Kitchen supplies", "Insumos da cozinha"]}
+  }
+}

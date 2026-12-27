@@ -34,6 +34,15 @@
 				},
 				{
 					"text": {
+						"translate": "dialog.npc.carpenter.profession_shop_winemaker"
+					},
+					"target": "end",
+					"commands": [
+						"dialogshop shop vintner"
+					]
+				},
+				{
+					"text": {
 						"translate": "dialog.npc.carpenter.invite_villagers"
 					},
 					"target": "end",

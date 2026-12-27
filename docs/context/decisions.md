@@ -1953,3 +1953,13 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Alturas** (blocos, do pé ao topo da cabeça): Aiden 2,14; Ace 2,10; Carlos 1,90; Leon 1,85; Evelyne 1,80; jogador 1,75; Caroline 1,70; Veronica 1,65; Haruna 1,60; Maria 1,50. As de jogador, Ace e Maria são do dono; as outras, escolha nossa.
 - **Como** (`pipinha_skybound`, pacote `stature`): só o desenho muda, junto com roupa, item na mão e nome. Hitbox, câmera e primeira pessoa ficam como eram.
 - **Verificação**: compilação. Não visto no jogo.
+
+#### 2026-12-27: o par da profissão no lugar do contato que só existia no telefone (pedido do dono)
+- **Pedido**: tirar os NPCs de profissão que só existiam no telefone e pôr o par responsável por aquela profissão, num menu separado da loja dele, como os convites de Ace.
+- **Quem ficou com o quê**: Maria com `farm_coop` (Farm Supplies) e `feed_store` (Ranch Supplies), Haruna com `bait_shop` (Fishing Supplies), Ace com `vintner` (Winery Supplies), Carlos com `grocer` (Kitchen Supplies). Os ids internos continuam: ofertas, Pechincha e limites dependem deles. Nenhuma oferta, preço ou limite mudou.
+- **Telefone**: mesmo lugar e mesma condição (contrato assinado), sem precisar do convite do par. Mudaram nome, retrato, descrição e ícone no JEI/EMI.
+- **Pessoalmente**: quem segue a profissão escolhe entre a loja do morador e os insumos ao falar de novo com o par no mesmo dia (`global.professionShopDialog`, menus `<npc>_profession_shop_*`). Ace também oferece nas falas do dia de Dono de Vinícola, que já terminavam em menu. Com Rancheiro e Fazendeiro juntos, a Maria mostra os dois. Quem não segue a profissão vê tudo como antes.
+- **Fora**: a primeira conversa do dia com Maria, Haruna e Carlos continua abrindo a loja deles direto. Ferreiro e Catador não têm loja de insumos porque ainda não existem como profissão.
+- **Textos**: missões de contrato das 5 profissões, missão do Cafe Manager e dica `phone_contacts`.
+- **Verificação**: `run_town_lines.sh`, `check_shops.py`, `gen_profession_dialogs.py --check`, `gen_quest_voices.py --check` e comparação das trocas das 5 lojas antes e depois. Não visto no jogo.
+- **Reverter**: apagar os `*_profession_shop_*.json` e `profession_shop_texts.json`, e voltar o resto pelo git.

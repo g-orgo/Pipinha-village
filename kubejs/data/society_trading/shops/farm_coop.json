@@ -3,9 +3,15 @@
   "name": {
     "translate": "shop.society_trading.farm_coop"
   },
-  "texture": "sunrisegardening:textures/item/weak_fertilizer",
+  "texture": "dialog:textures/portraits/shepherd",
   "jei_catalyst": {
-    "id": "sunrisegardening:weak_fertilizer"
+    "id": "society:villager",
+    "components": {
+      "minecraft:custom_data": {
+        "type": "shepherd"
+      },
+      "minecraft:custom_model_data": 7
+    }
   },
   "stage_required": "profession_farmer",
   "selector_weight": -94,

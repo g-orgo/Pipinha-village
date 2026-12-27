@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Writes the five profession contact shops (phone-only, stage-gated).
+"""Writes the five profession contact shops (stage-gated).
 
 Shops: grocer, bait_shop, farm_coop, feed_store, vintner. Each one is gated by
-its profession stage and has no entity or villager profession.
+its profession stage and is run by the partner of that profession (global.professionPartners
+in townLines.js), as a menu apart from the partner's own shop: on the phone and when talking
+to them (gen_profession_dialogs.py). The shop ids are internal and stay as they are.
 
 Pricing: sellable goods use cost = ceil(1.5 * sell_value * count), where
 sell_value is the final one (sell_values.js, needs node). Items with a FIXED price
@@ -33,6 +35,8 @@ from shop_prices import SellValues, coin_request, coin_value
 
 SHOPS = Path("kubejs/data/society_trading/shops")
 CONTACT_DISCOUNT = 0.25
+# custom_model_data of the society:villager item of each partner, shown in JEI/EMI.
+VILLAGER_MODELS = {"carpenter": 3, "fisher": 4, "shepherd": 7, "trader": 8}
 SEASONS = {
     "Sp": ["early_spring", "mid_spring", "late_spring"],
     "Su": ["early_summer", "mid_summer", "late_summer"],
@@ -44,8 +48,7 @@ ALL = None
 SHOP_SPECS = {
     "grocer": {
         "name": "shop.society_trading.grocer",
-        "texture": "farmersdelight:textures/block/cabbage_crate_top",
-        "jei": "farmersdelight:cabbage_crate",
+        "npc": "trader",
         "stage": "profession_cook",
         "entries": [
             ("minecraft:egg", 8, ALL, None), ("society:milk", 4, ALL, None),
@@ -76,8 +79,7 @@ SHOP_SPECS = {
     },
     "bait_shop": {
         "name": "shop.society_trading.bait_shop",
-        "texture": "aquaculture:textures/item/worm",
-        "jei": "aquaculture:worm",
+        "npc": "fisher",
         "stage": "profession_fisher",
         "entries": [
             ("aquaculture:worm", 16, ALL, 256), ("aquaculture:minnow", 4, ALL, None),
@@ -91,8 +93,7 @@ SHOP_SPECS = {
     },
     "farm_coop": {
         "name": "shop.society_trading.farm_coop",
-        "texture": "sunrisegardening:textures/item/weak_fertilizer",
-        "jei": "sunrisegardening:weak_fertilizer",
+        "npc": "shepherd",
         "stage": "profession_farmer",
         "entries": [
             ("sunrisegardening:weak_fertilizer", 8, ALL, 512),
@@ -108,8 +109,7 @@ SHOP_SPECS = {
     },
     "feed_store": {
         "name": "shop.society_trading.feed_store",
-        "texture": "minecraft:textures/block/hay_block_side",
-        "jei": "society:animal_feed",
+        "npc": "shepherd",
         "stage": "profession_rancher",
         "entries": [
             ("society:animal_feed", 16, ALL, 256), ("society:animal_feed", 64, ALL, 1024),
@@ -123,8 +123,7 @@ SHOP_SPECS = {
     },
     "vintner": {
         "name": "shop.society_trading.vintner",
-        "texture": "vinery:textures/item/red_grape",
-        "jei": "vinery:red_grape",
+        "npc": "carpenter",
         "stage": "profession_winemaker",
         "entries": [
             # 160: with Haggle, the Wandering Winemaker sells these two for 192 in coins.
@@ -221,8 +220,14 @@ def main():
         shop = {
             "shop_id": shop_id,
             "name": {"translate": spec["name"]},
-            "texture": spec["texture"],
-            "jei_catalyst": {"id": spec["jei"]},
+            "texture": f"dialog:textures/portraits/{spec['npc']}",
+            "jei_catalyst": {
+                "id": "society:villager",
+                "components": {
+                    "minecraft:custom_data": {"type": spec["npc"]},
+                    "minecraft:custom_model_data": VILLAGER_MODELS[spec["npc"]],
+                },
+            },
             "stage_required": spec["stage"],
             "selector_weight": -94,
             "trades": trades,

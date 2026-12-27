@@ -3,9 +3,15 @@
   "name": {
     "translate": "shop.society_trading.feed_store"
   },
-  "texture": "minecraft:textures/block/hay_block_side",
+  "texture": "dialog:textures/portraits/shepherd",
   "jei_catalyst": {
-    "id": "society:animal_feed"
+    "id": "society:villager",
+    "components": {
+      "minecraft:custom_data": {
+        "type": "shepherd"
+      },
+      "minecraft:custom_model_data": 7
+    }
   },
   "stage_required": "profession_rancher",
   "selector_weight": -94,

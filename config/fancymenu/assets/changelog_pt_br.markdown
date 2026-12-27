@@ -97,6 +97,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Aiden, Evelyne e Leon ganharam personalidade nova, e cada morador (e você) tem a própria altura
 + As encomendas dos moradores também só pedem o que você já planta, cria ou produz
 + A Maria cuida das refeições no telefone, no lugar do Taberneiro
++ Os insumos de cada profissão agora são com o seu par (Maria, Haruna, Ace ou Carlos), num menu separado, no telefone e na conversa
 + Cada cosmético do Botania só entra no slot certo, e os cosméticos e roupas que faltavam agora têm preço de venda
 + Os 18 escudos do Botania, como o Chilean Shield, aparecem no peito do tamanho do Witch Pin
 + Inventário e baús maiores na tela, com a câmera mais perto do personagem

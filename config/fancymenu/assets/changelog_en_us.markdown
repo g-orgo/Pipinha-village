@@ -97,6 +97,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Aiden, Evelyne and Leon have new personalities, and each villager (and you) has their own height
 + Villagers' orders also only ask for what you already grow, raise or make
 + Maria runs the meals on the phone, in place of the Barkeeper
++ Each profession's supplies now come from your partner (Maria, Haruna, Ace or Carlos), in a separate menu, on the phone and in person
 + Each Botania cosmetic only fits its proper slot, and the cosmetics and clothes that had no price can now be sold
 + The 18 Botania shields, like the Chilean Shield, show on the chest at the size of the Witch Pin
 + Inventory and chests are bigger on screen, with the camera closer to your character

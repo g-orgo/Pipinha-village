@@ -205,7 +205,7 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
                 let hearts = Math.max(0, Math.min(5, Math.floor(global.nbtNum(npcData.friendship) / 100)));
                 dialogNumber = Math.floor(Math.random() * (dialogLengths[npcId].chatterLengths[hearts]));
 
-                professionDialog = townCall("profession line", () => global.townProfessionDialog(player, npcId, hearts));
+                professionDialog = townCall("profession line", () => global.townProfessionDialog(player, npcId, hearts, dialogNumber));
                 interactionCommandResult = global.showDialog(server, player, professionDialog || `${npcId}_chatter_friendship${hearts}_${dialogNumber}`);
                 npcInteractionDebug(`chatter command player=${player.username} npc=${npcId} result=${interactionCommandResult}`);
                 npcData.dayLastChatted = day
@@ -220,7 +220,11 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
                 }
                 townCall("order offer", () => global.townOrderOffer(player, npcId, day));
             } else {
-                if (npcId === "carpenter") {
+                // The partner of a profession also runs its supplies shop, so the click asks which one to open.
+                let suppliesDialog = townCall("supplies shop", () => global.professionShopDialog(player, npcId));
+                if (suppliesDialog) {
+                    global.showDialog(server, player, suppliesDialog);
+                } else if (npcId === "carpenter") {
                     global.showDialog(server, player, `carpenter_choice_dialog_need_to_buy`);
                 } else if (npcId === "librarian" && global.isLateSeason(level)) {
                     npcInteractionDebug(`book fair branch player=${player.username} day=${day}`);

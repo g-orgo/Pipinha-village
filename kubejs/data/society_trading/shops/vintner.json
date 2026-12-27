@@ -3,9 +3,15 @@
   "name": {
     "translate": "shop.society_trading.vintner"
   },
-  "texture": "vinery:textures/item/red_grape",
+  "texture": "dialog:textures/portraits/carpenter",
   "jei_catalyst": {
-    "id": "vinery:red_grape"
+    "id": "society:villager",
+    "components": {
+      "minecraft:custom_data": {
+        "type": "carpenter"
+      },
+      "minecraft:custom_model_data": 3
+    }
   },
   "stage_required": "profession_winemaker",
   "selector_weight": -94,

@@ -57,3 +57,14 @@ maria.profs = ["cook"];
 check("a new contract brings a new partner", global.professionPartner(maria) === "trader");
 check("and their own start line", dialog(maria, "trader", 2, 0) === "trader_romance_cook_start_0");
 __rolls = [];
+
+// The supplies shop each partner runs, chosen in a menu.
+var shopMenu = global.professionShopDialog;
+check("no profession, no supplies menu", shopMenu(makePlayer([], false), "shepherd") === null);
+check("Maria offers the ranch supplies", shopMenu(makePlayer(["rancher"], false), "shepherd") === "shepherd_profession_shop_rancher");
+check("Maria offers both to who holds both", shopMenu(makePlayer(["rancher", "farmer"], false), "shepherd") === "shepherd_profession_shop_farmer_rancher");
+check("Haruna offers the fishing supplies", shopMenu(makePlayer(["fisher"], false), "fisher") === "fisher_profession_shop_fisher");
+check("Ace offers the winery supplies", shopMenu(makePlayer(["winemaker"], false), "carpenter") === "carpenter_profession_shop_winemaker");
+check("a second profession counts too", shopMenu(makePlayer(["farmer", "cook"], false), "trader") === "trader_profession_shop_cook");
+check("other villagers have no supplies menu", shopMenu(makePlayer(["rancher"], false), "fisher") === null);
+check("a trade without a shop has no menu", shopMenu(makePlayer(["cook"], false), "blacksmith") === null);

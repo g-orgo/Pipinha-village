@@ -1,0 +1,50 @@
+{
+	"id": "trader_profession_shop_cook",
+	"title": "trader, which shop to open: cook",
+	"description": "dialog.npc.trader.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.trader.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.trader.profession_shop_line"
+				}
+			],
+			"portraits": [
+				{
+					"path": "trader.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			],
+			"options": [
+				{
+					"text": {
+						"translate": "dialog.npc.trader.profession_shop_own"
+					},
+					"target": "end",
+					"commands": [
+						"dialogshop shop trader"
+					]
+				},
+				{
+					"text": {
+						"translate": "dialog.npc.trader.profession_shop_cook"
+					},
+					"target": "end",
+					"commands": [
+						"dialogshop shop grocer"
+					]
+				}
+			]
+		},
+		{
+			"id": "end"
+		}
+	]
+}

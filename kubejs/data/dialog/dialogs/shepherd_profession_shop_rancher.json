@@ -1,0 +1,50 @@
+{
+	"id": "shepherd_profession_shop_rancher",
+	"title": "shepherd, which shop to open: rancher",
+	"description": "dialog.npc.shepherd.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.shepherd.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.shepherd.profession_shop_line"
+				}
+			],
+			"portraits": [
+				{
+					"path": "shepherd.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			],
+			"options": [
+				{
+					"text": {
+						"translate": "dialog.npc.shepherd.profession_shop_own"
+					},
+					"target": "end",
+					"commands": [
+						"dialogshop shop shepherd"
+					]
+				},
+				{
+					"text": {
+						"translate": "dialog.npc.shepherd.profession_shop_rancher"
+					},
+					"target": "end",
+					"commands": [
+						"dialogshop shop feed_store"
+					]
+				}
+			]
+		},
+		{
+			"id": "end"
+		}
+	]
+}

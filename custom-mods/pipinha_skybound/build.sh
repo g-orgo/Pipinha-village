@@ -1,7 +1,7 @@
 #!/bin/sh
 # Builds pipinha_skybound-1.0.0.jar inside a detached JDK 21 container (no local JDK needed)
 # and copies it to the instance mods folder. Usage: sh build.sh
-# Compiles against the NeoForge, Minecraft client, Sable, Create, Create Aeronautics, ParCool, Paraglider, ReHooked, Distant Horizons, Easy NPC, Punchy Moves, ServerCore, Serene Seasons, GlitchCore, Legendary Survival Overhaul and Falling Trees jars (mods/), so rebuild after updating them.
+# Compiles against the NeoForge, Minecraft client, Sable, Create, Create Aeronautics, ParCool, Paraglider, ReHooked, Distant Horizons, Easy NPC, Punchy Moves, ServerCore, Serene Seasons, GlitchCore, Legendary Survival Overhaul, Iris and Falling Trees jars (mods/), so rebuild after updating them.
 set -eu
 
 MOD_NAME=pipinha_skybound
@@ -49,6 +49,7 @@ CP=$CP:/mods/punchy-moves-1.0.8-neoforge-1.21.1.jar
 CP=$CP:/mods/servercore-neoforge-1.5.19+1.21.1.jar
 CP=$CP:/mods/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar:/mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar
 CP=$CP:/mods/legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar
+CP=$CP:/mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar
 CP=$CP:/mods/fallingtrees-neoforge-1.21.1-0.14.0.jar
 CP=$CP:/mods/sable-neoforge-1.21.1-2.0.6.jar:$(find /src/out/nested -name "*.jar" | tr "\n" ":")
 CP=$CP:$(find /opt/libs -name "*.jar" | while read -r j; do jar tf "$j" >/dev/null 2>&1 && printf "%s:" "$j"; done)

@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_blacksmith_5": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:gold_block",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 198,
+      "weightMult": 9
+    }
+  }
+}

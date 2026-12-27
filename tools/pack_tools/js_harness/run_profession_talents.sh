@@ -20,7 +20,7 @@ def cut(text, start, end):
     return text[i:text.index(end, i) + len(end)] + '\n'
 misc = (S / 'zz_port_globals_misc.js').read_text()
 # Petting with the real handlePet; the screen text, the mood and the particles are stubs.
-pet = '''const debug = false; const checkAnimal = () => {};
+pet = '''const debug = false; const PETTING_AFFECTION = 10; const checkAnimal = () => {};
 global.getAnimalIsNotCramped = () => true; global.getOrFetchMood = () => 200; global.giveExperience = () => {};
 ''' + cut(misc, 'const handlePet = ', '\n};') + cut(misc, 'global.petNeighbour = ', '\n};') + '''
 global.handleHusbandryBase = (hand, player, item, target, level, server) => server.scheduleInTicks(1, () => handlePet("n", target.persistentData, 200, global.getDay(level), false, false, { player: player, item: item, target: target, level: level, server: server }));
@@ -29,9 +29,9 @@ Object.defineProperty(Tag.prototype, "ageLastPet", { set: function (x) { this.v.
 '''
 port = (S / 'zz_port_globalServer.js').read_text()
 startup = [pet, cut(port, 'global.calculateCoinsFromValue = ', '\n};'), (S / 'globalFish.js').read_text(), (S / 'globalShippingBinHandlers.js').read_text()]
-startup += [(S / 'professions' / f).read_text() for f in ('professionGlobals.js', 'mercantilGlobals.js', 'professionTalents.js', 'demand.js', 'talentsCook.js', 'talentsFarmer.js', 'talentsFisher.js', 'townOrders.js', 'signature.js', 'talentsRancher.js')]
+startup += [(S / 'professions' / f).read_text() for f in ('professionGlobals.js', 'mercantilGlobals.js', 'professionTalents.js', 'demand.js', 'talentsCook.js', 'talentsFarmer.js', 'talentsFisher.js', 'townOrders.js', 'signature.js', 'talentsRancher.js', 'talentsBlacksmith.js', 'talentsScavenger.js')]
 (work / '1.js').write_text(''.join(map(wrap, startup)))
-server = ['professions/talentsFarmer.js', 'professions/signatureLoot.js', 'professions/talentsNotice.js', 'professions/fishHint.js', 'professions/demandBoard.js', 'blockEvents/updateBountyBoard.js', 'npcs/npcInteraction.js']
+server = ['professions/talentsFarmer.js', 'professions/signatureLoot.js', 'professions/talentsBlacksmith.js', 'professions/talentsScavenger.js', 'professions/talentsNotice.js', 'professions/fishHint.js', 'professions/demandBoard.js', 'blockEvents/updateBountyBoard.js', 'npcs/npcInteraction.js']
 (work / '2.js').write_text(''.join(wrap((V / f).read_text()) for f in server))
 PY
 C="$(docker run -d --security-opt label=disable -v "$WORK":/w -w /w eclipse-temurin:21-jdk sh -c \

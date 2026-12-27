@@ -1,0 +1,9 @@
+{
+  "objectives": [
+    "smithing_objs",
+    "geologist_objs"
+  ],
+  "rewards": [
+    "coin_rews"
+  ]
+}

@@ -1963,3 +1963,18 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Textos**: missões de contrato das 5 profissões, missão do Cafe Manager e dica `phone_contacts`.
 - **Verificação**: `run_town_lines.sh`, `check_shops.py`, `gen_profession_dialogs.py --check`, `gen_quest_voices.py --check` e comparação das trocas das 5 lojas antes e depois. Não visto no jogo.
 - **Reverter**: apagar os `*_profession_shop_*.json` e `profession_shop_texts.json`, e voltar o resto pelo git.
+
+#### 2026-12-27: profissões Ferreiro e Catador (pedido do dono)
+- **Pedido**: criar as duas, com contrato, loja, talentos e bounties, nos moldes das outras cinco.
+- **Árvores**: Ferreiro usa Mineração e Catador usa Catador. As duas continuam abertas a todos, sem perder nenhum nó. Cada uma ganhou Especialidade I e II, dois níveis e dois pontos a mais (Mineração 14, Catador 8), e +50% de experiência para quem segue a profissão.
+- **Talento do Ferreiro**: agachar ao minerar faz o metal sair em lingotes, com 0, 15 ou 30% de chance de um a mais. Consertar equipamento foi descartado: as ferramentas do pack não gastam. Toque Suave não rende nada, para o minério não ser recolocado e quebrado de novo.
+- **Talento do Catador**: agachar mostra a distância e a direção do baú de loot mais perto que ainda não foi aberto (16, 24 ou 32 blocos).
+- **Pares**: 11 combinações novas. Com Ferreiro, minérios rendem algo do outro ofício; com Catador, baús de loot novos rendem.
+- **Assinatura**: o Ferreiro assina os 8 blocos de metal em alta que fabrica; o Catador, as antiguidades dos baús que abre. Nenhuma loja vende nem aceita esses itens como pagamento.
+- **Contratos e encomendas**: pools `smithing_objs` (mais `geologist_objs`) e `scavenger_objs`. Item de baú não entra nas estatísticas do vanilla, então o que sai de um baú novo fica anotado em `pipinhaScavengerFinds`, para todos, e conta como vivido.
+- **Lojas**: `forge_supplies` (Aiden) e `expedition_supplies` (Haruna), 25% mais baratas que a loja comum. A Pechincha do Ferreiro deixa de fora carvão, cobre e redstone, que revendidos dariam lucro.
+- **Cristal da Ambição**: 6 vagas extras em vez de 4; as novas custam 524.288 e 1.048.576, seguindo a dobra de preço.
+- **Aiden e Leon**: some para quem tem a profissão Ferreiro, mesmo como segunda. Além da conversa entre os dois no chat, saíram 5 conversas do dia do Aiden, 1 do Leon e 1 mensagem direta de cada um. Missões, dicas e presentes foram conferidos e não citavam a paixão.
+- **Saves**: os ids entraram no fim da lista; contratos, vagas, par e pontos gastos continuam como estavam.
+- **Verificação**: `run_profession_talents.sh` (estava quebrado, consertado), `run_town_lines.sh`, `run_villager_chat.sh`, `run_catador_loot.sh`, `run_bounty_objectives.sh`, `run_profession_titles.sh`, `run_dialog_shop.sh`, `check_shops.py` e geradores. Não visto no jogo.
+- **Reverter**: pelo git.

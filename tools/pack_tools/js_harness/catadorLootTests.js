@@ -6,6 +6,9 @@ function check(name, ok) { if (!ok) RESULT++; OUT.push((ok ? 'OK   ' : 'FAIL ') 
 var console = { info: function () {}, error: function (m) { OUT.push('     ERR: ' + m); RESULT++; } };
 var TRADES = { 'a:gem': 100, 'a:bread': 5, 'a:sword': 9000 };
 var global = { trades: { get: function (id) { return id in TRADES ? { value: TRADES[id] } : null; } } };
+global.rollSpecialty = function (p, tree, perk) { return p.stages.has('extra_' + perk); };
+global.scavengerLoot = function (p, menu, stacks) { SEEN = stacks.length; };
+var SEEN = 0;
 var OPENED = null;
 var PlayerEvents = { loggedIn: function () {}, tick: function () {}, inventoryOpened: function (fn) { OPENED = fn; } };
 var Java = { loadClass: function (name) {
@@ -39,6 +42,9 @@ function open(stages, items, size, looted) {
 }
 function loot() { return [stack('a:bread', 3, 64), stack('a:gem', 2, 64), stack('a:sword', 1, 1), stack('a:relic', 1, 64)]; }
 function runTests() {
+  ROLL = 0;
+  var x = open(['extra_find_extra'], loot(), 9, 1);
+  check('specialty adds one portion, scavenger sees it', x.slots[4].item !== null && x.slots[5].item === null && SEEN === 5);
   var r = open(['catador_keen_nose_1'], loot(), 9, 1);
   check('doubles the most valuable stack, not the gear', r.slots[4].item && r.slots[4].item.id === 'a:gem' && r.slots[4].item.count === 2);
   check('only one stack is added', r.slots[5].item === null && r.given.length === 0);

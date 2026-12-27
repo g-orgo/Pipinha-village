@@ -131,9 +131,12 @@ function told(player, times) { var out = []; for (var k = 0; k < times; k++) tal
   check('the crush goes on ' + c[1], text.indexOf('pair.blacksmith_market.') >= 0);
 });
 p = newPlayer('a', everyone(450)); check('no profession, no partner', told(p, 400).indexOf('shepherd_rancher_') < 0);
-p = newPlayer('a', everyone(450)); p.profs = ['blacksmith']; m = told(p, 400);
+check('Aiden writes about Leon to the others', /direct\.(blacksmith|market)_high_1/.test(told(newPlayer('a', everyone(450)), 800)));
+p = newPlayer('a', everyone(450)); p.profs = ['blacksmith']; m = told(p, 800);
 check('blacksmith: Aiden is the partner', m.indexOf('direct.blacksmith_blacksmith_high_') >= 0);
-check('blacksmith: no crush on Leon', m.indexOf('pair.blacksmith_market.') < 0);
+check('blacksmith: no crush on Leon', m.indexOf('pair.blacksmith_market.') < 0 && !/direct\.(blacksmith|market)_high_1/.test(m));
+p = newPlayer('a', everyone(450)); p.profs = ['cook', 'blacksmith']; m = told(p, 800);
+check('second profession blacksmith: no crush either', m.indexOf('pair.blacksmith_market.') < 0 && !/direct\.(blacksmith|market)_high_1/.test(m));
 
 // Clock: first talk in 3 to 6 minutes, then every 8 to 15, not while asleep.
 p = newPlayer('clock', everyone(100)); ONLINE = [p]; m = [];

@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_blacksmith_1": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:copper_block",
+      "amount": {
+        "min": 4,
+        "max": 18
+      },
+      "unitWorth": 45,
+      "weightMult": 9
+    }
+  }
+}

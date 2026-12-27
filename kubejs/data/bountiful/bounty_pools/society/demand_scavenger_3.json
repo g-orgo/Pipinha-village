@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_scavenger_3": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:skull_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 10
+      },
+      "unitWorth": 80,
+      "weightMult": 9
+    }
+  }
+}

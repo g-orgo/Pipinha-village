@@ -393,3 +393,21 @@ The quality of the fish carries over to the smoked one. Choose the good ones. | 
 The &6Fish Pond&r raises fish and gives roe, and no line needs to touch the water. | O &6Viveiro de Peixes&r cria peixes e dá ovas, sem que nenhuma linha toque a água.
 Roe becomes bait, caviar and plenty of money. Caroline smiled when I told her. I believe it was a smile. | A ova vira isca, caviar e bastante dinheiro. A Caroline sorriu quando contei. Acredito que tenha sido um sorriso.
 
+= 5B1F0A3C7D2E4F67 haruna
+The button signs the &6Scavenger&r contract. It is the first quest of its line: &c&leverything after it stays locked until you sign.&r You follow &6a single profession&r, unless you buy more slots at the &6Guild&r. | O botão assina o contrato de &6Catador&r. É a primeira missão da linha: &c&ltudo depois dela fica trancado até você assinar.&r Você segue &6uma única profissão&r, a não ser que compre mais vagas na &6Guilda&r.
+The &6Scavenger&r skill tree earns &a50%% more experience&r, and the &6Specialty&r skills of every tree follow the trade: more from each loot chest, and a little extra from ores, fields, animals, fishing, wine and cooking. | A árvore &6Catador&r ganha &a50%% mais experiência&r, e as &6Especialidades&r de todas as árvores seguem o ofício: mais em cada baú de loot, e um pouco a mais nos minérios, na lavoura, nos animais, na pesca, no vinho e na cozinha.
+In the &6Mercantile&r tree, &6Haggle&r makes my &6Expedition Supplies&r cost less. | Na árvore &6Mercantil&r, a &6Pechincha&r deixa mais baratos os meus &6Insumos de Expedição&r.
+Once you sign, I set &6Expedition Supplies&r aside for you: light, rope, ladders, maps, a brush and a backpack. Call me on your &6Phone&r, or talk to me again after the day's greeting. The boat waits. | Depois da assinatura, separo os &6Insumos de Expedição&r para você: luz, corda, escadas, mapas, um pincel e uma mochila. Chame pelo &6Telefone&r ou fale comigo de novo depois do cumprimento do dia. O barco espera.
+The contract also brings a &6talent&r: &6crouch&r and you sense the nearest loot chest you have not opened yet. It reaches farther with &6Specialty I and II&r in the Scavenger tree. The antiques you find in those chests are signed and &asell for more&r, and the &6Bounty Board&r shows what is in demand this week. | O contrato também traz um &6talento&r: &6agache&r e você sente o baú de loot mais perto que ainda não abriu. Ele alcança mais longe com a &6Especialidade I e II&r da árvore Catador. As antiguidades que você acha nesses baús saem assinadas e &avendem por mais&r, e o &6Quadro de Recompensas&r mostra o que está em alta na semana.
+
+= 3E72A1B95D4C8F21 haruna
+The &6Brush&r clears &6Suspicious Sand&r and &6Suspicious Gravel&r. Slowly. What is under it has waited a long time. | O &6Pincel&r limpa &6Areia Suspeita&r e &6Cascalho Suspeito&r. Devagar. O que está embaixo já esperou muito.
+
+= 3E72A1B95D4C8F22 haruna
+Find 4 pottery sherds, of any kind. They sleep in ruins, under suspicious sand and gravel. Each one is a word from someone. | Encontre 4 cacos de cerâmica, de qualquer tipo. Eles dormem nas ruínas, sob areia e cascalho suspeitos. Cada um é uma palavra de alguém.
+
+= 3E72A1B95D4C8F23 haruna
+Gather 8 &6Artifact Shards&r. Alone they say little. Neither does a single wave. | Junte 8 &6Fragmentos de Artefato&r. Sozinhos, dizem pouco. Uma onda sozinha também.
+
+= 3E72A1B95D4C8F24 haruna
+An &6Unidentified Artifact&r. Hold it for a while before you ask what it is. | Um &6Artefato Não Identificado&r. Segure um pouco antes de perguntar o que é.

@@ -391,5 +391,35 @@
     },
     "cost": 0,
     "rewards": []
+  },
+  "specialty_1": {
+    "title": {"translate": "society_skills.mining.specialty_1"},
+    "description": {"translate": "society_skills.mining.specialty_1.description"},
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:raw_iron" } },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s specialty_mining_1",
+          "lock_command": "kubejs stages remove @s specialty_mining_1"
+        }
+      }
+    ]
+  },
+  "specialty_2": {
+    "title": {"translate": "society_skills.mining.specialty_2"},
+    "description": {"translate": "society_skills.mining.specialty_2.description"},
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:anvil" } },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s specialty_mining_2",
+          "lock_command": "kubejs stages remove @s specialty_mining_2"
+        }
+      }
+    ]
   }
 }

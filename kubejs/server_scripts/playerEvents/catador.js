@@ -16,6 +16,8 @@ console.info("[SOCIETY] catador.js loaded");
 //                            container is opened for the first time;
 //   catador_keen_nose_<1|2>  better loot: chance of doubling the most valuable stack of a loot
 //                            container opened for the first time (owner request, 2026-12-19).
+// The Specialty, the talent and the pairs of the Scavenger profession are in
+// startup_scripts/professions/talentsScavenger.js (global.scavengerLoot).
 
 const CATADOR_TREE = "catador";
 const CATADOR_CHECK_TICKS = 40;
@@ -126,17 +128,22 @@ PlayerEvents.inventoryOpened((e) => {
     if (Math.random() < catadorPerkChance(player, "rummage", CATADOR_RUMMAGE_CHANCE)) {
       catadorRummage(player, e.inventoryContainer);
     }
+    if (global.rollSpecialty(player, "catador", "find_extra")) catadorRummage(player, e.inventoryContainer);
+    global.scavengerLoot(player, e.inventoryContainer, catadorLootSlots(e.inventoryContainer).filled.map((slot) => slot.getItem()));
   } catch (err) {
     console.error(`[catador] loot perk failed: ${err}`);
   }
 });
+
+// Mastery stays out (last argument of giveExperience), so the profession boost is applied here.
+const catadorXp = (player, xp) => global.professionBoostedXp(player, CATADOR_TREE, xp);
 
 const catadorCheckChunk = (server, player, level, pos) => {
   let chunk = level.getChunkAt(pos);
   if (chunk.getInhabitedTime() >= CATADOR_NEW_CHUNK_TICKS) return;
   chunk.setInhabitedTime(CATADOR_NEW_CHUNK_TICKS);
   chunk.setUnsaved(true);
-  global.giveExperience(server, player, CATADOR_TREE, CATADOR_CHUNK_XP, true);
+  global.giveExperience(server, player, CATADOR_TREE, catadorXp(player, CATADOR_CHUNK_XP), true);
 };
 
 const catadorCheckStructures = (server, player, level, pos) => {
@@ -159,7 +166,7 @@ const catadorCheckStructures = (server, player, level, pos) => {
   }
   if (added === 0) return;
   player.persistentData.put(CATADOR_STRUCTURES_KEY, known);
-  global.giveExperience(server, player, CATADOR_TREE, CATADOR_STRUCTURE_XP * added, true);
+  global.giveExperience(server, player, CATADOR_TREE, catadorXp(player, CATADOR_STRUCTURE_XP * added), true);
 };
 
 PlayerEvents.tick((e) => {

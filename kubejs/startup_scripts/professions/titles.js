@@ -6,6 +6,8 @@ global.PROFESSION_COSMETICS = {
   fisher: ["simplehats:fishonhead", "simplehats:fishing_hat", "simplehats:crabonhead"],
   winemaker: ["simplehats:beret_ribbon", "simplehats:tophat", "simplehats:toptophathat"],
   cook: ["simplehats:eggonhead", "simplehats:burgerhat", "simplehats:chefshat"],
+  blacksmith: ["simplehats:goggles", "simplehats:dwarfminerbeard", "simplehats:fullironhelm"],
+  scavenger: ["simplehats:bandana", "simplehats:finnhood", "simplehats:explorerhat"],
 };
 
 // Returns the cosmetic item id for a profession tier (1..3), or null.

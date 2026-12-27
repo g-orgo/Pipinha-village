@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Writes the five profession contact shops (stage-gated).
+"""Writes the profession contact shops (stage-gated).
 
-Shops: grocer, bait_shop, farm_coop, feed_store, vintner. Each one is gated by
+Shops: grocer, bait_shop, farm_coop, feed_store, vintner, forge_supplies,
+expedition_supplies. Each one is gated by
 its profession stage and is run by the partner of that profession (global.professionPartners
 in townLines.js), as a menu apart from the partner's own shop: on the phone and when talking
 to them (gen_profession_dialogs.py). The shop ids are internal and stay as they are.
@@ -36,7 +37,7 @@ from shop_prices import SellValues, coin_request, coin_value
 SHOPS = Path("kubejs/data/society_trading/shops")
 CONTACT_DISCOUNT = 0.25
 # custom_model_data of the society:villager item of each partner, shown in JEI/EMI.
-VILLAGER_MODELS = {"carpenter": 3, "fisher": 4, "shepherd": 7, "trader": 8}
+VILLAGER_MODELS = {"blacksmith": 2, "carpenter": 3, "fisher": 4, "shepherd": 7, "trader": 8}
 SEASONS = {
     "Sp": ["early_spring", "mid_spring", "late_spring"],
     "Su": ["early_summer", "mid_summer", "late_summer"],
@@ -140,6 +141,37 @@ SHOP_SPECS = {
             ("vinery:taiga_grapes_red", 8, "Wi", None), ("vinery:taiga_grapes_white", 8, "Wi", None),
             ("society:wine_keg", 1, ALL, 2560),
             ("society:aging_cask", 1, ALL, 8192),
+        ],
+    },
+    "forge_supplies": {
+        "name": "shop.society_trading.forge_supplies",
+        "npc": "blacksmith",
+        "stage": "profession_blacksmith",
+        "entries": [
+            # Metals are FIXED at Aiden's own price, so only the contact discount applies. At 1.5 times the sell
+            # value, ingots pressed into blocks would sell for more than they cost.
+            ("minecraft:coal", 16, ALL, 256), ("minecraft:copper_ingot", 16, ALL, 256),
+            ("minecraft:iron_ingot", 8, ALL, 512), ("create:zinc_ingot", 8, ALL, 1024),
+            ("minecraft:gold_ingot", 4, ALL, 1024), ("minecraft:redstone", 16, ALL, 256),
+            ("society:geode_buster", 16, ALL, 256),
+            ("society:iron_upgrade_smithing_template", 1, ALL, 512),
+            ("society:gold_upgrade_smithing_template", 1, ALL, 4096),
+            ("society:diamond_upgrade_smithing_template", 1, ALL, 8192),
+            ("minecraft:smithing_table", 1, ALL, 256), ("minecraft:blast_furnace", 1, ALL, 512),
+            ("minecraft:anvil", 1, ALL, 2048),
+        ],
+    },
+    "expedition_supplies": {
+        "name": "shop.society_trading.expedition_supplies",
+        "npc": "fisher",
+        "stage": "profession_scavenger",
+        "entries": [
+            ("minecraft:torch", 32, ALL, 64), ("minecraft:lantern", 4, ALL, 128),
+            ("minecraft:ladder", 16, ALL, 64), ("supplementaries:rope", 16, ALL, 64),
+            ("minecraft:lead", 1, ALL, 64), ("minecraft:map", 1, ALL, 64),
+            ("minecraft:compass", 1, ALL, 256), ("minecraft:spyglass", 1, ALL, 128),
+            ("minecraft:brush", 1, ALL, 64), ("minecraft:bundle", 1, ALL, 16),
+            ("minecraft:name_tag", 1, ALL, 256), ("sophisticatedbackpacks:backpack", 1, ALL, 1024),
         ],
     },
 }

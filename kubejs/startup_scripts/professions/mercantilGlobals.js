@@ -31,6 +31,8 @@ global.MERCANTIL_GROUPS = {
   fishing: ["fisher"],
   wine: ["winemaker"],
   kitchen: ["cook"],
+  smithing: ["blacksmith"],
+  scavenging: ["scavenger"],
 };
 // stage_override values found on discounted trades (must match the generator).
 global.MERCANTIL_OVERRIDE_STAGES = ["universal_methods_of_farming"];

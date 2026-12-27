@@ -1,0 +1,544 @@
+{
+  "content": {
+    "scavenger_betterarcheology_sheep_fossil_head": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:sheep_fossil_head",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_betterarcheology_villager_fossil_head": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:villager_fossil_head",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_betterarcheology_creeper_fossil_head": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:creeper_fossil_head",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_betterarcheology_ocelot_fossil_head": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:ocelot_fossil_head",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_betterarcheology_wolf_fossil_head": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:wolf_fossil_head",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_betterarcheology_chicken_fossil_head": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:chicken_fossil_head",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_betterarcheology_guardian_fossil_head": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:guardian_fossil_head",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_betterarcheology_villager_fossil_body": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:villager_fossil_body",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 256
+    },
+    "scavenger_betterarcheology_creeper_fossil_body": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:creeper_fossil_body",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 256
+    },
+    "scavenger_betterarcheology_ocelot_fossil_body": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:ocelot_fossil_body",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 256
+    },
+    "scavenger_betterarcheology_wolf_fossil_body": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:wolf_fossil_body",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 256
+    },
+    "scavenger_betterarcheology_chicken_fossil_body": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:chicken_fossil_body",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 256
+    },
+    "scavenger_betterarcheology_guardian_fossil_body": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:guardian_fossil_body",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 256
+    },
+    "scavenger_betterarcheology_sheep_fossil_body": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:sheep_fossil_body",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 256
+    },
+    "scavenger_windswept_hoot_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "windswept:hoot_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 182
+    },
+    "scavenger_windswept_plumage_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "windswept:plumage_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 182
+    },
+    "scavenger_windswept_offshoot_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "windswept:offshoot_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 256
+    },
+    "scavenger_windswept_flake_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "windswept:flake_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 256
+    },
+    "scavenger_windswept_drupes_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "windswept:drupes_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 256
+    },
+    "scavenger_atmospheric_scythe_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "atmospheric:scythe_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 512
+    },
+    "scavenger_minecraft_guster_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:guster_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 5
+      },
+      "unitWorth": 160
+    },
+    "scavenger_minecraft_flow_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:flow_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 5
+      },
+      "unitWorth": 160
+    },
+    "scavenger_minecraft_scrape_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:scrape_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 5
+      },
+      "unitWorth": 160
+    },
+    "scavenger_atmospheric_succulent_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "atmospheric:succulent_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 512
+    },
+    "scavenger_atmospheric_sun_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "atmospheric:sun_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 512
+    },
+    "scavenger_minecraft_angler_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:angler_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_minecraft_snort_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:snort_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_minecraft_shelter_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:shelter_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_minecraft_archer_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:archer_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 10
+      },
+      "unitWorth": 80
+    },
+    "scavenger_minecraft_skull_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:skull_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 10
+      },
+      "unitWorth": 80
+    },
+    "scavenger_minecraft_miner_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:miner_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 10
+      },
+      "unitWorth": 80
+    },
+    "scavenger_minecraft_prize_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:prize_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 10
+      },
+      "unitWorth": 80
+    },
+    "scavenger_minecraft_brewer_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:brewer_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 128
+    },
+    "scavenger_minecraft_arms_up_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:arms_up_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 128
+    },
+    "scavenger_minecraft_explorer_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:explorer_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_minecraft_blade_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:blade_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_minecraft_mourner_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:mourner_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_minecraft_plenty_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:plenty_pottery_sherd",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 192
+    },
+    "scavenger_minecraft_sheaf_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:sheaf_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 10
+      },
+      "unitWorth": 80
+    },
+    "scavenger_minecraft_burn_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:burn_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 10
+      },
+      "unitWorth": 80
+    },
+    "scavenger_minecraft_danger_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:danger_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 10
+      },
+      "unitWorth": 80
+    },
+    "scavenger_minecraft_friend_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:friend_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 10
+      },
+      "unitWorth": 80
+    },
+    "scavenger_minecraft_heart_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:heart_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 10
+      },
+      "unitWorth": 80
+    },
+    "scavenger_minecraft_heartbreak_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:heartbreak_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 10
+      },
+      "unitWorth": 80
+    },
+    "scavenger_minecraft_howl_pottery_sherd": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:howl_pottery_sherd",
+      "amount": {
+        "min": 2,
+        "max": 10
+      },
+      "unitWorth": 80
+    },
+    "scavenger_betterarcheology_artifact_shards": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:artifact_shards",
+      "amount": {
+        "min": 3,
+        "max": 12
+      },
+      "unitWorth": 64
+    },
+    "scavenger_betterarcheology_unidentified_artifact": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:unidentified_artifact",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 576
+    },
+    "scavenger_betterarcheology_vase": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:vase",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 128
+    },
+    "scavenger_betterarcheology_vase_green": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:vase_green",
+      "amount": {
+        "min": 2,
+        "max": 7
+      },
+      "unitWorth": 112
+    },
+    "scavenger_betterarcheology_vase_creeper": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:vase_creeper",
+      "amount": {
+        "min": 1,
+        "max": 6
+      },
+      "unitWorth": 144
+    },
+    "scavenger_minecraft_nautilus_shell": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:nautilus_shell",
+      "amount": {
+        "min": 3,
+        "max": 12
+      },
+      "unitWorth": 64
+    },
+    "scavenger_minecraft_goat_horn": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:goat_horn",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 512
+    },
+    "scavenger_minecraft_totem_of_undying": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:totem_of_undying",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 448
+    },
+    "scavenger_windswept_elder_feather": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "windswept:elder_feather",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 128
+    }
+  }
+}

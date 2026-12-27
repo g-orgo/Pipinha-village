@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_scavenger_1": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "betterarcheology:artifact_shards",
+      "amount": {
+        "min": 3,
+        "max": 12
+      },
+      "unitWorth": 64,
+      "weightMult": 9
+    }
+  }
+}

@@ -8,5 +8,5 @@
     }
   },
   "background": "textures/block/stone.png",
-  "spent_points_limit": 12
+  "spent_points_limit": 14
 }

@@ -204,6 +204,7 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
                 // Gifts can push friendship below 0 or past 599, and there are only dialogs for 0 to 5 hearts.
                 let hearts = Math.max(0, Math.min(5, Math.floor(global.nbtNum(npcData.friendship) / 100)));
                 dialogNumber = Math.floor(Math.random() * (dialogLengths[npcId].chatterLengths[hearts]));
+                dialogNumber = townCall("crush talk", () => global.townChatterNumber(player, npcId, hearts, dialogNumber, dialogLengths[npcId].chatterLengths[hearts])) ?? dialogNumber;
 
                 professionDialog = townCall("profession line", () => global.townProfessionDialog(player, npcId, hearts, dialogNumber));
                 interactionCommandResult = global.showDialog(server, player, professionDialog || `${npcId}_chatter_friendship${hearts}_${dialogNumber}`);

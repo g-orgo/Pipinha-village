@@ -10,7 +10,7 @@ function on(name) { return function (a, b) { var fn = b || a; (HANDLERS[name] = 
 function fire(name, e, id) { (HANDLERS[name] || []).forEach(function (h) { if (!h.f || String(h.f) === id) h.fn(e); }); }
 function runTasks() { var n = 0; while (TASKS.length && n++ < 50) TASKS.shift()(); }
 var BlockEvents = { rightClicked: on("block") }, ItemEvents = { entityInteracted: on("entity"), rightClicked: on("item") };
-var PlayerEvents = { tick: on("tick"), loggedIn: on("login"), respawned: on("respawn") }, LootJS = { modifiers: on("loot") };
+var PlayerEvents = { tick: on("tick"), loggedIn: on("login"), respawned: on("respawn"), loggedOut: on("logout") }, LootJS = { modifiers: on("loot") };
 var NativeEvents = { onEvent: function (cls, fn) { HANDLERS[cls.split("$").pop()] = [{ f: null, fn: fn }]; } };
 
 function Tag(v) { this.v = v || {}; }
@@ -103,6 +103,9 @@ var CLASSES = { BlockItem: BlockItem, CropBlock: Crop, BlockHitResult: function 
   FTBUltimine: { getInstance: function () { return { getOrCreatePlayerData: function () { return { isPressed: function () { return KEY; } }; } }; } },
   LootContextParams: { THIS_ENTITY: "who", BLOCK_STATE: "state" }, MobEffectInstance: EffectI, ListTag: ListT, StringTag: { valueOf: function (s) { return s; } },
   TagKey: { create: function (r, l) { return l; } }, Registries: { BIOME: "b" }, ResourceLocation: { parse: function (s) { return s; } }, DataComponents: { FOOD: "food" } };
+function Chest(x, y, z, opened) { this.at = new Pos(x, y, z); this.opened = opened; }
+CLASSES.ILootrBlockEntity = Chest;
+Chest.prototype = { getBlockPos: function () { return this.at; }, hasServerOpened: function () { return this.opened; } };
 var Java = { loadClass: function (c) { return CLASSES[c.split(".").pop()] || {}; }, from: function (a) { return a; } };
 
 var global = { cropList: ["minecraft:wheat"], runtime: {}, trades: new Map(), coinMap: [{ coin: "numismatics:cog", value: 64 }, { coin: "numismatics:spur", value: 1 }], plushies: [] };
@@ -110,6 +113,6 @@ global.playerTicks = function (p) { return p.ticks; }; global.getDay = function 
 global.nbtNum = function (t) { return t === undefined || t === null ? NaN : Number(t); }; global.nbtStr = String; global.nbtBool = function (t) { return !!t; };
 global.getQualityLevel = function (s) { return s.q; }; global.setQualityLevel = function (s, n) { s.q = n; }; global.formatPrice = String;
 global.compareDay = function (d, last, n) { return d - last >= n; }; global.getVillagerGiftResult = function () { return GIFT; }; var GIFT = "liked";
-global.showDialog = function (s, p, id) { DIALOGS.push(id); return 1; }; var DIALOGS = [];
+global.rememberVillager = function () {}; global.bountyObjectives = function () { return []; }; global.bountyClosedGifts = function () { return []; }; global.bountyMade = function () { return true; }; global.showDialog = function (s, p, id) { DIALOGS.push(id); return 1; }; var DIALOGS = [];
 global.setBlockEntityData = function (block, nbt) {}; global.applyAffectionPerks = null; global.checkEntityTag = function (t) { return t.farm; };
 global.handleExtraFishing = function () {}; global.isLateSeason = function () { return false; };

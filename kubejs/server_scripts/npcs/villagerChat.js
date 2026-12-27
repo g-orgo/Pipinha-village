@@ -7,8 +7,9 @@ console.info("[SOCIETY] villagerChat.js loaded");
 //   close to one of the two (TALK_HEARTS). Close bonds talk twice as often. They never address the player.
 // - Small talk to the player depends on the player's friendship with that villager (low, mid, high).
 // - The partner that comes with the player's profession (global.professionPartner, in
-//   startup_scripts/professions/townLines.js) also writes as a partner, twice as often as the small talk, and
-//   nobody is seen having a crush on them.
+//   startup_scripts/professions/townLines.js) also writes as a partner, twice as often as the small talk.
+// - A Blacksmith never sees Aiden falling for Leon (global.townCrushHidden): neither the pair nor the lines in
+//   TALK_CRUSH_DIRECT.
 // - Now and then a villager brings up what the player last bought from, gave to or talked about with them
 //   (global.rememberVillager, in startup_scripts/globalNPCHandlers.js). Each memory is told once.
 // - Nothing said to the player waits for an answer.
@@ -22,6 +23,7 @@ const TALK_BUSY_TICKS = 600; // sleeping or dead: try again in 30 seconds
 const TALK_TYPING = [50, 90]; // time a villager takes to write one message
 const TALK_HEARTS = [0, 2, 4]; // hearts needed for the 1st, 2nd and 3rd conversation of a pair
 const TALK_CLOSE_BONDS = ["couple", "crush", "friends"];
+const TALK_CRUSH_DIRECT = ["blacksmith_high_1", "market_high_1"];
 const TALK_RECENT_CHANCE = 0.25; // rolled first, only when there is something to bring up
 const TALK_RECENT_DAYS = 3; // older than this is forgotten
 const TALK_PAIR_CHANCE = 0.6;
@@ -79,12 +81,12 @@ const talkPick = (options, data) => {
   return best[Math.floor(Math.random() * best.length)];
 };
 
-const talkPairOptions = (hearts, data, partner) => {
+const talkPairOptions = (hearts, data, crushHidden) => {
   const options = [];
   global.villagerTalks.pairs.forEach((pair) => {
     const closest = Math.max(hearts[pair.npcs[0]], hearts[pair.npcs[1]]); // NaN when one is not here
     if (isNaN(closest)) return;
-    if (pair.bond === "crush" && pair.npcs.indexOf(partner) >= 0) return;
+    if (pair.bond === "crush" && crushHidden) return;
     pair.talks.forEach((speakers, stage) => {
       if (closest < TALK_HEARTS[stage]) return;
       if (stage > 0 && talkSeen(data, `${pair.id}_${stage - 1}`) < 1) return;
@@ -94,9 +96,9 @@ const talkPairOptions = (hearts, data, partner) => {
   return options;
 };
 
-const talkDirectOptions = (hearts, background) =>
+const talkDirectOptions = (hearts, background, crushHidden) =>
   global.villagerTalks.direct
-    .filter((talk) => hearts[talk.npc] !== undefined && talk.tier === talkTier(hearts[talk.npc]) && (!talk.prof || talk.prof === background))
+    .filter((talk) => hearts[talk.npc] !== undefined && talk.tier === talkTier(hearts[talk.npc]) && (!talk.prof || talk.prof === background) && !(crushHidden && TALK_CRUSH_DIRECT.indexOf(talk.id) >= 0))
     .map((talk) => ({ id: talk.id, weight: talk.prof ? 2 : 1, npc: talk.npc }));
 
 // What each villager here still remembers. A visit happens almost every day, so it only counts when there
@@ -152,8 +154,9 @@ const talkPlay = (server, name, messages, index) => {
 const talkStart = (server, player) => {
   const hearts = talkActive(player);
   const data = player.persistentData.getCompound(TALK_KEY);
-  const pairs = talkPairOptions(hearts, data, global.professionPartner(player));
-  const direct = talkDirectOptions(hearts, global.professionBackground(player));
+  const crushHidden = global.townCrushHidden(player);
+  const pairs = talkPairOptions(hearts, data, crushHidden);
+  const direct = talkDirectOptions(hearts, global.professionBackground(player), crushHidden);
   const recent = talkRecentOptions(player, hearts, data);
   const name = String(player.username);
   let pick, messages;

@@ -35,7 +35,7 @@ check("farmer alone has no pairs", pairClick([P + "farmer"], { id: "vinery:red_g
 // Crop loot: cook pair, then signature
 function loot(stages, q, rolls) {
   var items = [new Stack("minecraft:wheat", 2, null, q), new Stack("minecraft:wheat_seeds", 1, null, q)], p = new Player(new World(), stages); ROLLS = rolls || [];
-  fire("loot", { addBlockModifier: function () { return { customAction: function (fn) { fn({ getParamOrNull: function (k) { return k === "who" ? p : { age: 7, block: WHEAT }; } }, { modifyItems: function (f) { items = items.map(function (i) { return f(i); }); } }); } }; } });
+  fire("loot", { addBlockModifier: function (list) { return { customAction: function (fn) { if (list.indexOf("minecraft:wheat") >= 0) fn({ getParamOrNull: function (k) { return k === "who" ? p : { age: 7, block: WHEAT }; } }, { modifyItems: function (f) { items = items.map(function (i) { return f(i); }); } }); } }; } });
   return items;
 }
 check("plain crop unsigned", !global.signatureInfo(loot([P + "farmer"], 0)[0]));
@@ -77,8 +77,50 @@ check("signTaken keeps the total and signs 4", tot === 8 && sg === 4 && !!global
 check("skip list and double sign", !global.signProduct(c, "cook", new Stack("society:truffle_tea", 1)) && !global.signProduct(c, "cook", c.cursor));
 var jar = new Stack("society:melon_preserves", 1); global.applySpecialtyArtisan("society:preserves_jar", new Player(new World(), [P + "farmer"]), jar); check("farmer signs preserves", String(global.signatureInfo(jar).id) === "farmer");
 
+// Blacksmith: only the ore modifier is under test here (HANDLERS.loot also holds the crop ones)
+function mine(stages, items, rolls, crouch, ore) {
+  var p = new Player(new World(), stages), out = items; p.crouch = !!crouch; ROLLS = rolls || [];
+  fire("loot", { addBlockModifier: function (list) { return { customAction: function (fn) {
+    if (list.indexOf("minecraft:iron_ore") < 0) return;
+    fn({ getParamOrNull: function (k) { return k === "who" ? p : { block: { asItem: function () { return ore || "minecraft:iron_ore"; } } }; } },
+      { modifyItems: function (f) { out = out.map(f); }, addItem: function (s) { out.push(s); } });
+  } }; } });
+  ROLLS = []; return out.map(function (s) { return s.id.split(":")[1] + "x" + (s.getCount ? s.getCount() : s.count); }).join(" ");
+}
+Stack.prototype.getCount = function () { return this.count; }; Stack.prototype.setCount = function (n) { this.count = n; };
+function raw(n) { return [new Stack("minecraft:raw_iron", n)]; }
+var BS = P + "blacksmith", SC = P + "scavenger";
+check("no profession: ore unchanged", mine([], raw(2), [0, 0, 0], true) === "raw_ironx2");
+check("standing blacksmith keeps the raw metal", mine([BS], raw(2)) === "raw_ironx2");
+check("crouching blacksmith gets ingots", mine([BS], raw(2), [0], true) === "iron_ingotx2");
+check("tier 3 one more ingot", mine(stagesFor("blacksmith", 3), raw(2), [0.9, 0.29], true) === "iron_ingotx3" && mine(stagesFor("blacksmith", 3), raw(2), [0.9, 0.31], true) === "iron_ingotx2");
+check("specialty extra ore", mine(stagesFor("blacksmith", 2), raw(1), [0.19]) === "raw_ironx2" && mine([P + "cook", "specialty_mining_1"], raw(1), [0.19]) === "raw_ironx1" && mine([P + "cook", "specialty_mining_1"], raw(1), [0.04]) === "raw_ironx2");
+check("other crouching trades keep raw metal", mine([P + "cook"], raw(1), [], true) === "raw_ironx1");
+check("silk touch gives nothing", mine(stagesFor("blacksmith", 3).concat([P + "farmer"]), [new Stack("minecraft:iron_ore", 1)], [0, 0, 0], true) === "iron_orex1");
+check("pair farmer", mine([BS, P + "farmer"], raw(1), [0.9, 0.09]) === "raw_ironx1 bone_mealx2" && mine([BS, P + "farmer"], raw(1), [0.9, 0.11]) === "raw_ironx1");
+var sm = new Player(new World(), [BS]), madeBlocks = 0; sm.stats = { getItemsCrafted: function (i) { return i.id === "minecraft:iron_block" || i === "minecraft:iron_block" ? madeBlocks : 0; } };
+fire("tick", { player: sm }); madeBlocks = 3; sm.inv = [new Stack("minecraft:iron_block", 5)]; fire("tick", { player: sm });
+check("signs only the blocks just crafted", sm.inv[0].count === 2 && sm.inv[1].count === 3 && String(global.signatureInfo(sm.inv[1]).id) === "blacksmith");
+
+// Scavenger
+global.bountyPoolItems = function () { return ["betterarcheology:vase"]; };
+function finds(stages, rolls) { var p = new Player(new World(), stages), s = [new Stack("betterarcheology:vase", 1), new Stack("minecraft:bread", 1)]; ROLLS = rolls || []; global.scavengerLoot(p, { broadcastChanges: function () {} }, s); ROLLS = []; return { p: p, s: s }; }
+var sf = finds([]); check("finds noted without the profession, unsigned", sf.p.persistentData.getCompound("pipinhaScavengerFinds").contains("betterarcheology:vase") && !global.signatureInfo(sf.s[0]));
+sf = finds([SC, P + "fisher"], [0.2]); check("scavenger signs the finds, pair gives worms", String(global.signatureInfo(sf.s[0]).id) === "scavenger" && !global.signatureInfo(sf.s[1]) && sf.p.inv[0].id === "aquaculture:worm" && sf.p.inv[0].count === 4);
+function sense(stages, chests, crouch) {
+  var v = new World(), p = new Player(v, stages); p.crouch = crouch !== false; p.stats = { getItemsCrafted: function () { return 0; } }; p.blockPosition = function () { return new Pos(0, 0, 0); };
+  v.getChunkSource = function () { return { getChunkNow: function (cx, cz) { return { getBlockEntities: function () { return { values: function () { return chests.filter(function (c) { return (c.at.x >> 4) === cx && (c.at.z >> 4) === cz; }); } }; } }; } }; };
+  fire("tick", { player: p }); return p.bar.map(function (t) { return t.key.split(".").pop() + ":" + t.args[0] + (t.args[1] ? ":" + t.args[1].key.split(".").pop() : ""); }).join();
+}
+check("nearest unopened chest", sense([SC], [new Chest(5, 0, 0, true), new Chest(0, 0, -9), new Chest(14, 0, 0)]) === "scavenger_hint:9:north");
+["south:0:9", "southwest:-7:7", "west:-9:0", "northwest:-7:-7", "northeast:7:-7", "east:9:0", "southeast:7:7"].forEach(function (c) { c = c.split(":"); check("way " + c[0], sense([SC], [new Chest(Number(c[1]), 0, Number(c[2]))]).split(":")[2] === c[0]); });
+check("above and below", sense([SC], [new Chest(1, 6, 0)]) === "above:6" && sense([SC], [new Chest(0, -8, 1)]) === "below:8");
+check("reach by tier", sense([SC], [new Chest(20, 0, 0)]) === "" && sense(stagesFor("scavenger", 2), [new Chest(20, 0, 0)]) !== "" && sense(stagesFor("scavenger", 3), [new Chest(31, 0, 0)]) !== "");
+check("standing or without the trade: silent", sense([SC], [new Chest(5, 0, 0)], false) === "" && sense([BS], [new Chest(5, 0, 0)]) === "");
+check("21 pairs, all different", global.PROFESSION_COMBOS.length === 21 && Object.keys(global.PROFESSION_COMBOS.reduce(function (o, c) { o[c.join()] = 1; return o; }, {})).length === 21);
+
 // Demand
-var w = new World(), okRot = true, ids = ["farmer", "rancher", "fisher", "winemaker", "cook"];
+var w = new World(), okRot = true, ids = global.professionIds.slice();
 ids.forEach(function (id) { var seen = {}, k; w.day = 7; for (k = 0; k < 8; k++) { seen[global.weeklyDemand(w, id, k)] = 1; if (global.weeklyDemand(w, id, k) === global.weeklyDemand(w, id, k + 1)) okRot = false; } if (Object.keys(seen).length !== 8) okRot = false; });
 check("8 weeks, 8 products, never in a row", okRot);
 var hot = global.weeklyDemand(w, "farmer", 0);
@@ -91,9 +133,9 @@ function board() { var d = new Tag({ id: "bountiful:decree" }); return new Tag({
 function papers(b) { return b.getCompound("bounty_inv").getList("Items").size(); }
 function decrees(b) { return b.getCompound("decree_inv").getList("Items").getCompound(0).getCompound("components").getCompound("bountiful:decree_data").getList("ids").a.join("+"); }
 var b = board(), o = new Pos(0, 0, 0), q = new Player(w, [P + "cook"]); w.blocks["0,0,0"] = { id: "bountiful:bountyboard", nbt: b }; w.day = 8;
-fire("block", click(q, o), "bountiful:bountyboard"); check("board decrees: " + decrees(b), /^cooking\+demand_cook_\d$/.test(decrees(b)) && papers(b) === 0 && q.told.length === 7);
-b.getCompound("bounty_inv").put("Items", new ListT([new Tag()])); fire("block", click(q, o), "bountiful:bountyboard"); check("second click keeps papers, no message", papers(b) === 1 && q.told.length === 7);
-w.day = 15; fire("block", click(q, o), "bountiful:bountyboard"); check("new week clears once", papers(b) === 0 && q.told.length === 14);
+fire("block", click(q, o), "bountiful:bountyboard"); check("board decrees: " + decrees(b), /^cooking\+demand_cook_\d$/.test(decrees(b)) && papers(b) === 0 && q.told.length === 9);
+b.getCompound("bounty_inv").put("Items", new ListT([new Tag()])); fire("block", click(q, o), "bountiful:bountyboard"); check("second click keeps papers, no message", papers(b) === 1 && q.told.length === 9);
+w.day = 15; fire("block", click(q, o), "bountiful:bountyboard"); check("new week clears once", papers(b) === 0 && q.told.length === 18);
 b = board(); w.blocks["0,0,0"].nbt = b; fire("block", click(new Player(w, []), o), "bountiful:bountyboard"); check("no profession: " + decrees(b), /^spring\+demand_[a-z]+_\d$/.test(decrees(b))); TASKS = [];
 
 // Town orders through the real NPC click

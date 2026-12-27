@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_scavenger_6": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:totem_of_undying",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 448,
+      "weightMult": 9
+    }
+  }
+}

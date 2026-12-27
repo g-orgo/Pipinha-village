@@ -55,6 +55,50 @@
     },
     {
       "offer": {
+        "id": "minecraft:iron_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 58,
+      "trade_id": "blacksmith_iron_ingot_for_cog_mercantil_1",
+      "stage_required": "mercantil_smithing_1",
+      "stage_removed": "mercantil_smithing_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "minecraft:iron_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 54,
+      "trade_id": "blacksmith_iron_ingot_for_cog_mercantil_2",
+      "stage_required": "mercantil_smithing_2",
+      "stage_removed": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "minecraft:iron_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 48,
+      "trade_id": "blacksmith_iron_ingot_for_cog_mercantil_3",
+      "stage_required": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
         "id": "create:zinc_ingot",
         "count": 1
       },
@@ -67,6 +111,50 @@
     },
     {
       "offer": {
+        "id": "create:zinc_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 115,
+      "trade_id": "blacksmith_zinc_ingot_for_cog_mercantil_1",
+      "stage_required": "mercantil_smithing_1",
+      "stage_removed": "mercantil_smithing_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "create:zinc_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 109,
+      "trade_id": "blacksmith_zinc_ingot_for_cog_mercantil_2",
+      "stage_required": "mercantil_smithing_2",
+      "stage_removed": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "create:zinc_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 2
+      },
+      "numismatics_cost": 96,
+      "trade_id": "blacksmith_zinc_ingot_for_cog_mercantil_3",
+      "stage_required": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
         "id": "minecraft:gold_ingot",
         "count": 1
       },
@@ -76,6 +164,50 @@
       },
       "numismatics_cost": 256,
       "trade_id": "blacksmith_gold_ingot_for_cog"
+    },
+    {
+      "offer": {
+        "id": "minecraft:gold_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 230,
+      "trade_id": "blacksmith_gold_ingot_for_cog_mercantil_1",
+      "stage_required": "mercantil_smithing_1",
+      "stage_removed": "mercantil_smithing_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "minecraft:gold_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 218,
+      "trade_id": "blacksmith_gold_ingot_for_cog_mercantil_2",
+      "stage_required": "mercantil_smithing_2",
+      "stage_removed": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "minecraft:gold_ingot",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 4
+      },
+      "numismatics_cost": 192,
+      "trade_id": "blacksmith_gold_ingot_for_cog_mercantil_3",
+      "stage_required": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
     },
     {
       "offer": {
@@ -115,6 +247,50 @@
     },
     {
       "offer": {
+        "id": "society:iron_upgrade_smithing_template",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 461,
+      "trade_id": "blacksmith_iron_upgrade_smithing_template_for_sun_mercantil_1",
+      "stage_required": "mercantil_smithing_1",
+      "stage_removed": "mercantil_smithing_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "society:iron_upgrade_smithing_template",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 435,
+      "trade_id": "blacksmith_iron_upgrade_smithing_template_for_sun_mercantil_2",
+      "stage_required": "mercantil_smithing_2",
+      "stage_removed": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "society:iron_upgrade_smithing_template",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 1
+      },
+      "numismatics_cost": 384,
+      "trade_id": "blacksmith_iron_upgrade_smithing_template_for_sun_mercantil_3",
+      "stage_required": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
         "id": "society:gold_upgrade_smithing_template",
         "count": 1
       },
@@ -127,6 +303,50 @@
     },
     {
       "offer": {
+        "id": "society:gold_upgrade_smithing_template",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 1
+      },
+      "numismatics_cost": 3686,
+      "trade_id": "blacksmith_gold_upgrade_smithing_template_for_sun_mercantil_1",
+      "stage_required": "mercantil_smithing_1",
+      "stage_removed": "mercantil_smithing_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "society:gold_upgrade_smithing_template",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 1
+      },
+      "numismatics_cost": 3482,
+      "trade_id": "blacksmith_gold_upgrade_smithing_template_for_sun_mercantil_2",
+      "stage_required": "mercantil_smithing_2",
+      "stage_removed": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "society:gold_upgrade_smithing_template",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 1
+      },
+      "numismatics_cost": 3072,
+      "trade_id": "blacksmith_gold_upgrade_smithing_template_for_sun_mercantil_3",
+      "stage_required": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
         "id": "society:diamond_upgrade_smithing_template",
         "count": 1
       },
@@ -136,6 +356,50 @@
       },
       "numismatics_cost": 8192,
       "trade_id": "blacksmith_diamond_upgrade_smithing_template_for_sun"
+    },
+    {
+      "offer": {
+        "id": "society:diamond_upgrade_smithing_template",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "numismatics_cost": 7373,
+      "trade_id": "blacksmith_diamond_upgrade_smithing_template_for_sun_mercantil_1",
+      "stage_required": "mercantil_smithing_1",
+      "stage_removed": "mercantil_smithing_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "society:diamond_upgrade_smithing_template",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "numismatics_cost": 6963,
+      "trade_id": "blacksmith_diamond_upgrade_smithing_template_for_sun_mercantil_2",
+      "stage_required": "mercantil_smithing_2",
+      "stage_removed": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "society:diamond_upgrade_smithing_template",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "numismatics_cost": 6144,
+      "trade_id": "blacksmith_diamond_upgrade_smithing_template_for_sun_mercantil_3",
+      "stage_required": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
     },
     {
       "offer": {
@@ -163,6 +427,50 @@
     },
     {
       "offer": {
+        "id": "society:geode_buster",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 14,
+      "trade_id": "blacksmith_geode_buster_for_sprocket_mercantil_1",
+      "stage_required": "mercantil_smithing_1",
+      "stage_removed": "mercantil_smithing_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "society:geode_buster",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 14,
+      "trade_id": "blacksmith_geode_buster_for_sprocket_mercantil_2",
+      "stage_required": "mercantil_smithing_2",
+      "stage_removed": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "society:geode_buster",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sprocket",
+        "count": 1
+      },
+      "numismatics_cost": 12,
+      "trade_id": "blacksmith_geode_buster_for_sprocket_mercantil_3",
+      "stage_required": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
+    },
+    {
+      "offer": {
         "id": "extractinator:extractinator",
         "count": 1
       },
@@ -184,6 +492,50 @@
       },
       "numismatics_cost": 384,
       "trade_id": "blacksmith_brown_toolbox_for_cog"
+    },
+    {
+      "offer": {
+        "id": "create:brown_toolbox",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 6
+      },
+      "numismatics_cost": 346,
+      "trade_id": "blacksmith_brown_toolbox_for_cog_mercantil_1",
+      "stage_required": "mercantil_smithing_1",
+      "stage_removed": "mercantil_smithing_2",
+      "unlock_description": "jei.society_trading.mercantil_discount_1"
+    },
+    {
+      "offer": {
+        "id": "create:brown_toolbox",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 6
+      },
+      "numismatics_cost": 326,
+      "trade_id": "blacksmith_brown_toolbox_for_cog_mercantil_2",
+      "stage_required": "mercantil_smithing_2",
+      "stage_removed": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_2"
+    },
+    {
+      "offer": {
+        "id": "create:brown_toolbox",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 6
+      },
+      "numismatics_cost": 288,
+      "trade_id": "blacksmith_brown_toolbox_for_cog_mercantil_3",
+      "stage_required": "mercantil_smithing_3",
+      "unlock_description": "jei.society_trading.mercantil_discount_3"
     },
     {
       "offer": {

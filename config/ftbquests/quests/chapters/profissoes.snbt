@@ -735,5 +735,201 @@
 			x: -1.5d
 			y: 2.5d
 		}
+		{
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "5B1F0A3C7D2E4F66"
+			optional: true
+			shape: "octagon"
+			size: 1.5d
+			tags: ["sunlit_profession_blacksmith"]
+			tasks: [{
+				icon: {
+					id: "minecraft:writable_book"
+				}
+				id: "5C21A90B7E3D4F66"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: 6.75d
+		}
+		{
+			icon: {
+				id: "minecraft:brush"
+			}
+			id: "5B1F0A3C7D2E4F67"
+			optional: true
+			shape: "octagon"
+			size: 1.5d
+			tags: ["sunlit_profession_scavenger"]
+			tasks: [{
+				icon: {
+					id: "minecraft:writable_book"
+				}
+				id: "5C21A90B7E3D4F67"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5B1F0A3C7D2E4F66"]
+			id: "2D61F0A84C3B7E11"
+			rewards: [{
+				id: "1D61F0A84C3B7EB1"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 32L
+				id: "4D61F0A84C3B7EA1"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["2D61F0A84C3B7E11"]
+			id: "2D61F0A84C3B7E12"
+			rewards: [{
+				id: "1D61F0A84C3B7EB2"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4D61F0A84C3B7EA2"
+				item: { count: 1, id: "minecraft:blast_furnace" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["2D61F0A84C3B7E12"]
+			id: "2D61F0A84C3B7E13"
+			rewards: [{
+				id: "1D61F0A84C3B7EB3"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4D61F0A84C3B7EA3"
+				item: { count: 1, id: "minecraft:anvil" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["2D61F0A84C3B7E13"]
+			id: "2D61F0A84C3B7E14"
+			rewards: [{
+				count: 2
+				id: "1D61F0A84C3B7EB4"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "4D61F0A84C3B7EA4"
+				item: { count: 1, id: "create:brass_ingot" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["5B1F0A3C7D2E4F67"]
+			id: "3E72A1B95D4C8F21"
+			rewards: [{
+				id: "1E72A1B95D4C8FB1"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4E72A1B95D4C8FA1"
+				item: { count: 1, id: "minecraft:brush" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3E72A1B95D4C8F21"]
+			id: "3E72A1B95D4C8F22"
+			rewards: [{
+				id: "1E72A1B95D4C8FB2"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "4E72A1B95D4C8FA2"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:decorated_pot_sherds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3E72A1B95D4C8F22"]
+			id: "3E72A1B95D4C8F23"
+			rewards: [{
+				id: "1E72A1B95D4C8FB3"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "4E72A1B95D4C8FA3"
+				item: { count: 1, id: "betterarcheology:artifact_shards" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3E72A1B95D4C8F23"]
+			id: "3E72A1B95D4C8F24"
+			rewards: [{
+				count: 2
+				id: "1E72A1B95D4C8FB4"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4E72A1B95D4C8FA4"
+				item: { count: 1, id: "betterarcheology:unidentified_artifact" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 9.0d
+		}
 	]
 }

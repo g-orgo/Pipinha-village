@@ -67,4 +67,10 @@ check("Haruna offers the fishing supplies", shopMenu(makePlayer(["fisher"], fals
 check("Ace offers the winery supplies", shopMenu(makePlayer(["winemaker"], false), "carpenter") === "carpenter_profession_shop_winemaker");
 check("a second profession counts too", shopMenu(makePlayer(["farmer", "cook"], false), "trader") === "trader_profession_shop_cook");
 check("other villagers have no supplies menu", shopMenu(makePlayer(["rancher"], false), "fisher") === null);
+check("Aiden offers the forge supplies", shopMenu(makePlayer(["blacksmith"], false), "blacksmith") === "blacksmith_profession_shop_blacksmith");
+check("Haruna offers both to who holds both", shopMenu(makePlayer(["fisher", "scavenger"], false), "fisher") === "fisher_profession_shop_fisher_scavenger");
+var chatter = global.townChatterNumber;
+check("the crush talk stays for the others", chatter(makePlayer(["cook"], false), "blacksmith", 5, 9, 14) === 9);
+check("a blacksmith hears the next talk", chatter(makePlayer(["blacksmith"], false), "blacksmith", 5, 9, 14) === 10 && chatter(makePlayer(["blacksmith"], false), "blacksmith", 5, 13, 14) === 0 && chatter(makePlayer(["blacksmith"], false), "market", 1, 10, 11) === 0);
+check("other talks do not change", chatter(makePlayer(["blacksmith"], false), "blacksmith", 5, 3, 14) === 3 && chatter(makePlayer(["blacksmith"], false), "fisher", 5, 9, 14) === 9);
 check("a trade without a shop has no menu", shopMenu(makePlayer(["cook"], false), "blacksmith") === null);

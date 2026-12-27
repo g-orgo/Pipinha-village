@@ -1,7 +1,7 @@
 console.info("[SOCIETY] professionGlobals.js loaded");
 
 // API (global.*):
-// professionIds / professions: the five profession ids and their Puffish tree.
+// professionIds / professions: the profession ids and their Puffish tree.
 // getProfessions(player): ids of the professions the player follows.
 // hasProfession(player, id): true when the player follows that profession.
 // professionLimit(player): how many professions the player may follow.
@@ -28,8 +28,11 @@ global.professions = {
   fisher: { tree: "fishing" },
   winemaker: { tree: "vinicultura" },
   cook: { tree: "culinaria" },
+  blacksmith: { tree: "mining" },
+  scavenger: { tree: "catador" },
 };
-global.professionIds = ["farmer", "rancher", "fisher", "winemaker", "cook"];
+// New ids go at the end: saves with several professions and the weekly demand depend on the order.
+global.professionIds = ["farmer", "rancher", "fisher", "winemaker", "cook", "blacksmith", "scavenger"];
 global.PROFESSION_XP_BOOST = 0.5;
 
 global.professionStage = (id) => `profession_${id}`;
@@ -97,7 +100,7 @@ global.specialtyTier = (player, tree) => {
 // Chances per perk: { professionId: [tierI, tierII] }.
 global.SPECIALTY_PERKS = {
   farming: {
-    crop_extra: { farmer: [0.20, 0.35] },
+    crop_extra: { farmer: [0.20, 0.35], blacksmith: [0.05, 0.10], scavenger: [0.05, 0.10] },
     crop_seed: { farmer: [0.10, 0.15] },
     crop_quality: { cook: [0.15, 0.30] },
     crop_quality_long: { cook: [0.25, 0.45] },
@@ -108,19 +111,19 @@ global.SPECIALTY_PERKS = {
     replant_ahead: { farmer: [0, 0.25] },
   },
   husbandry: {
-    product_extra: { rancher: [0.20, 0.30], fisher: [0.05, 0.10], winemaker: [0.05, 0.10] },
+    product_extra: { rancher: [0.20, 0.30], fisher: [0.05, 0.10], winemaker: [0.05, 0.10], blacksmith: [0.05, 0.10], scavenger: [0.05, 0.10] },
     product_quality: { cook: [0.20, 0.35] },
     fertilizer_drop: { farmer: [0.10, 0.20] },
     twins: { rancher: [0, 0.20], cook: [0, 0.10] },
   },
   fishing: {
-    fish_extra: { fisher: [0.20, 0.35], rancher: [0.05, 0.10], winemaker: [0.05, 0.10] },
+    fish_extra: { fisher: [0.20, 0.35], rancher: [0.05, 0.10], winemaker: [0.05, 0.10], blacksmith: [0.05, 0.10], scavenger: [0.05, 0.10] },
     fish_quality: { cook: [0.15, 0.30] },
     fertilizer_drop: { farmer: [0.10, 0.20] },
   },
   vinicultura: {
     wine_quality: { winemaker: [0.20, 0.35], cook: [0.10, 0.20] },
-    wine_extra: { winemaker: [0.10, 0.20], farmer: [0.05, 0.10], rancher: [0.05, 0.10], fisher: [0.05, 0.10] },
+    wine_extra: { winemaker: [0.10, 0.20], farmer: [0.05, 0.10], rancher: [0.05, 0.10], fisher: [0.05, 0.10], blacksmith: [0.05, 0.10], scavenger: [0.05, 0.10] },
   },
   culinaria: {
     dish_extra: {
@@ -129,6 +132,30 @@ global.SPECIALTY_PERKS = {
       rancher: [0.05, 0.10],
       fisher: [0.05, 0.10],
       winemaker: [0.05, 0.10],
+      blacksmith: [0.05, 0.10],
+      scavenger: [0.05, 0.10],
+    },
+  },
+  mining: {
+    ore_extra: {
+      blacksmith: [0.20, 0.35],
+      farmer: [0.05, 0.10],
+      rancher: [0.05, 0.10],
+      fisher: [0.05, 0.10],
+      winemaker: [0.05, 0.10],
+      cook: [0.05, 0.10],
+      scavenger: [0.05, 0.10],
+    },
+  },
+  catador: {
+    find_extra: {
+      scavenger: [0.20, 0.35],
+      farmer: [0.05, 0.10],
+      rancher: [0.05, 0.10],
+      fisher: [0.05, 0.10],
+      winemaker: [0.05, 0.10],
+      cook: [0.05, 0.10],
+      blacksmith: [0.05, 0.10],
     },
   },
 };

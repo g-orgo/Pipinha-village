@@ -6350,4 +6350,104 @@
 	]
 	quest.5AFB032F4009F7F1.quest_subtitle: "{ftbquests.chapter.autopilot.quest5AFB032F4009F7F1.subtitle}"
 	quest.5AFB032F4009F7F1.title: "{ftbquests.chapter.autopilot.quest5AFB032F4009F7F1.title}"
+	quest.5B1F0A3C7D2E4F66.quest_desc: [
+		"{image:dialog:textures/portraits/blacksmith.png width:64 height:64 align:left}"
+		"&6&lAiden&r"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F66.description1}"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F66.description2}"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F66.description3}"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F66.description4}"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F66.description5}"
+	]
+	quest.5B1F0A3C7D2E4F66.quest_subtitle: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F66.subtitle}"
+	quest.5B1F0A3C7D2E4F66.title: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F66.title}"
+	quest.2D61F0A84C3B7E11.quest_desc: [
+		"{image:dialog:textures/portraits/blacksmith.png width:64 height:64 align:left}"
+		"&6&lAiden&r"
+		""
+		"{ftbquests.chapter.profissoes.quest2D61F0A84C3B7E11.description1}"
+	]
+	quest.2D61F0A84C3B7E11.quest_subtitle: "{ftbquests.chapter.profissoes.quest2D61F0A84C3B7E11.subtitle}"
+	quest.2D61F0A84C3B7E11.title: "{ftbquests.chapter.profissoes.quest2D61F0A84C3B7E11.title}"
+	quest.2D61F0A84C3B7E12.quest_desc: [
+		"{image:dialog:textures/portraits/blacksmith.png width:64 height:64 align:left}"
+		"&6&lAiden&r"
+		""
+		"{ftbquests.chapter.profissoes.quest2D61F0A84C3B7E12.description1}"
+	]
+	quest.2D61F0A84C3B7E12.quest_subtitle: "{ftbquests.chapter.profissoes.quest2D61F0A84C3B7E12.subtitle}"
+	quest.2D61F0A84C3B7E12.title: "{ftbquests.chapter.profissoes.quest2D61F0A84C3B7E12.title}"
+	quest.2D61F0A84C3B7E13.quest_desc: [
+		"{image:dialog:textures/portraits/blacksmith.png width:64 height:64 align:left}"
+		"&6&lAiden&r"
+		""
+		"{ftbquests.chapter.profissoes.quest2D61F0A84C3B7E13.description1}"
+	]
+	quest.2D61F0A84C3B7E13.quest_subtitle: "{ftbquests.chapter.profissoes.quest2D61F0A84C3B7E13.subtitle}"
+	quest.2D61F0A84C3B7E13.title: "{ftbquests.chapter.profissoes.quest2D61F0A84C3B7E13.title}"
+	quest.2D61F0A84C3B7E14.quest_desc: [
+		"{image:dialog:textures/portraits/blacksmith.png width:64 height:64 align:left}"
+		"&6&lAiden&r"
+		""
+		"{ftbquests.chapter.profissoes.quest2D61F0A84C3B7E14.description1}"
+	]
+	quest.2D61F0A84C3B7E14.quest_subtitle: "{ftbquests.chapter.profissoes.quest2D61F0A84C3B7E14.subtitle}"
+	quest.2D61F0A84C3B7E14.title: "{ftbquests.chapter.profissoes.quest2D61F0A84C3B7E14.title}"
+	quest.5B1F0A3C7D2E4F67.quest_desc: [
+		"{image:dialog:textures/portraits/fisher.png width:64 height:64 align:left}"
+		"&6&lHaruna&r"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F67.description1}"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F67.description2}"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F67.description3}"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F67.description4}"
+		""
+		"{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F67.description5}"
+	]
+	quest.5B1F0A3C7D2E4F67.quest_subtitle: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F67.subtitle}"
+	quest.5B1F0A3C7D2E4F67.title: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F67.title}"
+	quest.3E72A1B95D4C8F21.quest_desc: [
+		"{image:dialog:textures/portraits/fisher.png width:64 height:64 align:left}"
+		"&6&lHaruna&r"
+		""
+		"{ftbquests.chapter.profissoes.quest3E72A1B95D4C8F21.description1}"
+	]
+	quest.3E72A1B95D4C8F21.quest_subtitle: "{ftbquests.chapter.profissoes.quest3E72A1B95D4C8F21.subtitle}"
+	quest.3E72A1B95D4C8F21.title: "{ftbquests.chapter.profissoes.quest3E72A1B95D4C8F21.title}"
+	quest.3E72A1B95D4C8F22.quest_desc: [
+		"{image:dialog:textures/portraits/fisher.png width:64 height:64 align:left}"
+		"&6&lHaruna&r"
+		""
+		"{ftbquests.chapter.profissoes.quest3E72A1B95D4C8F22.description1}"
+	]
+	quest.3E72A1B95D4C8F22.quest_subtitle: "{ftbquests.chapter.profissoes.quest3E72A1B95D4C8F22.subtitle}"
+	quest.3E72A1B95D4C8F22.title: "{ftbquests.chapter.profissoes.quest3E72A1B95D4C8F22.title}"
+	quest.3E72A1B95D4C8F23.quest_desc: [
+		"{image:dialog:textures/portraits/fisher.png width:64 height:64 align:left}"
+		"&6&lHaruna&r"
+		""
+		"{ftbquests.chapter.profissoes.quest3E72A1B95D4C8F23.description1}"
+	]
+	quest.3E72A1B95D4C8F23.quest_subtitle: "{ftbquests.chapter.profissoes.quest3E72A1B95D4C8F23.subtitle}"
+	quest.3E72A1B95D4C8F23.title: "{ftbquests.chapter.profissoes.quest3E72A1B95D4C8F23.title}"
+	quest.3E72A1B95D4C8F24.quest_desc: [
+		"{image:dialog:textures/portraits/fisher.png width:64 height:64 align:left}"
+		"&6&lHaruna&r"
+		""
+		"{ftbquests.chapter.profissoes.quest3E72A1B95D4C8F24.description1}"
+	]
+	quest.3E72A1B95D4C8F24.quest_subtitle: "{ftbquests.chapter.profissoes.quest3E72A1B95D4C8F24.subtitle}"
+	quest.3E72A1B95D4C8F24.title: "{ftbquests.chapter.profissoes.quest3E72A1B95D4C8F24.title}"
+	task.5C21A90B7E3D4F66.title: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F66.task.5C21A90B7E3D4F66.title}"
+	task.5C21A90B7E3D4F67.title: "{ftbquests.chapter.profissoes.quest5B1F0A3C7D2E4F67.task.5C21A90B7E3D4F67.title}"
+	task.4D61F0A84C3B7EA1.title: "{ftbquests.chapter.profissoes.quest2D61F0A84C3B7E11.task.4D61F0A84C3B7EA1.title}"
+	task.4E72A1B95D4C8FA2.title: "{ftbquests.chapter.profissoes.quest3E72A1B95D4C8F22.task.4E72A1B95D4C8FA2.title}"
 }

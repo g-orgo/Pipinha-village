@@ -11,6 +11,7 @@ console.info("[SOCIETY] bountyObjectives.js loaded");
 //
 // An item counts once the player crafted it or picked it up from the world (vanilla stats): crops,
 // milk, eggs, fish and machine goods all drop as items, while things bought or looted do not count.
+// The scavenger's goods come out of loot containers: talentsScavenger.js notes them (BOUNTY_FINDS_KEY).
 const BOUNTY_GIFT_POOL = "npc_gift_objs";
 const BOUNTY_GIFT_CONTENT = "society:gift/";
 const BOUNTY_NPCS = ["banker", "blacksmith", "carpenter", "fisher", "librarian", "market", "shepherd", "trader", "witch"];
@@ -24,6 +25,7 @@ const BOUNTY_OTHER_POOLS = ["farming_objs_shipping", "husbandry_objs", "fishing_
 const BOUNTY_CRITERIA_TOOL = { "farmersdelight:use_cutting_board": "farmersdelight:cutting_board" };
 // Dishes the cook already made (cookFirstDish.js): cooking pots do not always count in the stats.
 const BOUNTY_DISHES_KEY = "sunlitCookFirstDishes";
+const BOUNTY_FINDS_KEY = "pipinhaScavengerFinds";
 
 let bountyAliases = null;
 // Canonical id -> duplicates that become it (canonicalItemSwap.js): the stats keep the original id.
@@ -41,6 +43,7 @@ const bountyAliasesOf = (id) => {
 
 const bountyMade = (player, itemId) =>
   player.persistentData.getCompound(BOUNTY_DISHES_KEY).contains(itemId) ||
+  player.persistentData.getCompound(BOUNTY_FINDS_KEY).contains(itemId) ||
   bountyAliasesOf(itemId).some((id) => {
     let item;
     if (!Item.exists(id)) return false;
@@ -75,6 +78,9 @@ const bountyEntryLived = (player, entry) => {
 };
 
 global.bountyMade = bountyMade;
+
+// Single items a pool asks for.
+global.bountyPoolItems = (poolId) => bountyPool(poolId).filter((entry) => entry.type.endsWith("item")).map((entry) => entry.content);
 
 // Single items of a pool (no tags or criteria) that the player already lives.
 global.bountyLivedItems = (player, poolId) => bountyPool(poolId)

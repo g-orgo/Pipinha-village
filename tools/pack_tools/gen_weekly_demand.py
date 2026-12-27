@@ -30,6 +30,8 @@ SOURCES = {
     "fisher": "fishing_objs",
     "winemaker": "vinicultura_objs",
     "cook": "cooking_objs",
+    "blacksmith": "smithing_objs",
+    "scavenger": "scavenger_objs",
 }
 PRODUCTS_PER_TRADE = 8
 BEGIN = "// BEGIN GENERATED WEEKLY_DEMAND (tools/pack_tools/gen_weekly_demand.py)"
@@ -95,6 +97,15 @@ FIXED_PRODUCTS = {
         "aquaculture:carp", "aquaculture:pink_salmon", "aquaculture:gar", "aquaculture:boulti",
         "aquaculture:tuna", "unusualfishmod:raw_triple_twirl_pleco", "aquaculture:capitaine",
         "aquaculture:pacific_halibut",
+    ],
+    "blacksmith": [
+        "minecraft:copper_block", "minecraft:iron_block", "create:zinc_block", "create:brass_block",
+        "minecraft:gold_block", "mapperbase:steel_block", "etcetera:bismuth_block", "oreganized:electrum_block",
+    ],
+    "scavenger": [
+        "betterarcheology:artifact_shards", "minecraft:nautilus_shell", "minecraft:skull_pottery_sherd",
+        "betterarcheology:vase", "minecraft:plenty_pottery_sherd", "minecraft:totem_of_undying",
+        "minecraft:goat_horn", "betterarcheology:unidentified_artifact",
     ],
 }
 
@@ -189,7 +200,8 @@ def complete_from_category(trade, products, entries, values, removed, offered):
 # Share of the board draws: the normal decree of a trade has from 22 (farming) to 345 (cooking) entries
 # and the demand contract competes with them by weight. The cap keeps it from filling the seasonal
 # boards (about 17 entries) of players without a profession.
-DEMAND_WEIGHT = {"farmer": 4, "rancher": 7, "fisher": 9, "winemaker": 9, "cook": 15}
+DEMAND_WEIGHT = {"farmer": 4, "rancher": 7, "fisher": 9, "winemaker": 9, "cook": 15,
+                 "blacksmith": 9, "scavenger": 9}
 
 
 def write_json_files(plan):

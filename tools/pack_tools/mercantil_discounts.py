@@ -136,6 +136,31 @@ GROUPS = {
             "grocer_lunchbag_x1", "grocer_lunchbox_x1",
         ],
     },
+    # Left out: coal, copper and redstone, whose best resale is already close to the price.
+    "smithing": {
+        "blacksmith": [
+            "blacksmith_iron_ingot_for_cog", "blacksmith_zinc_ingot_for_cog", "blacksmith_gold_ingot_for_cog",
+            "blacksmith_geode_buster_for_sprocket", "blacksmith_brown_toolbox_for_cog",
+            "blacksmith_iron_upgrade_smithing_template_for_sun",
+            "blacksmith_gold_upgrade_smithing_template_for_sun",
+            "blacksmith_diamond_upgrade_smithing_template_for_sun",
+        ],
+        "forge_supplies": [
+            "forge_supplies_iron_ingot_x8", "forge_supplies_zinc_ingot_x8", "forge_supplies_gold_ingot_x4",
+            "forge_supplies_geode_buster_x16", "forge_supplies_iron_upgrade_smithing_template_x1",
+            "forge_supplies_gold_upgrade_smithing_template_x1",
+            "forge_supplies_diamond_upgrade_smithing_template_x1", "forge_supplies_smithing_table_x1",
+            "forge_supplies_blast_furnace_x1", "forge_supplies_anvil_x1",
+        ],
+    },
+    "scavenging": {
+        "expedition_supplies": [
+            "expedition_supplies_torch_x32", "expedition_supplies_lantern_x4", "expedition_supplies_ladder_x16",
+            "expedition_supplies_rope_x16", "expedition_supplies_lead_x1", "expedition_supplies_map_x1",
+            "expedition_supplies_compass_x1", "expedition_supplies_spyglass_x1", "expedition_supplies_brush_x1",
+            "expedition_supplies_bundle_x1", "expedition_supplies_name_tag_x1", "expedition_supplies_backpack_x1",
+        ],
+    },
 }
 BLOCKING_KEYS = ("stage_required", "stage_removed", "limit")
 

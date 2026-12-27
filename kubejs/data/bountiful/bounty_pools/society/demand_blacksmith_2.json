@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_blacksmith_2": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:iron_block",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 99,
+      "weightMult": 9
+    }
+  }
+}

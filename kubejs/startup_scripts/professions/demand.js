@@ -7,6 +7,8 @@ global.WEEKLY_DEMAND = {
   fisher: ["aquaculture:carp", "aquaculture:pink_salmon", "aquaculture:gar", "aquaculture:boulti", "aquaculture:tuna", "unusualfishmod:raw_triple_twirl_pleco", "aquaculture:capitaine", "aquaculture:pacific_halibut"],
   winemaker: ["brewery:whiskey_smokey_reverie", "brewery:whiskey_highland_hearth", "nethervinery:ghastly_grenache", "vinery:bolvar_wine", "society:starcardi", "vinery:chenet_wine", "vinery:noir_wine", "vinery:lilitu_wine"],
   cook: ["bakery:strawberry_cupcake", "crabbersdelight:coral_crunch", "minecraft:cooked_rabbit", "veggiesdelight:broccoli_salad", "bakery:grilled_bacon_sandwich", "candlelight:roastbeef_with_glazed_carrots", "farmersdelight:vegetable_soup", "vintagedelight:stuffed_burrito"],
+  blacksmith: ["minecraft:copper_block", "minecraft:iron_block", "create:zinc_block", "create:brass_block", "minecraft:gold_block", "mapperbase:steel_block", "etcetera:bismuth_block", "oreganized:electrum_block"],
+  scavenger: ["betterarcheology:artifact_shards", "minecraft:nautilus_shell", "minecraft:skull_pottery_sherd", "betterarcheology:vase", "minecraft:plenty_pottery_sherd", "minecraft:totem_of_undying", "minecraft:goat_horn", "betterarcheology:unidentified_artifact"],
 };
 // END GENERATED WEEKLY_DEMAND
 

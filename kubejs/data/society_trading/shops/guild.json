@@ -311,6 +311,36 @@
     },
     {
       "offer": {
+        "id": "society:crystal_of_ambition_professions",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:ancient_coin",
+        "count": 2
+      },
+      "numismatics_cost": 524288,
+      "trade_id": "guild_crystal_of_ambition_professions_5",
+      "limit": 1,
+      "stage_required": "profession_slot_offer_5",
+      "unlock_description": "jei.society_trading.profession_slot_offer_5"
+    },
+    {
+      "offer": {
+        "id": "society:crystal_of_ambition_professions",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:ancient_coin",
+        "count": 4
+      },
+      "numismatics_cost": 1048576,
+      "trade_id": "guild_crystal_of_ambition_professions_6",
+      "limit": 1,
+      "stage_required": "profession_slot_offer_6",
+      "unlock_description": "jei.society_trading.profession_slot_offer_6"
+    },
+    {
+      "offer": {
         "id": "comforts:sleeping_bag_white",
         "count": 1
       },

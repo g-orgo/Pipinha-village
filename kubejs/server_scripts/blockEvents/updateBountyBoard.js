@@ -17,6 +17,8 @@ const PROFESSION_DECREES = {
   fisher: "fishing",
   winemaker: "vinicultura",
   cook: "cooking",
+  blacksmith: "smithing",
+  scavenger: "scavenging",
 };
 
 const bountyDecreesFor = (player, level) => {

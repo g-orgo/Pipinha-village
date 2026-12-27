@@ -126,8 +126,8 @@ pares = {
     "Pescador":         "Haruna",
     "Dono de Vinícola": "Ace",     # faz os barris que quem joga enche
     "Cozinheiro":       "Carlos",  # traz os temperos, dança na cozinha e lava a louça
-    "Ferreiro":         "Aiden",   # texto pronto; a profissão ainda não existe
-    "Catador":          "Haruna",  # texto pronto; a profissão ainda não existe
+    "Ferreiro":         "Aiden",   # um no martelo, o outro no fole
+    "Catador":          "Haruna",  # quem joga entra nas ruínas, ela deixa o barco por perto
 }
 ```
 

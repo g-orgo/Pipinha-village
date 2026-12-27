@@ -1,0 +1,8 @@
+{
+  "objectives": [
+    "demand_scavenger_1"
+  ],
+  "rewards": [
+    "coin_rews"
+  ]
+}

@@ -160,5 +160,7 @@
     "x": 16,
     "y": 224,
     "root": false
-  }
+  },
+  "m1n5pec1a1ty0001": { "definition": "specialty_1", "x": -224, "y": 96, "root": false },
+  "m1n5pec1a1ty0002": { "definition": "specialty_2", "x": 352, "y": 0, "root": false }
 }

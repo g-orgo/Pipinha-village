@@ -11,7 +11,7 @@ var console = {
 	error: function (msg) { LOGS.push('error: ' + msg); }
 };
 var global = {};
-global.professionIds = ["farmer", "rancher", "fisher", "winemaker", "cook"];
+global.professionIds = ["farmer", "rancher", "fisher", "winemaker", "cook", "blacksmith", "scavenger"];
 // Player profession ownership is read from player.profs in the tests.
 global.hasProfession = function (player, id) { return player.profs.indexOf(id) >= 0; };
 // Scripted Math.random: tests set __rolls to a list of values, default 0.5.

@@ -8,7 +8,7 @@
         1600,
         3200,
         6000,
-        10000
+        10000, 14000, 18000
       ]
     }
   },
@@ -17,7 +17,8 @@
       "type": "puffish_skills:increase_stat",
       "data": {
         "variables": {
-          "looting_chests": {
+          "profession": { "operations": [ { "type": "get_player" }, { "type": "as_entity" }, { "type": "puffish_skills:get_score", "data": { "objective": "sunlit_prof_catador" } } ] },
+"looting_chests": {
             "operations": [
               {
                 "type": "get_stat"
@@ -34,7 +35,7 @@
         "experience": [
           {
             "condition": "looting_chests",
-            "expression": "60"
+            "expression": "60 * (1 + 0.5 * profession)"
           }
         ]
       }

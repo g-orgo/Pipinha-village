@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_scavenger_2": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "minecraft:nautilus_shell",
+      "amount": {
+        "min": 3,
+        "max": 12
+      },
+      "unitWorth": 64,
+      "weightMult": 9
+    }
+  }
+}

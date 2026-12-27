@@ -19,6 +19,8 @@ const professionContractQuests = {
   fisher: "5B1F0A3C7D2E4F63",
   winemaker: "5B1F0A3C7D2E4F64",
   cook: "5B1F0A3C7D2E4F65",
+  blacksmith: "5B1F0A3C7D2E4F66",
+  scavenger: "5B1F0A3C7D2E4F67",
 };
 
 const maxExtraSlots = () => global.professionIds.length - global.PROFESSION_LIMIT_DEFAULT;

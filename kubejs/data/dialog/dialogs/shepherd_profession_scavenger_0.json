@@ -1,0 +1,30 @@
+{
+	"id": "shepherd_profession_scavenger_0",
+	"title": "shepherd profession greeting: scavenger 0",
+	"description": "dialog.npc.shepherd.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.shepherd.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.shepherd.profession_scavenger_0"
+				}
+			],
+			"portraits": [
+				{
+					"path": "shepherd.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			],
+			"commands": [
+				"openshop @p shepherd"
+			]
+		}
+	]
+}

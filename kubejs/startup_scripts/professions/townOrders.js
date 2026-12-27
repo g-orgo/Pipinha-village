@@ -15,6 +15,8 @@ global.PROFESSION_NPCS = {
   fisher: ["fisher", "trader"],
   winemaker: ["banker", "librarian"],
   cook: ["market", "shepherd", "blacksmith"],
+  blacksmith: ["blacksmith", "carpenter"],
+  scavenger: ["fisher", "librarian", "witch"],
 };
 global.TOWN_ORDERS = { chance: 0.3, cooldownDays: 3, payFactor: 1.5, friendship: 25, xp: 40 };
 // Shops sell some of the other goods from 1.15x their value: paying less leaves no profit in reselling.
@@ -25,6 +27,8 @@ const TOWN_ORDER_POOLS = {
   fisher: "fishing_objs",
   winemaker: "vinicultura_objs",
   cook: "cooking_objs",
+  blacksmith: "smithing_objs",
+  scavenger: "scavenger_objs",
 };
 // Per talent tier: how many of the 8 goods can be asked for and the sale value aimed at.
 const TOWN_ORDER_GOODS = [3, 6, 8];

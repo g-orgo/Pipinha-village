@@ -1,7 +1,7 @@
 console.info("[SOCIETY] professions.js loaded");
 
 // Profession choice and tree sync. Definitions, the profession limit and the
-// XP boost live in startup_scripts/professions/professionGlobals.js. The five
+// XP boost live in startup_scripts/professions/professionGlobals.js. The
 // trees are always unlocked; the limit is the only gate on choosing.
 // Contract quests (chapter "profissoes") carry the tag
 // "sunlit_profession_<id>" and one custom task with a button: clicking it runs
@@ -13,6 +13,8 @@ const professionContractTasks = {
   fisher: "41A9A408D04E2F1F",
   winemaker: "38E09E8437EEF861",
   cook: "1AA7B4ABC5E7426A",
+  blacksmith: "5C21A90B7E3D4F66",
+  scavenger: "5C21A90B7E3D4F67",
 };
 
 // Starter equipment handed over once, when the contract is signed.
@@ -47,6 +49,13 @@ const professionKits = {
     "farmersdelight:skillet",
     "farmersdelight:cutting_board",
   ],
+  blacksmith: [
+    "minecraft:iron_pickaxe",
+    "minecraft:blast_furnace",
+    "16x minecraft:coal",
+    "8x society:geode_buster",
+  ],
+  scavenger: ["minecraft:brush", "minecraft:spyglass", "minecraft:iron_shovel", "32x minecraft:torch"],
 };
 
 const professionName = (id) => Text.translatable(`society.profession.${id}`);

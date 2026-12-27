@@ -1,0 +1,30 @@
+{
+	"id": "witch_profession_scavenger_1",
+	"title": "witch profession greeting: scavenger 1",
+	"description": "dialog.npc.witch.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.witch.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.witch.profession_scavenger_1"
+				}
+			],
+			"portraits": [
+				{
+					"path": "witch.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			],
+			"commands": [
+				"openshop @p witch"
+			]
+		}
+	]
+}

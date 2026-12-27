@@ -1,0 +1,15 @@
+{
+  "content": {
+    "demand_blacksmith_3": {
+      "type": "minecraft:item",
+      "rarity": "COMMON",
+      "content": "create:zinc_block",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 99,
+      "weightMult": 9
+    }
+  }
+}

@@ -441,3 +441,22 @@ Once it counts here, wear it in the &6Hook&r slot of your curios. &6Mouse 4&r fi
 Building a bridge to every island takes a lifetime, partner. A &6Paraglider&r is some sticks and leather, and it does the job today. | Fazer ponte para cada ilha leva uma vida, parceria. Um &6Parapente&r é graveto e couro, e resolve hoje.
 Hold it in your hand while falling and it opens by itself. Jump from somewhere high and you land on the island next door. | Segure na mão durante a queda e ele abre sozinho. Pule de um lugar alto e você pousa na ilha do lado.
 Keep an eye on the stamina wheel: when it empties, down you go. &6Deep Breath&r, in the &6Parkour&r tree, makes it last longer. | Fique de olho na roda de estamina: quando ela esvazia, você cai. &6Deep Breath&r, na árvore de &6Parkour&r, faz ela durar mais.
+
+= 5B1F0A3C7D2E4F66 aiden
+Press the button to sign the &6Blacksmith&r contract! It is the first quest of its line, so &c&leverything after it stays locked until you sign.&r You follow &6a single profession&r, unless you buy more slots at the &6Guild&r. | Clica no botão para assinar o contrato de &6Ferreiro&r! É a primeira missão da linha, então &c&ltudo depois dela fica trancado até você assinar.&r Você segue &6uma única profissão&r, a não ser que compre mais vagas na &6Guilda&r.
+The &6Mining&r skill tree earns &a50%% more experience&r, and the &6Specialty&r skills of every tree follow the Blacksmith trade: more from every ore, and a little extra from fields, animals, fishing, wine and cooking. | A árvore de &6Mineração&r ganha &a50%% mais experiência&r, e as &6Especialidades&r de todas as árvores seguem o ofício de Ferreiro: mais de cada minério, e um pouquinho a mais na lavoura, nos bichos, na pesca, no vinho e na cozinha.
+In the &6Mercantile&r tree, &6Haggle&r makes shops sell these for less: iron, zinc and gold ingots, geode busters, upgrade templates, toolboxes and my &6Forge Supplies&r. | Na árvore &6Mercantil&r, a &6Pechincha&r deixa mais baratos nas lojas: lingotes de ferro, zinco e ouro, quebra-geodos, moldes de melhoria, caixas de ferramentas e os meus &6Insumos da Forja&r.
+Once you sign, I put &6Forge Supplies&r together for you: metals, coal, templates, geode busters and the heavy furniture, &afor less than in my shop&r. Call me on your &6Phone&r, or talk to me again after the day's greeting. I carry the anvil! | Assinou, eu separo os &6Insumos da Forja&r para você: metais, carvão, moldes, quebra-geodos e os móveis pesados, &amais baratos que na minha loja&r. Chama no &6Telefone&r ou fala comigo de novo depois do cumprimento do dia. A bigorna eu carrego!
+The contract also brings a &6talent&r: &6crouch&r as you mine an ore and the metal comes out already in ingots. It grows with &6Specialty I and II&r in the Mining tree. The metal blocks in demand that you craft are signed and &asell for more&r, and the &6Bounty Board&r shows what is in demand this week. | O contrato também traz um &6talento&r: &6agache&r ao minerar um minério e o metal já sai em lingotes. Ele cresce com a &6Especialidade I e II&r da árvore de Mineração. Os blocos de metal em alta que você fabrica saem assinados e &avendem por mais&r, e o &6Quadro de Recompensas&r mostra o que está em alta na semana.
+
+= 2D61F0A84C3B7E11 aiden
+Bring together 32 ingots of any metal. Hold one while it's still a bit warm, with gloves! It's the best part of the day. | Junta 32 lingotes de qualquer metal. Segura um enquanto ainda está morninho, de luva! É a melhor parte do dia.
+
+= 2D61F0A84C3B7E12 aiden
+A &6Blast Furnace&r smelts ores and metals twice as fast as a common furnace. More time to look at the butterflies! | O &6Alto-forno&r derrete minério e metal duas vezes mais rápido que a fornalha comum. Sobra mais tempo para olhar as borboletas!
+
+= 2D61F0A84C3B7E13 aiden
+Every forge has a heart, and it's the &6Anvil&r. Put a flower next to it. It works better, I promise. | Toda forja tem um coração, e é a &6Bigorna&r. Bota uma flor do lado. Funciona melhor, eu prometo.
+
+= 2D61F0A84C3B7E14 aiden
+&6Brass&r is copper and zinc that decided to stay together. Make 16 ingots: heat both in a &6Mechanical Mixer&r over a &6Blaze Burner&r. Most of &6Create&r's finer machines ask for it. | &6Latão&r é cobre e zinco que resolveram ficar juntos. Faz 16 lingotes: aqueça os dois numa &6Batedeira Mecânica&r sobre um &6Queimador de Blaze&r. Quase toda máquina mais fina do &6Create&r pede.

@@ -63,9 +63,16 @@ check('gift to another villager does not count', first.done === 0);
 global.advanceGiftBounties(real, 'shepherd');
 check('one gift completes one contract', first.done === 1 && first.alerts === 1 && second.done === 0);
 
+// Finds of the scavenger: loot does not raise the vanilla stats, talentsScavenger.js notes it.
+var digger = makeTester({ crafted: {}, picked_up: {} }, '');
+check('scavenger: nothing found, nothing asked', !has(global.bountyObjectives(digger, {}, ['scavenging']), 'betterarcheology:vase'));
+digger.persistentData.put('pipinhaScavengerFinds', Probe.snbt('{"betterarcheology:vase":1b}'));
+check('scavenger: asks for what was found', has(global.bountyObjectives(digger, {}, ['scavenging']), 'betterarcheology:vase'));
+check('scavenger goods of the pool', global.bountyPoolItems('scavenger_objs').length > 40);
+
 // Personal orders of the villagers (townOrders.js), with the same stats, pools and sale values.
 var TIER = { rancher: 1 };
-global.professionIds = ['farmer', 'rancher', 'fisher', 'winemaker', 'cook'];
+global.professionIds = ['farmer', 'rancher', 'fisher', 'winemaker', 'cook', 'blacksmith', 'scavenger'];
 global.talentTier = function (player, id) { return TIER[id] || 0; };
 global.trades = { has: function (id) { return DATA.values[id] !== undefined; }, get: function (id) { return { value: DATA.values[id] }; } };
 global.formatPrice = String;

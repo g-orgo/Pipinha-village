@@ -182,5 +182,35 @@
     },
     "cost": 0,
     "rewards": []
+  },
+  "specialty_1": {
+    "title": {"translate": "society_skills.catador.specialty_1"},
+    "description": {"translate": "society_skills.catador.specialty_1.description"},
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:brush" } },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s specialty_catador_1",
+          "lock_command": "kubejs stages remove @s specialty_catador_1"
+        }
+      }
+    ]
+  },
+  "specialty_2": {
+    "title": {"translate": "society_skills.catador.specialty_2"},
+    "description": {"translate": "society_skills.catador.specialty_2.description"},
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "betterarcheology:unidentified_artifact" } },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s specialty_catador_2",
+          "lock_command": "kubejs stages remove @s specialty_catador_2"
+        }
+      }
+    ]
   }
 }

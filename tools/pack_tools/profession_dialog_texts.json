@@ -19,6 +19,14 @@
 		"cook": {
 			"en_us": ["Recipes only earn a profit when the ingredients are bought wisely. Mind your costs.", "A kitchen is a business with open flames. Keep it orderly, or I will hear about it."],
 			"pt_br": ["Receitas só dão lucro quando os ingredientes são comprados com sabedoria. Cuide dos custos.", "Uma cozinha é um negócio com fogo aberto. Mantenha-a organizada, ou ouvirei reclamações."]
+		},
+		"blacksmith": {
+			"en_us": ["Metal holds its value. People rarely do. It was a sensible choice.", "Weigh every bar twice. I will be weighing it a third time."],
+			"pt_br": ["Metal conserva o valor. Pessoas, raramente. Foi uma escolha sensata.", "Pese cada barra duas vezes. Eu vou pesar a terceira."]
+		},
+		"scavenger": {
+			"en_us": ["Found property must be declared. I have a form for that. It has two pages.", "You bring in old things with no invoice. It is irregular. Continue."],
+			"pt_br": ["Bens achados devem ser declarados. Tenho um formulário para isso. São duas páginas.", "Você traz coisas velhas sem nota fiscal. É irregular. Continue."]
 		}
 	},
 	"blacksmith": {
@@ -41,6 +49,14 @@
 		"cook": {
 			"en_us": ["I put a thick handle on your pan so you won't burn your fingers. I burn mine enough for two!", "Whatever you cooked today, the smell reached the forge, and I hummed all morning!"],
 			"pt_br": ["Pus um cabo grosso na sua panela para você não queimar os dedos. Eu já queimo os meus por dois!", "O cheiro do que você cozinhou hoje chegou até a forja, e eu cantarolei a manhã inteira!"]
+		},
+		"blacksmith": {
+			"en_us": ["Two hammers in one valley! I saved you the spot by the window, the light is lovely there.", "Mind your fingers at the anvil, okay? Metal goes back into shape. Fingers don't."],
+			"pt_br": ["Dois martelos no mesmo vale! Guardei para você o lugar perto da janela, a luz é linda ali.", "Cuidado com os dedos na bigorna, tá? O metal volta para a forma. O dedo, não."]
+		},
+		"scavenger": {
+			"en_us": ["You found that in a ruin? Let me clean the rust, slowly. It has waited so long already!", "Wear thick gloves when you open old chests! There could be splinters. Or a sleeping moth!"],
+			"pt_br": ["Você achou isso numa ruína? Deixa que eu limpo a ferrugem, devagar. Já esperou tanto tempo!", "Usa luva grossa para abrir baú velho! Pode ter farpa. Ou uma mariposa dormindo!"]
 		}
 	},
 	"carpenter": {
@@ -63,6 +79,14 @@
 		"cook": {
 			"en_us": ["A kitchen counter should be built for your hands, not for mine. Tell me your height.", "Good shelves keep the spices dry and the pantry tidy. Want a new one?"],
 			"pt_br": ["Uma bancada deve ser feita para as suas mãos, não para as minhas. Me diga sua altura.", "Boas prateleiras mantêm os temperos secos e a despensa organizada. Quer uma nova?"]
+		},
+		"blacksmith": {
+			"en_us": ["Good nails make a quiet house. Yours don't creak. That's the best thing I can say about a nail.", "I cut the handle, you make the head. That's a whole axe, partner."],
+			"pt_br": ["Prego bom faz casa silenciosa. Os seus não rangem. É o maior elogio que dá para fazer a um prego.", "Eu faço o cabo, você faz a lâmina. Dá um machado inteiro, parceria."]
+		},
+		"scavenger": {
+			"en_us": ["Old ruins have good beams. If you see a joint that's still tight, tell me how they did it.", "A fox showed me an old cellar once. Full of junk. You'd have loved it."],
+			"pt_br": ["Ruína antiga tem viga boa. Se achar um encaixe ainda firme, me conta como fizeram.", "Uma raposa já me mostrou um porão antigo. Cheio de tralha. Você ia adorar."]
 		}
 	},
 	"fisher": {
@@ -85,6 +109,14 @@
 		"cook": {
 			"en_us": ["Fresh catch on the grill is my favorite kind of supper. Simple and honest.", "A good fish needs very little. Salt, heat, and a little patience."],
 			"pt_br": ["Peixe fresco na brasa é meu jantar favorito. Simples e honesto.", "Um bom peixe precisa de muito pouco. Sal, calor e um pouco de paciência."]
+		},
+		"blacksmith": {
+			"en_us": ["The hook is small. The hand that makes it must be calm.", "I hear two hammers from the pier now. They keep time with the waves."],
+			"pt_br": ["O anzol é pequeno. A mão que o faz precisa de calma.", "Agora ouço dois martelos do píer. Eles seguem o ritmo das ondas."]
+		},
+		"scavenger": {
+			"en_us": ["The sea keeps what it takes. The ruins are kinder. They give things back.", "You smell of dust and old rope. It is a good smell. It has traveled."],
+			"pt_br": ["O mar guarda o que leva. As ruínas são mais gentis. Elas devolvem.", "Você tem cheiro de poeira e corda velha. É um cheiro bom. Já viajou."]
 		}
 	},
 	"librarian": {
@@ -107,6 +139,14 @@
 		"cook": {
 			"en_us": ["A recipe written down is a recipe that survives. Write yours before it fades.", "Keep your pantry labeled. I can tell you where everything is with just a glance."],
 			"pt_br": ["Uma receita anotada é uma receita que sobrevive. Escreva a sua antes que ela se perca.", "Mantenha a despensa etiquetada. Eu consigo dizer onde está cada coisa só de olhar."]
+		},
+		"blacksmith": {
+			"en_us": ["Um, could you make some small frames for my labels? Brass, if it isn't too much. I drew the sizes.", "Ah, careful with the sparks near the wool, please. I say it with affection. And a bucket of water."],
+			"pt_br": ["Hum, você faria umas moldurinhas para as minhas etiquetas? De latão, se não for pedir muito. Desenhei as medidas.", "Ah, cuidado com as faíscas perto da lã, por favor. Digo isso com carinho. E com um balde de água."]
+		},
+		"scavenger": {
+			"en_us": ["Ah, if you find a pottery sherd, note down where it was. The place is half of the story.", "Um, that chest you opened... did it have a label? No? Nobody ever labels anything."],
+			"pt_br": ["Ah, se achar um caco de cerâmica, anote onde ele estava. O lugar é metade da história.", "Hum, aquele baú que você abriu... tinha etiqueta? Não? Ninguém etiqueta nada."]
 		}
 	},
 	"market": {
@@ -129,6 +169,14 @@
 		"cook": {
 			"en_us": ["You cook, I eat, someone else washes up. Look at that, a functioning society.", "Your food almost made me open early today. Almost. Let's not exaggerate."],
 			"pt_br": ["Você cozinha, eu como, outra pessoa lava. Olha só, uma sociedade que funciona.", "Sua comida quase me fez abrir mais cedo hoje. Quase. Sem exagero."]
+		},
+		"blacksmith": {
+			"en_us": ["You hit metal for a living. In the morning. I have nothing to add, only sympathy for your neighbors.", "An anvil is the only honest critic in this valley. It says the same thing to everyone."],
+			"pt_br": ["Você bate em metal para viver. De manhã. Não tenho nada a acrescentar, só pena dos seus vizinhos.", "A bigorna é a única crítica honesta deste vale. Diz a mesma coisa para todo mundo."]
+		},
+		"scavenger": {
+			"en_us": ["You dig through other people's cupboards and call it a trade. I'm not judging. I envy the hours.", "If you find a book down there, I want it. If it's damp, I want it less."],
+			"pt_br": ["Você revira armário dos outros e chama de ofício. Não estou julgando. Invejo o horário.", "Se achar um livro lá embaixo, eu quero. Se estiver úmido, quero menos."]
 		}
 	},
 	"shepherd": {
@@ -151,6 +199,14 @@
 		"cook": {
 			"en_us": ["Cooking for others is the best way to show you care. Make something warm today.", "A little honey in the stew never hurt anybody. Your kitchen smells lovely."],
 			"pt_br": ["Cozinhar para os outros é a melhor forma de mostrar carinho. Faça algo quentinho hoje.", "Um pouco de mel no ensopado nunca fez mal a ninguém. Sua cozinha tem um cheiro gostoso."]
+		},
+		"blacksmith": {
+			"en_us": ["Could you make a little bell for my calf? She keeps wandering off, the silly thing!", "All that heat! Drink some water, and come sit with the sheep when your arms get tired."],
+			"pt_br": ["Você faz um sininho para a minha bezerra? Ela vive saindo por aí, a bobinha!", "Quanto calor nessa forja! Bebe uma água e vem sentar com as ovelhas quando o braço cansar."]
+		},
+		"scavenger": {
+			"en_us": ["Did you eat before going into those ruins? Take a snack! Take two, there could be somebody hungry in there!", "If you find a little animal hiding in an old chest, bring it to me. There's always room!"],
+			"pt_br": ["Já comeu antes de entrar nessas ruínas? Leva um lanchinho! Leva dois, pode ter alguém com fome lá dentro!", "Se achar um bichinho escondido num baú velho, traz para mim. Sempre cabe mais um!"]
 		}
 	},
 	"trader": {
@@ -173,6 +229,14 @@
 		"cook": {
 			"en_us": ["A warm meal is worth more than gold to a hungry traveler. Let's trade.", "Your recipes are worth something. Let me see if I can make them worth more."],
 			"pt_br": ["Uma refeição quente vale mais que ouro para um viajante com fome. Vamos trocar.", "Suas receitas valem alguma coisa. Deixe ver se consigo fazer elas valerem mais."]
+		},
+		"blacksmith": {
+			"en_us": ["A sword I once sold cut a mountain in half! Fine, a melon. But what a melon!", "Rule of the road: never haggle with someone holding a hammer. So go on, name your price!"],
+			"pt_br": ["Uma espada que eu vendi cortou uma montanha ao meio! Tá, um melão. Mas que melão!", "Regra da estrada: nunca pechinche com quem está segurando um martelo. Então vai, diz o seu preço!"]
+		},
+		"scavenger": {
+			"en_us": ["I know every ruin in this region! From the outside. The inside is all yours, I insist!", "One person's junk is my whole stock! Come on, show me what you dragged out of there!"],
+			"pt_br": ["Conheço todas as ruínas desta região! Por fora. O lado de dentro é todo seu, eu insisto!", "A tralha dos outros é o meu estoque inteiro! Anda, mostra o que você arrastou de lá!"]
 		}
 	},
 	"witch": {
@@ -195,6 +259,14 @@
 		"cook": {
 			"en_us": ["A recipe is just a potion people thank you for. I got the wrong job.", "I tried cooking for a guest once. The guest was a golem. He was very polite about it."],
 			"pt_br": ["Receita é só uma poção que as pessoas agradecem. Errei de profissão.", "Uma vez cozinhei para uma visita. A visita era um golem. Ele foi muito educado."]
+		},
+		"blacksmith": {
+			"en_us": ["You hit things until they change. I stir things until they change. We could discuss that. I prepared three questions.", "The metal screams when you put it in water. Does it bother you too? Nobody else mentions it."],
+			"pt_br": ["Você bate nas coisas até elas mudarem. Eu mexo nas coisas até elas mudarem. Podemos conversar sobre isso. Preparei três perguntas.", "O metal grita quando você põe na água. Incomoda você também? Ninguém mais comenta."]
+		},
+		"scavenger": {
+			"en_us": ["You find things where nobody lives. I lose things where I live. Perhaps it's the same place.", "I was told a ruin is a house without visitors. I have checked mine for cracks. Twice."],
+			"pt_br": ["Você acha coisas onde ninguém mora. Eu perco coisas onde eu moro. Talvez seja o mesmo lugar.", "Me disseram que ruína é uma casa sem visitas. Já procurei rachaduras na minha. Duas vezes."]
 		}
 	}
 }

@@ -1,0 +1,89 @@
+{
+	autofocus_id: "1375AE2ECAC8C147"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "settings_interface"
+	group: "439B0423947443D3"
+	icon: {
+		id: "minecraft:comparator"
+	}
+	id: "6D21F84A9C3B750E"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "supplementaries:flag_light_blue"
+			}
+			id: "1375AE2ECAC8C147"
+			tasks: [{
+				id: "656AD09E45594435"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "4A05E7D92B6C18F3"
+			tasks: [{
+				id: "58D13F7AC640E92B"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "simplehats:rainboworbiters"
+			}
+			id: "4F7FB7C8808AF152"
+			tasks: [{
+				id: "5268786D837BACF0"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "etched:radio"
+			}
+			id: "67486880FE3E2CCD"
+			tasks: [{
+				id: "5330CA06B1E9BEE3"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "gamediscs:gaming_console"
+			}
+			id: "6EA5618181628D34"
+			tasks: [{
+				id: "56C063A91C4834B3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6EA5618181628D34"]
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "25305BECA3C32315"
+			tasks: [{
+				id: "5F3330533AD364D1"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+	]
+}

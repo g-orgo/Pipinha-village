@@ -9,7 +9,7 @@
 	}
 	id: "7F2FF813A6AF57FE"
 	images: [ ]
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -371,6 +371,41 @@
 			}]
 			x: -3.5d
 			y: -6.5d
+		}
+		{
+			dependencies: ["73A85902CE35A43A"]
+			icon: {
+				id: "minecraft:chorus_fruit"
+			}
+			id: "25777939975C3CEE"
+			tasks: [{
+				id: "12B5F8FF7A12B850"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1E5531421815CDB3"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "3C6C8A3075250D1A"
+			rewards: [{
+				command: "puffish_skills points add @p society:parkour 1"
+				icon: {
+					id: "minecraft:feather"
+				}
+				id: "7B2BC137FA2BF215"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				id: "02AB91857638A71C"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: -3.0d
 		}
 	]
 }

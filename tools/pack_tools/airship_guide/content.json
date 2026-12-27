@@ -430,16 +430,8 @@
     }
   ],
   "autopilot": {
-    "id": "2D6B91F04C8E37A5",
     "filename": "autopilot",
-    "title": {
-      "en": "Autopilot",
-      "pt": "Piloto Automático"
-    },
-    "subtitle": {
-      "en": "Teach your boat to fly by itself",
-      "pt": "Ensine seu barco a voar sozinho"
-    },
+    "chapter": "iii__advanced_farming",
     "quests": [
       {
         "id": "007C4A4A05C279ED",

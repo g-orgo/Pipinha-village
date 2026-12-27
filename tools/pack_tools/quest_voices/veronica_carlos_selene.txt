@@ -55,7 +55,7 @@ Store your plushies in large chests instead of the system. This matters even mor
 = 766BAE4A5160FD13 veronica
 &6Refined Storage&r systems are handy, but their limited range gets in the way sometimes. I once got stuck far from base with no access at all. Don't recommend it. | Os sistemas &6Refined Storage&r são práticos, mas o alcance limitado atrapalha às vezes. Uma vez fiquei longe da base sem acesso nenhum. Não recomendo.
 The &6Dimension Card&r gives you access from anywhere once it's placed in a &6Wireless Transmitter&r. That's the trick. | O &6Cartão de Dimensão&r libera o acesso de qualquer lugar, desde que esteja num &6Transmissor sem fio&r. Esse é o truque.
-Your storage system has to stay chunk loaded for this to work. If you don't know how, see the Welcome chapter on &6Claiming Chunks&r! | Seu sistema de armazenamento precisa estar com os chunks carregados para funcionar. Se você não sabe como, veja a missão &6Reivindicando chunks&r, no capítulo Boas-vindas!
+Your storage system has to stay chunk loaded for this to work. If you don't know how, see &6Claiming Chunks&r in the &6Settings and Interface&r guide! | Seu sistema de armazenamento precisa estar com os chunks carregados para funcionar. Se você não sabe como, veja a missão &6Reivindicando chunks&r, no guia &6Ajustes e Interface&r!
 
 = 4575948F05E18615 veronica
 &6Precision Mechanisms&r are technological marvels that work as the "brain" of complex machinery. I'm not really a gear person, but this one won me over. | Os &6Mecanismos de Precisão&r são maravilhas tecnológicas que funcionam como o "cérebro" de máquinas complexas. Não sou de engrenagem, mas esse item me conquistou.

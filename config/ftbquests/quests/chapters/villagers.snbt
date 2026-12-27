@@ -97,7 +97,7 @@
 			y: 4.5d
 		}
 	]
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -523,6 +523,19 @@
 			}]
 			x: 9.5d
 			y: 7.0d
+		}
+		{
+			dependencies: ["66D159252C70D5F2"]
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "61AE28BDF887A1DF"
+			tasks: [{
+				id: "03B86281A1ECF8AA"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -0.5d
 		}
 	]
 }

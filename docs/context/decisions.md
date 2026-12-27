@@ -1776,3 +1776,21 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Limite conhecido**: cavalo com sela em área que não carrega desde esta mudança só entra na lista quando a área carregar uma vez. O último montado de saves antigos conta como selado até carregar.
 - **Textos**: dica `horse_whistle`, missão da roda do Curios e linha do menu inicial.
 - **Verificação**: jar compilado e bytecode. Não visto no jogo; logs `[HorseWhistle]`.
+
+#### 2026-12-27: paraglider e gancho no Capítulo I, estamina na árvore de Parkour (pedido do dono)
+- **Pedido**: paraglider e gancho de madeira são core para atravessar as ilhas e devem ser exigidos para sair do Capítulo I; a árvore de Parkour aumenta a estamina do paraglider como a do ParCool.
+- **Decisão**: missões "De ilha em ilha" e "Na carona do vento" no I, liberadas pelas ferramentas de pedra. As três raízes do II, que não dependiam de nada, exigem as duas. Gancho melhor que o de madeira também conta.
+- **Receita**: o gancho só existia na Guilda, por 4 sóis e pelo telefone. Ganhou receita (picareta de madeira, 4 gravetos, 2 `#c:ropes`) e o preço caiu para 1 coroa (512).
+- **Convites**: em 4 missões do II o item do convite virou opcional, para não travar quem convida o morador antes de o II abrir.
+- **Estamina**: a árvore não aumentava a do ParCool; `puffish_attributes:stamina` é a fome. Cada Deep Breath (4) dá `parcool:max_stamina` +400 e `paraglider:max_stamina` +200, 20% da base de cada mod, e mantém fome e regeneração.
+- **Verificação**: atributos conferidos no bytecode, ids e dependências, `check_shops.py`. Não visto no jogo.
+- **Reverter**: pelo git (`getting_started`, `ii__building_up_the_farm`, `parkour/definitions.json`, `addToolRecipes.js`, `guild.json`).
+
+#### 2026-12-27: livro de missões mais leve no começo (pedido do dono)
+- **Pedido**: Companheiros e Profissões junto do Welcome, o piloto automático dentro do III com a mesma estrutura, e textos do Welcome nos Guias, para aprender conforme as missões avançam.
+- **Decisão**: Welcome de 29 para 7 caixas (boas-vindas, barco, casa, vazio, moeda, mundo pacífico, JEI). Guias novos: "Vida no Vale" (12) e "Ajustes e Interface" (6). Transporte e Parkour foram para Transporte, os moradores para Moradores e a caixa Profissões para o capítulo de mesmo nome.
+- **Progressão**: as caixas de jogo abrem com a missão do tutorial que trata do assunto (enxada, primeira moeda, Haruna...); as de interface e as de pet ficam abertas desde o início.
+- **Piloto automático**: as 5 caixas ficam abaixo do III, com o mesmo desenho e ligações; `autopilot.snbt` saiu. Substitui a decisão de 2026-12-24.
+- **Progresso**: ids de missões, tarefas e recompensas são os mesmos.
+- **Verificação**: ids, dependências, posições e chaves nos dois idiomas; geradores rodados de novo. Não visto no jogo.
+- **Reverter**: pelo git, `config/ftbquests/quests`, `ftbquestlocalizer/lang` e os dois geradores.

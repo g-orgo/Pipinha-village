@@ -34,9 +34,9 @@ def check(content):
         if quest["id"] not in welcome or quest["task"] not in welcome:
             sys.exit("quest %s missing in welcome.snbt" % quest["id"])
     # The autopilot boxes live in the chapter file (position, tasks, rewards); only their texts come from here.
-    filename = content["autopilot"]["filename"]
+    filename = content["autopilot"]["chapter"]
     chapter = (guide.QUESTS / "chapters" / (filename + ".snbt")).read_text(encoding="utf-8")
-    for quest in [content["autopilot"]] + content["autopilot"]["quests"]:
+    for quest in content["autopilot"]["quests"]:
         if quest["id"] not in chapter:
             sys.exit("id %s missing in %s.snbt" % (quest["id"], filename))
 
@@ -133,7 +133,7 @@ def main():
         write_lang("ftbquests.chapter.welcome.quest%s." % welcome["id"], loc, snbt)
     autopilot = content["autopilot"]
     prefix = "ftbquests.chapter.%s." % autopilot["filename"]
-    loc, snbt = chapter_texts(prefix, autopilot)
+    loc, snbt = {lang: {} for lang in LANGS}, {}
     for quest in autopilot["quests"]:
         add_texts(prefix, quest, [], loc, snbt)
     write_lang(prefix, loc, snbt)

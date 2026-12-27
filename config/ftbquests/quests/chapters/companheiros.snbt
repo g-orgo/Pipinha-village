@@ -3,13 +3,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "companheiros"
-	group: "457DCF55318282CA"
+	group: ""
 	icon: {
 		id: "minecraft:wolf_spawn_egg"
 	}
 	id: "7F2B6A60431A9D58"
 	images: [ ]
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

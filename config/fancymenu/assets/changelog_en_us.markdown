@@ -21,7 +21,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Skybound Anchor: a block that keeps your airship level, with no rotation or fuel; sold by the Artisan and already in the Floating Islands starting boat
 + Starting boat: in Floating Islands you start on the deck of a ready-made airship, parked over the void and above the islands around it, with 20 oak wood in your inventory
 + More varied island map: massive islands with many biomes, archipelagos and wide stretches of open void, with more than 230 possible biomes and neighbours that always differ; applies to new worlds
-+ "Your Airship" and "Autopilot" chapters in the quest book: from the first takeoff to a boat that flies itself
++ "Your Airship" chapter in the quest book for the first takeoff, and the autopilot trail in chapter III for a boat that flies itself
 + /sethome and /home: mark your home on the ground or on an airship and come back to it from anywhere
 + Create Aeronautics: FTB Chunks: a claim block protects your airship and shows it on the map
 + Create: Components and Additions: brass gearbox, basin and chain drives, plus inverted clutch and gearshift
@@ -83,6 +83,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Life with your animals: staying close, riding, being followed, giving orders and interacting give Husbandry experience, and nearly all of it raises affection too
 + Every animal grows with affection: from 5 hearts on, lions, elephants and other fighters get stronger, mounts run faster, the toretoise gives up to 4 times more ore, and many animals give you effects or bring you finds on the daily petting
 + Whistle in the Curios wheel: brings your horse to where you stand, saddled ones first
++ Lighter quest book: Welcome only has the essentials, with Companions and Professions right next to it, and the rest is in the Guides, unlocked as you progress
 + Paraglider and Wooden Hook are now part of Chapter I and required to open Chapter II; the hook can be crafted, and Deep Breath, in the Parkour tree, raises the stamina of both parkour and the paraglider
 + The Curios, pet and emote (E key) wheels work the same way: hold to open, release to choose and right click to leave; in the emote one, scroll to change the page
 + The portable engine handles 8 times more load
@@ -103,4 +104,4 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 ### Thanks
 Thank you for playing Pipinha's Village! The pack is made with a lot of care, through tweaks, tests and many hours of play. To follow its development or say hi, [visit the pack developer's LinkedIn](https://www.linkedin.com/in/gabrielorgo/).
 
-Questions? Open the Welcome chapter in the quest book, the Guides are there.
+Questions? Open the quest book: the Guides are a section of their own.

@@ -4,7 +4,7 @@ Cada missão com dono é contada por um morador: retrato, nome e o texto na fala
 Fonte: `*.txt` desta pasta. Aplicar: `python3 -I tools/pack_tools/gen_quest_voices.py` (`--check` só confere).
 Rodar de novo depois de `build_pet_guide.py` ou `build_airship_guide.py`, que regravam os textos dos capítulos deles.
 
-Continuam com o narrador: Welcome, Seu Barco Voador, regras de bundle e missões de interface ou configuração.
+Continuam com o narrador: Welcome, as caixas que saíram dele para os Guias, Seu Barco Voador, regras de bundle e missões de interface ou configuração.
 
 ## Formato
 

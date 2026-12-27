@@ -8,8 +8,8 @@ and the entity tags they use), writes the tag of the mobs tamed by petting (cont
 "tame_by_petting", read by kubejs/startup_scripts/petTaming.js) and turns off the Redomesticate built-in
 item taming of those mobs, writes the Redomesticate command whitelist (every tameable mob of the
 guide minus content.json "command_exclude": an empty-hand click of the owner cycles follow, stay and
-wander), and sets the order of the Tutorial group so the chapter comes before
-"I - Getting Started" (the airship chapter, ../airship_guide, sits between them).
+wander), and sets the order of the chapters without a group (Welcome, Companions, Professions)
+and of the Tutorial group.
 Chapter texts live only in content.json: an edit made straight in the lang files is lost on the next run.
 Run from anywhere: python3 -I tools/pack_tools/pet_guide/build_pet_guide.py
 Print fresh ids for new boxes: python3 -I tools/pack_tools/pet_guide/build_pet_guide.py --new-ids 4
@@ -28,8 +28,9 @@ JS = ROOT / "kubejs/server_scripts/entities/petGuideQuests.js"
 TAMING_JS = ROOT / "kubejs/startup_scripts/petTaming.js"
 TRAITS_JS = ROOT / "kubejs/startup_scripts/petTraits.js"
 GROUP = "457DCF55318282CA"  # Tutorial
-ORDER = ["companheiros", "airship", "getting_started", "ii__building_up_the_farm", "autopilot",
-         "iii__advanced_farming", "iv__prismatic_farming", "ivi__mechanical_farming", "profissoes", "botania"]
+TOP = ["welcome", "companheiros", "profissoes"]  # no group: listed above Tutorial
+ORDER = ["airship", "getting_started", "ii__building_up_the_farm", "iii__advanced_farming",
+         "iv__prismatic_farming", "ivi__mechanical_farming", "botania"]
 COINS = {"crown": {"en": "Crowns", "pt": "Moedas de Ouro"},
          "ancient": {"en": "Ancient Coins", "pt": "Moedas Antigas"}}
 EGG_LINE = {"en": "Spawn egg: crafting table with &6{m}&r, 4 &6{c}&r, 3 Bone Blocks and an egg.",
@@ -150,7 +151,7 @@ def build(content):
     chapter = ("{\n\tautofocus_id: \"%s\"\n\tdefault_hide_dependency_lines: false\n\tdefault_quest_shape: \"\"\n"
                "\tfilename: \"%s\"\n\tgroup: \"%s\"\n\ticon: {\n\t\tid: \"%s\"\n\t}\n\tid: \"%s\"\n\timages: [ ]\n"
                "\torder_index: 0\n\tquest_links: [ ]\n\tquests: [\n%s\n\t]\n}\n"
-               % (intro["id"], ch["filename"], GROUP, ch["icon"], ch["id"], "\n".join(quests)))
+               % (intro["id"], ch["filename"], "", ch["icon"], ch["id"], "\n".join(quests)))
     # Minecraft's I18n.get runs String.format on the text: a lone % shows "Format error".
     loc = {lang: {k: v.replace("%", "%%") for k, v in loc[lang].items()} for lang in loc}
     return chapter, snbt_lang, loc
@@ -327,7 +328,7 @@ def write_commands(content):
 
 def set_order():
     changed = []
-    for index, name in enumerate(ORDER):
+    for index, name in [*enumerate(TOP), *enumerate(ORDER)]:
         path = QUESTS / "chapters" / (name + ".snbt")
         if not path.exists():
             continue

@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "profissoes"
-	group: "457DCF55318282CA"
+	group: ""
 	icon: {
 		id: "vinery:straw_hat"
 	}
 	id: "08FC159E7158BF7A"
 	images: [ ]
-	order_index: 8
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -720,6 +720,19 @@
 			}]
 			x: 9.5d
 			y: -4.5d
+		}
+		{
+			dependencies: ["0056C1BBCA79C58A"]
+			icon: {
+				id: "vinery:straw_hat"
+			}
+			id: "4E6A1C2B9D3F5A07"
+			tasks: [{
+				id: "4E6A1C2B9D3F5A08"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 2.5d
 		}
 	]
 }

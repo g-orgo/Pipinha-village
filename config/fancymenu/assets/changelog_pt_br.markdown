@@ -21,7 +21,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Âncora Celeste: um bloco que mantém o dirigível nivelado, sem gastar rotação nem combustível; vende na Artesã e já vem no barco inicial das Ilhas Flutuantes
 + Barco inicial: em Ilhas Flutuantes você começa no convés de um barco voador pronto, parado sobre o vazio e acima das ilhas em volta, com 20 madeiras de carvalho na mochila
 + Mapa de ilhas mais variado: ilhas massivas com vários biomas, arquipélagos e grandes extensões de vazio, com mais de 230 biomas possíveis e vizinhas sempre diferentes; vale em mundo novo
-+ Capítulos "Seu Barco Voador" e "Piloto Automático" no livro de missões: da primeira decolagem ao barco que voa sozinho
++ Capítulo "Seu Barco Voador" no livro de missões para a primeira decolagem, e a trilha do piloto automático no capítulo III para o barco que voa sozinho
 + /sethome e /home: marque sua casa no chão ou em cima de um barco voador e volte para ela de qualquer lugar
 + Create Aeronautics: FTB Chunks: um bloco de claim protege o seu dirigível e o mostra no mapa
 + Create: Components and Additions: caixa de engrenagens, bacia e correntes de latão, com embreagem e inversor invertidos
@@ -83,6 +83,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Convivência com os bichos: ficar perto, cavalgar, ser seguido, dar ordens e interagir rendem experiência de Husbandry, e quase tudo isso também aumenta o afeto
 + Todo animal evolui com o afeto: a partir de 5 corações, leões, elefantes e outros bichos de briga ficam mais fortes, montarias correm mais, a pedraruga rende até 4 vezes mais minério e muitos bichos te dão efeitos ou trazem achados no carinho do dia
 + Assobio na roda do Curios: traz o seu cavalo até onde você está, com prioridade para os que estão com sela
++ Livro de missões mais leve: Boas-vindas só tem o essencial, com Companheiros e Profissões logo ao lado, e o resto fica nos Guias, liberado conforme você avança
 + Paraglider e Gancho de Madeira agora fazem parte do Capítulo I e são exigidos para abrir o Capítulo II; o gancho tem receita, e Deep Breath, na árvore de Parkour, aumenta a estamina do parkour e do paraglider
 + Rodas do Curios, dos animais e de emotes (tecla E) funcionam igual: segure para abrir, solte para escolher e clique com o direito para sair; na de emotes, role o mouse para trocar de página
 + O motor portátil aguenta 8 vezes mais carga
@@ -103,4 +104,4 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 ### Agradecimentos
 Obrigado por jogar a Vila da Pipinha! O pack é desenvolvido com muito carinho, entre ajustes, testes e muitas horas de jogo. Se quiser acompanhar o desenvolvimento ou mandar um oi, [visite o LinkedIn de quem faz o pack](https://www.linkedin.com/in/gabrielorgo/).
 
-Dúvidas? Abra o capítulo Welcome no livro de missões, os Guias estão lá.
+Dúvidas? Abra o livro de missões: os Guias têm uma seção só deles.

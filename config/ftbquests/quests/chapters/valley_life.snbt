@@ -1,0 +1,198 @@
+{
+	autofocus_id: "7A7B131D229E5279"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "valley_life"
+	group: "439B0423947443D3"
+	icon: {
+		id: "sereneseasons:calendar"
+	}
+	id: "4B8E17C3F05A6D92"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3862A7D1A471A215"]
+			icon: {
+				id: "solonion:food_book"
+			}
+			id: "7A7B131D229E5279"
+			rewards: [{
+				id: "7564618DEEDF5B88"
+				item: {
+					count: 1
+					id: "solonion:food_book"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1751982CCE09E023"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7A7B131D229E5279"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "6CB695EFC40CBAFC"
+			rewards: [
+				{
+					id: "335BF8F5FEC3356E"
+					item: {
+						count: 1
+						id: "farm_and_charm:potato_with_roast_meat"
+					}
+					type: "item"
+				}
+				{
+					command: "puffish_skills points add @p society:culinaria 1"
+					icon: {
+						id: "farmersdelight:cooking_pot"
+					}
+					id: "6857839BDA7BA0B1"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "464C7A8C47E8791F"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["73A85902CE35A43A"]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "41956D4BCC48C7B0"
+			tasks: [{
+				id: "36CB36D030D7F67B"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["472F40ECF199DD42"]
+			icon: {
+				id: "refurbished_furniture:computer"
+			}
+			id: "18490F31FFAB134E"
+			tasks: [{
+				id: "7A3A17A854FF5FAB"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["18490F31FFAB134E"]
+			icon: {
+				id: "minecraft:water_bucket"
+			}
+			id: "63DFF7FEBC553219"
+			tasks: [{
+				id: "252348AEE006A1CE"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["63DFF7FEBC553219"]
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "2B46C775C4DFF807"
+			tasks: [{
+				id: "53CF1BDCF0F70286"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1E5531421815CDB3"]
+			icon: {
+				id: "minecraft:leather_chestplate"
+			}
+			id: "68F93F0E30C84F4A"
+			tasks: [{
+				id: "6914A9FC555FA1DC"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["429FEBEC239B975F"]
+			icon: {
+				id: "minecraft:fishing_rod"
+			}
+			id: "11BB3F9D5230722D"
+			tasks: [{
+				id: "7E1C15ECA8C21A8F"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "2C7A51E8D04B9F36"
+			tasks: [{
+				id: "19E4B7305FA86CD2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2C7A51E8D04B9F36"]
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "5D83F6A21C70BE49"
+			tasks: [{
+				id: "3A60D9C8E715F24B"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5D83F6A21C70BE49"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "6E19C4B75A3D8F02"
+			tasks: [{
+				id: "47B2E05D9C681FA3"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5D83F6A21C70BE49"]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "31F8A06D4E92C75B"
+			tasks: [{
+				id: "72C5D41B8E03A69F"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+	]
+}

@@ -85,6 +85,13 @@ ordering="AFTER"
 side="BOTH"
 
 [[dependencies.pipinha_skybound]]
+modId="paraglider"
+type="optional"
+versionRange="[21.1.5,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.pipinha_skybound]]
 modId="rehooked"
 type="optional"
 versionRange="[1.9.4,)"

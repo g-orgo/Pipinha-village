@@ -1,7 +1,7 @@
 #!/bin/sh
 # Builds pipinha_skybound-1.0.0.jar inside a detached JDK 21 container (no local JDK needed)
 # and copies it to the instance mods folder. Usage: sh build.sh
-# Compiles against the NeoForge, Minecraft client, Sable, Create, Create Aeronautics, ParCool, ReHooked, Distant Horizons, Easy NPC, Punchy Moves, ServerCore, Serene Seasons, GlitchCore, Legendary Survival Overhaul and Falling Trees jars (mods/), so rebuild after updating them.
+# Compiles against the NeoForge, Minecraft client, Sable, Create, Create Aeronautics, ParCool, Paraglider, ReHooked, Distant Horizons, Easy NPC, Punchy Moves, ServerCore, Serene Seasons, GlitchCore, Legendary Survival Overhaul and Falling Trees jars (mods/), so rebuild after updating them.
 set -eu
 
 MOD_NAME=pipinha_skybound
@@ -40,6 +40,7 @@ mkdir -p /src/out/nested
 (cd /src/out/nested && jar xf /opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.jar META-INF/jarjar/mixinextras-neoforge-0.5.5.jar)
 CP=$CP:/mods/create-1.21.1-6.0.10.jar
 CP=$CP:/mods/ParCool-1.21.1-4.0.2.0.jar
+CP=$CP:/mods/Paraglider-neoforge-21.1.5.jar
 CP=$CP:/mods/rehooked-1.9.4-1.21.1.jar
 # The jar may be turned off in the pack (.jar.disabled); javac needs the plain name.
 cp /mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar* /src/out/nested/dh.jar

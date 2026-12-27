@@ -84,10 +84,11 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Every animal grows with affection: from 5 hearts on, lions, elephants and other fighters get stronger, mounts run faster, the toretoise gives up to 4 times more ore, and many animals give you effects or bring you finds on the daily petting
 + Whistle in the Curios wheel: brings your horse to where you stand, saddled ones first
 + Lighter quest book: Welcome only has the essentials, with Companions and Professions right next to it, and the rest is in the Guides, unlocked as you progress
-+ Paraglider and Wooden Hook are now part of Chapter I and required to open Chapter II; the hook can be crafted, and Deep Breath, in the Parkour tree, raises the stamina of both parkour and the paraglider
++ Paraglider and Wooden Hook are now part of Chapter I and required to open Chapter II; and the hook can be crafted
++ Parkour and the paraglider now share a single stamina bar; the Stamina skill, in the Parkour tree, and Stamina Vessels make it bigger
 + The only grappling hooks are now the ones worn in the Curios slot, from wood to the best: the hooks from ParCool and Critters and Companions are gone from recipes and shops
 + The hook now grabs flying boats and anything else built with physics, pulls you in and follows the movement; this used to freeze the game
-+ New skill in the Parkour tree: High Jump, after Fast Feet IV, is bought once and lets you jump 3 blocks high
++ New skill in the Parkour tree: High Jump, after Fast Feet IV, is bought once and lets you jump 2 blocks high, or 3 with a charged jump
 + The Curios, pet and emote (E key) wheels work the same way: hold to open, release to choose and right click to leave; in the emote one, scroll to change the page
 + The portable engine handles 8 times more load
 + Some key binds were renamed (ParCool, Refined Storage, Relics and Punchy): set them again in Controls if needed

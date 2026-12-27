@@ -20,10 +20,10 @@ const VAULT_ACTION = Java.loadClass("com.alrex.parcool.common.action.impl.Vault"
 const EVENT_PRIORITY = Java.loadClass("net.neoforged.bus.api.EventPriority");
 const LIVING_FALL_EVENT = Java.loadClass("net.neoforged.neoforge.event.entity.living.LivingFallEvent");
 const MIN_FALL_DISTANCE = 3.0;
-// The High Jump skill (parkour tree) lands from 3.12 blocks on flat ground, so a plain jump
-// would roll. Players with it only roll on falls longer than their own jump.
+// The High Jump skill (parkour tree) lands from 3.2 blocks on flat ground after a charged jump,
+// which would roll. Players with it only roll on falls longer than their own jump.
 const HIGH_JUMP_MIN_FALL_DISTANCE = 3.5;
-const HIGH_JUMP_STRENGTH = 0.6;
+const HIGH_JUMP_STRENGTH = 0.5;
 const BREAKFALL_ATTRIBUTES = Java.loadClass("net.minecraft.world.entity.ai.attributes.Attributes");
 // Diagnostic log of each landing decision. Turn off only after the owner confirms in game.
 const BREAKFALL_GUARD_DEBUG = true;

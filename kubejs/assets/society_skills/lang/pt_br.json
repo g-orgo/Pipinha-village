@@ -50,9 +50,13 @@
   "society_skills.mining.industrial_miner": "Minerador Industrial",
   "society_skills.mining.industrial_miner.description": "Minérios processados pelo Create (triturados, pepitas, lingotes e blocos de ferro, ouro, cobre e zinco) vendem por +25%%.",
   "society_skills.book_mirror.extra": "Aprendido com um livro.",
-  "society_skills.parkour.deep_breath_1.description": "+20%% de estamina no parkour e no paraglider, fome mais lenta e +25%% de regeneração natural",
-  "society_skills.parkour.deep_breath_2.description": "+20%% de estamina no parkour e no paraglider, fome mais lenta e +25%% de regeneração natural",
-  "society_skills.parkour.deep_breath_3.description": "+20%% de estamina no parkour e no paraglider, fome mais lenta e +25%% de regeneração natural",
-  "society_skills.parkour.deep_breath_4.description": "+20%% de estamina no parkour e no paraglider, fome mais lenta e +25%% de regeneração natural",
-  "society_skills.parkour.high_jump.description": "Pule 3 blocos de altura e leve 2 blocos a menos de dano de queda"
+  "society_skills.parkour.deep_breath_1": "Estamina I",
+  "society_skills.parkour.deep_breath_1.description": "+20%% de estamina. O parkour e o paraglider gastam a mesma barra.",
+  "society_skills.parkour.deep_breath_2": "Estamina II",
+  "society_skills.parkour.deep_breath_2.description": "+20%% de estamina. O parkour e o paraglider gastam a mesma barra.",
+  "society_skills.parkour.deep_breath_3": "Estamina III",
+  "society_skills.parkour.deep_breath_3.description": "+20%% de estamina. O parkour e o paraglider gastam a mesma barra.",
+  "society_skills.parkour.deep_breath_4": "Estamina IV",
+  "society_skills.parkour.deep_breath_4.description": "+20%% de estamina. O parkour e o paraglider gastam a mesma barra.",
+  "society_skills.parkour.high_jump.description": "Pule 2 blocos de altura, ou 3 com o pulo carregado, e leve 2 blocos a menos de dano de queda"
 }

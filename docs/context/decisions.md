@@ -1827,3 +1827,18 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Limite**: com ganchos em contraptions diferentes, ou um nela e outro no chão, o jogador só é puxado para o meio, sem ser carregado.
 - **Verificação**: causa lida no `latest.log` de 02:41; build; os 4 mixins aplicados às 5 classes do ReHooked com o Mixin 0.8.7 e verificador de bytecode. Não visto no jogo; o log `[shipHook]` marca cada gancho preso.
 - **Reverter**: tirar o bloco `[[mixins]]` do `pipinha_skybound.hook.mixins.json` no `neoforge.mods.toml` do mod e recompilar (o travamento volta).
+
+#### 2026-12-27: uma barra de estamina só, a do ParCool (pedido do dono)
+- **Pedido**: o dono não achava a linha de estamina na árvore de Parkour. Ela deve ser só da estamina do ParCool, que vira a fonte do paraglider.
+- **Causa**: a linha existia e carregava, mas se chamava "Deep Breath", tinha ícone de saturação e misturava fome e regeneração.
+- **Skill**: virou "Stamina I a IV" ("Estamina" em pt-BR), com o raio da barra como ícone. Cada nível dá só `parcool:parcool.max_stamina` +400 (20%). Os ids `deep_breath_*` ficam, para não perder o progresso.
+- **Paraglider** (`pipinha_skybound`, pacote `stamina`): plugin da API do paraglider (`@ParagliderPlugin`) que lê e gasta a barra do ParCool; a roda verde some. A barra real vive no cliente do dono, então o gasto é lá e o servidor só lê a cópia. 1 de estamina do paraglider vale 2 do ParCool, e uma barra cheia plana o mesmo tempo de antes (cerca de 17 s).
+- **Stamina Vessels**: aumentam a barra única, 400 cada. Elixir Energizing recupera a barra; o Enduring dá uma reserva só para planar, gasta antes da barra e perdida ao sair do mundo.
+- **Efeito**: esgotar a barra, planando ou no parkour, aplica a exaustão do paraglider (30% mais lento, fecha a elytra) até encher.
+- **Verificação**: APIs lidas no código descompilado dos dois mods, jar compilado, JSON validado. Não visto no jogo; o log `[sharedStamina]` marca a primeira vez que o paraglider gasta a barra.
+- **Reverter**: pelo git e recompilar.
+
+#### 2026-12-27: High Jump com 2 blocos, 3 no pulo carregado (pedido do dono)
+- **Decisão**: `jump_strength` +0,13 em vez de +0,28 (0,55 = 2,03 blocos). O pulo carregado do ParCool soma 0,16 e chega a 3,2. Substitui os 3 blocos no pulo normal.
+- **Junto**: a skill passa a ser reconhecida por `jump_strength` a partir de 0,5 no XP de queda (agora sem XP até 3,3 blocos) e em `parcoolBreakfallGuard.js`.
+- **Verificação**: altura calculada com a física do vanilla. Não visto no jogo.

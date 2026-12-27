@@ -3,6 +3,7 @@ package com.pipinha.skybound;
 import com.pipinha.skybound.kinetic.ContraptionStress;
 import com.pipinha.skybound.npc.NpcsAboard;
 import com.pipinha.skybound.npc.client.NpcAvatar;
+import com.pipinha.skybound.stamina.VesselStamina;
 import com.pipinha.skybound.voidfog.VoidFogConfig;
 import java.util.function.Supplier;
 import net.minecraft.core.registries.Registries;
@@ -57,6 +58,9 @@ public class PipinhaSkybound {
             if (FMLEnvironment.dist.isClient()) {
                 NpcAvatar.init();
             }
+        }
+        if (ModList.get().isLoaded("parcool") && ModList.get().isLoaded("paraglider")) {
+            VesselStamina.init();
         }
         container.registerConfig(ModConfig.Type.COMMON, SkyboundConfig.SPEC);
         if (FMLEnvironment.dist.isClient()) {

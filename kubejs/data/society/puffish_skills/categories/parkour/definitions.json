@@ -195,9 +195,9 @@
     "title": {"translate": "society_skills.parkour.deep_breath_1"},
     "description": {"translate": "society_skills.parkour.deep_breath_1.description"},
     "icon": {
-      "type": "effect",
+      "type": "texture",
       "data": {
-        "effect": "minecraft:saturation"
+        "texture": "society:textures/gui/skills/stamina.png"
       }
     },
     "rewards": [
@@ -207,30 +207,6 @@
           "attribute": "parcool:parcool.max_stamina",
           "value": 400,
           "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "paraglider:max_stamina",
-          "value": 200,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "puffish_attributes:stamina",
-          "value": 1,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "puffish_attributes:natural_regeneration",
-          "value": 0.25,
-          "operation": "multiply_base"
         }
       }
     ]
@@ -239,9 +215,9 @@
     "title": {"translate": "society_skills.parkour.deep_breath_2"},
     "description": {"translate": "society_skills.parkour.deep_breath_2.description"},
     "icon": {
-      "type": "effect",
+      "type": "texture",
       "data": {
-        "effect": "minecraft:saturation"
+        "texture": "society:textures/gui/skills/stamina.png"
       }
     },
     "rewards": [
@@ -251,30 +227,6 @@
           "attribute": "parcool:parcool.max_stamina",
           "value": 400,
           "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "paraglider:max_stamina",
-          "value": 200,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "puffish_attributes:stamina",
-          "value": 1,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "puffish_attributes:natural_regeneration",
-          "value": 0.25,
-          "operation": "multiply_base"
         }
       }
     ]
@@ -283,9 +235,9 @@
     "title": {"translate": "society_skills.parkour.deep_breath_3"},
     "description": {"translate": "society_skills.parkour.deep_breath_3.description"},
     "icon": {
-      "type": "effect",
+      "type": "texture",
       "data": {
-        "effect": "minecraft:saturation"
+        "texture": "society:textures/gui/skills/stamina.png"
       }
     },
     "rewards": [
@@ -295,30 +247,6 @@
           "attribute": "parcool:parcool.max_stamina",
           "value": 400,
           "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "paraglider:max_stamina",
-          "value": 200,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "puffish_attributes:stamina",
-          "value": 1,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "puffish_attributes:natural_regeneration",
-          "value": 0.25,
-          "operation": "multiply_base"
         }
       }
     ]
@@ -333,9 +261,9 @@
       }
     },
     "icon": {
-      "type": "effect",
+      "type": "texture",
       "data": {
-        "effect": "minecraft:saturation"
+        "texture": "society:textures/gui/skills/stamina.png"
       }
     },
     "rewards": [
@@ -345,30 +273,6 @@
           "attribute": "parcool:parcool.max_stamina",
           "value": 400,
           "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "paraglider:max_stamina",
-          "value": 200,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "puffish_attributes:stamina",
-          "value": 1,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "puffish_attributes:natural_regeneration",
-          "value": 0.25,
-          "operation": "multiply_base"
         }
       }
     ]
@@ -393,7 +297,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "minecraft:generic.jump_strength",
-          "value": 0.28,
+          "value": 0.13,
           "operation": "addition"
         }
       },

@@ -1378,6 +1378,17 @@
 	]
 	quest.2F304AC4BE932E53.quest_subtitle: "{ftbquests.chapter.profissoes.quest2F304AC4BE932E53.subtitle}"
 	quest.2F304AC4BE932E53.title: "{ftbquests.chapter.profissoes.quest2F304AC4BE932E53.title}"
+	quest.2F61A7C4D90B3E58.quest_desc: [
+		"{image:dialog:textures/portraits/blacksmith.png width:64 height:64 align:left}"
+		"&6&lAiden&r"
+		""
+		"{ftbquests.chapter.getting_started.quest2F61A7C4D90B3E58.description1}"
+		""
+		"{ftbquests.chapter.getting_started.quest2F61A7C4D90B3E58.description2}"
+		""
+		"{ftbquests.chapter.getting_started.quest2F61A7C4D90B3E58.description3}"
+	]
+	quest.2F61A7C4D90B3E58.title: "{ftbquests.chapter.getting_started.quest2F61A7C4D90B3E58.title}"
 	quest.2F83B8F22344FAD7.quest_desc: [
 		"{image:dialog:textures/portraits/trader.png width:64 height:64 align:left}"
 		"&6&lCarlos&r"
@@ -2096,6 +2107,7 @@
 	]
 	quest.2C0B9E41D7A35F16.title: "{ftbquests.chapter.armor_weapons__tools.quest2C0B9E41D7A35F16.title}"
 	task.092E97BB32A1B35A.title: "{ftbquests.chapter.getting_started.quest1A4FD076999BF29F.task.invited_banker.title}"
+	task.31B84E6A0C97D25F.title: "{ftbquests.chapter.getting_started.quest2F61A7C4D90B3E58.task.31B84E6A0C97D25F.title}"
 	task.3712B360BE64B07A.title: "{ftbquests.chapter.getting_started.quest1A4FD076999BF29F.task.invited_blacksmith.title}"
 	task.3D1CAF52E8B46027.title: "{ftbquests.chapter.armor_weapons__tools.quest2C0B9E41D7A35F16.task.title}"
 	quest.44256671D7500BEA.quest_desc: [
@@ -2998,6 +3010,17 @@
 	]
 	quest.5A369FC904BCF5EE.quest_subtitle: "{ftbquests.chapter.iv__prismatic_farming.quest5A369FC904BCF5EE.subtitle}"
 	quest.5A369FC904BCF5EE.title: "{ftbquests.chapter.iv__prismatic_farming.quest5A369FC904BCF5EE.title}"
+	quest.5A3C91E07D264BF8.quest_desc: [
+		"{image:dialog:textures/portraits/carpenter.png width:64 height:64 align:left}"
+		"&6&lAce&r"
+		""
+		"{ftbquests.chapter.getting_started.quest5A3C91E07D264BF8.description1}"
+		""
+		"{ftbquests.chapter.getting_started.quest5A3C91E07D264BF8.description2}"
+		""
+		"{ftbquests.chapter.getting_started.quest5A3C91E07D264BF8.description3}"
+	]
+	quest.5A3C91E07D264BF8.title: "{ftbquests.chapter.getting_started.quest5A3C91E07D264BF8.title}"
 	quest.5A9808F763A6B9F8.quest_desc: [
 		"{image:dialog:textures/portraits/blacksmith.png width:64 height:64 align:left}"
 		"&6&lAiden&r"
@@ -4414,6 +4437,7 @@
 	task.64723DD811BD1C1F.title: "{ftbquests.chapter.ii__building_up_the_farm.quest62129A6009E60E0F.task.7237915549357644831.title}"
 	task.64A0EB754F93BA1D.title: "{ftbquests.chapter.ii__building_up_the_farm.quest2C3FD9E2DA520620.task.7251054289145281053.title}"
 	task.64BDD9087ECA22C2.title: "{ftbquests.chapter.ivi__mechanical_farming.questF8E0141BDC23F7B.task.7259196804901249730.title}"
+	task.64D70F3B95A2C81E.title: "{ftbquests.chapter.getting_started.quest5A3C91E07D264BF8.task.64D70F3B95A2C81E.title}"
 	task.652F7B6F053D1586.title: "{ftbquests.chapter.armor_weapons__tools.quest6FDA9C1E5D681CDA.task.7291182038495597958.title}"
 	task.6551044FA6624200.title: "{ftbquests.chapter.profissoes.quest067A0D952D78E540.task.D07DB6FF86DC8516.title}"
 	task.656AD09E45594435.title: "{ftbquests.chapter.welcome.quest1375AE2ECAC8C147.task.7307882723548939317.title}"

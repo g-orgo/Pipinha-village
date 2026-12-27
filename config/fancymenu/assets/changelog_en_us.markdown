@@ -83,6 +83,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Life with your animals: staying close, riding, being followed, giving orders and interacting give Husbandry experience, and nearly all of it raises affection too
 + Every animal grows with affection: from 5 hearts on, lions, elephants and other fighters get stronger, mounts run faster, the toretoise gives up to 4 times more ore, and many animals give you effects or bring you finds on the daily petting
 + Whistle in the Curios wheel: brings your horse to where you stand, saddled ones first
++ Paraglider and Wooden Hook are now part of Chapter I and required to open Chapter II; the hook can be crafted, and Deep Breath, in the Parkour tree, raises the stamina of both parkour and the paraglider
 + The Curios, pet and emote (E key) wheels work the same way: hold to open, release to choose and right click to leave; in the emote one, scroll to change the page
 + The portable engine handles 8 times more load
 + Some key binds were renamed (ParCool, Refined Storage, Relics and Punchy): set them again in Controls if needed

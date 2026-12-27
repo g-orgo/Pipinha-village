@@ -111,10 +111,10 @@
         "count": 1
       },
       "request": {
-        "id": "numismatics:sun",
-        "count": 4
+        "id": "numismatics:crown",
+        "count": 1
       },
-      "numismatics_cost": 16384,
+      "numismatics_cost": 512,
       "trade_id": "guild_wood_hook"
     },
     {

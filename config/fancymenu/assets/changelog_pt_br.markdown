@@ -83,6 +83,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Convivência com os bichos: ficar perto, cavalgar, ser seguido, dar ordens e interagir rendem experiência de Husbandry, e quase tudo isso também aumenta o afeto
 + Todo animal evolui com o afeto: a partir de 5 corações, leões, elefantes e outros bichos de briga ficam mais fortes, montarias correm mais, a pedraruga rende até 4 vezes mais minério e muitos bichos te dão efeitos ou trazem achados no carinho do dia
 + Assobio na roda do Curios: traz o seu cavalo até onde você está, com prioridade para os que estão com sela
++ Paraglider e Gancho de Madeira agora fazem parte do Capítulo I e são exigidos para abrir o Capítulo II; o gancho tem receita, e Deep Breath, na árvore de Parkour, aumenta a estamina do parkour e do paraglider
 + Rodas do Curios, dos animais e de emotes (tecla E) funcionam igual: segure para abrir, solte para escolher e clique com o direito para sair; na de emotes, role o mouse para trocar de página
 + O motor portátil aguenta 8 vezes mais carga
 + Alguns atalhos mudaram de nome (ParCool, Refined Storage, Relics e Punchy): refaça no menu de controles se precisar

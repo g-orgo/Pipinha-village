@@ -190,7 +190,7 @@ A &6Pickarangs&r mines at range and brings the drops straight back to you. It ha
 
 = 10C0B87E2EA1C8A5 aiden
 Stuck in a ditch? &6Hooks&r get you out fast, and they climb tall mountains too. Keep them in your curio slot and press the hotkey to use them. | Preso num buraco? &6Ganchos&r tiram você de lá rápido, e ainda sobem montanhas altas. Deixa no slot de curio e aperta a tecla para usar.
-You can buy one from the &6Guild&r. Don't say I didn't tell you. | Você pode comprar um na &6Guilda&r. Não diz que eu não avisei.
+You can craft one, or buy it from the &6Guild&r. Don't say I didn't tell you. | Você pode fabricar um ou comprar na &6Guilda&r. Não diz que eu não avisei.
 
 = 2447ECC5ACB657A7 aiden
 The &6Dragontooth Axe&r only answers to someone with the &6Dragonslayer&r skill from the Adventurer skill tree. | O &6Dragontooth Axe&r só obedece a quem tem a habilidade &6Dragonslayer&r da árvore de habilidades do Aventureiro.
@@ -431,3 +431,12 @@ You finished the Crafts Room. Good work, and I don't say that often. The magnifi
 Use it and it takes you to your bed or spawn, as long as that's within the mirror's range. | Use e ele leva você até a sua cama ou o spawn, desde que esteja no alcance do espelho.
 &6Relic Experience&r upgrades the range. I still walk home, but the mirror looks nice on the wall. | A &6Experiência de Relíquia&r aumenta o alcance. Eu ainda volto para casa a pé, mas o espelho fica bonito na parede.
 
+= 2F61A7C4D90B3E58 aiden
+Around here the ground ends all of a sudden, and the next island is right over there. A &6Wooden Hook&r gets you across, and out of any hole too. | Por aqui o chão acaba de repente, e a próxima ilha está logo ali. Um &6Gancho de Madeira&r leva você até lá, e tira de qualquer buraco também.
+Craft one with a &6Wooden Pickaxe&r, sticks and &6Rope&r, or buy it ready at the &6Guild&r. It reaches 16 blocks, and later you upgrade it at the &6Smithing Table&r. | Faça um com uma &6Picareta de Madeira&r, gravetos e &6Corda&r, ou compre pronto na &6Guilda&r. Ele alcança 16 blocos, e depois você melhora na &6Mesa de Ferraria&r.
+Once it counts here, wear it in the &6Hook&r slot of your curios. &6Mouse 4&r fires and &6Space&r lets go. You need it and the &6Paraglider&r to open &6Chapter II&r. | Depois que contar aqui, use no slot de &6Gancho&r dos curios. &6Mouse 4&r dispara e &6Espaço&r solta. Ele e o &6Paraglider&r são exigidos para abrir o &6Capítulo II&r.
+
+= 5A3C91E07D264BF8 ace
+Building a bridge to every island takes a lifetime, partner. A &6Paraglider&r is some sticks and leather, and it does the job today. | Fazer ponte para cada ilha leva uma vida, parceria. Um &6Paraglider&r é graveto e couro, e resolve hoje.
+Hold it in your hand while falling and it opens by itself. Jump from somewhere high and you land on the island next door. | Segure na mão durante a queda e ele abre sozinho. Pule de um lugar alto e você pousa na ilha do lado.
+Keep an eye on the stamina wheel: when it empties, down you go. &6Deep Breath&r, in the &6Parkour&r tree, makes it last longer. | Fique de olho na roda de estamina: quando ela esvazia, você cai. &6Deep Breath&r, na árvore de &6Parkour&r, faz ela durar mais.

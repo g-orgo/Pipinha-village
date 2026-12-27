@@ -251,6 +251,12 @@ ServerEvents.recipes((e) => {
     "minecraft:iron_ingot"
   );
   upgradeTool("watering_can", "dew_drop_watering_cans");
+  // The wooden hook is required in quest chapter I, so it is craftable (the mod's own recipe uses the removed wood_chain).
+  e.shaped("rehooked:wood_hook", ["WWP", " RW", "R W"], {
+    W: "#c:rods/wooden",
+    P: "minecraft:wooden_pickaxe",
+    R: "#c:ropes",
+  }).id("society:tools/rehooked_wood_hook");
   // Rehooked grappling hooks upgrade at the smithing table like the other tools.
   // The mod's crafting recipes (and the old coin-gated overrides) are removed by id in removeRecipes.js.
   [

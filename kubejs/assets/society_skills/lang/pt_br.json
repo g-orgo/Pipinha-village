@@ -49,5 +49,9 @@
   "society_skills.catador.keen_nose_2.description": "Ao abrir um baú de loot pela primeira vez, §e50%%§7 de chance de o item mais valioso dele vir em dobro.",
   "society_skills.mining.industrial_miner": "Minerador Industrial",
   "society_skills.mining.industrial_miner.description": "Minérios processados pelo Create (triturados, pepitas, lingotes e blocos de ferro, ouro, cobre e zinco) vendem por +25%%.",
-  "society_skills.book_mirror.extra": "Aprendido com um livro."
+  "society_skills.book_mirror.extra": "Aprendido com um livro.",
+  "society_skills.parkour.deep_breath_1.description": "+20%% de estamina no parkour e no paraglider, fome mais lenta e +25%% de regeneração natural",
+  "society_skills.parkour.deep_breath_2.description": "+20%% de estamina no parkour e no paraglider, fome mais lenta e +25%% de regeneração natural",
+  "society_skills.parkour.deep_breath_3.description": "+20%% de estamina no parkour e no paraglider, fome mais lenta e +25%% de regeneração natural",
+  "society_skills.parkour.deep_breath_4.description": "+20%% de estamina no parkour e no paraglider, fome mais lenta e +25%% de regeneração natural"
 }

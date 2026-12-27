@@ -27,10 +27,11 @@ import org.slf4j.Logger;
  * image and void_smoke_blend brings it to the screen.
  */
 final class VoidSmoke {
-    /** Highest Y of the smoke. Islands have their surface from 60 up. */
-    private static final double TOP = 52.0;
-    /** The smoke stays at least this many blocks below the eyes. */
-    private static final double BELOW_PLAYER = 12.0;
+    /** Height that stands for the rim of an island where no island is known. */
+    private static final float OPEN_RIM = 64.0F;
+    /** How far the smoke goes above the rims, and below them before it is all the same. */
+    private static final float ABOVE_RIMS = 36.0F;
+    private static final float BELOW_RIMS = 130.0F;
     // Blocks per tile of the noise, the same numbers of void_smoke.fsh, and the wind of each layer in blocks per second.
     private static final double BROAD = 1450.0;
     private static final double CURL = 330.0;
@@ -39,11 +40,11 @@ final class VoidSmoke {
     private static final Vec3 CURL_WIND = new Vec3(1.6, -0.35, 0.7);
     private static final Vec3 WISP_WIND = new Vec3(2.1, -0.9, 0.4);
 
-    private static final Vector3f DAY_LIGHT = new Vector3f(0.95F, 0.97F, 1.0F);
-    private static final Vector3f DAY_SHADE = new Vector3f(0.47F, 0.57F, 0.74F);
-    private static final Vector3f DUSK_LIGHT = new Vector3f(1.0F, 0.70F, 0.50F);
-    private static final Vector3f DUSK_SHADE = new Vector3f(0.33F, 0.29F, 0.43F);
-    private static final Vector3f NIGHT_LIGHT = new Vector3f(0.20F, 0.25F, 0.38F);
+    private static final Vector3f DAY_LIGHT = new Vector3f(0.81F, 0.84F, 0.89F);
+    private static final Vector3f DAY_SHADE = new Vector3f(0.45F, 0.52F, 0.64F);
+    private static final Vector3f DUSK_LIGHT = new Vector3f(0.84F, 0.61F, 0.47F);
+    private static final Vector3f DUSK_SHADE = new Vector3f(0.32F, 0.28F, 0.39F);
+    private static final Vector3f NIGHT_LIGHT = new Vector3f(0.17F, 0.21F, 0.31F);
     private static final Vector3f NIGHT_SHADE = new Vector3f(0.05F, 0.07F, 0.13F);
 
     /** Frame whose cost goes to the log, after the game settles, and how many frames the answer may take. */
@@ -76,7 +77,8 @@ final class VoidSmoke {
     }
 
     static boolean ready() {
-        return march != null && blend != null && SmokeVolume.ready();
+        return march != null && blend != null && SmokeVolume.ready()
+                && IslandMap.update(Minecraft.getInstance().gameRenderer.getMainCamera().getPosition(), OPEN_RIM);
     }
 
     static void draw(RenderLevelStageEvent event, float strength, int lodDepth) {
@@ -88,10 +90,12 @@ final class VoidSmoke {
         Vec3 eye = event.getCamera().getPosition();
         for (ShaderInstance shader : new ShaderInstance[] {march, blend}) {
             VoidFog.setDepth(shader, event, lodDepth);
-            shader.safeGetUniform("Top").set((float) (Math.min(TOP, eye.y - BELOW_PLAYER) - eye.y));
+            shader.safeGetUniform("Top").set((float) (IslandMap.highest() + ABOVE_RIMS - eye.y));
             shader.safeGetUniform("Scale").set((float) quality.scale);
         }
         blend.safeGetUniform("Strength").set(strength);
+        march.safeGetUniform("Bottom").set((float) Math.min(IslandMap.lowest() - BELOW_RIMS - eye.y, -30.0));
+        IslandMap.setUniforms(march, eye);
         march.safeGetUniform("Steps").set((float) quality.steps);
         march.safeGetUniform("Footprint")
                 .set(2.0F * quality.scale / (Math.abs(event.getProjectionMatrix().m11()) * target.height));
@@ -135,10 +139,12 @@ final class VoidSmoke {
         march.setSampler("Sampler1", lodDepth >= 0 ? lodDepth : target.getDepthTextureId());
         march.apply();
         SmokeVolume.bind(march.getId(), "Noise");
+        IslandMap.bind(march.getId(), "Islands");
         if (frames == 1) {
             LOGGER.info("[voidsmoke] {}", SmokeVolume.describe(march.getId(), "Noise"));
         }
         screen.draw();
+        IslandMap.unbind();
         SmokeVolume.unbind();
         march.clear();
         VertexBuffer.unbind();
@@ -168,7 +174,8 @@ final class VoidSmoke {
         float dusk = sunrise == null ? 0.0F : sunrise[3];
         float dim = 1.0F - 0.4F * level.getRainLevel(partialTick);
         float[] fog = RenderSystem.getShaderFogColor();
-        Vector3f haze = new Vector3f(fog[0], fog[1], fog[2]);
+        // Under the sky the sea is matte: the full fog color glares when the void fills the screen.
+        Vector3f haze = new Vector3f(fog[0], fog[1], fog[2]).mul(0.9F);
 
         set("LightColor", new Vector3f(NIGHT_LIGHT).lerp(DAY_LIGHT, day).lerp(DUSK_LIGHT, dusk).mul(dim));
         // A little of the fog color in the hollows ties the sea to the sky of the moment.

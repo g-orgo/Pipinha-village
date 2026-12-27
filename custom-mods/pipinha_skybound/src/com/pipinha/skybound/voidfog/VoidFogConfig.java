@@ -50,7 +50,7 @@ public final class VoidFogConfig {
     }
 
     public enum Quality implements TranslatableEnum {
-        LOW(3, 20), MEDIUM(2, 32), HIGH(2, 56);
+        LOW(3, 32), MEDIUM(2, 52), HIGH(2, 88);
 
         /** Screen pixels per smoke pixel, on each axis. */
         final int scale;

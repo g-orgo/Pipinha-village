@@ -39,6 +39,11 @@ public final class VoidWorlds {
         return known.contains(dimension);
     }
 
+    public static boolean isIslands(ServerLevel level) {
+        return level.getChunkSource().getGenerator() instanceof NoiseBasedChunkGenerator generator
+                && generator.stable(ISLANDS);
+    }
+
     @SubscribeEvent
     public static void onLogin(PlayerEvent.PlayerLoggedInEvent event) {
         if (!(event.getEntity() instanceof ServerPlayer player) || !player.connection.hasChannel(Payload.TYPE)) {
@@ -46,8 +51,7 @@ public final class VoidWorlds {
         }
         List<ResourceKey<Level>> islands = new ArrayList<>();
         for (ServerLevel level : player.server.getAllLevels()) {
-            if (level.getChunkSource().getGenerator() instanceof NoiseBasedChunkGenerator generator
-                    && generator.stable(ISLANDS)) {
+            if (isIslands(level)) {
                 islands.add(level.dimension());
             }
         }

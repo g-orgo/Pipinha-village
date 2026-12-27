@@ -31,6 +31,9 @@ config="pipinha_skybound.vacuum.mixins.json"
 config="pipinha_skybound.voidfog.mixins.json"
 
 [[mixins]]
+config="pipinha_skybound.voidliquid.mixins.json"
+
+[[mixins]]
 config="pipinha_skybound.endsea.mixins.json"
 
 [[mixins]]

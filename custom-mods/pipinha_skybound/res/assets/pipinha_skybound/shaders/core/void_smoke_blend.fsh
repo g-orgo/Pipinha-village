@@ -14,7 +14,8 @@ void main() {
     ivec2 pixel = ivec2(gl_FragCoord.xy);
     vec3 ray = rayOf(pixel);
     float end = distanceOf(pixel);
-    if (ray.y >= 0.0 || end * ray.y > Top) {
+    vec2 inside = crossing(ray, end);
+    if (inside.y <= inside.x) {
         discard;
     }
     vec2 place = (vec2(pixel) + 0.5) / Scale - 0.5;

@@ -73,6 +73,7 @@ public final class VoidFog {
     @SubscribeEvent
     public static void onLogout(ClientPlayerNetworkEvent.LoggingOut event) {
         VoidWorlds.known = Set.of();
+        IslandMap.clear();
     }
 
     @SubscribeEvent

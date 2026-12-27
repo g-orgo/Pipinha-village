@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.curiosfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlayerModelGlideMixin",
+    "PlayerRendererGlideMixin",
+    "TrunksLayerMixin",
+    "TrunksRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

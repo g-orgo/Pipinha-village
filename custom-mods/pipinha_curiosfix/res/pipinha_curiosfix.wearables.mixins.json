@@ -4,8 +4,13 @@
   "package": "com.pipinha.curiosfix.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
+    "CirnoWingsLayerMixin",
     "ConductorCapLayerMixin",
-    "FurCloakItemMixin"
+    "FurCloakItemMixin",
+    "FurCloakModelMixin",
+    "RubberRingModelMixin",
+    "RubberRingRendererMixin",
+    "WindsweptWornLayerMixin"
   ],
   "injectors": {
     "defaultRequire": 0

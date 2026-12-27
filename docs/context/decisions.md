@@ -1842,3 +1842,8 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Decisão**: `jump_strength` +0,13 em vez de +0,28 (0,55 = 2,03 blocos). O pulo carregado do ParCool soma 0,16 e chega a 3,2. Substitui os 3 blocos no pulo normal.
 - **Junto**: a skill passa a ser reconhecida por `jump_strength` a partir de 0,5 no XP de queda (agora sem XP até 3,3 blocos) e em `parcoolBreakfallGuard.js`.
 - **Verificação**: altura calculada com a física do vanilla. Não visto no jogo.
+
+#### 2026-12-27: "+5% Stamina" da árvore de Criação dá estamina de verdade (pedido do dono)
+- **Decisão**: os 6 nós `stamina+5%` davam fome mais lenta (`puffish_skills:stamina`). Agora cada um dá `parcool:parcool.max_stamina` +100 (5% da base), com o ícone do raio. Todos juntos, +30%.
+- **Limite**: o ParCool para a barra em 10000. Só passa disso (em 200) quem tiver tudo: Parkour, Criação e os 15 Stamina Vessels.
+- **Verificação**: JSON validado e atributo igual ao da árvore de Parkour. Não visto no jogo.

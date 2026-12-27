@@ -85,7 +85,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Whistle in the Curios wheel: brings your horse to where you stand, saddled ones first
 + Lighter quest book: Welcome only has the essentials, with Companions and Professions right next to it, and the rest is in the Guides, unlocked as you progress
 + Paraglider and Wooden Hook are now part of Chapter I and required to open Chapter II; and the hook can be crafted
-+ Parkour and the paraglider now share a single stamina bar; the Stamina skill, in the Parkour tree, and Stamina Vessels make it bigger
++ Parkour and the paraglider now share a single stamina bar; the Stamina skills, in the Parkour and Husbandry trees, and Stamina Vessels make it bigger
 + The only grappling hooks are now the ones worn in the Curios slot, from wood to the best: the hooks from ParCool and Critters and Companions are gone from recipes and shops
 + The hook now grabs flying boats and anything else built with physics, pulls you in and follows the movement; this used to freeze the game
 + New skill in the Parkour tree: High Jump, after Fast Feet IV, is bought once and lets you jump 2 blocks high, or 3 with a charged jump

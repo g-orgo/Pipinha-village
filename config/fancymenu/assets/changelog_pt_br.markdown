@@ -85,7 +85,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Assobio na roda do Curios: traz o seu cavalo até onde você está, com prioridade para os que estão com sela
 + Livro de missões mais leve: Boas-vindas só tem o essencial, com Companheiros e Profissões logo ao lado, e o resto fica nos Guias, liberado conforme você avança
 + Paraglider e Gancho de Madeira agora fazem parte do Capítulo I e são exigidos para abrir o Capítulo II; e o gancho tem receita
-+ O parkour e o paraglider agora gastam a mesma barra de estamina; a habilidade Estamina, na árvore de Parkour, e os Stamina Vessels aumentam a barra
++ O parkour e o paraglider agora gastam a mesma barra de estamina; as habilidades de estamina, nas árvores de Parkour e de Criação, e os Stamina Vessels aumentam a barra
 + Os únicos ganchos agora são os que você veste no slot do Curios, do de madeira ao melhor: os do ParCool e do Critters and Companions saíram das receitas e das lojas
 + O gancho agora prende em barcos voadores e em qualquer construção com física, puxa você até lá e acompanha o movimento; antes isso travava o jogo
 + Habilidade nova na árvore de Parkour: High Jump, depois do Fast Feet IV, é comprada uma única vez e faz você pular 2 blocos de altura, ou 3 com o pulo carregado

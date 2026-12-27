@@ -23,18 +23,18 @@
     "title": {"translate": "society_skills.husbandry.stamina"},
     "description": {"translate": "society_skills.husbandry.stamina.description"},
     "icon": {
-      "type": "effect",
+      "type": "texture",
       "data": {
-        "effect": "saturation"
+        "texture": "society:textures/gui/skills/stamina.png"
       }
     },
     "rewards": [
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "puffish_skills:stamina",
-          "value": 0.05,
-          "operation": "multiply_total"
+          "attribute": "parcool:parcool.max_stamina",
+          "value": 100,
+          "operation": "addition"
         }
       }
     ]

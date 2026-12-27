@@ -1,0 +1,18 @@
+{
+  "name": "Peixe Tropical",
+  "category": "patchouli:fish",
+  "icon": "minecraft:tropical_fish",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 72$(li)§0🌼 §2Primavera§0 🔥 §6Verão§0$(li)Água: Oceano$(li)Clima: Qualquer$(li)Horário: Qualquer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:tropical_fish",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Eles desejam ser um Sneep Snorp."
+    }
+  ]
+}

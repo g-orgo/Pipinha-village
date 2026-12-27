@@ -1,0 +1,20 @@
+{
+  "mezz_config.config.defaultValue": "Valor Padrão: %s",
+  "mezz_config.config.description": "Descrição: %s",
+  "mezz_config.config.fileWatcher": "Monitoramento de Arquivos",
+  "mezz_config.config.fileWatcher.changeSettlingDelayMilliseconds": "Atraso para Estabilizar Mudanças",
+  "mezz_config.config.fileWatcher.changeSettlingDelayMilliseconds.description": "Milissegundos a esperar após o último evento do sistema de arquivos antes de recarregar os arquivos de configuração alterados.",
+  "mezz_config.config.fileWatcher.description": "Controla o monitoramento automático dos arquivos de configuração e o tempo de recarga.",
+  "mezz_config.config.fileWatcher.enabled": "Monitoramento Automático de Arquivos",
+  "mezz_config.config.fileWatcher.enabled.description": "Monitora os arquivos de configuração automaticamente e os recarrega quando são alterados fora do jogo.",
+  "mezz_config.config.fileWatcher.missingDirectoryRetryIntervalMilliseconds": "Intervalo de Nova Tentativa de Pasta Ausente",
+  "mezz_config.config.fileWatcher.missingDirectoryRetryIntervalMilliseconds.description": "Milissegundos entre as tentativas de começar a monitorar pastas de configuração que ainda não existem.",
+  "mezz_config.config.logging": "Registro",
+  "mezz_config.config.logging.description": "Controla o registro de diagnóstico opcional do MezzConfig.",
+  "mezz_config.config.logging.logUntranslatedKeys": "Registrar Chaves Sem Tradução",
+  "mezz_config.config.logging.logUntranslatedKeys.description": "Registra as chaves de localização de categorias e valores que faltam no idioma ativo. Ativado por padrão em ambientes de desenvolvimento.",
+  "mezz_config.config.name": "Nome: %s",
+  "mezz_config.config.requiresGameRestart": "Precisa reiniciar o jogo para fazer efeito.",
+  "mezz_config.config.requiresWorldRestart": "Precisa reiniciar o mundo para fazer efeito.",
+  "mezz_config.config.valueValues": "Valores Válidos: %s"
+}

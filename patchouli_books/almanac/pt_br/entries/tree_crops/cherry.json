@@ -1,0 +1,26 @@
+{
+    "name": "Cereja 🌼",
+    "category": "patchouli:tree_crops",
+    "icon": "vinery:cherry",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Dados$()$(li):coin: 12$(li)🌼 §2Primavera§r $(li)Rendimento: 4$(li)Estágios de crescimento: 8$(br2)$(l)Observações$()$(li)Veja: $(l:trees/pams/cherry)Cerejeira$(/l)$(li)Veja: $(l:trees/letsdo/darkcherry)Cerejeira Escura$(/l)"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name ": "Apple Tree",
+            "enable_visualize": false,
+            "multiblock": {
+                "mapping": {
+                    "0": "minecraft:oak_leaves",
+                    "F": "pamhc2trees:pamcherry[age=7]"
+                },
+                "pattern": [
+                    ["0"],
+                    ["F"]
+                ]
+            }
+        }
+    ]
+}

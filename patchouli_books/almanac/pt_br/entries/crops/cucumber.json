@@ -1,0 +1,26 @@
+{
+  "name": "Pepino 🌼",
+  "category": "patchouli:crops",
+  "icon": "vintagedelight:cucumber",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 72$(li)🌼 §2Primavera§r$(li)Preço da semente: :coin: 64$(li)Rendimento: 1$(li)Tempo de crescimento: 7 dias$(br2)$(l)Observações$()$(br)Sementes vendidas no Mercado após o primeiro ano"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Cucumber Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "vintagedelight:cucumber_crop[age=7]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Substituir na Colagem",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/paste_replace.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Substituir na Colagem só está disponível nos gadgets de Recortar e Colar ou de Copiar e Colar. $(br2)Quando desativado, os gadgets não substituem nenhum bloco do mundo, exceto os blocos que você poderia sobrescrever normalmente, como água e grama alta. Isso é perigoso com o gadget de Recortar e Colar, pois pode fazer com que blocos sejam \"perdidos\"."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quando ativado, o gadget substitui qualquer bloco do mundo pelo bloco da colagem, incluindo ar! Essa é uma ótima forma de construir uma casa dentro de uma montanha. $(br2)Observação: qualquer bloco substituído dessa forma será $(bold)DESTRUÍDO$(clear) e não dropará nem devolverá nenhum item."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Berinjela 🍂",
+  "category": "patchouli:crops",
+  "icon": "society:eggplant",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 42$(li)🍂 §4Outono$(li)Preço da semente: :coin: 8$(li)Rendimento: 1$(li)Tempo de crescimento: 6 dias"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Eggplant Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "society:eggplant[age=6]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

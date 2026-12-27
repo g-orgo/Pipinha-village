@@ -1,0 +1,17 @@
+{
+  "name": "Brahmaçã Dourada",
+  "category": "patchouli:animals",
+  "icon": "minecraft:golden_apple",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Ovo: Maçã Dourada$(li)Solta: Frango Cru, Pena$(br2)$(l)Observações$()$(br)Brahmaçãs com fome ou infelizes (menos de 2 corações de afeição) não põem Maçãs"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "etcetera:chapple{Type:golden}",
+      "scale": 0.8,
+      "text": "Uma mutação estranha nascida de uma Berinjela Dourada encontrada em Bastiões."
+    }
+  ]
+}

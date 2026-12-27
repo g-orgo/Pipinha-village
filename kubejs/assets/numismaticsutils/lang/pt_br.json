@@ -5,5 +5,11 @@
     "item.numismatics_utils.portable_bank_terminal": "Terminal Bancário Portátil",
 
     "gui.numismatics_utils.bank_meter": "● §6%s",
-    "info.numismatics_utils.balance": "Saldo: §f●§6 %s"
+    "info.numismatics_utils.balance": "Saldo: §f●§6 %s",
+    "curios.identifier.card": "Cartão",
+    "gui.numismaticsutils.bank_meter": "¤ %s",
+    "info.numismaticsutils.balance": "Saldo: ¤ %s",
+    "item.numismaticsutils.bank_meter": "Medidor Bancário",
+    "item.numismaticsutils.portable_bank_terminal": "Terminal Bancário Portátil",
+    "itemGroup.numismaticsutils": "Utilitários de Numismática"
 }

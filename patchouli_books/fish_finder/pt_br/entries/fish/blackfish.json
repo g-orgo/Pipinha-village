@@ -1,0 +1,18 @@
+{
+  "name": "Tautoga",
+  "category": "patchouli:fish",
+  "icon": "aquaculture:blackfish",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 24$(li)§0🍂 §4Outono§0 §0❆ §bInverno§0$(li)Água: Oceano$(li)Clima: Qualquer$(li)Horário: Qualquer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "aquaculture:blackfish",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Esse é você, Tilikum?"
+    }
+  ]
+}

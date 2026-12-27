@@ -1,0 +1,19 @@
+{
+  "biome.blueprint.original_source_marker": "Marcador de Fonte Original",
+  "blueprint.config.disable_experimental_settings_screen": "Desativar Tela de Configurações Experimentais",
+  "blueprint.config.max_screen_shakers": "Máximo de Tremores de Tela",
+  "blueprint.config.screen_shake_scale": "Escala do Tremor de Tela",
+  "blueprint.config.slabfish_hat.backpack": "Mochila",
+  "blueprint.config.slabfish_hat.backpack.tooltip": "Ativa ou desativa a mochila do chapéu Slabfish. Disponível para apoiadores de Nível 3 ou superior.",
+  "blueprint.config.slabfish_hat.enabled": "Chapéu Slabfish",
+  "blueprint.config.slabfish_hat.enabled.tooltip": "Ativa ou desativa o chapéu Slabfish. Disponível para apoiadores de Nível 2 ou superior.",
+  "blueprint.config.slabfish_hat.sweater": "Suéter",
+  "blueprint.config.slabfish_hat.sweater.tooltip": "Ativa ou desativa o suéter do chapéu Slabfish. Disponível para apoiadores de Nível 2 ou superior.",
+  "blueprint.config.slabfish_hat.type": "Tipo",
+  "blueprint.config.slabfish_hat.type.tooltip": "Ativa ou desativa o tipo do chapéu Slabfish. Disponível para apoiadores de Nível 4 ou superior.",
+  "blueprint.screen.slabfish_settings": "Configurações do Chapéu Slabfish...",
+  "blueprint.screen.slabfish_settings.title": "Configurações do Chapéu Slabfish",
+  "blueprint.screen.slabfish_settings.tooltip": "Configurações do chapéu Slabfish de apoiador da Team Abnormals. Torne-se um apoiador em %s.",
+  "entity.blueprint.chest_boat": "Bote com Baú",
+  "entity.blueprint.falling_block": "Bloco em Queda"
+}

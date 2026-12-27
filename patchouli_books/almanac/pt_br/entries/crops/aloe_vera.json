@@ -1,0 +1,28 @@
+{
+  "name": "Babosa 🔥",
+  "category": "patchouli:crops",
+  "icon": "atmospheric:aloe_leaves",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 16$(li)🔥 §6Verão§r$(li)Rendimento: 1-2$(li)Estágios de crescimento: 5-8$(br2)$(l)Observações$()$(br)Encontrada no bioma Dunas Floridas.$(br)Pode ser colhida no estágio 5.$(br)Solta Flores Amarelas nos estágios mais altos."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Aloe Vera Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["1"],
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "1": "atmospheric:tall_aloe_vera[age=8,half=upper]",
+          "0": "atmospheric:tall_aloe_vera[age=8,half=lower]",
+          "F": "minecraft:sand"
+        }
+      }
+    }
+  ]
+}

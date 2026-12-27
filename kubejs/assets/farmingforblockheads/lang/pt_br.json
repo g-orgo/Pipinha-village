@@ -6,5 +6,9 @@
   "block.farmingforblockheads.fertilized_farmland_healthy_stable": "REMOVIDO - Não funciona mais. Quebre para obter novo fertilizante!",
   "item.farmingforblockheads.red_fertilizer": "REMOVIDO - Crie em novo fertilizante",
   "item.farmingforblockheads.green_fertilizer": "REMOVIDO - Crie em novo fertilizante",
-  "item.farmingforblockheads.yellow_fertilizer": "REMOVIDO - Não é mais necessário/funciona"
+  "item.farmingforblockheads.yellow_fertilizer": "REMOVIDO - Não é mais necessário/funciona",
+  "farmingforblockheads.configuration.disabledDefaultPresets": "Predefinições padrão desativadas",
+  "farmingforblockheads.configuration.disabledDefaultPresets.tooltip": "Lista de predefinições padrão para desativar.",
+  "farmingforblockheads.configuration.enabledOptionalPresets": "Predefinições opcionais ativadas",
+  "farmingforblockheads.configuration.enabledOptionalPresets.tooltip": "Lista de predefinições opcionais para ativar."
 }

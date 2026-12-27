@@ -1,0 +1,14 @@
+{
+  "midnightconfig.action.color_chooser": "Abrir seletor de cor",
+  "midnightconfig.action.file_chooser": "Abrir seletor de arquivo",
+  "midnightconfig.action.list_index": "Editando a lista no índice %s",
+  "midnightconfig.colorChooser.title": "Escolha uma cor",
+  "midnightconfig.color_chooser.brightness": "Brilho: %s",
+  "midnightconfig.color_chooser.hue": "Matiz: %s",
+  "midnightconfig.color_chooser.saturation": "Saturação: %s",
+  "midnightconfig.color_chooser.title": "Escolha uma cor",
+  "midnightlib.curseforge": "CurseForge",
+  "midnightlib.midnightconfig.enum.ConfigButton.MODMENU": "§bModMenu",
+  "midnightlib.modrinth": "Modrinth",
+  "midnightlib.wiki": "Wiki"
+}

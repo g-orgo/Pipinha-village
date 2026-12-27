@@ -1,0 +1,73 @@
+{
+  "name": "Gadget de Copiar e Colar",
+  "sortnum": 3,
+  "category": "buildinggadgets2:gadgets",
+  "icon": "buildinggadgets2:gadget_copy_paste[buildinggadgets2:forge_energy=1000000]",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O Gadget de Copiar e Colar facilita muito replicar estruturas! Para começar, certifique-se de estar no modo 'copiar' no menu de configurações. $(br2)Clique com o botão direito em um canto da estrutura e, em seguida, com Shift + botão direito em um canto oposto. Se tudo estiver certo, um contorno verde vai envolver sua estrutura."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Copiando",
+      "images": [
+        "buildinggadgets2:textures/book/images/copy.png"
+      ],
+      "border": true,
+      "text": "Copiando uma estrutura"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mude o gadget para o modo 'colar' e você verá uma prévia fantasmagórica da estrutura copiada. O bloco em que você clicou com o botão direito durante a cópia é o ponto de partida da estrutura. $(br2)Para colocar a estrutura no mundo, basta clicar com o botão direito! Todos os itens necessários para construir serão removidos do seu inventário, e os blocos para os quais você não tiver itens serão pulados."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Prévia da Colagem",
+      "images": [
+        "buildinggadgets2:textures/book/images/paste.png"
+      ],
+      "border": true,
+      "text": "Visualizando uma colagem"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para ver uma lista dos itens de que você precisa, abra o menu de configurações e escolha a opção 'lista de materiais'. $(br2)É uma lista rolável que mostra quais itens você tem ou não, e pode ser ordenada de várias formas. Experimente!"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Lista de Materiais",
+      "images": [
+        "buildinggadgets2:textures/book/images/materiallist.png"
+      ],
+      "border": true,
+      "text": "Itens necessários"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Também é possível fazer ajustes precisos na área de cópia abrindo a janela Ajustar Posicionamento no menu de configurações. $(br2)Dali, você pode ajustar a posição do bloco inicial e do bloco final. Clique nos botões de mais e menos para ver a caixa verde mudar em tempo real. $(br2)Você também pode trocar para o modo de coordenadas 'absolutas' e digitar coordenadas do mundo do jogo."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Ajustando a Cópia",
+      "images": [
+        "buildinggadgets2:textures/book/images/copy_adjustment.png"
+      ],
+      "border": true,
+      "text": "Mudando a área que você está copiando"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Existe uma opção parecida para o modo colar. $(br2)Nessa interface, você ajusta a posição do bloco inicial. Clique nos botões e a renderização no mundo será atualizada em tempo real."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Ajustando a Colagem",
+      "images": [
+        "buildinggadgets2:textures/book/images/paste_adjustment.png"
+      ],
+      "border": true,
+      "text": "Mudando a posição da colagem"
+    }
+  ]
+}

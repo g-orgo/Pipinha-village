@@ -3,5 +3,7 @@
   "item.justhammers.netherite_hammer": "Martelo de Irídio",
   "item.justhammers.netherite_impact_hammer": "Martelo de Impacto de Irídio",
   "item.justhammers.netherite_reinforced_hammer": "Martelo Reforçado de Irídio",
-  "item.justhammers.netherite_reinforced_impact_hammer": "Martelo de Impacto Reforçado de Irídio"
+  "item.justhammers.netherite_reinforced_impact_hammer": "Martelo de Impacto Reforçado de Irídio",
+  "itemGroup.justhammers.justhammers_tab": "Apenas Martelos",
+  "item.justhammers.aidens_hammer": "§6Martelo do Aiden"
 }

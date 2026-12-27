@@ -1,0 +1,22 @@
+{
+  "itemGroup.botania_seeds": "Sementes Botania",
+  "item.botania_seeds.white_mystical_flower_seed": "Semente de Flor Mística Branca",
+  "item.botania_seeds.orange_mystical_flower_seed": "Semente de Flor Mística Laranja",
+  "item.botania_seeds.magenta_mystical_flower_seed": "Semente de Flor Mística Magenta",
+  "item.botania_seeds.light_blue_mystical_flower_seed": "Semente de Flor Mística Azul-Clara",
+  "item.botania_seeds.yellow_mystical_flower_seed": "Semente de Flor Mística Amarela",
+  "item.botania_seeds.lime_mystical_flower_seed": "Semente de Flor Mística Verde-Limão",
+  "item.botania_seeds.pink_mystical_flower_seed": "Semente de Flor Mística Rosa",
+  "item.botania_seeds.gray_mystical_flower_seed": "Semente de Flor Mística Cinza",
+  "item.botania_seeds.light_gray_mystical_flower_seed": "Semente de Flor Mística Cinza-Clara",
+  "item.botania_seeds.cyan_mystical_flower_seed": "Semente de Flor Mística Ciano",
+  "item.botania_seeds.purple_mystical_flower_seed": "Semente de Flor Mística Roxa",
+  "item.botania_seeds.blue_mystical_flower_seed": "Semente de Flor Mística Azul",
+  "item.botania_seeds.brown_mystical_flower_seed": "Semente de Flor Mística Marrom",
+  "item.botania_seeds.green_mystical_flower_seed": "Semente de Flor Mística Verde",
+  "item.botania_seeds.red_mystical_flower_seed": "Semente de Flor Mística Vermelha",
+  "item.botania_seeds.black_mystical_flower_seed": "Semente de Flor Mística Preta",
+  "botania.page.flowers0": "Sementes podem ser fabricadas para cultivar $(thing)16$(0) $(item)Flores Místicas$(0) de cores diferentes. $(p)Essas flores também podem ser cultivadas com $(item)Fertilizante Floral$(0) (continue lendo).",
+  "botania.page.flowers18": "Também existem variantes mais altas das $(item)Flores Místicas$(0) típicas. Elas podem ser colhidas para render o dobro de pétalas de uma flor normal.",
+  "botania.page.mushrooms0": "Espalhar algumas $(item)Pétalas$(0) sobre $(item)Cogumelos$(0) parece mutá-los. O $(item)Cogumelo$(0) muda de forma, assume a cor da Pétala e brilha fracamente; além disso, pode ser usado como substituto de $(l:basics/flowers)$(item)Pétala Mística$(0)$(/l)."
+}

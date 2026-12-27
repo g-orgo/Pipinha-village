@@ -224,7 +224,7 @@ element {
 }
 
 element {
-  source = Made with love for Cissa
+  source = {"placeholder":"local","values":{"key":"society.fancymenu.dedication"}}
   source_mode = direct
   scale = 1.0
   shadow = true

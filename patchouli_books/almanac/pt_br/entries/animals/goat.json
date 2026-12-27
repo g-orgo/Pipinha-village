@@ -1,0 +1,17 @@
+{
+  "name": "Cabra",
+  "category": "patchouli:animals",
+  "icon": "society:large_goat_milk",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: :coin: 16,384$(li)Leite: Leite de Cabra$(li)Intervalo da ordenha: 2 dias$(li)Solta: Chifre de Cabra$(br2)$(l)Observações$()$(br)Chifres de cabra são um produto de Aventureiro, que pode ser aproveitado"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:goat",
+      "scale": 0.8,
+      "text": "Difícil de criar, mas o valor dos chifres e do queijo compensa o esforço."
+    }
+  ]
+}

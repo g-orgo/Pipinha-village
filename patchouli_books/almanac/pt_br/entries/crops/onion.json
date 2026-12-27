@@ -1,0 +1,26 @@
+{
+  "name": "Cebola 🌼",
+  "category": "patchouli:crops",
+  "icon": "farm_and_charm:onion",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 12$(li)🌼 §2Primavera§r$(li)Preço da semente: :coin: 4$(li)Rendimento: 1-4$(li)Tempo de crescimento: 4 dias"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Onion Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "farm_and_charm:onion_crop[age=4]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

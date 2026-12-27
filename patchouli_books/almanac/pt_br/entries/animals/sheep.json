@@ -1,0 +1,17 @@
+{
+  "name": "Ovelha",
+  "category": "patchouli:animals",
+  "icon": "society:large_sheep_milk",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: :coin: 1,024$(li)Leite: Leite de Ovelha$(li)Intervalo da ordenha: 2 dias$(li)Solta ao tosquiar: Lã, Lã Fina (50% de chance) $(li)Solta: Carneiro Cru, Lã$(br2)$(l)Observações$()$(br)Lã Fina só cai com 5+ corações de afeição"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:sheep",
+      "scale": 0.8,
+      "text": "Um animal de fazenda versátil, com muitos usos. Não é ideal para ordenha."
+    }
+  ]
+}

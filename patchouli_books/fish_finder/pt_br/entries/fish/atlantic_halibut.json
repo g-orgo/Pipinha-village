@@ -1,0 +1,18 @@
+{
+  "name": "Linguado do Atlântico",
+  "category": "patchouli:fish",
+  "icon": "aquaculture:atlantic_halibut",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 232$(li)§0🌼 §2Primavera§0$(li)Água: Oceano$(li)Clima: Chuva $(li)Horário: Dia"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "aquaculture:atlantic_halibut",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Não confundir com o Arenque."
+    }
+  ]
+}

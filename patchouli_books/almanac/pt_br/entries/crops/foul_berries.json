@@ -1,0 +1,28 @@
+{
+  "name": "Bagas nojentas 🍂",
+  "category": "patchouli:crops",
+  "icon": "autumnity:foul_berries",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 4$(li)🍂 §4Outono§r$(li)Rendimento: 2/4$(li)Estágios de crescimento: 4/5$(li)Estágios para rebrotar: 1/2$(br2)$(l)Observações$()$(br)Encontrado em biomas de Floresta de Bordo$(br)Sem sementes, basta plantar a fruta.$(br)Tem 2 estágios de colheita"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Tall Foul Berry Bush",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["U"],
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "U": "autumnity:tall_foul_berry_bush[age=3,half=upper]",
+          "0": "autumnity:tall_foul_berry_bush[age=3,half=lower]",
+          "F": "minecraft:grass_block"
+        }
+      }
+    }
+  ]
+}

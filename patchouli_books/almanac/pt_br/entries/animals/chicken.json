@@ -1,0 +1,17 @@
+{
+  "name": "Galinha",
+  "category": "patchouli:animals",
+  "icon": "minecraft:egg",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: :coin: 256$(li)Ovo: Ovo$(li)Solta: Frango Cru, Pena$(br2)$(l)Observações$()$(br)Galinhas com fome não põem ovos, e as infelizes põem muito menos."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:chicken",
+      "scale": 0.8,
+      "text": "Essas aves humildes exigem pouca atenção, só comida."
+    }
+  ]
+}

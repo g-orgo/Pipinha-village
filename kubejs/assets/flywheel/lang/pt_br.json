@@ -1,0 +1,14 @@
+{
+  "argument.flywheel_backend.id.unknown": "Backend '%s' desconhecido",
+  "command.flywheel.backend.get": "O backend atual do Flywheel é '%s'",
+  "command.flywheel.backend.set": "O backend do Flywheel agora é '%s'",
+  "command.flywheel.backend.set.unavailable": "O backend solicitado '%s' não está disponível",
+  "command.flywheel.limit_updates.get.off": "A limitação de atualizações está desativada no momento",
+  "command.flywheel.limit_updates.get.on": "A limitação de atualizações está ativada no momento",
+  "command.flywheel.limit_updates.set.off": "A limitação de atualizações foi desativada",
+  "command.flywheel.limit_updates.set.on": "A limitação de atualizações foi ativada",
+  "command.flywheel.use_light_directions.get.off": "Não usando direções de luz",
+  "command.flywheel.use_light_directions.get.on": "Usando direções de luz",
+  "command.flywheel.use_light_directions.set.off": "Direções de luz definidas como desligadas",
+  "command.flywheel.use_light_directions.set.on": "Direções de luz definidas como ligadas"
+}

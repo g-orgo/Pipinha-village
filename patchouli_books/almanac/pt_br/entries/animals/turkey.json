@@ -1,0 +1,17 @@
+{
+  "name": "Peru",
+  "category": "patchouli:animals",
+  "icon": "autumnity:turkey_egg",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Ovo: Ovo de Peru$(li)Solta: Peru Cru, Pena$(br2)$(l)Observações$()$(br)Perus com fome não põem ovos, e os infelizes põem muito menos.. Perus põem ovos mais devagar que as outras aves."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "autumnity:turkey",
+      "scale": 0.8,
+      "text": "Todo mundo sempre agradece pela deliciosa maionese de peru"
+    }
+  ]
+}

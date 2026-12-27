@@ -1,0 +1,18 @@
+{
+  "name": "Vaca Lanuda Distorcida",
+  "category": "patchouli:animals",
+  "icon": "society:large_warped_milk",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Leite: Leite Distorcido$(li)Intervalo da ordenha: 2 dias$(li)Solta ao tosquiar: Lã Distorcida$(li)Solta: Lã Distorcida, Carne Crua, Couro$(br2)$(l)Observações$()$(br)Elas surgem aleatoriamente em florestas distorcidas"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Vaca Lanuda Distorcida",
+      "entity": "meadow:wooly_cow{Variant:2}",
+      "scale": 0.8,
+      "text": "O queijo feito com o leite dela é uma iguaria cara."
+    }
+  ]
+}

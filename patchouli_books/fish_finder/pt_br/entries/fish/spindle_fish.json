@@ -1,0 +1,18 @@
+{
+  "name": "Peixe-Fuso",
+  "category": "patchouli:fish",
+  "icon": "unusualfishmod:raw_spindlefish",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 368$(li)§0🌼 §2Primavera§0$(li)Água: Oceano$(li)Clima: Qualquer$(li)Horário: Noite"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "unusualfishmod:spindlefish",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Está destinado a uma vida de coleta de Pedras-Faísca."
+    }
+  ]
+}

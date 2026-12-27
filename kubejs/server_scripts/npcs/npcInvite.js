@@ -29,7 +29,7 @@ ItemEvents.rightClicked("society:invitation", (e) => {
       `playsound stardew_fishing:complete block @a ${player.x} ${player.y} ${player.z}`
     );
   } else {
-    player.tell("Something went wrong! Tell Chakyl")
+    player.tell(Text.translatable("society.invitation.error"));
   }
   global.addItemCooldown(player, item, 4);
 });

@@ -1,0 +1,35 @@
+{
+  "name": "Carvalho",
+  "icon": "minecraft:oak_sapling",
+  "category": "bonsaitrees4:minecraft",
+  "pages": [
+    {
+      "type": "bonsaitrees4:tree",
+      "tree_name": "Carvalho",
+      "tree_sapling": "minecraft:oak_sapling"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "No Minecraft",
+      "text": "O carvalho é a árvore mais comum do jogo, encontrada em vários biomas e disponível em várias variantes. Os carvalhos vêm em diferentes variantes, com propriedades diferentes.",
+      "url": "https://minecraft.wiki/w/Oak",
+      "link_text": "Minecraft Wiki"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "Na Terra",
+      "text": "Os carvalhos são árvores ou arbustos de madeira dura do gênero Quercus, da família das faias. Têm folhas dispostas em espiral, muitas vezes com bordas lobadas, e um fruto chamado bolota. São amplamente distribuídos no Hemisfério Norte. Ecologicamente, são espécies-chave em habitats que vão de semidesertos mediterrâneos a florestas tropicais subtropicais.",
+      "url": "https://en.wikipedia.org/wiki/Oak",
+      "link_text": "Wikipedia"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "bonsaitrees4:textures/patchouli/oak_tree.png",
+        "bonsaitrees4:textures/patchouli/oak_acorns.png",
+        "bonsaitrees4:textures/patchouli/oak_tree_2.png"
+      ]
+    }
+  ]
+}

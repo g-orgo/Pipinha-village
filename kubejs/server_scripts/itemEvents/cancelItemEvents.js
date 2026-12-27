@@ -50,7 +50,7 @@ ItemEvents.rightClicked(
   (e) => {
     if (e.player.level.dimension === "society:skull_cavern") {
       // TODO: Dialog
-      e.player.tell(Text.red("Don't do that."))
+      e.player.tell(Text.translatable("society.skull_cavern.forbidden_item").red())
       e.cancel();
     }
   },

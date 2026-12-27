@@ -1,0 +1,18 @@
+{
+  "name": "Barbo Marujo",
+  "category": "patchouli:fish",
+  "icon": "unusualfishmod:raw_sailor_barb",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 112$(li)§0🍂 §4Outono§0$(li)Água: Oceano$(li)Clima: Qualquer$(li)Horário: Dia"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "unusualfishmod:sailor_barb",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Uh, estou no meu auge, Optimus."
+    }
+  ]
+}

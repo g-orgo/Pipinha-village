@@ -1,0 +1,26 @@
+{
+  "name": "Couve-flor 🌼",
+  "category": "patchouli:crops",
+  "icon": "veggiesdelight:cauliflower",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 48$(li)🌼 §2Primavera§r$(li)Preço da semente: :coin: 6$(li)Rendimento: 1$(li)Tempo de crescimento: 7 dias"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Strawberry Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "veggiesdelight:cauliflower_crop[age=7]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

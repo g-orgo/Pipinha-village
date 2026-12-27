@@ -1,0 +1,21 @@
+{
+  "block.trofers.trophy": "Troféu",
+  "message.trofers.reward_cooldown": "Próxima recompensa disponível em %s",
+  "text.autoconfig.trofers.option.general.enableAdvancementDrops": "Ativar drops de conquistas",
+  "text.autoconfig.trofers.option.general.enableAdvancementDrops.@Tooltip": "Se os troféus podem ser concedidos ao obter conquistas específicas (atualmente não usado)",
+  "text.autoconfig.trofers.option.general.enableTrophyEffects": "Ativar efeitos do troféu",
+  "text.autoconfig.trofers.option.general.enableTrophyEffects.@Tooltip": "Se os troféus podem aplicar efeitos de poção ao clicar com o botão direito",
+  "text.autoconfig.trofers.option.general.enableTrophyLoot": "Ativar saque do troféu",
+  "text.autoconfig.trofers.option.general.enableTrophyLoot.@Tooltip": "Se os troféus podem dropar itens ao clicar com o botão direito",
+  "text.autoconfig.trofers.option.general.trophyChance": "Chance de troféu",
+  "text.autoconfig.trofers.option.general.trophyChance.@Tooltip": "A chance de uma entidade dropar um troféu ao morrer",
+  "text.autoconfig.trofers.title": "Configuração do Trofers",
+  "time.trofers.hour": "1 hora",
+  "time.trofers.hours": "%s horas",
+  "time.trofers.minute": "1 minuto",
+  "time.trofers.minutes": "%s minutos",
+  "time.trofers.second": "1 segundo",
+  "time.trofers.seconds": "%s segundos",
+  "trofers.creative_tab": "Trofers",
+  "trophy.trofers.composed": "Troféu de %s"
+}

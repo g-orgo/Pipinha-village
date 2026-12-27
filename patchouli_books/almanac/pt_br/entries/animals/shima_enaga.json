@@ -1,0 +1,17 @@
+{
+  "name": "Shima Enaga",
+  "category": "patchouli:animals",
+  "icon": "atmospheric:currant",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Coleta: Groselha (100% de chance), Cereja (65% de chance), Baga de Musgo (10% de chance)$(li)Solta: Pena$(br2)$(l)Observações$()$(br)A coleta exige 2+ corações. Pode ser encontrado em biomas nevados e domado com sementes."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "crittersandcompanions:shima_enaga",
+      "scale": 0.7,
+      "text": "Pássaro da neve adorável!!!@"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mordigelo",
+  "category": "patchouli:animals",
+  "icon": "windswept:frozen_branch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Leite: Leite$(li)Intervalo da ordenha: 1 dia$(li)Coleta: Galho Congelado, Fragmentos de Artefato$(br2)$(l)Observações$()$(br)A coleta exige 5+ corações. Pode ser domado com Bagas de Azevinho."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "windswept:frostbiter",
+      "scale": 0.6,
+      "text": "Amigo ou Gelado?"
+    }
+  ]
+}

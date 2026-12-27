@@ -1,0 +1,12 @@
+{
+  "l2core.configuration.addEnchantmentDescription": "Adicionar Descrições de Encantamentos",
+  "l2core.configuration.addEnchantmentDescription.tooltip": "Valores permitidos: DISABLE, SHIFT_ONLY, ALWAYS",
+  "l2core.configuration.overlayZVal": "A altura da sobreposição de caractere do item",
+  "l2core.configuration.overlayZVal.tooltip": "Intervalo: -1000000 ~ 1000000",
+  "l2core.configuration.renderOverlayIcons": "Renderizar ícones de sobreposição nas entidades",
+  "l2core.configuration.renderOverlayIcons.tooltip": "",
+  "l2core.configuration.section.l2configs.l2core.client.toml": "Configuração Cliente do L2Core",
+  "l2core.configuration.section.l2configs.l2core.client.toml.title": "Configuração Cliente do L2Core",
+  "l2core.configuration.title": "Configuração do L2Core",
+  "l2core.title": "L2Core"
+}

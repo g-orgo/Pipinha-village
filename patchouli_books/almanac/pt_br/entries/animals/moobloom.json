@@ -1,0 +1,17 @@
+{
+  "name": "Florivaca",
+  "category": "patchouli:animals",
+  "icon": "betterarcheology:growth_totem",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Leite: Leite$(li)Intervalo da ordenha: 1 dia$(li)Coleta: Totem de Crescimento (5% de chance)$(li)Solta: Carne Crua, Couro$(br2)$(l)Observações$()$(br)A coleta exige 10 corações de afeição."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "buzzier_bees:moobloom",
+      "scale": 0.8,
+      "text": "De vez em quando alegra seu dia com uma flor especial."
+    }
+  ]
+}

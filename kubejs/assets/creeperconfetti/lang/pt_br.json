@@ -1,0 +1,11 @@
+{
+  "category.creeperconfetti.general": "Gerais",
+  "creeperconfetti.subtitle.confetti": "Sons de Confete",
+  "option.creeperconfetti.chance": "Chance de Confete",
+  "option.creeperconfetti.chance.description": "Chance de um creeper explodir em confete. (0 ~ 1, padrão: 1)",
+  "option.creeperconfetti.damage": "Proporção de Dano",
+  "option.creeperconfetti.damage.description": "Proporção de dano se um creeper explodir em confete. (0 ~ 1, padrão: 1)",
+  "option.creeperconfetti.soundChance": "Chance de Som",
+  "option.creeperconfetti.soundChance.description": "Chance de tocar o efeito sonoro se um creeper explodir em confete. (0 ~ 1, padrão: 0.05)",
+  "title.creeperconfetti.config": "Configuração do Creeper Confetti"
+}

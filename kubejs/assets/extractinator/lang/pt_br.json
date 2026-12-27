@@ -1,0 +1,20 @@
+{
+  "block.extractinator.extractinator": "Extrator",
+  "block.extractinator.silt": "Silte",
+  "block.extractinator.slush": "Neve Derretida",
+  "emi.category.extractinator.extractinator": "Extrator",
+  "itemGroup.extractinator.main": "Extrator",
+  "text.extractinator.drop_chance": "Chance de drop: %s%%",
+  "text.extractinator.max_drop_count": "Drop máximo: %s%%",
+  "text.extractinator.min_drop_count": "Drop mínimo: %s%%",
+  "text.resourcefulconfig.extractinator.option.extractTicks": "Ticks de extração",
+  "text.resourcefulconfig.extractinator.option.extractTicks.tooltip": "Quanto tempo o extractinator leva para extrair um único bloco",
+  "text.resourcefulconfig.extractinator.option.extractinatorDurability": "Durabilidade do extractinator",
+  "text.resourcefulconfig.extractinator.option.extractinatorDurability.tooltip": "Quantidade de usos antes de o extractinator quebrar",
+  "text.resourcefulconfig.extractinator.option.lootMultiplier": "Multiplicador de saque",
+  "text.resourcefulconfig.extractinator.option.lootMultiplier.tooltip": "Multiplica a quantidade de saque dropado por este valor",
+  "text.resourcefulconfig.extractinator.option.silent": "Silencioso",
+  "text.resourcefulconfig.extractinator.option.silent.tooltip": "Se o extractinator deve ser silencioso",
+  "text.resourcefulconfig.extractinator.option.worldgen": "Geração do mundo",
+  "text.resourcefulconfig.extractinator.option.worldgen.tooltip": "[Somente Fabric] Gera minérios de Silt e Slush"
+}

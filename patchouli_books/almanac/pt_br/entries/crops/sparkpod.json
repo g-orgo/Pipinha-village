@@ -1,0 +1,26 @@
+{
+  "name": "Fruto Faísca 🌼",
+  "category": "patchouli:crops",
+  "icon": "society:sparkpod",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 100$(li)🌼 §2Primavera§r$(li)Preço da semente: :coin: 4,096$(li)Rendimento: 1$(li)Tempo de crescimento: 8 dias"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Sparkpod Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "society:sparkpod[age=8]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

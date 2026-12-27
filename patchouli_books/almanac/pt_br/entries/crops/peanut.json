@@ -1,0 +1,26 @@
+{
+  "name": "Amendoim 🍂",
+  "category": "patchouli:crops",
+  "icon": "vintagedelight:peanut",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 24$(li)🍂 §4Outono$(li)Preço da semente: :coin: 512$(li)Rendimento: 1-3$(li)Tempo de crescimento: 7 dias$(br2)$(l)Observações$()$(br)Sementes vendidas no Mercado após o primeiro ano.$(br)Raramente solta Amendoim Mágico."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Ghost Pepper Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "vintagedelight:peanut_crop[age=7]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

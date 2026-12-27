@@ -3,11 +3,11 @@ The &6Copper Backpack&r you started with fills up in no time on a long trip. I k
 Whenever you like, upgrade to an &6Iron Backpack&r at a &6Smithing Table&r, with Aiden's iron template and an &6Iron Block&r. Chests and barrels level up there too. Don't worry, everything inside stays put. | Quando puder, melhore para uma &6Mochila de Ferro&r na &6Mesa de Ferraria&r, com o modelo de ferro do Aiden e um &6Bloco de Ferro&r. Baús e barris também sobem de nível ali. E não se preocupe: tudo que estiver dentro continua guardado.
 
 = 5AD7C2BCDA001A53 veronica
-I have a soft spot for the &6Canvas Loom&r, an artisan machine that weaves &6Artisan Canvas&r and &6Merino Wool&r in &61&r day. Isn't it lovely? | Tenho uma queda pelo &6Canvas Loom&r, uma máquina de artesão que tece &6Lona Artesã&r e &6Merino Wool&r em &61&r dia. Não é lindo?
-Once you have them, you can sell them, craft them into something useful, or sew them into clothes at a &6Sewing Table&r. I always pick sewing, it's how I unwind. | Depois de pegar tudo, você pode vender, transformar em algo útil ou costurar roupas numa &6Sewing Table&r. Eu sempre escolho costurar, é o meu jeito de relaxar.
+I have a soft spot for the &6Canvas Loom&r, an artisan machine that weaves &6Artisan Canvas&r and &6Merino Wool&r in &61&r day. Isn't it lovely? | Tenho uma queda pelo &6Tear&r, uma máquina de artesão que tece &6Lona Artesanal&r e &6Lã Merino&r em &61&r dia. Não é lindo?
+Once you have them, you can sell them, craft them into something useful, or sew them into clothes at a &6Sewing Table&r. I always pick sewing, it's how I unwind. | Depois de pegar tudo, você pode vender, transformar em algo útil ou costurar roupas numa &6Mesa de Costura&r. Eu sempre escolho costurar, é o meu jeito de relaxar.
 
 = 1E2D2FF9428F96DA veronica
-Look, the &6Sewing Table&r turns Artisan Canvas into clothes and hats when you combine it with other materials. I spent hours testing combinations before I got it right. | Olha, a &6Sewing Table&r transforma a Lona Artesã em roupas e chapéus quando você combina com outros materiais. Passei horas testando combinações até acertar.
+Look, the &6Sewing Table&r turns Artisan Canvas into clothes and hats when you combine it with other materials. I spent hours testing combinations before I got it right. | Olha, a &6Mesa de Costura&r transforma a Lona Artesanal em roupas e chapéus quando você combina com outros materiais. Passei horas testando combinações até acertar.
 To craft it, you need a &6Sewing Needle&r. And a tip I repeat to everyone: craft it with a &6Chest&r and it keeps its inventory. | Para fabricar, você precisa de uma &6Sewing Needle&r. E um conselho que eu repito para todo mundo: fabrique com um &6Chest&r, que aí ela guarda o que tem dentro.
 
 = 64A93713A3B85B9A veronica
@@ -31,7 +31,7 @@ By now your storage situation may be getting dire. I've seen worse bases, but no
 At the end of every season, the &6Book fair&r opens, a special shop with different skill books. I always stop by to see what's changed, and I write it all down, honestly. | No fim de cada estação, a &6Book fair&r abre: uma loja especial com livros de habilidade diferentes. Eu sempre passo lá para ver o que mudou e, sinceramente, anoto tudo.
 
 = 44ACDBB4DE598EA6 veronica
-Think about it: the &6Recycling Machine&r turns what would be junk into useful materials. I had a pile of things I swore were worthless, and it saved them all. | Pensa só: a &6Recycling Machine&r transforma o que seria lixo em material útil. Eu tinha uma pilha de coisas que jurava que não servia para nada, e ela aproveitou todas.
+Think about it: the &6Recycling Machine&r turns what would be junk into useful materials. I had a pile of things I swore were worthless, and it saved them all. | Pensa só: a &6Máquina de Reciclagem&r transforma o que seria lixo em material útil. Eu tinha uma pilha de coisas que jurava que não servia para nada, e ela aproveitou todas.
 And that's not all: it doubles the amount of ore you get from raw ore. Double? I didn't believe it the first time I saw it. | E não para por aí: ela ainda dobra a quantidade de minérios que você recebe a partir de minério bruto. Dobrar? Não acreditei na primeira vez que vi.
 
 = 6C95E6AEEC55CFA5 veronica
@@ -40,7 +40,7 @@ When they get a redstone signal, &6Copper Pipes&r pull items out of inventories 
 Different kinds of pipes can build handy systems for moving items around your farm. Arranging them is my favorite part. | Tubos de tipos diferentes formam sistemas práticos para levar itens pela sua fazenda. Organizar tudo isso é a minha parte favorita.
 
 = 4759B2BFFF26E78F veronica
-The &6Artisan Hopper&r is a machine powered by &dSparkstone&r that automates collecting from nearby &6Artisan Machines&r. I was so happy when I found it, I nearly danced. | O &6Artisan Hopper&r é uma máquina movida por &dSparkstone&r que automatiza a coleta das &6Máquinas Artesãs&r vizinhas. Fiquei tão feliz quando descobri que quase dancei.
+The &6Artisan Hopper&r is a machine powered by &dSparkstone&r that automates collecting from nearby &6Artisan Machines&r. I was so happy when I found it, I nearly danced. | O &6Funil Artesanal&r é uma máquina movida por &dPedra-Faísca&r que automatiza a coleta das &6Máquinas Artesãs&r vizinhas. Fiquei tão feliz quando descobri que quase dancei.
 Items placed in the inventory above it go straight into any nearby Artisan Machine that accepts them. No filtering needed. What more could I ask for? | Coloque os itens no inventário em cima dele e eles entram direto nas Máquinas Artesãs próximas que aceitam esse item. Sem filtro. O que mais eu poderia pedir?
 It needs sparkstone in its inventory and an inventory below it to deposit items into. Without them, it won't do a thing. | Ele precisa de sparkstone no inventário e de um inventário embaixo para depositar os itens. Sem isso, ele não faz nada.
 
@@ -70,7 +70,7 @@ Finishing the &6Boiler Room&r gets you the blueprints for mechanical power, whic
 &oCreate is not required for progression.&r | &oO Create não é necessário para avançar.&r
 
 = 472A339723DE2777 veronica
-Put a &6Tapper&r on an &6Acacia&r tree and you'll have &6Sap&r the next day. I'm clumsy with almost everything, so that felt like a miracle to me. | Coloque um &6Tapper&r numa árvore &6Acacia&r e no dia seguinte você tem &6Seiva&r. Sou desastrada com quase tudo, então isso me pareceu um milagre.
+Put a &6Tapper&r on an &6Acacia&r tree and you'll have &6Sap&r the next day. I'm clumsy with almost everything, so that felt like a miracle to me. | Coloque uma &6Torneirinha&r numa árvore &6Acacia&r e no dia seguinte você tem &6Seiva&r. Sou desastrada com quase tudo, então isso me pareceu um milagre.
 Smelt it and it becomes &6Rubber&r, a key resource for Create, used in Belts, Funnels, and other items. Remember that one, you'll be needing a lot of it. | Derreta a seiva e ela vira &6Borracha&r, um recurso essencial do Create, usado em Esteiras, Funnels e outros itens. Guarde essa, porque você vai precisar de muita.
 
 = 6A931F456D6FEA3E veronica
@@ -101,7 +101,7 @@ You set the network's frequency using any item. Pick one, set the frequency, and
 You configure the network by setting the frequency with any item, just like the motors. Pick an item and set it. I always double-check it. | Você configura a rede definindo a frequência com qualquer item, igual aos motores. Escolha um item e defina. Eu sempre confiro duas vezes.
 
 = 26AF7B63E961DF18 veronica
-&6Ender Drawers&r show the same items as the linked drawer, no matter how far away it is. They make moving items easy, but the cost makes them less convenient than they could be. A shame, because I like the look of them. | As &6Ender Drawers&r mostram os mesmos itens da gaveta conectada à distância, não importa quão longe ela esteja. Dá para transportar itens com facilidade, mas o custo deixa elas menos práticas do que poderiam ser. Uma pena, porque eu gosto do visual.
+&6Ender Drawers&r show the same items as the linked drawer, no matter how far away it is. They make moving items easy, but the cost makes them less convenient than they could be. A shame, because I like the look of them. | As &6Ender Gavetas&r mostram os mesmos itens da gaveta conectada à distância, não importa quão longe ela esteja. Dá para transportar itens com facilidade, mas o custo deixa elas menos práticas do que poderiam ser. Uma pena, porque eu gosto do visual.
 They're linked using a Linking Card, so take the card with you when you head out. | Elas se conectam com um Linking Card, então leve o cartão junto na hora de sair.
 
 = 505BE1C2FA826879 veronica
@@ -127,7 +127,7 @@ To turn those items into packages, you'll need a &6Packager&r. It's their partne
 &oPonder both of these blocks to learn more about package logistics&r | &oUse o ponder nesses dois blocos para aprender mais sobre a logística de pacotes&r
 
 = 54B5FB32B885916A veronica
-The &6Bottler&r is a &6Packager&r, but for fluids! I loved that idea, neat liquids are exactly what I want. | A &6Bottler&r é uma &6Empacotadora&r, só que para fluidos! Adorei a ideia, líquido arrumadinho é tudo que eu quero.
+The &6Bottler&r is a &6Packager&r, but for fluids! I loved that idea, neat liquids are exactly what I want. | O &6Engarrafador&r é uma &6Empacotadora&r, só que para fluidos! Adorei a ideia, líquido arrumadinho é tudo que eu quero.
 It can be attached to a &6Fluid Tank&r and transported the same way a package can. | Ela pode ser presa a um &6Tanque de Fluidos&r, e o fluido viaja do mesmo jeito que um pacote.
 
 = 49477F09DF6EBA50 veronica
@@ -160,7 +160,7 @@ Mining Sandstone and the lower types of &6Boulders&r in the Skull Cavern gives a
 &oYou may even find Iridium Ore on the lowest levels, and then I'll give you a fair price...&r | &oVocê pode até achar Minério de Irídio nos níveis mais baixos, e aí sim eu faço um bom preço...&r
 
 = 6412C4FB8294A6E2 carlos
-&dPrismatic Shards&r are the ultimate form of power in Pipinha's Village. I once offered a fortune for one, and nobody would sell. | Os &dPrismatic Shards&r são a forma máxima de poder em Pipinha's Village. Já ofereci uma fortuna por um, e ninguém quis vender.
+&dPrismatic Shards&r are the ultimate form of power in Pipinha's Village. I once offered a fortune for one, and nobody would sell. | Os &dFragmentos Prismáticos&r são a forma máxima de poder em Pipinha's Village. Já ofereci uma fortuna por um, e ninguém quis vender.
 They craft into many of the most powerful items and have various hidden uses. Whoever knows where to look gets rich. | Eles viram muitos dos itens mais poderosos e têm vários usos escondidos. Quem souber onde procurar enriquece.
 They turn up more often the deeper you go in the Skull Cavern, and specific skills can give them to you too. | Aparecem mais quanto mais fundo você vai na Caverna do Crânio, e habilidades específicas também podem dá-los a você.
 
@@ -169,12 +169,12 @@ I, the &6Trader&r, sell machine upgrades for all sorts of farm goods. They add s
 I also have handy trades for useful but annoying items, like Wither Skeleton Skulls. If you want one, just trade with me. | Também tenho trocas úteis para itens bons, mas chatos de conseguir, como Caveiras de Esqueleto Wither. Se você quer uma, é só trocar comigo.
 
 = 1A81A877A381DB97 carlos
-Reaching the bottom of the &6Skull Cavern&r is no walk in the park. Buy a &6Magic Rope&r from me and it drops you into the next layer right away. | Chegar ao fundo da &6Caverna do Crânio&r não é passeio. Compre uma &6Magic Rope&r comigo e ela leva você para a próxima camada na hora.
-Craft it into a &6Magic Tunnel&r instead, if you prefer a sideways trip to the neighboring caves. I'd take the rope, but I'm a creature of habit. | Se preferir uma viagem de lado para as cavernas vizinhas, fabrique um &6Magic Tunnel&r. Eu ficaria com a corda, mas sou de hábitos.
+Reaching the bottom of the &6Skull Cavern&r is no walk in the park. Buy a &6Magic Rope&r from me and it drops you into the next layer right away. | Chegar ao fundo da &6Caverna do Crânio&r não é passeio. Compre uma &6Corda Mágica&r comigo e ela leva você para a próxima camada na hora.
+Craft it into a &6Magic Tunnel&r instead, if you prefer a sideways trip to the neighboring caves. I'd take the rope, but I'm a creature of habit. | Se preferir uma viagem de lado para as cavernas vizinhas, fabrique um &6Túnel Mágico&r. Eu ficaria com a corda, mas sou de hábitos.
 
 = 115795B60C6CA0ED carlos
-Mine ore in the Skull Cavern and you might pull out an &6Omni Geodes&r. Lucky you, I'd have kept it for myself. | Minerando minério na Caverna do Crânio, você pode tirar uma &6Omni Geode&r. Sorte sua, eu ficaria com ela para mim.
-Extract them for any tier of mineral, and with some luck &6Iridium Scrap&r and &dPrismatic Shards&r come out too. Never sell a closed geode, that's my golden rule. | Dela pode sair mineral de qualquer nível e, com sorte, &6Fragmento de Irídio&r e &dPrismatic Shards&r. Nunca venda uma geode fechada, essa é a minha regra de ouro.
+Mine ore in the Skull Cavern and you might pull out an &6Omni Geodes&r. Lucky you, I'd have kept it for myself. | Minerando minério na Caverna do Crânio, você pode tirar um &6Omnigeodo&r. Sorte sua, eu ficaria com ele para mim.
+Extract them for any tier of mineral, and with some luck &6Iridium Scrap&r and &dPrismatic Shards&r come out too. Never sell a closed geode, that's my golden rule. | Dela pode sair mineral de qualquer nível e, com sorte, &6Fragmento de Irídio&r e &dFragmentos Prismáticos&r. Nunca venda uma geode fechada, essa é a minha regra de ouro.
 
 = 7B26713E5E4E25CB carlos
 Keep going deeper into the Skull Cavern and you'll bump into a &dSparkstone&r. Don't stare at it too long, it's bright enough to blind a merchant. | Indo mais fundo na Caverna do Crânio, você vai esbarrar numa tal de &dSparkstone&r. Não fique olhando muito, ela brilha o bastante para cegar um comerciante.
@@ -257,5 +257,5 @@ Four stones, one purpose. &6Sharestones&r link to any stone of their color, and 
 
 = 17064AEF4212B5FF selene
 You have done absolutely everything &6Pipinha's Village&r has to offer. Your farm is the envy of every neighbor for miles. | Você fez absolutamente tudo o que &6Pipinha's Village&r tem a oferecer. Sua fazenda é a inveja de todos os vizinhos num raio de quilômetros.
-And yet you feel empty inside. The &dTrophy of Perfection&r grants unlimited &dPrismatic Shards&r, but at this point you can't see what to do with them. | E mesmo assim resta um vazio aí dentro. O &dTrophy of Perfection&r concede &dPrismatic Shards&r ilimitados, mas a esta altura você não vê para que servem.
+And yet you feel empty inside. The &dTrophy of Perfection&r grants unlimited &dPrismatic Shards&r, but at this point you can't see what to do with them. | E mesmo assim resta um vazio aí dentro. O &dTrophy of Perfection&r concede &dFragmentos Prismáticos&r ilimitados, mas a esta altura você não vê para que servem.
 ...perhaps a speedrun will cure the boredom? | ...talvez uma speedrun cure o tédio?

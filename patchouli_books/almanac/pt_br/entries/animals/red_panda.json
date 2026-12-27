@@ -1,0 +1,17 @@
+{
+  "name": "Panda Vermelho",
+  "category": "patchouli:animals",
+  "icon": "society:ruby",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Coleta: Rubi (20% de chance), Rubi Puro (10% de chance)$(br2)$(l)Observações$()$(br)A coleta exige 3+ corações. Pode ser domado com Bagas Doces. Pandas Vermelhos têm dificuldade para se reproduzir, e as Poções de Milagre têm alta chance de falhar..."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "crittersandcompanions:red_panda",
+      "scale": 0.8,
+      "text": "Pequenos caçadores de tesouro vermelhos."
+    }
+  ]
+}

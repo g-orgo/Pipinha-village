@@ -1,0 +1,26 @@
+{
+  "name": "Batata-doce 🍂",
+  "category": "patchouli:crops",
+  "icon": "veggiesdelight:sweet_potato",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 20$(li)🍂 §4Outono$(li)Preço da semente: :coin: 64$(li)Rendimento: 1-4$(li)Tempo de crescimento: 5 dias$(br2)$(l)Observações$()$(br)Sementes vendidas no Mercado após o primeiro ano."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Sweet Potato Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "veggiesdelight:sweet_potato_crop[age=5]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

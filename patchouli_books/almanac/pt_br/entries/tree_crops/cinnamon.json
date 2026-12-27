@@ -1,0 +1,28 @@
+{
+    "name": "Canela 🍂❆",
+    "category": "patchouli:tree_crops",
+    "icon": "pamhc2trees:cinnamonitem",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Dados$()$(li):coin: 160$(li)🍂 §4Outono§r ❆ §bInverno§r$(li)Rendimento: 1$(li)Estágios de crescimento: 8$(br2)$(l)Observações$()$(li)Veja: $(l:trees/pams/cinnamon)Caneleira$(/l)"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name ": "Plum Tree",
+            "enable_visualize": false,
+            "multiblock": {
+                "mapping": {
+                    "0": "pamhc2trees:pamcinnamon[age=7]",
+                    "L": "pamhc2trees:pamcinnamon[age=6]",
+                    "H": "pamhc2trees:pamcinnamon[age=0]"
+                },
+                "pattern": [
+                    ["0"],
+                    ["L"],
+                    ["H"]
+                ]
+            }
+        }
+    ]
+}

@@ -1,4 +1,24 @@
 {
   "item.autumnity.snail_spawn_egg": "Caixa de Spawn de Caracol",
-  "item.autumnity.turkey_spawn_egg": "Caixa de Spawn de Peru"
+  "item.autumnity.turkey_spawn_egg": "Caixa de Spawn de Peru",
+  "block.autumnity.chiseled_maple_bookshelf": "Estante de Livros Cinzelada de Bordo",
+  "block.autumnity.foul_berry_basket": "Cesto de Bagas Podres",
+  "block.autumnity.maple_boards": "Tábuas de Bordo",
+  "block.autumnity.maple_hanging_sign": "Placa Suspensa de Bordo",
+  "block.autumnity.maple_leaf_pile": "Pilha de Folhas de Bordo",
+  "block.autumnity.maple_wall_hanging_sign": "Placa Suspensa de Parede de Bordo",
+  "block.autumnity.orange_maple_leaf_pile": "Pilha de Folhas Laranja de Bordo",
+  "block.autumnity.red_maple_leaf_pile": "Pilha de Folhas Vermelhas de Bordo",
+  "block.autumnity.yellow_maple_leaf_pile": "Pilha de Folhas Amarelas de Bordo",
+  "block.minecraft.banner.autumnity.maple_leaf.light_blue": "Folha Azul-Clara de Bordo",
+  "block.minecraft.banner.autumnity.maple_leaf.light_gray": "Folha Cinza-Clara de Bordo",
+  "item.autumnity.foul_soup": "Sopa Podre",
+  "item.autumnity.large_maple_boat": "Bote Grande de Bordo",
+  "item.autumnity.maple_chest_boat": "Bote de Bordo com Baú",
+  "item.autumnity.maple_furnace_boat": "Bote de Bordo com Fornalha",
+  "painting.autumnity.pumpkin.author": "Markus1002",
+  "painting.autumnity.pumpkin.title": "Abóbora",
+  "painting.autumnity.snail.author": "Markus1002",
+  "painting.autumnity.snail.title": "Caracol",
+  "subtitles.autumnity.item.armor.equip_snail": "O Peitoral de Concha de Caracol chacoalha"
 }

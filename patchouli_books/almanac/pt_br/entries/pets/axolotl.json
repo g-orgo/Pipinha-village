@@ -1,0 +1,17 @@
+{
+  "name": "Axolote",
+  "category": "patchouli:pets",
+  "icon": "beachparty:rubber_ring_axolotl",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Presentes possíveis:$()$(br)Amigo Axolote, Boia de Axolote"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:axolotl",
+      "scale": 0.8  ,
+      "text": "Nativo das Cavernas Exuberantes, adora caçar peixes"
+    }
+  ]
+}

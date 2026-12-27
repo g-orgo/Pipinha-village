@@ -1,0 +1,18 @@
+{
+  "name": "Garoupa-Vermelha",
+  "category": "patchouli:fish",
+  "icon": "aquaculture:red_grouper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 80$(li)§0🔥 §6Verão§0$(li)Água: Oceano$(li)Clima: Qualquer$(li)Horário: Noite"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "aquaculture:red_grouper",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Observador de peixes desaparecido."
+    }
+  ]
+}

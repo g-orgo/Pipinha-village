@@ -1,0 +1,22 @@
+{
+  "name": "Grade",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/grid.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O modo grade coloca blocos em forma de grade! Útil para tochas, pedra luminosa etc. À medida que o alcance aumenta, os blocos ficam mais distantes uns dos outros, até que a área simplesmente fica maior. $(br2)Este também é um modo de troca que permite trocar blocos em forma de grade."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Modo Grade",
+      "images": [
+        "buildinggadgets2:textures/book/images/mode_grid.png",
+        "buildinggadgets2:textures/book/images/mode_grid2.png"
+      ],
+      "border": true,
+      "text": "Troque as imagens acima para ver as diferentes opções"
+    }
+  ]
+}

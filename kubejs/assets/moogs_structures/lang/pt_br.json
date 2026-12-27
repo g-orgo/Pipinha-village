@@ -1,0 +1,16 @@
+{
+  "moogs_structures.cloth_required.message": "A configuração do Moog's Structure Lib precisa da Cloth Config API. Instale-a para configurar no jogo.",
+  "moogs_structures.cloth_required.title": "Moog's Structure Lib",
+  "moogs_structures.config.all_of_mod": "Todas as %s",
+  "moogs_structures.config.category.replace_vanilla": "Substituir Estruturas do Vanilla",
+  "moogs_structures.config.category.structures": "Estruturas",
+  "moogs_structures.config.disabled": "Não",
+  "moogs_structures.config.enabled": "Sim",
+  "moogs_structures.config.mod_frequency.tooltip": "Quão comum é cada estrutura %s. 2x significa cerca de duas vezes mais, 0.5x cerca da metade.",
+  "moogs_structures.config.preview": "Visualização",
+  "moogs_structures.config.preview.unavailable": "Sem pré-visualização: este mod não definiu um link de pré-visualização (mod_slug).",
+  "moogs_structures.config.reload_notice": "As mudanças valem depois que você recarregar o mundo (saia para o título e entre de novo, ou use /reload), e afetam apenas os chunks gerados depois.",
+  "moogs_structures.config.title": "Moog's Structures",
+  "moogs_structures.config.universal_frequency": "Frequência universal",
+  "moogs_structures.config.universal_frequency.tooltip": "Quão comum é cada estrutura do Moog's. 2x significa cerca de duas vezes mais, 0.5x cerca da metade."
+}

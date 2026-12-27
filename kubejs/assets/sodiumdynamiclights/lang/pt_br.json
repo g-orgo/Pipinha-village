@@ -1,0 +1,17 @@
+{
+  "sodium.dynamiclights.options.blockentities": "Iluminação Dinâmica de Entidades de Blocos",
+  "sodium.dynamiclights.options.blockentities.desc": "Se ativado, as entidades de blocos terão iluminação dinâmica.",
+  "sodium.dynamiclights.options.creeper": "Qualidade da Iluminação do Creeper",
+  "sodium.dynamiclights.options.creeper.desc": "Configura a taxa de atualização da iluminação do Creeper.",
+  "sodium.dynamiclights.options.entities": "Iluminação Dinâmica de Entidades",
+  "sodium.dynamiclights.options.entities.desc": "Se ativado, entidades (como mobs e itens largados) terão iluminação dinâmica.",
+  "sodium.dynamiclights.options.mode": "Modo de Qualidade",
+  "sodium.dynamiclights.options.mode.desc": "Configura a taxa de atualização das fontes de luz dinâmicas",
+  "sodium.dynamiclights.options.page": "Luzes dinâmicas",
+  "sodium.dynamiclights.options.self": "Iluminação na Mão",
+  "sodium.dynamiclights.options.self.desc": "Permite iluminação dinâmica em primeira pessoa. É recomendável desativar isso se você estiver usando sombreadores com iluminação dinâmica própria.",
+  "sodium.dynamiclights.options.tnt": "Qualidade da Iluminação do TNT",
+  "sodium.dynamiclights.options.tnt.desc": "Configura a taxa de atualização da iluminação do TNT.",
+  "sodium.dynamiclights.options.underwater": "Apagar ao Estar Debaixo d'Água",
+  "sodium.dynamiclights.options.underwater.desc": "Habilita a verificação de fontes de luz sensíveis à água. Isso significa que alguns itens não irão emitir luz enquanto estiverem submersos em água."
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Urso Polar",
+  "category": "patchouli:pets",
+  "icon": "minecraft:snowball",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Presentes possíveis:$()$(br)Chapéu de Ursinho de Pelúcia"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:polar_bear",
+      "scale": 0.7,
+      "text": "Tome muito cuidado para não levar um ataque"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Pimenta Fantasma 🔥",
+  "category": "patchouli:crops",
+  "icon": "vintagedelight:ghost_pepper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 36$(li)🔥 §6Verão§r$(li)Preço da semente: :coin: 64$(li)Rendimento: 2-3$(li)Tempo de crescimento: 7 dias$(br2)$(l)Observações$()$(br)Sementes vendidas no Mercado após o primeiro ano."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Ghost Pepper Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "vintagedelight:ghost_pepper_crop[age=7]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

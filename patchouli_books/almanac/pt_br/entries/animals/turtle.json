@@ -1,0 +1,17 @@
+{
+  "name": "Tartaruga",
+  "category": "patchouli:animals",
+  "icon": "minecraft:turtle_egg",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Ovo: Ovo de Tartaruga"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:turtle",
+      "scale": 0.8,
+      "text": "Faz parte do clube das Tartarugas"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "l2library.configuration.restoreFullHealthOnRespawn": "Restaurar a vida cheia ao renascer",
+  "l2library.configuration.restoreFullHealthOnRespawn.tooltip": "",
+  "l2library.configuration.section.l2configs.l2library.server.toml": "Configuração do Servidor do L2Library",
+  "l2library.configuration.section.l2configs.l2library.server.toml.title": "Configuração do Servidor do L2Library",
+  "l2library.configuration.title": "Configuração do L2Library",
+  "l2library.title": "L2Library"
+}

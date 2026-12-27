@@ -1,0 +1,10 @@
+{
+  "block.sawmill.sawmill": "Serra",
+  "container.sawmill.sawmill": "Serra",
+  "entity.minecraft.villager.carpenter": "Carpinteiro",
+  "entity.minecraft.villager.sawmill.carpenter": "Carpinteiro",
+  "sawmill.category.wood_cutting": "Corte de madeira",
+  "subtitles.sawmill.entity.villager.work_carpenter": "Trabalho do carpinteiro",
+  "subtitles.sawmill.ui.sawmill.take_result": "Serraria usada",
+  "tag.recipe_type.sawmill.whitelist": "Lista de Permissão"
+}

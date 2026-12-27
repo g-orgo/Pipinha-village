@@ -1,0 +1,17 @@
+{
+  "name": "Esquilo",
+  "category": "patchouli:animals",
+  "icon": "pamhc2trees:hazelnutitem",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Coleta: Bagas, Avelã (25% de chance)$(li)Solta: Avelã$(br2)$(l)Observações$()$(br)A coleta exige 2+ corações. Pode ser encontrado em biomas de Planície e Floresta."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "wildernature:squirrel",
+      "scale": 0.7,
+      "text": "Por saberem subir em árvores, são um animal particularmente complicado de criar."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Porco da Neve",
+  "category": "patchouli:animals",
+  "icon": "snowpig:frozen_porkchop",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Coleta: Trufa (20% de chance)$(li)Solta: Carne de Porco Congelada$(br2)$(l)Observações$()$(br)A coleta exige 4+ corações de afeição. Pode ser encontrado em biomas nevados e não é afetado pelo frio do Inverno."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "snowpig:snow_pig",
+      "scale": 0.7,
+      "text": "Um porco que parece ter sido consumido pela geada. Quem sabe existe um jeito de fazer esses..."
+    }
+  ]
+}

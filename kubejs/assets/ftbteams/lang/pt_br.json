@@ -1,0 +1,14 @@
+{
+  "ftbteams.config.server.limited_lives": "Vidas Limitadas da Equipe",
+  "ftbteams.config.server.limited_lives.tooltip": "Se >0, as vidas limitadas da equipe valem:\n• Quando membros morrem, uma vida do grupo é perdida\n• Se um membro morrer quando o grupo não tiver mais vidas, ele é expulso do grupo\n• Se o dono do grupo morrer, um membro aleatório é promovido a dono (oficiais têm prioridade)\n• Grupos sem vidas restantes não podem convidar novos membros.",
+  "ftbteams.config.server.max_party_size": "Tamanho Máximo da Equipe do Grupo",
+  "ftbteams.config.server.max_party_size.tooltip": "Se >0, equipes de grupo podem ter no máximo esse número de jogadores.\nSe 0, não há limite de tamanho para as equipes.\nObs.: se esta configuração for alterada e já existirem equipes maiores que o novo valor no servidor, elas poderão continuar no tamanho atual, mas não poderão convidar novos membros.",
+  "ftbteams.disbanded_no_lives": "Seu grupo foi desfeito porque ficou sem vidas e jogadores!",
+  "ftbteams.kicked_no_lives": "O jogador %s foi expulso porque morreu e seu grupo não tem mais vidas!",
+  "ftbteams.lost_a_life": "Seu grupo perdeu uma vida! Restam %s / %s vidas!",
+  "ftbteams.message.limited_lives": "Seu grupo tem %s / %s vidas restantes!",
+  "ftbteams.message.limited_lives.warn": "Se você morrer, será expulso do grupo!",
+  "ftbteams.out_of_lives": "Seu grupo ficou sem vidas! Não é possível convidar novos membros!",
+  "ftbteams.party_full": "Não é possível adicionar novos jogadores, seu grupo está cheio! O tamanho máximo é %s membro(s)",
+  "key.categories.ftbteams": "Equipes FTB"
+}

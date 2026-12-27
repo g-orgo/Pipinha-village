@@ -1,3 +1,7 @@
 {
-  "item.snowpig.snow_pig_spawn_egg": "Caixa de Spawn de Porco da Neve"
+  "item.snowpig.snow_pig_spawn_egg": "Caixa de Spawn de Porco da Neve",
+  "jukebox_song.snowpig.frosty_snig": "Luz - Frosty Snig",
+  "subtitles.entity.snow_pig.ambient": "O Porco de Neve grunhe",
+  "subtitles.entity.snow_pig.death": "O Porco de Neve morre",
+  "subtitles.entity.snow_pig.hurt": "O Porco de Neve se machuca"
 }

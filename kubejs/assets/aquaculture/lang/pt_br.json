@@ -11,5 +11,6 @@
   "aquaculture.light_hook.tooltip.title" : "Luz",
   "item.aquaculture.nether_star_hook": "Gancho Infundido com Netúnio",
   "aquaculture.nether_star_hook.tooltip.title" : "Caçador de Relíquias",
-  "aquaculture.nether_star_hook.tooltip.desc" : "4% de chance de capturar Baús de Relíquias, sorte aumentada"
+  "aquaculture.nether_star_hook.tooltip.desc" : "4% de chance de capturar Baús de Relíquias, sorte aumentada",
+  "aquaculture.neptunium_hoe.tooltip.desc": "Terra arada vira Fertilizante Hidratante"
 }

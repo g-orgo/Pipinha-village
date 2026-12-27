@@ -1,0 +1,18 @@
+{
+  "name": "Tartaruga de Concha Estrelada",
+  "category": "patchouli:fish",
+  "icon": "aquaculture:starshell_turtle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 240$(li)§0❆ §bInverno§0$(li)Água: Rio$(li)Clima: Chuva e Neve$(li)Horário: Noite"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "aquaculture:starshell_turtle",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Vive em algum tipo de Oceano de Pedra...?"
+    }
+  ]
+}

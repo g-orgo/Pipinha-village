@@ -1,0 +1,13 @@
+{
+  "meza_core.config.category.support": "Suporte",
+  "meza_core.config.support.cta": "Clique aqui para apoiar!",
+  "meza_core.config.support.cta.tooltip": "Clique no link da página do Ko-fi para ver os níveis e as vantagens",
+  "meza_core.config.support.description1": "Obrigado por usar este mod ❤\nManter ele dá trabalho, café e um pouco de pó mágico.\n\nSe você quiser apoiar as próximas atualizações, ou só quer ver seu nome em letreiro de neon, considere se tornar um patrocinador.",
+  "meza_core.config.support.description2": "Também ajuda a explicar para o meu bichinho de pelúcia de lagarto por que eu ainda estou no teclado às 2 da manhã.",
+  "meza_core.config.support.empty": "Se você está mexendo nessas configurações, você é exatamente o tipo de pessoa que conhece a alegria de descobrir algo feito com carinho (e provavelmente é por isso que estou acordado muito depois da hora de dormir fazendo isso).\n\nNo momento, esta pequena aventura de modding ainda não encontrou o primeiro apoiador. Sem pressão, mas seria bem especial se fosse você.\nPense nisso como acender a primeira tocha em um mundo novo: é um gesto pequeno, mas muda tudo.",
+  "meza_core.config.support.list": "E um grande obrigado a quem continuou por aqui",
+  "meza_core.config.support.newcomers": "Um caloroso bem-vindo aos nossos apoiadores dos últimos dias",
+  "meza_core.discord": "Discord",
+  "meza_core.reminder": "Ei, você está usando os seguintes mods da Meza: \n%s\nSe você quiser apoiar as próximas atualizações, considere se tornar um patrocinador.",
+  "meza_core.support": "Apoie no Ko-fi"
+}

@@ -1,0 +1,15 @@
+{
+  "advancements.biomeswevegone.adventure.oh_the_biomes_weve_gone.title": "Oh, os Biomas que Nós Atravessamos",
+  "advancements.biomeswevegone.title.root": "Oh, os Biomas que Nós Atravessamos",
+  "biome.biomeswevegone.crag_gardens": "Jardins de Penhasco",
+  "block.biomeswevegone.aloe_vera": "Babosa",
+  "block.biomeswevegone.angelica": "Angélica",
+  "block.biomeswevegone.carved_pale_pumpkin": "Abóbora Pálida Entalhada",
+  "block.biomeswevegone.indigo_jacaranda_sapling": "Muda Índigo de Jacarandá",
+  "block.biomeswevegone.magenta_pitcher_plant": "Planta Jarro Magenta",
+  "block.biomeswevegone.palo_verde_sapling": "Muda de Palo-Verde",
+  "entity.minecraft.villager.biomeswevegone.forager": "Coletor",
+  "entity.minecraft.villager.forager": "Coletor",
+  "item.biomeswevegone.pale_pumpkin_seeds": "Sementes de Abóbora Pálida",
+  "item.biomeswevegone.petal_wreath": "Guirlanda de Pétalas"
+}

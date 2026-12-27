@@ -1,0 +1,21 @@
+{
+  "key.categories.punchy.mixpacks": "Pacotes de Mix do Punchy",
+  "key.category.punchy.mixpacks": "Pacotes de Mix do Punchy",
+  "punchy.config.blacklist.dual_handed.short": "Duplo",
+  "punchy.config.option.firstperson_hide_pitch": "Ângulo de ocultação FPM",
+  "punchy.config.option.interactive_stuff_compat": "Ativar compatibilidade com InteractiveStuff",
+  "punchy.menu.group.moves": "Movimentos do Punchy",
+  "punchy.menu.tab.mix.short": "Misturar",
+  "punchy.mixpacks.title": "Misture os Pacotes",
+  "punchy.tuning.hand.main": "PRINCIPAL",
+  "punchy.tuning.hand.off": "Não",
+  "punchy.tuning.property.scale": "escala",
+  "punchy.tuning.selection.chest_proxy": "Proxy do baú %s",
+  "punchy.tuning.selection.fishing_line_proxy": "Proxy da linha de pesca %s",
+  "punchy.tuning.selection.fluid_proxy": "Proxy do fluido %s",
+  "punchy.tuning.selection.paddle_proxy": "Proxy do remo %s",
+  "punchy.tuning.target.chest_proxy": "proxy-do-baú",
+  "punchy.tuning.target.fishing_line_proxy": "proxy-da-linha-de-pesca",
+  "punchy.tuning.target.fluid_proxy": "proxy-do-fluido",
+  "punchy.tuning.target.paddle_proxy": "proxy-do-remo"
+}

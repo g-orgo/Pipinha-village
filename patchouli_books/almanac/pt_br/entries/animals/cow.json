@@ -1,0 +1,17 @@
+{
+  "name": "Vaca",
+  "category": "patchouli:animals",
+  "icon": "society:large_milk",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: :coin: 512$(li)Leite: Leite$(li)Intervalo da ordenha: 1 dia$(li)Solta: Carne Crua, Couro"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:cow",
+      "scale": 0.8,
+      "text": "Sua vaca de fazenda básica. Fácil de criar, mas não vale muito."
+    }
+  ]
+}

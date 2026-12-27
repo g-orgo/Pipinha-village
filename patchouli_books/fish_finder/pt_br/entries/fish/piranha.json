@@ -1,0 +1,18 @@
+{
+  "name": "Piranha",
+  "category": "patchouli:fish",
+  "icon": "aquaculture:piranha",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 48$(li)§0🔥 §6Verão§0$(li)Água: Doce$(li)Clima: Chuva Neve$(li)Horário: Noite"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "aquaculture:piranha",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Vai te comer."
+    }
+  ]
+}

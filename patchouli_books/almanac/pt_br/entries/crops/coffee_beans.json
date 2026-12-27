@@ -1,0 +1,26 @@
+{
+  "name": "Grãos de Café 🌼",
+  "category": "patchouli:crops",
+  "icon": "herbalbrews:coffee_beans",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 8$(li)🌼 §2Primavera§r$(li)Rendimento: 1-2$(li)Tempo de crescimento: 3 dias$(br2)$(l)Observações$()$(br)Encontrado em biomas tipo Selva.$(br)Sem sementes, basta plantar a fruta."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Coffee Beans Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "herbalbrews:coffee_plant[age=3]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

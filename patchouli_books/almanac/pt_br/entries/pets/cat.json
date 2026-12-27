@@ -1,0 +1,17 @@
+{
+  "name": "Gato",
+  "category": "patchouli:pets",
+  "icon": "minecraft:cod",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Presentes possíveis:$()$(br)Chapéu de Orelhas de Neko, Fóssil de Jaguatirica$(br2)$(l)Domesticação$()$(br)Peixe"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:cat",
+      "scale": 0.7,
+      "text": "Dê ao seu gato laranja o nome de Coquito e ao cinza o nome de Basil"
+    }
+  ]
+}

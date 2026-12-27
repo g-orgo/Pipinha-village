@@ -1,0 +1,35 @@
+{
+  "name": "Cerejeira",
+  "icon": "minecraft:cherry_sapling",
+  "category": "bonsaitrees4:minecraft",
+  "pages": [
+    {
+      "type": "bonsaitrees4:tree",
+      "tree_name": "Cerejeira",
+      "tree_sapling": "minecraft:cherry_sapling"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "No Minecraft",
+      "text": "As flores de cerejeira têm folhas rosa vivo e galhos curvados, que lembram um pouco os das acácias. Só nascem naturalmente no bioma de bosque de cerejeiras.",
+      "url": "https://minecraft.wiki/w/Cherry",
+      "link_text": "Minecraft Wiki"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "Na Terra",
+      "text": "A flor de cerejeira, ou sakura, é a flor das árvores do subgênero Cerasus de Prunus. \"Sakura\" costuma se referir às flores de cerejeiras ornamentais, como cultivares de Prunus serrulata, e não às árvores cultivadas pelos frutos. São comuns no Leste Asiático, especialmente no Japão, onde são cultivadas e deram origem a muitas variedades.",
+      "url": "https://en.wikipedia.org/wiki/Cherry_blossom",
+      "link_text": "Wikipedia"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "bonsaitrees4:textures/patchouli/cherry_tree.png",
+        "bonsaitrees4:textures/patchouli/cherry_leaves.png",
+        "bonsaitrees4:textures/patchouli/cherry_tea.png"
+      ]
+    }
+  ]
+}

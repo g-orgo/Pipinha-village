@@ -1,0 +1,10 @@
+{
+  "iris.keybind.wireframe": "Wireframe (só no single player)",
+  "iris.keybinds": "Íris",
+  "iris.load.failure.generic": "Iris encontrou um problema ao tentar carregar o shader; reporte isso aos desenvolvedores do Iris. ",
+  "iris.load.failure.shader": "O pacote de shaders falhou ao carregar! Reporte o erro ao desenvolvedor do shader. ",
+  "iris.shaders.debug.restartNoDebug": "A depuração de shader foi ativada; a depuração do OpenGL não é suportada no NeoForge.",
+  "iris.unsupported.iris": "Íris",
+  "options.iris.colorSpace": "Espaço de Cor",
+  "options.iris.colorSpace.sodium_tooltip": "O espaço de cor para o qual a tela será convertida. Funciona em cima dos pacotes de shaders. Use SRGB se não tiver certeza."
+}

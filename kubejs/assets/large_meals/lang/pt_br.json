@@ -1,0 +1,23 @@
+{
+  "block.large_meals.mushroom_pot_pie_block": "Torta de Cogumelos na Panela",
+  "block.large_meals.omurice_block": "Omurice",
+  "block.large_meals.roasted_mutton_rack_block": "Carré de Carneiro Assado",
+  "item.large_meals.chicken_curry": "Curry de Frango",
+  "item.large_meals.cod_deluxe": "Bacalhau Deluxe",
+  "item.large_meals.cooked_mutton_rack": "Carré de Carneiro Cozido",
+  "item.large_meals.hearty_lunch": "Almoço Reforçado",
+  "item.large_meals.mushroom_pot_pie": "Prato de Torta de Cogumelos na Panela",
+  "item.large_meals.omurice": "Tigela de Omurice",
+  "item.large_meals.pasta_with_mushroom_sauce": "Massa com Molho de Cogumelos",
+  "item.large_meals.potato_soup": "Sopa de Batata",
+  "item.large_meals.pufferfish_broth": "Caldo de Baiacu",
+  "item.large_meals.raw_mutton_rack": "Carré de Carneiro Cru",
+  "item.large_meals.red_soup": "Sopa Vermelha",
+  "item.large_meals.rice_pudding": "Pudim de Arroz",
+  "item.large_meals.roasted_mutton_rack": "Prato de Carré de Carneiro Assado",
+  "item.large_meals.sweet_berry_custard": "Pudim de Amora",
+  "item.large_meals.tomato_egg_soup": "Sopa de Tomate com Ovo",
+  "large_meals.advancement.get_mutton_rack": "Açougueiro de Ovelhas",
+  "large_meals.advancement.get_mutton_rack.desc": "Use uma Faca para extrair o Carré da Ovelha",
+  "pack.large_meals.mod.description": "Recursos do Large Meals"
+}

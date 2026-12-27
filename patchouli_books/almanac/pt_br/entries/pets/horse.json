@@ -1,0 +1,13 @@
+{
+  "name": "Cavalo",
+  "category": "patchouli:pets",
+  "icon": "minecraft:saddle",
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:horse",
+      "scale": 0.7,
+      "text": "Mais barato que um carro!"
+    }
+  ]
+}

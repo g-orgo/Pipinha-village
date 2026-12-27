@@ -1,0 +1,26 @@
+{
+  "name": "Fruta Antiga 🌼🔥🍂",
+  "category": "patchouli:crops",
+  "icon": "society:ancient_fruit",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 128$(li)🌼 §2Primavera§r 🔥 §6Verão§r 🍂 §4Outono$(li)Rendimento: 1$(li)Tempo de crescimento: 10 dias$(br2)$(l)Observações$()$(br)As sementes são extremamente raras. Uma Engrenagem Antiga provavelmente é o caminho mais fácil."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Ancient Fruit Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "society:ancient_fruit[age=10]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "text.autoconfig.chat_heads.option.detectNameAliases": "Detectar apelidos de nomes automaticamente",
+  "text.autoconfig.chat_heads.option.detectNameAliases.@Tooltip": "Isso vai procurar respostas aos comandos /realname nos\nservidores EssentialsX e adicionar um apelido automaticamente.",
+  "text.autoconfig.chat_heads.option.drawShadow": "Renderizar sombra",
+  "text.autoconfig.chat_heads.option.renderPosition": "Posição de renderização",
+  "text.autoconfig.chat_heads.option.renderPosition.@Tooltip": "Onde renderizar as cabeças do chat\n\nObservação: \"Antes do Nome\" pode ser incompatível com alguns mods.\nPara Caxton e Modern UI, \"Antes da Linha\" será usado automaticamente.",
+  "text.autoconfig.chat_heads.option.renderPosition.BEFORE_LINE": "Antes da Linha",
+  "text.autoconfig.chat_heads.option.renderPosition.BEFORE_NAME": "Antes do Nome",
+  "text.autoconfig.chat_heads.option.threeDeeNess": "Tridimensionalidade",
+  "text.autoconfig.chat_heads.option.threeDeeNess.@Tooltip": "Renderiza a camada do chapéu um pouco maior\npara fazer as cabeças do chat parecerem menos planas.\nIsso pode causar alguns problemas de renderização."
+}

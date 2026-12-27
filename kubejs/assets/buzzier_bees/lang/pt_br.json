@@ -2,5 +2,20 @@
   "advancements.buzzier_bees.husbandry.use_honey_apple.description": "Use uma Maçã Dourada de Mel para curar Levitação",
   "item.buzzier_bees.honey_apple": "Maçã Dourada de Mel",
   "item.buzzier_bees.moobloom_spawn_egg": "Caixa de Spawn de Moobloom",
-  "item.buzzier_bees.grizzly_bear_spawn_egg": "Caixa de Spawn de Urso Pardo"
+  "item.buzzier_bees.grizzly_bear_spawn_egg": "Caixa de Spawn de Urso Pardo",
+  "advancements.buzzier_bees.adventure.four_leaf_clover.description": "Encontre um Trevo de Quatro Folhas",
+  "advancements.buzzier_bees.adventure.four_leaf_clover.title": "Melhor Sorte da Próxima Vez",
+  "advancements.buzzier_bees.husbandry.use_glazed_porkchop.description": "Use uma Costeleta de Porco Glaceada para curar a Fadiga de Mineração",
+  "advancements.buzzier_bees.husbandry.use_glazed_porkchop.title": "Joelhos Fracos, Braços de Mel",
+  "advancements.buzzier_bees.husbandry.use_honey_apple.title": "Uma Maçã por Dia",
+  "advancements.buzzier_bees.husbandry.use_honey_bread.description": "Use um Pão de Mel para curar a Lentidão",
+  "advancements.buzzier_bees.husbandry.use_honey_bread.title": "Mel, Estou Bem",
+  "block.buzzier_bees.cupric_candle": "Vela de Cobre",
+  "block.buzzier_bees.cupric_candle_cake": "Bolo de Vela de Cobre",
+  "block.buzzier_bees.ender_candle_cake": "Bolo de Vela Ender",
+  "block.buzzier_bees.soul_candle_cake": "Bolo de Vela de Alma",
+  "block.minecraft.banner.buzzier_bees.honeycomb.light_blue": "Favo Azul-Claro",
+  "block.minecraft.banner.buzzier_bees.honeycomb.light_gray": "Favo Cinza-Claro",
+  "painting.buzzier_bees.candle.author": "cinco",
+  "painting.buzzier_bees.candle.title": "Vela"
 }

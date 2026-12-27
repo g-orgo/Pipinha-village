@@ -1,0 +1,26 @@
+{
+  "name": "Brócolis 🍂",
+  "category": "patchouli:crops",
+  "icon": "veggiesdelight:broccoli",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 54$(li)🍂 §4Outono$(li)Preço da semente: Não é vendido$(li)Rendimento: 1$(li)Tempo de crescimento: 5 dias"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Broccoli Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "veggiesdelight:broccoli_crop[age=5]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

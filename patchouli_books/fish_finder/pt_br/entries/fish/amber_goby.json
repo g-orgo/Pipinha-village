@@ -1,0 +1,19 @@
+{
+  "name": "Gobião Âmbar",
+  "category": "patchouli:fish",
+  "icon": "unusualfishmod:raw_amber_goby",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 288$(li)§0🍂 §4Outono§0$(li)Água: Doce$(li)Clima: Limpo$(li)Horário: Noite"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "unusualfishmod:amber_goby",
+      "scale": 0.8,
+      "rotate": true,
+      "offset": -0.3,
+      "text": "Âmbar como o cabelo de alguém querido."
+    }
+  ]
+}

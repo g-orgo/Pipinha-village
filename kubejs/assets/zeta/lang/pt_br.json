@@ -1,0 +1,13 @@
+{
+  "zeta.gui.config.default": "Definir como padrão",
+  "zeta.gui.config.defaultvalue": "Padrão: %s",
+  "zeta.gui.config.discard": "Descartar alterações",
+  "zeta.gui.config.header": "Configuração de %s",
+  "zeta.gui.config.missingaddon": "Falta o mod complemento necessário para esta categoria",
+  "zeta.gui.config.nchildren": "%d filhos",
+  "zeta.gui.config.onechild": "1 filho",
+  "zeta.gui.config.save": "Salvar Mudanças",
+  "zeta.gui.config.subcategories": "------- Subcategorias -------",
+  "zeta.jei.hint_preamble": "[Zeta]\n",
+  "zeta.misc.mod_disabled": "Desativado. Instale %s para ativar."
+}

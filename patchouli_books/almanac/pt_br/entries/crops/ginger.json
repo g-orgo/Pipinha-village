@@ -1,0 +1,26 @@
+{
+  "name": "Gengibre ❆",
+  "category": "patchouli:crops",
+  "icon": "snowyspirit:ginger",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 24$(li)❆ §bInverno$(li)Preço da semente: :coin: 4$(li)Rendimento: 1$(li)Tempo de crescimento: 7 dias"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Ginger Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "snowyspirit:ginger[age=7]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

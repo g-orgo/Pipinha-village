@@ -1,0 +1,8 @@
+{
+  "config.immersive_paintings.client.thumbnailSize": "Tamanho da Miniatura",
+  "entity.immersive_paintings.graffiti": "Grafite",
+  "immersive_paintings.gui.pixelart": "Pixel Art",
+  "immersive_paintings.gui.zoom": "Zoom de %s%%",
+  "immersive_paintings.material.amethyst": "Ametista",
+  "item.immersive_paintings.graffiti": "Grafite"
+}

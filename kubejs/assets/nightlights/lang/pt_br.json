@@ -1,0 +1,16 @@
+{
+  "key.categories.nightlights": "Luminárias",
+  "key.nightlights.open_config": "Abrir Configurações do Night Lights",
+  "nightlights.command.client_only": "Este comando só pode ser usado do lado do cliente",
+  "nightlights.command.config_opened": "Tela de configurações do Night Lights aberta",
+  "nightlights.command.failed_to_open": "Falha ao abrir a tela de configurações",
+  "nightlights.config.cancel": "Cancelar",
+  "nightlights.config.ceiling_brightness": "Brilho da Luz do Teto",
+  "nightlights.config.disabled": "Não",
+  "nightlights.config.enabled": "Sim",
+  "nightlights.config.hot_reload": "Recarregamento Rápido: %s",
+  "nightlights.config.nightlight_brightness": "Brilho da Luz Noturna",
+  "nightlights.config.reload": "Recarregar Configuração",
+  "nightlights.config.save": "Salvar",
+  "nightlights.config.title": "Configuração do Night Lights"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Chá Verde 🌼🔥🍂",
+  "category": "patchouli:crops",
+  "icon": "herbalbrews:green_tea_leaf",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 4$(li)🌼 §2Primavera§r 🔥 §6Verão§r 🍂 §4Outono$(li)Rendimento: 1$(li)Tempo de crescimento: 3 dias$(br2)$(l)Observações$()$(br)Encontrado em balões verdes.$(br)Blocos de Folha de Chá Verde podem ser colocados no mundo para secar aos poucos"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Tea Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "herbalbrews:tea_plant[age=3]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

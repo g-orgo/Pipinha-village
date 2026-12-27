@@ -1,0 +1,26 @@
+{
+    "name": "Lichia 🌐",
+    "category": "patchouli:tree_crops",
+    "icon": "pamhc2trees:lycheeitem",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Dados$()$(li):coin: 16$(li)🌐 §5Ano todo§r$(li)Rendimento: 3$(li)Estágios de crescimento: 8$(br2)$(l)Observações$()$(li)Veja: $(l:trees/pams/lychee)Lichieira$(/l)"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name ": "Lychee Tree",
+            "enable_visualize": false,
+            "multiblock": {
+                "mapping": {
+                    "0": "minecraft:jungle_leaves",
+                    "F": "pamhc2trees:pamlychee[age=7]"
+                },
+                "pattern": [
+                    ["0"],
+                    ["F"]
+                ]
+            }
+        }
+    ]
+}

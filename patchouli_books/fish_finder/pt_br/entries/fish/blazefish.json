@@ -1,0 +1,19 @@
+{
+  "name": "Peixe Blaze",
+  "category": "patchouli:fish",
+  "icon": "netherdepthsupgrade:blazefish",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 408$(li)Dimensão: Nether$(li)Bioma: Qualquer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "netherdepthsupgrade:blazefish",
+      "scale": 0.5,
+      "offset": -0.3,
+      "rotate": true,
+      "text": "É tipo o Urânio, mas se fosse fogo."
+    }
+  ]
+}

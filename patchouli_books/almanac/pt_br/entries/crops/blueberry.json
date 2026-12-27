@@ -1,0 +1,26 @@
+{
+  "name": "Mirtilo 🔥",
+  "category": "patchouli:crops",
+  "icon": "society:blueberry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 24$(li)🔥 §6Verão§r$(li)Preço da semente: :coin: 8$(li)Rendimento: 3-4$(li)Tempo de crescimento: 7 dias"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Blueberry Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "society:blueberry[age=7]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

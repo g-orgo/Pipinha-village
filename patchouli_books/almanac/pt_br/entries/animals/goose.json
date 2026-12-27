@@ -1,0 +1,17 @@
+{
+  "name": "Ganso",
+  "category": "patchouli:animals",
+  "icon": "untitledduckmod:goose_egg",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Ovo: Ovo de Ganso$(li)Solta: Ganso Cru, Pata de Ganso$(br2)$(l)Observações$()$(br)Gansos com fome não põem ovos, e os infelizes põem muito menos.. Pode ser domado com Erva-marinha" 
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "untitledduckmod:goose",
+      "scale": 0.8,
+      "text": "Criaturas odiosas que roubam seus itens e se defendem quando atacadas."
+    }
+  ]
+}

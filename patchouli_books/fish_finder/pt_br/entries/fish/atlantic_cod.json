@@ -1,0 +1,18 @@
+{
+  "name": "Bacalhau do Atlântico",
+  "category": "patchouli:fish",
+  "icon": "aquaculture:atlantic_cod",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 120$(li)§0❆ §bInverno§0$(li)Água: Oceano$(li)Clima: Qualquer$(li)Horário: Dia"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "aquaculture:atlantic_cod",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Que conversa fiada!"
+    }
+  ]
+}

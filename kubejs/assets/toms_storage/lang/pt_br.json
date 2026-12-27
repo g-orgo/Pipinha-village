@@ -1,0 +1,13 @@
+{
+  "text.autoconfig.toms_storage.option.invLinkBeaconLvl": "Nível do Sinalizador de Vínculo de Inventário",
+  "text.autoconfig.toms_storage.option.invLinkBeaconLvl.@Tooltip": "Nível de sinalizador que o Conector de Cabo de Inventário exige para vincular inventários\nO valor 0 exige apenas um bloco de sinalizador por perto\nO valor -1 desativa este recurso por completo",
+  "text.autoconfig.toms_storage.option.invLinkBeaconLvlCrossDim.@Tooltip": "Nível de sinalizador que o Conector de Cabo de Inventário exige para acesso entre dimensões\nO valor 0 exige apenas um bloco de sinalizador por perto\nO valor -1 desativa este recurso por completo",
+  "text.autoconfig.toms_storage.option.invLinkBeaconLvlSameDim.@Tooltip": "Nível de sinalizador que o Conector de Cabo de Inventário exige para acesso na mesma dimensão com alcance ilimitado\nO valor 0 exige apenas um bloco de sinalizador por perto\nO valor -1 desativa este recurso por completo",
+  "text.autoconfig.toms_storage.option.invLinkBeaconRange": "Alcance do vínculo de inventário com sinalizadores",
+  "text.autoconfig.toms_storage.option.wirelessTermBeaconLvlCrossDim.@Tooltip": "O terminal sem fio avançado exige o nível de sinalizador para acesso entre dimensões.\nValor 0 exige apenas um bloco de sinalizador por perto.\nValor -1 desativa este recurso por completo",
+  "tooltip.toms_storage.item_sync_error": "Erro de sincronização da pilha de itens",
+  "tooltip.toms_storage.slots_used": "Espaços usados: %d",
+  "tooltip.toms_storage.sorting_id": "Ordenar por ID do Item",
+  "tooltip.toms_storage.sorting_space_efficiency": "Ordenar por Eficiência de Espaço",
+  "tooltip.toms_storage.sorting_type": "Ordenar por Tipo de Item"
+}

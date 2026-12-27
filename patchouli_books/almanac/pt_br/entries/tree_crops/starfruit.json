@@ -1,0 +1,26 @@
+{
+    "name": "Carambola 🌐",
+    "category": "patchouli:tree_crops",
+    "icon": "pamhc2trees:starfruititem",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Dados$()$(li):coin: 200$(li)🌐 §5Ano todo§r$(li)Rendimento: 1$(li)Estágios de crescimento: 8$(br2)$(l)Observações$()$(li)Veja: $(l:trees/pams/starfruit)Caramboleira$(/l)"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name ": "Starfruit Tree",
+            "enable_visualize": false,
+            "multiblock": {
+                "mapping": {
+                    "0": "minecraft:jungle_leaves",
+                    "F": "pamhc2trees:pamstarfruit[age=7]"
+                },
+                "pattern": [
+                    ["0"],
+                    ["F"]
+                ]
+            }
+        }
+    ]
+}

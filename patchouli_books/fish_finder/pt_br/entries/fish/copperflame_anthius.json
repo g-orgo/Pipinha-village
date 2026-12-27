@@ -1,0 +1,18 @@
+{
+  "name": "Antias Chama de Cobre",
+  "category": "patchouli:fish",
+  "icon": "unusualfishmod:raw_copperflame_anthias",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 320$(li)§0🍂 §4Outono§0 §0❆ §bInverno§0$(li)Água: Oceano$(li)Clima: Limpo$(li)Horário: Noite"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "unusualfishmod:copperflame",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Não sou muito fã de sorvete de chocolate com menta."
+    }
+  ]
+}

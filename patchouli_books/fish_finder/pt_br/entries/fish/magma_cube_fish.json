@@ -1,0 +1,19 @@
+{
+  "name": "Peixe Magma",
+  "category": "patchouli:fish",
+  "icon": "netherdepthsupgrade:magmacubefish",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 620$(li)Dimensão: Nether$(li)Bioma: Deltas de Basalto"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "netherdepthsupgrade:magmacubefish",
+      "scale": 0.5,
+      "offset": -0.3,
+      "rotate": true,
+      "text": "Um habitante de lava, gelatinoso e inflado"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Peixe Obsidiana",
+  "category": "patchouli:fish",
+  "icon": "netherdepthsupgrade:obsidianfish",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 512$(li)Dimensão: Nether$(li)Bioma: Deltas de Basalto"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "netherdepthsupgrade:obsidianfish",
+      "scale": 0.8,
+      "offset": -0.3,
+      "rotate": true,
+      "text": "Ele gosta muito de jogos de RPG. Não que consiga jogar nenhum."
+    }
+  ]
+}

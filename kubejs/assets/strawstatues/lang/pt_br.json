@@ -1,0 +1,18 @@
+{
+  "entity.strawstatues.straw_statue": "Estátua de Palha",
+  "item.strawstatues.straw_statue": "Estátua de Palha",
+  "item.strawstatues.straw_statue.named": "Estátua de %s",
+  "statuemenus.screen.rotations.pose.cape": "Capa",
+  "statuemenus.screen.style.crouching": "Agachado",
+  "statuemenus.screen.style.crouching.description": "Faz a estátua aparecer como se estivesse agachada.",
+  "statuemenus.screen.style.slimArms": "Braços Finos",
+  "statuemenus.screen.style.slimArms.description": "Deixa os braços da estátua alguns pixels mais estreitos, como a skin Alex do Minecraft.",
+  "statuemenus.screen.type.modelParts": "Partes do Modelo",
+  "statuemenus.screen.type.scale": "Escala e Rotações",
+  "strawstatues.screen.modelParts.name": "Defina um nome de jogador para pegar a skin da estátua.",
+  "strawstatues.screen.modelParts.refreshSkin": "Nenhuma skin de estátua foi encontrada. Clique para tentar de novo.",
+  "strawstatues.screen.position.rotationX": "Rotação X:",
+  "strawstatues.screen.position.rotationY": "Rotação Y:",
+  "strawstatues.screen.position.rotationZ": "Rotação Z:",
+  "strawstatues.screen.position.scale": "Escala:"
+}

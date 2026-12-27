@@ -13,14 +13,14 @@ The wolf is the classic companion, and I have lost count of the ones I petted. T
 From &65 hearts&r it gains up to &6+4 attack&r and &6+8 armor&r at 10 hearts. It fights at your side like nobody else. | Com &65 corações&r ele ganha até &6+4 de ataque&r e &6+8 de armadura&r aos 10 corações. Na briga, ninguém fica tão perto de você quanto ele.
 Every dog of the valley scares &6skeletons&r away within &66 blocks&r (strays, bogged and wither skeletons too). From 5 hearts the radius grows 2 blocks per heart: &68 blocks&r at 5 and &618 blocks&r at 10. That is why my garden never goes without a dog nearby. | Todo cão do vale espanta &6esqueletos&r num raio de &66 blocos&r, inclusive os errantes, os do pântano e os wither. A partir de 5 corações o raio cresce 2 blocos por coração: &68 blocos&r aos 5 e &618 blocos&r aos 10. Por isso a minha horta nunca fica sem cachorro por perto.
 Gift at 10 hearts: a hat or a fossil. A wolf tamed by you also puts on &6Wolf Armor&r once, if it has none. | Aos 10 corações ele te entrega um chapéu ou um fóssil. Um lobo domado por você também veste uma &6Armadura de Lobo&r, uma vez só, se ainda não tiver nenhuma.
-Spawn egg: crafting table with &6Thunder Egg&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Quer um lobo seu? Na bancada: &6Thunder Egg&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+Spawn egg: crafting table with &6Thunder Egg&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Quer um lobo seu? Na bancada: &6Ovo do Trovão&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
 
 = 3FB74D5F629E5B76 maria
 Look at this little Quark shiba, small and full of courage! It stole a carrot from my basket while I looked away. Tame it by &6petting&r: right click with an empty hand, and it is yours. | Olha esse cãozinho do Quark, pequeno e cheio de coragem! Já roubou uma cenoura da minha cesta enquanto eu olhava para o outro lado. Dome com &6carinho&r: botão direito com a mão vazia, e ele já é seu.
 With &65 hearts&r it fights better: up to &6+4 attack&r and &6+8 armor&r at 10 hearts. | Com &65 corações&r ele já luta melhor: sobe até &6+4 de ataque&r e &6+8 de armadura&r aos 10 corações.
 Every dog of the valley scares &6skeletons&r away within &66 blocks&r, the strays, bogged and wither ones too. From 5 hearts the radius grows 2 blocks per heart: &68 blocks&r at 5 and &618 blocks&r at 10. It barks at a skeleton from far off, and that calms me down. | Todo cachorro do vale espanta &6esqueletos&r num raio de &66 blocos&r, até os errantes, os do pântano e os wither. A partir de 5 corações o raio cresce 2 blocos por coração: &68 blocos&r aos 5 e &618 blocos&r aos 10. Ele late para esqueleto de longe, e isso me tranquiliza.
 Gift at 10 hearts: a hat. He will look adorable in it! | Aos 10 corações ele te dá um chapéu. Vai ficar uma gracinha nele!
-Spawn egg: crafting table with &6Hematite&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Para ter um igual, leve à bancada &6Hematite&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+Spawn egg: crafting table with &6Hematite&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Para ter um igual, leve à bancada &6Hematita&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
 
 = 181896459F921040 maria
 A hound from the Nether, from Quark: grumpy face, soft heart. Tame it by &6petting&r: right click with an empty hand. | Um cão do Nether, do Quark: cara brava, coração mole. Dome com &6carinho&r: botão direito com a mão vazia, e ele logo mostra o lado manso.
@@ -34,20 +34,20 @@ A farm dog from Wildernature, as loyal as they come. It barks at the birds that 
 From &65 hearts&r it gains up to &6+4 attack&r and &6+8 armor&r at 10 hearts. | Com &65 corações&r ele ganha até &6+4 de ataque&r e &6+8 de armadura&r aos 10 corações.
 Every dog of the valley is a skeleton's worst enemy: within &66 blocks&r it scares them off, strays, bogged and wither skeletons too. From 5 hearts the radius grows 2 blocks per heart: &68 blocks&r at 5 and &618 blocks&r at 10. | Todo cachorro do vale é inimigo de esqueleto: num raio de &66 blocos&r ele espanta os esqueletos, até os errantes, os do pântano e os wither. A partir de 5 corações o raio cresce 2 blocos por coração: &68 blocos&r aos 5 e &618 blocos&r aos 10.
 Gift at 10 hearts: a fossil. A farm dog prefers a fossil to a real bone, you will see. | Aos 10 corações ele te dá um fóssil. Cachorro de fazenda acha fóssil melhor que osso de verdade, pode acreditar.
-Spawn egg: crafting table with &6Aquamarine&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Quer um cão de fazenda? Na bancada: &6Aquamarine&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+Spawn egg: crafting table with &6Aquamarine&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Quer um cão de fazenda? Na bancada: &6Água-Marinha&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
 
 = 350DFEA0CE57756A maria
 This is the horse for long roads. To tame it, ride it until hearts appear. | Esse é o cavalo das estradas longas, e não tem coisa melhor do que um galope pelo vale. Para domar, monte nele até aparecerem os corações.
 From &65 hearts&r it gains speed and jump, up to &6+20%% speed&r and &6+20%% jump&r at 10 hearts. | Depois de &65 corações&r ele fica mais rápido e salta mais alto, até &6+20%% de velocidade&r e &6+20%% de pulo&r aos 10 corações.
 While riding, hold &6Left Alt&r to look around without turning the horse (free look). | Enquanto estiver montando, segure &6Alt esquerdo&r para olhar em volta sem virar o cavalo (câmera livre).
 Gift at 10 hearts: a &6Saddle&r. He already knows you will need one. | Aos 10 corações ele te dá uma &6Sela&r. Ele já sabe que você vai precisar.
-Spawn egg: crafting table with &6Jagoite&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Cavalo novo? Na bancada: &6Jagoite&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+Spawn egg: crafting table with &6Jagoite&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Cavalo novo? Na bancada: &6Jagoíta&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
 
 = 0E8CF01014C8ED14 maria
 Carry it in a &6Bucket of Water&r. Underwater it fights drowned and fish by your side. Tame it by &6petting&r: right click with an empty hand. | Esse bichinho rosa é o meu xodó debaixo d'água. Leve num &6balde d'água&r: na água ele luta contra afogados e peixes ao seu lado. Dome com &6carinho&r: botão direito com a mão vazia.
 From &65 hearts&r it gains up to &6+2 attack&r and &6+15%% speed&r at 10 hearts. | A partir de &65 corações&r ele ganha até &6+2 de ataque&r e &6+15%% de velocidade&r aos 10 corações.
 Gift at 10 hearts: a hat or a swim ring. He is stubborn, but he has good taste. | Aos 10 corações ele te dá um chapéu ou uma boia. É teimoso, mas tem bom gosto.
-Spawn egg: crafting table with &6Pure Obsidian&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn na bancada: &6Pure Obsidian&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+Spawn egg: crafting table with &6Pure Obsidian&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn na bancada: &6Obsidiana Pura&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
 
 = 4E83174CE115538A maria
 This big friend from the snow already stole a &6Raw Cod&r from my basket and never said sorry. Tame it with &6Raw Cod&r. | Esse amigão da neve já roubou um &6Bacalhau Cru&r da minha cesta e nem pediu desculpas. Dome com &6Bacalhau Cru&r.
@@ -58,29 +58,29 @@ Spawn egg: crafting table with &6Opal&r, 4 &6Crowns&r, 3 Bone Blocks and an egg.
 = 232FAB1EF5F6945A maria
 A honey-loving bear from Buzzier Bees. It once tried to take the honey from my basket and nearly knocked the hive over. Tame it with &6Sweet Berries&r. | Um urso que não dispensa um pote de mel, do Buzzier Bees. Uma vez tentou pegar o meu mel da cesta e quase derrubou a colmeia. Dome com &6Bagas Doces&r.
 From &65 hearts&r it gains up to &6+4 attack&r and &6+6 armor&r at 10 hearts. | Com &65 corações&r ele ganha até &6+4 de ataque&r e &6+6 de armadura&r aos 10 corações.
-Gift at 10 hearts: a &6Beemonican Seal&r. A heavy gift, literally. | Aos 10 corações ele te dá um &6Beemonican Seal&r. Presente pesado, no sentido mais literal.
-Spawn egg: crafting table with &6Beemonican Seal&r, 4 &6Ancient Coins&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Beemonican Seal&r, 4 &6Moedas Antigas&r, 3 Blocos de Osso e um ovo.
+Gift at 10 hearts: a &6Beemonican Seal&r. A heavy gift, literally. | Aos 10 corações ele te dá um &6Selo Beemoniano&r. Presente pesado, no sentido mais literal.
+Spawn egg: crafting table with &6Beemonican Seal&r, 4 &6Ancient Coins&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Selo Beemoniano&r, 4 &6Moedas Antigas&r, 3 Blocos de Osso e um ovo.
 
 = 1F0FAD7E407A83A9 maria
 Cats think the house belongs to them, and they are right. Tame it by &6petting&r: right click with an empty hand. Phantoms keep away from cats, and a cat sleeping on your bed may leave you a present in the morning. | Gato acha que a casa é dele, e não está errado. Dome com &6carinho&r: botão direito com a mão vazia. Phantom foge de gato, e um gato que dorme na sua cama pode deixar um presentinho para você de manhã.
 From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts. | Com &65 corações&r ele fica mais rápido, até &6+20%% de velocidade&r aos 10 corações.
 Cats scare &6creepers&r away within &66 blocks&r. From 5 hearts the radius grows 2 blocks per heart: &68 blocks&r at 5 and &618 blocks&r at 10. A creeper does not come near a cat, and that is a fact I stand by. | Gato espanta &6creepers&r num raio de &66 blocos&r. A partir de 5 corações o raio cresce 2 blocos por coração: &68 blocos&r aos 5 e &618 blocos&r aos 10. Creeper não chega perto de gato, e isso eu garanto.
 Gift at 10 hearts: a hat or a fossil, as the cat pleases. | Aos 10 corações ele te traz um chapéu ou um fóssil, do jeito dele.
-Spawn egg: crafting table with &6Nekoite&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Nekoite&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+Spawn egg: crafting table with &6Nekoite&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Nekoíta&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
 
 = 354D481CFF63F72C maria
 This small, shy hedgehog from Wildernature curls up at the slightest noise. Tame it by &6petting&r: right click with an empty hand, slowly, so it does not roll up. | Esse ouriço tímido do Wildernature se enrola com qualquer barulho. Dome com &6carinho&r: botão direito com a mão vazia, devagar, para ele não se encolher.
 From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts (flight speed too, if you fly). | Com &65 corações&r ele anda mais rápido, até &6+20%% de velocidade&r aos 10 corações. Se você voa, a velocidade de voo sobe junto.
 On the daily petting it may find 2 &6Mushrooms&r (5 hearts). | No carinho do dia pode achar 2 &6Cogumelos&r (5 corações).
 Gift at 10 hearts: a hat. Do not ask me how he carries it. | Aos 10 corações ele te dá um chapéu. Não me pergunte como ele consegue carregar isso.
-Spawn egg: crafting table with &6Wheel Of Adaptation&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Wheel Of Adaptation&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+Spawn egg: crafting table with &6Wheel Of Adaptation&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Roda da Adaptação&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
 
 = 3ADFE08DDB8E65DA maria
 Give it an item in your hand and it brings back every copy it finds nearby. It loves music blocks, and I always catch it dancing next to them. | Dê um item na mão dele e ele traz todas as cópias que achar por perto. Ele adora blocos musicais, e eu sempre pego ele dançando do lado deles.
 From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts (flight speed too, if you fly). | Com &65 corações&r ele ganha até &6+20%% de velocidade&r aos 10 corações (de voo também, se voar).
 From &65 hearts&r it gives you &6Haste&r while you are within &68 blocks&r of it, and up to &618 blocks&r at 10 hearts. At 10 hearts the effect goes up to level II. | A partir de &65 corações&r ele te dá &6Pressa&r enquanto você está a até &68 blocos&r dele, e a até &618 blocos&r aos 10 corações. Aos 10 corações o efeito sobe para o nível II.
 Gift at 10 hearts: a hat. | Aos 10 corações ele te dá um chapéu.
-Spawn egg: crafting table with &6Celestine&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Celestine&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
+Spawn egg: crafting table with &6Celestine&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Celestina&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
 
 = 66D2698A1FA73C57 maria
 This nosy ferret from Critters and Companions poked its snout into my basket and came out with a carrot. Tame it by &6petting&r: right click with an empty hand. | Esse furão do Critters and Companions é curioso demais: enfiou o focinho na minha cesta e saiu com uma cenoura. Dome com &6carinho&r: botão direito com a mão vazia.
@@ -239,7 +239,7 @@ From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts (flying speed too,
 From &65 hearts&r it gives you &6Jump Boost&r while you are within &68 blocks&r of it, and up to &618 blocks&r at 10 hearts. At 10 hearts the effect goes up to level II. | A partir de &65 corações&r ele te dá &6Supersalto&r enquanto você está a até &68 blocos&r dele, e a até &618 blocos&r aos 10 corações. Aos 10 corações o efeito sobe para o nível II.
 
 = 7AA804869DC7C0F6 maria
-This red panda plays in the orchestra, and it takes its job very seriously. Its instrument is the &6Keytar&r, and it turns &6Bamboo&r into &6Sharp Bamboo&r with its paws. Play its instrument near it to teach it music. | Esse panda-vermelho toca na orquestra e leva o trabalho muito a sério. O instrumento dele é o &6Keytar&r, e ele transforma &6Bambu&r em &6Bambu Afiado&r com as patas. Toque o instrumento dele por perto para ensinar música.
+This red panda plays in the orchestra, and it takes its job very seriously. Its instrument is the &6Keytar&r, and it turns &6Bamboo&r into &6Sharp Bamboo&r with its paws. Play its instrument near it to teach it music. | Esse panda-vermelho toca na orquestra e leva o trabalho muito a sério. O instrumento dele é o &6Teclado Portátil&r, e ele transforma &6Bambu&r em &6Bambu Afiado&r com as patas. Toque o instrumento dele por perto para ensinar música.
 Only about 1 in 3 has the talent, so keep trying. Call a tamed musician back with a &6Whistle&r, and carry it in a &6Briefcase&r. | Só mais ou menos 1 em cada 3 tem talento, então insista. Chame um músico domado de volta com o &6Apito&r, e leve ele numa &6Maleta&r.
 From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts (flying speed too, if it flies). Affection gives it energy. | A partir de &65 corações&r ganha até &6+20%% de velocidade&r aos 10 corações (de voo também, se voar). Carinho dá energia.
 From &65 hearts&r it gives you &6Speed&r while you are within &68 blocks&r of it, and up to &618 blocks&r at 10 hearts. At 10 hearts the effect goes up to level II. | A partir de &65 corações&r ele te dá &6Velocidade&r enquanto você está a até &68 blocos&r dele, e a até &618 blocos&r aos 10 corações. Aos 10 corações o efeito sobe para o nível II.

@@ -1,0 +1,17 @@
+{
+  "name": "Caracol",
+  "category": "patchouli:animals",
+  "icon": "autumnity:snail_shell_piece",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Coleta: Morangos, Concha de Caracol$(li)Solta: Gosma de Caracol$(br2)$(l)Observações$()$(br)A coleta exige 3+ corações."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "autumnity:snail",
+      "scale": 0.8,
+      "text": "Eles odeiam ser acariciados, mas se gostarem o suficiente de você vão dar o excesso de patas... Não se sabe como..."
+    }
+  ]
+}

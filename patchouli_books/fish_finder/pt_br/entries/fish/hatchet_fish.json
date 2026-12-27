@@ -1,0 +1,18 @@
+{
+  "name": "Peixe Machadinha",
+  "category": "patchouli:fish",
+  "icon": "unusualfishmod:raw_hatchetfish",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 352$(li)§0🌼 §2Primavera§0 §0❆ §bInverno§0$(li)Água: Doce$(li)Clima: Qualquer$(li)Horário: Noite"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "unusualfishmod:hatchet_fish",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "O peixe favorito do Raskolnikov."
+    }
+  ]
+}

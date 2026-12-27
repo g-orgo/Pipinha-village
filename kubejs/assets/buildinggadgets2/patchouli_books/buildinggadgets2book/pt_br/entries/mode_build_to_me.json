@@ -1,0 +1,21 @@
+{
+  "name": "Construir Até Mim",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/build_to_me.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O modo construir até mim constrói uma fileira de blocos da face do bloco que você está olhando até o jogador. Pode ser horizontal ou vertical, dependendo da face do bloco que você está olhando. $(br2)A configuração de alcance é ignorada nesse modo. $(br2)Ativar 'colocar em cima' faz a construção ir até a cabeça do jogador, e não até os pés."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Construir Até Mim",
+      "images": [
+        "buildinggadgets2:textures/book/images/ghost_render.png"
+      ],
+      "border": true,
+      "text": "Construindo até o jogador"
+    }
+  ]
+}

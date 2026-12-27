@@ -1,3 +1,9 @@
 {
-  "item.functionalstorage.netherite_upgrade": "Aprimoramento de Irídio"
+  "item.functionalstorage.netherite_upgrade": "Aprimoramento de Irídio",
+  "drawer.block.upgrades.is_void": "Vazio",
+  "gui.functionalstorage.armory_search": "Buscar",
+  "gui.functionalstorage.fluid_drawer_hint": "Gaveta de Fluidos",
+  "gui.functionalstorage.fluid_drawer_hint.empty": "%s: Esvaziar recipiente na gaveta",
+  "gui.functionalstorage.fluid_drawer_hint.fill": "%s: Encher recipiente a partir da gaveta",
+  "gui.functionalstorage.priority": "Prioridade"
 }

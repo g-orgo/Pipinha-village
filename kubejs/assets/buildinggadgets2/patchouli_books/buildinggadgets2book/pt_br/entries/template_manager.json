@@ -1,0 +1,60 @@
+{
+  "name": "Gerenciador de Modelos",
+  "sortnum": 1,
+  "category": "buildinggadgets2:templates",
+  "icon": "buildinggadgets2:template_manager",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O gerenciador de modelos permite salvar suas estruturas favoritas do $(l:buildinggadgets2:copypaste)Gadget de Copiar e Colar$(/l)! $(br2)Com este bloco, você pode salvar as estruturas em itens do seu mundo, ou até compartilhá-las fora dele! $(br2)Para começar, coloque um Gadget de Copiar e Colar no espaço de cima e uma folha de papel no de baixo."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Gerenciador de Modelos",
+      "images": [
+        "buildinggadgets2:textures/book/images/templatemanager1.png"
+      ],
+      "border": true,
+      "text": "Passo 1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clique em 'Salvar' para converter o papel em um modelo. Ao mesmo tempo, uma renderização da estrutura aparecerá na sua tela. $(br2)Você pode mover e girar a renderização com os botões do mouse, ou dar zoom com a roda de rolagem. $(br2)Para copiar a estrutura de um modelo de volta ao gadget, clique no botão 'carregar'."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Vincular Inventário",
+      "images": [
+        "buildinggadgets2:textures/book/images/templatemanager2.png"
+      ],
+      "border": true,
+      "text": "A renderização chique é mesmo chique"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clique no botão 'Renderizar' para alternar para o Modo de Materiais, que mostra uma lista dos materiais necessários para esta estrutura, de forma parecida com a Lista de Materiais. $(br2)Clique no botão de materiais para voltar ao modo Renderização."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Lista de Materiais",
+      "images": [
+        "buildinggadgets2:textures/book/images/templatemanager3.png"
+      ],
+      "border": true,
+      "text": "Tantos itens"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Os modelos podem receber nomes. O nome aparece no item do modelo. $(br2)Clicar em 'copiar' cria uma string JSON e a coloca na área de transferência do seu computador. Você pode compartilhar isso com amigos fora do Minecraft. Se eles copiarem a mesma string para a área de transferência e clicarem no botão 'colar' nesta interface, ela replicará sua estrutura para eles! $(br2)Certifique-se de que há papel no slot de baixo ao clicar em colar."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Nomeando",
+      "images": [
+        "buildinggadgets2:textures/book/images/templatemanager4.png"
+      ],
+      "border": true,
+      "text": "Ficou mesmo uma casa bonita."
+    }
+  ]
+}

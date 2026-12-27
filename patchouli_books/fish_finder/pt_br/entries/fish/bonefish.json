@@ -1,0 +1,19 @@
+{
+  "name": "Peixe-Osso",
+  "category": "patchouli:fish",
+  "icon": "netherdepthsupgrade:bonefish",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 364$(li)Dimensão: Nether$(li)Bioma: Descampado do Nether"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "netherdepthsupgrade:bonefish",
+      "scale": 0.8,
+      "offset": -0.3,
+      "rotate": true,
+      "text": "Um osso da paz foi encontrado na asa do dinossauro."
+    }
+  ]
+}

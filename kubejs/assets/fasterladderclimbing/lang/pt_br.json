@@ -1,0 +1,5 @@
+{
+  "fasterladderclimbing.configuration.allowQuickAscension": "Ascensão Rápida",
+  "fasterladderclimbing.configuration.allowQuickDescension": "Descida Rápida",
+  "fasterladderclimbing.configuration.speedModifier": "Modificador de Velocidade"
+}

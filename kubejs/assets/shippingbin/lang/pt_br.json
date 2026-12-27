@@ -1,0 +1,11 @@
+{
+  "attribute.shippingbin.crop_sell_multiplier": "Multiplicador de Venda de Plantações",
+  "attribute.shippingbin.gem_sell_multiplier": "Multiplicador de Venda de Gemas",
+  "attribute.shippingbin.meat_sell_multiplier": "Multiplicador de Venda de Carne",
+  "attribute.shippingbin.sell_multiplier": "Multiplicador de Venda",
+  "attribute.shippingbin.wood_sell_multiplier": "Multiplicador de Venda de Madeira",
+  "block.shippingbin.shipping_bin": "Caixa de Envio",
+  "category.shippingbin.trading": "Troca",
+  "category.shippingbin.trading.attribute": "Bônus: %s",
+  "shippingbin.toast.trade": "Vendidos %s %s por %s %s"
+}

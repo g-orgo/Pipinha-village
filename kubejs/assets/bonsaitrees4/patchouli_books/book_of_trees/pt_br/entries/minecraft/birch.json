@@ -1,0 +1,35 @@
+{
+  "name": "Bétula",
+  "icon": "minecraft:birch_sapling",
+  "category": "bonsaitrees4:minecraft",
+  "pages": [
+    {
+      "type": "bonsaitrees4:tree",
+      "tree_name": "Bétula",
+      "tree_sapling": "minecraft:birch_sapling"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "No Minecraft",
+      "text": "Uma bétula é uma árvore que se parece com um carvalho comum em altura e folhagem, mas tem casca clara e madeira pálida. Uma árvore mais alta e rara pode ser encontrada nas florestas antigas de bétulas.",
+      "url": "https://minecraft.wiki/w/Birch",
+      "link_text": "Minecraft Wiki"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "Na Terra",
+      "text": "Uma bétula é uma árvore de folhas finas e madeira dura do gênero Betula, da família Betulaceae, à qual também pertencem os amieiros, as avelaneiras e os carpinos. São espécies pioneiras de vida curta, amplamente distribuídas no Hemisfério Norte, principalmente nas regiões setentrionais de climas temperados e em climas boreais.",
+      "url": "https://en.wikipedia.org/wiki/Birch",
+      "link_text": "Wikipedia"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "bonsaitrees4:textures/patchouli/birch_forest.png",
+        "bonsaitrees4:textures/patchouli/birch_leaves.png",
+        "bonsaitrees4:textures/patchouli/birch_seeds.png"
+      ]
+    }
+  ]
+}

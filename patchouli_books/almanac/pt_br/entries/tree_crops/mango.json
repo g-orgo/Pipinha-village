@@ -1,0 +1,26 @@
+{
+    "name": "Manga 🔥",
+    "category": "patchouli:tree_crops",
+    "icon": "pamhc2trees:mangoitem",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Dados$()$(li):coin: 64$(li)🔥 §6Verão§r$(li)Rendimento: 1$(li)Estágios de crescimento: 8$(br2)$(l)Observações$()$(li)Veja: $(l:trees/pams/mango)Mangueira$(/l)"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name ": "Mango Tree",
+            "enable_visualize": false,
+            "multiblock": {
+                "mapping": {
+                    "0": "minecraft:oak_leaves",
+                    "F": "pamhc2trees:pammango[age=7]"
+                },
+                "pattern": [
+                    ["0"],
+                    ["F"]
+                ]
+            }
+        }
+    ]
+}

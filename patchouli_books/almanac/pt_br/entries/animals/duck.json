@@ -1,0 +1,17 @@
+{
+  "name": "Pato",
+  "category": "patchouli:animals",
+  "icon": "untitledduckmod:duck_egg",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: :coin: 512$(li)Ovo: Ovo de Pato$(li)Solta: Pato Cru, Pena de Pato$(br2)$(l)Observações$()$(br)Patos com fome não põem ovos, e os infelizes põem muito menos."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "untitledduckmod:duck",
+      "scale": 0.8,
+      "text": "Com mais penas finas e carne, patos rendem mais em solta do que galinhas."
+    }
+  ]
+}

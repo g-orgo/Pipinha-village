@@ -1,0 +1,7 @@
+{
+  "craftingtweaks.configuration.client.vanillaCraftingGuideOffsetX": "Deslocamento X do Guia de Criação Original",
+  "craftingtweaks.configuration.client.vanillaCraftingGuideOffsetX.tooltip": "Deslocamento pela direita ao reposicionar o botão original do livro de receitas.",
+  "craftingtweaks.configuration.client.vanillaCraftingGuideOffsetY": "Deslocamento Y do Guia de Criação Original",
+  "craftingtweaks.configuration.client.vanillaCraftingGuideOffsetY.tooltip": "Deslocamento pelo topo ao reposicionar o botão original do livro de receitas.",
+  "key.categories.craftingtweaks": "Ajustes de Criação"
+}

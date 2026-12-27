@@ -195,6 +195,9 @@ time_call = "overworld.getLevelData().getGameTime()"   # getGameTime() não exis
 - Carvão, carvão vegetal e blocos deles valem um pelo outro em toda receita. Gelo e cubo de gelo valem um pelo outro só em comida e bebida.
 - Receita sem schema no KubeJS 6 (Create, Botania, Let's Do, Youkai etc.) tem o JSON reescrito, porque `replaceInput` não age nela. `replaceInput` só é chamado quando a receita cita o item exato.
 - Idioma: a lista só mostra `en_us` e `pt_br`, filtrada por mixin no cliente. Os arquivos de tradução dos mods continuam nos jars.
+- Texto novo do pack nasce com as duas chaves, em `en_us.json` e `pt_br.json`, nunca literal no script (`Text.translatable`, não `Text.of("...")`). Item ou bloco registrado no KubeJS também precisa de `item.society.<id>` ou `block.society.<id>` no `pt_br.json`: o nome em inglês sai do `displayName` ou do id e não aparece como chave faltando.
+- Quando o pack renomeia algo de um mod no `en_us.json`, o `pt_br.json` do pack tem que renomear junto. Sem isso o português mostra o nome antigo do jar (o alecrim aparecia como lavanda).
+- Livros do Patchouli: `patchouli_books/<livro>/pt_br/` espelha `en_us/`, arquivo por arquivo. Mudou um, mudar o outro.
 - Rhino: `const` e `let` dentro de qualquer bloco aninhado (`if`, `try`, `for`), em qualquer função e tipo de script, dão `redeclaration of var`. Declarar no topo da função. Lista completa de armadilhas em [[erros-comuns]].
 - Bloco novo com item ou textura de bloco mexida: rodar `python3 tools/pack_tools/item_icons/check_item_icons.py` (com `--fix` quando acusar modelo de item ignorado). No KubeJS 2101 o modelo de item dentro de `.item(...)` de um bloco é ignorado e textura com chave troca o bloco para `block/cube`; detalhes em [[erros-comuns]].
 - `Map` e `Set` guardados em `global` podem chegar como lista em outro script. Testar `Array.isArray()` antes de chamar `.get()`. Dado que atravessa scripts vai como texto (`"moedas|porcentagem"`).

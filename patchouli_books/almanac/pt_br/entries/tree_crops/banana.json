@@ -1,0 +1,26 @@
+{
+    "name": "Banana 🔥",
+    "category": "patchouli:tree_crops",
+    "icon": "pamhc2trees:bananaitem",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Dados$()$(li):coin: 16$(li)🔥 §6Verão§r$(li)Rendimento: 3$(li)Estágios de crescimento: 8$(br2)$(l)Observações$()$(li)Veja: $(l:trees/pams/banana)Bananeira$(/l)"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name ": "Banana Tree",
+            "enable_visualize": false,
+            "multiblock": {
+                "mapping": {
+                    "0": "minecraft:oak_leaves",
+                    "F": "pamhc2trees:pambanana[age=7]"
+                },
+                "pattern": [
+                    ["0"],
+                    ["F"]
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Coelho",
+  "category": "patchouli:animals",
+  "icon": "minecraft:rabbit_foot",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: :coin: 4,096$(li)Coleta: Lã Fina (50% de chance), Pata de Coelho (16% de chance)$(li)Solta: Coelho Cru, Pele de Coelho$(br2)$(l)Observações$()$(br)Coletar Lã Fina exige 3+ corações, e a Pata de Coelho exige 7+."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:rabbit",
+      "scale": 0.8,
+      "text": "Eles odeiam ser acariciados, mas se gostarem o suficiente de você vão dar o excesso de patas... Não se sabe como..."
+    }
+  ]
+}

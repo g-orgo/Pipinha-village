@@ -1,0 +1,18 @@
+{
+  "name": "Atum",
+  "category": "patchouli:fish",
+  "icon": "aquaculture:tuna",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 192$(li)§0🔥 §6Verão§0$(li)Água: Oceano$(li)Clima: Qualquer$(li)Horário: Dia"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "aquaculture:tuna",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Este também deseja ser um Sneep Snorp, por algum motivo."
+    }
+  ]
+}

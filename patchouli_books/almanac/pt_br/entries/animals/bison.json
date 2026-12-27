@@ -1,0 +1,17 @@
+{
+  "name": "Bisão",
+  "category": "patchouli:animals",
+  "icon": "wildernature:bison_horn",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Leite: Leite de Búfala$(li)Intervalo da ordenha: 1 dia$(li)Solta: Carne de Bisão, Couro, Chifre de Bisão$(br2)$(l)Observações$()$(br)Encontrado em biomas de taiga. Ataca jogadores por perto por instinto, mesmo com afeição alta."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "wildernature:bison",
+      "scale": 0.7,
+      "text": "Bisões são temperamentais e desconfiam muito por causa da caça ilegal."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "block.create_mechanical_extruder.mechanical_brass_extruder": "Extrusora Mecânica de Latão",
+  "block.create_mechanical_extruder.mechanical_extruder": "Extrusora Mecânica",
+  "create_mechanical_extruder.goggles.bonks": "%1$s bate",
+  "create_mechanical_extruder.itemGroup:main": "Create Mechanical Extruder",
+  "create_mechanical_extruder.ponder.extruder.header": "Geração de blocos",
+  "create_mechanical_extruder.ponder.extruder.text_1": "O Extrusor usa força rotacional para gerar blocos",
+  "create_mechanical_extruder.ponder.extruder.text_2": "A geração depende dos blocos laterais e de baixo.",
+  "create_mechanical_extruder.ponder.extruder.text_3": "Quando o processo terminar, o resultado pode ser obtido com clique direito",
+  "create_mechanical_extruder.ponder.extruder.text_4": "Os produtos também podem ser extraídos pela automação",
+  "create_mechanical_extruder.ponder.extruder.text_5": "Quando uma combinação de ingredientes tem vários resultados possíveis, o espaço de filtro pode especificar qual deles",
+  "create_mechanical_extruder.recipe.extruding": "Receita de extrusão",
+  "create_mechanical_extruder.ui.recipe.extruding.consumes_block": "Consome o bloco",
+  "mechanicals.ui.recipe_requirement.advanced_extruder.tooltip.title": "Extrusor de latão",
+  "mechanicals.ui.recipe_requirement.advanced_extruder.tooltip.value": "",
+  "mechanicals.ui.recipe_requirement.bonks.tooltip.title": "Batidas:",
+  "mechanicals.ui.recipe_requirement.bonks.tooltip.value": "%s"
+}

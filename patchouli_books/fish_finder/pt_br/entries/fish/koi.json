@@ -1,0 +1,18 @@
+{
+  "name": "Peixe Koi",
+  "category": "patchouli:fish",
+  "icon": "crittersandcompanions:koi_fish",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 340$(li)§0🔥 §6Verão§0$(li)Água: Doce$(li)Clima: Limpo$(li)Horário: Dia"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "crittersandcompanions:koi_fish",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Para de ser tão koi..."
+    }
+  ]
+}

@@ -8,9 +8,7 @@ def signed(h):
 decs = {str(signed(i)) for i in r['objects'] if re.fullmatch(r'[0-9A-F]{1,16}', i)}
 NAME = [("in the Sunlit Valley", "in Pipinha's Village"), ("on Sunlit Valley", "in Pipinha's Village"),
         ("Society: Sunlit Valley", "Pipinha's Village"), ("Sunlit Valley", "Pipinha's Village"),
-        ("阳光谷", "Pipinha's Village"),
-        ("Requires Create or Botania", "Requires Create"), ("Nécessite Create ou Botania", "Nécessite Create"),
-        ("크리에이트 또는 보타니아 진행 필요", "크리에이트 진행 필요"), ("需要机械动力或植物魔法", "需要机械动力")]
+        ("Requires Create or Botania", "Requires Create")]
 KEY = re.compile(r'^\s*"(ftbquests\.[^"]+)"\s*:')
 def gone(k):
     if k in r['keys']: return True

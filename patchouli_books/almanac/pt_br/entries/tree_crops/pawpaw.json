@@ -1,0 +1,26 @@
+{
+    "name": "Pawpaw 🍂",
+    "category": "patchouli:tree_crops",
+    "icon": "pamhc2trees:pawpawitem",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Dados$()$(li):coin: 80$(li)🍂 §4Outono§r$(li)Rendimento: 1$(li)Estágios de crescimento: 8$(br2)$(l)Observações$()$(li)Veja: $(l:trees/pams/pawpaw)Árvore de Pawpaw$(/l)"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name ": "Pawpaw Tree",
+            "enable_visualize": false,
+            "multiblock": {
+                "mapping": {
+                    "0": "minecraft:oak_leaves",
+                    "F": "pamhc2trees:pampawpaw[age=7]"
+                },
+                "pattern": [
+                    ["0"],
+                    ["F"]
+                ]
+            }
+        }
+    ]
+}

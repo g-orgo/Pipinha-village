@@ -1,0 +1,18 @@
+{
+  "name": "Salmão Rosa",
+  "category": "patchouli:fish",
+  "icon": "aquaculture:pink_salmon",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 64$(li)§0🌼 §2Primavera§0 §0❆ §bInverno§0$(li)Água: Rio$(li)Clima: Qualquer$(li)Horário: Primavera (noite), Inverno (dia)"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "aquaculture:pink_salmon",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Mascote do Clube do Salmão-Rosa."
+    }
+  ]
+}

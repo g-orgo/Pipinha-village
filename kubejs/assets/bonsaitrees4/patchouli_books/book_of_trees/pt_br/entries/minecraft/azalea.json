@@ -1,0 +1,35 @@
+{
+  "name": "Azaleia",
+  "icon": "minecraft:flowering_azalea",
+  "category": "bonsaitrees4:minecraft",
+  "pages": [
+    {
+      "type": "bonsaitrees4:tree",
+      "tree_name": "Azaleia",
+      "tree_sapling": "minecraft:flowering_azalea"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "No Minecraft",
+      "text": "Uma azaleia é uma árvore rara que pode surgir acima de um bioma de caverna exuberante, marcando a presença desse bioma na superfície. Ela estende suas raízes para baixo, até a caverna.",
+      "url": "https://minecraft.wiki/w/Azalea_tree",
+      "link_text": "Minecraft Wiki"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "Na Terra",
+      "text": "As azaleias são arbustos floridos do gênero Rhododendron. Florescem na primavera, e as flores costumam durar várias semanas. Tolerantes à sombra, preferem viver perto ou debaixo de árvores. Fazem parte da família Ericaceae. Os cultivadores de plantas selecionam azaleias há centenas de anos.",
+      "url": "https://en.wikipedia.org/wiki/Azalea",
+      "link_text": "Wikipedia"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "bonsaitrees4:textures/patchouli/azalea_shrub.png",
+        "bonsaitrees4:textures/patchouli/azalea_flower.png",
+        "bonsaitrees4:textures/patchouli/azalea_garden.png"
+      ]
+    }
+  ]
+}

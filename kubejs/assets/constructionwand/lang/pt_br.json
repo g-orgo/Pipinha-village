@@ -1,0 +1,19 @@
+{
+  "advancement.constructionwand.core_angel.desc": "Obtenha um Núcleo de Varinha Angel",
+  "advancement.constructionwand.core_angel.title": "Núcleo Angel",
+  "advancement.constructionwand.core_destruction.desc": "Obtenha um Núcleo de Varinha de Destruição",
+  "advancement.constructionwand.core_destruction.title": "Núcleo de Destruição",
+  "advancement.constructionwand.diamond_wand.desc": "Obtenha uma Varinha de Diamante",
+  "advancement.constructionwand.diamond_wand.title": "Varinha de Diamante",
+  "advancement.constructionwand.infinity_wand.desc": "Obtenha a Varinha do Infinito",
+  "advancement.constructionwand.infinity_wand.title": "Varinha infinita",
+  "advancement.constructionwand.iron_wand.desc": "Obtenha uma Varinha de Ferro",
+  "advancement.constructionwand.iron_wand.title": "Varinha de ferro",
+  "advancement.constructionwand.netherite_wand.desc": "Obtenha uma Varinha de Netherita",
+  "advancement.constructionwand.netherite_wand.title": "Varinha de Netherita",
+  "advancement.constructionwand.root.desc": "Pegue sua primeira varinha",
+  "advancement.constructionwand.root.title": "Varinhas de Construção Revividas",
+  "advancement.constructionwand.stone_wand.desc": "Obtenha uma Varinha de Pedra",
+  "advancement.constructionwand.stone_wand.title": "Varinha de pedra",
+  "constructionwand.description.void_sack": "O Saco do Vazio intercepta os itens que você pega e os guarda no seu inventário interno de 4×4.\n\n§5§nATIVAÇÃO§0§r\nPressione %1$s para ativar ou desativar o saco. Enquanto estiver inativo, os itens vão para o seu inventário normal como de costume.\n\n§5§nVINCULANDO UM CONTÊINER§0§r\nClique com o botão direito em qualquer contêiner (baú, barril, shulker...) segurando o saco para vinculá-lo. Depois de vinculado, os itens vão primeiro para esse contêiner quando o saco está ativo. Se o contêiner estiver cheio, o excedente vai para o armazenamento interno do saco.\n\n§5§nMODO DE ALTERNÂNCIA§0§r\nPressione %1$s para alternar entre §aEnviando§0 (itens → contêiner) e §eArmazenando§0 (itens → espaços internos). Você também pode clicar no botão de alternância dentro da interface do saco."
+}

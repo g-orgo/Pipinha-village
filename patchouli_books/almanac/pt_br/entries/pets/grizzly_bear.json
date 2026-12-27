@@ -1,0 +1,17 @@
+{
+  "name": "Urso pardo",
+  "category": "patchouli:pets",
+  "icon": "buzzier_bees:honey_apple",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Presentes possíveis:$()$(br)Foca Beeomonicana$(br2)$(l)Observações$()$(br)Só pode ser obtido pelo ovo de geração, que fica escondido na busca do JEI."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "buzzier_bees:grizzly_bear",
+      "scale": 0.6,
+      "text": "Fico me perguntando de onde isso vem..."
+    }
+  ]
+}

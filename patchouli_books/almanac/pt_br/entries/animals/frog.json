@@ -1,0 +1,17 @@
+{
+  "name": "Sapo",
+  "category": "patchouli:animals",
+  "icon": "society:ribbit_gadget",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Coleta: Seiva (30% de chance), Perna de Sapo (10% de chance), Aparelho Ribbit (5% de chance), Luzes de Sapo (25% de chance)$(br2)$(l)Observações$()$(br)A coleta exige 1+ coração. Pode ser encontrado em biomas de Pântano. Pode ser domado com Olhos de Aranha"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:frog",
+      "scale": 0.7,
+      "text": "Adora completar recompensas!"
+    }
+  ]
+}

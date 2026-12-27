@@ -1,0 +1,17 @@
+{
+  "name": "Lula Brilhante",
+  "category": "patchouli:animals",
+  "icon": "minecraft:glow_ink_sac",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Leite: Saco de Tinta$(li)Intervalo da ordenha: 1 dia$(li)Coleta: Tentáculos de Lula Brilhante (20% de chance), Tinta Lendária (10% de chance) $(li)Solta: Saco de Tinta Brilhante$(br2)$(l)Observações$()$(br)Solta itens de coleta a partir de 5+ corações de afeição. Precisa de plaquinha de nome, senão desaparece"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:glow_squid",
+      "scale": 0.4,
+      "text": "Ordenhando uma lula?."
+    }
+  ]
+}

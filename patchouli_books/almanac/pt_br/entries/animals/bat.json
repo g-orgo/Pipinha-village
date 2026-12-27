@@ -1,0 +1,17 @@
+{
+  "name": "Morcego",
+  "category": "patchouli:animals",
+  "icon": "pamhc2trees:plumitem",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Coleta: Frutas básicas aleatórias (100% de chance), Ameixas (25%), Maracujás (15%)$(br2)$(l)Observações$()$(br)A coleta exige 3+ corações. Precisa de plaquinha de nome, senão desaparece."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:bat",
+      "scale": 1.0,
+      "text": "Dentes compridos para frutas suculentas"
+    }
+  ]
+}

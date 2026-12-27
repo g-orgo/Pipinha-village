@@ -1,0 +1,16 @@
+{
+  "name": "Snuffle",
+  "category": "patchouli:animals",
+  "icon": "snuffles:snuffle_fluff",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Solta ao tosquiar: Felpa Snuffle, Felpa Gélida, Lã Fina (50% de chance), Cabelo Congelado (20% de chance) $(li)Solta: Lágrima Congelada$(br2)$(l)Observações$()$(br)Lã Fina só cai com 5+ corações de afeição. Cabelo Congelado exige 7+. Recrescem o pelo aos poucos e ficam gelados na neve."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "snuffles:snuffle",
+      "scale": 0.8
+    }
+  ]
+}

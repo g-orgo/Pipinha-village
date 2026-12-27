@@ -1,0 +1,16 @@
+{
+  "commands.curios.drop.success": "Itens largados no espaço %s para %s",
+  "commands.curios.dropAll.success": "Itens largados em todos os espaços para %s",
+  "commands.curios.replace.success": "Espaço %s de %s substituído por %s",
+  "curios.modifiers.slots.plus": "+%s %s Espaço",
+  "curios.modifiers.slots.plus.multiple": "+%s %s Espaços",
+  "curios.modifiers.slots.take": "%s %s Espaço",
+  "curios.modifiers.slots.take.multiple": "%s %s Espaços",
+  "curios.networking.failed": "Falha de Rede do Curios",
+  "curios.slot": "Espaço",
+  "curios.tooltip.inactive": "Espaço Inativo",
+  "curios.tooltip.slot": "Espaço:",
+  "gui.curios.page": "Página %d / %d",
+  "gui.curios.toggle.cosmetics": "Alternar Cosméticos",
+  "key.curios.category": "Acessórios"
+}

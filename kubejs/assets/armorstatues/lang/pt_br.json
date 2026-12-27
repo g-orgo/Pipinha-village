@@ -1,0 +1,23 @@
+{
+  "armorstatues.dataSync.failure": "Não foi possível modificar os dados do suporte de armadura: %s",
+  "armorstatues.dataSync.failure.noArmorStand": "Nenhum Suporte de Armadura Válido",
+  "armorstatues.dataSync.failure.noPermission": "Sem Permissão",
+  "armorstatues.dataSync.failure.notFinished": "Fila Não Vazia",
+  "armorstatues.dataSync.failure.outOfRange": "Fora de Alcance",
+  "armorstatues.dataSync.finished": "Envio dos dados da fila do suporte de armadura concluído",
+  "armorstatues.screen.vanillaTweaks.checkTarget": "Verificar Alvo do Suporte de Armadura",
+  "armorstatues.screen.vanillaTweaks.checkTarget.description": "Destaca o suporte de armadura mais próximo dentro de três blocos do jogador, que será ajustado. Por causa de como os data packs funcionam, o construtor não é necessariamente o suporte de armadura que abriu o menu do construtor.",
+  "armorstatues.screen.vanillaTweaks.lock": "Travar",
+  "armorstatues.screen.vanillaTweaks.lock.description": "Travar um suporte de armadura impede que ele seja alterado pelo menu do construtor e desativa a interação com os espaços de equipamento.",
+  "armorstatues.screen.vanillaTweaks.swapMainhandAndHead": "Trocar Mão Principal e Capacete",
+  "armorstatues.screen.vanillaTweaks.swapMainhandAndHead.description": "Troca itens entre os espaços de equipamento da mão principal e do capacete.",
+  "armorstatues.screen.vanillaTweaks.swapMainhandAndOffhand": "Trocar Mão Principal e Secundária",
+  "armorstatues.screen.vanillaTweaks.swapMainhandAndOffhand.description": "Troca itens entre os espaços de equipamento da mão principal e da mão secundária.",
+  "armorstatues.screen.vanillaTweaks.toolRack": "Alinhar Ferramenta Como Suporte",
+  "armorstatues.screen.vanillaTweaks.toolRack.description": "Alinha um suporte de armadura com um gancho de fio de tropeço na parede acima dele, para que a ferramenta que ele segura pareça pendurada. Também trava o suporte de armadura e desativa todos os espaços exceto a mão principal.",
+  "armorstatues.screen.vanillaTweaks.triggerSent": "Enviado!",
+  "armorstatues.screen.vanillaTweaks.unlock": "Destravar",
+  "armorstatues.screen.vanillaTweaks.unlock.description": "Destravar um suporte de armadura reverte os ajustes feitos por uma ação de travar anterior.",
+  "statuemenus.screen.type.alignments": "Alinhamentos",
+  "statuemenus.screen.type.vanillaTweaks": "Ajustes Vanilla"
+}

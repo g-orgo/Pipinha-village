@@ -1,0 +1,28 @@
+{
+  "name": "Arroz 🔥🍂",
+  "category": "patchouli:crops",
+  "icon": "farmersdelight:rice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 16$(li)🔥 §6Verão§r 🍂 §4Outono$(li)Preço da semente: :coin: 64$(li)Rendimento: 1$(li)Tempo de crescimento: 6 dias$(li)Tempo para dar de novo: 3 dias$(br2)$(l)Observações$()$(br)Deve ser plantado em água rasa sobre terra arada. "
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Flax Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["U"],
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "U": "farmersdelight:rice_panicles[age=3]",
+          "0": "farmersdelight:rice[age=3,supporting=true]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

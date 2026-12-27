@@ -1,0 +1,26 @@
+{
+    "name": "Limão 🌼🔥",
+    "category": "patchouli:tree_crops",
+    "icon": "pamhc2trees:lemonitem",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Dados$()$(li):coin: 160$(li)🌼 §2Primavera§r 🔥 §6Verão§r$(li)Rendimento: 1$(li)Estágios de crescimento: 8$(br2)$(l)Observações$()$(li)Veja: $(l:trees/pams/lemon)Limoeiro$(/l)"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name ": "Lemon Tree",
+            "enable_visualize": false,
+            "multiblock": {
+                "mapping": {
+                    "0": "minecraft:oak_leaves",
+                    "F": "pamhc2trees:pamlemon[age=7]"
+                },
+                "pattern": [
+                    ["0"],
+                    ["F"]
+                ]
+            }
+        }
+    ]
+}

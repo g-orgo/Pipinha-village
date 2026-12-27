@@ -1,0 +1,14 @@
+{
+  "console.zetter.error.file_write_file": "Não foi possível gravar o arquivo de imagem",
+  "console.zetter.error.file_write_folder": "Não foi possível criar a pasta de exportação",
+  "console.zetter.error.file_write_folder_exists": "Já existe um arquivo com o mesmo nome",
+  "console.zetter.error.file_write_folder_unable": "Não foi possível criar a pasta de exportação",
+  "console.zetter.error.unknown": "Ocorreu um erro inesperado: %1$s",
+  "console.zetter.result.exported_painting_client": "A pintura %1$s foi salva na sua pasta do Minecraft",
+  "console.zetter.result.exported_painting_server": "A pintura %1$s foi salva na pasta do servidor",
+  "console.zetter.result.requested_painting": "A pintura %1$s foi pedida ao servidor, aguarde",
+  "container.zetter.painting.zoom.in": "Aproximar",
+  "forge.configgui.zetter.gui.helpButton": "Mostrar Botão de Ajuda",
+  "forge.configgui.zetter.painting.resolution": "Resolução da Pintura",
+  "painting.zetter.banned": "Esta pintura foi banida pelos administradores do servidor, usada uma alternativa"
+}

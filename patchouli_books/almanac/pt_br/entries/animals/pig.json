@@ -1,0 +1,17 @@
+{
+  "name": "Porco",
+  "category": "patchouli:animals",
+  "icon": "society:truffle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: :coin: 8,192$(li)Coleta: Trufa (20% de chance)$(li)Solta: Carne de Porco Crua$(br2)$(l)Observações$()$(br)A coleta exige 4+ corações de afeição."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:pig",
+      "scale": 0.7,
+      "text": "Simples e temperamentais, exigem muita atenção antes de desenterrar Trufas valiosas."
+    }
+  ]
+}

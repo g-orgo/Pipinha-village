@@ -1,0 +1,5 @@
+{
+  "exposure.configuration.photograph_frame_image_offset": "Moldura de foto - Deslocamento da imagem",
+  "gui.exposure.lightroom.current_frame": "Quadro: %s",
+  "item.exposure.developed_film.tooltip.frame_count": "Quadros: %s"
+}

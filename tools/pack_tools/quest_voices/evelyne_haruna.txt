@@ -1,18 +1,18 @@
 = 1DC8E69A916864DC evelyne
 Next stop: the &6Nether&r. It's dangerous, I know. I'm not scared, I'm careful, and there's a lot of useful stuff in there that nobody else seems interested in. | Próxima parada: o &6Nether&r. É perigoso, eu sei. Não tenho medo, tenho cuidado, e tem muita coisa útil lá dentro que ninguém parece interessado em pegar.
-Go for the &6Fire Quartz&r, the thing your advanced farm buildings need. I had that idea myself, and I'm still a bit proud of it. | Vá atrás do &6Fire Quartz&r, que é o que as construções avançadas da sua fazenda precisam. Tive essa ideia sozinha, e ainda fico um pouco orgulhosa.
+Go for the &6Fire Quartz&r, the thing your advanced farm buildings need. I had that idea myself, and I'm still a bit proud of it. | Vá atrás do &6Quartzo de Fogo&r, que é o que as construções avançadas da sua fazenda precisam. Tive essa ideia sozinha, e ainda fico um pouco orgulhosa.
 
 = 66E1AC55824DF1D9 evelyne
 The &6Nether&r is the next place to pick clean. Getting in is easy, I did it in my slippers, which I now see was a choice. | O &6Nether&r é o próximo lugar a ser esvaziado. Entrar é fácil, eu entrei de chinelo, o que agora vejo que foi escolha.
 Surviving it is the hard part, and it's a trial for the unprepared. I was unprepared the first time. Learn from my slippers. | Sobreviver é a parte difícil, e é uma prova para quem não se preparou. Na primeira vez, eu não estava preparada. Aprenda com os meus chinelos.
 
 = 41FD632FA78AFB49 evelyne
-Channeling lightning takes a lot of &6Blaze Rods&r, and you're the one who has to fetch them. I make the plans, you have the legs. | Canalizar o poder do raio exige muitas &6Blaze Rods&r, e quem tem que buscar é você. Eu faço os planos, você tem as pernas.
+Channeling lightning takes a lot of &6Blaze Rods&r, and you're the one who has to fetch them. I make the plans, you have the legs. | Canalizar o poder do raio exige muitas &6Varas de Blaze&r, e quem tem que buscar é você. Eu faço os planos, você tem as pernas.
 You can kill Blazes the usual way, but some rods are hiding inside ores. I find that rude of them, but that's just how they are. | Dá para pegar matando Blazes do jeito normal, mas algumas varas estão escondidas dentro de minérios. Acho isso falta de educação delas, mas é assim que elas são.
 Aim for at least &67&r of them. I wrote the number on my hand so I wouldn't forget, and it's still there. | Mire em pelo menos &67&r delas. Escrevi o número na mão para não esquecer, e ele ainda está lá.
 
 = 0C7D8F89BCF645AA evelyne
-&6Charging Rods&r catch lightning from storms and turn it into Batteries, which go into anything that uses electricity. That one was my idea, and it still surprises me that it works. | Os &6Charging Rods&r pegam o raio das tempestades e viram Baterias, que entram em tudo que usa eletricidade. Essa ideia foi minha, e ainda me surpreende que dê certo.
+&6Charging Rods&r catch lightning from storms and turn it into Batteries, which go into anything that uses electricity. That one was my idea, and it still surprises me that it works. | As &6Hastes de Carga&r pegam o raio das tempestades e viram Baterias, que entram em tudo que usa eletricidade. Essa ideia foi minha, e ainda me surpreende que dê certo.
 Don't bother with them in Winter. No storms come then, so there's nothing to catch. Leon laughed when I tried, and I still don't see why. | No inverno, não perca tempo com eles. Não tem tempestade, então não tem raio para pegar. O Leon riu quando eu tentei, e até hoje não sei por quê.
 
 = 6689D68F72E56A40 evelyne
@@ -31,7 +31,7 @@ News from the &6Witch&r: I now sell the &6Enchanting Table&r. It unlocks the fin
 The maximums for enchantments in the skill tree went down. I wrote a list of the changes and keep it next to the cauldron, in case someone asks. | Os máximos dos encantamentos da árvore de habilidades caíram. Escrevi uma lista das mudanças e deixo perto do caldeirão, caso alguém pergunte.
 
 = 162C1DFB58132D45 evelyne
-The &6Printer&r copies enchanted books using liquid experience. I came up with it, and I still turn red when I explain it. These days Veronica, the &6Artisan&r, sells it. | A &6Printer&r copia livros encantados usando experiência líquida. Fui eu que pensei nisso, e ainda fico vermelha quando explico. Hoje quem vende é a Veronica, a &6Artesã&r.
+The &6Printer&r copies enchanted books using liquid experience. I came up with it, and I still turn red when I explain it. These days Veronica, the &6Artisan&r, sells it. | A &6Impressora&r copia livros encantados usando experiência líquida. Fui eu que pensei nisso, e ainda fico vermelha quando explico. Hoje quem vende é a Veronica, a &6Artesã&r.
 Get that experience from a player with an &6Experience Hatch&r, or from items with an &6Item Drain&r or a &6Mechanical Grindstone&r. I asked a player once and he gave me a funny look, so now I ask the machines. | Consiga essa experiência de um jogador com uma &6Escotilha de Experiência&r, ou de itens com um &6Dreno de Itens&r ou uma &6Mó Mecânica&r. Uma vez pedi a um jogador e ele me olhou de um jeito estranho, então agora peço às máquinas.
 Want to pass the normal enchantment limits? Feed a &6Cake o' Enchanting&r to a &6Blaze Enchanter&r or &6Blaze Forger&r. It works. I tested it on several of my own cakes, and I'm told that isn't normal. | Quer passar do limite normal dos encantamentos? Dê um &6Bolo de Encantamento&r para um &6Encantador Blaze&r ou um &6Forjador Blaze&r. Funciona. Testei em vários bolos meus, e me disseram que isso não é normal.
 
@@ -41,15 +41,15 @@ To craft an &6Elytra&r, you need the expensive parts, and you have to conquer th
 Or, if you hate spending coin, an &6Abandoned Farm&r can be repaired to get one. I haven't done it, but I've read about it twice, which is nearly the same. | Ou, se você odeia gastar moeda, dá para consertar uma &6Fazenda Abandonada&r e ganhar um. Eu não fiz, mas li sobre isso duas vezes, quase a mesma coisa.
 
 = 2D553026BFCB2CF0 evelyne
-Yes, the &6Hearthstone&r is expensive and has limited uses. You pay to get back to spawn from anywhere, so take it up with the &6Witch&r, who set the price. | Sim, a &6Hearthstone&r é cara e tem usos limitados. Você paga para voltar ao spawn de qualquer lugar, então reclame com a &6Bruxa&r, que fixou o preço.
+Yes, the &6Hearthstone&r is expensive and has limited uses. You pay to get back to spawn from anywhere, so take it up with the &6Witch&r, who set the price. | Sim, a &6Pedra do Lar&r é cara e tem usos limitados. Você paga para voltar ao spawn de qualquer lugar, então reclame com a &6Bruxa&r, que fixou o preço.
 &oIf you enchant it with Unbreaking and Mending, you squeeze a few extra uses out of it. I checked twice.&r | &oSe você encantar com Unbreaking e Mending, tira alguns usos extras dela. Conferi duas vezes.&r
 
 = 5A3012C1FA5184A2 evelyne
-As the description says, a bolt of lightning on your &6Hearthstone&r binds it to one single place. Otherwise it stays exactly the same. I read the description four times to be sure. | Como a descrição diz, um raio na sua &6Hearthstone&r a prende a um único lugar. Fora isso, ela continua exatamente igual. Li a descrição quatro vezes para ter certeza.
-A &6Charging Rod&r does that during a storm, no trouble. Stand next to it, not under it. I've stood under one, and my hair hasn't recovered. | Uma &6Charging Rod&r faz isso na tempestade sem esforço. Fique do lado, não embaixo. Já fiquei embaixo, e meu cabelo não se recuperou.
+As the description says, a bolt of lightning on your &6Hearthstone&r binds it to one single place. Otherwise it stays exactly the same. I read the description four times to be sure. | Como a descrição diz, um raio na sua &6Pedra do Lar&r a prende a um único lugar. Fora isso, ela continua exatamente igual. Li a descrição quatro vezes para ter certeza.
+A &6Charging Rod&r does that during a storm, no trouble. Stand next to it, not under it. I've stood under one, and my hair hasn't recovered. | Uma &6Haste de Carga&r faz isso na tempestade sem esforço. Fique do lado, não embaixo. Já fiquei embaixo, e meu cabelo não se recuperou.
 
 = 562817C23134A26D evelyne
-The &6Magic Mirror&r takes you to spawn when you're in range. It's still the only mirror that has ever helped me. | O &6Magic Mirror&r te leva ao spawn quando você está no alcance. Ainda é o único espelho que já me ajudou.
+The &6Magic Mirror&r takes you to spawn when you're in range. It's still the only mirror that has ever helped me. | O &6Espelho Mágico&r te leva ao spawn quando você está no alcance. Ainda é o único espelho que já me ajudou.
 The range can be upgraded, and it works across dimensions too. I stuck a note on the mirror. | O alcance pode ser melhorado, e funciona entre dimensões também. Colei um bilhete no espelho.
 It's the reward for the &6Crafts Room&r. I'm told so, so I'm passing it on. | É a recompensa da &6Sala de Artesanato&r. Dizem isso, então repasso.
 
@@ -70,47 +70,47 @@ Yes, the &6Witch&r is me. I feel a deep bond with the nature of this valley, and
 You can invite me once you've visited the &6Nether&r for the first time. I wrote that on the door, in case you come by earlier. Please use the door. | Pode me convidar depois que você visitar o &6Nether&r pela primeira vez. Escrevi isso na porta, caso você passe por aqui antes. Use a porta, por favor.
 I stay by my &6brewing stand&r, my &6enchanting table&r or a cauldron. Keep your hands off anything bubbling! | Eu fico perto do &6suporte de poções&r, da &6mesa de encantamentos&r ou de um caldeirão. Não mexa no que estiver borbulhando!
 = 0327B9F8868AE76E evelyne
-Once the Community Center is complete, leaving out the Abandoned Farm, the &6Witch&r will sell you a &6Ribbit Hut&r. Yes, from me. I'm bad at bargaining, so the price is fair, I hope. | Quando o Centro Comunitário estiver pronto, sem contar a Fazenda Abandonada, a &6Bruxa&r vende para você uma &6Ribbit Hut&r. Sou eu quem vende. Não sou boa em negociar, então o preço é justo, espero.
+Once the Community Center is complete, leaving out the Abandoned Farm, the &6Witch&r will sell you a &6Ribbit Hut&r. Yes, from me. I'm bad at bargaining, so the price is fair, I hope. | Quando o Centro Comunitário estiver pronto, sem contar a Fazenda Abandonada, a &6Bruxa&r vende para você uma &6Cabana Ribbit&r. Sou eu quem vende. Não sou boa em negociar, então o preço é justo, espero.
 This building houses Ribbits that use their powerful magic to harvest crops over a large area around it, with no upkeep. They're lazy little things, but they work, and I respect that. | Esse prédio abriga Ribbits que usam a magia poderosa deles para colher plantações numa área grande ao redor, sem nenhuma manutenção. São preguiçosos, mas trabalham, e eu respeito isso.
 It's a large building, so you need a 3x3x3 area to place it. Open its inventory through the door block. It won't fit in a tight corner, however hard I've tried. | É um prédio grande, então precisa de uma área 3x3x3 para ser colocado. Abra o inventário pelo bloco da porta. Num cantinho apertado ele não cabe, por mais que eu tenha tentado.
 
 = 5045DE566B4AC009 evelyne
-&6Sun Golems&r are interesting creatures born from the ancient power of the valley. I've studied them for ages, and they still surprise me, which is nice for a change. | Os &6Golems do Sol&r são criaturas interessantes que vêm do poder antigo do vale. Estudo essas coisas há tanto tempo, e elas ainda me surpreendem. É bom, para variar.
+&6Sun Golems&r are interesting creatures born from the ancient power of the valley. I've studied them for ages, and they still surprise me, which is nice for a change. | Os &6Golens do Sol&r são criaturas interessantes que vêm do poder antigo do vale. Estudo essas coisas há tanto tempo, e elas ainda me surpreendem. É bom, para variar.
 They can be found in the world or built, and they give various benefits to any farmer who knows how to use them. They're good company. I think they notice when you're kind. | Eles podem ser encontrados pelo mundo ou construídos, e dão vários benefícios para quem trabalha no campo e souber usá-los. São boa companhia. Acho que eles percebem quando a gente é gentil.
 
 = 33E3889DD46DF291 evelyne
-&6Barrel Golems&r are full of stuff! But they need &6Emeralds&r, the currency of the ancient world. I don't know why, but I'm glad someone does. | Os &6Barrel Golems&r estão cheios de coisas! Mas eles precisam de &6Esmeraldas&r, a moeda do mundo antigo. Não sei por quê, mas fico feliz que alguém saiba.
+&6Barrel Golems&r are full of stuff! But they need &6Emeralds&r, the currency of the ancient world. I don't know why, but I'm glad someone does. | Os &6Golens de Barril&r estão cheios de coisas! Mas eles precisam de &6Esmeraldas&r, a moeda do mundo antigo. Não sei por quê, mas fico feliz que alguém saiba.
 They can spawn around your villagers and be traded with, like Piglins. Bring a good offer, they're picky. I offered one a turnip. | Eles podem nascer perto dos seus moradores e fazer escambo, igual aos Piglins. Leve boa oferta, são exigentes. Ofereci um nabo a um.
 
 = 28EE10222BF1A1E6 evelyne
-&6Candle Golems&r can be created by crafting a &6Candle Golem Block&r. Like a pet, they can be told to sit or stand. They never ask for food, which I appreciate, since I forget to offer it. | Os &6Golems de Vela&r são criados fazendo um &6Candle Golem Block&r. Como um pet, dá para mandar sentar ou ficar de pé. Nunca pedem comida, e eu agradeço, porque sempre esqueço de oferecer.
+&6Candle Golems&r can be created by crafting a &6Candle Golem Block&r. Like a pet, they can be told to sit or stand. They never ask for food, which I appreciate, since I forget to offer it. | Os &6Golens de Vela&r são criados fazendo um &6Bloco de Golem de Vela&r. Como um pet, dá para mandar sentar ou ficar de pé. Nunca pedem comida, e eu agradeço, porque sempre esqueço de oferecer.
 When lit, they'll shoot nearby mobs with projectiles while they last. I lit one near my curtains once. | Quando acesos, atiram projéteis nos mobs próximos enquanto durarem. Uma vez acendi um perto das cortinas.
 
 = 3225DF52212FAF3E evelyne
-&6Honey Golems&r love bees! They act as mobile hives that make a special kind of &6honey&r. I keep one by the door, just for the smell. It makes the house feel expected. | Os &6Honey Golems&r adoram abelhas! Eles funcionam como colmeias ambulantes que produzem um tipo especial de &6Mel&r. Eu deixo um perto da porta, só pelo cheiro. A casa fica com cara de que alguém vai chegar.
+&6Honey Golems&r love bees! They act as mobile hives that make a special kind of &6honey&r. I keep one by the door, just for the smell. It makes the house feel expected. | Os &6Golens de Mel&r adoram abelhas! Eles funcionam como colmeias ambulantes que produzem um tipo especial de &6Mel&r. Eu deixo um perto da porta, só pelo cheiro. A casa fica com cara de que alguém vai chegar.
 
 = 6021F749EAFF7359 evelyne
-&6Hay Golems&r love to garden! It's the only thing they're good at, so I respect them for it. | Os &6Hay Golems&r adoram jardinagem! É a única coisa que eles fazem bem, então eu respeito.
+&6Hay Golems&r love to garden! It's the only thing they're good at, so I respect them for it. | Os &6Golens de Feno&r adoram jardinagem! É a única coisa que eles fazem bem, então eu respeito.
 They can spawn around your villagers or be built by hand (View recipes for a Carved Pumpkin). They periodically upgrade nearby farmland, but only when no other &6Hay Golems&r are close enough to disturb them, so give them space. | Eles podem nascer perto dos seus moradores ou ser construídos à mão (veja as receitas de Carved Pumpkin). De tempos em tempos melhoram a terra de plantio por perto, mas só quando nenhum outro &6Golem de Feno&r estiver perto para atrapalhar, então deixe espaço para eles.
 
 = 7BEAE861B07734BE evelyne
-&6Terracotta Golems&r are fierce fighters and artisans, a combination I find rather charming. They're found in Badlands, or crafted with a &6Clay Golem Statue&r placed near fire. | Os &6Terracotta Golems&r são guerreiros ferozes e artesãos, uma combinação que eu acho bem charmosa. Eles são encontrados nos Badlands, ou criados com uma &6Estátua de Argila&r colocada perto do fogo.
+&6Terracotta Golems&r are fierce fighters and artisans, a combination I find rather charming. They're found in Badlands, or crafted with a &6Clay Golem Statue&r placed near fire. | Os &6Golens de Terracota&r são guerreiros ferozes e artesãos, uma combinação que eu acho bem charmosa. Eles são encontrados nos Badlands, ou criados com uma &6Estátua de Argila&r colocada perto do fogo.
 They can be given a &6Cactus&r or a &6Dead Bush&r to improve their combat abilities. The bush is a sad gift, but they don't mind. | Dá para dar um &6Cacto&r ou um &6Arbusto Morto&r para melhorar as habilidades de combate deles. O arbusto é um presente triste, mas eles não ligam.
 More importantly, they turn nearby &6Coarse Dirt&r into &6Clay&r. That's the part I care about, so keep them fed. | Mais importante, eles transformam o &6Coarse Dirt&r por perto em &6Argila&r. Essa é a parte que me interessa, então mantenha eles bem alimentados.
 
 = 5FEA1AC9BA13CC63 evelyne
-&6Kelp Golems&r love taking on drowned, especially with a Conduit nearby. They need water to breathe, which I still find funny. | Os &6Kelp Golems&r adoram enfrentar afogados, principalmente com um Conduit por perto. Eles precisam de água para respirar, e eu ainda acho graça disso.
+&6Kelp Golems&r love taking on drowned, especially with a Conduit nearby. They need water to breathe, which I still find funny. | Os &6Golens de Alga&r adoram enfrentar afogados, principalmente com um Conduit por perto. Eles precisam de água para respirar, e eu ainda acho graça disso.
 They can be crafted (see recipes for Dried Kelp), and they water nearby Garden Pots now and then. I try not to forget them, because when the pots dry out, they sulk. | Dá para criar um (veja as receitas de Dried Kelp), e eles regam os Garden Pots por perto de tempos em tempos. Tento não esquecer deles, porque, quando os vasos secam, eles fazem birra.
 
 = 66C03C4DA3F21900 evelyne
 They can be found in Slime chunks. I went alone once. The place is noisy, and I'm not brave. | Dá para encontrar em chunks de Slime. Fui sozinha uma vez. O lugar é barulhento, e eu não sou corajosa.
 
 = 148CCCD216B274F0 evelyne
-&6Coal Golems&r hang around their ores, waiting to be lit with a Flint and Steel to fight monsters. Honestly, they're here for moral support, like a friend who only comes to the party for the snacks. | Os &6Coal Golems&r ficam rondando os minérios deles, esperando ser acesos com um Flint and Steel para lutar contra os monstros. Sinceramente, estão aqui para dar apoio moral, tipo aquele amigo que só aparece na festa para comer.
+&6Coal Golems&r hang around their ores, waiting to be lit with a Flint and Steel to fight monsters. Honestly, they're here for moral support, like a friend who only comes to the party for the snacks. | Os &6Golens de Carvão&r ficam rondando os minérios deles, esperando ser acesos com um Flint and Steel para lutar contra os monstros. Sinceramente, estão aqui para dar apoio moral, tipo aquele amigo que só aparece na festa para comer.
 Light them only when you need them, they get very dramatic about it. | Acenda só quando precisar, eles ficam muito dramáticos por causa disso.
 
 = 1050F9A99E0D71CE evelyne
-&6Reinforced Golems&r are hulking beasts that scream money. I'd like one to guard my shop, obviously. | Os &6Reinforced Golems&r são feras enormes que gritam dinheiro. Eu quero um para guardar a minha loja, claro.
+&6Reinforced Golems&r are hulking beasts that scream money. I'd like one to guard my shop, obviously. | Os &6Golens Reforçados&r são feras enormes que gritam dinheiro. Eu quero um para guardar a minha loja, claro.
 They are built by the hardened hands of wealthy farmers (View recipes for a Carved Pumpkin). Rich farmers, Caroline would approve, though she never approves of anything. | Eles são feitos pelas mãos calejadas de fazendeiros ricos (veja as receitas de Carved Pumpkin). Fazendeiros ricos, a Caroline aprovaria, mas ela nunca aprova nada.
 They can be ridden and lit with a &6Lava Bucket&r for combat purposes, but in the valley they're mainly a status symbol. Ride one through the square and everyone will know you made it. | Dá para montar neles e acender com um &6Lava Bucket&r para combate, mas no vale são principalmente um símbolo de status. Passe pela praça montado em um e todo mundo vai saber que você chegou lá.
 
@@ -182,8 +182,8 @@ Both transformations eat a lot of mana, so plan ahead. Mine ran dry in the middl
 &6Pearls&r are born magical, the lucky things. Throw one in a Mana Pool and the mana wakes up the energy sleeping inside. Listen closely and you'll hear it yawn! | As &6Pérolas&r já nascem mágicas, que sorte a delas. Jogue uma num Poço de Mana e a mana acorda a energia que dorme lá dentro. Se escutar bem de perto, dá para ouvir o bocejo!
 
 = 7E6A0CF4C704430C evelyne
-Runes can be used to make oceanic weather shells. The &6Fluvial Shell&r makes it rain, and it's the base for the others. It breaks easily, so I keep mine in a box with a lid. | Runas podem ser usadas para fazer cascas oceânicas que mudam o clima. A &6Fluvial Shell&r faz chover, e é a base das outras. Ela quebra fácil, então guardo as minhas numa caixa com tampa.
-With better runes, you make two more. The &6Thunderous Shell&r brings a thunderstorm, and the &6Clement&r clears every kind of weather. I like the Clement best, it's peaceful. | Com runas melhores, você faz mais duas. A &6Thunderous Shell&r traz uma tempestade, e a &6Clement&r limpa qualquer clima. Eu prefiro a Clement, ela é tranquila.
+Runes can be used to make oceanic weather shells. The &6Fluvial Shell&r makes it rain, and it's the base for the others. It breaks easily, so I keep mine in a box with a lid. | Runas podem ser usadas para fazer cascas oceânicas que mudam o clima. A &6Concha Fluvial&r faz chover, e é a base das outras. Ela quebra fácil, então guardo as minhas numa caixa com tampa.
+With better runes, you make two more. The &6Thunderous Shell&r brings a thunderstorm, and the &6Clement&r clears every kind of weather. I like the Clement best, it's peaceful. | Com runas melhores, você faz mais duas. A &6Concha Trovejante&r traz uma tempestade, e a &6Clement&r limpa qualquer clima. Eu prefiro a Clement, ela é tranquila.
 
 = 69A2A84A2830134C evelyne
 &6Runes&r unlock the magical potential of the earth, letting you build more complex devices and flora. | As &6runas&r liberam o potencial mágico da terra, e deixam você construir aparelhos e flores mais complexos.
@@ -196,7 +196,7 @@ Check your &6Lexica Botania&r for the details, and then come back and tell me ho
 
 = 247D9F5D8A4FAE35 evelyne
 Picking fruit off trees by hand gets old fast, and my back hates it. | Colher fruta da árvore na mão cansa rápido, e minhas costas odeiam isso.
-The &6Cornucopia&r uses elven wind magic to shake the ripe fruit loose so you can collect it. | A &6Cornucopia&r usa a magia do vento élfico para sacudir as frutas maduras e você poder recolhê-las.
+The &6Cornucopia&r uses elven wind magic to shake the ripe fruit loose so you can collect it. | A &6Cornucópia&r usa a magia do vento élfico para sacudir as frutas maduras e você poder recolhê-las.
 
 = 3B0A3083FFE1416B evelyne
 With the power of the runes, an even greater power is within reach. I'm still waiting for mine, and I'm not very patient. | Com o poder das runas, um poder ainda maior fica ao alcance. Ainda estou esperando o meu, e não tenho muita paciência.
@@ -223,8 +223,8 @@ Drop &6Animal Feed&r into a &6Mana Pool&r and it gets infused with mana, and the
 It takes a fair amount of mana to make, but when you're raising new animals, it saves you a ton of time. | Leva uma quantidade razoável de mana para fazer, mas quando você está criando animais novos, economiza um tempão.
 
 = 52AB7E364A737557 evelyne
-Sparkstone isn't easy to get, so use &bMana&r to squeeze the remnants out of the machines that consume it. | Sparkstone não é fácil de conseguir, então use &bMana&r para aproveitar os restos das máquinas que consomem Sparkstone.
-&6Sparkstone Recyclers&r can be attached to any side of the machine, and each one you add raises the recycling chance. | Os &6Sparkstone Recyclers&r podem ser presos em qualquer lado da máquina, e cada um que você coloca aumenta a chance de reciclagem.
+Sparkstone isn't easy to get, so use &bMana&r to squeeze the remnants out of the machines that consume it. | Pedra-Faísca não é fácil de conseguir, então use &bMana&r para aproveitar os restos das máquinas que consomem Pedra-Faísca.
+&6Sparkstone Recyclers&r can be attached to any side of the machine, and each one you add raises the recycling chance. | Os &6Recicladores de Pedra-Faísca&r podem ser presos em qualquer lado da máquina, e cada um que você coloca aumenta a chance de reciclagem.
 The &6Mana Spreaders&r deliver the &bMana&r to them. I tried to deliver it myself once, and it didn't go well. | Os &6Dispersores de Mana&r entregam a &bMana&r para eles. Tentei entregar eu mesma, e não deu certo.
 
 = 61F2F0C46147E002 evelyne
@@ -233,21 +233,21 @@ It consumes &bMana&r from rings or tablets in your inventory. Double tap a direc
 &oIt may take some extra pocket change... Don't let Caroline see the bill.&r | &oTalvez você precise de um dinheirinho a mais para fazer uma... Não deixe a Caroline ver a conta.&r
 
 = 768A5A2162C079D0 evelyne
-The &6Mana Clock&r is a machine that drinks a lot of &bMana&r from a &6Mana Spreader&r to bend time around it. Yes, really. | O &6Mana Clock&r é uma máquina que bebe muita &bMana&r de um &6Dispersor de Mana&r para distorcer o tempo ao redor dela. Sim, é sério.
-Put it together with &6Aging Casks&r and &6Ancient Casks&r, and they finish their processing in less time. My casks thank me every day. | Use junto com &6Aging Casks&r e &6Ancient Casks&r, e eles terminam o processamento em menos tempo. Meus barris me agradecem todo dia.
+The &6Mana Clock&r is a machine that drinks a lot of &bMana&r from a &6Mana Spreader&r to bend time around it. Yes, really. | O &6Relógio de Mana&r é uma máquina que bebe muita &bMana&r de um &6Dispersor de Mana&r para distorcer o tempo ao redor dela. Sim, é sério.
+Put it together with &6Aging Casks&r and &6Ancient Casks&r, and they finish their processing in less time. My casks thank me every day. | Use junto com &6Barris de Envelhecimento&r e &6Barris de Envelhecimento Antigo&r, e eles terminam o processamento em menos tempo. Meus barris me agradecem todo dia.
 
 = 24D0021DB56E9E46 evelyne
 &6Mana Crab Trap Bait&r is made on a &6Runic Altar&r from various magical materials, and I'm proud of how it turned out. | A &6Isca de Mana para Armadilha de Caranguejo&r é feita num &6Altar Rúnico&r com vários materiais mágicos, e tenho orgulho do resultado.
 It catches even less junk than the &6Deluxe Crab Trap Bait&r and brings in more fish, with a chance of rare and valuable loot from the water. | Ela pega ainda menos lixo que a &6Isca de Luxo para Armadilha de Caranguejo&r e traz mais peixe, com chance de um tesouro raro e valioso vindo da água.
 
 = 6DAC81A05E481E58 evelyne
-&6Mana Fruits&r are the heart of advanced magical constructs, and the most spoiled plants I have ever met. | As &6Mana Fruits&r são o coração das construções mágicas avançadas, e as plantas mais mimadas que eu já conheci.
+&6Mana Fruits&r are the heart of advanced magical constructs, and the most spoiled plants I have ever met. | As &6Frutas de Mana&r são o coração das construções mágicas avançadas, e as plantas mais mimadas que eu já conheci.
 Fill them with mana while they grow, using a &6Mana Spreader&r. If there isn't enough, they wither. Just to spite you! | Encha as danadas de mana enquanto crescem, com um &6Dispersor de Mana&r. Se faltar, elas murcham. Só de birra!
 &oNow is the time to increase your automatic mana production, if you haven't yet.&r | &oEstá na hora de aumentar a sua produção automática de mana, se ainda não fez isso.&r
 
 = 796B163FC5C54124 evelyne
 Aiming a spreader at each and every &6Mana Fruit&r? I lasted three plants before throwing the wand at the wall. | Apontar um dispersor para cada &6Fruta de Mana&r, uma por uma? Eu aguentei três plantas antes de jogar a varinha na parede.
-The &6Mana Sprinkler&r sends mana to the &6Mana Fruit&r around it, in the same area as a &6Gold Sprinkler&r! | O &6Mana Sprinkler&r manda mana para as &6Mana Fruits&r em volta, na mesma área de um &6Gold Sprinkler&r!
+The &6Mana Sprinkler&r sends mana to the &6Mana Fruit&r around it, in the same area as a &6Gold Sprinkler&r! | O &6Aspersor de Mana&r manda mana para as &6Frutas de Mana&r em volta, na mesma área de um &6Aspersor de Ouro&r!
 &oAnd it keeps the farmland watered too, like any mundane sprinkler. Show-off.&r | &oE ainda deixa a terra regada, como qualquer aspersor comum. Exibido.&r
 
 = 3C7C3242A6A3E081 evelyne
@@ -308,7 +308,7 @@ You will need a 3x4 of water (or lava, for nether fish) behind the pond. I drew 
 The sea gives it inside the &3Neptune's Bounty&r you fish up or, rarely, in Crab Traps. Accept it with both hands. | O mar o entrega dentro da &3Recompensa de Netuno&r que você pesca ou, raramente, nas Armadilhas de Caranguejo. Receba com as duas mãos.
 
 = 4513A91DA55E8069 haruna
-I came to this valley by sea. With Artisan Canvas you can craft a &6Small Ship&r and cross the ocean faster. The &6R&r key drops the sail by default. | Eu cheguei a este vale pelo mar. Com Lona Artesã, você constrói um &6Pequeno Barco&r e cruza o oceano mais depressa. Por padrão, a tecla &6R&r solta a vela.
+I came to this valley by sea. With Artisan Canvas you can craft a &6Small Ship&r and cross the ocean faster. The &6R&r key drops the sail by default. | Eu cheguei a este vale pelo mar. Com Lona Artesanal, você constrói um &6Pequeno Barco&r e cruza o oceano mais depressa. Por padrão, a tecla &6R&r solta a vela.
 They also carry exotic farm animals from distant lands, in great number. Maria thanked me for that with tears in her eyes. | Eles também trazem animais de fazenda exóticos de terras distantes, em grande número. A Maria me agradeceu por isso com lágrimas nos olhos.
 
 = 26315E4AC203348C haruna
@@ -330,7 +330,7 @@ A bobber is a small thing that changes everything. Drag it over any fishing rod 
 Each has its own effect on the minigame. One reveals the fish on the line, another makes the bobber size even larger. | Cada uma tem o seu efeito no minijogo. Umas revelam o peixe que está na linha, outras aumentam ainda mais o tamanho da boia.
 
 = 11A36B05684D70A9 haruna
-There are fish that swim in fire. In the Nether, you catch the native ones with the &6Lava Fishing Rod&r, and each successful catch may upgrade its enchantments. | Existem peixes que nadam no fogo. No Nether, você pesca os nativos com a &6Lava Fishing Rod&r, e cada pescaria bem-sucedida pode melhorar os encantamentos dela.
+There are fish that swim in fire. In the Nether, you catch the native ones with the &6Lava Fishing Rod&r, and each successful catch may upgrade its enchantments. | Existem peixes que nadam no fogo. No Nether, você pesca os nativos com a &6Vara de Pesca de Lava&r, e cada pescaria bem-sucedida pode melhorar os encantamentos dela.
 There are no seasons there, so the same fish come at any time. Some, however, only live in certain biomes. A sea without autumn... how sad. | Lá não há estações, então os mesmos peixes aparecem a qualquer hora. Alguns, porém, só vivem em certos biomas. Um mar sem outono... que tristeza.
 
 = 42B424793E1E91D3 haruna
@@ -351,7 +351,7 @@ The &6Roe Recycler&r gives you a few more chances at those items with every piec
 For each one, it rolls the entire Fish Pond loot table at a random population. If nothing comes, there is still a 10%% chance of &6Algae&r. The sea rarely leaves a hand empty. | Para cada uma, ele sorteia na tabela inteira do Viveiro de Peixes, com uma população aleatória. Se não vier nada, ainda há 10%% de chance de &6Macroalgas&r. O mar raramente deixa uma mão vazia.
 
 = 345432E72BD82727 haruna
-Digging worms by hand is honest work, and tiring. The &6Auto Worm Farm&r raises them in a way that can be automated, and asks for nothing in return. | Colher minhocas à mão é trabalho honesto, e cansativo. A &6Auto Worm Farm&r cria as minhocas de um jeito que dá para automatizar, e não pede nada em troca.
+Digging worms by hand is honest work, and tiring. The &6Auto Worm Farm&r raises them in a way that can be automated, and asks for nothing in return. | Colher minhocas à mão é trabalho honesto, e cansativo. A &6Fazenda de Minhocas Automática&r cria as minhocas de um jeito que dá para automatizar, e não pede nada em troca.
 It can even keep your &6Crab Traps&r supplied, as long as something turns the Worms into &6Crab Trap Bait&r along the way. | Ela pode até abastecer as suas &6Armadilhas de Caranguejo&r, desde que algo transforme as minhocas em &6Isca para Armadilha de Caranguejo&r no caminho.
 
 = 3BC6467B02D74FAC haruna
@@ -377,8 +377,8 @@ Fish a little of everything. It sells well, and it also makes good food. | Pesqu
 = 5B1F0A3C7D2E4F63 haruna
 Click the button to sign the &6Fisher&r contract. It is the first quest of its line: &c&leverything after it stays locked until you sign.&r You follow &6a single profession&r, unless you buy more slots at the &6Guild&r. | Clique no botão para assinar o contrato de &6Pescador&r. Ele é a primeira missão da linha: &c&ltudo depois dele fica trancado até você assinar.&r Você segue &6uma profissão só&r, a não ser que compre mais vagas na &6Guilda&r.
 The &6Fishing&r skill tree earns &a50%% more experience&r, and the &6Specialty&r skills of every tree follow the Fisher trade: more fish when fishing and worms from the fields. | A árvore de &6Fishing&r ganha &a50%% a mais de experiência&r, e as &6Especialidades&r de todas as árvores seguem o ofício de Pescador: mais peixes na pesca e minhocas na lavoura.
-In the &6Mercantile&r tree, &6Haggle&r makes shops sell these for less: rods, hooks, bobbers, bait, fishing machines and my &6Fishing Supplies&r. | Na árvore &6Mercantil&r, a &6Pechincha&r deixa mais baratos nas lojas: varas, anzóis, boias, iscas, máquinas de pesca e os meus &6Fishing Supplies&r.
-Once you sign, I set &6Fishing Supplies&r aside for you: live bait, fishing line, traps, tackle and fishing machines, &afor less than in my shop&r, so you spend less time chasing supplies. Call them on your &6Phone&r, or talk to me again after the day's greeting. | Assinado o contrato, eu separo os &6Fishing Supplies&r para você: iscas vivas, linha, armadilhas, equipamento e máquinas de pesca, &apor menos do que na minha loja&r, para você gastar menos tempo atrás de insumos. Ligue pelo &6Telefone&r, ou fale comigo de novo depois da conversa do dia.
+In the &6Mercantile&r tree, &6Haggle&r makes shops sell these for less: rods, hooks, bobbers, bait, fishing machines and my &6Fishing Supplies&r. | Na árvore &6Mercantil&r, a &6Pechincha&r deixa mais baratos nas lojas: varas, anzóis, boias, iscas, máquinas de pesca e os meus &6Insumos de Pesca&r.
+Once you sign, I set &6Fishing Supplies&r aside for you: live bait, fishing line, traps, tackle and fishing machines, &afor less than in my shop&r, so you spend less time chasing supplies. Call them on your &6Phone&r, or talk to me again after the day's greeting. | Assinado o contrato, eu separo os &6Insumos de Pesca&r para você: iscas vivas, linha, armadilhas, equipamento e máquinas de pesca, &apor menos do que na minha loja&r, para você gastar menos tempo atrás de insumos. Ligue pelo &6Telefone&r, ou fale comigo de novo depois da conversa do dia.
 The contract also brings a &6talent&r of its own: the fishing bar is bigger, the line is stronger and casting shows what is biting. It grows with &6Specialty I and II&r. What you make is signed and &asells for more&r, and the &6Bounty Board&r shows what is in demand this week. | O contrato também traz um &6talento&r próprio: a barra de pesca fica maior, a linha aguenta mais e lançar a vara mostra o que está mordendo. Ele cresce com as &6Especialidades I e II&r. O que você produz sai assinado e &avende melhor&r, e o &6Quadro de Recompensas&r mostra o que está em alta nesta semana.
 
 = 34CFEFA22A31572C haruna

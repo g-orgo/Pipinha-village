@@ -1,0 +1,26 @@
+{
+  "name": "Algodoeiro 🔥",
+  "category": "patchouli:crops",
+  "icon": "etcetera:cotton_flower",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 24$(li)🔥 §6Verão§r$(li)Rendimento: 2$(li)Tempo de crescimento: 3 dias$(br2)$(l)Observações$()$(br)Encontrado em balões verdes, em buracos de escavação e em Mojos da Floresta."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Cotton Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "etcetera:cotton[age=3]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

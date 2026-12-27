@@ -1,0 +1,17 @@
+{
+  "sortnum": -1,
+  "name": "Iconografia",
+  "category": "patchouli:crops",
+  "icon": "minecraft:written_book",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para facilitar ver quais plantações têm quais estações neste capítulo, são usados os seguintes ícones:$(li)🌼 §2Primavera$(li)🔥 §6Verão$(li)🍂 §4Outono$(li)❆ §bInverno$(li)🌐 §5Ano todo"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Duração do crescimento",
+      "text": "$(li)Tempo de crescimento: a plantação cresce às 6:00.$(li)Estágios de crescimento: a plantação cresce aleatoriamente."
+    }
+  ]
+}

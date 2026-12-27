@@ -5,7 +5,7 @@ overridden_screens {
 
 custom_gui {
   identifier = credits
-  title = Credits
+  title = {"placeholder":"local","values":{"key":"society.fancymenu.credits"}}
   allow_esc = true
   transparent_world_background = true
   transparent_world_background_overlay = true

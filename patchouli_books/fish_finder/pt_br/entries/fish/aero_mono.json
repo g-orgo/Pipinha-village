@@ -1,0 +1,19 @@
+{
+  "name": "Aero Mono",
+  "category": "patchouli:fish",
+  "icon": "unusualfishmod:raw_aero_mono",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 128$(li)§0❆ §bInverno§0$(li)Água: Doce$(li)Clima: Qualquer$(li)Horário: Dia"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "unusualfishmod:aero_mono",
+      "scale": 0.8,
+      "rotate": true,
+      "offset": -0.3,
+      "text": "Precisa de ar? Achei que você fosse peixe."
+    }
+  ]
+}

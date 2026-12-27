@@ -1,0 +1,17 @@
+{
+  "name": "Cervo",
+  "category": "patchouli:animals",
+  "icon": "society:dried_foul_berries",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Coleta: Bagas Secas (25% de chance)$(li)Solta: Carne de Veado, Couro$(br2)$(l)Observações$()$(br)A coleta exige 3+ corações. Pode ser encontrado em biomas de Floresta."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "wildernature:deer",
+      "scale": 0.7,
+      "text": "Cervos procuram bagas silvestres e as dividem se gostarem de você! Fico pensando por que elas estão secas..."
+    }
+  ]
+}

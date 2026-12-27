@@ -1,0 +1,37 @@
+{
+  "name": "Superfície",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/surface.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O modo superfície estende um conjunto de blocos que você está olhando. Veja as imagens à direita para um exemplo. $(br2)O modo 'fuzzy' permite ao gadget mirar em qualquer bloco, ou somente nos mesmos blocos que você está olhando."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Superfície Fuzzy",
+      "images": [
+        "buildinggadgets2:textures/book/images/surface5.png",
+        "buildinggadgets2:textures/book/images/surface1.png",
+        "buildinggadgets2:textures/book/images/surface2.png"
+      ],
+      "border": true,
+      "text": "Troque as imagens acima para ver as diferentes opções"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Este modo também está disponível no gadget de troca, e o modo fuzzy funciona da mesma forma. $(br2)Além disso, o modo conectado só troca blocos conectados aos que você está olhando. Veja as imagens à direita para uma explicação."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Superfície Conectada",
+      "images": [
+        "buildinggadgets2:textures/book/images/surface3.png",
+        "buildinggadgets2:textures/book/images/surface4.png"
+      ],
+      "border": true,
+      "text": "Troque as imagens acima para ver as diferentes opções"
+    }
+  ]
+}

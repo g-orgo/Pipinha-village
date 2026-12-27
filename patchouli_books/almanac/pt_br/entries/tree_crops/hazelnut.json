@@ -1,0 +1,26 @@
+{
+    "name": "Avelã 🍂",
+    "category": "patchouli:tree_crops",
+    "icon": "pamhc2trees:hazelnutitem",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Dados$()$(li):coin: 32$(li)🍂 §4Outono§r$(li)Rendimento: 3$(li)Estágios de crescimento: 8$(br2)$(l)Observações$()$(li)Veja: $(l:trees/pams/hazelnut)Aveleira$(/l)"
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name ": "Hazelnut Tree",
+            "enable_visualize": false,
+            "multiblock": {
+                "mapping": {
+                    "0": "minecraft:oak_leaves",
+                    "F": "pamhc2trees:pamhazelnut[age=7]"
+                },
+                "pattern": [
+                    ["0"],
+                    ["F"]
+                ]
+            }
+        }
+    ]
+}

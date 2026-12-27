@@ -8,5 +8,17 @@
 	"item.quark.foxhound_spawn_egg": "Caixa de Spawn de Foxhound",
 	"entity.quark.crab": "Caranguejo Violinista",
 	"tag.item.quark.crab_tempt_items": "Comida de Caranguejo Violinista",
-	"advancements.quark.crab_in_a_bucket.description": "Capture um Caranguejo Violinista em um Balde"
+	"advancements.quark.crab_in_a_bucket.description": "Capture um Caranguejo Violinista em um Balde",
+	"config.jade.plugin_quark.oretoise_eating_cooldown": "Tempo de Recarga para Comer Oretoise",
+	"quark.category.mobs": "Criaturas",
+	"quark.category.oddities": "Esquisitices",
+	"quark.emote.facepalm": "Palma da mão no rosto",
+	"quark.jade.eating_cooldown": "Tempo de recarga para comer: %ds",
+	"quark.jei.hint.beacon_corundum": "Corindo",
+	"quark.misc.equip_armor.invert": "Clique com o esquerdo para equipar",
+	"quark.misc.insert_shulker_box.invert": "Clique com o esquerdo para inserir o item",
+	"quark.misc.merge_shulker_box.invert": "Clique com o esquerdo para despejar o conteúdo",
+	"quark.misc.open_shulker.invert": "Clique com o esquerdo para abrir",
+	"quark.misc.totem_darksouls": "Você sente um pavor quando um Totem de Retenção anterior se despedaça",
+	"quark.misc.trash_item.invert": "Clique com o esquerdo para descartar o item"
 }

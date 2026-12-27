@@ -1,0 +1,19 @@
+{
+  "name": "Peixe-Osso de Wither",
+  "category": "patchouli:fish",
+  "icon": "netherdepthsupgrade:wither_bonefish",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 412$(li)Dimensão: Nether$(li)Bioma: Vale de Areia da Alma"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "netherdepthsupgrade:wither_bonefish",
+      "scale": 0.8,
+      "offset": -0.3,
+      "rotate": true,
+      "text": "Eu fiquei pulando por aí, mas minhas visualizações foram diminuindo devagar."
+    }
+  ]
+}

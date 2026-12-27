@@ -1,0 +1,4 @@
+{
+  "command.greenhouseconfig.reload.error": "Falha ao recarregar a config '%s'.",
+  "command.greenhouseconfig.reload.success": "'%s' recarregada com sucesso."
+}

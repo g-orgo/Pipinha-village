@@ -1,0 +1,16 @@
+{
+  "name": "Básico",
+  "sortnum": 0,
+  "category": "buildinggadgets2:gadgets",
+  "icon": "buildinggadgets2:template",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Todos os gadgets deste mod precisam de Energia Forge (FE) para fazer a maioria de suas funções. $(br2)Muitos mods adicionam suporte para carregar itens com energia Forge, mas, se você não tiver nenhum deles, sempre há os Gadgets Carregáveis! Disponíveis em um repositório de mods perto de você!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Uma tela de configurações pode ser aberta segurando a tecla de menu de configurações (o padrão é 'g'). $(br2)Cada gadget tem configurações diferentes, então confira o capítulo $(l:buildinggadgets2:mechanics)Mecânica$(/l) para mais detalhes!"
+    }
+  ]
+}

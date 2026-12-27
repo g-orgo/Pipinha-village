@@ -1,0 +1,26 @@
+{
+  "name": "Batata 🌼",
+  "category": "patchouli:crops",
+  "icon": "minecraft:potato",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 24$(li)🌼 §2Primavera$(li)Preço da semente: :coin: 2$(li)Rendimento: 1-2$(li)Tempo de crescimento: 7 dias$(br2)$(l)Observações$()$(br)Raramente solta Batata Venenosa."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Potato Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "minecraft:potatoes[age=7]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

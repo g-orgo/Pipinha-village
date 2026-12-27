@@ -107,7 +107,7 @@ element {
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  label = Exit
+  label = {"placeholder":"local","values":{"key":"society.fancymenu.exit"}}
   navigatable = true
   widget_active_state_requirement_container_identifier = 00657a92-53b2-4848-a8e5-aac483430257-1769286849146
   [loading_requirement_container_meta:00657a92-53b2-4848-a8e5-aac483430257-1769286849146] = [groups:][instances:]

@@ -1,0 +1,12 @@
+{
+  "name": "Animações de Construção",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/raytrace_fluid.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cada gadget pode receber uma animação de construção, que é 'crescer' por padrão. Experimente todas e veja qual você prefere! $(br2)Mudar a animação NÃO afeta a funcionalidade dos gadgets, apenas altera a aparência da construção dos blocos."
+    }
+  ]
+}

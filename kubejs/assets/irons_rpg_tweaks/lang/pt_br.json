@@ -1,0 +1,22 @@
+{
+  "effect.irons_rpg_tweaks.drowsy": "Sonolência",
+  "effect.irons_rpg_tweaks.drowsy.description": "Concede a capacidade de dormir",
+  "entity.irons_rpg_tweaks.xp_catalyst": "Catalisador de XP",
+  "item.irons_rpg_tweaks.identification_scroll": "Pergaminho de Identificação",
+  "item.irons_rpg_tweaks.identification_scroll.description": "Use sobre um item não identificado no inventário",
+  "item.minecraft.lingering_potion.effect.drowsy": "Poção Persistente de Sonolência",
+  "item.minecraft.potion.effect.drowsy": "Poção de Sonolência",
+  "item.minecraft.splash_potion.effect.drowsy": "Poção de Respingo de Sonolência",
+  "ui.irons_rpg_tweaks.bed_tooltip": "Precisa estar com Sonolência para dormir.",
+  "ui.irons_rpg_tweaks.enchanting_table_error.disabled": "As Mesas de Encantamentos estão desativadas.",
+  "ui.irons_rpg_tweaks.enchanting_table_error.identified": "Este item já está identificado.",
+  "ui.irons_rpg_tweaks.enchanting_table_error.unenchanted": "Este item não está encantado.",
+  "ui.irons_rpg_tweaks.enchanting_table_success": "%s identificado.",
+  "ui.irons_rpg_tweaks.item_broken": "%s quebrou!",
+  "ui.irons_rpg_tweaks.item_damaged": "%s sofreu %d de dano.",
+  "ui.irons_rpg_tweaks.item_damaged_critical": "%s sofreu %d de dano e está com durabilidade crítica!",
+  "ui.irons_rpg_tweaks.natural_drowsy_message": "Você começa a sentir sonolência naturalmente...",
+  "ui.irons_rpg_tweaks.shift_tooltip": "[Shift+]",
+  "ui.irons_rpg_tweaks.sleep_failure": "Você não está com Sonolência e não pode dormir.",
+  "ui.irons_rpg_tweaks.xp_retrieve_error": "Este catalisador de XP não pertence a você."
+}

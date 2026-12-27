@@ -1,4 +1,15 @@
 {
   "item.sophisticatedbackpacks.netherite_backpack": "Mochila de Irídio",
-  "block.sophisticatedbackpacks.netherite_backpack": "Mochila de Irídio"
+  "block.sophisticatedbackpacks.netherite_backpack": "Mochila de Irídio",
+  "commands.sophisticatedbackpacks.template.unsupported_host": "Modelos exigem um grupo de armazenamento vinculado com a Mochila como principal",
+  "gui.sophisticatedbackpacks.mob_catcher.entity_preview_failed": "Falha ao renderizar a prévia da entidade",
+  "itemGroup.sophisticatedbackpacks": "Mochilas Sophisticated",
+  "key.category.sophisticatedbackpacks.main": "Mochilas Sophisticated",
+  "sophisticatedbackpacks.configuration.advancedMaxSlotCost": "Custo Máximo de Espaço Avançado",
+  "sophisticatedbackpacks.configuration.basicMaxSlotCost": "Custo Máximo de Espaço Básico",
+  "sophisticatedbackpacks.configuration.disallowInventoryEntities": "Bloquear Mobs com Inventários",
+  "sophisticatedbackpacks.configuration.entityBlockList": "Tipos de Entidade Bloqueados",
+  "sophisticatedbackpacks.configuration.hostileOverrides": "Substituições de Entidades Hostis",
+  "sophisticatedbackpacks.configuration.nerfs": "Enfraquecimentos",
+  "sophisticatedbackpacks.configuration.passiveOverrides": "Substituições de Entidades Passivas"
 }

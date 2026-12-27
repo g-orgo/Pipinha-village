@@ -1,0 +1,18 @@
+{
+  "name": "Peixe-Jacaré",
+  "category": "patchouli:fish",
+  "icon": "aquaculture:gar",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 88$(li)§0🍂 §4Outono§0$(li)Água: Doce$(li)Clima: Chuva Neve$(li)Horário: Dia"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "aquaculture:gar",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Alguém pegue suas chaves de jacaré."
+    }
+  ]
+}

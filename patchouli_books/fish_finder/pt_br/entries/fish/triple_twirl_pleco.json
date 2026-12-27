@@ -1,0 +1,18 @@
+{
+  "name": "Pleco Tripla Pirueta",
+  "category": "patchouli:fish",
+  "icon": "unusualfishmod:raw_triple_twirl_pleco",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 208$(li)§0❆ §bInverno§0$(li)Água: Oceano$(li)Clima: Qualquer$(li)Horário: Noite"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "unusualfishmod:triple_twirl_pleco",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Lá vou eu girando triplo de novo."
+    }
+  ]
+}

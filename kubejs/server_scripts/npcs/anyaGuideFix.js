@@ -42,7 +42,7 @@ ItemEvents.entityInteracted((e) => {
       try {
         if (!anyaPlayerHasBook(player)) {
           player.give(Item.of('patchouli:guide_book[patchouli:book="faunaandorchestra:symphonia"]'));
-          player.tell("Anya deixou o manual Symphonia com voce.");
+          player.tell(Text.translatable("society.anya.guide_left"));
         }
         anyaDismiss(server, player);
       } catch (err) {

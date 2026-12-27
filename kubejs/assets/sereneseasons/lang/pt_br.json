@@ -22,5 +22,17 @@
   "desc.sereneseasons.mid_dry": "Estação de seca (semanas do meio)",
   "desc.sereneseasons.late_dry": "Estação de seca (últimas semanas)",
   "desc.sereneseasons.fertile_seasons": "Estações férteis",
-  "desc.sereneseasons.year_round": "Ano inteiro"
+  "desc.sereneseasons.year_round": "Ano inteiro",
+  "block.sereneseasons.season_sensor": "Sensor de Estação",
+  "commands.sereneseasons.getseason.success": "A estação atual é %s, dia %s/%s, tick %s/%s",
+  "commands.sereneseasons.setseason.disabled": "As estações estão desativadas no momento!",
+  "commands.sereneseasons.setseason.fail": "Estação inválida %s",
+  "commands.sereneseasons.setseason.success": "Estação definida como %s",
+  "commands.sereneseasons.usage": "/season <get/set> [args]",
+  "desc.sereneseasons.day_counter": "Dia %s/%s",
+  "desc.sereneseasons.tropical_day_counter": " (%s/%s)",
+  "gamerule.doSeasonCycle": "Avança o ciclo sazonal",
+  "item.sereneseasons.calendar": "Calendário",
+  "item.sereneseasons.ss_icon": "Ícone SS",
+  "itemGroup.tabSereneSeasons": "Serene Seasons"
 }

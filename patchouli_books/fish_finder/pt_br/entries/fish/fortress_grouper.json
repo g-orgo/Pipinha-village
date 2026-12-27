@@ -1,0 +1,19 @@
+{
+  "name": "Garoupa de Fortaleza",
+  "category": "patchouli:fish",
+  "icon": "netherdepthsupgrade:fortress_grouper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 666$(li)Dimensão: Nether$(li)Bioma: Qualquer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "netherdepthsupgrade:fortressgrouper",
+      "scale": 0.5,
+      "offset": -0.3,
+      "rotate": true,
+      "text": "A I A: Observador de Peixes"
+    }
+  ]
+}

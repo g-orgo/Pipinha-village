@@ -1,0 +1,17 @@
+{
+  "name": "Panda",
+  "category": "patchouli:animals",
+  "icon": "pamhc2trees:mangoitem",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Coleta: Frutas tropicais aleatórias (75% de chance)$(br2)$(l)Observações$()$(br)A coleta exige 2+ corações. Pandas têm dificuldade para se reproduzir, e as Poções de Milagre têm alta chance de falhar..."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:panda",
+      "scale": 0.8,
+      "text": "Eles adoram dividir as frutas que encontram. De onde essas frutas vêm, afinal...?"
+    }
+  ]
+}

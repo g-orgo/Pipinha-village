@@ -1,0 +1,41 @@
+{
+  "name": "Uvas 🌐",
+  "category": "patchouli:crops",
+  "icon": "vinery:red_grape",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 4$(li)🌐 §5Ano todo$(br2)$(l)Observações$()$(br)Uvas podem ser encontradas em biomas específicos, dependendo do nome. Cada tipo tem uma ou mais estações em que cresce. Todas as uvas devem ser cultivadas em Ramos e Treliças de Videira."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Grapevine Stem",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "vinery:grapevine_stem[age=4,grape=red]",
+          "F": "vinery:grapevine_stem"
+        }
+      }
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Grape Bush",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "vinery:red_grape_bush[age=3]",
+          "F": "minecraft:grass_block"
+        }
+      }
+    }
+  ]
+}

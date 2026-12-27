@@ -1,0 +1,28 @@
+{
+  "name": "Linho 🌼",
+  "category": "patchouli:crops",
+  "icon": "supplementaries:flax",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 68$(li)🌼 §2Primavera$(li)Preço da semente: :coin: 48$(li)Rendimento: 1$(li)Tempo de crescimento: 7 dias"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Flax Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["1"],
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "1": "supplementaries:flax[age=7,half=upper]",
+          "0": "supplementaries:flax[age=7,half=lower]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Grãos de milho 🔥🍂",
+  "category": "patchouli:crops",
+  "icon": "farm_and_charm:corn",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 28$(li)🔥 §6Verão§r 🍂 §4Outono$(li)Preço da semente: :coin: 4$(li)Rendimento: 1$(li)Tempo de crescimento: 4 dias"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Corn Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "farm_and_charm:corn_crop[age=4]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

@@ -19,15 +19,15 @@ Ace, the &6Carpenter&r, can help build a house for a &6Blacksmith&r. Once I have
 
 = 07858B887B222BC2 aiden
 While caving, you might come across these rare minerals. Keep your eyes open, they hide better than you'd think. | Quando for explorar cavernas, pode topar com esses minérios raros. Fica de olho, eles se escondem melhor do que parece.
-&6Earth Crystals&r are an important crafting ingredient, so collect as many as you can, and I'll put them to good use. | Os &6Earth Crystals&r são um ingrediente importante para fabricação. Junte o máximo que conseguir, e eu dou um ótimo uso para cada um.
+&6Earth Crystals&r are an important crafting ingredient, so collect as many as you can, and I'll put them to good use. | Os &6Cristais de Terra&r são um ingrediente importante para fabricação. Junte o máximo que conseguir, e eu dou um ótimo uso para cada um.
 Their soft glow gives them away in dark caves, and I think they're prettier than diamonds. | O brilho suave deles entrega a posição nas cavernas escuras, e para mim eles são mais bonitos que diamante.
 
 = 03773C88CA88552A aiden
-&6Geode Nodes&r rarely turn up in caves, but they can drop &6Aquamarine,&r the main material for fishing tools. Fishers love it. | Os &6Geode Nodes&r são raros nas cavernas, mas podem soltar &6Aquamarine,&r o material das ferramentas de pesca. Os pescadores adoram.
+&6Geode Nodes&r rarely turn up in caves, but they can drop &6Aquamarine,&r the main material for fishing tools. Fishers love it. | Os &6Nós de Geodo&r são raros nas cavernas, mas podem soltar &6Água-Marinha,&r o material das ferramentas de pesca. Os pescadores adoram.
 
 = 242D49A4D71EDBEA aiden
-Mining ores in cold biomes or &bWinter&r has a chance to give you &6Frozen Geodes&r. I don't mind the cold, and the forge keeps me warm. | Minerar minérios em bioma frio ou no &bInverno&r tem chance de sair &6Frozen Geodes&r. Eu não ligo para o frio, e a forja me mantém aquecido.
-Outside of that, they can drop from &6Slush&r in cold biomes (affected by Fortune), or from frozen zombies in &bWinter&r. A frozen zombie is an odd thing to meet, but its drops are very useful. | Fora isso, saem também de &6Slush&r em biomas frios (a Fortune afeta), ou de zumbis congelados no &bInverno&r. Zumbi congelado é coisa esquisita de encontrar, mas os itens que ele solta são muito úteis.
+Mining ores in cold biomes or &bWinter&r has a chance to give you &6Frozen Geodes&r. I don't mind the cold, and the forge keeps me warm. | Minerar minérios em bioma frio ou no &bInverno&r tem chance de sair &6Geodos Congelados&r. Eu não ligo para o frio, e a forja me mantém aquecido.
+Outside of that, they can drop from &6Slush&r in cold biomes (affected by Fortune), or from frozen zombies in &bWinter&r. A frozen zombie is an odd thing to meet, but its drops are very useful. | Fora isso, saem também de &6Neve Derretida&r em biomas frios (a Fortune afeta), ou de zumbis congelados no &bInverno&r. Zumbi congelado é coisa esquisita de encontrar, mas os itens que ele solta são muito úteis.
 
 = 0EE5A175B0417403 aiden
 &6Watering Cans&r can be upgraded to hold more water, work faster, and water an area at once! My favorite upgrade to forge, and the flowers look so happy when I test one. | Os &6Regadores&r podem ser melhorados para guardar mais água, trabalhar mais rápido e regar uma área inteira de uma vez! É a melhoria que mais gosto de forjar, e as flores ficam felizes quando testo uma.
@@ -41,16 +41,16 @@ Hoes above wood have special abilities! This is my favorite kind of helping hand
 The higher the tier, the larger the working area. Let the hoe do the heavy part, and you rest a little. | Quanto maior o nível, maior a área de trabalho. Deixa a parte pesada para a enxada e descansa um pouco.
 
 = 7FFED918C5367350 aiden
-You found a &6Geode&r! Put it in your offhand and right click with a &6Geode Buster&r to open it. Then it's just a matter of luck. | Achou um &6Geode&r! Põe na mão secundária e dá clique direito com um &6Geode Buster&r para abrir. Aí é torcer.
+You found a &6Geode&r! Put it in your offhand and right click with a &6Geode Buster&r to open it. Then it's just a matter of luck. | Achou um &6Geodo&r! Põe na mão secundária e dá clique direito com um &6Quebra-Geodos&r para abrir. Aí é torcer.
 If you're lucky, you might get a valuable gem. | Se a sorte estiver do seu lado, pode sair uma gema valiosa.
-If not, don't worry, there's more where that came from! Geode Busters can be bought from me, the &6Blacksmith&r villager. Come by and I'll set one aside for you. | Se não sair, não se preocupe, tem muito mais de onde esse veio! Dá para comprar Geode Busters comigo, o &6Ferreiro&r da vila. Passa aqui que eu separo um para você.
+If not, don't worry, there's more where that came from! Geode Busters can be bought from me, the &6Blacksmith&r villager. Come by and I'll set one aside for you. | Se não sair, não se preocupe, tem muito mais de onde esse veio! Dá para comprar Quebra-Geodos comigo, o &6Ferreiro&r da vila. Passa aqui que eu separo um para você.
 
 = 0F176FBF01ABB774 aiden
-&6Fire Quartz&r is the gateway to more advanced farming equipment. Without it you're stuck with the basics. | O &6Fire Quartz&r é a chave para os equipamentos de fazenda mais avançados. Sem ele, você fica de fora da parte boa.
+&6Fire Quartz&r is the gateway to more advanced farming equipment. Without it you're stuck with the basics. | O &6Quartzo de Fogo&r é a chave para os equipamentos de fazenda mais avançados. Sem ele, você fica de fora da parte boa.
 It can be found scattered around the Nether, and it glows brightly. You can spot it from far away, so there's no need to get close to anything that bites! | Ele fica espalhado pelo Nether e brilha forte. Dá para ver de longe, então não precisa chegar perto de nada que morda!
 
 = 0E4EA6B5E8E6361C aiden
-&6Jade&r can be found by mining &6Omni Geode Nodes&r scattered around the caverns. The deeper you go, the more likely you are to find them. Deeper is where the good material lives. | Dá para achar &6Jade&r minerando &6Omni Geode Nodes&r espalhados pelas cavernas. Quanto mais fundo você desce, mais chance tem de encontrá-los. Fundo é onde mora o bom material.
+&6Jade&r can be found by mining &6Omni Geode Nodes&r scattered around the caverns. The deeper you go, the more likely you are to find them. Deeper is where the good material lives. | Dá para achar &6Jade&r minerando &6Nós de Omnigeodo&r espalhados pelas cavernas. Quanto mais fundo você desce, mais chance tem de encontrá-los. Fundo é onde mora o bom material.
 It's a crucial crafting mineral used in a variety of useful farming machines. Without Jade my forge goes quiet. | É um mineral essencial para fabricação, usado em várias máquinas úteis da fazenda. Sem Jade, minha forja fica parada.
 
 = 3C61AB99F40B709F aiden
@@ -59,7 +59,7 @@ It's a crucial crafting mineral used in a variety of useful farming machines. Wi
 Its main use is heavy machinery, especially in the Create mod. I like forging it, and it's a joy to see those big machines turning. | Serve principalmente para máquinas pesadas, especialmente no mod Create. Gosto de forjar, e dá gosto ver aquelas máquinas grandes girando.
 
 = 7D25F7C2281DBCD0 aiden
-Slow and a bit pricey, I know, but the &6Crystalarium&r duplicates any gem or mineral you put in it. How many days it takes depends on the item inserted. It's worth the wait. | Lento e um pouco caro, eu sei, mas o &6Crystalarium&r duplica qualquer gema ou mineral que você colocar dentro. Quantos dias leva depende do item inserido. Vale a espera.
+Slow and a bit pricey, I know, but the &6Crystalarium&r duplicates any gem or mineral you put in it. How many days it takes depends on the item inserted. It's worth the wait. | Lento e um pouco caro, eu sei, mas o &6Cristalário&r duplica qualquer gema ou mineral que você colocar dentro. Quantos dias leva depende do item inserido. Vale a espera.
 If mining for crafting minerals isn't your thing, it's a great first purchase. I say good night to mine, so they grow up happy. | Se minerar minerais de fabricação não é a sua praia, ele é uma ótima primeira compra. Eu dou boa noite para os meus, para crescerem felizes.
 
 = 4A96DC00D7D0CAD6 aiden
@@ -75,7 +75,7 @@ The &6Scribe&r breaks glass quickly and always drops it whole. It can also carve
 Very handy for moving your greenhouse. I used to carry the panes by hand, and glass and I don't get along. | Muito útil para mudar a sua estufa de lugar. Eu levava as placas na mão, e vidro não se dá bem comigo.
 
 = 0E13E56F342F243F aiden
-The &6Black Opal&r upgrade can be used on a &6Crystalarium&r so it produces Pristine versions of whatever mineral or gem it grows. It makes the crystal look like a jewel in a shop window. | A melhoria &6Black Opal&r pode ser usada num &6Crystalarium&r para ele produzir versões Pristine do mineral ou gema que cultiva. Deixa o cristal com cara de joia de vitrine.
+The &6Black Opal&r upgrade can be used on a &6Crystalarium&r so it produces Pristine versions of whatever mineral or gem it grows. It makes the crystal look like a jewel in a shop window. | A melhoria &6Opala Negra&r pode ser usada num &6Cristalário&r para ele produzir versões Pristine do mineral ou gema que cultiva. Deixa o cristal com cara de joia de vitrine.
 They aren't only worth more, they can also be broken down into several of the basic versions. I hold them with two fingers and barely breathe. | Elas não só valem mais, como também podem ser desmontadas em várias unidades das versões básicas. Eu seguro com dois dedos e quase nem respiro.
 
 = 3C12A8CA17EACA0B aiden
@@ -83,7 +83,7 @@ Unlocking &6Mining Mastery&r brings mining riches beyond your wildest dreams! I'
 Now Carlos, the &6Trader&r, and I will help you get your mastery equipment, making every mining trip much more valuable. Carlos's prices are steep, so take your time comparing. | Agora eu e o Carlos, o &6Comerciante&r, ajudamos você a conseguir seus equipamentos de maestria. Cada viagem de mineração passa a render bem mais. Os preços do Carlos são salgados, então compare com calma.
 
 = 642F0375D7805A1B aiden
-The &6Recycled Core&r is every smith's best friend, doubling the output of all &6Recycling Machine&r recipes. I never throw scrap away without thinking twice because of it. | O &6Recycled Core&r é o melhor amigo de qualquer ferreiro, dobrando o resultado de todas as receitas da &6Recycling Machine&r. Por causa dele, nunca jogo sucata fora sem pensar duas vezes.
+The &6Recycled Core&r is every smith's best friend, doubling the output of all &6Recycling Machine&r recipes. I never throw scrap away without thinking twice because of it. | O &6Núcleo Reciclado&r é o melhor amigo de qualquer ferreiro, dobrando o resultado de todas as receitas da &6Máquina de Reciclagem&r. Por causa dele, nunca jogo sucata fora sem pensar duas vezes.
 You can buy it from Carlos, the &6Trader&r. Ask him for a story too, he loves that! | Dá para comprar com o Carlos, o &6Comerciante&r. Pede uma história também, ele adora!
 &oRecipes similar to hook recycling don't double, so I'd hate for you to be disappointed.&r | &oAs receitas parecidas com a reciclagem de ganchos não dobram, então não quero que você se frustre.&r
 
@@ -107,7 +107,7 @@ You'll find it in the &6Skull Cavern&r, and it gets more common the deeper you g
 You'll need a lot of it, so it's worth finding easier ways to get it. And if the sacks get heavy, call me! | Você vai precisar de muita, então vale a pena achar formas mais fáceis de conseguir. E se os sacos pesarem, me chama!
 
 = 7282287A6621FF82 aiden
-Right click a Blaze or a Blaze Spawner with the empty &6Blaze Burner&r and it fills up. | Clique direito num Blaze ou num Blaze Spawner com o &6Blaze Burner&r vazio, e ele enche.
+Right click a Blaze or a Blaze Spawner with the empty &6Blaze Burner&r and it fills up. | Clique direito num Blaze ou num Blaze Spawner com o &6Queimador de Blaze&r vazio, e ele enche.
 Place it under a Basin and Mixer and give it fuel to craft alloys. Keep it fed, or the fire goes out. | Coloque embaixo de uma Bacia e de um Mixer, e dê combustível para fabricar ligas. Mantenha ele abastecido, senão o fogo apaga.
 
 = 018699F88064119B aiden
@@ -139,7 +139,7 @@ Lead and Silver ingots can be automated with several machines. Let them do the t
 &6Lead&r can be multiplied by adding &6Crushed Obsidian&r. | O &6Lead&r pode ser multiplicado adicionando &6Crushed Obsidian&r.
 
 = 499871FDD2A65F2C aiden
-I'm the &6Blacksmith&r. I sell metals, smithing templates and &6Geode Busters&r for cracking open geodes. Come take a look at what I've got. | Sou o &6Ferreiro&r. Vendo metais, Modelos de Forjamento e &6Geode Busters&r para abrir geodos. Passa aqui e dá uma olhada no que tenho.
+I'm the &6Blacksmith&r. I sell metals, smithing templates and &6Geode Busters&r for cracking open geodes. Come take a look at what I've got. | Sou o &6Ferreiro&r. Vendo metais, Modelos de Forjamento e &6Quebra-Geodos&r para abrir geodos. Passa aqui e dá uma olhada no que tenho.
 You'll find me by an &6anvil&r, a &6smithing table&r or a hot furnace. Put one near my house and I'll be happy. | Você me encontra perto de uma &6bigorna&r, uma &6bancada de ferraria&r ou um forno bem quente. Coloque uma perto da minha casa e eu fico feliz.
 
 = 3428ADDC87A77916 aiden
@@ -193,15 +193,15 @@ Stuck in a ditch? &6Hooks&r get you out fast, and they climb tall mountains too.
 You can craft one, or buy it from the &6Guild&r. Please be careful up high. My arms are long, but not that long! | Você pode fabricar um ou comprar na &6Guilda&r. E cuidado lá em cima, por favor. Meu braço é comprido, mas nem tanto!
 
 = 2447ECC5ACB657A7 aiden
-The &6Dragontooth Axe&r only answers to someone with the &6Dragonslayer&r skill from the Adventurer skill tree. | O &6Dragontooth Axe&r só obedece a quem tem a habilidade &6Dragonslayer&r da árvore de habilidades do Aventureiro.
+The &6Dragontooth Axe&r only answers to someone with the &6Dragonslayer&r skill from the Adventurer skill tree. | O &6Machado de Dente de Dragão&r só obedece a quem tem a habilidade &6Dragonslayer&r da árvore de habilidades do Aventureiro.
 It's slow, but it hits hard and does everything an axe does. It's worth the wait. | É lento, mas bate forte e faz tudo que um machado faz. Vale a espera.
 
 = 702A9E699FC422CC aiden
 The &6Iron Hooks&r carry two hooks, so you can float in the air for a moment. Feels like cheating, and I love it. | Os &6Ganchos de Ferro&r têm dois ganchos, e assim você consegue flutuar no ar por um tempo. Parece trapaça, e eu adoro.
 
 = 1F12BF72B966E0CC aiden
-No need to keep visiting me just to open &6Geodes&r. No hard feelings! I also sell the &6Extractinator&r, and it does the job without me. | Não precisa mais passar aqui só para abrir &6Geodes&r. Sem mágoa! Eu também vendo o &6Extractinator&r, e ele faz o serviço sem mim.
-Right click it with a &6Geode&r and it pops open, free of charge. I'll miss the visits, though! | Clique com o botão direito nele segurando um &6Geode&r e ele abre na hora, de graça. Só vou sentir falta das visitas!
+No need to keep visiting me just to open &6Geodes&r. No hard feelings! I also sell the &6Extractinator&r, and it does the job without me. | Não precisa mais passar aqui só para abrir &6Geodos&r. Sem mágoa! Eu também vendo o &6Extrator&r, e ele faz o serviço sem mim.
+Right click it with a &6Geode&r and it pops open, free of charge. I'll miss the visits, though! | Clique com o botão direito nele segurando um &6Geodo&r e ele abre na hora, de graça. Só vou sentir falta das visitas!
 
 = 5C8CF40663CCE754 aiden
 The &6Diamond Hook&r gives you 2 more hooks, more reach and more speed. If you're going to upgrade a hook, this is a lovely place to start. | O &6Gancho de Diamante&r dá 2 ganchos a mais, mais alcance e mais velocidade. Se for melhorar algum gancho, esse é um ótimo começo.
@@ -232,7 +232,7 @@ The &6Extendo-Grip&r uses air to stretch your reach, for placing, breaking and h
 Pickaxes and shovels aren't the only way to mine. These are sidegrades, each with its own effect that makes digging easier, and I have a soft spot for the weird ones. | Picareta e pá não são o único jeito de minerar. Essas são alternativas, cada uma com um efeito que facilita a escavação, e tenho uma fraqueza pelas esquisitas.
 
 = 55A3F4C2B6F3460B aiden
-&6Mining Dynamite&r breaks stone very efficiently and drops every item right on the spot where it hits. Step back before you use it, and let's clean up the mess together afterwards. | A &6Mining Dynamite&r quebra pedra com muita eficiência e joga todos os itens no chão, exatamente onde explode. Afasta um pouco antes de usar, e depois a gente recolhe a bagunça juntos.
+&6Mining Dynamite&r breaks stone very efficiently and drops every item right on the spot where it hits. Step back before you use it, and let's clean up the mess together afterwards. | A &6Dinamite de Mineração&r quebra pedra com muita eficiência e joga todos os itens no chão, exatamente onde explode. Afasta um pouco antes de usar, e depois a gente recolhe a bagunça juntos.
 
 = 66510F15A69EBAED aiden
 &6Hammers&r are heavy tools that break several blocks at once, so check that nobody small is standing nearby. They need cores to craft, and each upgrade adds range and a better metal tier. | Os &6Martelos&r são ferramentas pesadas que quebram vários blocos de uma vez, então veja se não tem ninguém pequeno por perto. Para fabricar, você precisa de núcleos, e cada melhoria aumenta o alcance e sobe o nível do metal.
@@ -252,7 +252,7 @@ Talk to me to see what each villager building looks like before you pick one. I 
 
 = 1A4FD076999BF29F ace
 A farmhouse can wait, neighbors can't. Get the first ones to move in, and yes, I count too. | A casa da fazenda pode esperar, vizinho não. Traga os primeiros a morar aqui, e sim, eu também conto.
-The invitations are in my shop: talk to me and pick 'Invite Villagers'. &6Use the invitation&r and that neighbor counts here. | Os convites ficam na minha loja: fale comigo e escolha 'Invite Villagers'. &6Use o convite&r e aquele morador já conta aqui.
+The invitations are in my shop: talk to me and pick 'Invite Villagers'. &6Use the invitation&r and that neighbor counts here. | Os convites ficam na minha loja: fale comigo e escolha 'Convidar aldeões'. &6Use o convite&r e aquele morador já conta aqui.
 - Right away: &6Leon&r, &6Aiden&r and &6Maria&r. | - De cara: &6Leon&r, &6Aiden&r e &6Maria&r.
 - After inviting Leon: &6Haruna&r, &6Caroline&r and &6Veronica&r. | - Depois de convidar o Leon: &6Haruna&r, &6Caroline&r e &6Veronica&r.
 &aPut Haruna on your boat right away&r, near the helm. The others stay on an island or spread across the map until each one has a room aboard. | &aA Haruna vai direto para o seu barco&r, perto do leme. Os outros ficam numa ilha ou espalhados pelo mapa até cada um ter um quarto a bordo.
@@ -268,7 +268,7 @@ These blueprints are optional, so place them once you're settled. | Os projetos 
 You can always move the &6Villager Home&r block after placing it, if you change your mind about the spot. | Depois de colocar, dá para mover o bloco da &6Casa do Aldeão&r, se mudar de ideia sobre o lugar.
 
 = 2B3BEC36F6C0F6BE ace
-Oak, Dark Oak, Spruce and Pine trees can be tapped with a &6Tapper&r. | Carvalho, Carvalho Escuro, Abeto e Pinheiro podem ser sangrados com um &6Tapper&r.
+Oak, Dark Oak, Spruce and Pine trees can be tapped with a &6Tapper&r. | Carvalho, Carvalho Escuro, Abeto e Pinheiro podem ser sangrados com uma &6Torneirinha&r.
 The tree decides how many days the tap takes and what it gives you. Plan on waiting, the tree won't hurry. | A árvore decide quantos dias a sangria leva e o que ela rende. Conte com a espera, a árvore não tem pressa.
 
 = 230E02067CBC21CF ace
@@ -296,7 +296,7 @@ Leon, at the &6Market&r, trades a &6Mystic Willow Sapling&r. Tap the grown tree 
 First you need the rare &6Grimwood sapling&r. It's out there in the world, and once in a while it gets dug up when you harvest crops. | Antes, você precisa da rara &6Muda de Árvore-Sombria&r. Ela aparece pelo mundo e, uma vez ou outra, sai da terra quando você colhe a plantação.
 
 = 4FE455E397B5E65D ace
-A basic Tapper is fine until you have a forest's worth of sap. Then the &6Auto-Tapper&r takes over and pumps the fluid out from the bottom of the block. | Um Tapper básico serve até você ter uma floresta inteira de seiva. Depois, o &6Auto-Tapper&r assume e bombeia o fluido para fora pela base do bloco.
+A basic Tapper is fine until you have a forest's worth of sap. Then the &6Auto-Tapper&r takes over and pumps the fluid out from the bottom of the block. | Uma Torneirinha básica serve até você ter uma floresta inteira de seiva. Depois, o &6Auto-Tapper&r assume e bombeia o fluido para fora pela base do bloco.
 Tapped fluid has to be bottled or used directly. It won't wait for you. | O fluido da sangria precisa ser engarrafado ou usado na hora. Ele não espera você.
 
 = 3B74A3D3DABA26EF ace
@@ -435,9 +435,9 @@ Use it and it takes you to your bed or spawn, as long as that's within the mirro
 = 2F61A7C4D90B3E58 aiden
 Around here the ground ends all of a sudden, and the next island is right over there. A &6Wooden Hook&r gets you across, and out of any hole too. I made the very first one, and now everybody wears a hook! | Por aqui o chão acaba de repente, e a próxima ilha está logo ali. Um &6Gancho de Madeira&r leva você até lá, e tira de qualquer buraco também. O primeiro de todos fui eu que fiz, e hoje todo mundo usa um!
 Craft one with a &6Wooden Pickaxe&r, sticks and &6Rope&r, or buy it ready at the &6Guild&r. It reaches 16 blocks, and later you upgrade it at the &6Smithing Table&r. | Faça um com uma &6Picareta de Madeira&r, gravetos e &6Corda&r, ou compre pronto na &6Guilda&r. Ele alcança 16 blocos, e depois você melhora na &6Mesa de Ferraria&r.
-Once it counts here, wear it in the &6Hook&r slot of your curios. &6Mouse 4&r fires and &6Space&r lets go. You need it and the &6Paraglider&r to finish &6Chapter I&r. | Depois que contar aqui, use no slot de &6Gancho&r dos curios. &6Mouse 4&r dispara e &6Espaço&r solta. Ele e o &6Paraglider&r são exigidos para terminar o &6Capítulo I&r.
+Once it counts here, wear it in the &6Hook&r slot of your curios. &6Mouse 4&r fires and &6Space&r lets go. You need it and the &6Paraglider&r to finish &6Chapter I&r. | Depois que contar aqui, use no slot de &6Gancho&r dos curios. &6Mouse 4&r dispara e &6Espaço&r solta. Ele e o &6Parapente&r são exigidos para terminar o &6Capítulo I&r.
 
 = 5A3C91E07D264BF8 ace
-Building a bridge to every island takes a lifetime, partner. A &6Paraglider&r is some sticks and leather, and it does the job today. | Fazer ponte para cada ilha leva uma vida, parceria. Um &6Paraglider&r é graveto e couro, e resolve hoje.
+Building a bridge to every island takes a lifetime, partner. A &6Paraglider&r is some sticks and leather, and it does the job today. | Fazer ponte para cada ilha leva uma vida, parceria. Um &6Parapente&r é graveto e couro, e resolve hoje.
 Hold it in your hand while falling and it opens by itself. Jump from somewhere high and you land on the island next door. | Segure na mão durante a queda e ele abre sozinho. Pule de um lugar alto e você pousa na ilha do lado.
 Keep an eye on the stamina wheel: when it empties, down you go. &6Deep Breath&r, in the &6Parkour&r tree, makes it last longer. | Fique de olho na roda de estamina: quando ela esvazia, você cai. &6Deep Breath&r, na árvore de &6Parkour&r, faz ela durar mais.

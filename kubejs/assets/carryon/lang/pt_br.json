@@ -1,0 +1,14 @@
+{
+  "carryon.category.blacklist": "Lista Negra",
+  "carryon.category.custompickupconditions": "Condições Personalizadas para Pegar (Avançado)",
+  "carryon.category.custompickupconditions.custompickupconditionsblocks": "Condições Personalizadas para Pegar Blocos",
+  "carryon.category.custompickupconditions.custompickupconditionsentities": "Condições Personalizadas para Pegar Entidades",
+  "carryon.category.modeloverrides": "Substituições de Modelo (Avançado)",
+  "carryon.category.settings": "Ajustes",
+  "carryon.category.whitelist": "Lista de Permissão",
+  "carryon.general.blacklist.forbiddenentities": "Entidades que o jogador não pode pegar",
+  "carryon.general.blacklist.forbiddentiles": "Blocos que o jogador não pode pegar",
+  "carryon.general.modeloverrides.modeloverrides": "Substituições de Modelo",
+  "key.carry.category": "Carry On",
+  "key.carry.desc": "Carregar"
+}

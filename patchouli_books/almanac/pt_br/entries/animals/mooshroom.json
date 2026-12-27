@@ -1,0 +1,17 @@
+{
+  "name": "Cogumelana",
+  "category": "patchouli:animals",
+  "icon": "minecraft:red_mushroom",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Leite: Leite$(li)Intervalo da ordenha: 1 dia$(li)Coleta: Trufa (20% de chance), assentos de cogumelo (2% de chance)$(li)Solta: Carne Crua, Couro$(br2)$(l)Observações$()$(br)Coletar trufas exige 4+ corações de afeição. Assentos de cogumelo exigem 8+."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:mooshroom",
+      "scale": 0.8,
+      "text": "Uma beleza rara que produz cogumelos."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Tubabaco 🌼❆",
+  "category": "patchouli:crops",
+  "icon": "society:tubabacco_leaf",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 87$(li)🌼 §2Primavera§r ❆ §bInverno$(li)Preço da semente: :coin: 512$(li)Rendimento: 1$(li)Tempo de crescimento: 9 dias$(br2)$(l)Observações$()$(br)Sementes vendidas no Mercado após o primeiro ano"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Tubabacco Crop",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "society:tubabacco_leaf[age=9]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

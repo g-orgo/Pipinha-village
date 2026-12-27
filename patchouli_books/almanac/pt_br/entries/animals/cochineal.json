@@ -1,0 +1,17 @@
+{
+  "name": "Cochonilha",
+  "category": "patchouli:animals",
+  "icon": "atmospheric:carmine_husk",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Coleta: Casca de Carmim, Pitaia (50% de chance) $(li)Solta: Casca de Carmim$(br2)$(l)Observações$()$(br)A coleta exige 1+ coração."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "atmospheric:cochineal",
+      "scale": 0.5,
+      "text": "Coisa de pesadelo. Espero que seus blocos bonitos valham a pena."
+    }
+  ]
+}

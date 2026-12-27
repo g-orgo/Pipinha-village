@@ -1,0 +1,12 @@
+{
+  "waterframes.commands.edit.pause.failed": "Não é possível atualizar o estado de pausa para este tipo de Display",
+  "waterframes.commands.edit.pause.success": "Estado de pausa atualizado com sucesso",
+  "waterframes.commands.edit.settime.failed": "Não é possível atualizar o tempo para este tipo de Display",
+  "waterframes.commands.edit.settime.success": "Tempo atualizado com sucesso",
+  "waterframes.commands.edit.url.failed.experimental": "Não é possível atualizar a URI no modo de playlist experimental",
+  "waterframes.commands.experiments.playlist_mode.disabled": "Modo de playlist desativado, agora você está seguro",
+  "waterframes.commands.experiments.playlist_mode.enabled": "Modo de playlist ativado\n\nAVISO: este modo é experimental e pode QUEBRAR seus displays. Desligue se estiver usando em um mundo existente com muitos displays",
+  "waterframes.gui.playback": "Reprodução: %s",
+  "waterframes.gui.shader_mode": "Modo shader",
+  "waterframes.status.buffering": "Carregando..."
+}

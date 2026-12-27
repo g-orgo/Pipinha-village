@@ -14,5 +14,10 @@
   "farmersdelight.advancement.harvest_ropelogged_tomate.desc": "Pendure uma Corda de Agricultura acima de um cultivo de tomate para fazê-lo crescer mais alto",
   "item.farmersdelight.minced_beef": "Carne Moída Crua",
   "item.farmersdelight.netherite_knife": "Faca de Irídio",
-  "farmersdelight.advancement.obtain_netherite_knife.desc": "Gaste uma Barra de Irídio inteira para aprimorar sua faca! Ou saia da cozinha."
+  "farmersdelight.advancement.obtain_netherite_knife.desc": "Gaste uma Barra de Irídio inteira para aprimorar sua faca! Ou saia da cozinha.",
+  "advancements.farmersdelight.place_campfire.title": "Fogueira Acesa",
+  "advancements.farmersdelight.root.title": "Delícia do Fazendeiro",
+  "itemGroup.farmersdelight": "Delícia do Fazendeiro",
+  "tag.item.farmersdelight.enchantable.knife": "Encantável com Faca",
+  "farmersdelight.advancement.harvest_ropelogged_tomato.desc": "Pendure Corda de Fazenda acima de uma plantação de tomate para fazê-la crescer mais alta"
 }

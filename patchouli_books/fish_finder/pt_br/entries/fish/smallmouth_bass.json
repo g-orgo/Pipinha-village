@@ -1,0 +1,18 @@
+{
+  "name": "Achigã-Boca-Pequena",
+  "category": "patchouli:fish",
+  "icon": "aquaculture:smallmouth_bass",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 40$(li)§0🌼 §2Primavera§0 §0🔥 §6Verão§0 §0🍂 §4Outono§0$(li)Água: Rio$(li)Clima: Qualquer$(li)Horário: Qualquer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "aquaculture:smallmouth_bass",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "ME LEVA PARA O RIO."
+    }
+  ]
+}

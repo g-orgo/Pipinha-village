@@ -1,0 +1,6 @@
+{
+  "smoothswapping.config.option.animationspeed.tooltip": "-Clique com o direito em um espaço vazio para criar um novo ponto de curva\n-Clique com o esquerdo e arraste um ponto para movê-lo\n-Clique com o direito em um ponto para apagá-lo",
+  "smoothswapping.config.toggle": "Alternar Mod",
+  "smoothswapping.config.toggle.off": "Não",
+  "smoothswapping.config.toggle.on": "Sim"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Chamuscão",
+  "category": "patchouli:pets",
+  "icon": "minecraft:coal",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Presentes possíveis:$()$(br)Chapéu de Fogos de Artifício$(br2)$(l)Domesticação$()$(br)Tenha o efeito Resistência ao Fogo e dê carvão para eles."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "quark:foxhound",
+      "scale": 0.7,
+      "text": "Esses amigos flamejantes aceleram as Fornalhas em que se sentam."
+    }
+  ]
+}

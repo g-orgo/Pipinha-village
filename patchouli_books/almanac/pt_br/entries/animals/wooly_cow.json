@@ -1,0 +1,24 @@
+{
+  "name": "Vaca Lanuda",
+  "category": "patchouli:animals",
+  "icon": "meadow:highland_wooly_cow_spawn_egg",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Leite: Leite$(li)Intervalo da ordenha: 1 dia$(li)Solta ao tosquiar: Lã Umbra ou Lã do Planalto$(li)Solta: Lã Umbra ou Lã do Planalto, Carne Crua, Couro$(br2)$(l)Observações$()$(br)As duas variantes podem ser encontradas nos biomas de Campo e Floresta de Carvalho Escuro."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Vaca Lanuda do Planalto",
+      "entity": "meadow:wooly_cow{Variant:0}",
+      "scale": 0.8,
+      "text": "Um tipo de vaca fofinha conhecido pela lã única"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Vaca Lanuda Umbra",
+      "entity": "meadow:wooly_cow{Variant:1}",
+      "scale": 0.8
+    }
+  ]
+}

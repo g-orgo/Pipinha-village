@@ -1,0 +1,17 @@
+{
+  "name": "Búfalo-d'água",
+  "category": "patchouli:animals",
+  "icon": "society:large_buffalo_milk",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Leite: Leite de Búfala$(li)Intervalo da ordenha: 1 dia$(li)Solta: Carne Crua de Búfalo, Couro$(br2)$(l)Observações$()$(br)Encontrado ao longo dos rios, principalmente em biomas de Savana"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "meadow:water_buffalo",
+      "scale": 0.7,
+      "text": "Grandes e robustos, o que solta e o leite deles é muito valorizado."
+    }
+  ]
+}

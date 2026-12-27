@@ -98,7 +98,7 @@
         "pt": [
           "1. Suba a escada e ponha combustível no &6Portable Engine&r, no fundo da plataforma de cima. Serve qualquer coisa que queime na fornalha, e esta missão dá um pouco de carvão vegetal.",
           "2. No convés, segure o botão direito no &6Physics Assembler&r e puxe a alavanca dele. A partir daí o barco está solto: tem peso, anda e balança.",
-          "3. A &6Throttle Lever&r ao lado do &6Hot Air Burner&r controla o ar quente. Segure o botão direito e arraste: mais sinal sobe, menos sinal desce.",
+          "3. A &6Alavanca de Aceleração&r ao lado do &6Hot Air Burner&r controla o ar quente. Segure o botão direito e arraste: mais sinal sobe, menos sinal desce.",
           "4. A alavanca comum ao lado do timão liga o motor à hélice. Ligada, o barco vai para a frente; desligada, ele perde velocidade.",
           "Para estacionar de vez, pare ao lado de uma ilha e use o Physics Assembler de novo. Longe de qualquer bloco o barco se recusa a desmontar."
         ]
@@ -278,10 +278,10 @@
           "Turn the wheel and watch which link lights up before choosing the side of each propeller. The combination of &61 Lantern in the red slot&r is already taken: it is the engine lever."
         ],
         "pt": [
-          "O barco sobe, desce e vai para a frente, mas vira devagar. Este ajuste melhora o &amovimento horizontal&r dele, usando os &6Redstone Links&r que já estão lá.",
+          "O barco sobe, desce e vai para a frente, mas vira devagar. Este ajuste melhora o &amovimento horizontal&r dele, usando as &6Conexões de Redstone&r que já estão lá.",
           "Eles ficam &6dentro do casco&r, embaixo do timão. Quando você gira o timão, o mecanismo manda sinal por um de dois links, um para cada lado da curva.",
           "As combinações: um lado é &61 Tábua de Carvalho no vermelho&r, com o azul vazio. O outro lado é &61 Tábua de Carvalho no azul&r, com o vermelho vazio.",
-          "Em cada lado do barco, ponha uma &6hélice&r com o motor dela e, entre os dois, uma &6Inverted Clutch&r. Encostado na embreagem vai um &6Redstone Link&r em modo receptor, com a combinação daquele lado: a hélice só empurra quando o timão vira para lá.",
+          "Em cada lado do barco, ponha uma &6hélice&r com o motor dela e, entre os dois, uma &6Embreagem Invertida&r. Encostado na embreagem vai uma &6Conexão de Redstone&r em modo receptor, com a combinação daquele lado: a hélice só empurra quando o timão vira para lá.",
           "Gire o timão e veja qual link acende antes de escolher o lado de cada hélice. A combinação de &61 Lanterna no vermelho&r já está em uso: é a da alavanca do motor."
         ]
       },
@@ -326,7 +326,7 @@
         ],
         "pt": [
           "Madeira é essencial: vai em ferramentas, bancadas e em todo conserto do barco. &aEla também é a sua primeira fonte de dinheiro&r, porque troncos podem ser vendidos.",
-          "Aqui em cima não cabe uma floresta, então use um &6Bonsai Pot&r. Ele é feito com 5 tijolos em forma de vaso e ocupa um só bloco do convés.",
+          "Aqui em cima não cabe uma floresta, então use um &6Vaso de Bonsai&r. Ele é feito com 5 tijolos em forma de vaso e ocupa um só bloco do convés.",
           "Ponha no vaso um solo, como terra, e uma muda. A árvore cresce pequena, ali mesmo. Com um &6machado dentro do vaso&r, ele colhe sozinho.",
           "Coloque mais vasos conforme puder: parte da madeira vai para o barco, o resto vira moeda."
         ]
@@ -558,7 +558,7 @@
             "A Lodestone at home and another in each city, with a linked compass for each, become your flight routes."
           ],
           "pt": [
-            "Ponha uma &6Navigation Table&r no barco e dê a ela algo que saiba o caminho: uma &6Bússola&r, uma bússola ligada a uma &6Magnetita&r (Lodestone) ou um mapa.",
+            "Ponha uma &6Mesa de Navegação&r no barco e dê a ela algo que saiba o caminho: uma &6Bússola&r, uma bússola ligada a uma &6Magnetita&r (Lodestone) ou um mapa.",
             "A mesa emite redstone na direção do destino. Se ele está à esquerda, o sinal sai pelo lado esquerdo; quanto mais para aquele lado, mais forte.",
             "Uma Magnetita em casa e outra em cada cidade, com uma bússola ligada a cada uma, viram as suas rotas de voo."
           ]
@@ -586,7 +586,7 @@
           "pt": [
             "O último passo junta tudo o que você aprendeu. Faça num barco com uma hélice em cada lateral, como nos &6Propulsores Laterais&r do capítulo &6Seu Barco Voador&r, com o timão centralizado.",
             "&6Altura&r: o Altitude Sensor controla o Hot Air Burner, como em \"Altitude Constante\". Escolha uma altura acima de todas as ilhas do caminho, porque o piloto automático não desvia de nada.",
-            "&6Direção&r: ponha um &6Redstone Link&r em modo transmissor no lado esquerdo da Navigation Table e outro no lado direito. Cada um usa a combinação da hélice lateral que vira o barco para aquele mesmo lado.",
+            "&6Direção&r: ponha uma &6Conexão de Redstone&r em modo transmissor no lado esquerdo da Mesa de Navegação e outra no lado direito. Cada uma usa a combinação da hélice lateral que vira o barco para aquele mesmo lado.",
             "&6Velocidade&r: ligue a hélice principal. Enquanto o destino está para um lado, a hélice daquele lado corrige o rumo. Quando a proa aponta para ele, os dois lados se calam e o barco segue reto.",
             "Está virando para longe do destino? Troque as duas combinações. Está ziguezagueando? Use menos velas nas hélices laterais.",
             "Ele também não freia na chegada: desligue a hélice principal antes, e confira o combustível antes de sair. Boa viagem, capitão!"

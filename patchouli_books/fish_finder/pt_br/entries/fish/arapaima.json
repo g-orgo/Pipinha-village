@@ -1,0 +1,20 @@
+{
+  "name": "Arapaima",
+  "category": "patchouli:fish",
+  "icon": "aquaculture:arapaima",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 224$(li)§0🔥 §6Verão§0$(li)Água: Doce$(li)Clima: Chuva$(li)Horário: Dia"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "aquaculture:arapaima",
+      "scale": 0.8,
+      "rotate": true,
+      "default_rotation": 180,
+      "offset": -0.3,
+      "text": "Grandalhão :)"
+    }
+  ]
+}

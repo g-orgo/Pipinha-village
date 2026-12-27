@@ -1,0 +1,18 @@
+{
+  "name": "Peixe-Gato Synodontis",
+  "category": "patchouli:fish",
+  "icon": "aquaculture:synodontis",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 112$(li)§0🔥 §6Verão§0$(li)Água: Rio$(li)Clima: Limpo$(li)Horário: Dia"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "aquaculture:synodontis",
+      "scale": 0.8,
+      "rotate": true,
+      "text": "Parece um gatinho."
+    }
+  ]
+}

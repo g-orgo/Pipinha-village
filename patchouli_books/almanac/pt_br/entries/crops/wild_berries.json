@@ -1,0 +1,26 @@
+{
+  "name": "Bagas Silvestres ❆",
+  "category": "patchouli:crops",
+  "icon": "windswept:wild_berries",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li):coin: 8$(li)❆ §bInverno$(li)Rendimento: 1-2$(li)Tempo de crescimento: 2/3 dias$(li)Tempo para dar de novo: 1/2 dias$(br2)$(l)Observações:$()$(br)Encontrado em biomas com neve.$(br)Sem sementes, basta plantar a fruta."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name ": "Wild Berry Bush",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          ["0"],
+          ["F"]
+        ],
+        "mapping": {
+          "0": "windswept:wild_berry_bush[age=3]",
+          "F": "minecraft:farmland[moisture=7]"
+        }
+      }
+    }
+  ]
+}

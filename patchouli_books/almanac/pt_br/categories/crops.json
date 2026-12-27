@@ -1,0 +1,6 @@
+{
+    "name": "Plantações",
+	"description": "Uma visão geral de todas as plantações. Mostra como obtê-las e quantos dias levam para crescer.",
+    "icon": "minecraft:netherite_hoe",
+    "category": "patchouli:crops"
+}

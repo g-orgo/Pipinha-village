@@ -1,3 +1,17 @@
 {
-  "item.snuffles.snuffle_spawn_egg": "Caixa de Spawn de Snuffle"
+  "item.snuffles.snuffle_spawn_egg": "Caixa de Spawn de Snuffle",
+  "block.snuffles.frosty_fluff": "Felpa Gelada",
+  "block.snuffles.frosty_fluff_carpet": "Tapete de Felpa Gelada",
+  "block.snuffles.snuffle_fluff": "Snuffle Fluff",
+  "block.snuffles.snuffle_fluff_carpet": "Tapete de Snuffle Fluff",
+  "entity.snuffles.snuffle": "Snuffle",
+  "snuffles.subtitles.block.frosty_fluff.thaw": "O Fofinho derrete",
+  "snuffles.subtitles.entity.snuffle.ambient": "O Snuffle fareja",
+  "snuffles.subtitles.entity.snuffle.death": "O Snuffle morre",
+  "snuffles.subtitles.entity.snuffle.eat": "O Snuffle slurpa",
+  "snuffles.subtitles.entity.snuffle.hurt": "O Snuffle se machuca",
+  "snuffles.subtitles.entity.snuffle.shake": "O Snuffle se sacode",
+  "snuffles.subtitles.entity.snuffle.step": "O Snuffle dá um passo",
+  "snuffles.subtitles.entity.snuffle.style": "A bola de slime esmaga",
+  "snuffles.subtitles.entity.snuffle.thaw": "O Snuffle derrete"
 }

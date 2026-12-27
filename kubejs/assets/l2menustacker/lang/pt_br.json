@@ -1,0 +1,9 @@
+{
+  "l2menustacker.configuration.section.l2configs.l2menustacker.server.toml": "Configuração do Servidor do L2 Menu Stacker",
+  "l2menustacker.configuration.section.l2configs.l2menustacker.server.toml.title": "Configuração do Servidor do L2 Menu Stacker",
+  "l2menustacker.configuration.tabSafeMode": "Modo seguro para empilhamento de menus",
+  "l2menustacker.configuration.tabSafeMode.tooltip": "Quando ativado, alguns contêineres de mods são pulados ao sair",
+  "l2menustacker.configuration.title": "Configuração do L2 Menu Stacker",
+  "l2menustacker.title": "L2 Menu Stacker",
+  "l2menustacker.tooltip.quick_access": "Clique com o botão direito na GUI para abrir"
+}

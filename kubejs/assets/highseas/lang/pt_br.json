@@ -1,0 +1,7 @@
+{
+  "force_group.highseas.archimedes": "Força de Arquimedes",
+  "force_group.highseas.archimedes.description": "Força de empuxo da água deslocada.",
+  "force_group.highseas.flood_water": "Inundação de Água",
+  "force_group.highseas.flood_water.description": "Peso da água inundando o interior.",
+  "highseas.config.title": "HighSeas - Configurações"
+}

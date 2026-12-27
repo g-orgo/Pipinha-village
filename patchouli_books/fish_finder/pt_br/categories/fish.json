@@ -1,0 +1,6 @@
+{
+    "name": "Peixe",
+	"description": "Um resumo detalhado de todos os peixes",
+    "icon": "furniture:copper_fish_tank",
+    "category": "patchouli:fish"
+}

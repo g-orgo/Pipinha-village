@@ -1,0 +1,23 @@
+{
+  "emojiful.midnightconfig.emojiAutocomplete": "Autocompletar de Emoji",
+  "emojiful.midnightconfig.emojiReplacement": "Substituição Curta de Emoji",
+  "emojiful.midnightconfig.emojiSelector": "Seletor de Emoji",
+  "emojiful.midnightconfig.emojiTypes": "Tipos de Emoji",
+  "emojiful.midnightconfig.enableLoadCustom": "Carrega emojis personalizados fornecidos pelo Emojiful",
+  "emojiful.midnightconfig.enableLoadDatapack": "Carrega os emojis de datapack fornecidos pelo servidor em que você entrar",
+  "emojiful.midnightconfig.enableLoadTwemoji": "Carregar Twemoji",
+  "emojiful.midnightconfig.enableProfanityFilter": "Ativa o Filtro de Palavrões, que substitui palavras ofensivas por emoji",
+  "emojiful.midnightconfig.enableRenderEmoji": "Ativar Renderização de Emoji",
+  "emojiful.midnightconfig.gifEmojis": "Emojis GIF",
+  "emojiful.midnightconfig.loadCustom": "Carregar Emojis Personalizados",
+  "emojiful.midnightconfig.loadDatapack": "Carregar datapacks do servidor",
+  "emojiful.midnightconfig.loadGifEmojis": "Carrega emojis animados; se desativado, eles serão imagens paradas",
+  "emojiful.midnightconfig.loadTwemoji": "Carrega os Twemojis usados em sites como Twitter e Discord",
+  "emojiful.midnightconfig.profanityFilter": "Filtro de Palavrões",
+  "emojiful.midnightconfig.profanityFilterReplacement": "Palavra de substituição",
+  "emojiful.midnightconfig.profanityFilterString": "Palavra de substituição para o filtro de palavrões",
+  "emojiful.midnightconfig.renderEmoji": "Renderização de Emoji",
+  "emojiful.midnightconfig.shortEmojiReplacement": "Troca versões curtas de emoji, como :) por :smile:, para que sejam renderizadas como emoji",
+  "emojiful.midnightconfig.showEmojiSelector": "Ativa a interface de seleção de emoji na linha de texto do chat",
+  "emojiful.midnightconfig.title": "Emojiful"
+}

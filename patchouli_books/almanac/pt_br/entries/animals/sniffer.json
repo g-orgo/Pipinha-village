@@ -1,0 +1,17 @@
+{
+  "name": "Farejador",
+  "category": "patchouli:animals",
+  "icon": "minecraft:sniffer_egg",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Dados$()$(li)Preço: Não é vendido$(li)Ovo: Ovo de Farejador$(li)Coleta: Fragmentos de Artefato$(br2)$(l)Observações$()$(br)A coleta exige 5+ corações."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:sniffer",
+      "scale": 0.8,
+      "text": "Eles adoram cavar a terra atrás de coisas antigas."
+    }
+  ]
+}

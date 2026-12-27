@@ -1,0 +1,17 @@
+{
+  "ftbchunks.admin_bypass_reminder": "Lembrete: o bypass de administrador do FTB Chunks está ativado no momento.\nVocê pode alternar isso com '/ftbchunks admin bypass_protection'.",
+  "ftbchunks.claim_mode.circle": "Reivindicação Circular",
+  "ftbchunks.claim_mode.freehand": "Reivindicação Livre",
+  "ftbchunks.claim_mode.rectangle": "Reivindicação Retangular",
+  "ftbchunks.config.client.appearance.claim_mode": "Modo de reivindicação de chunks",
+  "ftbchunks.config.client.minimap.waypoints": "Pontos de Referência",
+  "ftbchunks.config.client.waypoints": "Pontos de Referência",
+  "ftbchunks.config.server.fire_spread_protection": "Proteção contra Propagação de Fogo",
+  "ftbchunks.config.server.fire_spread_protection.tooltip": "Se verdadeiro, o fogo é impedido de se espalhar por terrenos de equipes diferentes (a menos que o terreno de destino tenha permissões públicas de 'editar bloco').\nFalso por padrão; ativar isso pode causar problemas de desempenho do servidor, principalmente quando muitos blocos estão pegando fogo.\nSe 'disable_protection' estiver como verdadeiro, esta configuração é ignorada.",
+  "ftbchunks.config.server.flowing_fluid_protection": "Proteção contra Fluidos em Movimento",
+  "ftbchunks.config.server.flowing_fluid_protection.tooltip": "Se verdadeiro, os fluidos são impedidos de correr horizontalmente por terrenos de equipes diferentes (a menos que o terreno de destino tenha permissões públicas de 'editar bloco').\nFalso por padrão; ativar isso pode causar problemas de desempenho do servidor, já que as atualizações de fluxo são verificadas com muita frequência, principalmente em grandes massas de fluidos em movimento.\nSe 'disable_protection' estiver como verdadeiro, esta configuração é ignorada.",
+  "ftbchunks.config.server.nether_portal_creation": "Criação de Portal do Nether",
+  "ftbchunks.config.server.nether_portal_creation.tooltip": "Como agir se o jogo tentar criar um portal do Nether para um jogador em um chunk reivindicado por outra equipe\nno_portal: permite o jogador se teletransportar, mas não cria a estrutura do portal\nfailure: impede o teletransporte completamente\nallow: cria o portal normalmente",
+  "ftbchunks.nether_portal.failure": "Não é possível se teletransportar para cá: criação remota de portal impedida!",
+  "ftbchunks.nether_portal.no_portal": "Teletransporte permitido, criação de portal impedida"
+}

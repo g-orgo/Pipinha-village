@@ -1786,6 +1786,13 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Verificação**: atributos conferidos no bytecode, ids e dependências, `check_shops.py`. Não visto no jogo.
 - **Reverter**: pelo git (`getting_started`, `ii__building_up_the_farm`, `parkour/definitions.json`, `addToolRecipes.js`, `guild.json`).
 
+#### 2026-12-27: High Jump na árvore de Parkour (pedido do dono)
+- **Pedido**: uma melhoria comprada uma única vez que faz o jogador pular 3 blocos.
+- **Decisão**: nó `high_jump` depois do Fast Feet IV. `minecraft:generic.jump_strength` +0,28 (0,42 para 0,70 = 3,12 blocos) e `fall_reduction` +2, para o próprio pulo não machucar, nem o carregado. Limite de 13 para 14 pontos e um 13º nível (25000 XP).
+- **Efeitos ligados ao pulo**: com a skill, queda de até 3,2 blocos não dá XP de Parkour (pular parado renderia uns 19 XP por pulo), e o rolamento do ParCool só entra a partir de 3,5 blocos.
+- **Verificação**: altura calculada com a física do vanilla; operações e atributos conferidos no bytecode do Puffish. Não visto no jogo.
+- **Reverter**: pelo git, categoria `parkour` e `parcoolBreakfallGuard.js`.
+
 #### 2026-12-27: livro de missões mais leve no começo (pedido do dono)
 - **Pedido**: Companheiros e Profissões junto do Welcome, o piloto automático dentro do III com a mesma estrutura, e textos do Welcome nos Guias, para aprender conforme as missões avançam.
 - **Decisão**: Welcome de 29 para 7 caixas (boas-vindas, barco, casa, vazio, moeda, mundo pacífico, JEI). Guias novos: "Vida no Vale" (12) e "Ajustes e Interface" (6). Transporte e Parkour foram para Transporte, os moradores para Moradores e a caixa Profissões para o capítulo de mesmo nome.

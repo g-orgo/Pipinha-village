@@ -14,7 +14,8 @@
         10000,
         13000,
         16000,
-        20000
+        20000,
+        25000
       ]
     }
   },
@@ -36,6 +37,25 @@
               }
             ]
           },
+          "jump_strength": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_living_entity"
+              },
+              {
+                "type": "puffish_skills:get_attribute",
+                "data": {
+                  "attribute": "minecraft:generic.jump_strength"
+                }
+              },
+              {
+                "type": "get_value"
+              }
+            ]
+          },
           "amount": {
             "operations": [
               {
@@ -46,7 +66,7 @@
         },
         "experience": [
           {
-            "condition": "is_fall",
+            "condition": "is_fall & (jump_strength < 0.6 | amount > 320)",
             "expression": "amount * 0.06"
           }
         ]

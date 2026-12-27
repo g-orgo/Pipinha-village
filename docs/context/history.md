@@ -309,3 +309,4 @@ Log append-only das unidades concluídas na 1.21.1. Cada linha é uma unidade. O
 - 2026-12-27: Welcome reduzido a 7 caixas, Companheiros e Profissões ao lado dele, piloto automático dentro do III e guias novos "Vida no Vale" e "Ajustes e Interface"; ver `decisions.md`. Não visto no jogo.
 - 2026-12-27: manto de penas e balde do Windswept, capa de pele do Wilder Nature, boias do Beachparty e asas da Cirno acompanham o Punchy Moves e os emotes (`pipinha_curiosfix`, `WornPose`); ver `erros-comuns.md`. Conferido fora do jogo; não visto no jogo.
 - 2026-12-27: pose própria ao planar com o paraglider em terceira pessoa: mãos erguidas, pernas balançando e corpo inclinado na direção do movimento (`pipinha_curiosfix`, `GlidePose`); o calção do Beachparty segue a pose. Exige reiniciar o jogo; não visto no jogo.
+- 2026-12-27: High Jump na árvore de Parkour (compra única, depois do Fast Feet IV) faz pular 3 blocos; ver `decisions.md`. Não visto no jogo.

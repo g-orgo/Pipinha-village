@@ -53,6 +53,12 @@
     "y": 0,
     "root": false
   },
+  "7a41c9e3b05d268": {
+    "definition": "high_jump",
+    "x": 160,
+    "y": 0,
+    "root": false
+  },
   "93fedca8c97fb8b": {
     "definition": "deep_breath_1",
     "x": -224,

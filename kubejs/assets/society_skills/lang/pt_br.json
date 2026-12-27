@@ -53,5 +53,6 @@
   "society_skills.parkour.deep_breath_1.description": "+20%% de estamina no parkour e no paraglider, fome mais lenta e +25%% de regeneração natural",
   "society_skills.parkour.deep_breath_2.description": "+20%% de estamina no parkour e no paraglider, fome mais lenta e +25%% de regeneração natural",
   "society_skills.parkour.deep_breath_3.description": "+20%% de estamina no parkour e no paraglider, fome mais lenta e +25%% de regeneração natural",
-  "society_skills.parkour.deep_breath_4.description": "+20%% de estamina no parkour e no paraglider, fome mais lenta e +25%% de regeneração natural"
+  "society_skills.parkour.deep_breath_4.description": "+20%% de estamina no parkour e no paraglider, fome mais lenta e +25%% de regeneração natural",
+  "society_skills.parkour.high_jump.description": "Pule 3 blocos de altura e leve 2 blocos a menos de dano de queda"
 }

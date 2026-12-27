@@ -211,6 +211,8 @@
   "society_skills.parkour.fast_feet_4.description": "+7.5%% Sprinting Speed",
   "society_skills.parkour.deep_breath_4": "Deep Breath IV",
   "society_skills.parkour.deep_breath_4.description": "+20%% Parkour and Paraglider Stamina, slower hunger and +25%% Natural Regeneration",
+  "society_skills.parkour.high_jump": "High Jump",
+  "society_skills.parkour.high_jump.description": "Jump 3 blocks high and take 2 less blocks of fall damage",
   "society_skills.culinaria.category.title": "Cooking",
   "society_skills.culinaria.specialty_1": "Cooking Specialty I",
   "society_skills.culinaria.specialty_1.description": "The bonus depends on your profession:\n§6Farmer§7: 5%% chance of +1 dish from the cooking pot.\n§6Rancher§7: 5%% chance of +1 dish from the cooking pot.\n§6Fisher§7: 5%% chance of +1 dish from the cooking pot.\n§6Winemaker§7: 5%% chance of +1 dish from the cooking pot.\n§6Cook§7: 15%% chance of +1 dish from the cooking pot.",

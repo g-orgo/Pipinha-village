@@ -372,5 +372,39 @@
         }
       }
     ]
+  },
+  "high_jump": {
+    "title": {"translate": "society_skills.parkour.high_jump"},
+    "description": {"translate": "society_skills.parkour.high_jump.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "minecraft:jump_boost"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.jump_strength",
+          "value": 0.28,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fall_reduction",
+          "value": 2,
+          "operation": "addition"
+        }
+      }
+    ]
   }
 }

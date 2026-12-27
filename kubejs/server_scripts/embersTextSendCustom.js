@@ -8,7 +8,6 @@
 // fadeIn, fadeOut, typewriter (old chars per tick), shakeRandom/charShakeRandom (amplitude).
 
 const $ImmersiveMessage = Java.loadClass("net.tysontheember.emberstextapi.immersivemessages.api.ImmersiveMessage");
-const $Collections = Java.loadClass("java.util.Collections");
 const $TextAnchor = Java.loadClass("net.tysontheember.emberstextapi.immersivemessages.api.TextAnchor");
 const $TextAlign = Java.loadClass("net.tysontheember.emberstextapi.immersivemessages.api.TextAlign");
 const $EmbersTextAPI = Java.loadClass("net.tysontheember.emberstextapi.EmbersTextAPI");
@@ -47,10 +46,8 @@ const etaBuildMessage = (server, data, duration, text) => {
   // Explicit signature: the plain call can pick fromJson(JsonElement) and show the raw JSON
   let component = $ComponentSerializer["fromJson(java.lang.String,net.minecraft.core.HolderLookup$Provider)"](text, server.registryAccess());
   let messageDuration = Math.max(1, Math.round(duration));
-  let msg = new $ImmersiveMessage["(java.util.List,int)"](
-    $Collections.singletonList(component),
-    messageDuration
-  );
+  // Explicit signature too: the other constructor takes a list of TextSpan, which a component is not
+  let msg = new $ImmersiveMessage["(net.minecraft.network.chat.Component,int)"](component, messageDuration);
   let offsetX = 0;
   let offsetY = 0;
   let keys = data.getAllKeys().iterator();

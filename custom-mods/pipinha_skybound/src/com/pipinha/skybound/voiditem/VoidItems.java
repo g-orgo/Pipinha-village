@@ -46,9 +46,16 @@ public final class VoidItems {
     /** Blocks per tick: a slower item is lying on a deck below the world, not falling. */
     private static final double FALLING = 0.5;
     private static final double PLAYER_FALLING = 0.6;
+    /** Blocks per tick on the way back: a slow drift, slower still at the end. */
+    private static final double DRIFT_SPEED = 0.2;
+    private static final double MIN_SPEED = 0.08;
+    private static final double SLOWDOWN = 0.04;
+    /** Beyond this many blocks the item hurries, up to MAX_SPEED, so it never loses a moving boat. */
+    private static final double FAR = 16.0;
+    private static final double HURRY = 0.1;
     private static final double MAX_SPEED = 2.0;
-    private static final double MIN_SPEED = 0.15;
-    private static final double SLOWDOWN = 0.25;
+    /** Speed gained per tick, so the item sets off gently. */
+    private static final double ACCELERATION = 0.02;
     /** Above the feet, inside the pickup box. */
     private static final double ABOVE_FEET = 0.5;
     /** Blocks from the player where the item stops: just outside the pickup box. */
@@ -60,6 +67,7 @@ public final class VoidItems {
     private static final int FLAME_TICKS = 20;
 
     private static final String STATE = "pipinhaVoidItem";
+    private static final String SPEED = "pipinhaVoidItemSpeed";
     private static final String FROM_PLAYER = "pipinhaVoidItemFromPlayer";
     /** Blocks around what a player just broke, hit or used where the items that show up are theirs. */
     private static final double HAND_REACH = 3.0;
@@ -235,6 +243,7 @@ public final class VoidItems {
             item.setPos(item.getX(), bottom - LAST_DEPTH, item.getZ());
         }
         item.getPersistentData().putInt(STATE, RISING);
+        item.getPersistentData().putDouble(SPEED, 0.0);
         item.setNoGravity(true);
         move(item, Vec3.ZERO);
         item.hasImpulse = true;
@@ -244,6 +253,7 @@ public final class VoidItems {
         Player player = target(item, level);
         // Nobody to go to, or a player in the middle of a fall: wait.
         if (player == null || falling(player)) {
+            item.getPersistentData().putDouble(SPEED, 0.0);
             move(item, Vec3.ZERO);
             return;
         }
@@ -259,15 +269,37 @@ public final class VoidItems {
             arrive(item, level);
             return;
         }
-        // Blocks on the way are crossed: the game would stop the item or push it out of them.
+        double speed = Math.min(left, speed(item, left));
+        // Blocks on the way are crossed: the game would stop the item or push it out of them (see onEntityTicked).
         if (item.horizontalCollision || item.verticalCollision || !level.noCollision(item)) {
-            Vec3 next = item.position().add(way.scale(Math.min(left, 1.0) / left));
+            Vec3 next = item.position().add(way.scale(speed / left));
             item.setPos(next.x, next.y, next.z);
             move(item, Vec3.ZERO);
             item.hasImpulse = true;
             return;
         }
-        move(item, way.scale(Math.min(left, Math.clamp(left * SLOWDOWN, MIN_SPEED, MAX_SPEED)) / left));
+        move(item, way.scale(speed / left));
+    }
+
+    /** Kept in the entity: friction and the blocks on the way change its movement. */
+    private static double speed(ItemEntity item, double left) {
+        double wanted = left > FAR
+                ? Math.min(DRIFT_SPEED + (left - FAR) * HURRY, MAX_SPEED)
+                : Math.clamp(left * SLOWDOWN, MIN_SPEED, DRIFT_SPEED);
+        double speed = Math.min(wanted, item.getPersistentData().getDouble(SPEED) + ACCELERATION);
+        item.getPersistentData().putDouble(SPEED, speed);
+        return speed;
+    }
+
+    /** Inside a block the game pushes the item to the nearest gap, faster than it drifts: undo the push. */
+    @SubscribeEvent
+    public static void onEntityTicked(EntityTickEvent.Post event) {
+        if (event.getEntity() instanceof ItemEntity item && item.noPhysics && item.isNoGravity()
+                && !item.isRemoved() && item.level() instanceof ServerLevel
+                && item.getPersistentData().getInt(STATE) == RISING) {
+            item.setPos(item.xo, item.yo, item.zo);
+            item.setDeltaMovement(Vec3.ZERO);
+        }
     }
 
     /** A step away from the player, on the side the item comes from, or the player itself when a block is there. */

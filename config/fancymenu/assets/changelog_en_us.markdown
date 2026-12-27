@@ -72,7 +72,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Shops: with a discount, each item shows up only once, with the old price struck through beside the new one
 + Villagers: they stroll more, visit their trade now and then and make room right away when you stop within 2 blocks, even at their trade or at the helm, except in a conversation; they also no longer stand around in doors and gates
 + Villagers are animated like other players, with poses at their trade: Haruna holds the helm, and Maria sometimes sits on a tamed horse
-+ Items you drop into the void, or that fall from what you break, chop down or defeat, come right back and float beside you in blue fire
++ Items you drop into the void, or that fall from what you break, chop down or defeat, slowly drift back and stop beside you in blue fire
 + Vacuum: there are no seasons between the islands anymore, and out there Distant Horizons sees up to 500 chunks; near an island it goes back to the distance you picked
 + Hearts: extra health makes the sprout grow, with a bud on the second row and an open flower on the third; from there on only the color changes, and absorption hearts follow the same idea
 + Seasonal shops: furniture and decoration at the Carpenter, clothes at the Shepherd, ship parts at the Fisher and travel gear at the Guild

@@ -72,7 +72,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Lojas: quem tem desconto vê cada item uma vez só, com o preço antigo riscado ao lado do novo
 + Moradores: passeiam mais, visitam o próprio ofício de vez em quando e abrem espaço na hora quando você para a até 2 blocos, até no ofício e no timão, menos em conversa; também não ficam mais parados em portas e portões
 + Moradores animados como outros jogadores, com poses no próprio ofício: a Haruna segura o timão, e a Maria às vezes monta num cavalo domado
-+ Itens que você deixa cair no vazio, ou que caem do que você quebra, derruba ou derrota, logo voltam e flutuam do seu lado com fogo azul
++ Itens que você deixa cair no vazio, ou que caem do que você quebra, derruba ou derrota, voltam flutuando devagar e param do seu lado com fogo azul
 + Vácuo: entre as ilhas não há mais estação, e ali o Distant Horizons enxerga até 500 chunks; perto de uma ilha volta a distância que você escolheu
 + Corações: a vida extra faz o broto crescer, com botão na segunda fileira e flor aberta na terceira; dali em diante só a cor muda, e os corações de absorção seguem a mesma ideia
 + Lojas da estação: móveis e enfeites no Carpinteiro, roupas na Pastora, peças de navio na Pescadora e equipamento de viagem na Guilda

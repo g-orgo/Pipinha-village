@@ -1802,3 +1802,12 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Progresso**: ids de missões, tarefas e recompensas são os mesmos.
 - **Verificação**: ids, dependências, posições e chaves nos dois idiomas; geradores rodados de novo. Não visto no jogo.
 - **Reverter**: pelo git, `config/ftbquests/quests`, `ftbquestlocalizer/lang` e os dois geradores.
+
+#### 2026-12-27: item do vazio volta flutuando devagar (pedido do dono)
+- **Pedido**: o item parecia ser jogado no jogador; deve vir flutuando levemente, devagar, até chegar nele.
+- **Causa**: a subida ia a até 2 blocos por tick, sem aceleração, e a 1 bloco por tick dentro de blocos.
+- **Decisão** (`pipinha_skybound`, `VoidItems`): até 0,2 bloco por tick (4 por segundo), com arranque suave e chegada a 0,08. Acima de 16 blocos de distância acelera, até 2, para não perder um barco em movimento: o item segue atrás e chega quando o barco para. Dentro de bloco usa a mesma velocidade, e o empurrão do jogo para fora do bloco é desfeito (`onEntityTicked`).
+- **Ajuste**: `DRIFT_SPEED`, `MIN_SPEED`, `SLOWDOWN`, `FAR` e `ACCELERATION` em `VoidItems.java`.
+- **Textos**: dica `void_items` e changelog do menu.
+- **Verificação**: tempo da volta simulado fora do jogo (3 a 6 s para item 6 a 12 blocos abaixo), empurrão conferido no bytecode do `ItemEntity`, jar compilado. Não visto no jogo.
+- **Reverter**: pelo git e recompilar.

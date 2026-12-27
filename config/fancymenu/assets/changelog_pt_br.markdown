@@ -92,6 +92,12 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Rodas do Curios, dos animais e de emotes (tecla E) funcionam igual: segure para abrir, solte para escolher e clique com o direito para sair; na de emotes, role o mouse para trocar de página
 + O motor portátil aguenta 8 vezes mais carga
 + Os botões de modo de jogo, dia, noite e chuva no canto do inventário agora só aparecem no modo criativo
++ O Quadro de Recompensas não troca mais os papéis enquanto você lê, e no começo do dia já abre cheio
++ A Maria não fica mais presa na porta: vai de bicho em bicho e faz carinho em cada um
++ Clique direito nos animais não muda mais o modo deles, só a roda do pet
++ Cocho vazio não conta mais o animal como alimentado: a ração na mão volta a funcionar
++ Digitar T numa busca não esconde mais a lixeira
++ Jogo mais leve, principalmente em chuva e tempestade de areia
 + Alguns atalhos mudaram de nome (ParCool, Refined Storage, Relics e Punchy): refaça no menu de controles se precisar
 + Mundos da edição 1.20.1 são convertidos numa cópia, e blocos de mods que não vieram somem na conversão
 + Lista de itens (EMI com JEI): carrega sem parar com erro e volta a mostrar as receitas do Chipped

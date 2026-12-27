@@ -1854,3 +1854,13 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Causa**: o mod mostra os quatro botões (`ftblibrary:toggle/*`) para qualquer operador, sem olhar o modo de jogo.
 - **Decisão** (`client_scripts/sidebarCheatButtons.js`): condição de visibilidade extra pela API do mod (`SidebarButtonCreatedEvent`). Continuam exigindo operador. No survival a fileira some e as outras sobem. A config `ftblibrary-client.snbt` não muda.
 - **Reverter**: apagar o script, a dica `creative_buttons` e a linha do changelog.
+
+#### 2026-12-27: leva de correções do dono (lag, lixeira, animais, quadro e Maria)
+- **Lag**: medido com o jogo aberto (150 amostras da Render thread, chuva, 5 a 18 fps, GPU em 29%): o limite é a CPU. O servidor web do KubeJS gira sem pausa e ocupa um núcleo inteiro (`kubejs/config/web_server.json` desligado). O Punchy Moves varria os resource packs a cada tick, 12% da thread (agora a cada 10 s, `PunchyMovesWarningMixin`). Cada partícula de clima do Particle Rain disparava o evento de FOV, com script do KubeJS junto (agora um valor por 50 ms, `ParticleRainFovMixin`). Nenhuma partícula foi cortada. Não medido em tempestade de areia nem depois da mudança.
+- **Continua pesado**: heap em 5,5 a 6,1 GB de 6,7 GB, com o GC marcando sem parar, e Distant Horizons com cerca de 3 núcleos.
+- **Lixeira**: `TextInputFocus` (`pipinha_curiosfix`) sabe se há campo de texto em uso, em qualquer tela ou mod; as teclas do TrashSlot são ignoradas nesse caso, a de apagar também.
+- **Modo do pet**: `CommandableMobMixin` (`pipinha_deerfix`) esvazia `playerSetCommand`, por onde passa todo clique do Redomesticate. Só a roda muda o modo. O clique da mão secundária vazia também é cancelado.
+- **Ração na mão**: o cocho marcava animal sem registro como alimentado no dia, mesmo vazio. Agora usa o dia anterior, como `initializeFarmAnimal`.
+- **Quadro**: `BountyBoardMixin` (`pipinha_society`) segura a troca de papéis enquanto alguém lê, e enche o quadro antes de abrir a tela no primeiro clique do dia. Papel vencido ainda sai.
+- **Maria**: ficava presa entre a porta fechada e as persianas da casa. Quem para numa porta fechada a abre para sair, destino que falhou não se repete, e passeio que termina num vão é cortado antes dele (`GiveWayGoal`). A Maria faz rondas (`WorkplaceGoal`): 6 a 12 s com cada animal, 2 a 6 s até o próximo. O carinho dela é só visual.
+- **Verificação**: compilação, alvos dos mixins no bytecode, sintaxe dos scripts e testes `pet_bond`, `pet_orders` e `pet_adopt`. Não visto no jogo.

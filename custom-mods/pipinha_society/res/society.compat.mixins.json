@@ -4,6 +4,7 @@
   "package": "com.pipinha.society.mixin.compat",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "BountyBoardMixin",
     "DewDropInvoker",
     "DewDropMixin",
     "SereneSeasonsModifierMixin",
@@ -13,6 +14,8 @@
   ],
   "client": [
     "CurrentSeasonMixin",
+    "ParticleRainFovMixin",
+    "PunchyMovesWarningMixin",
     "SeasonComponentMixin",
     "SereneSeasonsHelperMixin",
     "ShopScreenMixin"

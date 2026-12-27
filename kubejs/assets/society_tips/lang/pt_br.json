@@ -129,7 +129,7 @@
 	"society_tips.tip.villager_veronica_machines": "A Veronica gosta de ficar ao lado das máquinas do Create, anotando tudo.",
 	"society_tips.tip.villager_evelyne_brewing": "A Evelyne fica perto do suporte de poções, da mesa de encantamentos ou de um caldeirão.",
 	"society_tips.tip.villager_caroline_terminal": "A Caroline fica de guarda ao lado do Terminal Bancário.",
-	"society_tips.tip.villager_maria_animals": "A Maria passa o dia perto dos animais da fazenda.",
+	"society_tips.tip.villager_maria_animals": "A Maria passa o dia indo de bicho em bicho na fazenda, com um carinho para cada um. O carinho do dia ainda é com você.",
 	"society_tips.tip.villager_maria_horse": "De vez em quando a Maria monta num cavalo domado só para curtir a vista. Pare por perto e ela desce para te dar espaço.",
 	"society_tips.tip.villager_leon_counter": "O Leon chama de trabalho ficar encostado no mercado ou num fogão.",
 	"society_tips.tip.villager_aiden_anvil": "O Aiden nunca está longe de uma bigorna ou de uma bancada de ferraria.",
@@ -175,6 +175,7 @@
 	"society_tips.tip.curio_clothes": "O Curios tem dois slots para chapéus e um para corpo, pernas e pés. Vista tudo junto: cada peça aparece, até por cima da armadura. Ponto vermelho no canto do slot é item escondido: clique nele para mostrar.",
 	"society_tips.tip.loot_clothes": "Os baús de loot também escondem roupas e acessórios, não só chapéus.",
 	"society_tips.tip.loot_rare_gear": "Ferramentas e armaduras são raras nos baús, mas, quando aparecem, vêm bem encantadas, quase sempre com Remendo.",
+	"society_tips.tip.bounty_board_still": "Os papéis do Quadro de Recompensas não trocam enquanto você lê. Pode escolher com calma.",
 	"society_tips.tip.metal_blocks": "Lingotes e blocos de metal também vendem na Caixa de Envio, do cobre à netherite. O valor aparece no próprio item.",
 	"society_tips.tip.selling_vs_keeping": "Dinheiro não compra tudo, mas quase tudo dá dinheiro..."
 }

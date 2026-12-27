@@ -92,6 +92,12 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + The Curios, pet and emote (E key) wheels work the same way: hold to open, release to choose and right click to leave; in the emote one, scroll to change the page
 + The portable engine handles 8 times more load
 + The game mode, day, night and rain buttons in the corner of the inventory now only show up in creative mode
++ The Bounty Board no longer swaps papers while you read, and at the start of the day it opens already full
++ Maria no longer gets stuck in the doorway: she goes from animal to animal and pets each one
++ Right clicking animals no longer changes their mode, only the pet wheel does
++ An empty Feeding Trough no longer counts animals as fed: feed in your hand works again
++ Typing T in a search bar no longer hides the trash slot
++ Lighter game, mostly in rain and sandstorms
 + Some key binds were renamed (ParCool, Refined Storage, Relics and Punchy): set them again in Controls if needed
 + Worlds from the 1.20.1 edition are converted on a copy, and blocks from mods that did not come along disappear
 + Item list (EMI with JEI): it loads without stopping on an error and shows the Chipped recipes again

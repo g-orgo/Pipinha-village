@@ -70,8 +70,9 @@ NativeEvents.onEvent(PET_FIRST_PRIORITY.HIGHEST, ENTITY_INTERACT_EVENT, (e) => {
     // Before the owner checks below, so this same click already counts as the owner's.
     if (global.petTaming) global.petTaming.adoptOwnerless(player, target);
     // A right click never changes the owned pet's mode; the pet wheel does (hold Shift + right click, client_scripts/petWheel.js).
-    // Empty hand: cancelled, so Redomesticate's own cycle (Mob.interact) never runs.
-    if (hand === "MAIN_HAND" && item.isEmpty() && !global.keepsOwnClick(target) && global.isModePetOf(player, target)) {
+    // Empty hand: cancelled, so Redomesticate's own cycle (Mob.interact) never runs. The off hand counts
+    // too: an item the animal does not take in the main hand is followed by a click of the empty off hand.
+    if (item.isEmpty() && !global.keepsOwnClick(target) && global.isModePetOf(player, target)) {
       e.setCanceled(true);
       e.setCancellationResult(PET_FIRST_RESULT.PASS);
     }

@@ -68,14 +68,13 @@ const writeDecreeIds = (tag, ids) => {
   tag.put("components", components);
 };
 
-// Daily reset, as in the 1.20.1 pack: the first click on a board each in-game day expires every
-// paper on it, and BOARD_REFILL_DELAY ticks later (after Bountiful's 5 s expiry sweep) the board's
-// "lastUpdated" is moved back so its next upkeep runs the maximum catch-up (21 updates) and fills
-// it again from the current decrees. BOARD_UPDATE_TICKS mirrors updateFrequencySecs (45 s) in
-// config/bountiful/bountiful.json. The day of each board lives in the server's persistent data.
+// Daily reset, as in the 1.20.1 pack: the first click on a board each in-game day drops every paper on
+// it and moves the board's "lastUpdated" back, so the maximum catch-up (21 updates) fills it again from
+// the current decrees. BountyBoardMixin (pipinha_society) runs that catch-up before the screen opens and
+// keeps the papers still while somebody reads them. BOARD_UPDATE_TICKS mirrors updateFrequencySecs (45 s)
+// in config/bountiful/bountiful.json. The day of each board lives in the server's persistent data.
 const BOARD_DAY_KEY = "pipinhaBountyBoardDays";
 const BOARD_UPDATE_TICKS = 45 * 20;
-const BOARD_REFILL_DELAY = 120;
 
 // Drops every paper posted on the board (taken papers live in the player's inventory and are not
 // touched). Called when the day changes or the decree changes, so the free slots are refilled from
@@ -154,26 +153,9 @@ BlockEvents.rightClicked("bountiful:bountyboard", (e) => {
     }
   }
   if (refresh) {
-    server.scheduleInTicks(BOARD_REFILL_DELAY, () => {
-      let nbt = null;
-      let decreeItems = null;
-      let written = [];
-      if (String(block.id) !== "bountiful:bountyboard") return;
-      nbt = block.getEntityData();
-      if (!nbt) return;
-      nbt.putLong("lastUpdated", Number(level.getLevelData().getGameTime()) - 21 * BOARD_UPDATE_TICKS);
-      global.setBlockEntityData(block, nbt);
-      // Read back what the Bountiful upkeep will see, so a decree that did not stick shows here.
-      nbt = block.getEntityData();
-      decreeItems = nbt.getCompound("decree_inv").getList("Items", COMPOUND_TAG);
-      for (let slot = 0; slot < decreeItems.size(); slot++) {
-        let itemTag = decreeItems.getCompound(slot);
-        if (String(itemTag.getString("id")) !== "bountiful:decree") continue;
-        let current = storedDecreeIds(itemTag);
-        written.push(current.length > 0 ? current.join("+") : "blank");
-      }
-      console.info(`[bountyboard] refill scheduled at ${block.x},${block.y},${block.z} (decrees: ${written.join(" ")})`);
-    });
+    blockNbt.putLong("lastUpdated", Number(level.getLevelData().getGameTime()) - 21 * BOARD_UPDATE_TICKS);
+    hasChanged = true;
+    console.info(`[bountyboard] refill on opening at ${block.x},${block.y},${block.z} (decrees: ${ids.join("+")})`);
   }
   if (hasChanged) {
     global.setBlockEntityData(block, blockNbt);

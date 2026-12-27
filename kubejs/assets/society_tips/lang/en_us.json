@@ -129,7 +129,7 @@
 	"society_tips.tip.villager_veronica_machines": "Veronica likes to stand beside Create machines and take notes.",
 	"society_tips.tip.villager_evelyne_brewing": "Evelyne stays by her brewing stand, her enchanting table or a cauldron.",
 	"society_tips.tip.villager_caroline_terminal": "Caroline keeps watch beside the Bank Terminal.",
-	"society_tips.tip.villager_maria_animals": "Maria spends the day close to the farm animals.",
+	"society_tips.tip.villager_maria_animals": "Maria spends the day going from one farm animal to the next, with a pat for each. The daily petting is still up to you.",
 	"society_tips.tip.villager_maria_horse": "Now and then Maria sits on a tamed horse to enjoy the view. Stop close by and she hops off to give you room.",
 	"society_tips.tip.villager_leon_counter": "Leon calls it work when he leans by the market or a stove.",
 	"society_tips.tip.villager_aiden_anvil": "Aiden is never far from an anvil or a smithing table.",
@@ -175,6 +175,7 @@
 	"society_tips.tip.curio_clothes": "Curios has two slots for hats and one each for body, legs and feet. Wear them all together: every piece shows, even over your armor. A red dot on the slot corner means that item is hidden: click it to show it.",
 	"society_tips.tip.loot_clothes": "Loot chests also hide clothes and accessories, not just hats.",
 	"society_tips.tip.loot_rare_gear": "Tools and armor are rare in chests, but when one shows up it is well enchanted, almost always with Mending.",
+	"society_tips.tip.bounty_board_still": "The papers on the Bounty Board stay put while you read them. Take your time choosing.",
 	"society_tips.tip.metal_blocks": "Metal ingots and blocks sell in the Shipping Bin too, from copper to netherite. The price shows on the item itself.",
 	"society_tips.tip.selling_vs_keeping": "Money can't buy everything, but most things give you money..."
 }

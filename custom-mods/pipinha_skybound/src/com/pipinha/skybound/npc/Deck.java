@@ -19,6 +19,7 @@ import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.FluidTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.Level;
@@ -199,6 +200,15 @@ final class Deck {
             }
         }
         return false;
+    }
+
+    /** Opens the closed door someone is standing in, when a hand can open it. Its panel would keep them there. */
+    void openDoorAt(BlockPos pos, LivingEntity who) {
+        BlockState state = this.stateAt(pos);
+        if (state != null && state.getBlock() instanceof DoorBlock door && door.type().canOpenByHand()
+                && !door.isOpen(state)) {
+            door.setOpen(who, this.level, state, pos, true);
+        }
     }
 
     /** Whether there is a door here that is crossed in this direction. Beside its hinges nobody is in the way. */

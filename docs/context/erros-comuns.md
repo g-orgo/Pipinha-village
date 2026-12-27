@@ -304,6 +304,8 @@ nested_const_check = "NODE_PATH=<acorn> node tools/kjsport/find_nested_const.js 
 
 - **Trocar `player.input` não cala o teclado (Punchy! Moves 1.0.8, 2026-12-26)**: o Freecam dá uma entrada vazia ao corpo, mas vários mods leem `options.keyUp.isDown()` direto (Punchy, Punchy! Moves, vinho do Let's Do Vinery) e o Create lê o teclado cru (`ControlsUtil.isActuallyPressed`). Para o corpo não reagir, calar no `KeyMapping.isDown`/`consumeClick`.
 - **`ignoreAll` do Freecam não vale para naves (Sable 2.0.6, 2026-12-26)**: o Sable tem colisão própria em `Entity.move`, fora do `getCollisionShape` que o Freecam altera, e toca som de queda no impacto. Entidade de câmera precisa de `noPhysics`/`isSpectator`, não de forma de colisão vazia.
+- **Um núcleo inteiro ocupado do começo ao fim da sessão (KubeJS 2101.7.2, 2026-12-27)**: o servidor web local (`tiny-java-server`) aceita conexões num laço sem pausa. Fica desligado em `kubejs/config/web_server.json`; ligar só para usar.
+- **Bloco do Bountiful guarda itens que saíram do NBT (Bountiful 8.0.0-beta.2, 2026-12-27)**: `loadAdditional` usa `ContainerHelper.loadAllItems`, que só escreve os slots presentes. Tirar item por `setEntityData` não esvazia o slot sem limpar o container antes (`BountyBoardMixin`).
 
 ## Anotações
 

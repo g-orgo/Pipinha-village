@@ -43,6 +43,7 @@ CP=$CP:/mods/seamlesssleep-neoforge-1.21-2.5.3.jar
 CP=$CP:/mods/emi-1.1.24+1.21.1+neoforge.jar:/mods/modernfix-neoforge-5.27.27+mc1.21.1.jar
 CP=$CP:/mods/geckolib-neoforge-1.21.1-4.9.3.jar:/mods/punchy-3.2a-neoforge-1.21.1.jar
 CP=$CP:/mods/dew_drop_daily_weather-1.1.1-1.21.1.jar:/mods/ftb-chunks-neoforge-2101.1.23.jar:/mods/ftb-library-neoforge-2101.1.39.jar
+CP=$CP:/mods/kambrik-neoforge-8.0.0-beta.2.jar:/mods/bountiful-neoforge-8.0.0-beta.2.jar:/mods/particlerain-4.0.3-1.21.1-neoforge.jar:/mods/punchy-moves-1.0.8-neoforge-1.21.1.jar
 CP=$CP:$(find /opt/libs -name "*.jar" | while read -r j; do jar tf "$j" >/dev/null 2>&1 && printf "%s:" "$j"; done)
 mkdir -p /src/out/classes
 javac -proc:none --release 21 -d /src/out/classes -cp "$CP" $(find src -name "*.java")

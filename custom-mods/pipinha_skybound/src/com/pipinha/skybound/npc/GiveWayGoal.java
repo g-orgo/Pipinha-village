@@ -4,8 +4,10 @@ import com.mojang.logging.LogUtils;
 import dev.ryanhcode.sable.sublevel.SubLevel;
 import java.util.ArrayList;
 import java.util.EnumSet;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.WeakHashMap;
 import javax.annotation.Nullable;
 import net.minecraft.core.BlockPos;
@@ -47,6 +49,8 @@ final class GiveWayGoal extends AboardGoal {
     private static final double ASIDE_MARGIN = 1.0;
     private static final int ASIDE_SEARCH = 4;
     private static final int ASIDE_HEIGHT = 2;
+    // How close to the spot counts as having got there.
+    private static final double ARRIVED = 1.5;
     // Pathfinding needs the feet on the ground, and who gets off a horse may take a moment to land.
     private static final int LAND_TICKS = 20;
 
@@ -71,6 +75,11 @@ final class GiveWayGoal extends AboardGoal {
     // Where the NPC is stepping aside to.
     @Nullable
     private BlockPos asideTo;
+    // Where it was sent and did not get to, although there is a path: blinds and the like only stop who walks into them.
+    private final Set<BlockPos> failedSpots = new HashSet<>();
+    // The last path looked at by keepOutOfDoorways.
+    @Nullable
+    private Path checkedPath;
 
     GiveWayGoal(PathfinderMob mob) {
         super(mob);
@@ -84,6 +93,9 @@ final class GiveWayGoal extends AboardGoal {
             this.avoided = null;
         }
         Deck deck = new Deck(ship, this.mob);
+        if (ship == null && !this.walkingAside) {
+            this.keepOutOfDoorways(deck);
+        }
         Horse mount = RideGoal.mountOf(this.mob);
         double reach = mount == null ? SPACE : MOUNTED_SPACE;
         Vec3 feet = deck.toLocal(mount == null ? this.mob.position() : mount.position());
@@ -128,6 +140,25 @@ final class GiveWayGoal extends AboardGoal {
         BlockPos target = this.mob.getNavigation().getTargetPos();
         if (!this.walkingAside && !this.mob.getNavigation().isDone() && target != null && this.avoids(target)) {
             this.mob.getNavigation().stop();
+        }
+    }
+
+    /**
+     * A path to a place behind a closed door ends right before the door. The strolls of EasyNPC around a home indoors
+     * brought the NPC back to the doorway again and again, so such a path is cut where the doorway begins.
+     */
+    private void keepOutOfDoorways(Deck deck) {
+        Path path = this.mob.getNavigation().getPath();
+        if (path == null || path == this.checkedPath) {
+            return;
+        }
+        this.checkedPath = path;
+        int kept = path.getNodeCount();
+        while (kept > 1 && deck.isDoorway(path.getNodePos(kept - 1))) {
+            kept--;
+        }
+        if (kept < path.getNodeCount()) {
+            path.truncateNodes(kept);
         }
     }
 
@@ -247,9 +278,14 @@ final class GiveWayGoal extends AboardGoal {
     private void stepAside() {
         Deck deck = new Deck(this.avoidedShip, this.mob);
         BlockPos cell = deck.cellOf(this.mob);
+        deck.openDoorAt(cell, this.mob);
         List<BlockPos> spots = deck.spotsAround(cell, (int) this.avoidedSpace + ASIDE_SEARCH, ASIDE_HEIGHT, 1);
         spots.removeIf(spot -> this.avoids(spot) || this.isPlayerNear(deck, Vec3.atBottomCenterOf(spot))
                 || this.isTaken(deck, spot));
+        if (this.failedSpots.containsAll(spots)) {
+            this.failedSpots.clear();
+        }
+        spots.removeAll(this.failedSpots);
         List<BlockPos> clear = new ArrayList<>(spots);
         clear.removeIf(spot -> isWithin(Vec3.atBottomCenterOf(spot), this.avoided, this.avoidedSpace + ASIDE_MARGIN));
         // Steps and the surroundings of a helm are the way of the players: a staircase two blocks below is out of the
@@ -288,6 +324,11 @@ final class GiveWayGoal extends AboardGoal {
         if (this.asideTo != null) {
             LOGGER.info("[npcsAboard] {}: stopped stepping aside at {}, sent to {}", this.mob.getName().getString(),
                     deck.cellOf(this.mob).toShortString(), this.asideTo.toShortString());
+            if (deck.cellOf(this.mob).closerThan(this.asideTo, ARRIVED)) {
+                this.failedSpots.clear();
+            } else {
+                this.failedSpots.add(this.asideTo);
+            }
             this.asideTo = null;
         }
         if (this.avoided != null && isWithin(feet, this.avoided, this.avoidedSpace)) {

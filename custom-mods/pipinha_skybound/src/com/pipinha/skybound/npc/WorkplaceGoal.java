@@ -8,19 +8,26 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.EnumSet;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Random;
+import java.util.Set;
+import java.util.UUID;
 import javax.annotation.Nullable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.util.Mth;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.PathfinderMob;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.block.Block;
@@ -33,7 +40,8 @@ import org.slf4j.Logger;
 /**
  * Brings a villager now and then to something of their trade, on land and on a contraption: the blocks of the block tag
  * society:workplace/ID, trees for the carpenter, farm animals for the shepherd. Faces it for a short while, then
- * strolls freely for longer and goes back, to the same one or to another nearby.
+ * strolls freely for longer and goes back, to the same one or to another nearby. The shepherd does rounds instead: goes
+ * from one animal to the next, petting each, and only takes the long break after seeing them all.
  */
 final class WorkplaceGoal extends AboardGoal {
     private static final Logger LOGGER = LogUtils.getLogger();
@@ -50,6 +58,13 @@ final class WorkplaceGoal extends AboardGoal {
     private static final int MAX_STAY_TICKS = 500;
     private static final int MIN_BREAK_TICKS = 900;
     private static final int MAX_BREAK_TICKS = 2400;
+    // The rounds of the shepherd: time with each animal, pause before the next, and how often she pets it.
+    private static final int MIN_ANIMAL_TICKS = 120;
+    private static final int MAX_ANIMAL_TICKS = 240;
+    private static final int MIN_NEXT_ANIMAL_TICKS = 40;
+    private static final int MAX_NEXT_ANIMAL_TICKS = 120;
+    private static final int PET_DELAY_TICKS = 20;
+    private static final int PET_INTERVAL_TICKS = 80;
     private static final int MAX_WALK_TICKS = 600;
     private static final int REWALK_TICKS = 40;
     private static final int TREE_HEIGHT = 16;
@@ -82,6 +97,9 @@ final class WorkplaceGoal extends AboardGoal {
     private int nextWalkTick;
     private int endTick;
     private boolean arrived;
+    private int nextPetTick;
+    // The animals already seen in this round.
+    private final Set<UUID> seen = new HashSet<>();
     private boolean lost;
     @Nullable
     private Station hands;
@@ -145,6 +163,10 @@ final class WorkplaceGoal extends AboardGoal {
                     return candidate;
                 }
             }
+            if (rank == 0) {
+                // Nobody left to see: the round is over, and the next one starts after the break.
+                this.seen.clear();
+            }
         }
         return null;
     }
@@ -166,7 +188,8 @@ final class WorkplaceGoal extends AboardGoal {
         if (this.villager.equals("shepherd")) {
             AABB area = AABB.ofSize(deck.toWorld(Vec3.atCenterOf(center)), RADIUS * 2, HEIGHT * 2, RADIUS * 2);
             for (LivingEntity animal : this.mob.level().getEntitiesOfClass(LivingEntity.class, area,
-                    entity -> entity.isAlive() && entity.getType().is(FARM_ANIMALS))) {
+                    entity -> entity.isAlive() && entity.getType().is(FARM_ANIMALS)
+                            && !this.seen.contains(entity.getUUID()))) {
                 targets.add(new Target(deck.cellOf(animal), animal, 0));
             }
         }
@@ -270,12 +293,17 @@ final class WorkplaceGoal extends AboardGoal {
     @Override
     public void stop() {
         super.stop();
+        boolean onRounds = this.place != null && this.place.target.animal != null;
+        if (onRounds && this.arrived) {
+            this.seen.add(this.place.target.animal.getUUID());
+        }
         this.place = null;
         this.arrived = false;
         this.hands = null;
         this.placeShip = null;
         this.nextSearchTick = this.mob.tickCount
-                + Mth.nextInt(this.mob.getRandom(), MIN_BREAK_TICKS, MAX_BREAK_TICKS);
+                + (onRounds ? Mth.nextInt(this.mob.getRandom(), MIN_NEXT_ANIMAL_TICKS, MAX_NEXT_ANIMAL_TICKS)
+                : Mth.nextInt(this.mob.getRandom(), MIN_BREAK_TICKS, MAX_BREAK_TICKS));
     }
 
     @Override
@@ -316,13 +344,33 @@ final class WorkplaceGoal extends AboardGoal {
         }
         if (!this.arrived) {
             this.arrived = true;
-            this.endTick = this.mob.tickCount
-                    + Mth.nextInt(this.mob.getRandom(), MIN_STAY_TICKS, MAX_STAY_TICKS);
+            this.endTick = this.mob.tickCount + (target.animal != null
+                    ? Mth.nextInt(this.mob.getRandom(), MIN_ANIMAL_TICKS, MAX_ANIMAL_TICKS)
+                    : Mth.nextInt(this.mob.getRandom(), MIN_STAY_TICKS, MAX_STAY_TICKS));
+            this.nextPetTick = this.mob.tickCount + PET_DELAY_TICKS;
             this.report("at " + (target.animal != null ? target.animal.getType().toShortString()
                     : BuiltInRegistries.BLOCK.getKey(this.block)) + " " + target.pos.toShortString());
         }
         if (target.animal != null) {
             this.faceAnimal(target.animal);
+            if (this.mob.tickCount >= this.nextPetTick) {
+                this.nextPetTick = this.mob.tickCount + PET_INTERVAL_TICKS;
+                this.pet(target.animal);
+            }
+        }
+    }
+
+    /** Only for show: the affection and the daily petting of the animal belong to the player. */
+    private void pet(LivingEntity animal) {
+        this.mob.swing(InteractionHand.MAIN_HAND);
+        if (animal instanceof Mob petted) {
+            petted.getNavigation().stop();
+            petted.getLookControl().setLookAt(this.mob);
+            petted.playAmbientSound();
+        }
+        if (animal.level() instanceof ServerLevel level) {
+            level.sendParticles(ParticleTypes.HEART, animal.getX(), animal.getY() + animal.getBbHeight() + 0.3,
+                    animal.getZ(), 2, 0.25, 0.1, 0.25, 0.0);
         }
     }
 

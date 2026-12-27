@@ -15,9 +15,11 @@ const feedFunction = (
   let fed = false;
   let didFeed = false;
   let boost = 0;
+  // An animal with no record yet has not eaten today. Same base day as initializeFarmAnimal: marking it as
+  // fed here, even with an empty trough, made the feed in the player's hand do nothing for the whole day.
   if (!ageLastFed || day < ageLastFed) {
-    data.ageLastFed = day;
-    ageLastFed = day;
+    data.ageLastFed = day - 1;
+    ageLastFed = day - 1;
   }
   if (day > ageLastFed) {
     didFeed = false;

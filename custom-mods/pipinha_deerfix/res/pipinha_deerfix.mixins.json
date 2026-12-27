@@ -16,7 +16,8 @@
     "FollowOwnerGoalMixin",
     "HippoEntityMixin",
     "LionEntityMixin",
-    "LionReturnGoalMixin"
+    "LionReturnGoalMixin",
+    "CommandableMobMixin"
   ],
   "injectors": {
     "defaultRequire": 1

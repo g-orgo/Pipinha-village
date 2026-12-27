@@ -12,7 +12,9 @@
   "client": [
     "CuriosScreenMixin",
     "CustomHeadLayerMixin",
+    "EditBoxMixin",
     "HumanoidArmorLayerMixin",
+    "MultiLineEditBoxMixin",
     "ParticleEngineMixin",
     "wheel.KeyMappingMixin",
     "wheel.MouseHandlerMixin"

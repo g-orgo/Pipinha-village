@@ -174,9 +174,11 @@
 	"society_tips.tip.emote_menu": "Segure E para abrir a roda de emotes, aponte para um e solte para fazer. Role o mouse para trocar de página e clique com o direito para sair. Os emotes do chat também estão lá, nas próximas páginas, e tocam a mesma animação nos dois lugares. Fique parado para usar.",
 	"society_tips.tip.freecam": "Aperte F4 para soltar a câmera e voar como um espectador: ela atravessa blocos e naves, não faz barulho e esconde a interface. Enquanto isso o seu corpo fica parado, mas dá para segurar E e escolher um emote para ele. Aperte F4 de novo, ou uma tecla de trocar perspectiva (F5 ou botão 5 do mouse), para voltar.",
 	"society_tips.tip.curio_clothes": "O Curios tem dois slots para chapéus e um para corpo, pernas e pés. Vista tudo junto: cada peça aparece, até por cima da armadura. Ponto vermelho no canto do slot é item escondido: clique nele para mostrar.",
+	"society_tips.tip.cosmetic_slots": "Cada cosmético vai no slot da parte do corpo em que aparece: óculos e chifres na cabeça, gravatas e broches no colar, rabo no cinto. Os que você não usa vendem na Caixa de Envio.",
 	"society_tips.tip.loot_clothes": "Os baús de loot também escondem roupas e acessórios, não só chapéus.",
 	"society_tips.tip.loot_rare_gear": "Ferramentas e armaduras são raras nos baús, mas, quando aparecem, vêm bem encantadas, quase sempre com Remendo.",
 	"society_tips.tip.bounty_board_still": "Os papéis do Quadro de Recompensas não trocam enquanto você lê. Pode escolher com calma.",
+	"society_tips.tip.bounty_board_lived": "O Quadro de Recompensas só pede o que você já planta, cria ou produz. Conhecer um morador também traz contratos para dar um presente a ele.",
 	"society_tips.tip.metal_blocks": "Lingotes e blocos de metal também vendem na Caixa de Envio, do cobre à netherite. O valor aparece no próprio item.",
 	"society_tips.tip.selling_vs_keeping": "Dinheiro não compra tudo, mas quase tudo dá dinheiro..."
 }

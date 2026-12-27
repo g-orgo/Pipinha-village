@@ -1,0 +1,328 @@
+{
+  "content": {
+    "gift_banker_small": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/banker",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 128,
+      "weightMult": 2
+    },
+    "gift_banker_medium": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/banker",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 256,
+      "weightMult": 2
+    },
+    "gift_banker_large": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/banker",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 512,
+      "weightMult": 2
+    },
+    "gift_blacksmith_small": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/blacksmith",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 128,
+      "weightMult": 2
+    },
+    "gift_blacksmith_medium": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/blacksmith",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 256,
+      "weightMult": 2
+    },
+    "gift_blacksmith_large": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/blacksmith",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 512,
+      "weightMult": 2
+    },
+    "gift_carpenter_small": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/carpenter",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 128,
+      "weightMult": 2
+    },
+    "gift_carpenter_medium": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/carpenter",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 256,
+      "weightMult": 2
+    },
+    "gift_carpenter_large": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/carpenter",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 512,
+      "weightMult": 2
+    },
+    "gift_fisher_small": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/fisher",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 128,
+      "weightMult": 2
+    },
+    "gift_fisher_medium": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/fisher",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 256,
+      "weightMult": 2
+    },
+    "gift_fisher_large": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/fisher",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 512,
+      "weightMult": 2
+    },
+    "gift_librarian_small": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/librarian",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 128,
+      "weightMult": 2
+    },
+    "gift_librarian_medium": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/librarian",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 256,
+      "weightMult": 2
+    },
+    "gift_librarian_large": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/librarian",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 512,
+      "weightMult": 2
+    },
+    "gift_market_small": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/market",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 128,
+      "weightMult": 2
+    },
+    "gift_market_medium": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/market",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 256,
+      "weightMult": 2
+    },
+    "gift_market_large": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/market",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 512,
+      "weightMult": 2
+    },
+    "gift_shepherd_small": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/shepherd",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 128,
+      "weightMult": 2
+    },
+    "gift_shepherd_medium": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/shepherd",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 256,
+      "weightMult": 2
+    },
+    "gift_shepherd_large": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/shepherd",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 512,
+      "weightMult": 2
+    },
+    "gift_trader_small": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/trader",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 128,
+      "weightMult": 2
+    },
+    "gift_trader_medium": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/trader",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 256,
+      "weightMult": 2
+    },
+    "gift_trader_large": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/trader",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 512,
+      "weightMult": 2
+    },
+    "gift_witch_small": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/witch",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 128,
+      "weightMult": 2
+    },
+    "gift_witch_medium": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/witch",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 256,
+      "weightMult": 2
+    },
+    "gift_witch_large": {
+      "type": "criteria",
+      "rarity": "COMMON",
+      "content": "society:gift/witch",
+      "icon": "supplementaries:present",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 512,
+      "weightMult": 2
+    }
+  }
+}

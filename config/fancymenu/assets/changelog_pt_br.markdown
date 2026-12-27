@@ -89,6 +89,10 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Os únicos ganchos agora são os que você veste no slot do Curios, do de madeira ao melhor: os do ParCool e do Critters and Companions saíram das receitas e das lojas
 + O gancho agora prende em barcos voadores e em qualquer construção com física, puxa você até lá e acompanha o movimento; antes isso travava o jogo
 + Com todos os ganchos em uso, o próximo disparo move o mais próximo do alvo, e não mais sempre o primeiro
++ O Quadro de Recompensas só pede o que você já planta, cria ou produz, e ganhou contratos de presente para moradores que você conhece
++ Cada cosmético do Botania só entra no slot certo, e os cosméticos e roupas que faltavam agora têm preço de venda
++ Inventário e baús maiores na tela, com a câmera mais perto do personagem
++ Com shader ligado, os nomes atrás de blocos não ficam mais cobertos por uma caixa preta
 + Habilidade nova na árvore de Parkour: High Jump, depois do Fast Feet IV, é comprada uma única vez e faz você pular 2 blocos de altura, ou 3 com o pulo carregado
 + Rodas do Curios, dos animais e de emotes (tecla E) funcionam igual: segure para abrir, solte para escolher e clique com o direito para sair; na de emotes, role o mouse para trocar de página
 + O motor portátil aguenta 8 vezes mais carga

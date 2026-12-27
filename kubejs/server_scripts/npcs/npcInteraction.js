@@ -165,6 +165,7 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
                 friendshipModification = global.townFriendship(player, npcId, friendshipModification);
                 npcData.friendship = global.nbtNum(npcData.friendship) + friendshipModification;
                 npcData.dayLastGifted = day
+                townCall("gift contract", () => global.advanceGiftBounties(player, npcId));
                 global.grantMercantilNpcXp(server, player, global.MERCANTIL_GIFT_XP[giftValue]);
                 server.runCommandSilent(`playsound stardew_fishing:complete block @a ${target.x} ${target.y} ${target.z}`);
                 server.runCommandSilent(`playsound species:item.wicked_swapper.teleport block @a ${target.x} ${target.y} ${target.z}`);

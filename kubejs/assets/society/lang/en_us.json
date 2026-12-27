@@ -1094,5 +1094,14 @@
   "society.pet_wheel.attacking": "Attacking %s.",
   "society.pet_wheel.queued": "%s joined the attack queue.",
   "society.pet_wheel.already_queued": "%s is already in the attack queue.",
-  "society.pet_wheel.coming_back": "Coming back to you."
+  "society.pet_wheel.coming_back": "Coming back to you.",
+  "tag.item.society.gift.banker": "Give a gift to Caroline",
+  "tag.item.society.gift.blacksmith": "Give a gift to Aiden",
+  "tag.item.society.gift.carpenter": "Give a gift to Ace",
+  "tag.item.society.gift.fisher": "Give a gift to Haruna",
+  "tag.item.society.gift.librarian": "Give a gift to Veronica",
+  "tag.item.society.gift.market": "Give a gift to Leon",
+  "tag.item.society.gift.shepherd": "Give a gift to Maria",
+  "tag.item.society.gift.trader": "Give a gift to Carlos",
+  "tag.item.society.gift.witch": "Give a gift to Evelyne"
 }

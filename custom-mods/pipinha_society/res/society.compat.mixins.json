@@ -5,6 +5,7 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "BountyBoardMixin",
+    "BountyCreatorMixin",
     "DewDropInvoker",
     "DewDropMixin",
     "SereneSeasonsModifierMixin",

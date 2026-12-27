@@ -1,10 +1,20 @@
 package com.pipinha.society.mixin.compat;
 
+import com.pipinha.society.bounty.BoardObjectives;
+import io.ejekta.bountiful.components.BountyDataEntry;
+import io.ejekta.bountiful.components.BountyStack;
 import io.ejekta.bountiful.content.board.BoardBlockEntity;
 import io.ejekta.bountiful.content.board.BountyInventory;
 import io.ejekta.bountiful.content.gui.BoardScreenHandler;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.nbt.ListTag;
+import net.minecraft.nbt.StringTag;
+import net.minecraft.nbt.Tag;
 import net.minecraft.world.entity.npc.Villager;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
@@ -26,7 +36,14 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
  * (it compares lastUpdated) then makes up for the wait.
  */
 @Mixin(value = BoardBlockEntity.class, remap = false)
-public abstract class BountyBoardMixin {
+public abstract class BountyBoardMixin implements BoardObjectives {
+
+    /** Same key as kubejs updateBountyBoard.js. */
+    @Unique
+    private static final String SOCIETY$OBJECTIVES_KEY = "pipinhaObjectives";
+
+    @Unique
+    private List<String> society$objectives = List.of();
 
     @Shadow
     @Final
@@ -57,6 +74,45 @@ public abstract class BountyBoardMixin {
     @Inject(method = "loadAdditional", at = @At("HEAD"))
     private void society$dropOldPapers(CompoundTag tag, HolderLookup.Provider registries, CallbackInfo ci) {
         bounties.clearContent();
+    }
+
+    @Override
+    public List<String> society$objectives() {
+        return society$objectives;
+    }
+
+    @Override
+    public Set<String> society$postedGifts() {
+        Set<String> gifts = new HashSet<>();
+        for (int slot = 0; slot < bounties.getContainerSize(); slot++) {
+            for (BountyDataEntry entry : new BountyStack(bounties.getItem(slot)).getObjs()) {
+                if (entry.getContent().startsWith("society:gift/")) {
+                    gifts.add(entry.getContent());
+                }
+            }
+        }
+        return gifts;
+    }
+
+    @Inject(method = "loadAdditional", at = @At("HEAD"))
+    private void society$loadObjectives(CompoundTag tag, HolderLookup.Provider registries, CallbackInfo ci) {
+        List<String> ids = new ArrayList<>();
+        for (Tag id : tag.getList(SOCIETY$OBJECTIVES_KEY, Tag.TAG_STRING)) {
+            ids.add(id.getAsString());
+        }
+        society$objectives = List.copyOf(ids);
+    }
+
+    @Inject(method = "saveAdditional", at = @At("TAIL"))
+    private void society$saveObjectives(CompoundTag tag, HolderLookup.Provider registries, CallbackInfo ci) {
+        if (society$objectives.isEmpty()) {
+            return;
+        }
+        ListTag ids = new ListTag();
+        for (String id : society$objectives) {
+            ids.add(StringTag.valueOf(id));
+        }
+        tag.put(SOCIETY$OBJECTIVES_KEY, ids);
     }
 
     /** An empty board still fills up: there is nothing on it to swap. */

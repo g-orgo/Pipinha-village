@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.skybound.nametag.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "SeeThroughTextMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

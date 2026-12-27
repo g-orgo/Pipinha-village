@@ -90,6 +90,43 @@ const clearPapers = (blockNbt) => {
   return count;
 };
 
+// Entries the board may ask for (startup_scripts/professions/bountyObjectives.js), kept in the board's
+// NBT: BountyBoardMixin holds the list and BountyCreatorMixin draws every new paper from it. A board
+// without the list has papers from before it existed, so it starts over.
+const OBJECTIVES_KEY = "pipinhaObjectives";
+
+// Writes the list and returns true when it changed.
+const writeObjectives = (blockNbt, ids) => {
+  let stored = blockNbt.getList(OBJECTIVES_KEY, STRING_TAG);
+  let same = stored.size() === ids.length;
+  let list;
+  for (let index = 0; same && index < ids.length; index++) same = String(stored.getString(index)) === ids[index];
+  if (same) return false;
+  list = new $BoardListTag();
+  ids.forEach((id, slot) => list.add(slot, $BoardStringTag.valueOf(id)));
+  blockNbt.put(OBJECTIVES_KEY, list);
+  return true;
+};
+
+// Takes off the board the papers asking for a gift to somebody the player cannot gift today.
+const dropClosedGifts = (blockNbt, closed) => {
+  let papers = blockNbt.getCompound("bounty_inv");
+  let items = papers.getList("Items", COMPOUND_TAG);
+  let count = 0;
+  let text;
+  for (let index = items.size() - 1; index >= 0; index--) {
+    text = String(items.getCompound(index));
+    if (!closed.some((content) => text.includes(content))) continue;
+    items["remove(int)"](index);
+    count++;
+  }
+  if (count > 0) {
+    papers.put("Items", items);
+    blockNbt.put("bounty_inv", papers);
+  }
+  return count;
+};
+
 BlockEvents.rightClicked("bountiful:bountyboard", (e) => {
   let level = e.level;
   let block = e.block;
@@ -104,6 +141,8 @@ BlockEvents.rightClicked("bountiful:bountyboard", (e) => {
   let boardKey = "";
   let boardDays = null;
   let resetToday = false;
+  let firstList = false;
+  let objectives = [];
   if (!player) return;
   blockNbt = block.getEntityData();
   inv = blockNbt ? blockNbt.getCompound("decree_inv") : null;
@@ -133,9 +172,19 @@ BlockEvents.rightClicked("bountiful:bountyboard", (e) => {
   boardKey = `${level.dimension}|${block.x},${block.y},${block.z}`;
   boardDays = server.persistentData.getCompound(BOARD_DAY_KEY);
   resetToday = Number(boardDays.getInt(boardKey)) !== day;
+  firstList = !blockNbt.contains(OBJECTIVES_KEY);
+  try {
+    objectives = global.bountyObjectives(player, level, ids);
+    if (writeObjectives(blockNbt, objectives)) {
+      hasChanged = true;
+      console.info(`[bountyboard] ${objectives.length} objectives for ${player.username}: ${objectives.join(", ")}`);
+    }
+  } catch (err) {
+    console.error(`[bountyboard] objective list failed: ${err}`);
+  }
   // A decree change starts a fresh set of papers right away: the old ones came from the previous
   // decree (or from the removed native decrees) and would never refill.
-  refresh = resetToday || decreesChanged;
+  refresh = resetToday || decreesChanged || (firstList && objectives.length > 0);
   if (refresh) {
     boardDays.putInt(boardKey, day);
     server.persistentData.put(BOARD_DAY_KEY, boardDays);
@@ -147,9 +196,16 @@ BlockEvents.rightClicked("bountiful:bountyboard", (e) => {
       console.error(`[bountyboard] paper cleanup failed: ${err}`);
     }
     if (clearedCount > 0) {
-      changed = resetToday ? "daily reset" : "decree change";
+      changed = resetToday ? "daily reset" : decreesChanged ? "decree change" : "first objective list";
       console.info(`[bountyboard] cleared ${clearedCount} papers (${changed}, day ${day}) at ${block.x},${block.y},${block.z}`);
       hasChanged = true;
+    }
+  }
+  if (!refresh && blockNbt.contains("bounty_inv")) {
+    try {
+      if (dropClosedGifts(blockNbt, global.bountyClosedGifts(player, level)) > 0) hasChanged = true;
+    } catch (err) {
+      console.error(`[bountyboard] gift paper cleanup failed: ${err}`);
     }
   }
   if (refresh) {

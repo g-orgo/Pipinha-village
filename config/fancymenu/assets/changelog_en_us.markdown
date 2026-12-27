@@ -89,6 +89,10 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + The only grappling hooks are now the ones worn in the Curios slot, from wood to the best: the hooks from ParCool and Critters and Companions are gone from recipes and shops
 + The hook now grabs flying boats and anything else built with physics, pulls you in and follows the movement; this used to freeze the game
 + With every hook in use, the next shot moves the one closest to the target, no longer always the first
++ The Bounty Board only asks for what you already grow, raise or make, and has new contracts to give gifts to villagers you know
++ Each Botania cosmetic only fits its proper slot, and the cosmetics and clothes that had no price can now be sold
++ Inventory and chests are bigger on screen, with the camera closer to your character
++ With shaders on, names behind blocks are no longer covered by a black box
 + New skill in the Parkour tree: High Jump, after Fast Feet IV, is bought once and lets you jump 2 blocks high, or 3 with a charged jump
 + The Curios, pet and emote (E key) wheels work the same way: hold to open, release to choose and right click to leave; in the emote one, scroll to change the page
 + The portable engine handles 8 times more load

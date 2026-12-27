@@ -1865,6 +1865,22 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Maria**: ficava presa entre a porta fechada e as persianas da casa. Quem para numa porta fechada a abre para sair, destino que falhou não se repete, e passeio que termina num vão é cortado antes dele (`GiveWayGoal`). A Maria faz rondas (`WorkplaceGoal`): 6 a 12 s com cada animal, 2 a 6 s até o próximo. O carinho dela é só visual.
 - **Verificação**: compilação, alvos dos mixins no bytecode, sintaxe dos scripts e testes `pet_bond`, `pet_orders` e `pet_adopt`. Não visto no jogo.
 
+#### 2026-12-27: cosméticos com preço e com slot certo (pedido do dono)
+- **Pedido**: cosmético sem preço na caixa de envio (Chilean Shield) e cosmético que equipa em todos os slots (Witch Pin).
+- **Slots**: o Botania põe os 33 `cosmetic_*` em `curios:curio`, a tag que vale para qualquer slot. `tags/botaniaCosmeticSlots.js` tira todos dela e põe cada um só no slot da parte do corpo em que o renderizador do mod o desenha: 24 em `head`, 6 em `necklace`, 1 em `body`, `back` e `belt`. Cosmético novo do Botania entra nessa lista.
+- **Preços** (`globalRegistryExtraPrices.js`): todo cosmético e roupa que faltava. Botania a 80, como o Puffy Scarf, que já tinha preço; o resto na faixa das roupas já existentes. O Pearl Necklace e o Antler Helmet seguem o insumo x 1,35.
+- **Fora**: item com poder (anéis, pingentes e capas do Botania, Relics, joias do LSO, mochilas, ímãs, lanternas, goggles do Create) continua sem preço.
+- **Verificação**: `sell_values.js`, `check_shops.py` e a lista de slots contra o jar. Não visto no jogo.
+
+#### 2026-12-27: contratos do quadro só com o que o jogador já vive, e presentes para moradores (pedido do dono)
+- **Pedido**: o quadro pedia maionese antes da primeira máquina de maionese e produto de animal que o jogador não tem. Pedido também contrato de interagir com morador já conhecido.
+- **Causa**: o decreto sorteava no pool inteiro da profissão, e o produto em alta da semana entrava com peso 7, feito ou não. No save `Floating Islands`, 2 dos 45 pedidos de rancheiro eram possíveis.
+- **Filtro** (`startup_scripts/professions/bountyObjectives.js`): um item só entra se o jogador já o fabricou ou o pegou do chão (estatísticas do vanilla `crafted` e `picked_up`; colheita, leite, ovo e saída de máquina caem como item). Comprado ou achado em baú não conta. Vale também para o produto em alta. Com menos de 12 pedidos da profissão, entram outras coisas que ele já faz; jogador novo, com menos de 4, recebe as colheitas da estação (peixe só se já pescou).
+- **Presentes** (pool `npc_gift_objs`): contrato para presentear morador já conhecido, só se ele pode receber presente no dia. Um papel por morador, e um presente cumpre um contrato. `npcInteraction.js` avisa quando o presente é aceito.
+- **Como**: `updateBountyBoard.js` grava a lista no NBT do quadro (`pipinhaObjectives`) a cada clique e `BountyCreatorMixin` (`pipinha_society`) sorteia só dela. O quadro continua enchendo antes de abrir e parado durante a leitura.
+- **Limite**: o quadro segue o último jogador que abriu. As encomendas pessoais dos moradores (`townOrders.js`) não mudaram e ainda podem pedir produto que o jogador nunca fez.
+- **Verificação**: `run_bounty_objectives.sh` (Rhino e NBT reais, com as estatísticas do save), alvos dos mixins no bytecode e simulação dos papéis (1 ou 2 pedidos cada). Não visto no jogo.
+
 #### 2026-12-27: disparo com todos os ganchos em uso solta o mais próximo do alvo (pedido do dono)
 - **Causa**: o ReHooked soltava sempre o primeiro gancho da lista.
 - **Decisão** (`pipinha_skybound`, `HookSwap`, `ServerHookHandlerMixin`): sai o gancho mais perto do ponto mirado (ou do fim do alcance). Diferença de até 1 bloco conta como empate e sai o mais antigo. Gancho voando vale pelo ponto onde vai prender; gancho voltando sai antes de todos.

@@ -1312,5 +1312,14 @@
   "society.pet_wheel.attacking": "Atacando %s.",
   "society.pet_wheel.queued": "%s entrou na fila de ataque.",
   "society.pet_wheel.already_queued": "%s já está na fila de ataque.",
-  "society.pet_wheel.coming_back": "Voltando para você."
+  "society.pet_wheel.coming_back": "Voltando para você.",
+  "tag.item.society.gift.banker": "Dê um presente para Caroline",
+  "tag.item.society.gift.blacksmith": "Dê um presente para Aiden",
+  "tag.item.society.gift.carpenter": "Dê um presente para Ace",
+  "tag.item.society.gift.fisher": "Dê um presente para Haruna",
+  "tag.item.society.gift.librarian": "Dê um presente para Veronica",
+  "tag.item.society.gift.market": "Dê um presente para Leon",
+  "tag.item.society.gift.shepherd": "Dê um presente para Maria",
+  "tag.item.society.gift.trader": "Dê um presente para Carlos",
+  "tag.item.society.gift.witch": "Dê um presente para Evelyne"
 }

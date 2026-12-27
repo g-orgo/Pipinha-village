@@ -174,9 +174,11 @@
 	"society_tips.tip.emote_menu": "Hold E to open the emote wheel, point at one and let go to play it. Scroll to change the page and right click to leave. The chat emotes are there too, on the next pages, and they play the same animation in both places. Stand still to use them.",
 	"society_tips.tip.freecam": "Press F4 to detach the camera and fly like a spectator: it goes through blocks and airships, makes no noise and hides the interface. Your body stays put meanwhile, but you can still hold E and pick an emote for it. Press F4 again, or a change perspective key (F5 or mouse button 5), to go back.",
 	"society_tips.tip.curio_clothes": "Curios has two slots for hats and one each for body, legs and feet. Wear them all together: every piece shows, even over your armor. A red dot on the slot corner means that item is hidden: click it to show it.",
+	"society_tips.tip.cosmetic_slots": "Each cosmetic goes in the slot of the body part where it shows: glasses and horns on the head, ties and pins as a necklace, a tail on the belt. The ones you don't wear sell in the Shipping Bin.",
 	"society_tips.tip.loot_clothes": "Loot chests also hide clothes and accessories, not just hats.",
 	"society_tips.tip.loot_rare_gear": "Tools and armor are rare in chests, but when one shows up it is well enchanted, almost always with Mending.",
 	"society_tips.tip.bounty_board_still": "The papers on the Bounty Board stay put while you read them. Take your time choosing.",
+	"society_tips.tip.bounty_board_lived": "The Bounty Board only asks for what you already grow, raise or make. Knowing a villager also brings contracts to give them a gift.",
 	"society_tips.tip.metal_blocks": "Metal ingots and blocks sell in the Shipping Bin too, from copper to netherite. The price shows on the item itself.",
 	"society_tips.tip.selling_vs_keeping": "Money can't buy everything, but most things give you money..."
 }

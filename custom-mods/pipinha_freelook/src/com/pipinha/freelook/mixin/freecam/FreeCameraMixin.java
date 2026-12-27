@@ -1,5 +1,6 @@
 package com.pipinha.freelook.mixin.freecam;
 
+import com.pipinha.freelook.compat.FreecamCompat;
 import net.minecraft.client.ClientRecipeBook;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
@@ -11,6 +12,7 @@ import net.xolt.freecam.config.ModConfig;
 import net.xolt.freecam.util.FreeCamera;
 import net.xolt.freecam.util.Motion;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
 
 /**
  * Freecam's camera is a LocalPlayer that runs the whole player tick, so mods treat it as a real body. Sable
@@ -27,6 +29,16 @@ public abstract class FreeCameraMixin extends LocalPlayer {
 
     @Override
     public void tick() {
+        FreecamCompat.setCameraReading(true);
+        try {
+            this.pipinha$moveCamera();
+        } finally {
+            FreecamCompat.setCameraReading(false);
+        }
+    }
+
+    @Unique
+    private void pipinha$moveCamera() {
         ModConfig.MovementConfig movement = ModConfig.INSTANCE.movement;
         if (movement.flightMode != ModConfig.FlightMode.DEFAULT) {
             // The "creative" flight needs the vanilla tick, which is free of collision for spectators.

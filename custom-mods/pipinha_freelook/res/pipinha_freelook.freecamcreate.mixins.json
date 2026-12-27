@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.pipinha.freelook.mixin.freecam.create",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ControlsUtilMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

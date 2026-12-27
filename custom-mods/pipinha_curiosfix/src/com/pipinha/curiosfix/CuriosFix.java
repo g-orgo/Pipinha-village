@@ -1,6 +1,7 @@
 package com.pipinha.curiosfix;
 
 import com.pipinha.curiosfix.client.CuriosDynamicLight;
+import com.pipinha.curiosfix.client.LanternRenderer;
 import com.pipinha.curiosfix.client.QuarkButtonsOnTop;
 import com.pipinha.curiosfix.client.TrashSlotCompat;
 import com.pipinha.curiosfix.client.TrashSlotDiagnostics;
@@ -41,6 +42,7 @@ public class CuriosFix {
     }
 
     private void onClientSetup(FMLClientSetupEvent event) {
+        event.enqueueWork(LanternRenderer::register);
         // TrashSlot classes are only loaded when both mods are present.
         if (ModList.get().isLoaded("trashslot") && ModList.get().isLoaded("curios")) {
             event.enqueueWork(TrashSlotCompat::register);

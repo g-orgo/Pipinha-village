@@ -6,6 +6,8 @@
   "client": [
     "FreeCameraMixin",
     "GameRendererMixin",
+    "InventoryMixin",
+    "KeyMappingMixin",
     "MinecraftMixin"
   ],
   "injectors": {

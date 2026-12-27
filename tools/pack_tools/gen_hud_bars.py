@@ -9,12 +9,13 @@ Result:
 - the LSO temperature symbol is a ball held by the flowering branches of the pack GUIs. In the
   heat the ball turns red and the branches go bare; in the cold the branches are gone and the
   ball becomes a frozen flower. The rising/falling arrows use the pack's honey and ice colors;
+- the ParCool stamina bolt keeps its shape and takes the pack's gold, heat red and ice blue;
 - overlays drawn on these bars follow the new shapes (AppleSkin, Farmer's Delight
   nourishment, LSO cold hunger, saturation outlines and exhaustion bars).
 
 The files go to kubejs/assets. kubejs/client_scripts/hudBarIcons.js republishes the ones
 the pack also ships in the "last" asset stage, which loads above every resource pack.
-Rerun after updating the pack, LSO, AppleSkin or Farmer's Delight.
+Rerun after updating the pack, LSO, AppleSkin, Farmer's Delight or ParCool.
 
 Usage: python3 -I tools/pack_tools/gen_hud_bars.py [--preview OUT.png]   (from the instance root)
 """
@@ -142,6 +143,19 @@ BACKGROUNDS = (1, 2)
 UNKNOWN = 13
 ARROWS = {"f4d919": "fdd860", "ea8c15": "e78429", "cb5112": "a1632c", "41240e": "3d2b29",
           "596ae5": "5c7fb8", "6aa1e5": "7dcdea", "c4deff": "e8f9ff", "232c50": "2a4d86"}
+
+# ParCool stamina bolt: normal, exhausted, inexhaustible and the flash when it fills up.
+# The white translucent stamina_bright_overlay has no hue and stays as the mod ships it.
+STAMINA = "assets/parcool/textures/gui/sprites/hud/stamina_%s.png"
+STAMINA_COLORS = {
+    "": {"202000": "3a271a", "606000": "674b26", "ffffc4": "fff7dc", "ffff8c": "fff7dc", "ffff70": "f7f77c",
+         "ffff38": "eddb5c", "ffff1c": "e7cc5a", "fefe00": "caac47", "ecec00": "b89949"},
+    "exhausted_": {"200000": "2c1407", "600000": "5e2320", "ffc4c4": "f8c39f", "ff5454": "e88f6c",
+                   "ff3838": "d4694a", "ff1c1c": "e5532f", "fe0000": "c5301f", "e00000": "b5452f"},
+    "inexhaustible_": {"000020": "2a4d86", "000060": "3b5e97", "fefefe": "ffffff", "9fcfff": "e8f9ff",
+                       "7fbfff": "c0e9f6", "3f9fff": "abdff2", "1f8fff": "7dcdea", "0080ff": "63bee3"},
+}
+STAMINA_FLUSH = {"ffff8c": "f7f77c", "ffffe0": "ffffff", "ffffc4": "fff7dc", "ffffa8": "f7f77c"}
 
 
 def rgb(value):
@@ -348,6 +362,12 @@ def build():
         for frame in range(SWEAT_FRAMES):
             lso.paste(sweat(level, frame), (SWEAT_POS[0] + frame * 16, SWEAT_POS[1] + level * 16))
     out[LSO] = lso
+
+    parcool = mod_jar("ParCool-1*.jar")
+    for state, colors in STAMINA_COLORS.items():
+        for kind in ("full", "half", "empty"):
+            out[STAMINA % (state + kind)] = recolor(read(parcool, STAMINA % (state + kind)), colors)
+    out[STAMINA % "flush"] = recolor(read(parcool, STAMINA % "flush"), STAMINA_FLUSH)
     return out
 
 

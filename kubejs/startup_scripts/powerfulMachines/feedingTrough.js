@@ -31,7 +31,7 @@ const feedFunction = (
       boost = 100;
     } else if (hasManaFeed && global.useInventoryItems(inventory, "society:mana_feed", 1) == 1) {
       didFeed = true;
-      boost = 30;
+      boost = 50;
     } else if (
       hasAnimalFeed &&
       global.useInventoryItems(inventory, "society:animal_feed", 1) == 1

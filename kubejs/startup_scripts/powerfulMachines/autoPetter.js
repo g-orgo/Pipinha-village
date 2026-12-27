@@ -25,7 +25,8 @@ global.runAutoPetter = (entity) => {
         let hungry = global.compareDay(day, ageLastFed, 1)
         let affection = data.getInt("affection");
         let affectionIncreaseMult = global.nbtBool(data.bribed) ? 2 : 1;
-        let affectionIncrease = 5 * affectionIncreaseMult;
+        // Half of PETTING_AFFECTION (zz_port_globals_misc.js).
+        let affectionIncrease = 15 * affectionIncreaseMult;
 
         if (animal.isBaby()) {
           affectionIncrease = affectionIncrease * 2;

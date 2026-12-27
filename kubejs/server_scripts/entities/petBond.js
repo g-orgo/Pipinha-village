@@ -16,9 +16,9 @@ console.info("[SOCIETY] petBond.js loaded");
   const FOLLOW_RANGE = 16;
   const MODE_FOLLOW = 2;
   const XP = { near: 2, follow: 3, ride: 5, act: 3 };
-  const AFFECTION = { follow: 1, ride: 2, act: 1 };
+  const AFFECTION = { follow: 3, ride: 5, act: 3 };
   // Per animal and day: the same as one plain petting, so the daily petting still matters.
-  const DAILY_AFFECTION = 10;
+  const DAILY_AFFECTION = 30;
   const DAILY_ACTS = 5;
   const ACT_COOLDOWN_TICKS = 1200;
   // 10 hearts. The company never raises affection beyond it.

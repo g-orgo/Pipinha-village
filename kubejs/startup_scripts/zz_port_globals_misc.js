@@ -491,6 +491,11 @@ const checkAnimal = (
   debug && debugData(player, level, data, hearts);
 };
 
+// 100 affection is one heart. autoPetter.js gives half of the plain petting.
+const PETTING_AFFECTION = 30;
+const BABY_MULT = 2;
+const FOSTERING_BABY_MULT = 4;
+
 const handlePet = (name, data, mood, day, peckish, hungry, e) => {
   let { player, item, target, level, server } = e;
   let ageLastPet = data.getInt("ageLastPet");
@@ -501,11 +506,11 @@ const handlePet = (name, data, mood, day, peckish, hungry, e) => {
   let affectionIncreaseMult =
     player.stages.has("animal_whisperer") || global.nbtBool(data.bribed) ? 2 : 1;
   if (player.stages.has("animal_fancy")) affectionIncreaseMult += 1;
-  let affectionIncrease = 10 * affectionIncreaseMult;
+  let affectionIncrease = PETTING_AFFECTION * affectionIncreaseMult;
 
   if (target.isBaby()) {
     affectionIncrease =
-      affectionIncrease * (player.stages.has("fostering") ? 10 : 2);
+      affectionIncrease * (player.stages.has("fostering") ? FOSTERING_BABY_MULT : BABY_MULT);
   }
   let errorText = "";
 
@@ -683,9 +688,9 @@ const handleFeed = (data, day, e) => {
   let ageLastFed = data.getInt("ageLastFed");
   let affection = data.getInt("affection");
   let affectionIncrease = {
-    "society:animal_feed": 10,
+    "society:animal_feed": 20,
     "society:candied_animal_feed": 100,
-    "society:mana_feed": 30,
+    "society:mana_feed": 50,
   }[item.id];
   let affectionIncreaseMult =
     player.stages.has("animal_whisperer") || global.nbtBool(data.bribed) ? 2 : 1;

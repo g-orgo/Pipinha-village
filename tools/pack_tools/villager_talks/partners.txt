@@ -1,0 +1,72 @@
+# What the player's partner writes in chat, by profession and friendship. Format: see gen_villager_talks.js.
+# Who is whose partner comes from tools/pack_tools/profession_romance_texts.json.
+= Maria rancher
+low
++ The herd is asking about you, %s. All right, it's me asking. | O rebanho está perguntando por você, %s. Tá bom, sou eu perguntando.
++ I did your half of the barn today, %s. You did mine so many times. | Hoje fiz a sua metade do curral, %s. Você já fez a minha tantas vezes.
+mid
++ A calf fell asleep on my foot, %s. Come see! And stay a while. | Um bezerro dormiu no meu pé, %s. Vem ver! E fica um pouquinho.
++ There's soup for two, %s. I made it without thinking and it came out right. | Tem sopa para dois, %s. Fiz sem pensar e saiu na medida.
+high
++ I love you, %s! The sheep heard me say it, so now it's official. | Eu te amo, %s! As ovelhas me ouviram falar, então agora é oficial.
++ Come home before dark, love. The barn is warm and so is dinner. | Volta antes de escurecer, amor. O curral está quentinho e o jantar também.
+= Maria farmer
+low
++ Your field looks pretty from up here, %s. It always did. | Sua lavoura está bonita vista daqui, %s. Sempre foi.
++ I fed the animals so you could finish planting, %s. Like before. | Tratei dos bichos para você terminar de plantar, %s. Como antes.
+mid
++ I didn't touch the watering can, %s. I was very brave. Your plants are alive! | Não encostei no regador, %s. Fui muito forte. Suas plantas estão vivas!
++ Save me the first ripe berry, %s? You used to. | Guarda a primeira frutinha madura para mim, %s? Você guardava.
+high
++ Leave the last row for tomorrow, love. I'll help. Come rest with me. | Deixa o último canteiro para amanhã, amor. Eu ajudo. Vem descansar comigo.
++ Your field, my herd, our home. I like saying it, %s! | A sua lavoura, o meu rebanho, a nossa casa. Gosto de dizer isso, %s!
+= Haruna fisher
+low
++ The lake is still, %s. There is room beside me. | O lago está parado, %s. Tem lugar do meu lado.
++ I heard a line being cast and thought of you, %s. | Ouvi alguém lançar uma linha e pensei em você, %s.
+mid
++ I caught two today, %s. One is yours. It was always so. | Peguei dois hoje, %s. Um é seu. Sempre foi assim.
++ I am humming a song, %s. You are in the second verse. | Estou cantarolando uma canção, %s. Você está no segundo verso.
+high
++ The moon is on the water, my love. Come and see it with me. | A lua está na água, meu amor. Vem ver comigo.
++ I used to listen for the sea, %s. Now I listen for your steps. | Eu escutava o mar, %s. Agora escuto os seus passos.
+= Ace winemaker
+low
++ Got good oak today, %s. Thinking barrels. Thinking of you, too. | Achei carvalho bom hoje, %s. Pensei em barril. Pensei em você também.
++ Your vines need a new trellis, %s. I'll bring the wood. | Suas parreiras precisam de uma treliça nova, %s. Eu levo a madeira.
+mid
++ Saw a fox near your vines, %s. We agreed you grow the best grapes. | Vi uma raposa perto das suas parreiras, %s. Concordamos que suas uvas são as melhores.
++ I fixed the crooked shelf, %s. Then I missed it. It's crooked again. | Consertei a prateleira torta, %s. Aí senti falta. Está torta de novo.
+high
++ Fire's lit, bottle's open, love. Only you missing. | O fogo está aceso, a garrafa está aberta, amor. Só falta você.
++ Long day in the woods, %s. Best part is walking back to you. | Dia comprido no mato, %s. A melhor parte é o caminho de volta até você.
+= Carlos cook
+low
++ I'm telling the story of how we met, %s! There's a bear in it now! | Estou contando como a gente se conheceu, %s! Agora tem um urso na história!
++ Got you a rare spice, %s! Cost me my good hat! Worth it! | Arranjei um tempero raro para você, %s! Me custou o chapéu bom! Valeu a pena!
+mid
++ Whatever you're cooking, %s, I can dance to it! | Seja o que for que você esteja cozinhando, %s, dá para dançar!
++ I turned down a feast today, %s! Said I had better plans at your table! | Recusei um banquete hoje, %s! Falei que tinha coisa melhor na sua mesa!
+high
++ Best trade of my life, %s? Half my road for half your kitchen! | A melhor troca da minha vida, %s? Metade da minha estrada por metade da sua cozinha!
++ I love you, %s! I'm shouting it from the road! A gnome heard me and I ran, but I shouted it! | Eu te amo, %s! Estou gritando da estrada! Um gnomo me ouviu e eu corri, mas gritei!
+= Aiden blacksmith
+low
++ I left your hammer where you like it, %s. Second hook. You'll see! | Deixei seu martelo onde você gosta, %s. No segundo gancho. Você vai ver!
++ The forge is too quiet with one hammer, %s. No pressure! | A forja fica quieta demais com um martelo só, %s. Sem pressão!
+mid
++ I found a snail on your workbench, %s! I named it after us! | Achei um caramujo na sua bancada, %s! Dei os nossos nomes para ele!
++ Hazelnut coffee is ready, %s. I used the big cup for you. | O café de avelã está pronto, %s. Botei o seu na xícara grande.
+high
++ I love you, %s! Sorry, was that loud? I love you. Quieter. | Eu te amo, %s! Desculpa, falei alto? Eu te amo. Mais baixinho.
++ Come home in one piece, my love. That's the only order I care about. | Volta para casa em um pedaço só, meu amor. É a única encomenda que me importa.
+= Haruna scavenger
+low
++ The wind is good for leaving, %s. And for coming back. | O vento está bom para sair, %s. E para voltar.
++ I found a button on the shore, %s. I kept it for you this time. | Achei um botão na praia, %s. Desta vez, guardei eu para você.
+mid
++ I marked a quiet island on the map, %s. For the two of us. | Marquei uma ilha quieta no mapa, %s. Só para a gente.
++ The boat feels light without you, %s. I do not like it light. | O barco fica leve sem você, %s. Não gosto dele leve.
+high
++ My lamp is lit, my love. You will see it from the ruins. | Minha lamparina está acesa, meu amor. Você vai ver das ruínas.
++ Bring nothing today, %s. Only yourself. | Não traga nada hoje, %s. Só você.

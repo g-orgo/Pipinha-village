@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Builds the "Seu Barco Voador" FTB Quests chapter and the texts of three quests of the Welcome
-chapter (starting boat, /home and void) and of the "Piloto Automático" chapter from content.json. Idempotent; shares the writers of ../pet_guide/build_pet_guide.py.
+"""Builds the "Seu Barco Voador" FTB Quests chapter and the texts of the "Piloto Automático" quests from content.json. Idempotent; shares the writers of ../pet_guide/build_pet_guide.py.
 The texts live only in content.json: an edit made straight in the lang files is lost on the next run.
+The lines a villager tells come from ../quest_voices: run ../gen_quest_voices.py after this one.
 Run from anywhere: python3 -I tools/pack_tools/airship_guide/build_airship_guide.py
 """
 import json
@@ -29,10 +29,6 @@ def check(content):
     dup = {i for i in found if found.count(i) > 1} | (set(found) & guide.other_ids(content["chapter"]["filename"]))
     if bad or dup:
         sys.exit("invalid ids: %s, duplicated ids: %s" % (bad, sorted(dup)))
-    welcome = (guide.QUESTS / "chapters/welcome.snbt").read_text(encoding="utf-8")
-    for quest in content["welcome"]:
-        if quest["id"] not in welcome or quest["task"] not in welcome:
-            sys.exit("quest %s missing in welcome.snbt" % quest["id"])
     # The autopilot boxes live in the chapter file (position, tasks, rewards); only their texts come from here.
     filename = content["autopilot"]["chapter"]
     chapter = (guide.QUESTS / "chapters" / (filename + ".snbt")).read_text(encoding="utf-8")
@@ -127,10 +123,6 @@ def main():
     path.write_text(text, encoding="utf-8")
     write_lang(prefix, loc, snbt)
 
-    for welcome in content["welcome"]:
-        loc, snbt = {lang: {} for lang in LANGS}, {}
-        add_texts("ftbquests.chapter.welcome.", welcome, [(welcome["task"], welcome["task_title"])], loc, snbt)
-        write_lang("ftbquests.chapter.welcome.quest%s." % welcome["id"], loc, snbt)
     autopilot = content["autopilot"]
     prefix = "ftbquests.chapter.%s." % autopilot["filename"]
     loc, snbt = {lang: {} for lang in LANGS}, {}

@@ -5,6 +5,8 @@ console.info("[SOCIETY] bountyObjectives.js loaded");
 //   player. updateBountyBoard.js writes them on the board and BountyCreatorMixin (pipinha_society)
 //   draws the papers from them.
 // bountyGiftOpen(player, npcId, day): true when the player knows the NPC and may gift it today.
+// bountyMade(player, itemId), bountyLivedItems(player, poolId): the same rule for the personal orders
+//   of the villagers (townOrders.js).
 // advanceGiftBounties(player, npcId): called by npcInteraction.js when an NPC accepts a gift.
 //
 // An item counts once the player crafted it or picked it up from the world (vanilla stats): crops,
@@ -71,6 +73,13 @@ const bountyEntryLived = (player, entry) => {
   }
   return bountyEntryItems(entry.type, entry.content).some((id) => bountyMade(player, id));
 };
+
+global.bountyMade = bountyMade;
+
+// Single items of a pool (no tags or criteria) that the player already lives.
+global.bountyLivedItems = (player, poolId) => bountyPool(poolId)
+  .filter((entry) => entry.type.endsWith("item") && bountyMade(player, entry.content))
+  .map((entry) => entry.content);
 
 const bountyDecreePools = (decreeIds) => {
   let pools = [];

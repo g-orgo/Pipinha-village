@@ -105,9 +105,6 @@ Pump liquids in and it keeps providing juice fluids, nonstop. I like a machine t
 The &6Market&r is the most essential supplier on your farm. Seeds, farming supplies, cooking supplies and upgrades for chests, drawers and backpacks all come from here, from my counter. | O &6Mercado&r é o fornecedor mais essencial da sua fazenda. Sementes, insumos de plantio e de cozinha e melhorias de baú, gaveta e mochila saem todos daqui, do meu balcão.
 I'm usually leaning by the &6market&r, a &6Shipping Bin&r or a stove. Standing there is already work. | Eu costumo ficar encostado no &6mercado&r, numa &6Caixa de Envio&r ou num fogão. Ficar ali já é trabalho.
 
-= 7B2AB58CA9C1C19B leon
-Thirsty? The &6Barkeeper&r sells nearly every dish and drink there is, plus multiplayer items, like &6Cameras&r and &6Easels&r. Don't ask me why a bar sells easels. | Com sede? O &6Taberneiro&r vende quase todo prato e bebida que existe, além de itens para multiplayer, como &6Câmeras&r e &6Cavaletes&r. Não me pergunte por que um bar vende cavalete.
-
 = 1FFF66E7B3DE1E6D leon
 Cook all dishes from &6Farm and Charm&r. Yes, all of them. I'll wait, and I'll be bored while I wait. | Cozinhe todos os pratos de &6Farm and Charm&r. Todos mesmo. Eu espero, e vou ficar entediado esperando.
 

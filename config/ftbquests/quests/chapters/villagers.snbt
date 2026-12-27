@@ -434,7 +434,13 @@
 		{
 			dependencies: ["33338792EF0994BD"]
 			icon: {
-				id: "brewery:beer_wheat"
+				components: {
+					"minecraft:custom_data": {
+						type: "shepherd"
+					}
+					"minecraft:custom_model_data": 7
+				}
+				id: "society:villager"
 			}
 			id: "7B2AB58CA9C1C19B"
 			tasks: [{

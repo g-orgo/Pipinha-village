@@ -1405,6 +1405,9 @@ global.handleHusbandryBase = (hand, player, item, target, level, server) => {
 // experience.json boost multipliers, and makes sure every tree is unlocked in
 // Puffish (old saves may still have trees locked from before the change).
 global.syncProfessions = (server, player) => {
+  // Closes the "Choose Your Profession" quest, which opens chapters II to IV.II.
+  if (global.getProfessions(player).length > 0) player.stages.add("profession_chosen");
+  else player.stages.remove("profession_chosen");
   global.professionIds.forEach((id) => {
     let chosen = player.stages.has(global.professionStage(id));
     let tree = global.professions[id].tree;

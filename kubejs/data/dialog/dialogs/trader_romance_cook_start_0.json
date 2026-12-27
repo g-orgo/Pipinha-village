@@ -1,0 +1,30 @@
+{
+	"id": "trader_romance_cook_start_0",
+	"title": "trader, partner of the cook: romance_cook_start_0",
+	"description": "dialog.npc.trader.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.trader.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.trader.romance_cook_start_0"
+				}
+			],
+			"portraits": [
+				{
+					"path": "trader.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			],
+			"commands": [
+				"openshop @p trader"
+			]
+		}
+	]
+}

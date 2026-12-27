@@ -61,9 +61,9 @@ visit
 + It was nice when you stopped by, %s. I even forgot to be nervous. | Foi bom você ter passado aqui, %s. Até esqueci de ficar nervosa.
 = Leon
 low
-+ Ah, %s. Another day, another turnip. | Ah, %s. Mais um dia, mais um nabo.
-+ Good morning, %s. Or so they tell me. | Bom dia, %s. É o que dizem.
-+ The market is open, %s. I am less so. | O mercado está aberto, %s. Eu, nem tanto.
++ You again, %s. The day was going so well. | Você de novo, %s. O dia ia tão bem.
++ Good morning, %s. I'm told it's a legal requirement. | Bom dia, %s. Me disseram que é obrigatório.
++ The market is open, %s. That's not an invitation. | O mercado está aberto, %s. Isso não é um convite.
 + The countryside is very quiet at night. Suspiciously quiet. | O campo é muito quieto à noite. Quieto demais.
 mid
 + Hello, %s. I opened a red today. Fruity, slightly dramatic. Like me. | Olá, %s. Abri um tinto hoje. Frutado, levemente dramático. Como eu.

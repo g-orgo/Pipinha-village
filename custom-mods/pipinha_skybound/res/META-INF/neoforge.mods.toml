@@ -45,6 +45,9 @@ config="pipinha_skybound.npc.mixins.json"
 [[mixins]]
 config="pipinha_skybound.nametag.mixins.json"
 
+[[mixins]]
+config="pipinha_skybound.stature.mixins.json"
+
 [[dependencies.pipinha_skybound]]
 modId="neoforge"
 type="required"

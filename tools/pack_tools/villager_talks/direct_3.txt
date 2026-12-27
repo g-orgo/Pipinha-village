@@ -38,11 +38,11 @@ low
 mid
 + Hi %s! Third energy drink of the day. I can hear colors! | Oi, %s! Terceiro energético do dia. Estou ouvindo cores!
 + Someone called me a 'pointy hat witch' today, %s. Me! With this hair! | Me chamaram de "bruxa de chapéu pontudo" hoje, %s. Eu! Com este cabelo!
-+ The potion exploded, %s, but in a good way. The curtains disagree. | A poção explodiu, %s, mas de um jeito bom. As cortinas discordam.
++ Leon told me the price and I said 'you too', %s. I haven't slept since. | O Leon me disse o preço e eu respondi "igualmente", %s. Não durmo desde então.
 + I took a nap standing up, %s. New personal record! | Cochilei em pé, %s. Novo recorde pessoal!
 high
 + %s! The crystal ball said you'd be here! Or it was a reflection! | %s! A bola de cristal disse que você estaria aqui! Ou foi reflexo!
-+ I saw your aura this morning, %s. Very shiny. Ten out of ten. | Vi sua aura hoje cedo, %s. Bem brilhante. Nota dez.
++ I wrote down how to start a conversation, %s. Step one: hello. I lost step two. | Anotei como se começa uma conversa, %s. Passo um: olá. Perdi o passo dois.
 + If I vanish into another dimension, %s, the cauldron eats at eight. | Se eu sumir em outra dimensão, %s, o caldeirão come às oito.
 + I put a tiny protection spell on your gate, %s. The sparkles are normal. | Pus um feitiço de proteção pequenininho no seu portão, %s. O brilho é normal.
 bought

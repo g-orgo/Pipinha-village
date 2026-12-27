@@ -83,7 +83,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Life with your animals: staying close, riding, being followed, giving orders and interacting give Husbandry experience, and nearly all of it raises affection too
 + Every animal grows with affection: from 5 hearts on, lions, elephants and other fighters get stronger, mounts run faster, the toretoise gives up to 4 times more ore, and many animals give you effects or bring you finds on the daily petting
 + Whistle in the Curios wheel: brings your horse to where you stand, saddled ones first
-+ Lighter quest book: Welcome only has the essentials, with Companions and Professions right next to it, and the rest is in the Guides, unlocked as you progress
++ Lighter quest book: chapter 0, The Fall, tells how you lost your boat and your memory and covers the essentials, with Companions and Professions right next to it, and the rest is in the Guides, unlocked as you progress
 + Paraglider and Wooden Hook are now part of Chapter I and required to open Chapter II; and the hook can be crafted
 + Parkour and the paraglider now share a single stamina bar; the Stamina skills, in the Parkour and Husbandry trees, and Stamina Vessels make it bigger
 + The paraglider has its own Curios slot: hold Space while falling to open it, without taking up your hotbar
@@ -91,6 +91,12 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + The hook now grabs flying boats and anything else built with physics, pulls you in and follows the movement; this used to freeze the game
 + With every hook in use, the next shot moves the one closest to the target, no longer always the first
 + The Bounty Board only asks for what you already grow, raise or make, and has new contracts to give gifts to villagers you know
++ The quest book starts at chapter 0, "The Fall", which tells the story of the world
++ Chapters II and up open after Chapter I and your choice of profession; what you gather before already counts
++ Your profession is now your past, and each one comes with a partner among the villagers
++ Aiden, Evelyne and Leon have new personalities, and each villager (and you) has their own height
++ Villagers' orders also only ask for what you already grow, raise or make
++ Maria runs the meals on the phone, in place of the Barkeeper
 + Each Botania cosmetic only fits its proper slot, and the cosmetics and clothes that had no price can now be sold
 + The 18 Botania shields, like the Chilean Shield, show on the chest at the size of the Witch Pin
 + Inventory and chests are bigger on screen, with the camera closer to your character

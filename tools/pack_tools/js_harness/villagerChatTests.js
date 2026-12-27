@@ -121,6 +121,20 @@ for (i = 0; i < 2000; i++) {
 }
 check('mix: ' + JSON.stringify(m), m.recent > 400 && m.direct > m.recent && m.pair > m.direct);
 
+// The partner that comes with the profession writes as one, by friendship; nobody else does.
+function told(player, times) { var out = []; for (var k = 0; k < times; k++) talk(player).forEach(function (x) { out.push(x.text); }); return out.join(' '); }
+[[0, 'low'], [250, 'mid'], [450, 'high']].forEach(function (c) {
+  var player = newPlayer('a', everyone(c[0])), text;
+  player.profs = ['rancher']; text = told(player, 400);
+  check('partner ' + c[1], text.indexOf('direct.shepherd_rancher_' + c[1] + '_') >= 0);
+  check('only that partner ' + c[1], !/direct\.(shepherd_farmer|fisher_fisher|fisher_scavenger|carpenter_winemaker|trader_cook|blacksmith_blacksmith)_/.test(text));
+  check('the crush goes on ' + c[1], text.indexOf('pair.blacksmith_market.') >= 0);
+});
+p = newPlayer('a', everyone(450)); check('no profession, no partner', told(p, 400).indexOf('shepherd_rancher_') < 0);
+p = newPlayer('a', everyone(450)); p.profs = ['blacksmith']; m = told(p, 400);
+check('blacksmith: Aiden is the partner', m.indexOf('direct.blacksmith_blacksmith_high_') >= 0);
+check('blacksmith: no crush on Leon', m.indexOf('pair.blacksmith_market.') < 0);
+
 // Clock: first talk in 3 to 6 minutes, then every 8 to 15, not while asleep.
 p = newPlayer('clock', everyone(100)); ONLINE = [p]; m = [];
 INFO = [];

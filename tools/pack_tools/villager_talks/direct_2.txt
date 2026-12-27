@@ -2,9 +2,9 @@
 = Aiden
 low
 + Heya %s! Just saying hi! | E aí, %s! Só passando para dar um oi!
-+ Morning, %s! The forge is already hot! | Bom dia, %s! A forja já está quente!
++ Morning, %s! I remembered to duck at the door today! | Bom dia, %s! Hoje eu me lembrei de abaixar na porta!
 + I'm still learning everyone's names, %s. Got yours, though! | Ainda estou decorando o nome de todo mundo, %s. O seu eu já sei!
-+ What a day, %s! Perfect for hitting metal! | Que dia, %s! Perfeito para bater em metal!
++ What a day, %s! A ladybug is riding on my shoulder! | Que dia, %s! Tem uma joaninha passeando no meu ombro!
 mid
 + Hey %s! I put flowers next to the anvil. Looks way better now! | Oi, %s! Coloquei flores do lado da bigorna. Ficou bem melhor!
 + I burned my lunch on the forge again, %s. Third time. It's a skill now. | Queimei meu almoço na forja de novo, %s. Terceira vez. Já virou talento.

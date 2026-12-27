@@ -3,32 +3,32 @@ if (global.runtime.datagenDialog) {
   runNpcDatagen("market", {
     name: "Leon",
     intro: [
-      "Hey @i, I'm Leon. I was sent here to manage the local farmer's market.",
+      "Hey @i, I'm Leon. I was sent here to manage the local farmer's market. Sent. It wasn't my idea.",
       "I'll be making sure you have seeds and some basic farming supplies.",
       "In return some of your produce will be sent here for the other villagers.",
-      "Please don't be like all the other farmers that wake up at 6am..."
+      "And please don't be like all the other farmers that wake up at 6am. If you are, don't knock."
     ],
     chatter: {
       friendship0: [
-        "Hmmm? Need something?",
-        "What can I help you with?",
-        ["Welcome to the Sunlit Market! How can I help you~", "I really hope I can get away with not saying that ever again."],
-        ["If you're looking for saplings, ask Ace.", "Those things leave so much dirt around and I can't be bothered to sweep it."],
-        "Hey... I've got the seeds.",
+        "What.",
+        "If you know what you want, say it. If you don't, the door is right behind you.",
+        ["Welcome to the Village Market! How can I help you~", "Caroline makes me say that. Don't get used to it."],
+        ["Saplings? Ask Ace.", "Those things leave dirt everywhere, and I'm not sweeping it. You're not doing great either, look at those boots."],
+        "I've got the seeds. You've got the money. Let's not make it a friendship.",
         ["I hope Ace gives me back that copy of Wuthering Logs...", "I want to read it before watching the new film adaptation."],
-        ["Wow you look absolutely exhausted!", "Wait I'm not supposed to say stuff like that...", "Welcome to the market, what can I do for you!"],
-        ["I was told to make sure you know about fertilizers.", "I feel like someone in your position would know about them already though."],
-        "Oh? You're telling me you need more seeds?",
+        ["You look absolutely exhausted.", "I'm not supposed to say that sort of thing to customers.", "Anyway. You do."],
+        ["I was told to make sure you know about fertilizers.", "You're a farmer. If you don't know, we're both in trouble."],
+        "More seeds? What did you do with the last ones, eat them?",
         "I can't imagine wanting to be out in the fields all day.",
         ["I'm going to miss going to the cinema every week.", "I can't imagine Ace has the plans drawn up for one at the moment."],
-        "You look exhausted, starting a farm must be taking it out of you.",
+        "Careful with the counter, I'm leaning on it.",
         ["I'm not used to this much solitude.", "It'd be nice if it wasn't so boring..."],
         ["Takes me a solid month to get used to sleeping in a new bed.", "It's not going so well..."],
-        "Another quiet day in the valley.",
+        "Another quiet day in the valley. It was, until just now.",
         ["It's deathly quiet out here in the wilderness.", "Going to take me some time to get used to."],
         [
           "You know, the less planting you do the less you have to come here.",
-          "Just slow down a little, the money can always wait."
+          "Think about it. For both our sakes."
         ],
         [
           "Ace is starting to annoy me with all that hammering.",
@@ -37,19 +37,19 @@ if (global.runtime.datagenDialog) {
       ],
       friendship1: [
         "Happy cashiers are all alike, but every unhappy cashier is unhappy in their own way...",
-        "What's up @i?",
-        "What would you like today?",
-        "No need to look around for anything, I've learned where everything is now.",
+        "Oh. You again, @i.",
+        "What will it be today? Pick quickly, I was about to sit down.",
+        "Don't dig around the shelves. I know where everything is, and now you'll put it back wrong.",
         "Is it apple season yet?",
         ["...", "......", "........", "...I was hoping you would walk away by now..."],
         ["Remind me, where does your name come from?", "Every name has a story, even if you're not aware of it."],
         "When do you get done with working? Do you ever really finish a work day?",
         "It's so boring around here...",
-        "If you need anything specific, let me know.",
+        "If you need anything specific, let me know. If it's vague, let someone else know.",
         ["What's the deal with Aiden?", "He's so nice to me... I wonder what he wants from me."],
         [
           "It's so slow today...",
-          "Got any stories from your adventures?",
+          "Go on, tell me one of your adventures. A short one.",
         ],
         [
           "People don't really like to cook around here.",
@@ -65,12 +65,12 @@ if (global.runtime.datagenDialog) {
           "Can you tell Caroline I've been very professional with you?",
           "She doesn't like when I get casual and I really can't be bothered.",
         ],
-        "Can you hurry up and buy something, I'm really tired right now.",
+        "Can you hurry up and buy something, I'm really tired right now. No offense. Well, a little.",
         "I'm running low on stock this week so go easy on me.",
         "I don't know why everyone around here is so suspicious of me, I just like my peace and quiet...",
         "Why does a town this small even need a market. If you ask me, everyone should just barter for food.",
         ["Caroline's weekly report is overdue, I hope she's not too mad about it.", "I don't think I'm gonna be able to convince you to do it for me... Unless?"],
-        "Read any classics lately? Or are you still running around from dusk till dawn every day.",
+        "Read any classics lately? Or are you still running around from dusk till dawn? I could lend you one. If you wash your hands.",
         [
           "Ugh, Caroline's workers are late again today...",
           "She gets mad when they catch me napping"
@@ -81,8 +81,8 @@ if (global.runtime.datagenDialog) {
         ["I don't care much for the natural beauty of the countryside.", "The growth of this town is much more inspiring to me"],
         ["Why isn't a cutting board just made with wood?", "I need to speak with Ace, that doesn't make any sense."],
         ["Caroline complained to me the other day about my markup...", "Getting books shipped out here isn't cheap, I need that money!"],
-        "Hey there, what do you need",
-        "How can I help you today?",
+        "Hey there. I was going to complain about the noise, but it was only you. That's fine.",
+        "How can I help you today? I'm asking on purpose this time.",
         "Ugh, Haruna's been stinking up the market lately with her fish...",
         "I could go for some caviar right now...",
         "Is it socially acceptable to eat dinner yet?",
@@ -105,8 +105,8 @@ if (global.runtime.datagenDialog) {
           "Just curious, I don't think it matters either way."
         ],
         "I wonder what Maria's up to today...",
-        "You're back!",
-        "Hey @i! What do you need?",
+        "You're back! I mean, the door opened, and I didn't sigh.",
+        "Hey @i! I put the good apples aside before anyone else could squeeze them. They're yours.",
         "Finally, someone to talk to. It's been so quiet today.",
         [
           "Caroline hasn't been around in a while...",
@@ -114,7 +114,7 @@ if (global.runtime.datagenDialog) {
         ],
         "Have you ever been to Emporio? Or did you not get out much back then.",
         "I miss all my old friends, have they moved on by now?",
-        "How's the farm treating you?",
+        "How's the farm treating you? Sit down, I'll make coffee. No milk, I still have principles.",
         ["When it rains I feel this sense of dread, as if it's washing away my protective coating.", "Nature can be cruel."],
         ["I've been missing the comforts of living in a big city.", "Everything is so slow around here! I don't have the patience for it."],
         ["I've been dying to talk to someone lately.", "You'd think people would be coming by here more often..."],
@@ -128,7 +128,7 @@ if (global.runtime.datagenDialog) {
         ["I've been reading about the arcane magic of the Skull Cavern.", "Have you had a visit yet?"],
         ["Do you think Caroline ever gets along with anyone?", "I wonder if she has a soft side..."],
         ["I'm kinda over this whole groceries thing.", "Is my only task in this short life to sort products?"],
-        "I could use a cold glass of wine right about now.",
+        "I could use a cold glass of wine right about now. I have two glasses. It's an invitation, don't make me say it.",
         ["Have you had the time to go out exploring yet?", "I'm sure there's some tasty things out there I haven't tried."],
         ["The best thing about living out here is the freshness of everything", "I never realized blueberries had such strong flavor!"],
         ["I wonder, are Magic Shears ethical?", "I'm sure if they weren't Maria wouldn't sell them..."],
@@ -138,8 +138,8 @@ if (global.runtime.datagenDialog) {
         ["Were you ever much of a reader before moving here", "Literature can be inspiring, it's the frontier of the mind after all."],
         [
           "Have you started making wine yet?",
-          "I could use some of that about now...",
-          "For the market of course!"
+          "I was rude to you when you arrived, and you kept coming back. I never thanked you.",
+          "Pretend I'm talking about the wine."
         ],
         [
           "Found any interesting wild crops lately?",
@@ -204,19 +204,19 @@ if (global.runtime.datagenDialog) {
         "This is a gift?"
       ],
       hated: [
-        "What a slob.",
+        "Did this fall on the floor? Before or after you wrapped it?",
         "Get out of my face.",
         "Hateful.",
         "A beast can never be as cruel as a human being, so artistically, so picturesquely cruel.",
         "I hope you aren't this inept at farming.",
-        "When you look in the mirror at night, think of all that is wasted on you.",
-        "You are senseless and I don't enjoy you.",
+        "Think about this gift tonight, when it's dark and quiet. I'll be trying not to.",
+        "This is senseless, and I don't enjoy it.",
         "What kind of person do you take me for?",
         "It takes something more than intelligence to act intelligently.",
         "I deserve better than to be treated like this.",
         "This is disgusting.",
         "Absolutely tasteless.",
-        "You are a child, get away from me."
+        "No. Take it back, and we'll both pretend you came for turnips."
       ],
     },
     unique: [

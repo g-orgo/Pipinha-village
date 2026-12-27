@@ -83,7 +83,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Convivência com os bichos: ficar perto, cavalgar, ser seguido, dar ordens e interagir rendem experiência de Husbandry, e quase tudo isso também aumenta o afeto
 + Todo animal evolui com o afeto: a partir de 5 corações, leões, elefantes e outros bichos de briga ficam mais fortes, montarias correm mais, a pedraruga rende até 4 vezes mais minério e muitos bichos te dão efeitos ou trazem achados no carinho do dia
 + Assobio na roda do Curios: traz o seu cavalo até onde você está, com prioridade para os que estão com sela
-+ Livro de missões mais leve: Boas-vindas só tem o essencial, com Companheiros e Profissões logo ao lado, e o resto fica nos Guias, liberado conforme você avança
++ Livro de missões mais leve: o capítulo 0, A Queda, conta como você perdeu o barco e a memória e traz o essencial, com Companheiros e Profissões logo ao lado, e o resto fica nos Guias, liberado conforme você avança
 + Paraglider e Gancho de Madeira agora fazem parte do Capítulo I e são exigidos para abrir o Capítulo II; e o gancho tem receita
 + O parkour e o paraglider agora gastam a mesma barra de estamina; as habilidades de estamina, nas árvores de Parkour e de Criação, e os Stamina Vessels aumentam a barra
 + O paraglider tem um slot próprio no Curios: segure Espaço na queda para abrir, sem ocupar a hotbar
@@ -91,6 +91,12 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + O gancho agora prende em barcos voadores e em qualquer construção com física, puxa você até lá e acompanha o movimento; antes isso travava o jogo
 + Com todos os ganchos em uso, o próximo disparo move o mais próximo do alvo, e não mais sempre o primeiro
 + O Quadro de Recompensas só pede o que você já planta, cria ou produz, e ganhou contratos de presente para moradores que você conhece
++ O livro de missões começa no capítulo 0, "A Queda", que conta a história do mundo
++ Os capítulos II em diante abrem depois do Capítulo I e da escolha da profissão; o que você juntar antes já conta
++ Sua profissão agora é o seu passado, e cada uma traz um par entre os moradores
++ Aiden, Evelyne e Leon ganharam personalidade nova, e cada morador (e você) tem a própria altura
++ As encomendas dos moradores também só pedem o que você já planta, cria ou produz
++ A Maria cuida das refeições no telefone, no lugar do Taberneiro
 + Cada cosmético do Botania só entra no slot certo, e os cosméticos e roupas que faltavam agora têm preço de venda
 + Os 18 escudos do Botania, como o Chilean Shield, aparecem no peito do tamanho do Witch Pin
 + Inventário e baús maiores na tela, com a câmera mais perto do personagem

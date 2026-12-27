@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Completes the villager shops with the full range of each trade: Ace sells every tree, the Barkeeper every
-dish and drink, and the others the gaps of their own trade.
+"""Completes the villager shops with the full range of each trade: Ace sells every tree, Maria every dish and
+drink (the phone shop "barkeeper"), and the others the gaps of their own trade.
 
   python3 -I tools/pack_tools/villager_catalog.py           # dry run, prints the summary
   python3 -I tools/pack_tools/villager_catalog.py --write   # rewrites the shop files

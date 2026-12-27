@@ -4,7 +4,7 @@ Cada missão com dono é contada por um morador: retrato, nome e o texto na fala
 Fonte: `*.txt` desta pasta. Aplicar: `python3 -I tools/pack_tools/gen_quest_voices.py` (`--check` só confere).
 Rodar de novo depois de `build_pet_guide.py` ou `build_airship_guide.py`, que regravam os textos dos capítulos deles.
 
-Continuam com o narrador: Welcome, as caixas que saíram dele para os Guias, Seu Barco Voador, regras de bundle e missões de interface ou configuração.
+O capítulo 0 (`prologue.txt`) é contado pelos moradores. Continuam com o narrador: as caixas dele de JEI/EMI e de experiência pacífica, as que saíram dele para os Guias, Seu Barco Voador (menos a abertura e a última caixa), regras de bundle e missões de interface ou configuração.
 
 ## Formato
 
@@ -31,14 +31,16 @@ link: clickable line | linha clicável (só onde a missão já tem uma)
 
 ## Personagens
 
+Resumo. A ficha completa de cada um está em `docs/context/personagens.md`.
+
 - `maria` (Pastora: cultivo, bichos): doce, animada, exclama, fala dos bichinhos com carinho. Adora mossberry e frutinhas, não come carne.
-- `leon` (Mercado: vendas, cozinha, bebidas): sonolento e irônico, faz o mínimo, odeia acordar cedo, mas entende do assunto.
+- `leon` (Mercado: vendas, cozinha, bebidas): rabugento e irônico, odeia acordar cedo, resmunga mas ajuda e entende do assunto.
 - `caroline` (Banqueira: dinheiro): formal, severa, exata. Elogio só a contragosto. Frases curtas, sem gíria.
-- `aiden` (Ferreiro: ferramentas, armas, minérios): caloroso e prestativo, orgulho do ofício, fala de forja e martelo.
+- `aiden` (Ferreiro: ferramentas, armas, minérios): gigante gentil, amoroso e cuidadoso, delicado com o que é pequeno. Nunca ríspido.
 - `ace` (Carpinteiro: construção, madeira, estradas): prático, tranquilo, do mato, humor seco. Trata por "parceria" às vezes.
 - `veronica` (Artesã: armazenamento, máquinas, Create): estudiosa, gentil, meio tímida, adora catalogar, lã e livros.
 - `carlos` (Comerciante: Caverna do Crânio, escambo): vendedor exibido, conta vantagem e deixa escapar que tem medo da caverna.
-- `evelyne` (Bruxa: magia, Nether, golems): explosiva e dramática, desconfiada, morre de medo da Caroline, orgulhosa da pesquisa.
+- `evelyne` (Bruxa: magia, Nether, golems): deslocada, segura na magia e perdida com gente. Nunca briguenta nem sábia de almanaque.
 - `haruna` (Pescadora: pesca, barcos): serena, poética e contida, saudade da terra natal, frases calmas.
 - `selene` (Deusa da caverna): antiga, solene, enigmática, com ironia fina sobre a pressa dos mortais.
 - `wise_oak` (Carvalho Sábio): árvore falante, amarga com quem corta madeira, chama quem joga de "Ser Mole" (Soft One).

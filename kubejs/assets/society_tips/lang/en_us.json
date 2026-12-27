@@ -32,7 +32,7 @@
 	"society_tips.tip.exotic_trader": "The Trader sells upgrades to Artisan Machines.",
 	"society_tips.tip.almanac": "The Farmer's Almanac has information on all Crops, Farm Animals, and Pets.",
 	"society_tips.tip.quality_preserves": "Some Artisan Machines preserve the quality from ingredients, some don't.",
-	"society_tips.tip.barkeeper": "The Barkeeper sells food at a premium for those too lazy to cook. You know who I'm talking about.",
+	"society_tips.tip.barkeeper": "No time to cook? Call Maria for a meal. It costs more than cooking, but nobody goes hungry on her watch.",
 	"society_tips.tip.slot_machine_prismatic": "Slot Machines may very rarely drop Prismatic Shards when using higher value coins.",
 	"society_tips.tip.golden_egg_one": "Golden Eggs can be mined with Silk Touch to make mayo.",
 	"society_tips.tip.husbandry_deployer": "Farm animals dislike the cold, unfeeling hand of a Deployer.",
@@ -108,6 +108,7 @@
 	"society_tips.tip.villager_friendship_cooldown": "A villager only takes another gift four days after the last one.",
 	"society_tips.tip.villager_friendship_hearts": "At 5 hearts, each villager has a special gift for you.",
 	"society_tips.tip.villager_friendship_profession": "Villagers who share your line of work warm up to you 50% faster.",
+	"society_tips.tip.villager_partner": "Your profession is also your past: one villager shares the trade with you, and the bond. The closer you get, the more it shows.",
 	"society_tips.tip.villager_space": "Stop within 2 blocks of a villager and they make room right away. That includes villagers at their trade or at the helm; they only stay in the middle of a conversation.",
 	"society_tips.tip.villager_doorway": "Villagers walk through doors and gates, but they never stand around in the way.",
 	"society_tips.tip.villager_chat": "Villagers talk in the chat, to each other and to you. More hearts, more stories.",
@@ -132,6 +133,7 @@
 	"society_tips.tip.villager_maria_animals": "Maria spends the day going from one farm animal to the next, with a pat for each. The daily petting is still up to you.",
 	"society_tips.tip.villager_maria_horse": "Now and then Maria sits on a tamed horse to enjoy the view. Stop close by and she hops off to give you room.",
 	"society_tips.tip.villager_leon_counter": "Leon calls it work when he leans by the market or a stove.",
+	"society_tips.tip.villager_leon_grumpy": "Leon is grumpy with everyone at first. Keep showing up, and one day he'll set the good apples aside for you.",
 	"society_tips.tip.villager_aiden_anvil": "Aiden is never far from an anvil or a smithing table.",
 	"society_tips.tip.villager_ace_trees": "Ace works in the shade: look for him near a tree.",
 	"society_tips.tip.villager_maria_berries": "Maria snacks on wild berries all day, and mossberries are her favorite.",
@@ -179,7 +181,7 @@
 	"society_tips.tip.loot_clothes": "Loot chests also hide clothes and accessories, not just hats.",
 	"society_tips.tip.loot_rare_gear": "Tools and armor are rare in chests, but when one shows up it is well enchanted, almost always with Mending.",
 	"society_tips.tip.bounty_board_still": "The papers on the Bounty Board stay put while you read them. Take your time choosing.",
-	"society_tips.tip.bounty_board_lived": "The Bounty Board only asks for what you already grow, raise or make. Knowing a villager also brings contracts to give them a gift.",
+	"society_tips.tip.bounty_board_lived": "The Bounty Board and the villagers' personal orders only ask for what you already grow, raise or make. Knowing a villager also brings contracts to give them a gift.",
 	"society_tips.tip.metal_blocks": "Metal ingots and blocks sell in the Shipping Bin too, from copper to netherite. The price shows on the item itself.",
 	"society_tips.tip.selling_vs_keeping": "Money can't buy everything, but most things give you money..."
 }

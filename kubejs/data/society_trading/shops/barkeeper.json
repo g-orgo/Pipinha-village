@@ -3,9 +3,15 @@
   "name": {
     "translate": "shop.society_trading.barkeeper"
   },
-  "texture": "beachparty:textures/item/honey_cocktail",
+  "texture": "dialog:textures/portraits/shepherd",
   "jei_catalyst": {
-    "id": "brewery:beer_hops"
+    "id": "society:villager",
+    "components": {
+      "minecraft:custom_data": {
+        "type": "shepherd"
+      },
+      "minecraft:custom_model_data": 7
+    }
   },
   "villager_profession": "sandymerchant",
   "selector_weight": 1,

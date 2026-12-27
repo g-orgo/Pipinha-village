@@ -48,8 +48,8 @@
 	},
 	"blacksmith": {
 		"farmer": {
-			"en_us": ["Good tools make good harvests, so bring me your hoe whenever it dulls.", "A farmer's hands need a sharp blade and a sturdy handle. I can help with both."],
-			"pt_br": ["Boas ferramentas fazem boas colheitas, então traga sua enxada sempre que ela cegar.", "Mãos de agricultor precisam de lâmina afiada e cabo firme. Posso ajudar com os dois."],
+			"en_us": ["Bring me your hoe when it dulls, okay? I hate thinking of you out there pushing twice as hard.", "I made a watering can once and tested it on one daisy. She's doing great, thanks for asking!"],
+			"pt_br": ["Traz a enxada quando ela perder o fio, tá? Não gosto de pensar em você fazendo força em dobro.", "Uma vez fiz um regador e testei numa margarida só. Ela está ótima, viu!"],
 			"fr_fr": ["De bons outils font de bonnes récoltes, alors apportez-moi votre houe dès qu'elle s'émousse.", "Les mains d'un fermier ont besoin d'une lame affûtée et d'un manche solide. Je peux aider pour les deux."],
 			"es_es": ["Buenas herramientas dan buenas cosechas, así que tráeme tu azada cuando pierda filo.", "Las manos de un granjero necesitan un filo afilado y un mango firme. Puedo ayudar con ambos."],
 			"ko_kr": ["좋은 도구가 좋은 수확을 만들죠. 호미가 무뎌지면 언제든 가져오세요.", "농부의 손에는 날카로운 날과 튼튼한 자루가 필요합니다. 둘 다 도와드릴 수 있어요."],
@@ -57,8 +57,8 @@
 			"th_th": ["เครื่องมือดีทำให้การเก็บเกี่ยวดี ถ้าจอบของคุณทื่อเมื่อไหร่ เอามาให้ฉันได้เลย", "มือของชาวไร่ต้องใช้ใบมีดคมและด้ามที่แข็งแรง ฉันช่วยได้ทั้งสองอย่าง"]
 		},
 		"rancher": {
-			"en_us": ["Loose animals mean weak fences, and weak fences mean lost sleep. Good iron fixes both.", "Bring me your gate hinges if they squeak. I love that kind of challenge."],
-			"pt_br": ["Animais soltos significam cercas fracas, e cercas fracas significam noites sem dormir. Ferro bom resolve os dois.", "Traga as dobradiças do portão se rangerem. Adoro esse tipo de desafio."],
+			"en_us": ["If a fence breaks, call me. I can hold the gap closed with my arms while you fix it!", "A lamb fell asleep on my boot last week. I stood still until sunset."],
+			"pt_br": ["Se uma cerca quebrar, me chama. Eu fecho o buraco com os braços enquanto você conserta!", "Um cordeirinho dormiu na minha bota semana passada. Fiquei parado até o pôr do sol."],
 			"fr_fr": ["Des animaux échappés signifient des clôtures faibles, et des clôtures faibles font perdre le sommeil. Du bon fer règle les deux.", "Apportez-moi les gonds de votre portail s'ils grincent, j'adore ce genre de défi."],
 			"es_es": ["Animales sueltos significan cercas débiles, y cercas débiles significan noches en vela. El buen hierro arregla las dos cosas.", "Tráeme las bisagras de la puerta si chirrían, me encanta ese tipo de reto."],
 			"ko_kr": ["동물이 빠져나간다는 건 울타리가 약하다는 뜻이고, 그러면 밤잠을 설치게 되죠. 좋은 쇠로 둘 다 해결됩니다.", "경첩이 삐걱거리면 가져오세요. 그런 도전은 언제나 반가워요."],
@@ -66,8 +66,8 @@
 			"th_th": ["สัตว์หลุดออกมาหมายความว่ารั้วอ่อน และรั้วอ่อนทำให้นอนไม่หลับ เหล็กดีแก้ได้ทั้งสองอย่าง", "ถ้าบานพับประตูเอาแต่ส่งเสียงเอี๊ยด เอามาให้ฉันได้เลย ฉันชอบความท้าทายแบบนั้น"]
 		},
 		"fisher": {
-			"en_us": ["A fishing rod is only as good as its hook, and I forge a very good hook.", "Every metal has its own rhythm under the hammer. Fish have one too, if you listen."],
-			"pt_br": ["Uma vara de pesca vale o tanto que o anzol vale, e eu faço anzóis muito bons.", "Cada metal tem seu próprio ritmo sob o martelo. Os peixes também têm, se você prestar atenção."],
+			"en_us": ["I made you some hooks! They're so small I had to hold my breath the whole time.", "Take a warm coat to the water, okay? And tell the fish I said hi!"],
+			"pt_br": ["Fiz uns anzóis para você! São tão pequenos que prendi a respiração o tempo todo.", "Leva um casaco quente para a beira da água, tá? E manda um oi para os peixes!"],
 			"fr_fr": ["Une canne ne vaut que par son hameçon, et je forge de très bons hameçons.", "Chaque métal a son rythme sous le marteau. Les poissons aussi, si on écoute bien."],
 			"es_es": ["Una caña vale lo que vale su anzuelo, y yo fabrico anzuelos muy buenos.", "Cada metal tiene su ritmo bajo el martillo. Los peces también, si sabes escuchar."],
 			"ko_kr": ["낚싯대는 바늘이 좋아야 쓸모가 있죠. 저는 아주 좋은 바늘을 벼립니다.", "망치 아래의 금속마다 저마다의 리듬이 있어요. 잘 들어보면 물고기에게도 리듬이 있죠."],
@@ -75,8 +75,8 @@
 			"th_th": ["คันเบ็ดจะดีแค่ไหนก็ขึ้นอยู่กับเบ็ด และฉันตีเบ็ดได้ดีมาก", "โลหะทุกชนิดมีจังหวะของมันใต้ค้อน ปลาก็มีเหมือนกัน ถ้าตั้งใจฟัง"]
 		},
 		"winemaker": {
-			"en_us": ["Wine needs good barrels, and good barrels need good hoops. Bring me your broken ones.", "Vines grow slowly, but a sharp pruning knife makes the work go faster."],
-			"pt_br": ["Vinho pede bons barris, e bons barris pedem bons aros. Traga os seus quebrados.", "Videiras crescem devagar, mas uma tesoura de poda afiada deixa o trabalho mais rápido."],
+			"en_us": ["I can carry your barrels! Two on each side, so I don't tip over.", "Vines are so patient, holding on with those tiny curls. I made the shears extra gentle."],
+			"pt_br": ["Eu carrego os seus barris! Dois de cada lado, para eu não tombar.", "As videiras são tão pacientes, se segurando naqueles cachinhos. Fiz a tesoura bem delicada."],
 			"fr_fr": ["Le vin a besoin de bons fûts, et les bons fûts ont besoin de bons cerclages. Apportez-moi les cassés.", "Les vignes poussent lentement, mais un sécateur bien aiguisé accélère le travail."],
 			"es_es": ["El vino necesita buenos barriles, y los buenos barriles necesitan buenos aros. Tráeme los rotos.", "Las vides crecen despacio, pero una podadera afilada acelera el trabajo."],
 			"ko_kr": ["와인에는 좋은 통이 필요하고, 좋은 통에는 좋은 테가 필요합니다. 부서진 건 가져오세요.", "포도나무는 천천히 자라지만, 날카로운 전정 가위가 있으면 일이 빨라집니다."],
@@ -84,8 +84,8 @@
 			"th_th": ["ไวน์ต้องใช้ถังดีๆ และถังดีต้องใช้ห่วงดีๆ เอาถังที่พังมาให้ฉันได้เลย", "เถาองุ่นโตช้า แต่กรรไกรตัดแต่งที่คมจะทำให้งานเร็วขึ้น"]
 		},
 		"cook": {
-			"en_us": ["A good cleaver is the cook's best friend. Bring me yours when it needs an edge.", "Heat is a tool like any other. Keep your pans well made and your food will follow."],
-			"pt_br": ["Um bom cutelo é o melhor amigo do cozinheiro. Traga o seu quando precisar de fio.", "O calor é uma ferramenta como qualquer outra. Frigideiras bem feitas fazem a comida render."],
+			"en_us": ["I put a thick handle on your pan so you won't burn your fingers. I burn mine enough for two!", "Whatever you cooked today, the smell reached the forge, and I hummed all morning!"],
+			"pt_br": ["Pus um cabo grosso na sua panela para você não queimar os dedos. Eu já queimo os meus por dois!", "O cheiro do que você cozinhou hoje chegou até a forja, e eu cantarolei a manhã inteira!"],
 			"fr_fr": ["Un bon couperet est le meilleur ami du cuisinier. Apportez le vôtre quand il a besoin d'un fil.", "La chaleur est un outil comme un autre. Des poêles bien faites rendent la cuisine meilleure."],
 			"es_es": ["Un buen cuchillo de carnicero es el mejor amigo del cocinero. Tráeme el tuyo cuando necesite filo.", "El calor es una herramienta como cualquier otra. Sartenes bien hechas hacen buena la comida."],
 			"ko_kr": ["좋은 식칼은 요리사의 가장 좋은 친구죠. 날이 무뎌지면 가져오세요.", "불도 다른 도구와 다를 게 없어요. 좋은 팬을 쓰면 음식도 따라옵니다."],
@@ -236,8 +236,8 @@
 	},
 	"market": {
 		"farmer": {
-			"en_us": ["Every crop has a price, and every price has a story. Yours is looking good this season.", "Come by when the stalls are busy. A good farmer sells well, and I like to see that."],
-			"pt_br": ["Toda colheita tem um preço, e todo preço tem uma história. A sua está com boa cara nesta estação.", "Passe por aqui quando as barracas estiverem cheias. Um bom agricultor vende bem, e gosto de ver isso."],
+			"en_us": ["More turnips. Somewhere, a poet is weeping. It's me. Leave them on the counter.", "You got up at six for this, didn't you? I felt it in my sleep."],
+			"pt_br": ["Mais nabos. Em algum lugar, um poeta chora. Sou eu. Deixa no balcão.", "Você acordou às seis para isso, não foi? Eu senti dormindo."],
 			"fr_fr": ["Chaque récolte a un prix, et chaque prix a une histoire. La vôtre a bonne mine cette saison.", "Passez quand les étals sont animés. Un bon fermier vend bien, et j'aime voir ça."],
 			"es_es": ["Cada cosecha tiene un precio, y cada precio tiene una historia. La tuya pinta muy bien esta temporada.", "Pásate cuando los puestos estén llenos. Un buen granjero vende bien, y me gusta verlo."],
 			"ko_kr": ["모든 작물에는 값이 있고, 모든 값에는 사연이 있죠. 이번 시즌 당신 작물이 좋아 보이네요.", "가판대가 붐빌 때 들르세요. 잘 파는 농부를 보는 건 즐거운 일이에요."],
@@ -245,8 +245,8 @@
 			"th_th": ["ทุกพืชผลมีราคา และทุกราคามีเรื่องราว ผลผลิตของคุณดูดีในฤดูนี้", "แวะมาตอนแผงคึกคัก ชาวไร่ที่ดีขายได้ดี และฉันชอบเห็นแบบนั้น"]
 		},
 		"rancher": {
-			"en_us": ["A fine animal sells itself, but a good story sells it twice. Keep your herd well fed.", "Wool, milk, and meat all find a buyer here. Bring me whatever your animals give."],
-			"pt_br": ["Um bom animal se vende sozinho, mas uma boa história o vende duas vezes. Mantenha o rebanho bem alimentado.", "Lã, leite e carne encontram comprador aqui. Traga o que seus animais derem."],
+			"en_us": ["There's a goose feather in my coffee. I don't know how. I blame your profession.", "Milk, eggs, wool. Your day started hours ago, and mine is still a theory."],
+			"pt_br": ["Tem uma pena de ganso no meu café. Não sei como. Culpo a sua profissão.", "Leite, ovo, lã. O seu dia começou faz horas, e o meu ainda é uma teoria."],
 			"fr_fr": ["Un bel animal se vend tout seul, mais une bonne histoire le vend deux fois. Gardez votre troupeau bien nourri.", "La laine, le lait et la viande trouvent tous preneur ici. Apportez ce que vos animaux donnent."],
 			"es_es": ["Un buen animal se vende solo, pero una buena historia lo vende dos veces. Mantén tu rebaño bien alimentado.", "La lana, la leche y la carne encuentran comprador aquí. Trae lo que den tus animales."],
 			"ko_kr": ["좋은 가축은 저절로 팔리지만, 좋은 이야기는 두 번 팔아줘요. 가축은 잘 먹여 주세요.", "양털, 우유, 고기 모두 여기서 임자를 만나요. 가축이 주는 건 뭐든 가져오세요."],
@@ -254,8 +254,8 @@
 			"th_th": ["สัตว์ดีขายตัวเองได้ แต่เรื่องเล่าดีขายมันได้สองครั้ง เลี้ยงฝูงให้อิ่มเสมอ", "ขนแกะ นม และเนื้อ ที่นี่มีคนซื้อหมด เอาอะไรก็ได้ที่สัตว์ของคุณให้มา"]
 		},
 		"fisher": {
-			"en_us": ["Fresh fish is the quickest sale in the market. Bring me the best of your catch.", "Some people sell fish. Others sell the story of the fish. I prefer the second."],
-			"pt_br": ["Peixe fresco é a venda mais rápida do mercado. Traga o melhor da sua pesca.", "Tem gente que vende peixe. Outros vendem a história do peixe. Eu prefiro a segunda."],
+			"en_us": ["I'll buy it. Just don't open the bag, don't describe the bag, and stand over there.", "The sea is a beautiful metaphor. It should have stayed one."],
+			"pt_br": ["Eu compro. Só não abre o saco, não descreve o saco, e fica ali daquele lado.", "O mar é uma bela metáfora. Devia ter parado por aí."],
 			"fr_fr": ["Le poisson frais est la vente la plus rapide du marché. Apportez le meilleur de votre prise.", "Certains vendent du poisson. D'autres vendent l'histoire du poisson. Je préfère la seconde."],
 			"es_es": ["El pescado fresco es la venta más rápida del mercado. Trae lo mejor de tu pesca.", "Hay quien vende pescado. Otros venden la historia del pescado. Yo prefiero lo segundo."],
 			"ko_kr": ["신선한 생선은 시장에서 가장 빨리 팔리는 물건이에요. 잡은 것 중 가장 좋은 걸 가져오세요.", "생선을 파는 사람은 많아요. 생선 이야기를 파는 사람도 있죠. 저는 후자가 더 좋아요."],
@@ -263,8 +263,8 @@
 			"th_th": ["ปลาสดคือของที่ขายเร็วที่สุดในตลาด เอาปลาที่ดีที่สุดที่จับได้มาให้ฉัน", "มีคนขายปลา และมีคนขายเรื่องราวของปลา ฉันชอบแบบหลังมากกว่า"]
 		},
 		"winemaker": {
-			"en_us": ["A bottle of good wine is a conversation starter. Yours could start a few tonight.", "Customers come for the grapes and stay for the glass. Let us put your vintage on the counter."],
-			"pt_br": ["Uma boa garrafa de vinho puxa conversa. A sua pode puxar várias esta noite.", "Os clientes vêm pelas uvas e ficam pela taça. Vamos colocar sua safra no balcão."],
+			"en_us": ["Finally, someone in this valley with a useful calling. Do you need a taster? I'm free. I'm always free.", "A good red is a novel you can finish in one night. Bring me the sequel."],
+			"pt_br": ["Até que enfim alguém neste vale com uma vocação útil. Precisa de provador? Tenho tempo. Sempre tenho tempo.", "Um bom tinto é um romance que se termina em uma noite. Me traz a continuação."],
 			"fr_fr": ["Une bonne bouteille de vin lance la conversation. La vôtre pourrait en lancer plusieurs ce soir.", "Les clients viennent pour les raisins et restent pour le verre. Mettons votre millésime au comptoir."],
 			"es_es": ["Una buena botella de vino inicia conversaciones. La tuya podría iniciar varias esta noche.", "Los clientes vienen por las uvas y se quedan por la copa. Pongamos tu cosecha en el mostrador."],
 			"ko_kr": ["좋은 와인 한 병은 대화를 시작하게 해요. 당신의 와인은 오늘 밤 여러 대화를 시작할 수 있겠어요.", "손님은 포도를 보러 왔다가 잔에 머물러요. 당신의 빈티지를 카운터에 올려 봐요."],
@@ -272,8 +272,8 @@
 			"th_th": ["ไวน์ดีหนึ่งขวดเป็นจุดเริ่มต้นของบทสนทนา ไวน์ของคุณอาจเริ่มได้หลายบทสนทนาคืนนี้", "ลูกค้ามาเพราะองุ่นและอยู่ต่อเพราะแก้ว เอาไวน์รุ่นของคุณมาวางบนเคาน์เตอร์เถอะ"]
 		},
 		"cook": {
-			"en_us": ["A hot meal sells better than anything in this market. Your cooking deserves a stall.", "Good food travels by word of mouth. I can help you spread the word."],
-			"pt_br": ["Uma refeição quente vende melhor do que qualquer coisa deste mercado. Sua comida merece uma barraca.", "Boa comida se espalha de boca em boca. Posso ajudar você a espalhar a notícia."],
+			"en_us": ["You cook, I eat, someone else washes up. Look at that, a functioning society.", "Your food almost made me open early today. Almost. Let's not exaggerate."],
+			"pt_br": ["Você cozinha, eu como, outra pessoa lava. Olha só, uma sociedade que funciona.", "Sua comida quase me fez abrir mais cedo hoje. Quase. Sem exagero."],
 			"fr_fr": ["Un plat chaud se vend mieux que tout le reste de ce marché. Votre cuisine mérite un étal.", "La bonne cuisine se répand de bouche à oreille. Je peux vous aider à faire passer le mot."],
 			"es_es": ["Una comida caliente vende mejor que cualquier cosa de este mercado. Tu cocina merece un puesto.", "La buena comida se difunde de boca en boca. Puedo ayudarte a correr la voz."],
 			"ko_kr": ["이 시장에서 따뜻한 음식만큼 잘 팔리는 건 없어요. 당신의 요리에는 가판대가 어울려요.", "맛있는 음식은 입소문을 타고 퍼지죠. 소문 내는 걸 제가 도와드릴 수 있어요."],
@@ -284,7 +284,7 @@
 	"shepherd": {
 		"farmer": {
 			"en_us": ["Your crops are growing so nicely! Did you talk to them today? They do love it.", "A field full of green makes me smile. Keep up the good work, friend."],
-			"pt_br": ["Sua plantação está crescendo tão bonita! Você conversou com ela hoje? Elas adoram.", "Um campo cheio de verde me faz sorrir. Continue assim, amigo."],
+			"pt_br": ["Sua plantação está crescendo tão bonita! Você conversou com ela hoje? Elas adoram.", "Um campo cheio de verde me faz sorrir. Continue assim!"],
 			"fr_fr": ["Vos cultures poussent si bien ! Vous leur avez parlé aujourd'hui ? Elles adorent ça.", "Un champ plein de vert me fait sourire. Continuez comme ça, mon ami."],
 			"es_es": ["¡Tus cultivos crecen tan bien! ¿Les hablaste hoy? Les encanta.", "Un campo lleno de verde me saca una sonrisa. Sigue así, amigo."],
 			"ko_kr": ["작물이 정말 잘 자라고 있어요! 오늘 작물에게 말을 걸어 줬나요? 좋아한답니다.", "초록으로 가득한 밭을 보면 웃음이 나요. 계속 그렇게 잘하세요, 친구."],
@@ -377,8 +377,8 @@
 	},
 	"witch": {
 		"farmer": {
-			"en_us": ["Oh, a farmer. The soil listens to you, dear, but only if you whisper.", "Plant something under the moon and see what grows. I always do."],
-			"pt_br": ["Ah, um agricultor. A terra escuta você, querido, mas só se você sussurrar.", "Plante algo sob a lua e veja o que nasce. Eu sempre faço isso."],
+			"en_us": ["You talk to plants too? Good. They never ask what I do on weekends.", "You planted something and it just came up? With no explosion? I should take notes."],
+			"pt_br": ["Você também fala com planta? Que bom. Elas nunca perguntam o que eu faço no fim de semana.", "Você plantou e a planta só nasceu? Sem explosão? Eu devia anotar isso."],
 			"fr_fr": ["Oh, un fermier. La terre vous écoute, mon cher, mais seulement si vous chuchotez.", "Plantez quelque chose sous la lune et voyez ce qui pousse. Je le fais toujours."],
 			"es_es": ["Ay, un granjero. La tierra te escucha, querido, pero solo si susurras.", "Planta algo bajo la luna y mira qué crece. Yo siempre lo hago."],
 			"ko_kr": ["아, 농부시군요. 흙은 속삭이는 목소리에만 귀를 기울여요.", "달빛 아래에 뭔가 심어 보고 무엇이 자라나 지켜보세요. 저는 늘 그렇게 해요."],
@@ -386,8 +386,8 @@
 			"th_th": ["โอ้ ชาวไร่ ดินจะฟังคุณนะที่รัก แต่ต้องกระซิบเท่านั้น", "ลองปลูกอะไรสักอย่างใต้แสงจันทร์แล้วดูว่ามันจะขึ้นอะไร ฉันทำแบบนี้เสมอ"]
 		},
 		"rancher": {
-			"en_us": ["Animals always know more than they let on. Be kind to them and they will tell you things.", "Did you name your flock? Names have power, and mine have plenty of it."],
-			"pt_br": ["Os animais sempre sabem mais do que demonstram. Seja gentil e eles vão lhe contar coisas.", "Você deu nome ao seu rebanho? Nomes têm poder, e os meus têm muito."],
+			"en_us": ["Your animals follow you around. How did you get them to do that? I'm asking for people.", "A cow looked at me for a long time today. I believe it went well."],
+			"pt_br": ["Seus animais andam atrás de você. Como se consegue isso? Pergunto pensando em pessoas.", "Uma vaca me olhou por muito tempo hoje. Acredito que foi bem."],
 			"fr_fr": ["Les animaux en savent toujours plus qu'ils ne le laissent paraître. Soyez gentil, ils vous diront des choses.", "Avez-vous donné un nom à votre troupeau ? Les noms ont du pouvoir, et les miens en ont beaucoup."],
 			"es_es": ["Los animales siempre saben más de lo que dejan ver. Sé amable y te contarán cosas.", "¿Le pusiste nombre a tu rebaño? Los nombres tienen poder, y los míos tienen mucho."],
 			"ko_kr": ["동물은 드러내는 것보다 늘 많이 알고 있어요. 친절하게 대하면 이야기를 들려줄 거예요.", "무리에 이름을 붙여 주셨나요? 이름에는 힘이 있고, 제 것들은 힘이 아주 많답니다."],
@@ -395,8 +395,8 @@
 			"th_th": ["สัตว์รู้มากกว่าที่แสดงออกเสมอ ปฏิบัติดีกับมัน มันจะบอกเรื่องราวให้คุณฟัง", "คุณตั้งชื่อให้ฝูงของคุณหรือยัง ชื่อมีพลัง และชื่อของฉันมีพลังมากมาย"]
 		},
 		"fisher": {
-			"en_us": ["Fishermen always have the most interesting luck. Be careful what you hook, dear.", "The water keeps secrets better than any cauldron. Ask it nicely."],
-			"pt_br": ["Pescadores sempre têm a sorte mais interessante. Cuidado com o que você fisga, querido.", "A água guarda segredos melhor que qualquer caldeirão. Peça com educação."],
+			"en_us": ["You smell like fish. That's an observation. Could you observe it from farther away?", "You sit in silence for hours and people call it a hobby? When I do it, they check my pulse."],
+			"pt_br": ["Você está com cheiro de peixe. É uma observação. Dá para observar isso mais de longe?", "Você passa horas em silêncio e chamam de passatempo? Quando sou eu, conferem o meu pulso."],
 			"fr_fr": ["Les pêcheurs ont toujours la chance la plus intéressante. Faites attention à ce que vous accrochez, mon cher.", "L'eau garde les secrets mieux que n'importe quel chaudron. Demandez-le gentiment."],
 			"es_es": ["Los pescadores siempre tienen la suerte más interesante. Cuidado con lo que enganches, querido.", "El agua guarda secretos mejor que cualquier caldero. Pídelo con amabilidad."],
 			"ko_kr": ["낚시꾼의 행운은 늘 제일 흥미로워요. 무엇을 낚아 올릴지 조심하세요.", "물은 어떤 가마솥보다도 비밀을 잘 지켜요. 정중하게 물어보세요."],
@@ -404,8 +404,8 @@
 			"th_th": ["นักตกปลามักมีโชคที่น่าสนใจที่สุด ระวังด้วยนะว่าจะตกอะไรขึ้นมา", "น้ำเก็บความลับได้ดีกว่าหม้อใดๆ ถามมันดีๆ สิ"]
 		},
 		"winemaker": {
-			"en_us": ["Grapes and a little moonlight make a fine wine, and a finer curse. Be careful with it.", "A cellar is a good place to keep secrets. Yours must be quite full of them."],
-			"pt_br": ["Uvas e um pouco de luar fazem um vinho bom, e uma maldição ainda melhor. Cuidado com ele.", "Uma adega é um bom lugar para guardar segredos. A sua deve estar cheia deles."],
+			"en_us": ["People drink your wine and start talking to each other. That's a stronger potion than any of mine.", "I was invited to a toast once. I brought bread. Nobody had explained."],
+			"pt_br": ["As pessoas tomam o seu vinho e começam a conversar. É uma poção mais forte que qualquer uma das minhas.", "Uma vez me chamaram para um brinde. Fiquei esperando ganhar um chaveiro. Ninguém tinha explicado."],
 			"fr_fr": ["Des raisins et un peu de clair de lune font un bon vin, et une malédiction encore meilleure. Faites attention.", "Une cave est un bon endroit pour garder des secrets. La vôtre doit en être pleine."],
 			"es_es": ["Uvas y un poco de luz de luna hacen buen vino, y una maldición aún mejor. Ten cuidado.", "Una bodega es buen lugar para guardar secretos. La tuya debe estar llena de ellos."],
 			"ko_kr": ["포도와 달빛이 조금 있으면 좋은 와인이 되고, 더 좋은 저주도 됩니다. 조심하세요.", "저장고는 비밀을 간직하기 좋은 곳이죠. 당신의 저장고도 비밀로 가득하겠어요."],
@@ -413,8 +413,8 @@
 			"th_th": ["องุ่นกับแสงจันทร์นิดหน่อยทำไวน์ดีได้ และทำคำสาปที่ดียิ่งกว่า ระวังด้วยนะ", "ห้องใต้ดินเป็นที่เก็บความลับที่ดี ของคุณคงเต็มไปด้วยความลับแน่"]
 		},
 		"cook": {
-			"en_us": ["A cook who stirs with intention makes the best potions. Mind your ladle, dear.", "Everything in a kitchen is a spell if you mean it. Are you meaning it?"],
-			"pt_br": ["Um cozinheiro que mexe com intenção faz as melhores poções. Cuide da concha, querido.", "Tudo numa cozinha é um feitiço se você quiser que seja. Você está querendo?"],
+			"en_us": ["A recipe is just a potion people thank you for. I got the wrong job.", "I tried cooking for a guest once. The guest was a golem. He was very polite about it."],
+			"pt_br": ["Receita é só uma poção que as pessoas agradecem. Errei de profissão.", "Uma vez cozinhei para uma visita. A visita era um golem. Ele foi muito educado."],
 			"fr_fr": ["Un cuisinier qui remue avec intention fait les meilleures potions. Surveillez votre louche, mon cher.", "Tout dans une cuisine est un sortilège si vous le voulez. Le voulez-vous ?"],
 			"es_es": ["Un cocinero que remueve con intención hace las mejores pociones. Cuida el cucharón, querido.", "Todo en una cocina es un hechizo si lo quieres. ¿Lo quieres?"],
 			"ko_kr": ["의도를 담아 젓는 요리사가 최고의 물약을 만들어요. 국자 조심하세요.", "마음을 담으면 주방의 모든 것이 주문이 돼요. 마음을 담고 계신가요?"],

@@ -1,0 +1,30 @@
+{
+	"id": "fisher_romance_fisher_high_1",
+	"title": "fisher, partner of the fisher: romance_fisher_high_1",
+	"description": "dialog.npc.fisher.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.fisher.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.fisher.romance_fisher_high_1"
+				}
+			],
+			"portraits": [
+				{
+					"path": "fisher.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			],
+			"commands": [
+				"openshop @p fisher"
+			]
+		}
+	]
+}

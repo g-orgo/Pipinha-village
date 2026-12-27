@@ -42,6 +42,19 @@ def main():
                 for lang in LANGS:
                     if key not in langs[lang]:
                         errors.append(f"missing {key} in {lang}")
+    partners = re.findall(r'^\t(\w+): \{ npc: "(\w+)", (.*?) \},$', TOWN.read_text(encoding="utf-8"), re.M)
+    if not partners:
+        errors.append("professionPartners table not found")
+    for prof, npc, counts in partners:
+        for level, count in re.findall(r"(\w+): (\d+)", counts):
+            for n in range(int(count)):
+                ids += 1
+                name = f"romance_{prof}_{level}_{n}"
+                if not (DIALOGS / f"{npc}_{name}.json").is_file():
+                    errors.append(f"missing dialog file {npc}_{name}.json")
+                for lang in LANGS:
+                    if f"dialog.npc.{npc}.{name}" not in langs[lang]:
+                        errors.append(f"missing {npc} {name} in {lang}")
     if "wise_oak" in table():
         errors.append("wise_oak must not have profession lines")
     for err in errors[:20]:

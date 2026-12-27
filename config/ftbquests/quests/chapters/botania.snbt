@@ -9,9 +9,26 @@
 	id: "7D5C355F4BB66AE9"
 	images: [ ]
 	order_index: 6
+	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: [
+				"679F77E46148B5D1"
+				"77E2AE3656E32182"
+				"34FCF481CDFD3380"
+				"459BA5CC983CFAB9"
+				"287FFC7E15278504"
+				"28029230D7FD63D6"
+				"7D1394F6356086D0"
+				"23C02B36014CC450"
+				"382DC5EBB8C7C19E"
+				"3E08F21BA8F69499"
+				"318022FDED8803BD"
+				"2F61A7C4D90B3E58"
+				"5A3C91E07D264BF8"
+				"0056C1BBCA79C58A"
+			]
 			id: "5E5E6E09E6C6DF02"
 			rewards: [{
 				id: "2D7DCEB9B6F5F134"

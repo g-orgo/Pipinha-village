@@ -238,25 +238,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["34FCF481CDFD3380"]
-			id: "3385C414574E7FE2"
-			rewards: [{
-				id: "1C7DFC06E92BCF39"
-				item: {
-					count: 1
-					id: "society:prize_machine"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "711C54D5EC14AA77"
-				item: { count: 1, id: "society:prize_ticket" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 0.0d
-		}
-		{
 			dependencies: ["73A85902CE35A43A"]
 			icon: {
 				id: "society:book_of_stars"
@@ -421,7 +402,7 @@
 			}]
 			tasks: [{
 				id: "38DEE59CFD937517"
-				item: { count: 1, id: "minecraft:golden_pickaxe" }
+				item: { count: 1, id: "minecraft:iron_pickaxe" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -496,6 +477,7 @@
 				id: "society:crystal_of_regret_fishing"
 			}
 			id: "681EECD8B1D07F34"
+			optional: true
 			rewards: [{
 				count: 4
 				id: "3A6F2BAF3D1FBCAD"

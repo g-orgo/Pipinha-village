@@ -243,6 +243,10 @@ Once crafted, you can make more of them with a cheaper recipe, so do not be shy 
 Hi there, I'm the &6Shepherd&r, and I'm the one who gets your animals started! I sell &6Animal Feed&r and can hand you crates of some basic farm animals. I also sell clothes that change with the &6season&r, and the winter ones are the coziest! | Oi, eu sou a &6Pastora&r, e sou quem dá o pontapé inicial nos seus animais! Eu vendo &6Ração Animal&r e entrego caixas com alguns animais de fazenda básicos. Também vendo roupas que mudam com a &6estação&r, e as de inverno são as mais quentinhas!
 Look for me near the animals. If there are none around, I'll be by the hay or the &6Feeding Trough&r! | Me procure perto dos bichos. Se não tiver nenhum por aqui, eu fico do lado do feno ou do &6Comedouro&r!
 
+= 7B2AB58CA9C1C19B maria
+Have you eaten yet? Nobody goes hungry on my watch! Call &6Meals&r on your &6Phone&r and I'll send you nearly every dish and drink there is. | Você já comeu? Comigo ninguém passa fome! Ligue para &6Meals&r no seu &6Telefone&r e eu mando quase todo prato e bebida que existe.
+I also sell multiplayer items there, like &6Cameras&r and &6Easels&r. A full belly makes everyone want to play! | Lá eu também vendo itens para multiplayer, como &6Câmeras&r e &6Cavaletes&r. De barriga cheia, todo mundo quer brincar!
+
 = 262E7E71CF6AD26A maria
 Leon sells the seeds at the &6Market&r after your first year, so pop by his stall and say hello from me. | O Leon vende as sementes no &6Mercado&r depois do seu primeiro ano, então passe no balcão dele e manda um oi meu.
 You'll need to find a &dPrismatic Shard&r deep in the Skull Cavern to craft their workstation, and it is no Sunday stroll, trust me. | Você vai precisar achar um &dPrismatic Shard&r lá no fundo da Caverna do Crânio para fabricar a bancada dele, e não é passeio de domingo, acredite.

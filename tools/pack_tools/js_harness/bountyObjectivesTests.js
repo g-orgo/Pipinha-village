@@ -29,7 +29,7 @@ global.weeklyDemandOpenTrade = function () { return 'rancher'; };
 global.weeklyDemandDecree = function () { return DEMAND; };
 Item = {
   exists: function () { return true; },
-  of: function (id) { return { getItem: function () { return id; }, hasTag: function () { return FISHES.indexOf(id) >= 0; } }; },
+  of: function (id) { return { getItem: function () { return id; }, getHoverName: function () { return id; }, hasTag: function () { return FISHES.indexOf(id) >= 0; } }; },
 };
 var Ingredient = { of: function (tag) { return { itemIds: DATA.tags[tag.substring(1)] || [] }; } };
 var BlockEvents = { rightClicked: function (id, fn) { HANDLERS.push(fn); } };

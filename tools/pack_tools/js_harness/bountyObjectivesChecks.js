@@ -62,3 +62,49 @@ global.advanceGiftBounties(real, 'banker');
 check('gift to another villager does not count', first.done === 0);
 global.advanceGiftBounties(real, 'shepherd');
 check('one gift completes one contract', first.done === 1 && first.alerts === 1 && second.done === 0);
+
+// Personal orders of the villagers (townOrders.js), with the same stats, pools and sale values.
+var TIER = { rancher: 1 };
+global.professionIds = ['farmer', 'rancher', 'fisher', 'winemaker', 'cook'];
+global.talentTier = function (player, id) { return TIER[id] || 0; };
+global.trades = { has: function (id) { return DATA.values[id] !== undefined; }, get: function (id) { return { value: DATA.values[id] }; } };
+global.formatPrice = String;
+function orderer(stats, order) {
+  var p = makeTester(stats, '');
+  if (order) p.persistentData.put('pipinhaTownOrder', Probe.snbt('{npc:"carpenter",item:"' + order + '",count:9,pay:446}'));
+  p.isFake = p.isCrouching = function () { return false; };
+  p.bar = [];
+  p.tell = nop;
+  p.setStatusMessage = function (m) { p.bar.push(m); };
+  return p;
+}
+function orderOf(p) { return p.persistentData.contains('pipinhaTownOrder') ? p.persistentData.getCompound('pipinhaTownOrder') : null; }
+function rolls(list) { Math.random = function () { return list.length ? list.shift() : 0; }; }
+// Every good the villager may ask the player for, over the whole range of the draw.
+function asked(stats) {
+  var found = {}, i, p, order;
+  for (i = 0; i < 100; i++) {
+    p = orderer(stats);
+    rolls([0, 0, i / 100]);
+    if (global.townOrderOffer(p, 'carpenter', 20)) { order = orderOf(p); found[String(order.getString('item'))] = order.getInt('pay') / order.getInt('count') / DATA.values[String(order.getString('item'))]; }
+  }
+  return found;
+}
+var goods = asked(DATA.save);
+OUT.push('     real save, rancher orders: ' + JSON.stringify(goods));
+check('orders: only what the rancher of the save lives', Object.keys(goods).length > 0 && Object.keys(goods).every(function (id) { return global.bountyMade(real, id); }));
+check('orders: goods a shop may sell pay under 1.15x', Object.keys(goods).every(function (id) { return goods[id] < 1.15; }));
+goods = asked({ crafted: { 'meadow:grain_cheese_slice': 1 }, picked_up: { 'society:milk': 1 } });
+check('orders: demand goods come first, at 1.5x', Object.keys(goods).join() === 'meadow:grain_cheese_slice' && Math.abs(goods['meadow:grain_cheese_slice'] - 1.5) < 0.01);
+goods = asked({ crafted: { 'society:flamingo_mayonnaise': 1 }, picked_up: {} });
+check('orders: a demand good above the tier only comes as another good of the trade', goods['society:flamingo_mayonnaise'] < 1.15);
+check('orders: nothing made, no order', Object.keys(asked({ crafted: {}, picked_up: {} })).length === 0);
+var old = orderer(DATA.save, 'meadow:grain_cheese_slice');
+check('open order of the save: the click does not remind and drops it', global.townOrderClick(old, {}, 'carpenter', {}, null, 20) === false && old.bar.length === 0 && !orderOf(old));
+rolls([0, 0, 0]);
+check('and a new order may come in the same chat', global.townOrderOffer(old, 'carpenter', 20) && global.bountyMade(old, String(orderOf(old).getString('item'))));
+old = orderer(DATA.save, 'meadow:grain_cheese_slice');
+rolls([0.99]);
+check('another villager of the trade also frees it', !global.townOrderOffer(old, 'shepherd', 20) && !orderOf(old));
+var kept = orderer(DATA.save, 'society:milk');
+check('order for something lived stays and reminds', global.townOrderClick(kept, {}, 'carpenter', {}, null, 20) === false && kept.bar.length === 1 && orderOf(kept) !== null);

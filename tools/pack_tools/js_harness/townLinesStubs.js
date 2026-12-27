@@ -18,5 +18,13 @@ global.hasProfession = function (player, id) { return player.profs.indexOf(id) >
 var __rolls = [];
 Math.random = function () { return __rolls.length ? __rolls.shift() : 0.5; };
 function makePlayer(profs, fake) {
-	return { profs: profs, isFake: function () { return !!fake; } };
+	var data = {};
+	return {
+		profs: profs, username: "Tester", isFake: function () { return !!fake; },
+		persistentData: {
+			getString: function (k) { return data[k] || ""; },
+			putString: function (k, v) { data[k] = v; },
+			remove: function (k) { delete data[k]; }
+		}
+	};
 }

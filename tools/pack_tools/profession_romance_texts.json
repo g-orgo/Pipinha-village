@@ -1,0 +1,170 @@
+{
+  "rancher": {
+    "npc": "shepherd",
+    "start": [
+      ["@i! You signed as a rancher! So it came back to you? The barn, the two of us, all of it? No rush. The herd never forgot you, and neither did I.", "@i! Você assinou o contrato de Rancheiro! Então voltou? O curral, a gente, tudo? Sem pressa. O rebanho nunca esqueceu você, e eu também não."]
+    ],
+    "low": [
+      ["I did the milking, so the feed is yours. That's how we always split it. You'll remember.", "Eu tirei o leite, então a ração é com você. A gente sempre dividiu assim. Você vai lembrar."],
+      ["You used to hum to the calves. They still wait for it by the fence. Me too, a little.", "Você cantarolava para os bezerros. Eles ainda esperam na cerca. Eu também, um pouquinho."],
+      ["Did you eat? You always fed everyone in the barn and forgot yourself. That part didn't change.", "Já comeu? Você sempre alimentava o curral inteiro e esquecia de si. Isso não mudou."],
+      ["We don't have to hurry, you and me. A scared lamb comes back at its own pace.", "Você e eu não precisamos correr. Cordeiro assustado volta no tempo dele."]
+    ],
+    "mid": [
+      ["You left the gate for me and I left the brushing for you. See? We're a pair again!", "Você deixou a porteira para mim e eu deixei a escovação para você. Viu? Já somos uma dupla de novo!"],
+      ["I saved you the warm spot by the hay. The sheep complained. I told them you come first.", "Guardei para você o cantinho quente do feno. As ovelhas reclamaram. Falei que você vem primeiro."],
+      ["The hens go quiet when you walk in. I think they noticed that I do too.", "As galinhas se calam quando você entra. Acho que elas repararam que eu também."],
+      ["I knitted you a sweater. One sleeve is longer. That one's for holding my hand in the cold.", "Tricotei um suéter para você. Uma manga ficou maior. Essa é para segurar minha mão no frio."]
+    ],
+    "high": [
+      ["Good morning, love! The herd is fed, the milk is in, and I've been watching the road for you.", "Bom dia, amor! O rebanho comeu, o leite está guardado e eu fiquei de olho na estrada esperando você."],
+      ["Whatever you don't finish today, I finish. Whatever I don't, you do. I love us for that.", "O que você não terminar hoje, eu termino. O que eu não terminar, você termina. Amo a gente por isso."],
+      ["You lost your memory and still came back to this barn, and to me. Animals call that home.", "Você perdeu a memória e mesmo assim voltou para este curral, e para mim. Os bichos chamam isso de casa."],
+      ["Stay a minute. The lambs are asleep, the sky is pretty, and I want my kiss before the evening round.", "Fica um minutinho. Os cordeiros dormiram, o céu está bonito e eu quero meu beijo antes da ronda da tarde."]
+    ]
+  },
+  "farmer": {
+    "npc": "shepherd",
+    "start": [
+      ["@i! You signed as a farmer! Then you remember? Your field, my herd, one fence between us and a gate always open? Take your time. I kept the gate open.", "@i! Você assinou o contrato de Fazendeiro! Então lembrou? A sua lavoura, o meu rebanho, uma cerca no meio e a porteira sempre aberta? Sem pressa. Eu deixei a porteira aberta."]
+    ],
+    "low": [
+      ["You grow it, they eat it, and they give the soil something back. We planned that together, you know.", "Você planta, eles comem e devolvem para a terra. A gente planejou isso junto, sabia?"],
+      ["I kept your rows clear of goats while you were gone. Mostly. There was one goat.", "Mantive as cabras longe dos seus canteiros enquanto você não estava. Quase todas. Teve uma."],
+      ["I'd water for you, but I drown every plant I love. You used to laugh at that. You still can!", "Eu regaria para você, mas afogo toda planta que amo. Você ria disso. Ainda pode rir!"],
+      ["Did you eat? You used to come in from the field at dusk and I'd have soup ready. The pot still knows you.", "Já comeu? Você voltava da lavoura no fim da tarde e eu tinha sopa pronta. A panela ainda conhece você."]
+    ],
+    "mid": [
+      ["You didn't get to the feeding, so I did it. Tomorrow I'll forget something and it'll be your turn!", "Você não chegou a tratar dos bichos, então eu tratei. Amanhã eu esqueço alguma coisa e é a sua vez!"],
+      ["The cows know the sound of your hoe. They look up. All right, I look up first.", "As vacas conhecem o barulho da sua enxada. Elas levantam a cabeça. Tá bom, eu levanto primeiro."],
+      ["No flowers, please, I'd sneeze all day. Bring me a berry from your field and sit with me.", "Flor não, por favor, eu ia espirrar o dia todo. Traz uma frutinha da sua lavoura e senta aqui comigo."],
+      ["You have dirt on your cheek. Hold still. There. I may have taken longer than I needed to.", "Tem terra na sua bochecha. Não se mexe. Pronto. Talvez eu tenha demorado mais do que precisava."]
+    ],
+    "high": [
+      ["There you are, love! The herd is in, so I'm all yours. Show me what came up today.", "Aí está você, amor! O rebanho já entrou, então sou toda sua. Me mostra o que brotou hoje."],
+      ["What you leave undone I pick up, and what I leave you pick up. That's my favorite thing about us.", "O que você deixa de fazer eu faço, e o que eu deixo você faz. É o que eu mais gosto na gente."],
+      ["The lambs nap in the shade of your rows. I'd like to do the same, if you have room beside you.", "Os cordeiros cochilam na sombra dos seus canteiros. Eu queria fazer o mesmo, se tiver lugar do seu lado."],
+      ["I love you more than a warm barn in winter. And you know how I feel about a warm barn!", "Eu te amo mais do que curral quentinho no inverno. E você sabe o que eu acho de curral quentinho!"]
+    ]
+  },
+  "fisher": {
+    "npc": "fisher",
+    "start": [
+      ["You signed as a fisher, @i. So the water kept that part of you. I was ashore the day you fell. I have listened for you ever since.", "Você assinou o contrato de Pescador, @i. Então a água guardou essa parte. Eu estava em terra no dia da sua queda. Desde então, escuto esperando você."]
+    ],
+    "low": [
+      ["We used to fish side by side and say nothing. I miss that silence. This one is close.", "A gente pescava lado a lado sem dizer nada. Sinto falta daquele silêncio. Este já se parece."],
+      ["Your hands remember the knot. The rest can come with the tide.", "Suas mãos lembram do nó. O resto pode vir com a maré."],
+      ["I kept your old hook. It is in my pocket. No, you do not have to ask why.", "Guardei seu anzol antigo. Está no meu bolso. Não, não precisa perguntar por quê."],
+      ["You cast, I watch the wind. It was always so. I am in no hurry.", "Você lança a linha, eu olho o vento. Sempre foi assim. Não tenho pressa."]
+    ],
+    "mid": [
+      ["I mended the net you left. You sharpened the hooks I forgot. Two tides, one shore.", "Remendei a rede que você deixou. Você afiou os anzóis que eu esqueci. Duas marés, uma praia."],
+      ["There is a word in my language for the one who shares your boat. I will teach it to you soon.", "Na minha língua há uma palavra para quem divide o barco com a gente. Logo eu ensino a você."],
+      ["The fish were not biting. I stayed anyway. I thought you might come.", "Os peixes não estavam mordendo. Fiquei assim mesmo. Achei que você viria."],
+      ["Sit closer. The wind is cold and my coat is wide.", "Senta mais perto. O vento está frio e meu casaco é largo."]
+    ],
+    "high": [
+      ["My love. The word I promised is that one. It sounds better near the water.", "Meu amor. A palavra que eu prometi é essa. Perto da água ela soa melhor."],
+      ["I missed my homeland every night. Now some nights I forget, because you are here.", "Toda noite eu sentia saudade da minha terra. Agora, em algumas noites, eu esqueço, porque você está aqui."],
+      ["Two lines in the lake. Your shoulder against my own. Let the fish go free.", "Duas linhas no lago. Seu ombro contra o meu. Que os peixes fiquem livres."],
+      ["When you are on the water, I hold the helm. When you are tired, I hold you.", "Quando você está na água, eu seguro o leme. Quando o cansaço vem, eu seguro você."]
+    ]
+  },
+  "winemaker": {
+    "npc": "carpenter",
+    "start": [
+      ["You signed for the winery, @i. So you remember. I build the barrels, you fill them, and at night we open one. I had the boat ready for you. The rest I didn't know how to say.", "Você assinou pela vinícola, @i. Então lembrou. Eu faço os barris, você enche, e de noite a gente abre um. Deixei o barco pronto para você. O resto eu não sabia como dizer."]
+    ],
+    "low": [
+      ["Cut some oak today. It smelled like our first barrel. That one leaked, by the way.", "Cortei carvalho hoje. Tinha o cheiro do nosso primeiro barril. Aquele vazava, aliás."],
+      ["You used to pick the grapes and I'd carry the crates. I can still carry the crates.", "Você colhia as uvas e eu carregava os caixotes. Ainda posso carregar os caixotes."],
+      ["No need to force the memory. Good wine sits in the dark a while too.", "Não precisa forçar a memória. Vinho bom também passa um tempo no escuro."],
+      ["I kept your cup on the shelf. The crooked one. The shelf, not the cup.", "Guardei seu copo na prateleira. A torta. A prateleira, não o copo."]
+    ],
+    "mid": [
+      ["You skipped the lids, so I fitted them. I skipped lunch, so you owe me one. Fair deal.", "Você deixou as tampas, então eu encaixei. Eu deixei o almoço, então você me deve um. Troca justa."],
+      ["Found wild berries up the trail. Saved half for your press. Ate the other half thinking of you.", "Achei frutinhas silvestres na trilha. Guardei metade para a sua prensa. Comi a outra pensando em você."],
+      ["I carved our initials under a barrel. Nobody will see it. I like knowing it's there.", "Entalhei nossas iniciais embaixo de um barril. Ninguém vai ver. Gosto de saber que está lá."],
+      ["It's quiet out in the woods. Used to be my favorite kind of quiet. Now I like the one with you in it.", "O mato é quieto. Era meu silêncio preferido. Agora prefiro aquele que tem você junto."]
+    ],
+    "high": [
+      ["Hey, love. Barrels are done early. I hurried so I could sit on the porch with you.", "Oi, amor. Os barris ficaram prontos cedo. Me apressei para sentar na varanda com você."],
+      ["I can build any house in this valley. The only one I want to go back to is wherever you are.", "Eu construo qualquer casa deste vale. Só quero voltar para aquela em que você estiver."],
+      ["Open the good bottle tonight? The fox can have the crickets, I get you and the stars.", "Abre a garrafa boa hoje? A raposa fica com os grilos, eu fico com você e as estrelas."],
+      ["I love you. Said it to a pine first, for practice. The pine took it well.", "Eu te amo. Falei antes para um pinheiro, de treino. O pinheiro reagiu bem."]
+    ]
+  },
+  "cook": {
+    "npc": "trader",
+    "start": [
+      ["@i! You signed as a cook! You remember! I bring the spices, you make the magic, and we eat it together! I told everyone on the road you'd be back! I was only scared most of the time!", "@i! Você assinou o contrato de Cozinheiro! Lembrou! Eu trago os temperos, você faz a mágica e a gente come junto! Falei para a estrada inteira que você ia voltar! Só fiquei com medo quase o tempo todo!"]
+    ],
+    "low": [
+      ["Road rule number one: whoever finds the pepper sits next to the cook! We wrote that one together!", "Regra número um da estrada: quem acha a pimenta senta do lado de quem cozinha! A gente inventou essa junto!"],
+      ["I once crossed three towns for your soup! There was a spider on the way! I still crossed!", "Uma vez atravessei três cidades pela sua sopa! Tinha uma aranha no caminho! Atravessei mesmo assim!"],
+      ["I kept your old spoon! Folks offered me a mule for it! A mule! I said no!", "Guardei a sua colher antiga! Me ofereceram uma mula por ela! Uma mula! Eu disse não!"],
+      ["If it doesn't all come back, no problem! I'll tell you our story! I'm braver in my version!", "Se não voltar tudo, sem problema! Eu conto a nossa história! Na minha versão eu sou mais corajoso!"]
+    ],
+    "mid": [
+      ["You cook, I wash up! You forget the salt, I trade for salt! What a team we are!", "Você cozinha, eu lavo! Você esquece o sal, eu troco alguma coisa por sal! Que dupla a gente é!"],
+      ["Dance with me while the pot simmers! Nobody else here dances, and nobody else is you!", "Dança comigo enquanto a panela ferve! Ninguém mais dança por aqui, e ninguém mais é você!"],
+      ["A fellow offered me gold for your recipe! I said it's worth more than gold! Then I hid, he was very tall!", "Um sujeito me ofereceu ouro pela sua receita! Falei que vale mais que ouro! Depois me escondi, ele era muito alto!"],
+      ["I saved you the good saffron! I never save the good anything! You see what you do to me?", "Guardei o açafrão bom para você! Eu nunca guardo nada bom! Viu o que você faz comigo?"]
+    ],
+    "high": [
+      ["My love! I smelled your kitchen from the road and I ran! Me! Running! For once, toward something!", "Meu amor! Senti o cheiro da sua cozinha lá da estrada e corri! Eu! Correndo! E desta vez não era fugindo!"],
+      ["I've traded for everything there is! You're the one thing I'd never put on the table!", "Já troquei de tudo nesta vida! Você é a única coisa que eu nunca botaria na mesa!"],
+      ["Everyone thinks I stop here for business! I stop here for breakfast with you!", "Todo mundo acha que eu paro aqui por negócio! Eu paro aqui pelo café da manhã com você!"],
+      ["Truth? No tall tale? I was afraid you wouldn't remember me. I love you! There, the bravest thing I ever did!", "A verdade? Sem causo? Tive medo de você não se lembrar de mim. Eu te amo! Pronto, a coisa mais corajosa que já fiz!"]
+    ]
+  },
+  "blacksmith": {
+    "npc": "blacksmith",
+    "start": [
+      ["@i! You signed for the forge! You remember our anvil? You at the hammer, me at the bellows? Sorry, I'm crying on your contract. Happy crying!", "@i! Você assinou pela forja! Lembrou da nossa bigorna? Você no martelo, eu no fole? Desculpa, estou chorando no seu contrato. É de alegria!"]
+    ],
+    "low": [
+      ["I kept your side of the forge clean. And your apron. And your mug. I kept everything, sorry.", "Mantive o seu lado da forja limpo. E o seu avental. E a sua caneca. Guardei tudo, desculpa."],
+      ["You do the fine work and I do the heavy lifting. That's how we always did it, if you want it back.", "Você faz o trabalho fino e eu levanto o pesado. Sempre foi assim, se você quiser de volta."],
+      ["Did you eat? I made hazelnut coffee for two. My hands never learned to make it for one.", "Você já comeu? Fiz café de avelã para dois. Minha mão nunca aprendeu a fazer para um só."],
+      ["There's no hurry to remember me. I'm easy to spot. I'll be right here blocking the light!", "Não tem pressa de lembrar de mim. Eu sou fácil de achar. Vou estar aqui, tapando a luz!"]
+    ],
+    "mid": [
+      ["You left the coal, so I hauled it. I left the tiny rivets, please do them. My fingers are too big!", "Você deixou o carvão, então eu carreguei. Eu deixei os rebites pequenos, faz para mim? Meu dedo não cabe!"],
+      ["I put lavender next to your hammer. It's from me. In case that wasn't clear!", "Botei lavanda do lado do seu martelo. Fui eu. Caso não tenha ficado claro!"],
+      ["A butterfly landed on your anvil today. I stopped the whole forge for it. You'd have done the same.", "Uma borboleta pousou na sua bigorna hoje. Parei a forja inteira por ela. Você teria feito igual."],
+      ["I made you gloves. I held your hand to get the size. All right, I already knew the size.", "Fiz luvas para você. Segurei sua mão para tirar a medida. Tá, eu já sabia a medida."]
+    ],
+    "high": [
+      ["Good morning, my love! I lit the forge early so it'd be warm when you got here!", "Bom dia, meu amor! Acendi a forja cedo para estar quentinha quando você chegasse!"],
+      ["I'm always scared of breaking things. Never when I hug you. You just fit.", "Eu vivo com medo de quebrar as coisas. Menos quando abraço você. Você encaixa direitinho."],
+      ["What you start, I finish. What I start, you make beautiful. I love you, you know that?", "O que você começa, eu termino. O que eu começo, você deixa bonito. Eu te amo, sabia?"],
+      ["I made two rings from the same bar of iron. No rush at all. I just like that they match.", "Fiz dois anéis da mesma barra de ferro. Sem pressa nenhuma. Só gosto que eles combinam."]
+    ]
+  },
+  "scavenger": {
+    "npc": "fisher",
+    "start": [
+      ["You signed as a scavenger, @i. So you remember. You went into the ruins, I kept the boat close. I was ashore the day you fell. I will not be far again.", "Você assinou o contrato de Catador, @i. Então lembrou. Você entrava nas ruínas, eu deixava o barco por perto. Eu estava em terra no dia da sua queda. Não fico longe outra vez."]
+    ],
+    "low": [
+      ["You always brought me one thing from each trip. A button. A shell. I have them all.", "Você sempre me trazia uma coisa de cada viagem. Um botão. Uma concha. Tenho todas."],
+      ["The ruins have your footprints. I have your songs. We can compare, one day.", "As ruínas têm as suas pegadas. Eu tenho as suas canções. Um dia a gente compara."],
+      ["The tide also brings lost things back. It does not explain them.", "A maré também traz de volta o que se perdeu. Ela não explica."],
+      ["Go and look. I will watch the wind. That was our agreement.", "Vai procurar. Eu olho o vento. Esse era o nosso trato."]
+    ],
+    "mid": [
+      ["You left the maps, so I dried them. I left the lamp, and you filled it. We are learning again.", "Você deixou os mapas, então eu sequei. Eu deixei a lamparina, e você encheu. Estamos aprendendo de novo."],
+      ["I counted the hours of your last trip. I do not usually count.", "Contei as horas da sua última viagem. Eu não costumo contar."],
+      ["Old chests, old rust. Then your steps on the deck. My favorite find.", "Baús velhos, ferrugem velha. Depois, seus passos no convés. Meu achado preferido."],
+      ["Leave the bag there. Sit. Tell me what the ruins sounded like.", "Deixa a bolsa aí. Senta. Me conta que som as ruínas tinham."]
+    ],
+    "high": [
+      ["My love. You bring home treasure and look surprised when I only look at you.", "Meu amor. Você traz tesouros para casa e estranha quando eu só olho para você."],
+      ["I lost a homeland. You lost a memory. What we found is enough for two.", "Eu perdi uma terra. Você perdeu uma memória. O que encontramos basta para você e para mim."],
+      ["Every island has a chest. Only one has my lamp lit for you.", "Toda ilha tem um baú. Só uma tem a minha lamparina acesa para você."],
+      ["Come back late, come back empty. Only come back. I will be singing at the helm.", "Volte tarde, volte de mãos vazias. Só volte. Vou estar cantando no leme."]
+    ]
+  }
+}

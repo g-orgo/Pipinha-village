@@ -19,7 +19,8 @@
 			size: 2.0d
 			tasks: [{
 				id: "16B7C4A36BCE5EC0"
-				type: "checkmark"
+				stage: "profession_chosen"
+				type: "gamestage"
 			}]
 			x: -1.5d
 			y: 0.0d

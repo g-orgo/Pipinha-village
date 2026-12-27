@@ -56,6 +56,11 @@
 	]
 	quest.003782D1F1A74349.quest_subtitle: "{ftbquests.chapter.iv__prismatic_farming.quest3782D1F1A74349.subtitle}"
 	quest.0056C1BBCA79C58A.quest_desc: [
+		"{image:dialog:textures/portraits/banker.png width:64 height:64 align:left}"
+		"&6&lCaroline&r"
+		""
+		"{ftbquests.chapter.profissoes.questC99D677431A0387C.voice}"
+		""
 		"{ftbquests.chapter.profissoes.questC99D677431A0387C.description1}"
 		""
 		"{ftbquests.chapter.profissoes.questC99D677431A0387C.description2}"
@@ -765,6 +770,8 @@
 		""
 		"{ftbquests.chapter.getting_started.quest1A4FD076999BF29F.description3}"
 		"{ftbquests.chapter.getting_started.quest1A4FD076999BF29F.description4}"
+		""
+		"{ftbquests.chapter.getting_started.quest1A4FD076999BF29F.description5}"
 	]
 	quest.1A4FD076999BF29F.title: "{ftbquests.chapter.getting_started.quest1A4FD076999BF29F.title}"
 	quest.1A81A877A381DB97.quest_desc: [
@@ -1327,6 +1334,9 @@
 	quest.2B46C775C4DFF807.quest_subtitle: "{ftbquests.chapter.guias_pipinha.quest2B46C775C4DFF807.subtitle}"
 	quest.2B46C775C4DFF807.title: "{ftbquests.chapter.guias_pipinha.quest2B46C775C4DFF807.title}"
 	quest.2B6877708A709B5C.quest_desc: [
+		"{image:dialog:textures/portraits/shepherd.png width:64 height:64 align:left}"
+		"&6&lMaria&r"
+		""
 		"{ftbquests.chapter.welcome.quest2B6877708A709B5C.description1}"
 		""
 		"{ftbquests.chapter.welcome.quest2B6877708A709B5C.description2}"
@@ -1334,6 +1344,8 @@
 		"{ftbquests.chapter.welcome.quest2B6877708A709B5C.description3}"
 		""
 		"{ftbquests.chapter.welcome.quest2B6877708A709B5C.description4}"
+		""
+		"{ftbquests.chapter.welcome.quest2B6877708A709B5C.description5}"
 	]
 	quest.2B6877708A709B5C.quest_subtitle: "{ftbquests.chapter.welcome.quest2B6877708A709B5C.subtitle}"
 	quest.2B6877708A709B5C.title: "{ftbquests.chapter.welcome.quest2B6877708A709B5C.title}"
@@ -1518,17 +1530,6 @@
 		"{ftbquests.chapter.villagers.quest33338792EF0994BD.description2}"
 	]
 	quest.33338792EF0994BD.title: "{ftbquests.chapter.villagers.quest33338792EF0994BD.title}"
-	quest.3385C414574E7FE2.quest_desc: [
-		"{image:dialog:textures/portraits/trader.png width:64 height:64 align:left}"
-		"&6&lCarlos&r"
-		""
-		"{ftbquests.chapter.getting_started.quest3385C414574E7FE2.description1}"
-		""
-		"{ftbquests.chapter.getting_started.quest3385C414574E7FE2.description2}"
-		""
-		"{ftbquests.chapter.getting_started.quest3385C414574E7FE2.description3}"
-	]
-	quest.3385C414574E7FE2.title: "{ftbquests.chapter.getting_started.quest3385C414574E7FE2.title}"
 	quest.33B78DFDDC041570.quest_desc: [
 		"{image:dialog:textures/portraits/witch.png width:64 height:64 align:left}"
 		"&6&lEvelyne&r"
@@ -1691,7 +1692,14 @@
 		"{ftbquests.chapter.getting_started.quest382DC5EBB8C7C19E.description3}"
 	]
 	quest.382DC5EBB8C7C19E.title: "{ftbquests.chapter.getting_started.quest382DC5EBB8C7C19E.title}"
-	quest.3862A7D1A471A215.quest_desc: ["{ftbquests.chapter.getting_started.quest3862A7D1A471A215.description1}"]
+	quest.3862A7D1A471A215.quest_desc: [
+		"{image:dialog:textures/portraits/carpenter.png width:64 height:64 align:left}"
+		"&6&lAce&r"
+		""
+		"{ftbquests.chapter.getting_started.quest3862A7D1A471A215.voice}"
+		""
+		"{ftbquests.chapter.getting_started.quest3862A7D1A471A215.description1}"
+	]
 	quest.3862A7D1A471A215.title: "{ftbquests.chapter.getting_started.quest3862A7D1A471A215.title}"
 	quest.3889A9F0A1CF45FF.title: "{ftbquests.chapter.boiler_room.quest3889A9F0A1CF45FF.title}"
 	quest.388B7AC34F183492.quest_desc: [
@@ -2073,6 +2081,9 @@
 		"{ftbquests.chapter.iv__prismatic_farming.quest42B424793E1E91D3.description2}"
 	]
 	quest.42BBE95A6DE1DD19.quest_desc: [
+		"{image:dialog:textures/portraits/market.png width:64 height:64 align:left}"
+		"&6&lLeon&r"
+		""
 		"{ftbquests.chapter.welcome.quest42BBE95A6DE1DD19.description1}"
 		""
 		"{ftbquests.chapter.welcome.quest42BBE95A6DE1DD19.description2}"
@@ -4129,6 +4140,11 @@
 	]
 	quest.7A5974D470C5AA9C.title: "{ftbquests.chapter.armor_weapons__tools.quest7A5974D470C5AA9C.title}"
 	quest.7A7B131D229E5279.quest_desc: [
+		"{image:dialog:textures/portraits/shepherd.png width:64 height:64 align:left}"
+		"&6&lMaria&r"
+		""
+		"{ftbquests.chapter.welcome.quest7A7B131D229E5279.voice}"
+		""
 		"{ftbquests.chapter.welcome.quest7A7B131D229E5279.description1}"
 		""
 		"{ftbquests.chapter.welcome.quest7A7B131D229E5279.description2}"
@@ -4154,10 +4170,12 @@
 	]
 	quest.7B26713E5E4E25CB.title: "{ftbquests.chapter.iv__prismatic_farming.quest7B26713E5E4E25CB.title}"
 	quest.7B2AB58CA9C1C19B.quest_desc: [
-		"{image:dialog:textures/portraits/market.png width:64 height:64 align:left}"
-		"&6&lLeon&r"
+		"{image:dialog:textures/portraits/shepherd.png width:64 height:64 align:left}"
+		"&6&lMaria&r"
 		""
 		"{ftbquests.chapter.villagers.quest7B2AB58CA9C1C19B.description1}"
+		""
+		"{ftbquests.chapter.villagers.quest7B2AB58CA9C1C19B.description2}"
 	]
 	quest.7B2AB58CA9C1C19B.title: "{ftbquests.chapter.villagers.quest7B2AB58CA9C1C19B.title}"
 	quest.7B2EB2B56F155E49.quest_desc: [
@@ -6015,6 +6033,114 @@
 	quest.4A05E7D92B6C18F3.quest_subtitle: "{ftbquests.chapter.welcome.quest4A05E7D92B6C18F3.subtitle}"
 	quest.4A05E7D92B6C18F3.title: "{ftbquests.chapter.welcome.quest4A05E7D92B6C18F3.title}"
 	task.58D13F7AC640E92B.title: "{ftbquests.chapter.welcome.quest4A05E7D92B6C18F3.task.58D13F7AC640E92B.title}"
+	quest.120280F520EC62E2.quest_desc: [
+		"{image:dialog:textures/portraits/carpenter.png width:64 height:64 align:left}"
+		"&6&lAce&r"
+		""
+		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description1}"
+		""
+		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description2}"
+		""
+		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description3}"
+		""
+		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description4}"
+	]
+	quest.120280F520EC62E2.quest_subtitle: "{ftbquests.chapter.welcome.quest120280F520EC62E2.subtitle}"
+	quest.120280F520EC62E2.title: "{ftbquests.chapter.welcome.quest120280F520EC62E2.title}"
+	task.4502ADD7A0A8D746.title: "{ftbquests.chapter.welcome.quest120280F520EC62E2.task.4502ADD7A0A8D746.title}"
+	quest.3B7E15D94C2A6F08.quest_desc: [
+		"{image:dialog:textures/portraits/fisher.png width:64 height:64 align:left}"
+		"&6&lHaruna&r"
+		""
+		"{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description1}"
+		""
+		"{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description2}"
+		""
+		"{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description3}"
+	]
+	quest.3B7E15D94C2A6F08.quest_subtitle: "{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.subtitle}"
+	quest.3B7E15D94C2A6F08.title: "{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.title}"
+	task.5D20A8F1637BC94E.title: "{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.task.5D20A8F1637BC94E.title}"
+	quest.61C9F40B8E5D3A72.quest_desc: [
+		"{image:dialog:textures/portraits/librarian.png width:64 height:64 align:left}"
+		"&6&lVeronica&r"
+		""
+		"{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description1}"
+		""
+		"{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description2}"
+		""
+		"{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description3}"
+		""
+		"{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description4}"
+	]
+	quest.61C9F40B8E5D3A72.quest_subtitle: "{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.subtitle}"
+	quest.61C9F40B8E5D3A72.title: "{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.title}"
+	task.2F84B6D07A19CE53.title: "{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.task.2F84B6D07A19CE53.title}"
+	quest.6E49C0A7185BD32F.quest_desc: [
+		"{image:dialog:textures/portraits/banker.png width:64 height:64 align:left}"
+		"&6&lCaroline&r"
+		""
+		"{ftbquests.chapter.welcome.quest6E49C0A7185BD32F.description1}"
+		""
+		"{ftbquests.chapter.welcome.quest6E49C0A7185BD32F.description2}"
+		"{ftbquests.chapter.welcome.quest6E49C0A7185BD32F.description3}"
+		"{ftbquests.chapter.welcome.quest6E49C0A7185BD32F.description4}"
+		"{ftbquests.chapter.welcome.quest6E49C0A7185BD32F.description5}"
+		"{ftbquests.chapter.welcome.quest6E49C0A7185BD32F.description6}"
+		"{ftbquests.chapter.welcome.quest6E49C0A7185BD32F.description7}"
+		"{ftbquests.chapter.welcome.quest6E49C0A7185BD32F.description8}"
+		"{ftbquests.chapter.welcome.quest6E49C0A7185BD32F.description9}"
+		""
+		"{ftbquests.chapter.welcome.quest6E49C0A7185BD32F.description10}"
+	]
+	quest.6E49C0A7185BD32F.quest_subtitle: "{ftbquests.chapter.welcome.quest6E49C0A7185BD32F.subtitle}"
+	quest.6E49C0A7185BD32F.title: "{ftbquests.chapter.welcome.quest6E49C0A7185BD32F.title}"
+	task.0B7D25F1C8936EA4.title: "{ftbquests.chapter.welcome.quest6E49C0A7185BD32F.task.0B7D25F1C8936EA4.title}"
+	quest.27D3A90C5E814B6F.quest_desc: [
+		"{image:dialog:textures/portraits/fisher.png width:64 height:64 align:left}"
+		"&6&lHaruna&r"
+		""
+		"{ftbquests.chapter.welcome.quest27D3A90C5E814B6F.description1}"
+		""
+		"{ftbquests.chapter.welcome.quest27D3A90C5E814B6F.description2}"
+		""
+		"{ftbquests.chapter.welcome.quest27D3A90C5E814B6F.description3}"
+		""
+		"{ftbquests.chapter.welcome.quest27D3A90C5E814B6F.description4}"
+	]
+	quest.27D3A90C5E814B6F.quest_subtitle: "{ftbquests.chapter.welcome.quest27D3A90C5E814B6F.subtitle}"
+	quest.27D3A90C5E814B6F.title: "{ftbquests.chapter.welcome.quest27D3A90C5E814B6F.title}"
+	task.52A8E07F3D61B94C.title: "{ftbquests.chapter.welcome.quest27D3A90C5E814B6F.task.52A8E07F3D61B94C.title}"
+	quest.4C16E8B72D905FA3.quest_desc: [
+		"{image:dialog:textures/portraits/carpenter.png width:64 height:64 align:left}"
+		"&6&lAce&r"
+		""
+		"{ftbquests.chapter.welcome.quest4C16E8B72D905FA3.description1}"
+		""
+		"{ftbquests.chapter.welcome.quest4C16E8B72D905FA3.description2}"
+		""
+		"{ftbquests.chapter.welcome.quest4C16E8B72D905FA3.description3}"
+		""
+		"{ftbquests.chapter.welcome.quest4C16E8B72D905FA3.description4}"
+	]
+	quest.4C16E8B72D905FA3.quest_subtitle: "{ftbquests.chapter.welcome.quest4C16E8B72D905FA3.subtitle}"
+	quest.4C16E8B72D905FA3.title: "{ftbquests.chapter.welcome.quest4C16E8B72D905FA3.title}"
+	task.7C30B95A1ED4F682.title: "{ftbquests.chapter.welcome.quest4C16E8B72D905FA3.task.7C30B95A1ED4F682.title}"
+	quest.5B82F1D64A3709CE.quest_desc: [
+		"{image:dialog:textures/portraits/trader.png width:64 height:64 align:left}"
+		"&6&lCarlos&r"
+		""
+		"{ftbquests.chapter.welcome.quest5B82F1D64A3709CE.description1}"
+		""
+		"{ftbquests.chapter.welcome.quest5B82F1D64A3709CE.description2}"
+		""
+		"{ftbquests.chapter.welcome.quest5B82F1D64A3709CE.description3}"
+		""
+		"{ftbquests.chapter.welcome.quest5B82F1D64A3709CE.description4}"
+	]
+	quest.5B82F1D64A3709CE.quest_subtitle: "{ftbquests.chapter.welcome.quest5B82F1D64A3709CE.subtitle}"
+	quest.5B82F1D64A3709CE.title: "{ftbquests.chapter.welcome.quest5B82F1D64A3709CE.title}"
+	task.2D96F4087BC1E35A.title: "{ftbquests.chapter.welcome.quest5B82F1D64A3709CE.task.2D96F4087BC1E35A.title}"
 	chapter.3C166D8FCD6D9E53.chapter_subtitle: ["{ftbquests.chapter.airship.subtitle0}"]
 	chapter.3C166D8FCD6D9E53.title: "{ftbquests.chapter.airship.title}"
 	quest.1054CB999456CCF0.quest_desc: [
@@ -6034,6 +6160,11 @@
 	quest.113AAC3F15C0558D.quest_subtitle: "{ftbquests.chapter.airship.quest113AAC3F15C0558D.subtitle}"
 	quest.113AAC3F15C0558D.title: "{ftbquests.chapter.airship.quest113AAC3F15C0558D.title}"
 	quest.1A3FE281E3344D60.quest_desc: [
+		"{image:dialog:textures/portraits/carpenter.png width:64 height:64 align:left}"
+		"&6&lAce&r"
+		""
+		"{ftbquests.chapter.airship.quest1A3FE281E3344D60.voice}"
+		""
 		"{ftbquests.chapter.airship.quest1A3FE281E3344D60.description1}"
 		""
 		"{ftbquests.chapter.airship.quest1A3FE281E3344D60.description2}"
@@ -6068,6 +6199,26 @@
 	]
 	quest.33E65AC107E76B5D.quest_subtitle: "{ftbquests.chapter.airship.quest33E65AC107E76B5D.subtitle}"
 	quest.33E65AC107E76B5D.title: "{ftbquests.chapter.airship.quest33E65AC107E76B5D.title}"
+	quest.3E5D07B96FA2C814.quest_desc: [
+		"{image:dialog:textures/portraits/carpenter.png width:64 height:64 align:left}"
+		"&6&lAce&r"
+		""
+		"{ftbquests.chapter.airship.quest3E5D07B96FA2C814.description1}"
+		""
+		"{ftbquests.chapter.airship.quest3E5D07B96FA2C814.description2}"
+		""
+		"{ftbquests.chapter.airship.quest3E5D07B96FA2C814.description3}"
+		""
+		"{ftbquests.chapter.airship.quest3E5D07B96FA2C814.description4}"
+		"{ftbquests.chapter.airship.quest3E5D07B96FA2C814.description5}"
+		"{ftbquests.chapter.airship.quest3E5D07B96FA2C814.description6}"
+		"{ftbquests.chapter.airship.quest3E5D07B96FA2C814.description7}"
+		"{ftbquests.chapter.airship.quest3E5D07B96FA2C814.description8}"
+		""
+		"{ftbquests.chapter.airship.quest3E5D07B96FA2C814.description9}"
+	]
+	quest.3E5D07B96FA2C814.quest_subtitle: "{ftbquests.chapter.airship.quest3E5D07B96FA2C814.subtitle}"
+	quest.3E5D07B96FA2C814.title: "{ftbquests.chapter.airship.quest3E5D07B96FA2C814.title}"
 	quest.542F82177060FBA2.quest_desc: [
 		"{ftbquests.chapter.airship.quest542F82177060FBA2.description1}"
 		""
@@ -6115,41 +6266,12 @@
 	quest.7DBB40FA0AF5DF82.quest_subtitle: "{ftbquests.chapter.airship.quest7DBB40FA0AF5DF82.subtitle}"
 	quest.7DBB40FA0AF5DF82.title: "{ftbquests.chapter.airship.quest7DBB40FA0AF5DF82.title}"
 	task.120F5615681A051B.title: "{ftbquests.chapter.airship.quest542F82177060FBA2.task.120F5615681A051B.title}"
+	task.19F4C8D3E60B752A.title: "{ftbquests.chapter.airship.quest3E5D07B96FA2C814.task.19F4C8D3E60B752A.title}"
 	task.34696287615BF49E.title: "{ftbquests.chapter.airship.quest7DBB40FA0AF5DF82.task.34696287615BF49E.title}"
 	task.34EF98978F7FE848.title: "{ftbquests.chapter.airship.quest1A3FE281E3344D60.task.34EF98978F7FE848.title}"
 	task.550EA6712632D378.title: "{ftbquests.chapter.airship.quest6B4CB39CBABE4ECE.task.550EA6712632D378.title}"
 	task.6E6C7FC78612C70A.title: "{ftbquests.chapter.airship.quest113AAC3F15C0558D.task.6E6C7FC78612C70A.title}"
 	task.7A66DDB86700CB30.title: "{ftbquests.chapter.airship.quest33E65AC107E76B5D.task.7A66DDB86700CB30.title}"
-	quest.120280F520EC62E2.quest_desc: [
-		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description1}"
-		""
-		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description2}"
-		""
-		"{ftbquests.chapter.welcome.quest120280F520EC62E2.description3}"
-	]
-	quest.120280F520EC62E2.quest_subtitle: "{ftbquests.chapter.welcome.quest120280F520EC62E2.subtitle}"
-	quest.120280F520EC62E2.title: "{ftbquests.chapter.welcome.quest120280F520EC62E2.title}"
-	task.4502ADD7A0A8D746.title: "{ftbquests.chapter.welcome.quest120280F520EC62E2.task.4502ADD7A0A8D746.title}"
-	quest.3B7E15D94C2A6F08.quest_desc: [
-		"{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description1}"
-		""
-		"{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description2}"
-		""
-		"{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.description3}"
-	]
-	quest.3B7E15D94C2A6F08.quest_subtitle: "{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.subtitle}"
-	quest.3B7E15D94C2A6F08.title: "{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.title}"
-	task.5D20A8F1637BC94E.title: "{ftbquests.chapter.welcome.quest3B7E15D94C2A6F08.task.5D20A8F1637BC94E.title}"
-	quest.61C9F40B8E5D3A72.quest_desc: [
-		"{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description1}"
-		""
-		"{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description2}"
-		""
-		"{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.description3}"
-	]
-	quest.61C9F40B8E5D3A72.quest_subtitle: "{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.subtitle}"
-	quest.61C9F40B8E5D3A72.title: "{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.title}"
-	task.2F84B6D07A19CE53.title: "{ftbquests.chapter.welcome.quest61C9F40B8E5D3A72.task.2F84B6D07A19CE53.title}"
 	quest.007C4A4A05C279ED.quest_desc: [
 		"{image:dialog:textures/portraits/librarian.png width:64 height:64 align:left}"
 		"&6&lVeronica&r"

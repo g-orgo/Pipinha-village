@@ -11,6 +11,7 @@ global.relationshipTips = [
   { id: "villager_friendship_cooldown" },
   { id: "villager_friendship_hearts" },
   { id: "villager_friendship_profession" },
+  { id: "villager_partner" },
   { id: "villager_space" },
   { id: "villager_doorway" },
   { id: "villager_chat" },
@@ -34,6 +35,7 @@ global.relationshipTips = [
   { id: "villager_leon_coffee", npc: "market", gifts: { loved: ["society:latte"], hated: ["herbalbrews:milk_coffee"] } },
   { id: "villager_leon_energy", npc: "market", gifts: { liked: ["society:energy_drink"] } },
   { id: "villager_leon_counter", npc: "market" },
+  { id: "villager_leon_grumpy", npc: "market" },
 
   { id: "villager_haruna", npc: "fisher", gifts: { loved: ["society:aquamagical_dust"] } },
   { id: "villager_haruna_fish", npc: "fisher", gifts: { liked: ["#minecraft:fishes"] } },

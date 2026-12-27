@@ -206,5 +206,19 @@
 			x: 12.5d
 			y: 0.0d
 		}
+		{
+			dependencies: ["33E65AC107E76B5D"]
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "3E5D07B96FA2C814"
+			size: 1.5d
+			tasks: [{
+				id: "19F4C8D3E60B752A"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
 	]
 }

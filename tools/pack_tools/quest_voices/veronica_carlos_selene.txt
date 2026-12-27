@@ -119,7 +119,7 @@ To set where items go in complex pipe networks, use the &6Filter Destination Too
 
 = 501D5F9B05EF9B3F veronica
 &6Chain Conveyers&r carry rotational energy over longer distances. I like them because they cover distances my patience never could. | Os &6Chain Conveyers&r levam energia rotacional a distâncias maiores. Eu gosto deles porque cobrem distâncias que a minha paciência não aguentaria.
-You can even hitch a ride on them: right-click with a &6Wrench&r! Don't tell Ace I did it. | Dá até para pegar carona neles: clique com o botão direito com uma &6Chave-inglesa&r! Não conte para o Ace que eu fiz isso.
+You can even hitch a ride on them: right-click with a &6Wrench&r! Don't tell Ace I did it. | Dá até para pegar carona neles: clique com o botão direito com uma &6Chave-inglesa&r! Não conte para Ace que eu fiz isso.
 
 = 3211E60DF860BE29 veronica
 &6Package Frogports&r attach packages to &6Chain Conveyers&r and carry items across your base. I think the name is funny, but they do serious work. | As &6Rã-Portos Transportadoras&r prendem pacotes nos &6Chain Conveyers&r e levam itens pela sua base. Acho o nome engraçado, mas o trabalho delas é sério.
@@ -142,11 +142,6 @@ Skill books you'd normally find out in the world can be bought here at high pric
 Look, the &6Bounty Board&r posts requests for items or tasks, paid in coins or other items. To me, that's a great deal. | Olha só, o &6Quadro de Recompensas&r tem pedidos de itens ou tarefas, pagos em moedas ou outros itens. Para mim, é um ótimo negócio.
 Right-click a completed bounty on the board to finish it. No speeches needed, that's all there is to it. | Clique com o botão direito numa recompensa concluída no quadro para finalizá-la. Não precisa de discurso, é só isso.
 By default, it comes with one of four types of &6Decrees&r, and each one decides which items get requested. If you don't like the request, take it up with the Decree, not with me. | Por padrão, vem um entre quatro tipos de &6Decretos&r, e cada um define quais itens são pedidos. Se o pedido não for do seu agrado, reclame com o Decreto, não comigo.
-
-= 3385C414574E7FE2 carlos
-You can earn &6Prize Tickets&r as a reward from some harder bounties. You won't find them lying around for free, trust me. | Dá para ganhar &6Prize Tickets&r como recompensa de alguns pedidos mais difíceis. Não vai achar isso de graça, pode acreditar.
-Every time you hand one to the &6Prize Machine&r, you get an item. The more you hand in, the better the rewards get, until it loops. Seeing that profit come in makes me happy. | Cada vez que você entrega um na &6Máquina de Prêmios&r, ganha um item. Quanto mais entrega, melhores ficam as recompensas, até o ciclo recomeçar. Ver o lucro chegando me deixa feliz.
-Right-click the &6Prize Machine&r for a hint about the next prize. No hint, no luck, that's my rule. | Clique com o botão direito na &6Máquina de Prêmios&r para ver uma dica do próximo prêmio. Sem dica, sem sorte, essa é a minha regra.
 
 = 3291A30C1D1B009D carlos
 The one thing standing between you and mining riches is the &6Skull Cavern Teleporter&r. I've made plenty down there, but between us, I never stay late. | O que separa você da riqueza das minas é o &6Teletransportador da Caverna do Crânio&r. Já ganhei muito lá embaixo, mas, entre nós, nunca fico até tarde.

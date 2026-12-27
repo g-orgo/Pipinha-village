@@ -1,0 +1,30 @@
+{
+	"id": "blacksmith_romance_blacksmith_low_1",
+	"title": "blacksmith, partner of the blacksmith: romance_blacksmith_low_1",
+	"description": "dialog.npc.blacksmith.chatter.description",
+	"allowClose": true,
+	"entries": [
+		{
+			"id": "start",
+			"speaker": {
+				"translate": "dialog.npc.blacksmith.name",
+				"color": "white"
+			},
+			"text": [
+				{
+					"translate": "dialog.npc.blacksmith.romance_blacksmith_low_1"
+				}
+			],
+			"portraits": [
+				{
+					"path": "blacksmith.png",
+					"position": "INLINE",
+					"brightness": 1
+				}
+			],
+			"commands": [
+				"openshop @p blacksmith"
+			]
+		}
+	]
+}

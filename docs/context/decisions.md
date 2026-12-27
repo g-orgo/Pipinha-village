@@ -1878,7 +1878,7 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Filtro** (`startup_scripts/professions/bountyObjectives.js`): um item só entra se o jogador já o fabricou ou o pegou do chão (estatísticas do vanilla `crafted` e `picked_up`; colheita, leite, ovo e saída de máquina caem como item). Comprado ou achado em baú não conta. Vale também para o produto em alta. Com menos de 12 pedidos da profissão, entram outras coisas que ele já faz; jogador novo, com menos de 4, recebe as colheitas da estação (peixe só se já pescou).
 - **Presentes** (pool `npc_gift_objs`): contrato para presentear morador já conhecido, só se ele pode receber presente no dia. Um papel por morador, e um presente cumpre um contrato. `npcInteraction.js` avisa quando o presente é aceito.
 - **Como**: `updateBountyBoard.js` grava a lista no NBT do quadro (`pipinhaObjectives`) a cada clique e `BountyCreatorMixin` (`pipinha_society`) sorteia só dela. O quadro continua enchendo antes de abrir e parado durante a leitura.
-- **Limite**: o quadro segue o último jogador que abriu. As encomendas pessoais dos moradores (`townOrders.js`) não mudaram e ainda podem pedir produto que o jogador nunca fez.
+- **Limite**: o quadro segue o último jogador que abriu. As encomendas pessoais dos moradores (`townOrders.js`) seguem a mesma regra desde o mesmo dia (registro no fim deste arquivo).
 - **Verificação**: `run_bounty_objectives.sh` (Rhino e NBT reais, com as estatísticas do save), alvos dos mixins no bytecode e simulação dos papéis (1 ou 2 pedidos cada). Não visto no jogo.
 
 #### 2026-12-27: disparo com todos os ganchos em uso solta o mais próximo do alvo (pedido do dono)
@@ -1892,3 +1892,64 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Hotbar**: clique, ataque, soltar item (Q) e troca de mão (F) ficam bloqueados enquanto plana. Trocar o slot selecionado continua livre.
 - **Desenho**: só no cliente, `Player.getItemBySlot` devolve uma cópia aberta do paraglider enquanto se plana pelo slot, porque o Punchy lê o item da mão em dezenas de lugares. O servidor e o inventário seguem com o item real.
 - **Verificação**: jar compilado e mixins aplicados às classes reais fora do jogo. Não visto no jogo; a primeira vez por sessão grava `[gliderSlot]` no log.
+
+#### 2026-12-27: encomendas dos moradores só com o que o jogador já vive (pedido do dono)
+- **Pedido**: a encomenda pessoal (`townOrders.js`) segue a regra dos contratos do quadro. A do save `Floating Islands` pedia 9 fatias de queijo de grãos, nunca feitas.
+- **Regra**: a mesma função do quadro (`global.bountyMade`, em `bountyObjectives.js`). Entre os produtos em alta liberados pelo tier, só entram os que o jogador já fez, a 1,5x o valor.
+- **Reserva**: o rancheiro do save não fez nenhum dos 8 produtos em alta e ficaria sem encomenda. Sem nenhum deles feito, o morador pede outro produto da profissão que o jogador já faz (no save, leite e leite de ovelha). Sem nada feito, não há encomenda.
+- **Pagamento da reserva**: 1,1x o valor (`TOWN_ORDERS.otherPayFactor`). A loja vende parte desses produtos a partir de 1,15x, então 1,5x daria lucro a quem comprasse e entregasse.
+- **Encomenda antiga**: aberta com produto nunca feito, ela sai no próximo clique em quem pediu ou na próxima conversa do dia com outro morador da profissão, sem contar o intervalo de 3 dias. O save não foi editado. Quem já tem os itens no inventário ainda entrega.
+- **Verificação**: `run_bounty_objectives.sh` (Rhino e NBT reais, estatísticas do save e valores de venda reais). Não visto no jogo.
+
+#### 2026-12-27: capítulos II a IV.II trancados até fechar o I e escolher a profissão (pedido do dono)
+- **Pedido**: trancar os capítulos com número romano até concluir o I e escolher a profissão. O que o jogador junta antes conta; só o resgate espera.
+- **Como**: as 13 raízes de II, III, IV, IV.I e IV.II dependem das missões finais do I e de "Escolha sua profissão". Os cinco capítulos usam `progression_mode: "flexible"`, que guarda o progresso e fecha a missão quando as dependências terminam. Vale também entre missões do mesmo capítulo.
+- **Profissão**: "Escolha sua profissão" deixou de ser caixa de "Entendido!" e fecha sozinha ao assinar um contrato (estágio `profession_chosen`, em `global.syncProfessions`). Recomeçar com o Crystal of Regret não tranca de novo.
+- **Opcional**: "Escolheu as habilidades erradas?" não conta para fechar o I. O cristal custa 20 sóis na Bruxa, que só vem depois do Nether.
+- **Saves**: missão já concluída continua concluída.
+- **Verificação**: bytecode do FTB Quests e simulação das dependências. Não visto no jogo.
+- **Reverter**: pelo git, `config/ftbquests/quests/chapters`, `ftbquestlocalizer/lang`, `aiden_ace.txt` e `zz_port_globals_misc.js`.
+
+#### 2026-12-27: moradores com personalidade própria (pedido do dono)
+- **Pedido**: personalidades distintas. Aiden amoroso, um gigante fofinho; a Bruxa deslocada; Leon rabugento e grosso no começo, mais bacana conforme a afinidade sobe. Registrar a personalidade e o jeito de falar de cada NPC para os próximos textos.
+- **Registro**: `personagens.md`, com a ideia central, a fala, o que cada um repara e o que nunca diz. O `README.md` de `quest_voices/` aponta para lá.
+- **Textos trocados**: conversa do dia, apresentação e presentes de Aiden, Evelyne e Leon; saudações de profissão dos três, que serviam para qualquer morador; missões de Aiden (era ríspido) e Evelyne (dava bronca); algumas falas deles no chat. Os outros moradores já batiam com a ficha e ficaram como estavam, menos uma fala da Maria que supunha o gênero de quem joga.
+- **Tradução**: a conversa do dia só existia em inglês. As falas trocadas ganharam português; as outras seguem em inglês.
+- **Dica**: `villager_leon_grumpy`.
+- **Verificação**: números, itens, teclas e cores das missões comparados com o texto anterior; geradores e testes de chat e saudação sem erro. Não visto no jogo.
+- **Reverter**: pelo git.
+
+#### 2026-12-27: a paixão do Aiden pelo Leon depende da profissão do jogador (decisão do dono)
+- **Decisão**: com o jogador Ferreiro, o Aiden é o par dele, e a paixão pelo Leon não aparece em nenhum texto (diálogos, chat, presentes, missões, dicas). Nas outras profissões, o Aiden continua apaixonado pelo Leon, como em `personagens.md`.
+
+#### 2026-12-27: capítulo 0, "A Queda" (pedido do dono)
+- **Pedido**: o Welcome vira um capítulo 0 que conta a história do pack pela boca dos moradores e instrui a manter a Haruna no barco, usar o mapa e explorar; o capítulo do barco termina dizendo que a meta é ter todos os moradores a bordo e uma área da profissão.
+- **Nome**: o resgate do vazio se chama Laço Celeste (Sky Loop), no par da Âncora Celeste. Ele só age no vazio, então cair numa ilha machuca: é a regra do jogo e o motivo da história.
+- **Como**: mesmo arquivo e ids (`welcome.snbt`), então missão feita continua feita. Quatro caixas novas: registro da tripulação, Haruna no leme, mapa e exploração. Uma nova no fim de "Seu Barco Voador". As travas dos capítulos II a IV.II não mudaram.
+- **Outros textos**: abertura do Capítulo I, de "Escolha sua profissão" e de "O tempero da vida"; o gancho do Aiden; a Haruna em "Reunindo os moradores".
+- **Fora desta entrega**: a Maria no lugar do Taberneiro no telefone e as falas de relação amorosa. O capítulo 0 não cita pares.
+- **Verificação**: gerador de vozes sem erro e idempotente, ids e dependências conferidos, chaves nos dois idiomas. Não visto no jogo.
+- **Reverter**: pelo git, junto com `quest_voices/prologue.txt`.
+
+#### 2026-12-27: a Maria no lugar do Taberneiro no telefone (pedido do dono)
+- **Pedido**: o `barkeeper`, que só existia no telefone, vira a Maria, responsável por garantir que todos comam, como Ace responde pelos convites.
+- **Como**: a loja continua separada da loja da Pastora e com o id `barkeeper` (ofertas, descontos do Mercantil e limites diários dependem dele). Mudaram o nome (`Meals`), o retrato, a descrição e o ícone no JEI/EMI. Nenhuma oferta, preço ou limite mudou, e ela segue liberada desde o começo, sem precisar do convite da Maria.
+- **Textos**: missão "Refeições da Maria" (era "Taberneiro", contada pelo Leon) agora na voz da Maria e com o ícone dela; dica `barkeeper` reescrita.
+- **Fora**: falar com a Maria continua abrindo direto a loja de Pastora; as refeições ficam só no telefone.
+- **Verificação**: `check_shops.py` e `gen_quest_voices.py --check` sem erro. Não visto no jogo.
+- **Reverter**: pelo git.
+
+#### 2026-12-27: a profissão é o antecedente e traz um par (pedido do dono)
+- **Pedido**: cada profissão tem um par romântico entre os moradores, que divide o trabalho com quem joga, e as falas ficam mais próximas e amorosas conforme a afinidade sobe. Do dono: Maria (Rancheiro e Fazendeiro), Haruna (Pescador e Catador), Aiden (Ferreiro).
+- **Escolha nossa**: Ace para Dono de Vinícola (faz os barris) e Carlos para Cozinheiro (tempero, comida e dança). Leon combinava com os dois, mas a decisão de hoje mantém o Aiden apaixonado por ele.
+- **Como**: `global.professionPartners`, `professionBackground` e `professionPartner` em `townLines.js`. Fala única ao ver o contrato, depois 70% das conversas do dia em três níveis (0 e 1, 2 e 3, 4 e 5 corações); os outros 30% seguem com a conversa de sempre. No chat, o par também escreve como par, com o dobro da frequência do papo furado.
+- **Mais de uma profissão**: vale a do primeiro contrato assinado. Em save que já tinha várias, vale a primeira da lista. O Crystal of Regret abre o campo de novo.
+- **Ferreiro e Catador**: não existem como profissão (Mineração e Catador são árvores comuns a todos). As falas estão prontas e passam a valer quando `blacksmith` e `scavenger` entrarem em `global.professionIds`. Com Ferreiro, o chat já esconde a paixão do Aiden pelo Leon; falta tirar dos diálogos, presentes, missões e dicas quando a profissão for criada.
+- **Textos**: dica `villager_partner`; "Escolha sua profissão" explica o par.
+- **Verificação**: `run_town_lines.sh`, `run_villager_chat.sh`, `run_dialog_shop.sh`, `townLinesCoverage.py`, `check_shops.py`, dicas e geradores sem erro. Não visto no jogo.
+- **Reverter**: apagar os `*_romance_*.json` e as fontes novas, e voltar o resto pelo git.
+
+#### 2026-12-27: altura própria para o jogador e os moradores (pedido do dono)
+- **Alturas** (blocos, do pé ao topo da cabeça): Aiden 2,14; Ace 2,10; Carlos 1,90; Leon 1,85; Evelyne 1,80; jogador 1,75; Caroline 1,70; Veronica 1,65; Haruna 1,60; Maria 1,50. As de jogador, Ace e Maria são do dono; as outras, escolha nossa.
+- **Como** (`pipinha_skybound`, pacote `stature`): só o desenho muda, junto com roupa, item na mão e nome. Hitbox, câmera e primeira pessoa ficam como eram.
+- **Verificação**: compilação. Não visto no jogo.

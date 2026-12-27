@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.skybound.stature.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BodyScaleMixin",
+    "NameTagHeightMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

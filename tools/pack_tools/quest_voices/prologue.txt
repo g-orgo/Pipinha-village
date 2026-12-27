@@ -1,0 +1,83 @@
+# Chapter 0 (welcome.snbt) and the boxes that carry its story into other chapters.
+# Canon in docs/context/personagens.md, "A história do capítulo 0".
+
+= 2B6877708A709B5C maria
+You're awake! Easy now, don't get up so fast. Have you eaten? There's bread among your things. | Você acordou! Calma, não levante tão depressa. Já comeu? Tem pão junto das suas coisas.
+One day you fell off your boat. The &6Sky Loop&r, which Veronica invented, was supposed to bring you back to the top of the world. But there was an island in the way, and you hit your head on it. | Um dia você caiu do seu barco. O &6Laço Celeste&r, que a Veronica inventou, devia ter trazido você de volta ao topo do mundo. Só que havia uma ilha no caminho, e você bateu a cabeça nela.
+The bump took your things and your memory. The island was far from everything and nobody was at the helm, so the boat went away with the wind too. | A pancada levou os seus itens e a sua memória. A ilha era longe de tudo e não havia ninguém no leme, então o barco também se foi com o vento.
+So here it goes again: welcome to &6&lPipinha's Village&r! Everyone here looks after a piece of life, and everyone will help you remember in their own way. I make sure nobody goes hungry, and that includes you! | Então vamos de novo: boas-vindas ao &6&lPipinha's Village&r! Aqui cada um cuida de um pedaço da vida, e todos vão ajudar você a lembrar, cada um do seu jeito. Eu cuido para ninguém ficar com fome, e isso inclui você!
+This book introduces one thing at a time as you go, and it is also a journal for your collections. Want to know more about something? Look in the &6Guides&r. | Este livro apresenta uma coisa de cada vez, conforme você avança, e também serve de diário para as suas coleções. Quer saber mais sobre um assunto? Procure nos &6Guias&r.
+
+= 120280F520EC62E2 ace
+Your boat is gone, partner, so I left another one ready for you. It isn't one of my best. It flies, but it needs some repairs. | O seu barco se foi, parceria, então deixei outro pronto para você. Não é dos melhores. Ele voa, mas precisa de alguns reparos.
+The &6Your Airship&r chapter shows how to fly it and what to fix, one thing at a time. | O capítulo &6Seu Barco Voador&r mostra como voar e o que consertar, uma coisa de cada vez.
+&e&lAvoid drastic changes.&r Adding parts on the outside is fine, but taking apart the hull, the balloon, the engine or the mechanism can make the boat tip over or fall into the void between islands. For bigger ideas, &abuild a second boat&r. | &e&lEvite mudanças drásticas.&r Acrescentar peças por fora é tranquilo, mas desmontar o casco, o balão, o motor ou o mecanismo pode fazer o barco tombar ou cair no vazio entre as ilhas. Para ideias maiores, &aconstrua um segundo barco&r.
+&e&lBeware of too many boats.&r Every boat or machine assembled and set loose keeps the piece of the world around it &6loaded and running&r wherever it goes, even when you are far away, and weighs on the game all the time. &aDo not leave 20 active at once&r: disassemble the ones you do not use. | &e&lCuidado com barcos demais.&r Todo barco ou máquina montado e solto mantém &6carregado e funcionando&r o pedaço do mundo por onde passa, mesmo com você longe, e pesa no jogo o tempo todo. &aNão deixe 20 ativos ao mesmo tempo&r: desmonte os que não usa.
+
+= 61C9F40B8E5D3A72 veronica
+Um... the &6Sky Loop&r is mine. I mean, I made it. It catches whoever falls into the void and sets them down at the top of the sky, over the same spot, to fall again. It looks after everyone now. | Hum... o &6Laço Celeste&r é meu. Quer dizer, fui eu que fiz. Ele pega quem cai no vazio e devolve no alto do céu, sobre o mesmo ponto, para cair de novo. Hoje ele cuida de todo mundo.
+&aWith it, the void does not kill you&r, and you lose nothing. That landing does not hurt either, whatever the height. Steer the fall to an island, or use &6/home&r. | &aCom ele, o vazio não mata você&r, e você não perde nada. Esse pouso também não machuca, de qualquer altura. Guie a queda até uma ilha, ou use &6/home&r.
+&6Items&r you drop, or that come from what you break, chop down or defeat, return to your side with blue fire. Pick them up before they vanish, like any dropped item. | &6Itens&r que você deixa cair, ou que vêm do que você quebra, derruba ou derrota, voltam para o seu lado com fogo azul. Pegue antes que sumam, como qualquer item no chão.
+&cThe Loop only catches those who reach the void.&r A normal fall, from the boat straight down to an island, still hurts and can kill. That is what happened to you. I am... still looking for a stitch that fixes it. | &cO Laço só pega quem chega ao vazio.&r Uma queda comum, do barco direto para uma ilha, ainda machuca e pode matar. Foi o que aconteceu com você. Eu... ainda procuro o ponto que resolve isso.
+
+= 3B7E15D94C2A6F08 haruna
+Whoever travels needs to know the way back. Type &6/sethome&r in the chat to mark your home where you stand. From then on, &6/home&r brings you back from anywhere. | Quem viaja precisa saber voltar. Digite &6/sethome&r no chat para marcar sua casa onde você está. Depois, &6/home&r traz você de volta de qualquer lugar.
+It also works on a &6boat or airship&r: the home moves along with it. Each player has one home, and using &6/sethome&r again changes the place. | Também funciona num &6barco ou estrutura voadora&r: a casa vai junto com ele. Cada jogador tem uma casa, e usar &6/sethome&r de novo troca o lugar.
+&aDo this right at the start.&r The first trip is usually a jump from the boat to the nearest island. Use &6/sethome&r on the deck first. This time, the boat will wait for you. | &aFaça isso logo no começo.&r A primeira viagem costuma ser um pulo do barco para a ilha mais próxima. Use &6/sethome&r no convés antes. Desta vez, o barco espera por você.
+
+= 27D3A90C5E814B6F haruna
+The day you fell, I was ashore. The helm was empty, and the wind took the boat. | No dia em que você caiu, eu estava em terra. O leme ficou vazio, e o vento levou o barco.
+&aKeep me on the boat, from the very beginning.&r The others can wait for a room. The helm cannot. | &aQuero ficar no barco desde o começo.&r Os outros podem esperar por um quarto. O leme não.
+My invitation is in Ace's shop, right after you invite Leon. Use it, and place my &6Villager Home&r on the deck, near the &6Steering Wheel&r. | O meu convite fica na loja de Ace, logo depois de você convidar o Leon. Use o convite e coloque o meu &6Lar do Morador&r no convés, perto do &6Steering Wheel&r.
+With the boat assembled, I stand at the helm. When you come close, it is yours, and I step aside. The one who steers is always you. | Com o barco montado, eu fico à frente do leme. Quando você chega perto, ele é seu, e eu me afasto. Quem conduz é sempre você.
+
+= 4C16E8B72D905FA3 ace
+Press &6M&r and look at the map. Really use it, partner. It only draws the places you've been to, so today it's almost blank. | Aperte &6M&r e olhe o mapa. Use de verdade, parceria. Ele só desenha por onde você passou, então hoje está quase em branco.
+The &6.&r (period) key marks a waypoint where you stand, and &6Backspace&r opens the list of them. Mark your boat's stops, good islands, the odd fox. | A tecla &6.&r (ponto) marca um waypoint onde você está, e &6Backspace&r abre a lista deles. Marque as paradas do barco, as ilhas boas, uma raposa ou outra.
+Mark the neighbors too. Until your boat has a proper place for each one, leave them &6spread across the map&r, or all together &6on one island&r. Only Haruna goes aboard right away. | Marque os moradores também. Até o barco ter um lugar decente para cada um, deixe todos &6espalhados pelo mapa&r, ou juntos &6numa ilha&r. Só a Haruna vai a bordo de cara.
+When a room is ready, break that neighbor's &6Villager Home&r. The block goes to your inventory, and you place it on the boat. The friendship stays the same. | Quando um quarto ficar pronto, quebre o &6Lar do Morador&r de quem vai morar nele. O bloco vai para o seu inventário, e você o coloca no barco. A amizade continua a mesma.
+
+= 5B82F1D64A3709CE carlos
+A parked boat is just an expensive house! Rule of the road: the boat is for going far, and the island is for wearing out your boots. | Barco parado é só uma casa cara! Regra da estrada: o barco serve para ir longe, e a ilha serve para gastar a sola da bota.
+Do both. &6Travel by boat&r, and when an island looks interesting, &6get off and waste some time on it&r. My best trades began with a wrong stop! | Faça os dois. &6Viaje de barco&r e, quando uma ilha parecer interessante, &6desça e perca um tempo nela&r. As minhas melhores trocas começaram numa parada errada!
+&eI recommend not leaving the boat sitting in one place.&r Without noticing, you stop exploring and end up living in a single archipelago. | &eRecomendo não deixar o barco parado num lugar só.&r Sem perceber, você para de explorar e acaba vivendo dentro de um arquipélago.
+And you'd miss the &6hidden cities&r! They are rare and very far from each other. The &6note&r that came with your things has the coordinates of the nearest one. Who wrote it? Not me. I... prefer not to think about it. | E aí você perde as &6cidades escondidas&r! São raras e ficam muito longe umas das outras. O &6bilhete&r que veio com as suas coisas tem a coordenada da mais próxima. Quem escreveu? Eu não fui. Eu... prefiro nem pensar nisso.
+
+= 6E49C0A7185BD32F caroline
+You do not remember anyone. Noted. Everyone will introduce themselves again. This is the record. | Você não se lembra de ninguém. Anotado. Todos vão se apresentar de novo. Este é o registro.
+- &6Ace&r: boats, houses and wood. | - &6Ace&r: barcos, casas e madeira.
+- &6Aiden&r: tools. He made the first hook. Everyone has used one since. | - &6Aiden&r: ferramentas. Fez o primeiro gancho. Desde então, todos usam um.
+- &6Maria&r: the animals, and everyone's meals. | - &6Maria&r: os animais e a alimentação de todos.
+- &6Veronica&r: machines, and the Sky Loop. | - &6Veronica&r: as máquinas e o Laço Celeste.
+- &6Haruna&r: the helm and the fishing. | - &6Haruna&r: o leme e a pesca.
+- &6Leon&r: the market. When awake. | - &6Leon&r: o mercado. Quando acordado.
+- &6Carlos&r and &6Evelyne&r: trade and magic. They arrive later. | - &6Carlos&r e &6Evelyne&r: o comércio e a magia. Chegam mais tarde.
+- &6Caroline&r: the accounts. That is me. | - &6Caroline&r: as contas. Sou eu.
+Your line is incomplete. The field for your trade is blank. Sign a &6Contract&r in the &6Professions&r chapter and I will fill in who you were before the fall, and who worked by your side. | A sua linha está incompleta. O campo do ofício ficou em branco. Assine um &6Contrato&r no capítulo &6Profissões&r e eu completo quem você era antes da queda, e quem trabalhava ao seu lado.
+
+= 42BBE95A6DE1DD19 leon
+You forgot even money. I envy you. Many recipes around here are modified or require &6currency&r, so you will need some. | Você esqueceu até o dinheiro. Que inveja. Muitas receitas daqui são modificadas ou exigem &6moeda&r, então você vai precisar dela.
+This is where farming met a lightly industrialized capitalism. In other words: explore the land, sell what it gives you, and get rich in the process. Poetry pays worse. | Aqui a agricultura encontrou um capitalismo levemente industrializado. Ou seja: explore a terra, venda o que ela der e enriqueça no processo. Poesia paga pior.
+
+= 1A3FE281E3344D60 ace
++ This is the boat I left for you after the fall. It needs some repairs, and this chapter goes through all of them. | Este é o barco que deixei para você depois da queda. Ele precisa de alguns reparos, e este capítulo passa por todos.
+
+= 3E5D07B96FA2C814 ace
+Now that you know how to take care of a boat, here's the idea behind all this, partner: one day &6every neighbor lives inside your boat&r. | Agora que você sabe cuidar de um barco, aqui vai a ideia por trás de tudo, parceria: um dia, &6todos os moradores moram dentro do seu barco&r.
+Give each one &6their own room&r: their &6Villager Home&r and a block of their trade nearby, like an anvil for Aiden. | Dê a cada um o &6próprio quarto&r: o &6Lar do Morador&r e um bloco do ofício por perto, como uma bigorna para o Aiden.
+And set aside an area for &6your profession&r: | E reserve uma área para a &6sua profissão&r:
+- &6Rancher&r: a corral. | - &6Rancheiro&r: um curral.
+- &6Farmer&r: plant beds. | - &6Fazendeiro&r: canteiros.
+- &6Fisher&r: a corner for the fishing machines. | - &6Pescador&r: um canto para as máquinas de pesca.
+- &6Winemaker&r: a cellar. | - &6Dono de Vinícola&r: uma adega.
+- &6Cook&r: a real kitchen. | - &6Cozinheiro&r: uma cozinha de verdade.
+All of that doesn't fit in the boat I left you, and that's fine: build a bigger one when you can. Until then Haruna stays aboard, and the others wait across the map or on an island. | Tudo isso não cabe no barco que deixei, e tudo bem: construa um maior quando puder. Até lá, a Haruna fica a bordo, e os outros esperam pelo mapa ou numa ilha.
+
+= 3862A7D1A471A215 ace
++ A boat you already have. The farm we start over, from the first plank. | Barco você já tem. A fazenda a gente recomeça, da primeira tábua.
+
+= 0056C1BBCA79C58A caroline
++ This is the blank field in my record. The contract you sign says who you were before the fall. | Este é o campo em branco do meu registro. O contrato que você assinar diz quem você era antes da queda.
+
+= 7A7B131D229E5279 maria
++ Making sure everybody eats is my job, and eating the same thing every day doesn't count! | Cuidar para que todo mundo coma é comigo, e comer a mesma coisa todo dia não vale!

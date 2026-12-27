@@ -8,6 +8,8 @@
 //                "+ en | pt" is small talk to the player.
 //                bought, gift, meh, bad and visit open what is said about something the player did with
 //                that villager (global.rememberVillager), also with "+". All but visit name the {item}.
+// partners.txt   "= Name profession" opens the player's partner in that profession (professionPartners, in
+//                townLines.js), with the same low, mid and high small talk.
 // Nothing said to the player may wait for an answer. %s is the player's name. In Portuguese the player's
 // gender and the item's gender are never assumed.
 const fs = require("fs");
@@ -19,6 +21,7 @@ const NAMES = {
   Caroline: "banker", Aiden: "blacksmith", Ace: "carpenter", Haruna: "fisher", Veronica: "librarian",
   Leon: "market", Maria: "shepherd", Carlos: "trader", Evelyne: "witch",
 };
+const PARTNERS = JSON.parse(fs.readFileSync(path.join(__dirname, "profession_romance_texts.json"), "utf8"));
 const BONDS = ["couple", "crush", "friends", "boss", "rivals", "tense", "neighbors"];
 const TIERS = ["low", "mid", "high"];
 const MEMORIES = ["bought", "gift", "meh", "bad", "visit"];
@@ -70,6 +73,23 @@ const readPairs = (line) => {
 };
 
 let npc, tier;
+let prof;
+const readPartners = (line) => {
+  let match;
+  if ((match = line.match(/^= (\w+) (\w+)$/))) {
+    npc = npcOf(match[1]);
+    prof = match[2];
+    if (!PARTNERS[prof] || PARTNERS[prof].npc !== npc) fail(`${match[1]} is not the partner of the ${prof}`);
+  } else if (TIERS.includes(line)) {
+    tier = line;
+  } else if ((match = line.match(/^\+ (.+)$/))) {
+    const number = direct.filter((talk) => talk.prof === prof && talk.tier === tier).length;
+    const id = `${npc}_${prof}_${tier}_${number}`;
+    direct.push({ id, npc, tier, prof });
+    put(`society_talk.direct.${id}`, match[1]);
+  } else fail(`cannot read "${line}"`);
+};
+
 const readDirect = (line) => {
   let match;
   if ((match = line.match(/^= (\w+)$/))) {
@@ -88,7 +108,7 @@ const readDirect = (line) => {
 };
 
 fs.readdirSync(source).filter((file) => file.endsWith(".txt")).sort().forEach((file) => {
-  const read = file.startsWith("pairs_") ? readPairs : readDirect;
+  const read = file.startsWith("pairs_") ? readPairs : file === "partners.txt" ? readPartners : readDirect;
   fs.readFileSync(path.join(source, file), "utf8").split("\n").forEach((line, i) => {
     where = `${file}:${i + 1}`;
     if (line.trim() && !line.startsWith("#")) read(line.trim());
@@ -102,7 +122,10 @@ pairs.forEach((pair) => pair.talks.forEach((lines) => {
   if (!pair.talks.length || new Set(lines).size !== 2) fail(`${pair.id}: both villagers must speak`);
 }));
 ids.forEach((id) => TIERS.forEach((level) => {
-  if (!direct.some((talk) => talk.npc === id && talk.tier === level)) fail(`${id} ${level}: no text`);
+  if (!direct.some((talk) => talk.npc === id && talk.tier === level && !talk.prof)) fail(`${id} ${level}: no text`);
+}));
+Object.keys(PARTNERS).forEach((id) => TIERS.forEach((level) => {
+  if (!direct.some((talk) => talk.prof === id && talk.tier === level)) fail(`partner of the ${id} ${level}: no text`);
 }));
 ids.forEach((id) => MEMORIES.forEach((kind) => { if (!recent[id][kind]) fail(`${id} ${kind}: no text`); }));
 

@@ -33,6 +33,9 @@ Java.loadClass = function (n) { return n === 'net.minecraft.network.chat.Compone
     + handlers[start:handlers.index('// Artisan machine diagnostics', start)]
     + (kubejs / 'startup_scripts/relationshipTips.js').read_text() + (kubejs / 'startup_scripts/villagerTalks.js').read_text()
     + npcs[npcs.index('// Keeps the last thing'):]
+    + '\nglobal.professionIds = ["farmer", "rancher", "fisher", "winemaker", "cook", "blacksmith"];\n'
+    + 'global.hasProfession = function (player, id) { return (player.profs || []).indexOf(id) >= 0; };\n'
+    + (kubejs / 'startup_scripts/professions/townLines.js').read_text()
     + 'const LANG = %s;\n' % json.dumps(langs)
     + """
 var TICK, LOGOUT;

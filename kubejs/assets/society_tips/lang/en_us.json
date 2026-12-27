@@ -157,6 +157,7 @@
 	"society_tips.tip.void_items": "Dropped an item into the void? It slowly drifts back and stops beside you in blue fire, waiting for you to grab it.",
 	"society_tips.tip.void_weather": "Far from the islands it never rains and there are no seasons: out there the biome is the Vacuum.",
 	"society_tips.tip.void_liquids": "Water and lava never fall into the void: they end at the limit of the island, with small blue flames under the last block.",
+	"society_tips.tip.paraglider_slot": "Wear the paraglider in its own Curios slot and hold Space while falling to open it, whatever is in your hand. Let go of Space to close it. Your hotbar items stay put, but you can't use them while you glide.",
 	"society_tips.tip.shared_stamina": "Parkour and the paraglider spend the same stamina bar. Climb less before you glide, and pick the stamina skills in the Parkour and Husbandry trees to make the bar bigger.",
 	"society_tips.tip.creative_buttons": "The buttons that switch game mode, day, night and rain, in the corner of the inventory, only show up in creative mode. In survival, no more changing the weather by accident.",
 	"society_tips.tip.hook_swap": "With every hook in use, the next shot moves the one closest to where you aim. On a tie, the oldest goes.",

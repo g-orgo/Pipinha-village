@@ -157,6 +157,7 @@
 	"society_tips.tip.void_items": "Deixou um item cair no vazio? Ele volta flutuando devagar e para do seu lado com fogo azul, esperando você pegar.",
 	"society_tips.tip.void_weather": "Longe das ilhas nunca chove nem há estação: ali o bioma é o Vácuo.",
 	"society_tips.tip.void_liquids": "Água e lava nunca caem no vazio: elas acabam no limite da ilha, com foguinhos azuis embaixo do último bloco.",
+	"society_tips.tip.paraglider_slot": "Deixe o paraglider no slot dele no Curios e segure Espaço durante a queda para abrir, com qualquer coisa na mão. Solte Espaço para fechar. Os itens da hotbar ficam no lugar, mas não dá para usar nenhum enquanto você plana.",
 	"society_tips.tip.shared_stamina": "O parkour e o paraglider gastam a mesma barra de estamina. Escale menos antes de planar e pegue as habilidades de estamina nas árvores de Parkour e de Criação para aumentar a barra.",
 	"society_tips.tip.creative_buttons": "Os botões de trocar o modo de jogo, o dia, a noite e a chuva, no canto do inventário, só aparecem no modo criativo. No modo sobrevivência, nada de mudar o tempo sem querer.",
 	"society_tips.tip.hook_swap": "Com todos os ganchos presos, o próximo disparo move o que estiver mais perto de onde você mira. Se der empate, vai o mais antigo.",

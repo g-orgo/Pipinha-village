@@ -86,6 +86,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Livro de missões mais leve: Boas-vindas só tem o essencial, com Companheiros e Profissões logo ao lado, e o resto fica nos Guias, liberado conforme você avança
 + Paraglider e Gancho de Madeira agora fazem parte do Capítulo I e são exigidos para abrir o Capítulo II; e o gancho tem receita
 + O parkour e o paraglider agora gastam a mesma barra de estamina; as habilidades de estamina, nas árvores de Parkour e de Criação, e os Stamina Vessels aumentam a barra
++ O paraglider tem um slot próprio no Curios: segure Espaço na queda para abrir, sem ocupar a hotbar
 + Os únicos ganchos agora são os que você veste no slot do Curios, do de madeira ao melhor: os do ParCool e do Critters and Companions saíram das receitas e das lojas
 + O gancho agora prende em barcos voadores e em qualquer construção com física, puxa você até lá e acompanha o movimento; antes isso travava o jogo
 + Com todos os ganchos em uso, o próximo disparo move o mais próximo do alvo, e não mais sempre o primeiro

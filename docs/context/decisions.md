@@ -1885,3 +1885,10 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Causa**: o ReHooked soltava sempre o primeiro gancho da lista.
 - **Decisão** (`pipinha_skybound`, `HookSwap`, `ServerHookHandlerMixin`): sai o gancho mais perto do ponto mirado (ou do fim do alcance). Diferença de até 1 bloco conta como empate e sai o mais antigo. Gancho voando vale pelo ponto onde vai prender; gancho voltando sai antes de todos.
 - **Verificação**: regra testada com números e mixin aplicado à classe real. Não visto no jogo; cada troca grava `[hookSwap]` no log.
+
+#### 2026-12-27: slot de paraglider no Curios, aberto com Espaço (pedido do dono)
+- **Pedido**: um slot no Curios para o paraglider; com ele lá, segurar Espaço plana, sem mexer na hotbar, mas sem poder usar os itens dela.
+- **Como** (`pipinha_curiosfix`, pacote `glide`): slot `paraglider` (tag `paraglider:paragliders`) e um plugin da API do Paraglider que liga o mesmo estado de planar quando a tecla de pulo está segurada. Estamina, altura mínima de queda (1,45 bloco) e correntes de ar são as mesmas. Soltar Espaço fecha. Na mão, ele continua abrindo sozinho e tem prioridade.
+- **Hotbar**: clique, ataque, soltar item (Q) e troca de mão (F) ficam bloqueados enquanto plana. Trocar o slot selecionado continua livre.
+- **Desenho**: só no cliente, `Player.getItemBySlot` devolve uma cópia aberta do paraglider enquanto se plana pelo slot, porque o Punchy lê o item da mão em dezenas de lugares. O servidor e o inventário seguem com o item real.
+- **Verificação**: jar compilado e mixins aplicados às classes reais fora do jogo. Não visto no jogo; a primeira vez por sessão grava `[gliderSlot]` no log.

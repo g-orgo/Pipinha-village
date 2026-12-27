@@ -6,7 +6,7 @@ license="All Rights Reserved"
 modId="pipinha_curiosfix"
 version="1.0.0"
 displayName="Pipinha's Village Curios Fix"
-description="Renders item tooltips with the hovered stack on the Curios inventory screen, so stack-based tooltip lines (Quark attributes, LSO hydration) show there, enables the TrashSlot trash slot by default on that screen and keeps it visible on every screen next to the Replay Mod port, and draws Curios clothing as an extra layer over the regular armor (Simple Hats no longer hides the helmet), and makes light-giving Curios items (a lantern in the charm slot) light up the player through Sodium Dynamic Lights. Also keeps the Quark inventory buttons visible over container titles that draw art, and adds six storage-only tools slots plus a hold-to-open wheel that lets an equipped Curios item be used from the hotbar while it stays in its slot. The same wheel calls the player's horse, and a second one (hold Shift + right click on an own pet) gives orders to that pet. Keeps Etcetera clothing from leaking out of the Iris shadow pass as a floating copy. Keeps Botania accessories in front of the clothes and hangs a Curios lantern at the belt. Poses players that glide with a paraglider."
+description="Renders item tooltips with the hovered stack on the Curios inventory screen, so stack-based tooltip lines (Quark attributes, LSO hydration) show there, enables the TrashSlot trash slot by default on that screen and keeps it visible on every screen next to the Replay Mod port, and draws Curios clothing as an extra layer over the regular armor (Simple Hats no longer hides the helmet), and makes light-giving Curios items (a lantern in the charm slot) light up the player through Sodium Dynamic Lights. Also keeps the Quark inventory buttons visible over container titles that draw art, and adds six storage-only tools slots plus a hold-to-open wheel that lets an equipped Curios item be used from the hotbar while it stays in its slot. The same wheel calls the player's horse, and a second one (hold Shift + right click on an own pet) gives orders to that pet. Keeps Etcetera clothing from leaking out of the Iris shadow pass as a floating copy. Keeps Botania accessories in front of the clothes and hangs a Curios lantern at the belt. Poses players that glide with a paraglider, and adds a Curios slot whose paraglider opens while the jump key is held."
 
 [[mixins]]
 config="pipinha_curiosfix.mixins.json"
@@ -113,8 +113,8 @@ side="BOTH"
 modId="paraglider"
 type="optional"
 versionRange="*"
-ordering="NONE"
-side="CLIENT"
+ordering="AFTER"
+side="BOTH"
 
 [[dependencies.pipinha_curiosfix]]
 modId="punchy_moves"

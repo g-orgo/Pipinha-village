@@ -3,11 +3,17 @@
   "minVersion": "0.8",
   "package": "com.pipinha.curiosfix.mixin",
   "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "glide.InventoryDropMixin",
+    "glide.WindUtilsMixin"
+  ],
   "client": [
     "PlayerModelGlideMixin",
     "PlayerRendererGlideMixin",
     "TrunksLayerMixin",
-    "TrunksRendererMixin"
+    "TrunksRendererMixin",
+    "glide.AbstractClientPlayerMixin",
+    "glide.PlayerHandMixin"
   ],
   "injectors": {
     "defaultRequire": 0

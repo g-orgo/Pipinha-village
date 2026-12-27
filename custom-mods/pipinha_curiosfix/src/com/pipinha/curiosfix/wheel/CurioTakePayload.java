@@ -1,5 +1,6 @@
 package com.pipinha.curiosfix.wheel;
 
+import com.pipinha.curiosfix.glide.GlideJumpPayload;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
@@ -24,12 +25,13 @@ public record CurioTakePayload(String slotId, int index) implements CustomPacket
         return TYPE;
     }
 
-    /** Registers the wheel payloads. */
+    /** Registers the wheel payloads and the glide one. */
     public static void register(RegisterPayloadHandlersEvent event) {
         event.registrar("1")
                 .playToServer(TYPE, STREAM_CODEC, CurioTakePayload::handle)
                 .playToServer(CurioReturnPayload.TYPE, CurioReturnPayload.STREAM_CODEC, CurioReturnPayload::handle)
-                .playToServer(HorseWhistlePayload.TYPE, HorseWhistlePayload.STREAM_CODEC, HorseWhistlePayload::handle);
+                .playToServer(HorseWhistlePayload.TYPE, HorseWhistlePayload.STREAM_CODEC, HorseWhistlePayload::handle)
+                .playToServer(GlideJumpPayload.TYPE, GlideJumpPayload.STREAM_CODEC, GlideJumpPayload::handle);
     }
 
     /** Runs on the server thread (the registrar default). */

@@ -1848,3 +1848,9 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Decisão**: os 6 nós `stamina+5%` davam fome mais lenta (`puffish_skills:stamina`). Agora cada um dá `parcool:parcool.max_stamina` +100 (5% da base), com o ícone do raio. Todos juntos, +30%.
 - **Limite**: o ParCool para a barra em 10000. Só passa disso (em 200) quem tiver tudo: Parkour, Criação e os 15 Stamina Vessels.
 - **Verificação**: JSON validado e atributo igual ao da árvore de Parkour. Não visto no jogo.
+
+#### 2026-12-27: botões de modo de jogo, dia, noite e chuva só no criativo (pedido do dono)
+- **Pedido**: a primeira fileira da barra lateral do FTB Library, no inventário, era clicada sem querer no survival.
+- **Causa**: o mod mostra os quatro botões (`ftblibrary:toggle/*`) para qualquer operador, sem olhar o modo de jogo.
+- **Decisão** (`client_scripts/sidebarCheatButtons.js`): condição de visibilidade extra pela API do mod (`SidebarButtonCreatedEvent`). Continuam exigindo operador. No survival a fileira some e as outras sobem. A config `ftblibrary-client.snbt` não muda.
+- **Reverter**: apagar o script, a dica `creative_buttons` e a linha do changelog.

@@ -1782,7 +1782,7 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Decisão**: missões "De ilha em ilha" e "Na carona do vento" no I, liberadas pelas ferramentas de pedra. As três raízes do II, que não dependiam de nada, exigem as duas. Gancho melhor que o de madeira também conta.
 - **Receita**: o gancho só existia na Guilda, por 4 sóis e pelo telefone. Ganhou receita (picareta de madeira, 4 gravetos, 2 `#c:ropes`) e o preço caiu para 1 coroa (512).
 - **Convites**: em 4 missões do II o item do convite virou opcional, para não travar quem convida o morador antes de o II abrir.
-- **Estamina**: a árvore não aumentava a do ParCool; `puffish_attributes:stamina` é a fome. Cada Deep Breath (4) dá `parcool:max_stamina` +400 e `paraglider:max_stamina` +200, 20% da base de cada mod, e mantém fome e regeneração.
+- **Estamina**: a árvore não aumentava a do ParCool; `puffish_attributes:stamina` é a fome. Cada Deep Breath (4) dá `parcool:parcool.max_stamina` +400 e `paraglider:max_stamina` +200, 20% da base de cada mod, e mantém fome e regeneração.
 - **Verificação**: atributos conferidos no bytecode, ids e dependências, `check_shops.py`. Não visto no jogo.
 - **Reverter**: pelo git (`getting_started`, `ii__building_up_the_farm`, `parkour/definitions.json`, `addToolRecipes.js`, `guild.json`).
 

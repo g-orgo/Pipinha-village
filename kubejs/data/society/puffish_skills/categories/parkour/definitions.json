@@ -204,7 +204,7 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "parcool:max_stamina",
+          "attribute": "parcool:parcool.max_stamina",
           "value": 400,
           "operation": "addition"
         }
@@ -248,7 +248,7 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "parcool:max_stamina",
+          "attribute": "parcool:parcool.max_stamina",
           "value": 400,
           "operation": "addition"
         }
@@ -292,7 +292,7 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "parcool:max_stamina",
+          "attribute": "parcool:parcool.max_stamina",
           "value": 400,
           "operation": "addition"
         }
@@ -342,7 +342,7 @@
       {
         "type": "puffish_skills:attribute",
         "data": {
-          "attribute": "parcool:max_stamina",
+          "attribute": "parcool:parcool.max_stamina",
           "value": 400,
           "operation": "addition"
         }

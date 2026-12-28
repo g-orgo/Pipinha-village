@@ -66,6 +66,11 @@ def scan_jars():
     for path in [*sorted((ROOT / "mods").glob("*.jar")), CLIENT_JAR]:
         with zipfile.ZipFile(path) as jar:
             scan(jar)
+    # The pack's own datapack (converted recipes, loot tables and item tags) proves ids too.
+    for path in (KJS / "data").glob("*/**/*.json"):
+        parts = path.relative_to(KJS / "data").parts
+        if len(parts) > 2 and (parts[1] in ("loot_table", "recipe") or parts[1:3] == ("tags", "item")):
+            strong.update(ID_RE.findall(path.read_text(encoding="utf-8", errors="ignore")))
     return strong, weak, textures, professions, mods
 
 

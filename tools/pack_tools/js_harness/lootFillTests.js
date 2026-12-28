@@ -99,6 +99,17 @@ function runTests() {
   check('drawer without neighbor gets bedroom', tbl(drawer) === 'sunlit:chests/bedroom');
   check('chest without neighbor gets home', tbl(chest) === 'sunlit:chests/home');
 
+  var moaFridge = be('moa_cookery:refrigerador', 9, null, true, 10, 70, 0);
+  var moaAla = be('moa_cookery:ala_roble', 9, null, true, 11, 70, 0);
+  var moaLavabo = be('moa_bath:lavabo_roble', 9, null, true, 12, 70, 0);
+  var moaFre = be('moa_cookery:fre_roble', 9, null, true, 13, 70, 0);
+  var moaCaj = be('moa_cookery:caj_roble', 9, null, true, 14, 70, 0);
+  pipinhaFillContainers(level([moaFridge, moaAla, moaLavabo, moaFre, moaCaj]), 9, 9);
+  check('MOA fridge gets cold food table', tbl(moaFridge) === 'sunlit:chests/fridge');
+  check('MOA wall cupboard gets kitchen', tbl(moaAla) === 'sunlit:chests/kitchen');
+  check('MOA sink and basin get bathroom', tbl(moaLavabo) === 'sunlit:chests/bathroom' && tbl(moaFre) === 'sunlit:chests/bathroom');
+  check('MOA drawer without neighbor gets bedroom', tbl(moaCaj) === 'sunlit:chests/bedroom');
+
   var modChest = be('minecraft:chest', 27, 'mvs:chests/house', false, 0, 70, 0);
   var modBarrel = be('minecraft:barrel', 27, null, true, 2, 70, 0);
   pipinhaFillContainers(level([modChest, modBarrel]), 6, 6);

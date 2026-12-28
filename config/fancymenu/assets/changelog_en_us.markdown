@@ -118,6 +118,16 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Worlds from the 1.20.1 edition are converted on a copy, and blocks from mods that did not come along disappear
 + Item list (EMI with JEI): it loads without stopping on an error and shows the Chipped recipes again
 + The starting pickaxe and axe are now made of stone
++ MOA: ART: instruments, paintings and sculptures to decorate the house
++ MOA: BATH: complete bathrooms with bathtubs, sinks, showers, towels and bathrobes
++ MOA: COOKERY: kitchen furniture, appliances and food displays
++ MOA: ELECTRONICS: retro TVs, computers, game consoles and telephones
++ MOA: HOLIDAYS: Christmas, Easter, Halloween and Day of the Dead decorations
++ MOA: LIGHTS: lamps, table lights, chandeliers, posts and ceiling fans
++ MOA: SCIENCE: lab equipment, maps, microscopes and telescopes
++ MOA: TOYS: plushies of creatures from the game for every hour
++ Beyond Outdoors: garden, backyard, pool and street pieces; each set's blueprint turns into blocks at the stonecutter
++ This Rocks!: little rocks, sticks, pinecones, shells and geysers scattered across the world
 
 ### Removed
 - Splendid Slimes and Create: Splendid Cogs, along with their quests, offers and recipes

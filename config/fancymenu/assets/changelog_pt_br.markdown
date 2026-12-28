@@ -118,6 +118,16 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Mundos da edição 1.20.1 são convertidos numa cópia, e blocos de mods que não vieram somem na conversão
 + Lista de itens (EMI com JEI): carrega sem parar com erro e volta a mostrar as receitas do Chipped
 + A picareta e o machado do começo agora são de pedra
++ MOA: ART: instrumentos, quadros e esculturas para decorar a casa
++ MOA: BATH: banheiros completos com banheiras, cubas, chuveiros, toalhas e roupões
++ MOA: COOKERY: móveis de cozinha, eletrodomésticos e mesas de comida
++ MOA: ELECTRONICS: TVs, computadores, videogames e telefones antigos
++ MOA: HOLIDAYS: enfeites de Natal, Páscoa, Dia das Bruxas e Dia dos Mortos
++ MOA: LIGHTS: lâmpadas, luminárias, lustres, postes e ventiladores de teto
++ MOA: SCIENCE: equipamentos de laboratório, mapas, microscópios e telescópios
++ MOA: TOYS: pelúcias de criaturas do jogo para todas as horas
++ Beyond Outdoors: enfeites de jardim, quintal, piscina e rua; os projetos de cada conjunto viram blocos no cortador de pedra
++ This Rocks!: pedrinhas, gravetos, pinhas, conchas e gêiseres espalhados pelo mundo
 
 ### Saiu
 - Splendid Slimes e Create: Splendid Cogs, junto com as missões, ofertas e receitas ligadas a eles

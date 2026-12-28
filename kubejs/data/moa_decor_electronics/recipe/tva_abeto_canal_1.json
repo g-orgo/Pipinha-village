@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "minecraft:tag_tva_abeto_canal"
+    }
+  ],
+  "result": {
+    "id": "moa_decor_electronics:tva_abeto",
+    "count": 1
+  }
+}

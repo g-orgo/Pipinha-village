@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "minecraft:tag_laptop_gris_canal"
+    }
+  ],
+  "result": {
+    "id": "moa_decor_electronics:laptop_gris",
+    "count": 1
+  }
+}

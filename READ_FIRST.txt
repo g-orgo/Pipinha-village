@@ -13,7 +13,11 @@ Every new world is a map of floating islands, and you start aboard a flying
 boat. The islands use Terralith, Biomes O' Plenty and Oh The Biomes We've Gone,
 with caves from YUNG's Better Caves.
 
-To decorate: Decocraft, Unusual Furniture and Too Many Paintings.
+To decorate: Decocraft, Unusual Furniture, Too Many Paintings and the MOA
+set (Art, Bath, Cookery, Electronics, Holidays, Lights, Science and Toys),
+plus Beyond Outdoors for the garden, the pool and the street. This Rocks!
+scatters little rocks, sticks, pinecones, shells and geysers across the
+world.
 
 STATUS: scripts, quests, shops and towns from 1.20.1 are still being ported
 step by step (plan in docs/migracao/PLANO.md).

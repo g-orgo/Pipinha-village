@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "moa_decor_electronics:laptop_negra_codigo",
+    "moa_decor_electronics:laptop_negra_noticiero",
+    "moa_decor_electronics:laptop_negra_pollo",
+    "moa_decor_electronics:laptop_negra_minecraft",
+    "moa_decor_electronics:laptop_negra_youtube"
+  ]
+}

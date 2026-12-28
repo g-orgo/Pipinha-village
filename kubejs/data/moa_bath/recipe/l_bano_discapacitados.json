@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "b  ",
+    "bcd"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:blue_dye"
+    },
+    "b": {
+      "item": "minecraft:white_dye"
+    },
+    "c": {
+      "item": "moa_bath:gema_bano"
+    },
+    "d": {
+      "item": "minecraft:item_frame"
+    }
+  },
+  "result": {
+    "id": "moa_bath:l_bano_discapacitados",
+    "count": 1
+  }
+}

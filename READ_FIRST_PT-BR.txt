@@ -13,7 +13,10 @@ Todo mundo novo e um mapa de ilhas flutuantes, e voce comeca a bordo de um
 barco voador. As ilhas usam Terralith, Biomes O' Plenty e Oh The Biomes
 We've Gone, com cavernas do YUNG's Better Caves.
 
-Para decorar: Decocraft, Unusual Furniture e Too Many Paintings.
+Para decorar: Decocraft, Unusual Furniture, Too Many Paintings e a linha
+MOA (Arte, Banheiro, Cozinha, Eletronicos, Festas, Luzes, Ciencia e
+Brinquedos), mais Beyond Outdoors para o jardim, a piscina e a rua. This
+Rocks! espalha pedrinhas, gravetos, pinhas, conchas e geiseres pelo mundo.
 
 ESTADO: scripts, missoes, lojas e vilas da 1.20.1 ainda estao sendo
 portados por etapas (plano em docs/migracao/PLANO.md).

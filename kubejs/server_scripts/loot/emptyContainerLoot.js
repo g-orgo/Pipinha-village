@@ -28,16 +28,16 @@ const LOOT_FILL = {
   // never filled: redstone parts, single slot pots, cooking blocks, trash cans
   skip: /hopper|dropper|dispenser|crafter|decorated_pot|lectern|jukebox|brewing|furnace|smoker|campfire|chiseled_bookshelf|trash|garbage|recycl/,
   rules: [
-    [/fridge|freezer|cooler|icebox|ice_box/, "sunlit:chests/fridge"],
-    [/kitchen|cupboard|counter|pantry|spice/, "sunlit:chests/kitchen"],
-    [/sink|basin|toilet|bathroom|medicine|vanity|bathtub/, "sunlit:chests/bathroom"],
+    [/fridge|freezer|cooler|icebox|ice_box|refrigerador/, "sunlit:chests/fridge"],
+    [/kitchen|cupboard|counter|pantry|spice|\.ala_/, "sunlit:chests/kitchen"],
+    [/sink|basin|toilet|bathroom|medicine|vanity|bathtub|lavabo|\.fre_/, "sunlit:chests/bathroom"],
     [/wardrobe|dresser|closet|armoire/, "sunlit:chests/clothing"],
     [/desk|filing|mailbox/, "sunlit:chests/office"],
   ],
   // neighbors with these blocks or tables do not lend their table to a generic container
-  noLend: /fridge|freezer|cooler|icebox|ice_box|sink|basin|toilet|bathroom|medicine|vanity|bathtub/,
+  noLend: /fridge|freezer|cooler|icebox|ice_box|refrigerador|sink|basin|toilet|bathroom|medicine|vanity|bathtub|lavabo|\.fre_/,
   noLendTable: /spawn_bonus_chest|fridge|bathroom/,
-  bedroom: /drawer|cabinet|nightstand|night_stand|bedside/,
+  bedroom: /drawer|cabinet|nightstand|night_stand|bedside|\.caj_/,
   fallbackBedroom: "sunlit:chests/bedroom",
   fallback: "sunlit:chests/home",
 };

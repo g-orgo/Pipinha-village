@@ -333,7 +333,6 @@
   "society.husbandry.action.cooldown_1": "%s needs rest...",
   "society.husbandry.action.cooldown_2": "%s needs some time to rest",
   "society.husbandry.action.need_hearts": "%s doesn't trust you enough...",
-  "society.husbandry.action.no_drops": "%s has nothing to drop...",
   "society.husbandry.breeding.need_potion": "This animal can only be bred with a Miracle Potion!",
   "society.husbandry.breeding.infertile": "This animal cannot breed.",
   "society.husbandry.breeding.fail": "The Miracle Potion failed...",

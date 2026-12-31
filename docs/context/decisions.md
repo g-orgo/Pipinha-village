@@ -2140,7 +2140,7 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Pedido**: os animais de outros mods, domados, devem dar com a Tesoura Mágica os drops que dariam se fossem abatidos, como os vanilla.
 - **Causa**: `husbandryTools.js` e o ramo dos pets de `handleHusbandryBase` só deixavam a tesoura chegar em `#society:husbandry_animal`.
 - **Decisão**: todo pet domado (`global.isSocietyPet` e `global.isTamedAnimal`) segue as regras dos de fazenda: 5 corações, uma vez por dia, 7 de afeição, 15 XP, qualidade e talentos. O drop vem da tabela que o próprio animal usa ao morrer (`getLootTable()`), e o jogador conta como quem abateu, para sair também o que exige morte por jogador (náutilo). Selvagem fora da fazenda mantém o clique normal.
-- **Sem drop**: quem não solta nada ao morrer (lobo, raposa, axolote, abelha, os do Fauna and Orchestra e boa parte dos do Critters and Companions) avisa que não tem nada para soltar, sem gastar afeição nem dar XP. Nenhum drop novo foi inventado.
+- **Sem drop**: quem não solta nada ao morrer (lobo, raposa, axolote, abelha, os do Fauna and Orchestra e boa parte dos do Critters and Companions) avisa que não tem nada para soltar, sem gastar afeição nem dar XP. Nenhum drop novo foi inventado. **Substituído em 2026-12-31**: todo animal dá algo.
 - **Não mudou**: a Coletora Automática (`auto_grabber`) segue só para os de fazenda.
 - **Verificação**: Rhino do pack com stubs e tabelas lidas nos jars. Não visto no jogo.
 - **Reverter**: pelo git, em `husbandryTools.js`, `globalAnimalHandlers.js` e `zz_port_globals_misc.js`.
@@ -2424,3 +2424,26 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **RAM**: heap ao entrar no mundo igual ao de 26 a 30/12 (5,3 GB); nenhum vazamento novo. Fora do jogo, 22 processos do Claude Code somavam 2,2 GB.
 - **Verificação**: build, conteúdo do jar e consulta numa cópia do banco. Não visto no jogo. Exige reiniciar o jogo.
 - **Reverter**: voltar o valor para `-1.0`, apagar o `RegenPaceMixin` (classe e linha do `lod.mixins.json`) e recompilar.
+
+#### 2026-12-31: a Tesoura Mágica nunca volta vazia, em nenhum animal (pedido do dono)
+- **Pedido**: todos os animais dão algo com a Tesoura Mágica, também os que não soltam nada ao morrer; quem pode sortear vazio também não sai de mãos vazias.
+- **Levantamento**: classes de animal e tabelas de abate lidas nos 449 jars e no jogo base. Sem drop nenhum: 73 tipos `Animal`, `WaterAnimal` ou `AmbientCreature`, mais allay, cupim, kalappa e lobed skipper, que não são dessas classes.
+- **Decisão**: `global.magicShearsDrops` (`husbandryDefinitions.js`) diz o que cada animal dá quando a tabela vem vazia, por não ter drop ou por sorteio. Quem tem drop raro (chifre da cabra, asa da libélula, concha do náutilo) recebe um item comum, não o raro. O valor segue o dos drops comuns.
+- **Animal que entrar depois**: sem linha na lista, `global.getMagicShearsFallback` escolhe pelo tipo: aquático farinha de osso, voador ou morcego pena, pequeno (menos de 0,9 bloco) pele de coelho, os demais couro. Os peixes que só soltam farinha de osso às vezes usam esse padrão.
+- **Pilha vazia**: a tabela que sorteia zero devolve uma pilha de quantidade 0, que contava como drop. Agora é descartada antes da conta.
+- **Regras**: as mesmas para todos (5 corações, uma vez por dia, 7 de afeição, 15 XP, qualidade, talentos). O aviso `no_drops` saiu, porque não acontece mais. A Coletora Automática com Tesoura Mágica usa a mesma função, então o animal de fazenda também não sai vazio nela.
+- **Não mudou**: o que cai ao abater. Nenhuma tabela de loot foi tocada.
+- **Verificação**: a função no Rhino do pack, com stubs, nos 203 tipos; itens conferidos nos jars. Não visto no jogo; log `[magicShears]` com `tableDrops` e `drops`. Exige reiniciar o jogo.
+- **Reverter**: pelo git, `husbandryDefinitions.js`, `globalAnimalHandlers.js`, `zz_port_globals_misc.js` e os textos.
+
+#### 2026-12-31: contraptions desenhadas de cima no minimapa e no mapa grande (pedido do dono)
+
+- **Pedido**: "queria que elas aparecessem, não que houvesse um ícone", e "o ícone está muito distante de onde está mesmo essa contraption". Revoga o ícone de 2026-12-30 e o "nenhuma no minimapa".
+- **Causa da posição errada**: o ícone usava o centro da caixa de colisão. O Create alarga essa caixa em volta do eixo do rolamento, então o centro é sempre o rolamento. A ponte giratória do recorte tem o pivô em 327, -314 e o meio em 316, -302. Nas do Sable o ponto era o centro de massa, até 3 blocos fora do meio.
+- **Decisão**: o servidor faz a vista de cima de cada contraption (bloco mais alto de cada coluna) e manda uma vez a cada jogador; o cliente pinta com as cores e a sombra do FTB Chunks. O que está montado nela (hélice, leme) entra no desenho. Ela fica abaixo dos outros ícones. A dica do mouse continua no mapa grande.
+- **Lugar**: perto do jogador vale a pose que o jogo está desenhando; longe, a que o servidor manda 4 vezes por segundo.
+- **O que gira deitado** (moinho, hélice): um desenho por lado, feito quando aquele lado fica para cima pela primeira vez.
+- **Custo**: o desenho só é refeito quando um bloco vira outro, no máximo uma vez por segundo. Dirigível de 1138 blocos: alguns milissegundos e 315 bytes.
+- **Limites**: contraption que o servidor descarregou não aparece, como antes. Trem segue com o desenho do Create.
+- **Verificação**: as classes do jar rodadas fora do jogo com a ponte e os dois dirigíveis do save (área desenhada igual à do Sable, com menos de 1 bloco de diferença); os mixins aplicados de verdade nas classes dos mods. Não visto no jogo; o log `[shipMap] drew` diz o tamanho e o tempo de cada desenho.
+- **Reverter**: pelo git, o pacote `shipmap`, o `pipinha_skybound.shipmap.mixins.json` e os textos, e recompilar.

@@ -3,11 +3,13 @@ package com.pipinha.skybound.shipmap.mixin;
 import com.leclowndu93150.create_aeronautics_ftb_chunks.ShipMapSyncManager;
 import com.leclowndu93150.create_aeronautics_ftb_chunks.network.ShipMapDataPacket.ShipData;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
+import com.llamalad7.mixinextras.sugar.Local;
 import com.pipinha.skybound.shipmap.UnclaimedShips;
 import dev.ryanhcode.sable.sublevel.ServerSubLevel;
 import java.util.List;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
@@ -31,8 +33,8 @@ public abstract class ShipMapSyncManagerMixin {
 
     @ModifyExpressionValue(method = "tick",
             at = @At(value = "INVOKE", target = "Ljava/util/stream/Stream;toList()Ljava/util/List;"))
-    private static List<ShipData> pipinha$addUnclaimed(List<ShipData> claimed) {
-        return UnclaimedShips.appendTo(claimed);
+    private static List<ShipData> pipinha$addUnclaimed(List<ShipData> claimed, @Local ServerPlayer player) {
+        return UnclaimedShips.appendTo(claimed, player);
     }
 
     @Inject(method = "reset", at = @At("HEAD"))

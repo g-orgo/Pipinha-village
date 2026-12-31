@@ -771,8 +771,7 @@ const handleMagicHarvest = (name, data, e) => {
 
   let errorText = null;
   let droppedLoot = global.getMagicShearsOutput(level, target, player, undefined, player.stages);
-  let nothingToDrop = droppedLoot !== -1 && droppedLoot.length === 0 && global.isSocietyPet(target);
-  if (droppedLoot !== -1 && !nothingToDrop) {
+  if (droppedLoot !== -1) {
     server.runCommandSilent(
       `playsound minecraft:entity.sheep.shear block @a ${player.x} ${player.y} ${player.z}`
     );
@@ -797,8 +796,6 @@ const handleMagicHarvest = (name, data, e) => {
         "society.husbandry.action.need_hearts",
         name
       );
-    } else if (nothingToDrop) {
-      errorText = Text.translatable("society.husbandry.action.no_drops", name);
     }
     if (!player.isFake()) {
       try {

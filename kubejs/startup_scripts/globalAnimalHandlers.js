@@ -5,6 +5,10 @@ const $LootParams = Java.loadClass("net.minecraft.world.level.storage.loot.LootP
 const $LootContextParams = Java.loadClass("net.minecraft.world.level.storage.loot.parameters.LootContextParams");
 const $LootContextParamSets = Java.loadClass("net.minecraft.world.level.storage.loot.parameters.LootContextParamSets");
 const $ResourceLocation = Java.loadClass("net.minecraft.resources.ResourceLocation");
+const $LivingEntity = Java.loadClass("net.minecraft.world.entity.LivingEntity");
+const $WaterAnimal = Java.loadClass("net.minecraft.world.entity.animal.WaterAnimal");
+const $AmbientCreature = Java.loadClass("net.minecraft.world.entity.ambient.AmbientCreature");
+const $FlyingAnimal = Java.loadClass("net.minecraft.world.entity.animal.FlyingAnimal");
 const HUSBANDRY_OUTPUT_DEBUG = true;
 global.checkEntityTag = (() => {
   const registries = Java.loadClass("net.minecraft.core.registries.BuiltInRegistries");
@@ -367,6 +371,21 @@ global.handleSpecialHarvest = (
 };
 
 /**
+ * What the Magic Shears give when the kill table came out empty: the entry of global.magicShearsDrops
+ * (husbandryDefinitions.js) or, for an animal that is not there (a mod added later), a drop by its kind.
+ */
+global.getMagicShearsFallback = (target) => {
+  let drop = global.magicShearsDrops[global.nbtStr(target.type)];
+  if (!drop) {
+    if (target instanceof $WaterAnimal) drop = ["minecraft:bone_meal", 1];
+    else if (target instanceof $FlyingAnimal || target instanceof $AmbientCreature) drop = ["minecraft:feather", 1];
+    else if (target instanceof $LivingEntity && target.getBbWidth() < 0.9) drop = ["minecraft:rabbit_hide", 1];
+    else drop = ["minecraft:leather", 1];
+  }
+  return Item.of(drop[0], rnd(1, drop[1]));
+};
+
+/**
  * @param {Internal.Player|null} player
  * player.stages, or auto grabber NBT stages, or empty stages for mana milker
  * @param {Internal.Stages|SocietyStages} stages
@@ -408,16 +427,20 @@ global.getMagicShearsOutput = (level, target, player, plushieModifiers, stages) 
   const lootParams = lootBuilder.create($LootContextParamSets.ENTITY);
   let lootList = lootTable.getRandomItems(lootParams);
   if (!plushieModifiers && global.birdEggs[String(target.type)] && global.isTamedAnimal(target)) lootList.add(Item.of(global.birdEggs[String(target.type)]));
-  const droppedLoot = lootList.toArray();
+  // A roll of zero items is still listed, as an empty stack: it must not count as a drop.
+  const droppedLoot = [];
+  lootList.toArray().forEach((stack) => {
+    if (!stack.isEmpty()) droppedLoot.push(stack);
+  });
+  const tableDrops = droppedLoot.length;
+  if (tableDrops === 0) droppedLoot.push(global.getMagicShearsFallback(target));
   let harvestReady = hearts >= 5 && (freshAnimal || day > ageLastMagicHarvested);
-  if (HUSBANDRY_OUTPUT_DEBUG) console.info(`[magicShears] target=${target.type} hearts=${hearts} mood=${mood} quality=${mood >= 160 ? global.getHusbandryQuality(hearts, mood) : 0} day=${day} last=${ageLastMagicHarvested} ready=${harvestReady} table=${lootTableId} tableDrops=${droppedLoot.length}`);
+  if (HUSBANDRY_OUTPUT_DEBUG) console.info(`[magicShears] target=${target.type} hearts=${hearts} mood=${mood} quality=${mood >= 160 ? global.getHusbandryQuality(hearts, mood) : 0} day=${day} last=${ageLastMagicHarvested} ready=${harvestReady} table=${lootTableId} tableDrops=${tableDrops} drops=${droppedLoot.join(", ")}`);
   let newLoot = [];
   if (harvestReady) {
     if (!plushieModifiers || !plushieModifiers.resetDay) {
       data.ageLastMagicHarvested = day;
     }
-    // Many pets drop nothing even when killed: the try uses up the day but not the affection.
-    if (pet && droppedLoot.length === 0 && !stages.has("heretic")) return newLoot;
     data.affection = affection - 7;
     if (!plushieModifiers) {
       level.spawnParticles(

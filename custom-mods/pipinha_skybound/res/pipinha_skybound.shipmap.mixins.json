@@ -4,9 +4,13 @@
   "package": "com.pipinha.skybound.shipmap.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "PlotChunkHolderMixin",
     "ShipMapSyncManagerMixin"
   ],
   "client": [
+    "MapIconWidgetMixin",
+    "MinimapMixin",
+    "ShipIconsAccessor",
     "ShipMapIconMixin"
   ],
   "injectors": {

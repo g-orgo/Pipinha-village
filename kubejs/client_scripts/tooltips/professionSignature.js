@@ -9,8 +9,6 @@ ItemEvents.dynamicTooltips("pipinha:signature", (e) => {
   e.lines.add(Text.translatable(
     "society.profession.signature",
     String(info.name),
-    Text.translatable(`society.profession.${info.id}`),
-    Text.translatable(`society.profession.title.${global.PROFESSION_TITLES[info.tier - 1]}`),
     String(Math.round((global.SIGNATURE_TIER_MULTIPLIER[info.tier] - 1) * 100))
   ).gold());
 });

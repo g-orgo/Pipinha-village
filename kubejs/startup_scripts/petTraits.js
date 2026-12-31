@@ -84,12 +84,14 @@ console.info("[SOCIETY] petTraits.js loaded");
   };
 
   // Once a day, on the petting of a tamed pet. Never throws: the petting itself must go on.
-  const dailyFinds = (e, day, harvest) => {
+  const dailyFinds = global.timed("petTraits", (e, day, harvest) => {
     let data = e.target.persistentData;
     let type = String(e.target.type);
     try {
       if (e.player.isFake() || !global.isTamedAnimal(e.target)) return;
       if (Number(data.getInt("ageLastDroppedSpecial")) >= day) return;
+      // A hungry pet brings nothing. The day is not spent: once fed, it can still bring its finds.
+      if (day - data.getInt("ageLastFed") > 1) return;
       data.putInt("ageLastDroppedSpecial", day);
       regrowOre(e.target, e.server);
       global.husbandryForagingDefinitions.forEach((definition) => {
@@ -104,7 +106,7 @@ console.info("[SOCIETY] petTraits.js loaded");
     } catch (err) {
       logError("daily finds", err);
     }
-  };
+  });
 
   global.petTraits = { heartsOf: heartsOf, auraOf: auraOf, extraOreRolls: extraOreRolls, dailyFinds: dailyFinds };
 

@@ -1,22 +1,26 @@
 package com.pipinha.skybound.parcool;
 
+import com.pipinha.skybound.hull.CreateHull;
+import com.pipinha.skybound.hull.Hull;
+import com.pipinha.skybound.hull.SableHull;
+import com.pipinha.skybound.hull.mixin.EntityLevelAccessor;
 import dev.ryanhcode.sable.Sable;
 import dev.ryanhcode.sable.companion.math.JOMLConversion;
-import dev.ryanhcode.sable.companion.math.Pose3d;
 import dev.ryanhcode.sable.companion.math.Pose3dc;
 import dev.ryanhcode.sable.mixinterface.entity.entity_sublevel_collision.EntityMovementExtension;
 import dev.ryanhcode.sable.sublevel.SubLevel;
 import java.util.function.Supplier;
 import javax.annotation.Nullable;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
 import org.joml.Vector3d;
 
 /**
- * While open, the client player is described in the plot coordinates of a contraption (position, box,
- * rotation and motion), so ParCool's block checks, wall directions and block snapping read the real
- * blocks of the contraption. Closing it puts the player back and converts what the action changed.
+ * While open, the client player is described in the local coordinates of a contraption (position, box,
+ * rotation, motion and, on a Create one, the level), so ParCool's block checks, wall directions and block
+ * snapping read the real blocks of the contraption. Closing it puts the player back and converts what the action changed.
  */
 public final class ContraptionFrame implements AutoCloseable {
     // Thread local because the integrated server runs the same ParCool classes on its own thread.
@@ -24,7 +28,9 @@ public final class ContraptionFrame implements AutoCloseable {
     private static final double CONTACT_MARGIN = 1.0E-3;
     private static final double MAX_CONTACT_MARGIN = 0.08;
 
-    public final SubLevel subLevel;
+    public final Hull hull;
+    /** The real level: on a Create contraption the player has another one while the frame is open. */
+    public final Level level;
     private final Player player;
     private final Pose3dc pose;
     private final float[] worldYaw;
@@ -37,9 +43,10 @@ public final class ContraptionFrame implements AutoCloseable {
     private final Vec3 localMotion;
     private final AABB localBox;
 
-    private ContraptionFrame(Player player, SubLevel subLevel, Pose3dc pose, Pose3dc oldPose) {
+    private ContraptionFrame(Player player, Hull hull, Pose3dc pose, Pose3dc oldPose) {
         this.player = player;
-        this.subLevel = subLevel;
+        this.hull = hull;
+        this.level = player.level();
         this.pose = pose;
         float yawOffset = (float) Math.toDegrees(yaw(pose));
         this.worldYaw = readYaw();
@@ -72,16 +79,17 @@ public final class ContraptionFrame implements AutoCloseable {
         player.setDeltaMovement(this.localMotion);
         setOld(localOld);
         writeYaw(this.localYaw);
+        setLevel(hull.blocks(this.level));
         CURRENT.set(this);
     }
 
     /** Opens the frame for a tick that already ended: the player and the current pose match. */
     @Nullable
-    public static ContraptionFrame open(Player player, @Nullable SubLevel subLevel) {
-        if (subLevel == null || CURRENT.get() != null) {
+    public static ContraptionFrame open(Player player, @Nullable Hull hull) {
+        if (hull == null || CURRENT.get() != null) {
             return null;
         }
-        return new ContraptionFrame(player, subLevel, new Pose3d(subLevel.logicalPose()), lastPose(subLevel));
+        return new ContraptionFrame(player, hull, hull.pose(), hull.lastPose());
     }
 
     @Nullable
@@ -92,6 +100,7 @@ public final class ContraptionFrame implements AutoCloseable {
     @Override
     public void close() {
         CURRENT.remove();
+        setLevel(this.level);
         Vec3 endPos = this.player.position();
         Vec3 endMotion = this.player.getDeltaMovement();
         boolean boxChanged = this.player.getBoundingBox() != this.localBox;
@@ -113,6 +122,12 @@ public final class ContraptionFrame implements AutoCloseable {
 
     private Vec3 toWorldPoint(Vec3 local) {
         return this.worldPos.add(toWorldVector(this.pose, local.subtract(this.localPos)));
+    }
+
+    private void setLevel(Level level) {
+        if (this.player.level() != level) {
+            ((EntityLevelAccessor) this.player).pipinha$setLevelField(level);
+        }
     }
 
     private void setOld(Vec3 old) {
@@ -143,9 +158,9 @@ public final class ContraptionFrame implements AutoCloseable {
             return supplier;
         }
         Player player = origin.player;
-        SubLevel subLevel = origin.subLevel;
+        Hull hull = origin.hull;
         return () -> {
-            if (subLevel.isRemoved() || CURRENT.get() != null) {
+            if (hull.isRemoved() || CURRENT.get() != null) {
                 return null;
             }
             // Sable carries a tracked player from the last pose to the current one inside move().
@@ -154,9 +169,8 @@ public final class ContraptionFrame implements AutoCloseable {
             if (player.noPhysics && movement.sable$getCollisionInfo() != null) {
                 movement.sable$getCollisionInfo().inheritedMotion = null;
             }
-            boolean carried = !player.noPhysics && Sable.HELPER.getTrackingSubLevel(player) == subLevel;
-            Pose3dc pose = carried ? lastPose(subLevel) : new Pose3d(subLevel.logicalPose());
-            try (ContraptionFrame frame = new ContraptionFrame(player, subLevel, pose, pose)) {
+            Pose3dc pose = poseBeforeCarry(hull, player.noPhysics ? null : Sable.HELPER.getTrackingSubLevel(player));
+            try (ContraptionFrame frame = new ContraptionFrame(player, hull, pose, pose)) {
                 Vec3 local = supplier.get();
                 if (local == null) {
                     return null;
@@ -166,12 +180,15 @@ public final class ContraptionFrame implements AutoCloseable {
         };
     }
 
-    private static Pose3dc lastPose(SubLevel subLevel) {
-        Pose3d last = new Pose3d(subLevel.lastPose());
-        if (last.rotationPoint().lengthSquared() <= 0.0) {
-            last.rotationPoint().set(subLevel.logicalPose().rotationPoint());
+    /** The pose to aim with when Sable will still add the movement of the contraption it tracks. */
+    private static Pose3dc poseBeforeCarry(Hull hull, @Nullable SubLevel tracked) {
+        if (tracked != null && hull instanceof SableHull sable && sable.ship() == tracked) {
+            return hull.lastPose();
         }
-        return last;
+        if (tracked != null && hull instanceof CreateHull create && create.ship() == tracked) {
+            return create.poseBeforeShip();
+        }
+        return hull.pose();
     }
 
     static double upDot(Pose3dc pose) {

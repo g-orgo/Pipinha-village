@@ -2,8 +2,8 @@ console.info("[SOCIETY] petBond.js loaded");
 
 // Living with your own animals gives husbandry experience and affection, on top of the daily petting:
 // - every minute spent near them, with them following you, or riding one (the time adds up);
-// - every order of the pet wheel (petModeWheel.js) and every right click after the daily petting
-//   (startup_scripts/forgeEvents/petFirstInteraction.js), with a cooldown and a daily limit per animal.
+// - every order of the pet wheel (petModeWheel.js), with a cooldown and a daily limit per animal.
+// Right clicks never count: only the first interaction of the day is a petting.
 // Only animals tamed by the player count. Standing still without even looking around does not count.
 (function () {
   const DEBUG = true;
@@ -71,7 +71,7 @@ console.info("[SOCIETY] petBond.js loaded");
     }
   };
 
-  // An order or a right click. Never throws: a failure here must not block the action itself.
+  // An order of the pet wheel. Never throws: a failure here must not block the action itself.
   const act = (player, animal, why) => {
     try {
       let data = animal.persistentData;

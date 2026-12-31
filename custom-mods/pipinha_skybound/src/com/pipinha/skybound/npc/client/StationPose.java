@@ -5,27 +5,22 @@ import net.minecraft.client.model.PlayerModel;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.util.Mth;
+import org.joml.Vector3f;
 
-/** Puts the arms of an NPC on the block it stands at. The head is left alone: it already looks where it should. */
+/**
+ * Puts an NPC to work at the block or animal it stands at. The poses here only move the arms, and leave the head alone:
+ * it already looks where it should. The ones that use the whole body are in WorkPose.
+ */
 final class StationPose {
     // The player model is drawn at 15/16 of its size and its feet are at y 24, with y pointing down and -z forward.
-    private static final float MODEL_SCALE = 0.9375F;
-    private static final float FEET_Y = 24.0F;
+    static final float MODEL_SCALE = 0.9375F;
+    static final float FEET_Y = 24.0F;
     // The hand is not right under the shoulder joint, but a pixel to the outside.
     private static final float HAND_OFFSET = 1.0F;
     private static final float SHOULDER_REACH = 1.0F;
 
     private static final float STEER_SPEED = 0.05F;
     private static final float STEER_TURN = 0.8F;
-
-    private static final float STRIKE_TICKS = 26.0F;
-    private static final int STRIKES = 4;
-    private static final int STRIKE_BREAK = 2;
-    private static final float RAISE_END = 0.55F;
-    private static final float HIT_END = 0.7F;
-    private static final float RAISED = -1.9F;
-    private static final float HIT = -0.5F;
-    private static final float STRIKE_REST = -0.35F;
 
     private static final float TEND_TICKS = 170.0F;
     private static final float TEND_BUSY = 0.7F;
@@ -36,18 +31,27 @@ final class StationPose {
     private StationPose() {
     }
 
-    /** Blends the pose the model already has into the one of the station. */
-    static void apply(PlayerModel<?> model, Station station, float time, float weight, boolean leftHanded) {
-        // Straight torso and legs, so the shoulders are where the arms expect them.
-        toRest(model.body, weight);
-        toRest(model.leftLeg, weight);
-        toRest(model.rightLeg, weight);
+    /** Blends the pose the model already has into the one of the station, where the NPC has been for atStation ticks. */
+    static void apply(PlayerModel<?> model, Station station, float time, float atStation, float weight,
+            boolean leftHanded, boolean toolInHand) {
         switch (station.motion()) {
-            case STEER -> steer(model, station, time, weight);
-            case STRIKE -> strike(model, time, weight, leftHanded);
-            case TEND -> tend(model, station, time, weight);
-            case WATCH -> watch(model, time, weight);
+            case STRIKE -> WorkPose.strike(atStation, leftHanded).apply(model, weight);
+            case WORK -> WorkPose.work(station, atStation).apply(model, weight);
+            // The animal gets the hand without the tool.
+            case PET -> WorkPose.pet(station, atStation, leftHanded == toolInHand).apply(model, weight);
+            case STEER, TEND, WATCH -> {
+                // Straight torso and legs, so the shoulders are where the arms expect them.
+                toRest(model.body, weight);
+                toRest(model.leftLeg, weight);
+                toRest(model.rightLeg, weight);
+                switch (station.motion()) {
+                    case STEER -> steer(model, station, time, weight);
+                    case TEND -> tend(model, station, time, weight);
+                    default -> watch(model, time, weight);
+                }
+            }
         }
+        model.hat.copyFrom(model.head);
         model.jacket.copyFrom(model.body);
         model.leftSleeve.copyFrom(model.leftArm);
         model.rightSleeve.copyFrom(model.rightArm);
@@ -60,26 +64,6 @@ final class StationPose {
         float turn = Mth.sin(time * STEER_SPEED) * Mth.sin(time * STEER_SPEED * 0.37F) * STEER_TURN;
         reach(model.rightArm, -1.0F, station, turn, 0.0F, weight);
         reach(model.leftArm, 1.0F, station, -turn, 0.0F, weight);
-    }
-
-    private static void strike(PlayerModel<?> model, float time, float weight, boolean leftHanded) {
-        float cycle = time / STRIKE_TICKS;
-        float phase = Mth.frac(cycle);
-        float angle = STRIKE_REST;
-        if (Mth.floor(cycle) % (STRIKES + STRIKE_BREAK) < STRIKES) {
-            if (phase < RAISE_END) {
-                angle = Mth.lerp(smooth(phase / RAISE_END), STRIKE_REST, RAISED);
-            } else if (phase < HIT_END) {
-                float fall = (phase - RAISE_END) / (HIT_END - RAISE_END);
-                angle = Mth.lerp(fall * fall, RAISED, HIT);
-            } else {
-                angle = Mth.lerp(smooth((phase - HIT_END) / (1.0F - HIT_END)), HIT, STRIKE_REST);
-            }
-        }
-        ModelPart tool = leftHanded ? model.leftArm : model.rightArm;
-        ModelPart free = leftHanded ? model.rightArm : model.leftArm;
-        toPose(tool, angle, leftHanded ? 0.15F : -0.15F, 0.0F, 0.0F, weight);
-        toPose(free, -0.2F, 0.0F, leftHanded ? 0.08F : -0.08F, 0.0F, weight);
     }
 
     private static void tend(PlayerModel<?> model, Station station, float time, float weight) {
@@ -122,9 +106,13 @@ final class StationPose {
 
     private static void blend(ModelPart part, PartPose rest, float xRot, float yRot, float zRot, float zShift,
             float weight) {
-        part.x = Mth.lerp(weight, part.x, rest.x);
-        part.y = Mth.lerp(weight, part.y, rest.y);
-        part.z = Mth.lerp(weight, part.z, rest.z + zShift);
+        place(part, new Vector3f(rest.x, rest.y, rest.z + zShift), xRot, yRot, zRot, weight);
+    }
+
+    static void place(ModelPart part, Vector3f joint, float xRot, float yRot, float zRot, float weight) {
+        part.x = Mth.lerp(weight, part.x, joint.x);
+        part.y = Mth.lerp(weight, part.y, joint.y);
+        part.z = Mth.lerp(weight, part.z, joint.z);
         part.xRot = angle(weight, part.xRot, xRot);
         part.yRot = angle(weight, part.yRot, yRot);
         part.zRot = angle(weight, part.zRot, zRot);

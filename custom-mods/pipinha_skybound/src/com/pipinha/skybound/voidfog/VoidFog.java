@@ -11,6 +11,7 @@ import com.mojang.blaze3d.vertex.Tesselator;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import com.mojang.logging.LogUtils;
 import com.pipinha.skybound.PipinhaSkybound;
+import com.pipinha.skybound.SkyboundClientConfig;
 import java.io.IOException;
 import java.util.Set;
 import net.minecraft.client.Camera;
@@ -103,7 +104,7 @@ public final class VoidFog {
                 && (living.hasEffect(MobEffects.BLINDNESS) || living.hasEffect(MobEffects.DARKNESS))) {
             return;
         }
-        if (VoidFogConfig.STYLE.get() == VoidFogConfig.Style.SMOKE && VoidSmoke.ready()) {
+        if (SkyboundClientConfig.STYLE.get() == SkyboundClientConfig.Style.SMOKE && VoidSmoke.ready()) {
             VoidSmoke.draw(event, strength, lodDepth);
             return;
         }

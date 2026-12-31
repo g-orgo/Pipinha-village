@@ -2,7 +2,7 @@ package com.pipinha.skybound.npc;
 
 import de.markusbordihn.easynpc.entity.easynpc.EasyNPC;
 import de.markusbordihn.easynpc.entity.easynpc.data.NavigationDataCapable;
-import dev.ryanhcode.sable.sublevel.SubLevel;
+import com.pipinha.skybound.hull.Hull;
 import java.util.Comparator;
 import java.util.EnumSet;
 import java.util.List;
@@ -30,7 +30,7 @@ final class DeckStrollGoal extends AboardGoal {
     private final EasyNPC<?> npc;
     private final GiveWayGoal space;
     @Nullable
-    private SubLevel anchorShip;
+    private Hull anchorShip;
     private BlockPos anchor = BlockPos.ZERO;
     private int nextCheckTick;
     private int nextRefugeTick;
@@ -50,17 +50,17 @@ final class DeckStrollGoal extends AboardGoal {
     @Override
     public void tick() {
         this.passReachedNode();
-        if (this.mob.tickCount < this.nextCheckTick || !this.mob.getNavigation().isDone()) {
+        if (this.mob.tickCount < this.nextCheckTick || !this.walk().isDone()) {
             return;
         }
         this.nextCheckTick = this.mob.tickCount + CHECK_INTERVAL_TICKS;
-        SubLevel ship = this.ship();
+        Hull ship = this.ship();
         if (ship == null) {
             return;
         }
         Deck deck = new Deck(ship, this.mob);
         BlockPos cell = deck.cellOf(this.mob);
-        if (ship != this.anchorShip) {
+        if (!ship.equals(this.anchorShip)) {
             this.anchorShip = ship;
             this.anchor = this.findAnchor(deck, cell);
         }

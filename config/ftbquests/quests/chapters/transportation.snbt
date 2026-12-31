@@ -8,7 +8,30 @@
 		id: "minecraft:minecart"
 	}
 	id: "7F2FF813A6AF57FE"
-	images: [ ]
+	images: [
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "60F966C614B754D7"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 180.0d
+			width: 3.5d
+			x: -6.0d
+			y: -3.0d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "129514DAF983A39E"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 180.0d
+			width: 1.75d
+			x: -8.25d
+			y: -3.0d
+		}
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -48,8 +71,8 @@
 				item: { count: 1, id: "minecraft:rail" }
 				type: "item"
 			}]
-			x: -7.0d
-			y: -3.0d
+			x: -6.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["71C32483EE2418CA"]
@@ -115,35 +138,6 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["4622E3EC44CED1B6"]
-			icon: {
-				id: "smallships:oak_brigg"
-			}
-			id: "3BC6467B02D74FAC"
-			rewards: [
-				{
-					id: "672BC473C1F48AA5"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-				{
-					id: "61C707687DB1567B"
-					table_id: 5512012573742825763L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "31BD8DCF91D1BE89"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(smallships:ships)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -4.5d
-			y: 0.0d
-		}
-		{
 			dependencies: ["0C5B1C74E340882B"]
 			id: "0E93089181D8EE7B"
 			rewards: [{
@@ -159,8 +153,8 @@
 				item: { count: 1, id: "create:minecart_coupling" }
 				type: "item"
 			}]
-			x: -8.0d
-			y: -1.5d
+			x: -7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["53836B96EE81A695"]
@@ -382,8 +376,8 @@
 				id: "12B5F8FF7A12B850"
 				type: "checkmark"
 			}]
-			x: -10.0d
-			y: -4.5d
+			x: -7.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1E5531421815CDB3"]
@@ -404,7 +398,7 @@
 				id: "02AB91857638A71C"
 				type: "checkmark"
 			}]
-			x: -10.0d
+			x: -9.0d
 			y: -3.0d
 		}
 	]

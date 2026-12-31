@@ -2,18 +2,23 @@ package com.pipinha.skybound.voiditem;
 
 import com.mojang.logging.LogUtils;
 import com.pipinha.skybound.PipinhaSkybound;
+import com.pipinha.skybound.hull.CreateDecks;
 import dev.ryanhcode.sable.Sable;
 import dev.ryanhcode.sable.companion.math.BoundingBox3d;
+import java.util.ArrayList;
+import java.util.List;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.levelgen.Heightmap;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -81,11 +86,17 @@ public final class VoidItems {
     private static boolean logged;
     private static boolean loggedLeft;
     private static boolean loggedTree;
+    private static boolean loggedGroup;
 
-    /** Last thing a player broke, hit or used: what it drops shows up in the same tick. */
-    private static ServerLevel handLevel;
-    private static Vec3 handSpot = Vec3.ZERO;
+    /**
+     * Everything players broke, hit or used in this tick: what it drops shows up in the same tick. All the spots, not
+     * just the last: FTB Ultimine breaks a whole group and then drops it as new items at the first block.
+     */
+    private static final List<HandSpot> HAND_SPOTS = new ArrayList<>();
     private static long handTick;
+
+    private record HandSpot(ServerLevel level, Vec3 spot, Player player) {
+    }
 
     private VoidItems() {
     }
@@ -142,25 +153,47 @@ public final class VoidItems {
                 LOGGER.info("[voiditem] first felled tree, its items belong to {}: {} at {}", cutter.getScoreboardName(),
                         item.getItem(), item.position());
             }
-        } else if (!fromPlayer(item)
-                && (isPlayer(item.getOwner()) || item.getTarget() != null
-                || !event.loadedFromDisk() && (byHand(item, level) || atBody(item, level)))) {
-            mark(item);
+        } else if (!fromPlayer(item)) {
+            Player hand = event.loadedFromDisk() ? null : hand(item, level);
+            if (hand != null || isPlayer(item.getOwner()) || item.getTarget() != null
+                    || !event.loadedFromDisk() && atBody(item, level)) {
+                mark(item);
+            }
+            // Same rule as in onBlockDrops, for wood that was gathered and dropped again.
+            if (hand != null && item.getOwner() == null && item.getItem().is(ItemTags.LOGS)) {
+                item.setThrower(hand);
+            }
+            if (hand != null && HAND_SPOTS.size() > 1 && !loggedGroup) {
+                loggedGroup = true;
+                LOGGER.info("[voiditem] first item from a group of {} blocks, it belongs to {}: {} at {}",
+                        HAND_SPOTS.size(), hand.getScoreboardName(), item.getItem(), item.position());
+            }
         }
     }
 
     private static void remember(Player player, Vec3 spot) {
         if (isPlayer(player) && player.level() instanceof ServerLevel level) {
-            handLevel = level;
+            if (handTick != level.getGameTime()) {
+                handTick = level.getGameTime();
+                HAND_SPOTS.clear();
+            }
             // Blocks of a contraption live far away, but their items show up in the world.
-            handSpot = Sable.HELPER.projectOutOfSubLevel(level, spot);
-            handTick = level.getGameTime();
+            HAND_SPOTS.add(new HandSpot(level, Sable.HELPER.projectOutOfSubLevel(level, spot), player));
         }
     }
 
-    private static boolean byHand(ItemEntity item, ServerLevel level) {
-        return handLevel == level && handTick == level.getGameTime()
-                && Sable.HELPER.projectOutOfSubLevel(level, item.position()).closerThan(handSpot, HAND_REACH);
+    /** The player whose hand made this item show up, or null. */
+    private static Player hand(ItemEntity item, ServerLevel level) {
+        if (HAND_SPOTS.isEmpty() || handTick != level.getGameTime()) {
+            return null;
+        }
+        Vec3 position = Sable.HELPER.projectOutOfSubLevel(level, item.position());
+        for (HandSpot hand : HAND_SPOTS) {
+            if (hand.level() == level && position.closerThan(hand.spot(), HAND_REACH)) {
+                return hand.player();
+            }
+        }
+        return null;
     }
 
     private static boolean atBody(ItemEntity item, ServerLevel level) {
@@ -187,7 +220,7 @@ public final class VoidItems {
 
     @SubscribeEvent
     public static void onServerStopped(ServerStoppedEvent event) {
-        handLevel = null;
+        HAND_SPOTS.clear();
     }
 
     @SubscribeEvent
@@ -235,7 +268,9 @@ public final class VoidItems {
         }
         BoundingBox3d below = new BoundingBox3d(item.getX() - 0.5, bottom - LAST_DEPTH, item.getZ() - 0.5,
                 item.getX() + 0.5, item.getY(), item.getZ() + 0.5);
-        return !Sable.HELPER.getAllIntersecting(level, below).iterator().hasNext();
+        return !Sable.HELPER.getAllIntersecting(level, below).iterator().hasNext()
+                && CreateDecks.intersecting(level, new AABB(below.minX(), below.minY(), below.minZ(),
+                        below.maxX(), below.maxY(), below.maxZ())).isEmpty();
     }
 
     private static void turnAround(ItemEntity item, int bottom) {

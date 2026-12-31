@@ -1,0 +1,5 @@
+{
+  "entrypoints": [
+    "com.pipinha.freelook.shoulder.ShoulderPlugin"
+  ]
+}

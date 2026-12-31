@@ -13,22 +13,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [
-				"679F77E46148B5D1"
-				"77E2AE3656E32182"
-				"34FCF481CDFD3380"
-				"459BA5CC983CFAB9"
-				"287FFC7E15278504"
-				"28029230D7FD63D6"
-				"7D1394F6356086D0"
-				"23C02B36014CC450"
-				"382DC5EBB8C7C19E"
-				"3E08F21BA8F69499"
-				"318022FDED8803BD"
-				"2F61A7C4D90B3E58"
-				"5A3C91E07D264BF8"
-				"0056C1BBCA79C58A"
-			]
+			dependencies: ["6B02080000000004"]
 			id: "66E1AC55824DF1D9"
 			rewards: [
 				{
@@ -87,7 +72,11 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["66E1AC55824DF1D9"]
+			dependencies: [
+				"6B03030000000001"
+				"66E1AC55824DF1D9"
+			]
+			hide_until_deps_visible: true
 			id: "11A36B05684D70A9"
 			rewards: [{
 				id: "1AEF78FB20CE2313"
@@ -99,8 +88,8 @@
 				item: { count: 1, id: "netherdepthsupgrade:lava_fishing_rod" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 1.0d
+			x: -5.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["66E1AC55824DF1D9"]
@@ -150,7 +139,11 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["214BFF5CB710FFE2"]
+			dependencies: [
+				"6B03050000000001"
+				"214BFF5CB710FFE2"
+			]
+			hide_until_deps_visible: true
 			id: "4F698E7353FD76F1"
 			rewards: [{
 				id: "63206696243D6D35"
@@ -165,8 +158,8 @@
 				item: { count: 1, id: "society:espresso_machine" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -0.5d
+			x: 7.0d
+			y: 2.25d
 		}
 		{
 			dependencies: ["214BFF5CB710FFE2"]
@@ -190,7 +183,11 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["0F176FBF01ABB774"]
+			dependencies: [
+				"6B03010000000001"
+				"0F176FBF01ABB774"
+			]
+			hide_until_deps_visible: true
 			id: "711AC0F5208316D5"
 			tasks: [{
 				id: "58A708BD47826C8B"
@@ -259,7 +256,12 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["0F176FBF01ABB774"]
+			dependencies: [
+				"6B03050000000001"
+				"0F176FBF01ABB774"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
 			id: "79C92AEDE15E7E6D"
 			rewards: [{
 				id: "066F8F09F441E594"
@@ -274,11 +276,15 @@
 				item: { count: 1, id: "vintagedelight:fermenting_jar" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 2.75d
 			y: -1.0d
 		}
 		{
-			dependencies: ["0F176FBF01ABB774"]
+			dependencies: [
+				"6B03010000000001"
+				"0F176FBF01ABB774"
+			]
+			hide_until_deps_visible: true
 			id: "572D70993411EA53"
 			rewards: [{
 				id: "212C9E001544957C"
@@ -344,7 +350,11 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["214BFF5CB710FFE2"]
+			dependencies: [
+				"6B03050000000001"
+				"214BFF5CB710FFE2"
+			]
+			hide_until_deps_visible: true
 			id: "25569C0D687E6FA5"
 			rewards: [{
 				id: "5DEF7D3C10F81A09"
@@ -395,22 +405,7 @@
 			y: 1.5d
 		}
 		{
-			dependencies: [
-				"679F77E46148B5D1"
-				"77E2AE3656E32182"
-				"34FCF481CDFD3380"
-				"459BA5CC983CFAB9"
-				"287FFC7E15278504"
-				"28029230D7FD63D6"
-				"7D1394F6356086D0"
-				"23C02B36014CC450"
-				"382DC5EBB8C7C19E"
-				"3E08F21BA8F69499"
-				"318022FDED8803BD"
-				"2F61A7C4D90B3E58"
-				"5A3C91E07D264BF8"
-				"0056C1BBCA79C58A"
-			]
+			dependencies: ["6B03070000000001"]
 			id: "6F8709C925DE7237"
 			rewards: [{
 				id: "23B7515792CD7747"
@@ -616,7 +611,11 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["66E1AC55824DF1D9"]
+			dependencies: [
+				"6B03040000000001"
+				"66E1AC55824DF1D9"
+			]
+			hide_until_deps_visible: true
 			id: "3C9A245CFCD5D8E8"
 			rewards: [{
 				id: "6766C5B6D5AD2DF5"
@@ -631,8 +630,8 @@
 				item: { count: 1, id: "society:wine_keg" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 0.0d
+			x: -5.0d
+			y: 1.25d
 		}
 		{
 			dependencies: [
@@ -664,22 +663,7 @@
 			y: -3.0d
 		}
 		{
-			dependencies: [
-				"679F77E46148B5D1"
-				"77E2AE3656E32182"
-				"34FCF481CDFD3380"
-				"459BA5CC983CFAB9"
-				"287FFC7E15278504"
-				"28029230D7FD63D6"
-				"7D1394F6356086D0"
-				"23C02B36014CC450"
-				"382DC5EBB8C7C19E"
-				"3E08F21BA8F69499"
-				"318022FDED8803BD"
-				"2F61A7C4D90B3E58"
-				"5A3C91E07D264BF8"
-				"0056C1BBCA79C58A"
-			]
+			dependencies: ["6B03010000000001"]
 			id: "51772B6C1CD5DD1E"
 			rewards: [{
 				id: "03E0A5A2565799B6"
@@ -826,7 +810,11 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["0F176FBF01ABB774"]
+			dependencies: [
+				"6B03010000000001"
+				"0F176FBF01ABB774"
+			]
+			hide_until_deps_visible: true
 			id: "3492FA6A5DFCC390"
 			rewards: [{
 				id: "51B4932933C92BF1"
@@ -845,7 +833,11 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["214BFF5CB710FFE2"]
+			dependencies: [
+				"6B03010000000001"
+				"214BFF5CB710FFE2"
+			]
+			hide_until_deps_visible: true
 			id: "2746CBE8BDA47E40"
 			rewards: [{
 				id: "674EAF8B280ADA6F"
@@ -881,46 +873,7 @@
 			y: -3.5d
 		}
 		{
-			dependencies: [
-				"679F77E46148B5D1"
-				"77E2AE3656E32182"
-				"34FCF481CDFD3380"
-				"459BA5CC983CFAB9"
-				"287FFC7E15278504"
-				"28029230D7FD63D6"
-				"7D1394F6356086D0"
-				"23C02B36014CC450"
-				"382DC5EBB8C7C19E"
-				"3E08F21BA8F69499"
-				"318022FDED8803BD"
-				"2F61A7C4D90B3E58"
-				"5A3C91E07D264BF8"
-				"0056C1BBCA79C58A"
-			]
-			icon: {
-				id: "aeronautics:propeller_bearing"
-			}
-			id: "007C4A4A05C279ED"
-			rewards: [{
-				count: 2
-				id: "3492D94EF94AB99B"
-				item: {
-					count: 1
-					id: "numismatics:bevel"
-				}
-				type: "item"
-			}]
-			size: 1.5d
-			tasks: [{
-				id: "1B8A71E632F3A00C"
-				item: { count: 1, id: "aeronautics:propeller_bearing" }
-				type: "item"
-			}]
-			x: 2.0d
-			y: 5.0d
-		}
-		{
-			dependencies: ["007C4A4A05C279ED"]
+			dependencies: ["6B02080000000004"]
 			icon: {
 				id: "simulated:altitude_sensor"
 			}
@@ -934,13 +887,14 @@
 				}
 				type: "item"
 			}]
+			size: 1.5d
 			tasks: [{
 				id: "1B81DD3412DB07AE"
 				item: { count: 1, id: "simulated:altitude_sensor" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 4.0d
+			x: -1.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["5AFB032F4009F7F1"]
@@ -962,11 +916,11 @@
 				item: { count: 1, id: "aeronautics:adjustable_burner" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 4.0d
+			x: 1.0d
+			y: 5.0d
 		}
 		{
-			dependencies: ["007C4A4A05C279ED"]
+			dependencies: ["6B02080000000004"]
 			icon: {
 				id: "simulated:navigation_table"
 			}
@@ -985,8 +939,8 @@
 				item: { count: 1, id: "simulated:navigation_table" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 6.0d
+			x: 3.75d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -1023,8 +977,850 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 3.75d
 			y: 5.0d
+		}
+		{
+			dependencies: ["6B02080000000004"]
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:iron_hoe"
+			}
+			id: "6B03010000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03010000000001"
+				stage: "profession_farmer"
+				type: "gamestage"
+			}]
+			x: 2.25d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"291360E395E2BA29"
+				"1D21615AEE411491"
+				"3492FA6A5DFCC390"
+				"2746CBE8BDA47E40"
+				"0C5EB5F66FB04A29"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_hoe"
+			}
+			id: "6B03010000000002"
+			rewards: [
+				{
+					count: 4
+					id: "6D03010000000002"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7524D6E37237DB2F"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03010000000002"
+				stage: "profession_farmer"
+				type: "gamestage"
+			}]
+			x: 10.6d
+			y: -1.6d
+		}
+		{
+			dependencies: ["6B03020000000001"]
+			icon: {
+				id: "society:large_milk"
+			}
+			id: "6B03020000000010"
+			rewards: [{
+				count: 2
+				id: "6D03020000000010"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6C03020000000010"
+				item: { components: { "ftbfiltersystem:filter": "or(item(society:large_milk)item(society:large_goat_milk)item(society:large_sheep_milk)item(society:large_buffalo_milk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -5.25d
+		}
+		{
+			dependencies: ["6B03020000000001"]
+			icon: {
+				id: "society:large_egg"
+			}
+			id: "6B03020000000011"
+			rewards: [{
+				count: 2
+				id: "6D03020000000011"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6C03020000000011"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(society:large_eggs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6B03020000000011"]
+			id: "6B03020000000012"
+			rewards: [{
+				count: 2
+				id: "6D03020000000012"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6C03020000000012"
+				item: { count: 1, id: "society:mayonnaise" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6B03020000000001"]
+			id: "6B03020000000013"
+			rewards: [{
+				count: 2
+				id: "6D03020000000013"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6C03020000000013"
+				item: { count: 1, id: "society:fine_wool" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["6B03020000000013"]
+			id: "6B03020000000014"
+			rewards: [{
+				count: 2
+				id: "6D03020000000014"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C03020000000014"
+				item: { count: 1, id: "society:merino_wool" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["6B02080000000004"]
+			icon: {
+				id: "society:milk_pail"
+			}
+			id: "6B03020000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03020000000001"
+				stage: "profession_rancher"
+				type: "gamestage"
+			}]
+			x: 11.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"6B03020000000010"
+				"6B03020000000012"
+				"6B03020000000014"
+			]
+			icon: {
+				id: "society:milk_pail"
+			}
+			id: "6B03020000000002"
+			rewards: [{
+				count: 4
+				id: "6D03020000000002"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03020000000002"
+				stage: "profession_rancher"
+				type: "gamestage"
+			}]
+			x: 17.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["11A36B05684D70A9"]
+			icon: {
+				id: "netherdepthsupgrade:searing_cod"
+			}
+			id: "6B03030000000010"
+			rewards: [{
+				count: 2
+				id: "6D03030000000010"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6C03030000000010"
+				item: { components: { "ftbfiltersystem:filter": "or(item(netherdepthsupgrade:searing_cod)item(netherdepthsupgrade:magmacubefish)item(netherdepthsupgrade:blazefish)item(netherdepthsupgrade:lava_pufferfish)item(netherdepthsupgrade:glowdine)item(netherdepthsupgrade:obsidianfish)item(netherdepthsupgrade:bonefish))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.75d
+		}
+		{
+			dependencies: ["6B03030000000001"]
+			id: "6B03030000000011"
+			rewards: [
+				{
+					count: 2
+					id: "6D03030000000011"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "48278502295D99E2"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6C03030000000011"
+				item: { count: 1, id: "society:fish_radar" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.25d
+		}
+		{
+			dependencies: ["6B03030000000011"]
+			id: "6B03030000000012"
+			rewards: [
+				{
+					count: 2
+					id: "6D03030000000012"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "267118BC68448D65"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6C03030000000012"
+				item: { count: 1, id: "aquaculture:neptunium_ingot" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -3.25d
+		}
+		{
+			dependencies: ["6B02080000000004"]
+			icon: {
+				id: "aquaculture:iron_fishing_rod"
+			}
+			id: "6B03030000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03030000000001"
+				stage: "profession_fisher"
+				type: "gamestage"
+			}]
+			x: -7.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"6B03030000000010"
+				"6B03030000000012"
+			]
+			icon: {
+				id: "aquaculture:iron_fishing_rod"
+			}
+			id: "6B03030000000002"
+			rewards: [{
+				count: 4
+				id: "6D03030000000002"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03030000000002"
+				stage: "profession_fisher"
+				type: "gamestage"
+			}]
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3C9A245CFCD5D8E8"]
+			icon: {
+				id: "vinery:red_wine"
+			}
+			id: "6B03040000000010"
+			rewards: [{
+				count: 2
+				id: "6D03040000000010"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6C03040000000010"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(society:wine)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6B03040000000001"]
+			id: "6B03040000000011"
+			rewards: [{
+				count: 2
+				id: "6D03040000000011"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C03040000000011"
+				item: { count: 1, id: "kaleidoscope_tavern:barrel" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6B03040000000011"]
+			id: "6B03040000000012"
+			rewards: [{
+				count: 2
+				id: "6D03040000000012"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C03040000000012"
+				item: { count: 1, id: "kaleidoscope_tavern:shaker" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6B03040000000001"]
+			id: "6B03040000000013"
+			rewards: [
+				{
+					count: 2
+					id: "6D03040000000013"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7BA25C2B2935F609"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6C03040000000013"
+				item: { count: 1, id: "brewery:copper_brewingstation" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["6B02080000000004"]
+			icon: {
+				id: "vinery:wine_bottle"
+			}
+			id: "6B03040000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03040000000001"
+				stage: "profession_winemaker"
+				type: "gamestage"
+			}]
+			x: -7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6B03040000000010"
+				"6B03040000000012"
+				"6B03040000000013"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "vinery:wine_bottle"
+			}
+			id: "6B03040000000002"
+			rewards: [{
+				count: 4
+				id: "6D03040000000002"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03040000000002"
+				stage: "profession_winemaker"
+				type: "gamestage"
+			}]
+			x: -3.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["6B03050000000001"]
+			id: "6B03050000000010"
+			rewards: [{
+				count: 2
+				id: "6D03050000000010"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C03050000000010"
+				item: { count: 1, id: "kaleidoscope_cookery:stockpot" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.375d
+		}
+		{
+			dependencies: ["6B03050000000001"]
+			id: "6B03050000000011"
+			rewards: [{
+				count: 2
+				id: "6D03050000000011"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C03050000000011"
+				item: { count: 1, id: "herbalbrews:tea_kettle" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.625d
+		}
+		{
+			dependencies: ["6B02080000000004"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "6B03050000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03050000000001"
+				stage: "profession_cook"
+				type: "gamestage"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"79C92AEDE15E7E6D"
+				"4F698E7353FD76F1"
+				"25569C0D687E6FA5"
+				"6B03050000000010"
+				"6B03050000000011"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "6B03050000000002"
+			rewards: [{
+				count: 4
+				id: "6D03050000000002"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03050000000002"
+				stage: "profession_cook"
+				type: "gamestage"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6B03060000000001"]
+			id: "6B03060000000010"
+			rewards: [{
+				count: 2
+				id: "6D03060000000010"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C03060000000010"
+				item: { count: 1, id: "society:magma_geode" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6B03060000000010"]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "6B03060000000011"
+			rewards: [{
+				count: 2
+				id: "6D03060000000011"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "6C03060000000011"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:gems)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 6.375d
+		}
+		{
+			dependencies: ["6B03060000000010"]
+			icon: {
+				id: "society:marble"
+			}
+			id: "6B03060000000012"
+			rewards: [{
+				count: 2
+				id: "6D03060000000012"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "6C03060000000012"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(society:mineral)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 7.625d
+		}
+		{
+			dependencies: ["6B03060000000001"]
+			icon: {
+				id: "justhammers:gold_hammer"
+			}
+			id: "6B03060000000013"
+			rewards: [{
+				count: 2
+				id: "6D03060000000013"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C03060000000013"
+				item: { components: { "ftbfiltersystem:filter": "or(item(justhammers:gold_hammer)item(justhammers:diamond_hammer)item(justhammers:netherite_hammer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6B02080000000004"]
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "6B03060000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03060000000001"
+				stage: "profession_blacksmith"
+				type: "gamestage"
+			}]
+			x: 7.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"6B03060000000011"
+				"6B03060000000012"
+				"6B03060000000013"
+			]
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "6B03060000000002"
+			rewards: [{
+				count: 4
+				id: "6D03060000000002"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03060000000002"
+				stage: "profession_blacksmith"
+				type: "gamestage"
+			}]
+			x: 12.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6B03070000000001"]
+			icon: {
+				id: "betterarcheology:chicken_fossil"
+			}
+			id: "6B03070000000010"
+			rewards: [{
+				count: 2
+				id: "6D03070000000010"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C03070000000010"
+				item: { components: { "ftbfiltersystem:filter": "or(item(betterarcheology:chicken_fossil)item(betterarcheology:sheep_fossil)item(betterarcheology:wolf_fossil)item(betterarcheology:ocelot_fossil)item(betterarcheology:villager_fossil)item(betterarcheology:creeper_fossil)item(betterarcheology:guardian_fossil))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: -7.75d
+		}
+		{
+			dependencies: ["6B02080000000004"]
+			icon: {
+				id: "minecraft:brush"
+			}
+			id: "6B03070000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03070000000001"
+				stage: "profession_scavenger"
+				type: "gamestage"
+			}]
+			x: -3.75d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"7ADD57C8AF4092B2"
+				"1571D0424A7A34D1"
+				"4DC073ABF3D72467"
+				"3B6640956F047EC8"
+				"17C8B0197B8636E7"
+				"6B03070000000010"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:brush"
+			}
+			id: "6B03070000000002"
+			rewards: [{
+				count: 4
+				id: "6D03070000000002"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C03070000000002"
+				stage: "profession_scavenger"
+				type: "gamestage"
+			}]
+			x: 9.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"6B03010000000002"
+				"6B03020000000002"
+				"6B03030000000002"
+				"6B03040000000002"
+				"6B03050000000002"
+				"6B03060000000002"
+				"6B03070000000002"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6B03080000000003"
+			invisible: true
+			tasks: [{
+				id: "6C03080000000003"
+				stage: "profession_chosen"
+				type: "gamestage"
+			}]
+			x: 14.75d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6B03080000000003"
+				"3291A30C1D1B009D"
+				"1AA78CF8A14DEE76"
+				"08CFE766C9645FC8"
+				"527F7721ED60868C"
+				"0462313FFAEC4054"
+				"44ACDBB4DE598EA6"
+				"6C95E6AEEC55CFA5"
+				"3DE36C9FBCB58800"
+				"294F7F4305312611"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6B03080000000004"
+			rewards: [
+				{
+					count: 8
+					id: "6D03080000000004"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "0B105AC8EA981AEC"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "6C03080000000004"
+				stage: "profession_chosen"
+				type: "gamestage"
+			}]
+			x: 14.75d
+			y: 0.5d
 		}
 	]
 }

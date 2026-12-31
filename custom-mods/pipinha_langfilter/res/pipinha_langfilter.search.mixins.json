@@ -1,0 +1,26 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.langfilter.mixin.search",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "DisplayNameSearchMixin",
+    "EmiNameQueryMixin",
+    "FactorySearchMixin",
+    "FtbFluidSearchMixin",
+    "HoverNameMethodMixin",
+    "HoverNameSearchMixin",
+    "JeiListElementMixin",
+    "LanguageNamesMixin",
+    "QuarkChestSearchMixin",
+    "RechiseledSearchMixin",
+    "RefinedAutocrafterSearchMixin",
+    "RefinedGridResourceMixin",
+    "StockKeeperSearchMixin",
+    "TooltipSearchMixin",
+    "TrophySearchMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

@@ -4,13 +4,22 @@
   "package": "com.pipinha.skybound.hook.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "HangingMenuMixin",
+    "HangingSlotMixin",
     "HookEntityMixin",
     "PlayerHookHandlerMixin",
+    "PlayerTeleportMixin",
     "ServerHookHandlerMixin",
     "VectorHelperMixin"
   ],
   "client": [
-    "HookEntityRendererMixin"
+    "HangingItemMixin",
+    "HangingModelMixin",
+    "HangingRendererMixin",
+    "HookChainMixin",
+    "HookEntityRendererMixin",
+    "RopeRideDispatcherInvoker",
+    "RopeRideMixin"
   ],
   "injectors": {
     "defaultRequire": 1

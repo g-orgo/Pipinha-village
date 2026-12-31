@@ -375,6 +375,11 @@ const initializeFarmAnimal = (day, target, level) => {
   let newBaseDay = day - 1;
   if (!data.getInt("ageLastPet")) data.ageLastPet = newBaseDay;
   if (!data.getInt("ageLastFed")) data.ageLastFed = newBaseDay;
+  // Pets had no hunger until 2026-12-30 and carry an old day here: they start as fed yesterday, only once.
+  if (global.isSocietyPet(target) && !data.getBoolean("petHunger")) {
+    data.putBoolean("petHunger", true);
+    if (data.getInt("ageLastFed") < newBaseDay) data.putInt("ageLastFed", newBaseDay);
+  }
   if (!data.getInt("ageLastDroppedSpecial")) data.ageLastDroppedSpecial = newBaseDay;
   if (!data.getInt("ageLastMagicHarvested")) data.ageLastMagicHarvested = newBaseDay;
   if (!data.getInt("ageLastMoodSet")) data.ageLastMoodSet = newBaseDay;
@@ -625,7 +630,6 @@ const handleMilk = (name, data, day, hungry, e) => {
   if (player.cooldowns.isOnCooldown(item)) return;
   if (player.isFake() && data.getInt("affection") < 100) return;
   let errorText = null;
-  let messageSent = false;
   let milkItem = global.getMilk(level, target, data, player, day, true, undefined, player.stages);
 
   if (milkItem !== -1) {
@@ -669,7 +673,7 @@ const handleMilk = (name, data, day, hungry, e) => {
   }
   if (errorText && !player.isFake()) {
     try {
-      messageSent = server.runCommandSilent(global.getEmbersTextAPICommand(
+      server.runCommandSilent(global.getEmbersTextAPICommand(
         player.username,
         global.animalMessageSettings,
         20,
@@ -677,8 +681,8 @@ const handleMilk = (name, data, day, hungry, e) => {
       ));
     } catch (err) {
       console.error(`[SOCIETY] animal feedback command failed: ${err}`);
+      player.tell(errorText);
     }
-    if (!messageSent) player.tell(errorText);
   }
 };
 
@@ -768,7 +772,8 @@ const handleMagicHarvest = (name, data, e) => {
   let errorText = null;
   let messageSent = false;
   let droppedLoot = global.getMagicShearsOutput(level, target, player, undefined, player.stages);
-  if (droppedLoot !== -1) {
+  let nothingToDrop = droppedLoot !== -1 && droppedLoot.length === 0 && global.isSocietyPet(target);
+  if (droppedLoot !== -1 && !nothingToDrop) {
     server.runCommandSilent(
       `playsound minecraft:entity.sheep.shear block @a ${player.x} ${player.y} ${player.z}`
     );
@@ -793,6 +798,8 @@ const handleMagicHarvest = (name, data, e) => {
         "society.husbandry.action.need_hearts",
         name
       );
+    } else if (nothingToDrop) {
+      errorText = Text.translatable("society.husbandry.action.no_drops", name);
     }
     if (!player.isFake()) {
       try {
@@ -942,11 +949,12 @@ global.handleHusbandryBase = (hand, player, item, target, level, server) => {
       let data = target.persistentData;
       let name = target.customName ? target.customName : global.getTranslatedEntityName(String(target.type));
       let ageLastFed = data.getInt("ageLastFed");
-      let peckish = !pet && day - ageLastFed == 1;
-      let hungry = !pet && day - ageLastFed > 1;
+      let peckish = day - ageLastFed == 1;
+      let hungry = day - ageLastFed > 1;
       let affection = data.getInt("affection");
       let hearts = Math.floor((affection > 1000 ? 1000 : affection) / 100);
-      player.swing();
+      // An empty hand after today's petting only reads the hearts: no petting gesture.
+      if (day > data.getInt("ageLastPet") || !item.isEmpty()) player.swing();
       let mood = global.getOrFetchMood(level, target, day, player, false, true);
       let lostProduce = mood < 64 && Math.random() < mood / 64;
       handlePet(name, data, mood, day, peckish, hungry, eventData);
@@ -961,10 +969,12 @@ global.handleHusbandryBase = (hand, player, item, target, level, server) => {
       if (pet) {
         // Gift at 10 hearts (server_scripts/entities/animalPet.js).
         if (global.runtime.petGift) global.runtime.petGift(player, target);
-        // Candied Animal Feed works on every pet and tamed animal too (once a day, like on farm animals).
-        if (item.id === "society:candied_animal_feed") handleFeed(data, day, eventData);
+        // Every animal gets hungry and eats any animal feed (once a day, like farm animals).
+        if (item.hasTag("society:animal_feed")) handleFeed(data, day, eventData);
         // Daily finds of a tamed pet (petTraits.js); farm animals have global.handleSpecialHarvest below.
         if (global.petTraits) global.petTraits.dailyFinds(eventData, day, handleSpecialItem);
+        // Magic Shears on a tamed pet: the drops of its kill, same rules as on farm animals.
+        if (item.id === "society:magic_shears" && global.isTamedAnimal(target)) handleMagicHarvest(name, data, eventData);
         return;
       }
       if (item.hasTag("society:animal_feed") && !pet)

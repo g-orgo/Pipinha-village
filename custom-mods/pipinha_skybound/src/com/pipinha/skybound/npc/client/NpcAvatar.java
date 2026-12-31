@@ -34,6 +34,7 @@ public final class NpcAvatar {
     private static final boolean HAS_NPCS = ModList.get().isLoaded("easy_npc");
     private static final Map<Entity, NpcAvatar> AVATARS = new WeakHashMap<>();
     private static final float STATION_STEP = 1.0F / 8.0F;
+    private static final float PET_FOLLOW = 0.25F;
     private static final int LONG_UNSEEN_TICKS = 10;
 
     private static boolean punchy = ModList.get().isLoaded("punchy_moves");
@@ -44,6 +45,7 @@ public final class NpcAvatar {
     private AvatarPlayer player;
     @Nullable
     private Station station;
+    private int stationSince;
     private float stationWeight;
     private float oldStationWeight;
     private int lastTick = Integer.MIN_VALUE;
@@ -89,13 +91,20 @@ public final class NpcAvatar {
         int elapsed = this.lastTick == Integer.MIN_VALUE ? LONG_UNSEEN_TICKS : Math.abs(mob.tickCount - this.lastTick);
         this.lastTick = mob.tickCount;
         Station wanted = StationSync.of(mob);
+        boolean sameAnimal = wanted != null && this.station != null && wanted.motion() == Station.Motion.PET
+                && this.station.motion() == Station.Motion.PET;
+        if (sameAnimal && this.stationWeight > 0.0F) {
+            // It moves a little under the hand.
+            this.station = this.station.follow(wanted, PET_FOLLOW);
+        }
         // The arms leave one block before they go to another.
-        if (wanted != null && !wanted.equals(this.station)
-                && (this.stationWeight <= 0.0F || elapsed >= LONG_UNSEEN_TICKS)) {
+        if (wanted != null && (this.stationWeight <= 0.0F
+                || elapsed >= LONG_UNSEEN_TICKS && !wanted.equals(this.station))) {
             this.station = wanted;
+            this.stationSince = mob.tickCount;
             LOGGER.info("[npcAnim] {}: {}", mob.getName().getString(), wanted);
         }
-        boolean stays = wanted != null && wanted.equals(this.station);
+        boolean stays = wanted != null && (sameAnimal || wanted.equals(this.station));
         float step = elapsed >= LONG_UNSEEN_TICKS ? 1.0F : STATION_STEP;
         this.oldStationWeight = this.stationWeight;
         this.stationWeight = Mth.clamp(this.stationWeight + (stays ? step : -step), 0.0F, 1.0F);
@@ -154,7 +163,8 @@ public final class NpcAvatar {
             }
         }
         if (this.station != null && weight > 0.0F) {
-            StationPose.apply(model, this.station, age, weight, mob.getMainArm() == HumanoidArm.LEFT);
+            StationPose.apply(model, this.station, age, age - this.stationSince, weight,
+                    mob.getMainArm() == HumanoidArm.LEFT, !mob.getMainHandItem().isEmpty());
         }
     }
 

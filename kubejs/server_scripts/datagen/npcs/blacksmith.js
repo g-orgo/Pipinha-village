@@ -49,7 +49,7 @@ if (global.runtime.datagenDialog) {
         ["Hmmm nobody seems to be buying pitchforks at Leon's.", "Or maybe a certain someone forgot to put in an order again..."],
         "How are you doing today? No, really! I've got all the time in the world for you.",
         ["It's crazy how many tools Ace seems to go through every week!", "Everyone here has been working so hard!", "...Except maybe Leon..."],
-        ["Ace told me more about the Skull Cavern last night...", "Apparently the desert caves are full of gold and iridium!", "Also "],
+        ["Ace told me more about the Skull Cavern last night...", "Apparently the desert caves are full of gold and iridium!"],
         ["I was taking a walk the other day and noticed a Limpet staring at me from a cave!", "What a cute little snail!"],
         ["Caroline refuses to go with any other suppliers for the stuff I make.", "I guess I should take that as a compliment but that's more work for me..."],
         ["Did you hear what Leon was saying about Caroline?", "Actually I shouldn't spread rumors, talk to Leon yourself about it."],

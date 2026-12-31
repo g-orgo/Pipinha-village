@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.cityspacing.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "IslandStructureTerrainMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

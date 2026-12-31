@@ -33,6 +33,17 @@ const MACHINE_RECIPES = [
   global.extractinatorRecipes,
 ];
 
+// Machine inputs that already went through a process that raised their value. A sub-process means
+// several steps, so an item made in a single one (resin from a tree, wine from grapes) gets no line.
+// A new multi-step chain needs its intermediate item here.
+const PROCESSED_INPUTS = [
+  "herbalbrews:ground_coffee", // milled coffee beans
+  "youkaishomecoming:coffee_powder", // ground coffee beans
+  "botania:mana_string", // string infused in a mana pool
+  "minecraft:golden_carrot", // carrot crafted with gold nuggets
+  "society:maple_syrup", // tapped from a maple
+];
+
 const tradeValue = (id) => {
   if (!id || !global.trades.has(id)) return 0;
   const trade = global.trades.get(id);
@@ -82,6 +93,8 @@ const recipeOutput = (recipe) => {
 };
 
 const info = {};
+// Outputs that some recipe makes straight from a raw ingredient: one step is enough for them
+const singleStep = {};
 
 const register = (outputId, coins, pct, inputId, inputCost) => {
   if (coins <= 0 || pct <= 0) return;
@@ -101,6 +114,10 @@ MACHINE_RECIPES.forEach((map) => {
     const inputCost = tradeValue(inputId);
     const outputValue = tradeValue(out.id);
     if (inputCost <= 0 || outputValue <= 0) return;
+    if (PROCESSED_INPUTS.indexOf(inputId) === -1) {
+      singleStep[out.id] = true;
+      return;
+    }
     const perItemCost = inputCost / Math.max(1, out.count);
     const coins = Math.round(outputValue - perItemCost);
     const pct = Math.round((coins / perItemCost) * 100);
@@ -113,8 +130,9 @@ MACHINE_RECIPES.forEach((map) => {
 // (Map -> lista, objeto -> JSON), diferente de objeto aninhado.
 const exportTable = {};
 Object.keys(info).forEach((id) => {
+  if (singleStep[id]) return;
   exportTable[id] = info[id].coins + "|" + info[id].pct;
 });
 global.processValue = exportTable;
 
-console.info(`[SOCIETY] globalProcessValue.js: ${Object.keys(info).length} itens com bônus de subprocesso`);
+console.info(`[SOCIETY] globalProcessValue.js: ${Object.keys(exportTable).length} itens com bônus de subprocesso`);

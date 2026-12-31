@@ -5,6 +5,7 @@ import de.markusbordihn.easynpc.data.objective.ObjectiveDataEntry;
 import de.markusbordihn.easynpc.data.objective.ObjectiveType;
 import de.markusbordihn.easynpc.entity.easynpc.EasyNPC;
 import de.markusbordihn.easynpc.entity.easynpc.data.ObjectiveDataCapable;
+import com.pipinha.skybound.hull.CreateDecks;
 import dev.ryanhcode.sable.Sable;
 import java.util.List;
 import java.util.regex.Matcher;
@@ -21,8 +22,8 @@ import net.neoforged.neoforge.event.tick.EntityTickEvent;
 import org.slf4j.Logger;
 
 /**
- * Makes every EasyNPC that walks around respect the space of the players, and gives the villagers the habit of visiting
- * the blocks of their trade and their behavior on Sable contraptions. Only loaded when EasyNPC is present.
+ * Makes every EasyNPC that walks around respect the space of the players aboard, and gives the villagers the habit of
+ * visiting the blocks of their trade and their behavior on contraptions, of Sable and of Create. Only loaded when EasyNPC is present.
  */
 public final class NpcsAboard {
     private static final Logger LOGGER = LogUtils.getLogger();
@@ -47,6 +48,7 @@ public final class NpcsAboard {
             return;
         }
         RideGoal.holdStill(mob);
+        DeckWalk.of(mob).tick();
         WorkplaceGoal workplace = findGoal(mob, WorkplaceGoal.class);
         if (workplace != null) {
             workplace.faceWork();
@@ -64,7 +66,8 @@ public final class NpcsAboard {
         }
         String villager = villagerId(mob);
         boolean needsWorkplace = villager != null && workplace == null;
-        boolean needsDeck = Sable.HELPER.getTrackingSubLevel(mob) != null && findGoal(mob, DeckStrollGoal.class) == null;
+        boolean needsDeck = (Sable.HELPER.getTrackingSubLevel(mob) != null || CreateDecks.isCarried(mob))
+                && findGoal(mob, DeckStrollGoal.class) == null;
         if (space != null && !needsWorkplace && !needsDeck) {
             return;
         }

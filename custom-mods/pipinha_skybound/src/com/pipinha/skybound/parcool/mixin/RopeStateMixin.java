@@ -3,9 +3,9 @@ package com.pipinha.skybound.parcool.mixin;
 import com.alrex.parcool.common.grapple.RopeState;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
+import com.pipinha.skybound.hull.HullLevel;
 import com.pipinha.skybound.parcool.ContraptionFrame;
-import dev.ryanhcode.sable.Sable;
-import dev.ryanhcode.sable.sublevel.SubLevel;
+import com.pipinha.skybound.parcool.ContraptionParkour;
 import net.minecraft.core.Direction;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.level.Level;
@@ -27,8 +27,10 @@ public abstract class RopeStateMixin {
             return hit;
         }
         ContraptionFrame frame = ContraptionFrame.current();
-        SubLevel own = frame == null ? null : frame.subLevel;
-        return Sable.HELPER.getContaining(level, block.getBlockPos()) == own
+        // The level of a Create contraption has only its own blocks.
+        boolean same = frame == null ? ContraptionParkour.hullAt(level, block.getLocation()) == null
+                : level instanceof HullLevel || frame.hull.equals(ContraptionParkour.hullAt(level, block.getLocation()));
+        return same
                 ? hit : BlockHitResult.miss(to, Direction.UP, block.getBlockPos());
     }
 }

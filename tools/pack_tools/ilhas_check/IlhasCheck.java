@@ -37,7 +37,7 @@ public class IlhasCheck {
         MappedRegistry reg = (MappedRegistry) BuiltInRegistries.DENSITY_FUNCTION_TYPE;
         for (var f : MappedRegistry.class.getDeclaredFields())
             if (f.getType() == boolean.class) { f.setAccessible(true); f.setBoolean(reg, false); }
-        for (String[] t : new String[][]{{"axis", "AxisDensityFunction"}, {"floor", "FloorDensityFunction"}, {"cellular", "CellularDensityFunction"}}) {
+        for (String[] t : new String[][]{{"axis", "AxisDensityFunction"}, {"floor", "FloorDensityFunction"}, {"cellular", "CellularDensityFunction"}, {"shift", "ShiftDensityFunction"}}) {
             var f = Class.forName(base + t[1]).getDeclaredField("DATA_CODEC");
             f.setAccessible(true);
             reg.register(ResourceKey.create(Registries.DENSITY_FUNCTION_TYPE, ResourceLocation.fromNamespaceAndPath("lithostitched", t[0])),

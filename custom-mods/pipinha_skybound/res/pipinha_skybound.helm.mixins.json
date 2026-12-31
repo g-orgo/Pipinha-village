@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.skybound.helm.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "SteeringWheelCenterSoundMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

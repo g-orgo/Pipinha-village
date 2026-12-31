@@ -24,25 +24,6 @@
 			]
 		},
 		{
-			"id": 1,
-			"speaker": {
-				"translate": "dialog.npc.blacksmith.name",
-				"color": "white"
-			},
-			"text": [
-				{
-					"translate": "dialog.npc.blacksmith.chatter_friendship2.9.line_1"
-				}
-			],
-			"portraits": [
-				{
-					"path": "blacksmith.png",
-					"position": "INLINE",
-					"brightness": 1
-				}
-			]
-		},
-		{
 			"id": "end",
 			"speaker": {
 				"translate": "dialog.npc.blacksmith.name",
@@ -50,7 +31,7 @@
 			},
 			"text": [
 				{
-					"translate": "dialog.npc.blacksmith.chatter_friendship2.9.line_2"
+					"translate": "dialog.npc.blacksmith.chatter_friendship2.9.line_1"
 				}
 			],
 			"portraits": [

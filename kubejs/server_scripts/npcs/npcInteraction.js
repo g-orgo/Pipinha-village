@@ -16,6 +16,63 @@ const dialogLengths = {
     wise_oak: { chatterLengths: [7.0, 5.0, 5.0, 5.0, 5.0, 8.0], giftResponseLengths: { loved: 0.0, liked: 0.0, neutral: 0.0, disliked: 0.0, hated: 0.0 } },
     witch: { chatterLengths: [7.0, 5.0, 6.0, 8.0, 6.0, 5.0], giftResponseLengths: { loved: 5.0, liked: 5.0, neutral: 5.0, disliked: 5.0, hated: 6.0 } },
 }
+// Answers to a gift that only make sense for some sorts of item (global.villagerItemSort) or for a #tag. The
+// others suit anything. Numbers follow giftResponse in datagen/npcs/<id>.js.
+const giftResponseSorts = {
+    banker: {
+        loved: { 3: "thing", 6: "food,drink" },
+        neutral: { 7: "thing,clothes" },
+        disliked: { 11: "thing" },
+    },
+    blacksmith: {
+        loved: { 0: "thing,clothes" },
+        liked: { 2: "thing" },
+        neutral: { 0: "thing", 5: "thing" },
+        disliked: { 1: "thing,clothes", 6: "thing" },
+    },
+    carpenter: { liked: { 2: "food,drink,thing", 3: "thing,clothes" } },
+    fisher: {
+        neutral: { 5: "thing", 7: "thing,clothes", 8: "thing" },
+        disliked: { 0: "thing", 5: "food,thing" },
+    },
+    librarian: {
+        loved: { 1: "clothes", 2: "clothes", 3: "#society:sheep_products", 4: "thing,clothes" },
+        neutral: { 0: "thing,clothes", 1: "thing,clothes", 4: "thing,clothes" },
+    },
+    market: {
+        loved: { 2: "thing,clothes", 8: "thing,clothes" },
+        neutral: { 5: "thing,clothes", 8: "thing" },
+    },
+    shepherd: {
+        liked: { 1: "thing,clothes", 4: "food" },
+        neutral: { 4: "food,thing" },
+    },
+    trader: {
+        loved: { 0: "food", 1: "food", 3: "food,drink" },
+        neutral: { 0: "food,drink" },
+        disliked: { 4: "thing" },
+    },
+    witch: {
+        loved: { 2: "food,drink", 3: "thing" },
+        liked: { 2: "thing,clothes" },
+        neutral: { 1: "thing,clothes", 2: "thing", 3: "thing,clothes" },
+        disliked: { 1: "thing" },
+        hated: { 1: "thing,clothes" },
+    },
+};
+
+const pickGiftResponse = (npcId, giftValue, item) => {
+    const rules = (giftResponseSorts[npcId] || {})[giftValue] || {};
+    const sort = townCall("gift sort", () => global.villagerItemSort(item)) || "thing";
+    const fit = [];
+    let i, rule;
+    for (i = 0; i < dialogLengths[npcId].giftResponseLengths[giftValue]; i++) {
+        rule = rules[i];
+        if (!rule || (rule.startsWith("#") ? item.hasTag(rule.slice(1)) : rule.split(",").indexOf(sort) >= 0)) fit.push(i);
+    }
+    return fit[Math.floor(Math.random() * fit.length)];
+};
+
 // 1.21.1: enchantments need the server registries, so the table is built on first use, not at script load.
 let maxGiftsCache = null;
 const getMaxGifts = () => {
@@ -66,6 +123,37 @@ const townCall = (label, fn) => {
     }
 };
 
+// BEGIN SUPPLIES TALK (tested by tools/pack_tools/js_harness/run_supplies_talk.sh)
+const $NpcDialogManager = Java.loadClass("top.yourzi.dialog.DialogManager");
+const $NpcDialogNetwork = Java.loadClass("top.yourzi.dialog.network.NetworkHandler");
+// Talks already use "start", 1, 2... and "end" as ids of entries with text.
+const SUPPLIES_END = "supplies_end";
+
+// The talk of the day ends in the options of the supplies menu, instead of opening the NPC's own shop.
+// Works on the JSON because the server sends each dialog whole to the player ("dialog show" does the same).
+const withSuppliesOptions = (talkJson, menuJson) => {
+    let talk = JSON.parse(talkJson);
+    let last = talk.entries.filter((entry) => entry.text).pop();
+    let options = JSON.parse(menuJson).entries[0].options;
+    options.forEach((option) => { option.target = SUPPLIES_END; });
+    delete last.commands;
+    last.options = options;
+    talk.entries = talk.entries.filter((entry) => entry.text);
+    talk.entries.push({ id: SUPPLIES_END });
+    return JSON.stringify(talk);
+};
+
+const showSuppliesTalk = (server, player, talkId, menuId) => {
+    let manager = $NpcDialogManager.getInstance();
+    let toJson = (id) => {
+        let sequence = manager.createPlayerSpecificSequence(manager.getDialogSequence(id), player, server);
+        return String($NpcDialogManager.GSON["toJson(java.lang.Object)"](sequence));
+    };
+    $NpcDialogNetwork.sendShowDialogToPlayer(player, talkId, withSuppliesOptions(toJson(talkId), toJson(menuId)));
+    return true;
+};
+// END SUPPLIES TALK
+
 const handleNpc = (e, npcId, level, server, target, player, item) => {
     if (!dialogLengths[npcId]) {
         console.warn(`[npcInteraction] click ignored: ${npcId} is not a known NPC`);
@@ -74,6 +162,8 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
     let day = global.getDay(level);
     let interactionCommandResult = -1;
     let professionDialog;
+    let talkId;
+    let suppliesDialog;
     let chatGain;
     if (!player.persistentData.npcData) player.persistentData.npcData = {}
     let npcData = player.persistentData.npcData[npcId];
@@ -141,7 +231,7 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
             }
             if (day > global.nbtNum(npcData.dayLastGifted) + 3 || global.nbtNum(npcData.dayLastGifted) - day > 1) {
                 let giftValue = global.getVillagerGiftResult(npcId, item.id);
-                dialogNumber = Math.floor(Math.random() * dialogLengths[npcId].giftResponseLengths[giftValue]);
+                dialogNumber = pickGiftResponse(npcId, giftValue, item);
                 let friendshipModification = 0;
                 switch (giftValue) {
                     case "hated":
@@ -207,8 +297,11 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
                 dialogNumber = townCall("crush talk", () => global.townChatterNumber(player, npcId, hearts, dialogNumber, dialogLengths[npcId].chatterLengths[hearts])) ?? dialogNumber;
 
                 professionDialog = townCall("profession line", () => global.townProfessionDialog(player, npcId, hearts, dialogNumber));
-                interactionCommandResult = global.showDialog(server, player, professionDialog || `${npcId}_chatter_friendship${hearts}_${dialogNumber}`);
-                npcInteractionDebug(`chatter command player=${player.username} npc=${npcId} result=${interactionCommandResult}`);
+                talkId = professionDialog || `${npcId}_chatter_friendship${hearts}_${dialogNumber}`;
+                suppliesDialog = townCall("supplies shop", () => global.professionShopDialog(player, npcId));
+                interactionCommandResult = suppliesDialog && townCall("supplies talk", () => showSuppliesTalk(server, player, talkId, suppliesDialog));
+                if (!interactionCommandResult) interactionCommandResult = global.showDialog(server, player, talkId);
+                npcInteractionDebug(`chatter command player=${player.username} npc=${npcId} talk=${talkId} supplies=${suppliesDialog} result=${interactionCommandResult}`);
                 npcData.dayLastChatted = day
                 global.rememberVillager(player, npcId, "visit");
                 chatGain = global.townFriendship(player, npcId, 5);
@@ -222,7 +315,7 @@ const handleNpc = (e, npcId, level, server, target, player, item) => {
                 townCall("order offer", () => global.townOrderOffer(player, npcId, day));
             } else {
                 // The partner of a profession also runs its supplies shop, so the click asks which one to open.
-                let suppliesDialog = townCall("supplies shop", () => global.professionShopDialog(player, npcId));
+                suppliesDialog = townCall("supplies shop", () => global.professionShopDialog(player, npcId));
                 if (suppliesDialog) {
                     global.showDialog(server, player, suppliesDialog);
                 } else if (npcId === "carpenter") {

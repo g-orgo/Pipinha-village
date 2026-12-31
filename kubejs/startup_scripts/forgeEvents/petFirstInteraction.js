@@ -97,11 +97,8 @@ NativeEvents.onEvent(PET_FIRST_PRIORITY.HIGHEST, ENTITY_INTERACT_EVENT, (e) => {
     if (pettable) {
       console.info(`[SOCIETY] pet-first check: target=${target.type} hand=${hand} day=${global.getDay(level)} last=${target.persistentData.getInt("ageLastPet")} item=${item.id} should=${shouldPetFirst}`);
     }
-    // Any other click of the owner still counts as company (server_scripts/entities/petBond.js).
-    if (!shouldPetFirst && taming === "none" && hand === "MAIN_HAND" && global.runtime.petBond) {
-      global.runtime.petBond.act(player, target, "click");
-    }
-    // An empty-hand click after today's petting only shows the hearts HUD. Redomesticate and
+    // Only the first interaction of the day is a petting: an empty-hand click after it only shows
+    // the hearts HUD, with no affection, experience, heart particle or arm swing. Redomesticate and
     // vanilla consume the owner's click on a tamed animal (sit, follow) before animalBase.js
     // sees it, so the HUD is sent from here and the click is not cancelled.
     showHearts = !shouldPetFirst && taming !== "tamed" && pettable && hand === "MAIN_HAND" && item.isEmpty();

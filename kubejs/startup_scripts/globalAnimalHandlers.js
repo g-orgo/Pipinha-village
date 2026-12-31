@@ -80,6 +80,8 @@ global.getHusbandryQuality = (hearts, mood, milk) => {
         heartQuality = Math.floor((hearts % 11) / 2 - 2);
       }
     }
+    // Early reward: the first quality level comes at 3 hearts.
+    if (hearts >= 3) heartQuality = Math.max(1, heartQuality);
   }
   if (mood > 224) moodQuality = 3;
   else if (mood > 192) moodQuality = 2;
@@ -389,15 +391,21 @@ global.getMagicShearsOutput = (level, target, player, plushieModifiers, stages) 
     global.nbtStr(target.type) === "meadow:wooly_cow"
       ? ["minecraft", "cow"]
       : global.nbtStr(target.type).split(":");
-  const lootTableId = $ResourceLocation.parse(`${targetId[0]}:entities/${targetId[1]}`);
+  // Pets (any animal that is not a farm animal) drop what they would drop if killed.
+  const pet = !plushieModifiers && global.isSocietyPet(target);
+  const lootTableId = pet
+    ? target.getLootTable().location()
+    : $ResourceLocation.parse(`${targetId[0]}:entities/${targetId[1]}`);
   const lootTable = level.server.reloadableRegistries().getLootTable(lootTableId);
-  const lootParams = new $LootParams.Builder(level)
+  let lootBuilder = new $LootParams.Builder(level)
     .withParameter($LootContextParams.ORIGIN, target.position())
     .withParameter($LootContextParams.THIS_ENTITY, target)
     .withParameter($LootContextParams.DAMAGE_SOURCE, target.damageSources().generic())
     .withParameter($LootContextParams.TOOL, player ? player.getMainHandItem() : Item.empty)
-    .withLuck(player && !player.isFake() ? player.getLuck() : 0)
-    .create($LootContextParamSets.ENTITY);
+    .withLuck(player && !player.isFake() ? player.getLuck() : 0);
+  // Drops that need a kill by a player count too.
+  if (player && !player.isFake()) lootBuilder = lootBuilder.withParameter($LootContextParams.LAST_DAMAGE_PLAYER, player);
+  const lootParams = lootBuilder.create($LootContextParamSets.ENTITY);
   let lootList = lootTable.getRandomItems(lootParams);
   if (!plushieModifiers && global.birdEggs[String(target.type)] && global.isTamedAnimal(target)) lootList.add(Item.of(global.birdEggs[String(target.type)]));
   const droppedLoot = lootList.toArray();
@@ -408,6 +416,8 @@ global.getMagicShearsOutput = (level, target, player, plushieModifiers, stages) 
     if (!plushieModifiers || !plushieModifiers.resetDay) {
       data.ageLastMagicHarvested = day;
     }
+    // Many pets drop nothing even when killed: the try uses up the day but not the affection.
+    if (pet && droppedLoot.length === 0 && !stages.has("heretic")) return newLoot;
     data.affection = affection - 7;
     if (!plushieModifiers) {
       level.spawnParticles(

@@ -29,6 +29,13 @@
   p.level = over; run('sethome', p); check('old point removed in its own dimension', Object.keys(end.points.map).length === 0);
   other = makePlayer(server, over, 1, 2, 3); other.uuid = 'u2';
   check('homes are per player', run('home', other) === 0);
+
+  other.deck = true;
+  check('/sethome on a Create contraption', run('sethome', other) === 1 && other.told === 'pipinha.home.set_ship');
+  ANCHORS.held = [];
+  check('/home on it waits for the contraption', run('home', other) === 1 && ANCHORS.held.length === 1 && ANCHORS.followed[ANCHORS.held[0]]);
+  other.deck = false; ANCHORS.forgotten = 0;
+  check('/sethome back on the ground', run('sethome', other) === 1 && other.told === 'pipinha.home.set' && ANCHORS.forgotten === 1);
 })();
 
 (function () {

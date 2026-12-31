@@ -75,6 +75,13 @@ ItemEvents.rightClicked("society:crystal_of_regret_professions", (e) => {
     server.runCommandSilent(
       `ftbquests change_progress ${player.username} reset ${professionContractQuests[id]}`
     );
+    // Hides the path of the dropped profession in chapters II, III and IV
+    // (gate ids from tools/pack_tools/profession_paths).
+    [2, 3, 4].forEach((chapter) => {
+      server.runCommandSilent(
+        `ftbquests change_progress ${player.username} reset 6B0${chapter}0${global.professionIds.indexOf(id) + 1}0000000001`
+      );
+    });
   });
   // Scoreboard boost and Mercantil discount stages follow the professions.
   global.syncProfessions(server, player);

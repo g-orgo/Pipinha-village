@@ -9,9 +9,9 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.goal.Goal;
 
 /**
- * Attack order for the pets that have no attack of their own (cow, duck, rabbit, bee...). Called by
+ * Attack for the pets that have none of their own (shiba, cat, cow, duck, bee...). Called by
  * kubejs/server_scripts/entities/petAssistOwner.js. It is not a MeleeAttackGoal on purpose: that is how
- * the script tells the pets that join fights by themselves.
+ * the script tells the pets that bite by themselves.
  */
 public final class PetStrike extends Goal {
     /** Before every goal of the animal: running away, following, eating. */

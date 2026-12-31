@@ -1,666 +1,1571 @@
 {
  "type": "minecraft:flat_cache",
  "argument": {
-  "type": "minecraft:range_choice",
-  "input": "pipinha:ilhas/mascara_massiva",
-  "min_inclusive": -100.0,
-  "max_exclusive": 100000.0,
-  "when_in_range": {
-   "type": "minecraft:clamp",
-   "input": {
-    "type": "minecraft:add",
-    "argument1": 0.0,
-    "argument2": {
-     "type": "minecraft:mul",
-     "argument1": 1.7,
-     "argument2": {
-      "type": "minecraft:noise",
-      "noise": "pipinha:ilhas_temperatura",
-      "xz_scale": 1.0,
-      "y_scale": 0.0
-     }
+  "type": "minecraft:spline",
+  "spline": {
+   "coordinate": "pipinha:ilhas/indice",
+   "points": [
+    {
+     "location": 0.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 1.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 2.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 3.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 4.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 5.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 6.0,
+     "value": -0.55,
+     "derivative": 0.0
+    },
+    {
+     "location": 7.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 8.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 9.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 10.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 11.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 12.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 13.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 14.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 15.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 16.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 17.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 18.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 19.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 20.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 21.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 22.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 23.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 24.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 25.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 26.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 27.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 28.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 29.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 30.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 31.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 32.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 33.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 34.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 35.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 36.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 37.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 38.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 39.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 40.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 41.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 42.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 43.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 44.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 45.0,
+     "value": 0.45,
+     "derivative": 0.0
+    },
+    {
+     "location": 46.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 47.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 48.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 49.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 50.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 51.0,
+     "value": -0.55,
+     "derivative": 0.0
+    },
+    {
+     "location": 52.0,
+     "value": -0.55,
+     "derivative": 0.0
+    },
+    {
+     "location": 53.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 54.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 55.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 56.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 57.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 58.0,
+     "value": -0.55,
+     "derivative": 0.0
+    },
+    {
+     "location": 59.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 60.0,
+     "value": -0.55,
+     "derivative": 0.0
+    },
+    {
+     "location": 61.0,
+     "value": -0.55,
+     "derivative": 0.0
+    },
+    {
+     "location": 62.0,
+     "value": -0.55,
+     "derivative": 0.0
+    },
+    {
+     "location": 63.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 64.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 65.0,
+     "value": -0.55,
+     "derivative": 0.0
+    },
+    {
+     "location": 66.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 67.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 68.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 69.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 70.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 71.0,
+     "value": -0.55,
+     "derivative": 0.0
+    },
+    {
+     "location": 72.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 73.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 74.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 75.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 76.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 77.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 78.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 79.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 80.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 81.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 82.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 83.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 84.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 85.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 86.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 87.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 88.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 89.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 90.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 91.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 92.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 93.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 94.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 95.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 96.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 97.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 98.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 99.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 100.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 101.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 102.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 103.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 104.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 105.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 106.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 107.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 108.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 109.0,
+     "value": 0.1,
+     "derivative": 0.0
+    },
+    {
+     "location": 110.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 111.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 112.0,
+     "value": 0.1,
+     "derivative": 0.0
+    },
+    {
+     "location": 113.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 114.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 115.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 116.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 117.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 118.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 119.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 120.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 121.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 122.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 123.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 124.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 125.0,
+     "value": 0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 126.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 127.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 128.0,
+     "value": 0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 129.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 130.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 131.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 132.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 133.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 134.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 135.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 136.0,
+     "value": 0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 137.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 138.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 139.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 140.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 141.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 142.0,
+     "value": 0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 143.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 144.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 145.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 146.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 147.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 148.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 149.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 150.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 151.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 152.0,
+     "value": 0.45,
+     "derivative": 0.0
+    },
+    {
+     "location": 153.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 154.0,
+     "value": 0.45,
+     "derivative": 0.0
+    },
+    {
+     "location": 155.0,
+     "value": 0.45,
+     "derivative": 0.0
+    },
+    {
+     "location": 156.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 157.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 158.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 159.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 160.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 161.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 162.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 163.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 164.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 165.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 166.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 167.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 168.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 169.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 170.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 171.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 172.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 173.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 174.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 175.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 176.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 177.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 178.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 179.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 180.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 181.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 182.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 183.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 184.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 185.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 186.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 187.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 188.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 189.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 190.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 191.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 192.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 193.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 194.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 195.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 196.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 197.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 198.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 199.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 200.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 201.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 202.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 203.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 204.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 205.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 206.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 207.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 208.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 209.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 210.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 211.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 212.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 213.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 214.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 215.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 216.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 217.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 218.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 219.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 220.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 221.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 222.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 223.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 224.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 225.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 226.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 227.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 228.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 229.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 230.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 231.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 232.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 233.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 234.0,
+     "value": 0.6,
+     "derivative": 0.0
+    },
+    {
+     "location": 235.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 236.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 237.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 238.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 239.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 240.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 241.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 242.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 243.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 244.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 245.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 246.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 247.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 248.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 249.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 250.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 251.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 252.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 253.0,
+     "value": -0.2,
+     "derivative": 0.0
+    },
+    {
+     "location": 254.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 255.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 256.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 257.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 258.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 259.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 260.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 261.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 262.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 263.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 264.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 265.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 266.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 267.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 268.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 269.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 270.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 271.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 272.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 273.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 274.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 275.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 276.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 277.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 278.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 279.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 280.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 281.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 282.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 283.0,
+     "value": -0.8,
+     "derivative": 0.0
+    },
+    {
+     "location": 284.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 285.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 286.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 287.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 288.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 289.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 290.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 291.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 292.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 293.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 294.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 295.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 296.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 297.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 298.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 299.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 300.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 301.0,
+     "value": 0.28,
+     "derivative": 0.0
+    },
+    {
+     "location": 302.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 303.0,
+     "value": 0.1,
+     "derivative": 0.0
+    },
+    {
+     "location": 304.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 305.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 306.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 307.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 308.0,
+     "value": -0.05,
+     "derivative": 0.0
+    },
+    {
+     "location": 309.0,
+     "value": 0.1,
+     "derivative": 0.0
+    },
+    {
+     "location": 310.0,
+     "value": -0.35,
+     "derivative": 0.0
+    },
+    {
+     "location": 311.0,
+     "value": -0.05,
+     "derivative": 0.0
     }
-   },
-   "min": -0.85,
-   "max": 0.85
-  },
-  "when_out_of_range": {
-   "type": "minecraft:spline",
-   "spline": {
-    "coordinate": "pipinha:ilhas/indice",
-    "points": [
-     {
-      "location": 0.0,
-      "value": -0.8,
-      "derivative": 0.0
-     },
-     {
-      "location": 1.0,
-      "value": -0.8,
-      "derivative": 0.0
-     },
-     {
-      "location": 2.0,
-      "value": -0.8,
-      "derivative": 0.0
-     },
-     {
-      "location": 3.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 4.0,
-      "value": -0.8,
-      "derivative": 0.0
-     },
-     {
-      "location": 5.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 6.0,
-      "value": -0.55,
-      "derivative": 0.0
-     },
-     {
-      "location": 7.0,
-      "value": -0.8,
-      "derivative": 0.0
-     },
-     {
-      "location": 8.0,
-      "value": -0.8,
-      "derivative": 0.0
-     },
-     {
-      "location": 9.0,
-      "value": -0.8,
-      "derivative": 0.0
-     },
-     {
-      "location": 10.0,
-      "value": -0.8,
-      "derivative": 0.0
-     },
-     {
-      "location": 11.0,
-      "value": -0.55,
-      "derivative": 0.0
-     },
-     {
-      "location": 12.0,
-      "value": -0.8,
-      "derivative": 0.0
-     },
-     {
-      "location": 13.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 14.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 15.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 16.0,
-      "value": -0.8,
-      "derivative": 0.0
-     },
-     {
-      "location": 17.0,
-      "value": -0.8,
-      "derivative": 0.0
-     },
-     {
-      "location": 18.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 19.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 20.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 21.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 22.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 23.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 24.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 25.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 26.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 27.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 28.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 29.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 30.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 31.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 32.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 33.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 34.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 35.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 36.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 37.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 38.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 39.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 40.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 41.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 42.0,
-      "value": -0.55,
-      "derivative": 0.0
-     },
-     {
-      "location": 43.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 44.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 45.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 46.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 47.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 48.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 49.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 50.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 51.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 52.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 53.0,
-      "value": 0.8,
-      "derivative": 0.0
-     },
-     {
-      "location": 54.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 55.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 56.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 57.0,
-      "value": -0.8,
-      "derivative": 0.0
-     },
-     {
-      "location": 58.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 59.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 60.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 61.0,
-      "value": -0.55,
-      "derivative": 0.0
-     },
-     {
-      "location": 62.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 63.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 64.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 65.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 66.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 67.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 68.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 69.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 70.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 71.0,
-      "value": -0.35,
-      "derivative": 0.0
-     },
-     {
-      "location": 72.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 73.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 74.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 75.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 76.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 77.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 78.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 79.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 80.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 81.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 82.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 83.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 84.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 85.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 86.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 87.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 88.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 89.0,
-      "value": 0.28,
-      "derivative": 0.0
-     },
-     {
-      "location": 90.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 91.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 92.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 93.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 94.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 95.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 96.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 97.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 98.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 99.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 100.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 101.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 102.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 103.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 104.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 105.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 106.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 107.0,
-      "value": -0.05,
-      "derivative": 0.0
-     },
-     {
-      "location": 108.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 109.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 110.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 111.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 112.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 113.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 114.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 115.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 116.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 117.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 118.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 119.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 120.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 121.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 122.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 123.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 124.0,
-      "value": 0.6,
-      "derivative": 0.0
-     },
-     {
-      "location": 125.0,
-      "value": 0.6,
-      "derivative": 0.0
-     }
-    ]
-   }
+   ]
   }
  }
 }

@@ -2,13 +2,91 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "profissoes"
-	group: ""
+	group: "439B0423947443D3"
 	icon: {
 		id: "vinery:straw_hat"
 	}
 	id: "08FC159E7158BF7A"
-	images: [ ]
-	order_index: 2
+	images: [
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "60BF80A62A30A461"
+			image: "society:textures/gui/quest_link.png"
+			rotation: -53.13d
+			width: 8.75d
+			x: 2.25d
+			y: -3.0d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "2A383FB7B7215E2C"
+			image: "society:textures/gui/quest_link.png"
+			rotation: -41.634d
+			width: 7.024d
+			x: 2.25d
+			y: -2.0d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "7D677E53C78BAEBA"
+			image: "society:textures/gui/quest_link.png"
+			rotation: -23.962d
+			width: 5.745d
+			x: 2.25d
+			y: -1.0d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "366A5C3082252846"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 0.0d
+			width: 5.25d
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "283BF6127C8FE640"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 23.962d
+			width: 5.745d
+			x: 2.25d
+			y: 1.0d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "7CA811DAAF42F55C"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 41.634d
+			width: 7.024d
+			x: 2.25d
+			y: 2.0d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "6C452A6589555B0D"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 53.13d
+			width: 8.75d
+			x: 2.25d
+			y: 3.0d
+		}
+	]
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
@@ -22,7 +100,7 @@
 				stage: "profession_chosen"
 				type: "gamestage"
 			}]
-			x: -1.5d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -42,8 +120,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:crops)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: -4.5d
+			x: 6.75d
+			y: -6.0d
 		}
 		{
 			icon: {
@@ -61,8 +139,8 @@
 				id: "6C85CC8060BA68C2"
 				type: "custom"
 			}]
-			x: 2.0d
-			y: -4.5d
+			x: 4.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["4A3D0ECF43D497AD"]
@@ -80,8 +158,8 @@
 				item: { count: 1, id: "society:seed_maker" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: -4.5d
+			x: 8.75d
+			y: -6.0d
 		}
 		{
 			dependencies: ["628376D35C63F871"]
@@ -99,8 +177,8 @@
 				item: { count: 1, id: "society:preserves_jar" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: -4.5d
+			x: 10.75d
+			y: -6.0d
 		}
 		{
 			dependencies: ["5B1F0A3C7D2E4F62"]
@@ -119,8 +197,8 @@
 				item: { count: 1, id: "society:animal_feed" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: -2.25d
+			x: 6.75d
+			y: -4.0d
 		}
 		{
 			dependencies: ["6EE15AF255859EE6"]
@@ -145,8 +223,8 @@
 				item: { count: 1, id: "society:milk_pail" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: -2.25d
+			x: 8.75d
+			y: -4.0d
 		}
 		{
 			icon: {
@@ -164,8 +242,8 @@
 				id: "4B71DBBC6FB0D822"
 				type: "custom"
 			}]
-			x: 2.0d
-			y: -2.25d
+			x: 4.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["58A7FD66EAB3C2F7"]
@@ -183,8 +261,8 @@
 				item: { count: 1, id: "society:feeding_trough" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: -2.25d
+			x: 10.75d
+			y: -4.0d
 		}
 		{
 			dependencies: ["2F304AC4BE932E53"]
@@ -209,8 +287,8 @@
 				item: { count: 1, id: "society:mayonnaise_machine" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: -2.25d
+			x: 12.75d
+			y: -4.0d
 		}
 		{
 			dependencies: ["242F2DECF4CB1F2C"]
@@ -236,8 +314,8 @@
 				item: { count: 1, id: "society:cheese_press" }
 				type: "item"
 			}]
-			x: 9.5d
-			y: -2.25d
+			x: 14.75d
+			y: -4.0d
 		}
 		{
 			dependencies: ["5B1F0A3C7D2E4F63"]
@@ -255,8 +333,8 @@
 				item: { count: 1, id: "aquaculture:tackle_box" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 0.0d
+			x: 6.75d
+			y: -2.0d
 		}
 		{
 			dependencies: ["571A7B93095B5124"]
@@ -275,8 +353,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:fishes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 0.0d
+			x: 8.75d
+			y: -2.0d
 		}
 		{
 			icon: {
@@ -294,8 +372,8 @@
 				id: "41A9A408D04E2F1F"
 				type: "custom"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: 4.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["36129E4D479D09E3"]
@@ -313,8 +391,8 @@
 				item: { count: 1, id: "crabbersdelight:crab_trap" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 0.0d
+			x: 10.75d
+			y: -2.0d
 		}
 		{
 			dependencies: ["34CFEFA22A31572C"]
@@ -339,8 +417,8 @@
 				item: { count: 1, id: "society:fish_smoker" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 0.0d
+			x: 12.75d
+			y: -2.0d
 		}
 		{
 			dependencies: ["76189DAB8B8C3B6F"]
@@ -359,8 +437,8 @@
 				item: { count: 1, id: "society:fish_pond" }
 				type: "item"
 			}]
-			x: 9.5d
-			y: 0.0d
+			x: 14.75d
+			y: -2.0d
 		}
 		{
 			dependencies: ["5B1F0A3C7D2E4F64"]
@@ -386,8 +464,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscope_tavern:grape)item(vinery:white_grape)item(kaleidoscope_tavern:green_grape)item(kaleidoscope_tavern:gold_grape)item(kaleidoscope_tavern:ice_grape))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 2.25d
+			x: 6.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["22E91DAAE230FF19"]
@@ -405,8 +483,8 @@
 				item: { count: 1, id: "vinery:fermentation_barrel" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 2.25d
+			x: 8.75d
+			y: 0.0d
 		}
 		{
 			icon: {
@@ -424,8 +502,8 @@
 				id: "38E09E8437EEF861"
 				type: "custom"
 			}]
-			x: 2.0d
-			y: 2.25d
+			x: 4.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["485072AF01F49763"]
@@ -443,8 +521,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(society:wine)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 2.25d
+			x: 10.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["395579558A43E479"]
@@ -469,8 +547,8 @@
 				item: { count: 1, id: "society:wine_keg" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 2.25d
+			x: 12.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4AB1091C7A14C042"]
@@ -489,8 +567,8 @@
 				item: { count: 1, id: "society:aging_cask" }
 				type: "item"
 			}]
-			x: 9.5d
-			y: 2.25d
+			x: 14.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["67561B36311854CB"]
@@ -517,8 +595,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(society:wine)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: 2.25d
+			x: 16.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["067A0D952D78E540"]
@@ -537,8 +615,8 @@
 				item: { count: 1, id: "society:ancient_cask" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 2.25d
+			x: 18.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5B1F0A3C7D2E4F65"]
@@ -556,8 +634,8 @@
 				item: { count: 1, id: "farmersdelight:cutting_board" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 4.5d
+			x: 6.75d
+			y: 2.0d
 		}
 		{
 			dependencies: ["3BBAD726303D346F"]
@@ -575,8 +653,8 @@
 				item: { count: 1, id: "farmersdelight:cooking_pot" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 4.5d
+			x: 8.75d
+			y: 2.0d
 		}
 		{
 			icon: {
@@ -594,8 +672,8 @@
 				id: "1AA7B4ABC5E7426A"
 				type: "custom"
 			}]
-			x: 2.0d
-			y: 4.5d
+			x: 4.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["7054C737873985E4"]
@@ -614,8 +692,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(society:dish)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 4.5d
+			x: 10.75d
+			y: 2.0d
 		}
 		{
 			dependencies: ["77F3B2AD2F373995"]
@@ -633,8 +711,8 @@
 				item: { count: 1, id: "farmersdelight:skillet" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 4.5d
+			x: 12.75d
+			y: 2.0d
 		}
 		{
 			dependencies: ["596C020E3951F2F1"]
@@ -653,8 +731,8 @@
 				item: { count: 1, id: "cozycafe:plating_station" }
 				type: "item"
 			}]
-			x: 9.5d
-			y: 4.5d
+			x: 14.75d
+			y: 2.0d
 		}
 		{
 			dependencies: ["48AE3ECA47A7A52B"]
@@ -673,8 +751,8 @@
 				item: { count: 1, id: "cozycafe:cafe_manager" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: 4.5d
+			x: 16.75d
+			y: 2.0d
 		}
 		{
 			dependencies: ["4A3D0ECF43D497AD"]
@@ -699,8 +777,8 @@
 				item: { count: 1, id: "sunrisegardening:iron_sprinkler" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: -4.5d
+			x: 6.75d
+			y: -7.75d
 		}
 		{
 			dependencies: ["388B7AC34F183492"]
@@ -719,8 +797,8 @@
 				item: { count: 1, id: "sunrisegardening:gold_sprinkler" }
 				type: "item"
 			}]
-			x: 9.5d
-			y: -4.5d
+			x: 12.75d
+			y: -6.0d
 		}
 		{
 			dependencies: ["0056C1BBCA79C58A"]
@@ -732,8 +810,8 @@
 				id: "4E6A1C2B9D3F5A08"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: 2.5d
+			x: 0.0d
+			y: 2.25d
 		}
 		{
 			icon: {
@@ -751,8 +829,8 @@
 				id: "5C21A90B7E3D4F66"
 				type: "custom"
 			}]
-			x: 2.0d
-			y: 6.75d
+			x: 4.5d
+			y: 4.0d
 		}
 		{
 			icon: {
@@ -770,8 +848,8 @@
 				id: "5C21A90B7E3D4F67"
 				type: "custom"
 			}]
-			x: 2.0d
-			y: 9.0d
+			x: 4.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["5B1F0A3C7D2E4F66"]
@@ -790,8 +868,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 6.75d
+			x: 6.75d
+			y: 4.0d
 		}
 		{
 			dependencies: ["2D61F0A84C3B7E11"]
@@ -809,8 +887,8 @@
 				item: { count: 1, id: "minecraft:blast_furnace" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 6.75d
+			x: 8.75d
+			y: 4.0d
 		}
 		{
 			dependencies: ["2D61F0A84C3B7E12"]
@@ -828,8 +906,8 @@
 				item: { count: 1, id: "minecraft:anvil" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 6.75d
+			x: 10.75d
+			y: 4.0d
 		}
 		{
 			dependencies: ["2D61F0A84C3B7E13"]
@@ -849,8 +927,8 @@
 				item: { count: 1, id: "create:brass_ingot" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 6.75d
+			x: 12.75d
+			y: 4.0d
 		}
 		{
 			dependencies: ["5B1F0A3C7D2E4F67"]
@@ -868,8 +946,8 @@
 				item: { count: 1, id: "minecraft:brush" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 9.0d
+			x: 6.75d
+			y: 6.0d
 		}
 		{
 			dependencies: ["3E72A1B95D4C8F21"]
@@ -888,8 +966,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:decorated_pot_sherds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 9.0d
+			x: 8.75d
+			y: 6.0d
 		}
 		{
 			dependencies: ["3E72A1B95D4C8F22"]
@@ -908,8 +986,8 @@
 				item: { count: 1, id: "betterarcheology:artifact_shards" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 9.0d
+			x: 10.75d
+			y: 6.0d
 		}
 		{
 			dependencies: ["3E72A1B95D4C8F23"]
@@ -928,8 +1006,8 @@
 				item: { count: 1, id: "betterarcheology:unidentified_artifact" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 9.0d
+			x: 12.75d
+			y: 6.0d
 		}
 	]
 }

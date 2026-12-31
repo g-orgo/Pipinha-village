@@ -19,11 +19,15 @@ bought
 + {item} is with you now, %s. May it bring good waters. | {item} está com você agora, %s. Que traga boas águas.
 + I thought about {item}, %s. You chose with patience. | Pensei em {item}, %s. Você escolheu com paciência.
 + Take care of {item}, %s. Things from my shop miss the sea. | Cuide bem de {item}, %s. O que sai da minha loja sente falta do mar.
++food,drink {item} is best near the water, %s. Most things are. | {item} fica melhor perto da água, %s. Quase tudo fica.
 gift
 + I look at the sea and remember {item}, %s. Thank you. | Olho para o mar e me lembro de {item}, %s. Agradeço.
 + In my home, a gift like {item} is sung about, %s. I am writing the song. | Na minha terra, um presente como {item} vira canção, %s. Estou escrevendo a canção.
++food,drink I had {item} on the deck, %s. I sang a little after. | Aproveitei {item} no convés, %s. Depois cantei um pouco.
 meh
-+ {item} was a kind gift, %s. I am still learning what it is for. | {item} foi um presente gentil, %s. Ainda estou aprendendo para que serve.
++thing {item} was a kind gift, %s. I keep it on the boat, where I can see it. | {item} foi um presente gentil, %s. Guardo no barco, onde posso ver.
++food {item} was my supper on the boat, %s. The night was calm. | {item} foi meu jantar no barco, %s. A noite estava calma.
++drink I drank {item} and listened to the tide, %s. It was a good evening. | Bebi {item} ouvindo a maré, %s. Foi uma boa noite.
 bad
 + {item}, %s. The sea did not want it either. | {item}, %s. O mar também não quis.
 visit
@@ -46,14 +50,17 @@ high
 + If I vanish into another dimension, %s, the cauldron eats at eight. | Se eu sumir em outra dimensão, %s, o caldeirão come às oito.
 + I put a tiny protection spell on your gate, %s. The sparkles are normal. | Pus um feitiço de proteção pequenininho no seu portão, %s. O brilho é normal.
 bought
-+ If {item} starts glowing, %s, that's normal. If it starts talking, be polite. | Se {item} começar a brilhar, %s, é normal. Se começar a falar, seja gentil.
++thing If {item} starts glowing, %s, that's normal. If it starts talking, be polite. | Se {item} começar a brilhar, %s, é normal. Se começar a falar, seja gentil.
 + {item}, %s! The stars said you'd take that one! I asked them after. | {item}, %s! Os astros disseram que você ia levar! Perguntei depois.
-+ I hope {item} is behaving, %s. It never did here. | Espero que {item} esteja se comportando, %s. Aqui nunca se comportou.
++thing I hope {item} is behaving, %s. It never did here. | Espero que {item} esteja se comportando, %s. Aqui nunca se comportou.
++food,drink {item} is safe to swallow, %s. I checked the list. The other list. | {item} pode engolir sem medo, %s. Eu conferi na lista. Na outra lista.
 gift
 + {item}, %s! I stayed awake a whole hour just to enjoy it! | {item}, %s! Fiquei uma hora inteira acordada só para aproveitar!
 + Your gift had good energy, %s. {item}. I checked. Twice. With a pendulum. | Seu presente tinha uma energia boa, %s. {item}. Eu conferi. Duas vezes. Com pêndulo.
++food,drink {item} is gone, %s. I was there. I think it was me. | {item} sumiu, %s. Eu estava lá. Acho que fui eu.
 meh
-+ I put {item} next to the cauldron, %s. They're getting to know each other. | Pus {item} do lado do caldeirão, %s. Eles estão se conhecendo.
++thing I put {item} next to the cauldron, %s. They're getting to know each other. | Pus {item} do lado do caldeirão, %s. Eles estão se conhecendo.
++food,drink I had {item} for breakfast, %s. It was night. I think that still counts. | {item} foi meu café da manhã, %s. Era de noite. Acho que ainda vale.
 bad
 + {item}, %s. The cauldron spat it out. The cauldron eats everything. | {item}, %s. O caldeirão cuspiu. E o caldeirão come de tudo.
 visit
@@ -79,11 +86,14 @@ bought
 + {item}, %s! That was a trade worth telling on the road! | {item}, %s! Essa troca vale ser contada na estrada!
 + I miss {item} already, %s! But a trade is a trade! | Já sinto falta de {item}, %s! Mas troca é troca!
 + I carried {item} across three valleys, %s. It was waiting for you! | Carreguei {item} por três vales, %s. Estava esperando você!
++food,drink {item}, %s! Rule of the road: never travel on an empty stomach! | {item}, %s! Regra da estrada: nunca viaje de estômago vazio!
 gift
 + A gift, with nothing in return, %s! {item}! I'm still amazed! | Um presente, sem nada em troca, %s! {item}! Ainda não acredito!
 + {item}, %s! Now that's a chapter for my stories! | {item}, %s! Isso rende um capítulo nas minhas histórias!
++food,drink {item} is gone already, %s! I danced the whole time! The cart shook! | {item} já acabou, %s! Dancei o tempo todo! A carroça balançou!
 meh
-+ {item} rides in my cart now, %s. Someone, somewhere, needs it! | {item} agora viaja na minha carroça, %s. Alguém, em algum lugar, precisa!
++thing {item} rides in my cart now, %s. Someone, somewhere, needs it! | {item} agora viaja na minha carroça, %s. Alguém, em algum lugar, precisa!
++food,drink I was saving {item} for the road, %s! It lasted until the first curve! | Ia guardar {item} para a estrada, %s! Durou até a primeira curva!
 bad
 + I tried to trade {item}, %s. Three towns said no! | Tentei trocar {item}, %s. Três cidades disseram não!
 visit

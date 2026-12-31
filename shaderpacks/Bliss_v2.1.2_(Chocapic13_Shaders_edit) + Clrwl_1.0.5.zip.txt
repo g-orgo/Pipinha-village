@@ -1,0 +1,2 @@
+#Thu Dec 31 02:23:20 BRT 2026
+TONEMAP=ToneMap_Hejl2015

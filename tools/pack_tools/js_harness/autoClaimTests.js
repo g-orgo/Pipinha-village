@@ -25,6 +25,7 @@ var API = {
 };
 // Sable: ABOARD is the player's contraption; blocks past x 20000000 are on one.
 var ABOARD = null;
+var ON_TRAIN = null;
 var SABLE = { getTrackingOrVehicleSubLevel: function () { return ABOARD; } };
 SABLE['getContaining(net.minecraft.world.level.Level,net.minecraft.core.Vec3i)'] = function (level, pos) { return pos.x > 20000000 ? {} : null; };
 function CreateBe() {}
@@ -34,6 +35,7 @@ var Java = {
   loadClass: function (name) {
     if (name.indexOf('SyncedBlockEntity') >= 0) return CreateBe;
     if (name.indexOf('CopycatBlockEntity') >= 0) return CopycatBe;
+    if (name === 'com.pipinha.skybound.hull.CreateDecks') return { aboard: function () { return ON_TRAIN; } };
     if (name === 'dev.ryanhcode.sable.Sable') return { HELPER: SABLE };
     if (name.indexOf('FTBChunksAPI') >= 0) return { api: function () { return API; } };
     if (name.indexOf('ChunkDimPos') >= 0) return function (dim, x, z) { this.key = dim + ':' + x + ',' + z; };
@@ -92,6 +94,10 @@ function runTests() {
   check('block placed on a contraption from outside does not claim', CALLS.length === 2);
   place(player(false), block([], 27, 1500, 1500));
   check('back on land it claims again', CALLS.length === 3 && RESULT === 0);
+  ON_TRAIN = {};
+  place(player(false), block([], 27, 1700, 1700));
+  check('aboard a Create contraption: chest on land does not claim', CALLS.length === 3);
+  ON_TRAIN = null;
 
   var spot = 100000;
   function claims(name, want, b) {

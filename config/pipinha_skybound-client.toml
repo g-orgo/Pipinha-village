@@ -5,3 +5,7 @@
 	#Cost of the sea of clouds on the graphics card. FOG ignores it.
 	#Allowed Values: LOW, MEDIUM, HIGH
 	quality = "MEDIUM"
+
+[hooks]
+	#Hanging from two or more hooks, aim at one and hold W to slide closer or S to slide away. Turn off to stop W and S from moving you along the rope.
+	move_on_rope = true

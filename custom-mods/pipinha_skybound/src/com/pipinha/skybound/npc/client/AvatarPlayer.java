@@ -1,6 +1,8 @@
 package com.pipinha.skybound.npc.client;
 
 import com.mojang.authlib.GameProfile;
+import com.pipinha.skybound.hull.CreateDecks;
+import com.pipinha.skybound.hull.Hull;
 import dev.ryanhcode.sable.Sable;
 import dev.ryanhcode.sable.sublevel.SubLevel;
 import java.lang.ref.WeakReference;
@@ -65,8 +67,9 @@ final class AvatarPlayer extends RemotePlayer {
     private static Vec3 ownStep(PathfinderMob npc) {
         Vec3 before = new Vec3(npc.xo, npc.yo, npc.zo);
         SubLevel ship = Sable.HELPER.getTrackingSubLevel(npc);
-        if (ship != null) {
-            before = ship.logicalPose().transformPosition(ship.lastPose().transformPositionInverse(before));
+        Hull deck = ship != null ? Hull.of(ship) : Hull.of(CreateDecks.under(npc));
+        if (deck != null) {
+            before = before.add(deck.motionAt(before));
         }
         Vec3 step = npc.position().subtract(before);
         return step.horizontalDistance() < STANDING ? new Vec3(0.0, step.y, 0.0) : step;

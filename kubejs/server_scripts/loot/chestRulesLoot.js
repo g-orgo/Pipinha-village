@@ -16,6 +16,7 @@ console.info("[SOCIETY] chestRulesLoot.js loaded");
 // Utility slots (dyes, cards, calendars, hooks...), backpacks and block items stay out (see cosmeticDeny*).
 // Combat armor (a set at least as strong as leather) only up to gold, very rare and well enchanted, by the
 // rules of rareGearLoot.js (owner, 2026-12-22 and 2026-12-26).
+// No piece comes twice to the same player and started outfits come first: uniqueCosmetics.js.
 // The pick goes mod first, then item, so a mod with hundreds of hats does not crowd out the rest;
 // rarer items weigh less.
 // Clothing (owner request, 2026-12-21): any chest may get one piece of clothing that suits the climate
@@ -32,6 +33,8 @@ const CHEST_RULES = {
   debug: true,
   skip: ["minecraft:chests/spawn_bonus_chest"],
   minSize: 9,
+  slimeChance: 0.25,
+  slimeBalls: [1, 2],
   coinChance: 0.6,
   coins: [6, 32],
   advancedCoins: [24, 96],
@@ -126,6 +129,7 @@ const $ChestRulesEquipable = Java.loadClass("net.minecraft.world.item.Equipable"
 const $ChestRulesArmorItem = Java.loadClass("net.minecraft.world.item.ArmorItem");
 const $ChestRulesBlockItem = Java.loadClass("net.minecraft.world.item.BlockItem");
 let chestRulesCosmeticCache = null;
+const chestRulesWearableCache = {};
 
 const chestRulesInt = (rnd, lo, hi) => (hi <= lo ? lo : lo + rnd.nextInt(hi - lo + 1));
 
@@ -211,7 +215,34 @@ const chestRulesFamily = (id) => {
   return color ? id.split(":")[0] + ":" + path.substring(color.length + 1) : id;
 };
 
-// Every wearable item: { type: [{ ns, total, weight, items: [[id, w, enchant], ...] }] }. Built once.
+// [id, weight, combat, type, family] of a wearable item, or null. Kept per id.
+const chestRulesWearable = (id, level) => {
+  let stack = null;
+  let slots = [];
+  let armor = null;
+  let kind = "cloth";
+  let listed = false;
+  if (chestRulesWearableCache[id] !== undefined) return chestRulesWearableCache[id];
+  chestRulesWearableCache[id] = null;
+  if (CHEST_RULES.cosmeticDenyIds.indexOf(id) >= 0) return null;
+  if (CHEST_RULES.cosmeticDenyWords.some((word) => id.indexOf(word) >= 0)) return null;
+  if (global.removedItems.indexOf(id) >= 0 || (global.canonicalItems && global.canonicalItems[id])) return null;
+  listed = CHEST_RULES.cosmeticClothes.indexOf(id) >= 0;
+  stack = Item.of(id);
+  if (stack.isEmpty()) return null;
+  $ChestRulesCurios["getItemStackSlots(net.minecraft.world.item.ItemStack,net.minecraft.world.level.Level)"](stack, level).keySet().forEach((k) => {
+    if (CHEST_RULES.cosmeticDenySlots.indexOf(String(k)) < 0) slots.push(String(k));
+  });
+  if (!(stack.getItem() instanceof $ChestRulesBlockItem)) armor = chestRulesArmorSlot(stack);
+  if (armor) armor = String(armor.getName());
+  if (!slots.length && !armor && !listed) return null;
+  if (!listed) kind = chestRulesArmorKind(stack);
+  if (kind === "deny") return null;
+  chestRulesWearableCache[id] = [id, chestRulesCosmeticWeight(stack), kind === "combat", chestRulesCosmeticType(id, armor, slots), chestRulesFamily(id)];
+  return chestRulesWearableCache[id];
+};
+
+// Every wearable item: { type: [{ ns, items: [[id, w, combat], ...] }] }. Built once.
 const chestRulesCosmeticGroups = (level) => {
   let t0 = Date.now();
   let found = [];
@@ -223,29 +254,12 @@ const chestRulesCosmeticGroups = (level) => {
   if (chestRulesCosmeticCache) return chestRulesCosmeticCache;
   $ChestRulesRegistries.ITEM.keySet().forEach((rl) => {
     let id = String(rl);
-    let stack = null;
-    let slots = [];
-    let armor = null;
-    let kind = "cloth";
-    let family = null;
-    let listed = CHEST_RULES.cosmeticClothes.indexOf(id) >= 0;
-    if (CHEST_RULES.cosmeticDenyIds.indexOf(id) >= 0) return;
-    if (CHEST_RULES.cosmeticDenyWords.some((word) => id.indexOf(word) >= 0)) return;
-    if (global.removedItems.indexOf(id) >= 0 || (global.canonicalItems && global.canonicalItems[id])) return;
+    let entry = null;
     try {
-      stack = Item.of(id);
-      if (stack.isEmpty()) return;
-      $ChestRulesCurios["getItemStackSlots(net.minecraft.world.item.ItemStack,net.minecraft.world.level.Level)"](stack, level).keySet().forEach((k) => {
-        if (CHEST_RULES.cosmeticDenySlots.indexOf(String(k)) < 0) slots.push(String(k));
-      });
-      if (!(stack.getItem() instanceof $ChestRulesBlockItem)) armor = chestRulesArmorSlot(stack);
-      if (armor) armor = String(armor.getName());
-      if (!slots.length && !armor && !listed) return;
-      if (!listed) kind = chestRulesArmorKind(stack);
-      if (kind === "deny") return;
-      family = chestRulesFamily(id);
-      families[family] = (families[family] || 0) + 1;
-      found.push([id, chestRulesCosmeticWeight(stack), kind === "combat", chestRulesCosmeticType(id, armor, slots), family]);
+      entry = chestRulesWearable(id, level);
+      if (!entry) return;
+      families[entry[4]] = (families[entry[4]] || 0) + 1;
+      found.push(entry);
     } catch (err) {
       if (!failed++) console.error(`[chestRules] cosmetic check failed for ${id}: ${err}`);
     }
@@ -257,13 +271,11 @@ const chestRulesCosmeticGroups = (level) => {
     let ns = f[0].split(":")[0];
     let w = f[4] ? f[1] / families[f[4]] : f[1];
     let mods = byType[f[3]];
-    if (!mods[ns]) mods[ns] = { ns: ns, total: 0, weight: 0, items: [] };
+    if (!mods[ns]) mods[ns] = { ns: ns, items: [] };
     mods[ns].items.push([f[0], w, f[2]]);
-    mods[ns].total += w;
   });
   Object.keys(byType).forEach((type) => {
     groups[type] = Object.keys(byType[type]).map((ns) => byType[type][ns]);
-    groups[type].forEach((g) => (g.weight = Math.sqrt(g.total)));
     summary.push(`${type}: ${groups[type].map((g) => g.ns + "=" + g.items.length).join(", ")}`);
   });
   chestRulesCosmeticCache = groups;
@@ -286,61 +298,25 @@ const chestRulesWeighted = (list, rnd, weightOf) => {
   return out;
 };
 
-// One random cosmetic [id, weight, enchant], type first, then mod, then item, or null.
-// Combat armor passes the rare gear roll, or another cosmetic is picked in its place.
-const chestRulesCosmetic = (context, rnd) => {
-  let groups = chestRulesCosmeticGroups(context.getLevel());
-  let types = Object.keys(groups).filter((type) => groups[type].length > 0);
-  let type = null;
-  let pick = null;
-  let gearAllowed = rareGearRoll(rnd);
-  let guard = 0;
-  if (!types.length) return null;
-  while (guard++ < 20) {
-    type = chestRulesWeighted(types, rnd, (k) => CHEST_RULES.cosmeticTypes[k]);
-    pick = chestRulesWeighted(chestRulesWeighted(groups[type], rnd, (g) => g.weight).items, rnd, (it) => it[1]);
-    if (gearAllowed || !pick[2]) return pick;
-  }
-  return null;
-};
-
 const chestRulesCosmeticStack = (context, rnd, cosmetic) => {
   let s = Item.of(cosmetic[0], 1);
   if (!cosmetic[2]) return s;
   return rareGearEnchant(s, rnd, context.getLevel());
 };
 
-// Swaps each Simple Hats bag the table rolled for a cosmetic of any type. Returns the new ids.
-const chestRulesSwapHatBags = (context, rnd, loot) => {
-  let stacks = [];
-  let ids = [];
-  let i = 0;
-  for (i = 0; i < loot.size(); i++) stacks.push(loot.get(i));
-  if (!stacks.some((s) => String(s.getId()).startsWith("simplehats:hatbag_"))) return ids;
-  stacks = stacks.map((s) => {
-    let cosmetic = String(s.getId()).startsWith("simplehats:hatbag_") ? chestRulesCosmetic(context, rnd) : null;
-    if (!cosmetic) return s;
-    ids.push(cosmetic[0]);
-    return chestRulesCosmeticStack(context, rnd, cosmetic);
+// One piece of a climate list that the player does not have, or null; started outfits weigh more.
+const chestRulesPick = (list, rnd, found, taken) => {
+  let started = uniqueStartedSets(found);
+  let options = [];
+  list.forEach((c) => {
+    let colors = c[0].indexOf("{color}") >= 0 ? CHEST_RULES.colors : [""];
+    colors.forEach((color) => {
+      let id = uniqueCanonical(c[0].replace("{color}", color));
+      if (found[id] || taken[id] || !Item.exists(id)) return;
+      options.push([id, (c[1] / colors.length) * (uniqueInStartedSet(id, started) ? UNIQUE_COSMETICS.setWeight : 1)]);
+    });
   });
-  loot.clear();
-  stacks.forEach((s) => loot.addItem(s));
-  return ids;
-};
-
-const chestRulesPick = (list, rnd) => {
-  let total = 0;
-  let r = 0;
-  let id = null;
-  list.forEach((c) => (total += c[1]));
-  r = rnd.nextInt(total);
-  list.some((c) => {
-    r -= c[1];
-    if (r < 0) id = c[0];
-    return r < 0;
-  });
-  if (id && id.indexOf("{color}") >= 0) id = id.replace("{color}", CHEST_RULES.colors[rnd.nextInt(CHEST_RULES.colors.length)]);
-  return id;
+  return options.length ? chestRulesWeighted(options, rnd, (it) => it[1])[0] : null;
 };
 
 // "warm", "cool" or "mild", from the base temperature of the biome where the chest sits.
@@ -355,22 +331,18 @@ const chestRulesClimate = (context) => {
   return "mild";
 };
 
-const chestRulesClothing = (context, rnd) => {
+const chestRulesClothing = (context, rnd, found, taken) => {
   let climate = "mild";
-  let id = null;
-  let tries = 0;
+  let lists = [CHEST_RULES.warmClothes, CHEST_RULES.coolClothes];
   try {
     climate = chestRulesClimate(context);
   } catch (err) {
     console.error(`[chestRules] climate check failed, mild clothes: ${err}`);
   }
-  while (tries++ < 6) {
-    if (climate === "warm") id = chestRulesPick(CHEST_RULES.warmClothes, rnd);
-    else if (climate === "cool") id = chestRulesPick(CHEST_RULES.coolClothes, rnd);
-    else id = chestRulesPick(rnd.nextFloat() < 0.5 ? CHEST_RULES.warmClothes : CHEST_RULES.coolClothes, rnd);
-    if (id && Item.exists(id)) return [id, climate];
-  }
-  return [null, climate];
+  if (climate === "warm") lists.pop();
+  else if (climate === "cool") lists.shift();
+  else if (rnd.nextFloat() < 0.5) lists.reverse();
+  return [chestRulesPick(lists[0], rnd, found, taken) || (lists[1] ? chestRulesPick(lists[1], rnd, found, taken) : null), climate];
 };
 
 const chestRulesSize = (context) => {
@@ -406,22 +378,24 @@ const chestRulesApply = (context, loot) => {
   let s = null;
   let i = 0;
   let add = null;
+  let addWorn = null;
   let clothing = [null, "-"];
   let clothingIds = {};
   let cosmetic = null;
+  let who = uniqueFinder(context);
+  let found = uniqueFound(who.player);
+  let groups = () => chestRulesCosmeticGroups(context.getLevel());
   try {
     table = String(context.getQueriedLootTableId());
   } catch (err) {}
   if (CHEST_RULES.skip.indexOf(table) >= 0) return;
+  // pieces the player already found and hat bags become a new piece, in small containers too
+  uniqueSweep(context, loot, who, groups, CHEST_RULES.cosmeticTypes, true).forEach((id) => (clothingIds[id] = true));
   size = chestRulesSize(context);
   if (size < CHEST_RULES.minSize) return;
   mobIds = chestRulesIds(pools && pools.mob);
   snackIds = chestRulesIds(pools && pools.food);
   Object.keys(chestRulesIds(pools && pools.drink)).forEach((k) => (snackIds[k] = true));
-  chestRulesSwapHatBags(context, rnd, loot).forEach((id) => {
-    clothingIds[id] = true;
-    added.push(`hatbag -> ${id}`);
-  });
   for (i = 0; i < loot.size(); i++) {
     s = loot.get(i);
     used[String(s.getId())] = true;
@@ -434,11 +408,17 @@ const chestRulesApply = (context, loot) => {
   add = (stack) => {
     let id = stack ? String(stack.getId()) : "";
     let canon = global.canonicalItems ? global.canonicalItems[id] : null;
-    if (!stack || stack.isEmpty() || loot.size() >= size) return;
+    if (!stack || stack.isEmpty() || loot.size() >= size) return false;
     if (canon && Item.exists(canon)) stack = Item.of(canon, stack.getCount());
     used[String(stack.getId())] = true;
     loot.addItem(stack);
     added.push(`${stack.getCount()}x ${stack.getId()}`);
+    return true;
+  };
+  addWorn = (id, stack) => {
+    if (!add(stack)) return;
+    clothingIds[id] = true;
+    if (who.mark) uniqueMark(who.player, [id], true, "chest");
   };
 
   // essentials outside the towns (town chests already follow the rule)
@@ -454,6 +434,11 @@ const chestRulesApply = (context, loot) => {
     advanced = ratio >= CHEST_RULES.advancedRatio;
   }
 
+  // slime balls in about 5 of every 20 chests, towns included (skipped when the chest already rolled some)
+  if (!used["minecraft:slime_ball"] && rnd.nextFloat() < CHEST_RULES.slimeChance) {
+    add(Item.of("minecraft:slime_ball", chestRulesInt(rnd, CHEST_RULES.slimeBalls[0], CHEST_RULES.slimeBalls[1])));
+  }
+
   // coins (always for an advanced player), broken into the pack's coins
   if (advanced || rnd.nextFloat() < CHEST_RULES.coinChance) {
     value = advanced ? chestRulesInt(rnd, CHEST_RULES.advancedCoins[0], CHEST_RULES.advancedCoins[1]) : chestRulesInt(rnd, CHEST_RULES.coins[0], CHEST_RULES.coins[1]);
@@ -466,20 +451,14 @@ const chestRulesApply = (context, loot) => {
 
   // one piece of clothing that suits the chest's climate
   if (rnd.nextFloat() < (advanced ? CHEST_RULES.advancedClothingChance : CHEST_RULES.clothingChance)) {
-    clothing = chestRulesClothing(context, rnd);
-    if (clothing[0] && !used[clothing[0]]) {
-      add(Item.of(clothing[0], 1));
-      clothingIds[clothing[0]] = true;
-    }
+    clothing = chestRulesClothing(context, rnd, found, used);
+    if (clothing[0]) addWorn(clothing[0], Item.of(clothing[0], 1));
   }
 
   // one cosmetic (always for an advanced player)
   if (advanced || rnd.nextFloat() < CHEST_RULES.cosmeticChance) {
-    cosmetic = chestRulesCosmetic(context, rnd);
-    if (cosmetic && !used[cosmetic[0]]) {
-      add(chestRulesCosmeticStack(context, rnd, cosmetic));
-      clothingIds[cosmetic[0]] = true;
-    }
+    cosmetic = uniquePick(groups(), CHEST_RULES.cosmeticTypes, found, used, rnd);
+    if (cosmetic) addWorn(cosmetic[0], chestRulesCosmeticStack(context, rnd, cosmetic));
   }
 
   if (advanced) {

@@ -50,6 +50,12 @@ A instância 1.20.1 de origem fica em `../Society: Sunlit Valley` e é só leitu
 - Harmonização entre mods: itens equivalentes de mods diferentes entram nas mesmas receitas,
   tags e lojas; todo insumo novo precisa de uso prático.
 
+# REGRA OBRIGATÓRIA: CONTRAPTION DO SABLE E DO CREATE SÃO IGUAIS
+
+- Tudo que se aplica às contraptions do Sable se aplica SEMPRE às do Create (trem, elevador, pistão,
+  rolamento, carrinho e as demais), na mesma entrega: gancho, ParCool, corda, moradores, mapa, void,
+  poses e o que vier. Se algo não der para fazer em uma delas, dizer no relatório qual e por quê.
+
 # REGRA OBRIGATÓRIA: SÓ INGLÊS E PORTUGUÊS
 
 - O pack só tem `en_us` e `pt_br`. Nunca criar nem atualizar arquivo de outro idioma, mesmo que

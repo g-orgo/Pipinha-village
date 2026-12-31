@@ -1,0 +1,26 @@
+{
+  "gate": {
+    "farmer": ["This stretch of the book belongs to whoever works the land. Finish everything on it and the season is ours!", "Este pedaço do livro é de quem trabalha a terra. Termine tudo o que está nele e a estação é nossa!"],
+    "rancher": ["From here on it's you, me and the animals. Go through every step, they notice when you skip one!", "Daqui para a frente somos você, eu e os bichos. Passe por cada etapa, eles percebem quando você pula uma!"],
+    "fisher": ["The water has its own order. Follow it from one bank to the other, without skipping the middle.", "A água tem a ordem dela. Siga de uma margem à outra, sem pular o meio."],
+    "winemaker": ["Here's the winery side of things, partner. Every barrel counts, and none of them likes to be rushed.", "Aqui é a parte da vinícola, parceria. Todo barril conta, e nenhum deles gosta de pressa."],
+    "cook": ["The kitchen is yours, and I tell everyone I saw your talent first. Finish the whole menu, not only the main course.", "A cozinha é sua, e eu conto para todo mundo que vi seu talento primeiro. Termine o cardápio inteiro, não só o prato principal."],
+    "blacksmith": ["This is the forge's side of the book. Take it one step at a time, I'll keep the fire lit for you.", "Este é o lado da forja no livro. Vá um passo de cada vez, eu deixo o fogo aceso para você."],
+    "scavenger": ["What others lost is waiting for you here. Pick up every piece, even the small ones.", "O que os outros perderam espera por você aqui. Recolha cada pedaço, até os pequenos."]
+  },
+  "done": {
+    "farmer": ["You did all of it! I counted twice, because I was so happy the first time that I lost track.", "Você fez tudo! Contei duas vezes, porque na primeira fiquei tão feliz que me perdi."],
+    "rancher": ["All done, and every animal is well fed! That's the part I'm proudest of.", "Tudo pronto, e os bichos todos de barriga cheia! É disso que eu mais me orgulho."],
+    "fisher": ["You reached the other bank. Rest a little, the river will still be there tomorrow.", "Você chegou à outra margem. Descanse um pouco, o rio ainda vai estar lá amanhã."],
+    "winemaker": ["Nothing left to do here but wait for the barrels. My favorite part of the job.", "Não sobrou nada aqui além de esperar os barris. Minha parte favorita do serviço."],
+    "cook": ["Clean plates, full house. I'd say I taught you everything, but someone might ask you to confirm it.", "Pratos limpos, casa cheia. Eu diria que ensinei tudo a você, mas alguém pode pedir para você confirmar."],
+    "blacksmith": ["You finished every piece. I put my hammer down for a moment just to look at it.", "Você terminou cada peça. Larguei o martelo um instante só para olhar."],
+    "scavenger": ["Nothing was left behind. There are people who live a whole life without being able to say that.", "Nada ficou para trás. Tem gente que vive uma vida inteira sem poder dizer isso."]
+  },
+  "done_title": {"farmer": ["Farmer: All Done", "Fazendeiro: Tudo Feito"], "rancher": ["Rancher: All Done", "Rancheiro: Tudo Feito"], "fisher": ["Fisher: All Done", "Pescador: Tudo Feito"], "winemaker": ["Winemaker: All Done", "Vinícola: Tudo Feito"], "cook": ["Cook: All Done", "Cozinheiro: Tudo Feito"], "blacksmith": ["Blacksmith: All Done", "Ferreiro: Tudo Feito"], "scavenger": ["Scavenger: All Done", "Catador: Tudo Feito"]},
+  "end": {
+    "2": [["This box closes on its own once you finish the quests everyone shares in this chapter &6and&r the whole path of &6your profession&r.", "Other professions' paths don't show up and aren't required. It's what opens &6Chapter III&r."], ["Esta caixa fecha sozinha quando você termina as missões comuns do capítulo &6e&r o caminho inteiro da &6sua profissão&r.", "Os caminhos das outras profissões não aparecem nem são exigidos. É ela que abre o &6Capítulo III&r."]],
+    "3": [["This box closes on its own once you finish the quests everyone shares in this chapter &6and&r the whole path of &6your profession&r.", "It's what opens &6Chapter IV&r."], ["Esta caixa fecha sozinha quando você termina as missões comuns do capítulo &6e&r o caminho inteiro da &6sua profissão&r.", "É ela que abre o &6Capítulo IV&r."]],
+    "4": [["This box closes on its own once you finish the quests everyone shares in this chapter &6and&r the whole path of &6your profession&r.", "The &6Masteries&r are optional: they ask for every skill tree, not only yours."], ["Esta caixa fecha sozinha quando você termina as missões comuns do capítulo &6e&r o caminho inteiro da &6sua profissão&r.", "As &6Maestrias&r são opcionais: elas pedem todas as árvores de habilidade, não só a sua."]]
+  }
+}

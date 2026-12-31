@@ -1,6 +1,7 @@
 package com.pipinha.curiosfix.mixin.wheel;
 
 import com.pipinha.curiosfix.wheel.HandLinks;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -12,7 +13,10 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-/** Curios items in use from the hotbar cannot be dropped, nor pushed away by picking a block. */
+/**
+ * Curios items in use from the hotbar cannot be dropped, nor pushed away by picking a block. A placed
+ * sleeping bag that came from a Curios slot goes back to it when picked up.
+ */
 @Mixin(Inventory.class)
 public abstract class InventoryMixin {
 
@@ -51,6 +55,17 @@ public abstract class InventoryMixin {
     private void pipinha$noRoomToPick(CallbackInfo ci) {
         if (HandLinks.isLocked(player, getSuitableHotbarSlot())) {
             ci.cancel();
+        }
+    }
+
+    /** Whatever is left of the stack is added as usual. */
+    @Inject(method = "add(Lnet/minecraft/world/item/ItemStack;)Z", at = @At("HEAD"), cancellable = true)
+    private void pipinha$takeBackBag(ItemStack stack, CallbackInfoReturnable<Boolean> cir) {
+        if (!stack.isEmpty() && player instanceof ServerPlayer serverPlayer) {
+            HandLinks.takeBackBag(serverPlayer, stack);
+            if (stack.isEmpty()) {
+                cir.setReturnValue(true);
+            }
         }
     }
 }

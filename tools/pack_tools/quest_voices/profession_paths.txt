@@ -1,0 +1,131 @@
+= 6B02040000000010 ace
+No grapes, no wine. Red or white, both work, and the vine doesn't care which one you like better. | Sem uva não tem vinho. Vermelha ou branca, as duas servem, e a videira não liga para qual você prefere.
+
+= 6B02040000000011 ace
+The &6Pressing Tub&r is where the grapes get stepped on. Wash your feet first, partner. | O &6Tanque de Prensagem&r é onde a uva é pisada. Lave os pés antes, parceria.
+
+= 6B02040000000012 ace
+I like the &6Apple Press&r because it's honest wood doing honest work. Fruit goes in, juice comes out. | Gosto da &6Prensa de Maçã&r porque é madeira honesta fazendo serviço honesto. Entra fruta, sai suco.
+
+= 6B02040000000013 ace
+You'll want bottles before you want wine. Nobody carries a vintage home in their hands. | Garrafa vem antes do vinho. Ninguém leva uma safra para casa nas mãos.
+
+= 6B02050000000010 carlos
+Four dishes, any four! I once served four hundred in a single night. Fine, it was four. But they were memorable. | Quatro pratos, quaisquer quatro! Uma vez servi quatrocentos numa noite só. Tudo bem, foram quatro. Mas foram inesquecíveis.
+
+= 6B02050000000011 carlos
+A &6Stove&r keeps the fire under your pots and pans. A cook without one is only a person holding vegetables. | O &6Fogão&r mantém o fogo embaixo das suas panelas. Cozinheiro sem fogão é só alguém segurando legumes.
+
+= 6B02060000000010 aiden
+The &6Iron Hammer&r breaks a whole area of stone at once. Start with the stone one and improve it at the &6Smithing Table&r. | O &6Martelo de Ferro&r quebra uma área inteira de pedra de uma vez. Comece pelo de pedra e melhore na &6Mesa de Ferraria&r.
+
+= 6B02060000000011 aiden
+&6Mining Dynamite&r opens rock fast, so stand well back. I'd rather wait for you than worry about you. | A &6Dinamite de Mineração&r abre a rocha depressa, então fique bem longe. Prefiro esperar por você a me preocupar com você.
+
+= 6B02070000000010 haruna
+Those who go deep need a way back. The &6Escape Rope&r is that way, folded in your pocket. | Quem desce fundo precisa de um caminho de volta. A &6Corda de Escape&r é esse caminho, dobrado no bolso.
+
+= 6B02070000000011 haruna
+Four pieces that no one wanted, together, become a &6Decorated Pot&r. Sherds or bricks, the pot accepts both. | Quatro pedaços que ninguém quis, juntos, viram um &6Vaso Decorado&r. Cacos ou tijolos, o vaso aceita os dois.
+
+= 6B02070000000012 haruna
+At the &6Archeology Table&r an old thing gets its name back. It is quiet work, and I like it for that. | Na &6Mesa de Arqueologia&r uma coisa antiga recebe o nome de volta. É um trabalho silencioso, e gosto dele por isso.
+
+= 6B02070000000013 haruna
+&6Artifact Troves&r sleep in abandoned mineshafts and under the ground, where someone once dug and gave up. | Os &6Baús de Artefatos&r dormem em minas abandonadas e debaixo da terra, onde alguém cavou um dia e desistiu.
+
+= 6B02070000000014 haruna
+The &6Extractinator&r opens the troves you find. Whatever comes out was waiting longer than we were. | O &6Extrator&r abre os baús que você encontra. O que sair de lá esperou mais tempo do que nós.
+
+= 6B03020000000010 maria
+An animal that trusts you gives bigger bottles! The more hearts it has, the better, so visit every day. | Bicho que confia em você dá garrafa maior! Quanto mais corações ele tem, melhor, então visite todo dia.
+
+= 6B03020000000011 maria
+Look at the size of these eggs! They come from hens that are loved, and you can tell. | Olha o tamanho desses ovos! Eles vêm de galinha que é amada, e dá para perceber.
+
+= 6B03020000000012 maria
+Eight jars of &6Mayonnaise&r! The machine does the work, you only have to keep the eggs coming. | Oito potes de &6Maionese&r! A máquina faz o serviço, você só precisa manter os ovos chegando.
+
+= 6B03020000000013 maria
+&6Fine Wool&r is so soft I always keep the first tuft. It comes from animals that already like you. | A &6Lã Fina&r é tão macia que eu sempre guardo o primeiro tufo. Ela vem de bicho que já gosta de você.
+
+= 6B03020000000014 maria
+Put the fine wool in the &6Loom&r and it comes out as &6Merino Wool&r. Veronica hugs hers, I've seen it! | Coloque a lã fina no &6Tear&r e ela sai como &6Lã Merino&r. A Veronica abraça a dela, eu já vi!
+
+= 6B03030000000010 haruna
+In the &6Nether&r even the lava has its fish. They burn, and still they swim. | No &6Nether&r até a lava tem os peixes dela. Eles queimam, e mesmo assim nadam.
+
+= 6B03030000000011 haruna
+The &6Fish Radar&r tells what swims in this place, at this hour. I sell it, though I prefer to ask the river. | O &6Radar de Peixes&r diz o que nada neste lugar, nesta hora. Eu vendo, embora prefira perguntar ao rio.
+
+= 6B03030000000012 haruna
+Gather the nuggets the deep gives you and they become a &6Neptunium Ingot&r. Patience also has weight. | Junte as pepitas que o fundo dá e elas viram um &6Lingote de Netúnio&r. A paciência também tem peso.
+
+= 6B03040000000010 ace
+Four bottles on the shelf. Drink one if you must, but then it's five you have to make. | Quatro garrafas na prateleira. Beba uma se precisar, mas aí são cinco para fazer.
+
+= 6B03040000000011 ace
+One more &6Barrel&r, one more thing to wait for. Good wood, this one. | Mais um &6Barril&r, mais uma coisa para esperar. Madeira boa, essa.
+
+= 6B03040000000012 ace
+With the &6Shaker&r you mix drinks instead of only aging them. My arm gets tired, yours is younger. | Com a &6Coqueteleira&r você mistura bebida em vez de só envelhecer. Meu braço cansa, o seu é mais novo.
+
+= 6B03040000000013 ace
+Copper holds heat better than wood, and I say that with some pain. Upgrade your brewing station. | Cobre segura o calor melhor que madeira, e digo isso com alguma dor. Melhore a sua estação de fermentação.
+
+= 6B03050000000010 carlos
+The &6Stockpot&r is for soup in serious amounts. I would lend you mine, but I sold it. Twice. | O &6Panelão&r é para sopa em quantidade séria. Eu emprestaria o meu, mas vendi. Duas vezes.
+
+= 6B03050000000011 carlos
+A &6Tea Kettle&r and people stay longer at the table. And when they stay longer, they buy more. | Uma &6Chaleira de Chá&r e as pessoas ficam mais tempo na mesa. E quem fica mais tempo compra mais.
+
+= 6B03060000000010 aiden
+&6Magma Geodes&r hide in the ores of the Nether, for miners skilled enough to notice them. Mind the lava, please. | Os &6Geodos de Magma&r se escondem nos minérios do Nether, para quem já minera bem o bastante para notar. Cuidado com a lava, por favor.
+
+= 6B03060000000011 aiden
+Sixteen gems, of any kind. I hold the small ones with two fingers, I'm always afraid of dropping them. | Dezesseis gemas, de qualquer tipo. Seguro as pequenas com dois dedos, sempre tenho medo de derrubar.
+
+= 6B03060000000012 aiden
+The minerals inside geodes are pretty even before they're worth anything. Bring sixteen and I'll be happy to look. | Os minerais de dentro dos geodos são bonitos antes mesmo de valer alguma coisa. Junte dezesseis e eu olho com gosto.
+
+= 6B03060000000013 aiden
+Take your hammer to the &6Smithing Table&r again and make it gold or better. Rest your shoulders afterwards. | Leve o martelo de novo à &6Mesa de Ferraria&r e deixe ele de ouro ou melhor. Descanse os ombros depois.
+
+= 6B03070000000010 haruna
+A skull and a body, found far apart. Put them together and the animal stands again, in its own way. | Um crânio e um corpo, achados longe um do outro. Junte os dois e o animal fica de pé de novo, do jeito dele.
+
+= 6B04020000000010 maria
+Pigs find it, the machine presses it, and there's your &6Truffle Oil&r! Tell the pig it did well. | O porco acha, a máquina prensa, e pronto, &6Óleo de Trufa&r! Diga ao porco que ele foi muito bem.
+
+= 6B04030000000010 haruna
+The &6Fish Pond Hatchery&r cares for the pond when you are far away. I still like to look at the water myself. | A &6Chocadeira do Lago de Peixes&r cuida do lago quando você está longe. Eu ainda gosto de olhar a água por conta própria.
+
+= 6B04030000000011 haruna
+Sixty-four fish, of any kind. Do not count them while you fish. Count them at home. | Sessenta e quatro peixes, de qualquer tipo. Não conte enquanto pesca. Conte em casa.
+
+= 6B04040000000010 ace
+The &6Ancient Cask&r ages what's already aged, very slowly. Using it takes the &6Ancient Aging&r skill. Building it only takes wood and stubbornness. | O &6Barril de Envelhecimento Antigo&r envelhece o que já envelheceu, bem devagar. Para usar, precisa da habilidade &6Envelhecimento Antigo&r. Para fazer, basta juntar o material e ter teimosia.
+
+= 6B04040000000011 ace
+Thirty-two bottles. That's not a shelf anymore, partner, that's a reason to build another room. | Trinta e duas garrafas. Isso já não é prateleira, parceria, é motivo para construir mais um cômodo.
+
+= 6B04040000000012 ace
+The reinforced brewing station outlives all of us. Except maybe the oak. | A estação de cervejaria reforçada dura mais que todos nós. Menos o carvalho, talvez.
+
+= 6B04050000000010 carlos
+Food from the &6Steamer&r comes out light, and light customers order dessert. Business, my friend. | Comida feita na &6Panela a Vapor&r sai leve, e quem come leve pede sobremesa. Isso é tino comercial.
+
+= 6B04050000000011 carlos
+A copper kettle shines from across the street. That's half the advertising done. | Uma chaleira de cobre brilha do outro lado da rua. É metade da propaganda pronta.
+
+= 6B04050000000012 carlos
+Thirty-two dishes and the whole town at the table. I'll make the speech, you make the food. | Trinta e dois pratos e a vila toda na mesa. Eu faço o discurso, você faz a comida.
+
+= 6B04070000000010 haruna
+&6Relic Troves&r come from chests, from the ground and sometimes from the water. The &6Extractinator&r opens them. | Os &6Baús de Relíquias&r vêm de baús, da terra e às vezes da água. O &6Extrator&r abre todos eles.
+
+= 6B04070000000011 haruna
+Each artifact was dear to someone. Keep three of them well, and they will be dear again. | Cada artefato foi querido por alguém. Guarde bem três deles, e eles voltam a ser queridos.
+
+= 6B04070000000012 haruna
+Three old records. Play them low, at night. Some songs have no one left to remember them but us. | Três discos antigos. Toque baixinho, à noite. Algumas canções só têm a nós para lembrar delas.

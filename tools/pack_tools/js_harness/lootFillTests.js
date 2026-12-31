@@ -5,9 +5,13 @@ var RESULT = 0;
 function check(name, ok) { if (!ok) RESULT++; OUT.push((ok ? 'OK   ' : 'FAIL ') + name); }
 var WARN = [];
 var console = { info: function (m) { OUT.push('     ' + m); }, warn: function (m) { WARN.push(m); OUT.push('     WARN: ' + m); }, error: function (m) { OUT.push('     ERR: ' + m); RESULT++; } };
-var global = {};
+var global = { timed: function (name, fn) { return fn; } };
 var PLACED = null;
 var BlockEvents = { placed: function (fn) { PLACED = fn; } };
+var TICK = null;
+var ServerEvents = { tick: function (fn) { TICK = fn; } };
+var CHUNK_LOAD = null;
+var NativeEvents = { onEvent: function (cls, fn) { CHUNK_LOAD = fn; } };
 var CLAIMED = {};
 var API = {
   isManagerLoaded: function () { return true; },
@@ -23,6 +27,14 @@ var Java = {
     if (name === 'net.minecraft.core.registries.Registries') return { LOOT_TABLE: 'loot_table' };
     if (name.indexOf('FTBChunksAPI') >= 0) return { api: function () { return API; } };
     if (name.indexOf('ChunkDimPos') >= 0) return function (dim, x, z) { this.key = dim + ':' + x + ',' + z; };
+    if (name === 'java.util.concurrent.ConcurrentLinkedQueue') return function () {
+      var items = [];
+      this.add = function (v) { items.push(v); };
+      this.poll = function () { return items.length ? items.shift() : null; };
+      this.isEmpty = function () { return !items.length; };
+      this.size = function () { return items.length; };
+    };
+    if (name.indexOf('ChunkEvent$Load') >= 0) return name;
     throw 'unexpected class ' + name;
   },
 };
@@ -126,5 +138,37 @@ function runTests() {
   PLACED({ player: {}, level: level([placed]), block: { pos: {} } });
   check('player placed container gets flagged', placed.flagged());
   check('and is never filled', pipinhaFillContainers(level([placed]), 8, 8) === 0 && tbl(placed) === null);
+
+  // Fauna & Orchestra inn: 13 barrels and a chest without loot table, reached through the chunk queue
+  var inn = [be('minecraft:chest', 27, null, true, 0, 67, 0)];
+  for (var i = 0; i < 13; i++) inn.push(be('minecraft:barrel', 27, null, true, i, 66, 1));
+  var loaded = { '-37,66': true, '1,1': true, '2,2': true };
+  var world = function (dim, list) {
+    var l = level(list);
+    l.dimension = dim;
+    l.count = list.length;
+    l.hasChunk = function (x, z) { return !!loaded[x + ',' + z]; };
+    return l;
+  };
+  var hut = be('minecraft:barrel', 27, null, true, 0, 40, 0);
+  var cavern = be('minecraft:barrel', 27, null, true, 0, 40, 0);
+  var far = world('minecraft:overworld', inn), nether = world('minecraft:the_nether', [hut]), skull = world('society:skull_cavern', [cavern]);
+  var load = function (l, x, z) { CHUNK_LOAD({ level: l, chunk: { pos: { x: x, z: z }, getBlockEntitiesPos: function () { return { isEmpty: function () { return !l.count; } }; } } }); };
+  load(far, 50, 50);
+  load(far, -37, 66);
+  load(nether, 1, 1);
+  load(skull, 2, 2);
+  load(world('minecraft:overworld', []), 9, 9);
+  check('every vanilla dimension chunk with block entities is queued, and no other', global.pipinhaLootFillQueue.size() === 3);
+  // the time budget may spread the queue over more than one tick
+  for (var t = 0; t < 5; t++) TICK({ server: { getAllLevels: function () { return [far, nether, skull]; } } });
+  check('inn barrels and chest all get loot', inn.every(function (b) { return tbl(b) === 'sunlit:chests/home' && b.flagged(); }));
+  check('nether structure gets loot', tbl(hut) === 'sunlit:chests/home');
+  check('other dimensions are left alone', tbl(cavern) === null);
+  check('queue is drained', global.pipinhaLootFillQueue.isEmpty());
+  inn.forEach(function (b) { b.table = null; });
+  load(far, -37, 66);
+  TICK({ server: { getAllLevels: function () { return [far]; } } });
+  check('looted containers are not refilled on reload', inn.every(function (b) { return tbl(b) === null; }));
   check('no warnings', WARN.length === 0);
 }

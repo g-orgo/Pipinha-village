@@ -196,9 +196,15 @@ ServerEvents.recipes((e) => {
     "minecraft:diamond"
   );
   e.smithing(
-    "constructionwand:infinity_wand",
+    "constructionwand:netherite_wand",
     "minecraft:netherite_upgrade_smithing_template",
     "constructionwand:diamond_wand",
+    "minecraft:netherite_ingot"
+  );
+  e.smithing(
+    "constructionwand:infinity_wand",
+    "minecraft:netherite_upgrade_smithing_template",
+    "constructionwand:netherite_wand",
     "minecraft:netherite_ingot"
   );
   // Misc
@@ -350,4 +356,33 @@ ServerEvents.recipes((e) => {
     "botania:manasteel_shears",
     "botania:elementium_ingot"
   );
+  // Smithing keeps the item components, so the canteen water and enchantments carry over
+  e.smithing(
+    "legendarysurvivaloverhaul:large_canteen",
+    templates.netherite,
+    "legendarysurvivaloverhaul:canteen",
+    "minecraft:netherite_ingot"
+  );
+  // The thermal coats only join a cooling and a heating coat of the same level, so they stay at the bench
+  ["cooling", "heating"].forEach((kind) => {
+    const coat = `legendarysurvivaloverhaul:${kind}_coat_`;
+    e.smithing(`${coat}2`, templates.diamond, `${coat}1`, "minecraft:diamond");
+    e.smithing(`${coat}3`, templates.netherite, `${coat}2`, "minecraft:netherite_ingot");
+  });
+  ["cobblestone", "basalt"].forEach((kind) => {
+    upgradeLine((tier) => `ftbstuff:${tier}_${kind}_generator`, "stone", [
+      ["iron", "minecraft:iron_ingot"],
+      ["gold", "minecraft:gold_ingot"],
+      ["diamond", "minecraft:diamond"],
+      ["netherite", "minecraft:netherite_ingot"],
+    ]);
+  });
+  ["door", "trapdoor"].forEach((kind) => {
+    e.smithing(
+      `supplementaries:netherite_${kind}`,
+      templates.netherite,
+      `supplementaries:gold_${kind}`,
+      "minecraft:netherite_ingot"
+    );
+  });
 });

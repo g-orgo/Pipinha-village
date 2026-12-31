@@ -467,8 +467,8 @@
 				id: "62FF92E353562969"
 				type: "biome"
 			}]
-			x: 14.5d
-			y: -1.5d
+			x: 12.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["459BA5CC983CFAB9"]
@@ -532,8 +532,8 @@
 				item: { count: 1, id: "whimsy_deco:phone" }
 				type: "item"
 			}]
-			x: 14.0d
-			y: -3.0d
+			x: 10.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["24C86673E1F57A3E"]
@@ -570,8 +570,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 12.5d
-			y: -3.0d
+			x: 8.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["66D159252C70D5F2"]
@@ -707,8 +707,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(rehooked:wood_hook)item(rehooked:iron_hook)item(rehooked:diamond_hook)item(rehooked:blaze_hook)item(rehooked:ender_hook)item(rehooked:red_hook))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: 0.5d
+			x: -1.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["1E5531421815CDB3"]
@@ -733,8 +733,201 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(paraglider:paragliders)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: -0.5d
+			x: -1.5d
 			y: 0.5d
+		}
+		{
+			icon: {
+				id: "simulated:steering_wheel"
+			}
+			id: "1A3FE281E3344D60"
+			optional: true
+			size: 2.0d
+			tasks: [{
+				id: "34EF98978F7FE848"
+				type: "checkmark"
+			}]
+			x: -3.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1A3FE281E3344D60"]
+			icon: {
+				id: "simulated:physics_assembler"
+			}
+			id: "6B4CB39CBABE4ECE"
+			optional: true
+			rewards: [{
+				count: 16
+				id: "608986BC7D278236"
+				item: {
+					count: 1
+					id: "minecraft:charcoal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "550EA6712632D378"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["6B4CB39CBABE4ECE"]
+			icon: {
+				id: "simulated:steering_wheel"
+			}
+			id: "7DBB40FA0AF5DF82"
+			optional: true
+			rewards: [{
+				id: "156A832D48BFC5BA"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "34696287615BF49E"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["7DBB40FA0AF5DF82"]
+			icon: {
+				id: "create:goggles"
+			}
+			id: "1054CB999456CCF0"
+			optional: true
+			rewards: [
+				{
+					id: "7D238B9C279FA7C3"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7356C36E88992B6B"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5CB374662733F5D4"
+				item: { count: 1, id: "create:goggles" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["1A3FE281E3344D60"]
+			icon: {
+				id: "minecraft:ladder"
+			}
+			id: "113AAC3F15C0558D"
+			optional: true
+			rewards: [{
+				id: "66F2EFDB65452868"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E6C7FC78612C70A"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["113AAC3F15C0558D"]
+			icon: {
+				id: "bonsaitrees4:bonsaipot"
+			}
+			id: "6DD63159C8FEADA2"
+			optional: true
+			rewards: [{
+				id: "75FDF8A3611CD469"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "21746E124E111B75"
+				item: { count: 1, id: "bonsaitrees4:bonsaipot" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["6DD63159C8FEADA2"]
+			icon: {
+				id: "aeronautics:adjustable_burner"
+			}
+			id: "542F82177060FBA2"
+			optional: true
+			rewards: [{
+				id: "7C41822198BA3F39"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "120F5615681A051B"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["542F82177060FBA2"]
+			icon: {
+				id: "simulated:rope_connector"
+			}
+			id: "33E65AC107E76B5D"
+			optional: true
+			rewards: [{
+				id: "2AB3C6EB299E9C13"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7A66DDB86700CB30"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["33E65AC107E76B5D"]
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "3E5D07B96FA2C814"
+			optional: true
+			size: 1.5d
+			tasks: [{
+				id: "19F4C8D3E60B752A"
+				type: "checkmark"
+			}]
+			x: 6.75d
+			y: 5.75d
 		}
 	]
 }

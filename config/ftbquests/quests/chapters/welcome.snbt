@@ -2,12 +2,22 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "welcome"
-	group: ""
+	group: "457DCF55318282CA"
 	icon: {
 		id: "betterarcheology:growth_totem"
 	}
 	id: "05ED409B61A4CC4D"
-	images: [ ]
+	images: [{
+		alpha: 150
+		color: 13411235
+		height: 0.12d
+		id: "27F5084CEEB0A72E"
+		image: "society:textures/gui/quest_link.png"
+		rotation: 180.0d
+		width: 2.917d
+		x: -1.25d
+		y: 0.0d
+	}]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -21,8 +31,8 @@
 				id: "5D20A8F1637BC94E"
 				type: "checkmark"
 			}]
-			x: 5.5d
-			y: -1.5d
+			x: 3.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["2B6877708A709B5C"]
@@ -34,7 +44,7 @@
 				id: "2F84B6D07A19CE53"
 				type: "checkmark"
 			}]
-			x: 3.0d
+			x: 0.0d
 			y: -2.0d
 		}
 		{
@@ -126,8 +136,8 @@
 				id: "18D7A7C05EC66667"
 				type: "checkmark"
 			}]
-			x: -2.5d
-			y: -1.5d
+			x: -2.0d
+			y: -1.25d
 		}
 		{
 			disable_toast: true
@@ -189,7 +199,7 @@
 				type: "dimension"
 			}]
 			x: -2.5d
-			y: 1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2B6877708A709B5C"]
@@ -201,8 +211,8 @@
 				id: "071758A047AA8A61"
 				type: "checkmark"
 			}]
-			x: -2.5d
-			y: 0.0d
+			x: -2.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["2B6877708A709B5C"]
@@ -214,7 +224,7 @@
 				id: "0B7D25F1C8936EA4"
 				type: "checkmark"
 			}]
-			x: 3.0d
+			x: 0.0d
 			y: 2.0d
 		}
 		{
@@ -233,8 +243,8 @@
 				id: "52A8E07F3D61B94C"
 				type: "checkmark"
 			}]
-			x: 5.5d
-			y: 1.5d
+			x: 5.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["27D3A90C5E814B6F"]
@@ -246,7 +256,7 @@
 				id: "7C30B95A1ED4F682"
 				type: "checkmark"
 			}]
-			x: 8.0d
+			x: 7.25d
 			y: 0.0d
 		}
 		{
@@ -259,7 +269,7 @@
 				id: "2D96F4087BC1E35A"
 				type: "checkmark"
 			}]
-			x: 10.5d
+			x: 9.25d
 			y: 0.0d
 		}
 	]

@@ -92,7 +92,16 @@ NEARBY = [];
 
 // Memories: brought up once, with the item name, by the villager they belong to, for 3 days.
 function recall(player, times) { var got = []; for (i = 0; i < times; i++) talk(player).forEach(function (s) { if (s.text.indexOf('.recent.') > 0) got.push(s.text); }); return got; }
-function thing(json) { return { getHoverName: function () { return ComponentSerializer.fromJson(json, RegistryAccess.EMPTY); } }; }
+// use: "EAT", "DRINK" or nothing. id and tag only matter to the sort of item.
+function thing(json, use, id, tag) {
+  return {
+    getHoverName: function () { return ComponentSerializer.fromJson(json, RegistryAccess.EMPTY); },
+    getId: function () { return id || 'test:thing'; }, getUseAnimation: function () { return use || 'NONE'; }, hasTag: function (t) { return t === tag; }
+  };
+}
+global.isConsumableStack = function (stack) { return stack.getUseAnimation() !== 'NONE'; };
+global.cooking = [{ item: 'test:cake_block' }, { item: 'test:tubasmoke_stick' }]; global.wines = [{ item: 'test:red_wine' }];
+global.artisanGoods = [{ item: 'test:aged_red_wine' }, { item: 'test:cheese_wheel' }, { item: 'test:canvas' }];
 p = newPlayer('a', { market: [30, 4], witch: [30, 4] });
 same('nothing to remember', recall(p, 60).length, 0);
 global.rememberVillager(p, 'market', 'bought', thing('{"text":"Wheat Seeds","color":"aqua"}'));
@@ -103,6 +112,27 @@ check('purchase text: ' + m[0], /npc\.market\.name.*recent\.market\.bought\.\d>\
   global.rememberVillager(p, 'witch', c[0], thing('{"text":"Thing"}'));
   m = recall(p, 60);
   check(c[0] + ' gift', m.length === 1 && m[0].indexOf('recent.witch.' + c[1] + '.') > 0 && m[0].indexOf('[Thing]') > 0);
+});
+// The text suits the item, whoever tells it.
+[['food', 'EAT'], ['drink', 'DRINK'], ['food', null, 'test:cake_block'], ['food', null, 'test:cheese_wheel'], ['drink', null, 'test:red_wine'], ['drink', null, 'test:aged_red_wine'],
+  ['thing', null, 'test:canvas'], ['thing', null, 'test:tubasmoke_stick'], ['thing'], ['clothes', null, 'test:shirt', 'society:clothing']].forEach(function (c) {
+  same('sort of ' + (c[2] || c[1]), global.villagerItemSort(thing('{"text":"A"}', c[1], c[2], c[3])), c[0]);
+});
+Object.keys(global.villagerTalks.recent).forEach(function (npc) {
+  var player = newPlayer('a', {}), wrong = [], told = 0;
+  player = newPlayer('a', (function () { var one = {}; one[npc] = [30, 4]; return one; })());
+  [['EAT', 'food'], ['DRINK', 'drink'], [null, 'thing']].forEach(function (c) {
+    ['bought', 'loved', 'neutral', 'hated'].forEach(function (kind) {
+      for (var n = 0; n < 12; n++) {
+        global.rememberVillager(player, npc, kind, thing('{"text":"A"}', c[0]));
+        recall(player, 40).forEach(function (text) {
+          var key = /recent\.\w+\.(\w+)\.(\d+)/.exec(text), sorts = global.villagerTalks.recent[npc][key[1]][Number(key[2])];
+          told++; if (sorts !== 'any' && sorts.split(',').indexOf(c[1]) < 0) wrong.push(c[1] + ' ' + key[0]);
+        });
+      }
+    });
+  });
+  check(npc + ': texts that suit the item (' + told + ')', told > 130 && !wrong.length);
 });
 global.rememberVillager(p, 'market', 'visit');
 m = recall(p, 60); check('visit, without item', m.length === 1 && m[0].indexOf('recent.market.visit.') > 0);

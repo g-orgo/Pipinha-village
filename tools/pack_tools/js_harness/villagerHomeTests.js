@@ -13,7 +13,9 @@ var Item = { of: function (s) { return s; } };
 var AABB = { of: function () { return {}; }, ofBlock: function () { return { inflate: function () { return {}; } }; } };
 function rnd() { return 1; }
 var sableContains = false;
+var FOLLOWED = [];
 var Java = { loadClass: function (n) {
+  if (n === "com.pipinha.skybound.hull.CreateAnchors") return { follow: function (l, id) { FOLLOWED.push(String(id)); return false; }, forget: function () {} };
   if (n.indexOf("Sable") >= 0) return { HELPER: {
     "getContaining(net.minecraft.world.level.Level,net.minecraft.core.Vec3i)": function () { return sableContains ? {} : null; },
     "projectOutOfSubLevel(net.minecraft.world.level.Level,net.minecraft.core.Position)": function () { return { x: function () { return 10.5; }, y: function () { return 70; }, z: function () { return -3.5; } }; } } };

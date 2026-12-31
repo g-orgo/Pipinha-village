@@ -459,7 +459,7 @@
 		#The speed multiplier at which the player rotation converges to the movement direction of the player.
 		# Default: 0.25
 		# Range: 0.05000000074505806 ~ 1.0
-		turning_speed_multiplier = 0.25
+		turning_speed_multiplier = 0.6
 		#Whether the x-rot of the player turns with the camera. This config option only applies when camera is decoupled.
 		turn_player_x_rot_with_camera = false
 		#Whether the x-rot of the player turns such that it is always facing the camera. This config option only applies when camera is decoupled and player x-rot turning with camera is enabled.

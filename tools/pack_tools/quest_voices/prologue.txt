@@ -10,7 +10,7 @@ This book introduces one thing at a time as you go, and it is also a journal for
 
 = 120280F520EC62E2 ace
 Your boat is gone, partner, so I left another one ready for you. It isn't one of my best. It flies, but it needs some repairs. | O seu barco se foi, parceria, então deixei outro pronto para você. Não é dos melhores. Ele voa, mas precisa de alguns reparos.
-The &6Your Airship&r chapter shows how to fly it and what to fix, one thing at a time. | O capítulo &6Seu Barco Voador&r mostra como voar e o que consertar, uma coisa de cada vez.
+The boat quests, in &6I - Getting Started&r, show how to fly it and what to fix, one thing at a time. | As missões do barco, em &6I - Primeiros Passos&r, mostram como voar e o que consertar, uma coisa de cada vez.
 &e&lAvoid drastic changes.&r Adding parts on the outside is fine, but taking apart the hull, the balloon, the engine or the mechanism can make the boat tip over or fall into the void between islands. For bigger ideas, &abuild a second boat&r. | &e&lEvite mudanças drásticas.&r Acrescentar peças por fora é tranquilo, mas desmontar o casco, o balão, o motor ou o mecanismo pode fazer o barco tombar ou cair no vazio entre as ilhas. Para ideias maiores, &aconstrua um segundo barco&r.
 &e&lBeware of too many boats.&r Every boat or machine assembled and set loose keeps the piece of the world around it &6loaded and running&r wherever it goes, even when you are far away, and weighs on the game all the time. &aDo not leave 20 active at once&r: disassemble the ones you do not use. | &e&lCuidado com barcos demais.&r Todo barco ou máquina montado e solto mantém &6carregado e funcionando&r o pedaço do mundo por onde passa, mesmo com você longe, e pesa no jogo o tempo todo. &aNão deixe 20 ativos ao mesmo tempo&r: desmonte os que não usa.
 
@@ -60,7 +60,7 @@ You forgot even money. I envy you. Many recipes around here are modified or requ
 This is where farming met a lightly industrialized capitalism. In other words: explore the land, sell what it gives you, and get rich in the process. Poetry pays worse. | Aqui a agricultura encontrou um capitalismo levemente industrializado. Ou seja: explore a terra, venda o que ela der e enriqueça no processo. Poesia paga pior.
 
 = 1A3FE281E3344D60 ace
-+ This is the boat I left for you after the fall. It needs some repairs, and this chapter goes through all of them. | Este é o barco que deixei para você depois da queda. Ele precisa de alguns reparos, e este capítulo passa por todos.
++ This is the boat I left for you after the fall. It needs some repairs, and these quests go through them. | Este é o barco que deixei para você depois da queda. Ele precisa de alguns reparos, e estas missões passam por eles.
 
 = 3E5D07B96FA2C814 ace
 Now that you know how to take care of a boat, here's the idea behind all this, partner: one day &6every neighbor lives inside your boat&r. | Agora que você sabe cuidar de um barco, aqui vai a ideia por trás de tudo, parceria: um dia, &6todos os moradores moram dentro do seu barco&r.

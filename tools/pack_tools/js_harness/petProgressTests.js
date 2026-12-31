@@ -20,16 +20,20 @@ check('aura: 18 blocks and level I at 10 hearts', auras([pet('quark:crab', 1000,
 check('aura: leveled effect, the best of two', auras([pet('minecraft:parrot', 1000, 1), pet('faunaandorchestra:red_panda', 500, 1)]) === 'minecraft:speed:1');
 check('aura: only for the owner', auras([pet('minecraft:parrot', 1000, 1, 'p2'), pet('minecraft:parrot', 1000, 1, null)]) === '');
 
-function daily(animal, day) {
+function daily(animal, day, lastFed) {
   HARVEST = [];
+  animal.persistentData.putInt('ageLastFed', lastFed === undefined ? day : lastFed);
   global.petTraits.dailyFinds({ target: animal, player: ME, server: SERVER, level: LEVEL }, day, function (d, dy, chance, hungry, hearts, count, item) { HARVEST.push(hearts + ':' + count + ':' + item); });
   return HARVEST.join(',');
 }
 var crow = pet('hearthandharvest:crow', 1000);
-check('finds: every tier is offered', daily(crow, 5) === '5:3:minecraft:gold_nugget,8:6:minecraft:gold_nugget,10:1:minecraft:emerald');
+check('finds: every tier is offered', daily(crow, 5) === '2:3:minecraft:gold_nugget,8:6:minecraft:gold_nugget,10:1:minecraft:emerald');
 check('finds: once a day', daily(crow, 5) === '' && daily(crow, 6) !== '');
+check('finds: a hungry one gives nothing', daily(crow, 9, 7) === '');
+check('finds: once fed, it gives on the same day', daily(crow, 9, 9) !== '');
+check('finds: fed yesterday still gives', daily(crow, 10, 9) !== '');
 check('finds: a wild one gives nothing', daily(pet('hearthandharvest:crow', 1000, 0, null), 5) === '');
-check('finds: item of a pool', /^5:2:minecraft:(brown|red)_mushroom$/.test(daily(pet('wildernature:hedgehog', 500), 5)));
+check('finds: item of a pool', /^2:2:minecraft:(brown|red)_mushroom$/.test(daily(pet('wildernature:hedgehog', 500), 5)));
 
 var tor = pet('quark:toretoise', 500);
 daily(tor, 5);

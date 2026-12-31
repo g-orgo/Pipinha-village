@@ -17,7 +17,8 @@
     "HippoEntityMixin",
     "LionEntityMixin",
     "LionReturnGoalMixin",
-    "CommandableMobMixin"
+    "CommandableMobMixin",
+    "WalkNodeEvaluatorMixin"
   ],
   "injectors": {
     "defaultRequire": 1

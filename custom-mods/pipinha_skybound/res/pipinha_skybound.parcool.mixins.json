@@ -21,6 +21,7 @@
     "HideInBlockMixin",
     "RopeStateMixin",
     "SlideDownMixin",
+    "StaminaBarMixin",
     "WallJumpMixin",
     "WallRunAccessor",
     "WallVectorMixin"

@@ -1,0 +1,135 @@
+{
+  "professions": {
+    "farmer":     {"n": 1, "npc": "maria",  "icon": "minecraft:iron_hoe", "title": ["Farmer's Path", "Caminho do Fazendeiro"]},
+    "rancher":    {"n": 2, "npc": "maria",  "icon": "society:milk_pail", "title": ["Rancher's Path", "Caminho do Rancheiro"]},
+    "fisher":     {"n": 3, "npc": "haruna", "icon": "aquaculture:iron_fishing_rod", "title": ["Fisher's Path", "Caminho do Pescador"]},
+    "winemaker":  {"n": 4, "npc": "ace",    "icon": "vinery:wine_bottle", "title": ["Winemaker's Path", "Caminho da Vinícola"]},
+    "cook":       {"n": 5, "npc": "carlos", "icon": "farmersdelight:cooking_pot", "title": ["Cook's Path", "Caminho do Cozinheiro"]},
+    "blacksmith": {"n": 6, "npc": "aiden",  "icon": "minecraft:anvil", "title": ["Blacksmith's Path", "Caminho do Ferreiro"]},
+    "scavenger":  {"n": 7, "npc": "haruna", "icon": "minecraft:brush", "title": ["Scavenger's Path", "Caminho do Catador"]}
+  },
+  "chapters": {
+    "2": {
+      "file": "ii__building_up_the_farm",
+      "end_title": ["End of Chapter II", "Fim do Capítulo II"],
+      "opens": "3",
+      "branches": {
+        "farmer": ["0A39","6ADD","596D","66DE","5FBE","0EE5","54B6","1D58","166D","6F3F","0E68","230E","057A"],
+        "rancher": ["2C3F","3D32","6D53","4573","1A30","5B5A","7518","3719","7294","6498","3E4F"],
+        "fisher": ["2631","58FB","21B0","63FD","3E48","2820","187F","7769","0377","761F","4A48","238D","6132","6FE9","73E1","2A02"],
+        "winemaker": ["1AAD"],
+        "cook": ["122B","723A","6212","7C30"],
+        "blacksmith": ["7FFE","242D","1F12"],
+        "scavenger": []
+      },
+      "new": {
+        "winemaker": [
+          {"nn": "10", "filter": "or(item(vinery:red_grape)item(vinery:white_grape))", "count": 16, "title": ["First Grapes", "Primeiras Uvas"], "task": ["Red or White Grapes", "Uvas vermelhas ou brancas"], "icon": "vinery:red_grape"},
+          {"nn": "11", "after": ["10"], "item": "kaleidoscope_tavern:pressing_tub"},
+          {"nn": "12", "after": ["10"], "item": "vinery:apple_press"},
+          {"nn": "13", "after": ["11"], "item": "vinery:wine_bottle", "count": 8}
+        ],
+        "cook": [
+          {"nn": "10", "after": ["122B"], "filter": "item_tag(society:dish)", "count": 4, "title": ["A Table for Four", "Mesa Para Quatro"], "task": ["Any dish", "Qualquer prato"], "icon": "farmersdelight:beef_stew"},
+          {"nn": "11", "after": ["122B"], "item": "farmersdelight:stove"}
+        ],
+        "blacksmith": [
+          {"nn": "10", "item": "justhammers:iron_hammer"},
+          {"nn": "11", "item": "gag:mining_dynamite"}
+        ],
+        "scavenger": [
+          {"nn": "10", "item": "gag:escape_rope"},
+          {"nn": "11", "item": "minecraft:decorated_pot"},
+          {"nn": "12", "after": ["11"], "item": "betterarcheology:archeology_table"},
+          {"nn": "13", "after": ["10"], "item": "society:artifact_trove"},
+          {"nn": "14", "after": ["13"], "item": "extractinator:extractinator"}
+        ]
+      }
+    },
+    "3": {
+      "file": "iii__advanced_farming",
+      "end_title": ["End of Chapter III", "Fim do Capítulo III"],
+      "opens": "4",
+      "branches": {
+        "farmer": ["711A","572D","473D","0793","2913","1D21","3492","2746","5177","0C5E"],
+        "rancher": [],
+        "fisher": ["11A3"],
+        "winemaker": ["3C9A"],
+        "cook": ["79C9","4F69","2556"],
+        "blacksmith": [],
+        "scavenger": ["6F87","7ADD","1571","4DC0","3B66","263C","17C8"]
+      },
+      "new": {
+        "rancher": [
+          {"nn": "10", "filter": "or(item(society:large_milk)item(society:large_goat_milk)item(society:large_sheep_milk)item(society:large_buffalo_milk))", "count": 4, "title": ["Big Bottles", "Garrafa Grande"], "task": ["Any large milk", "Qualquer leite grande"], "icon": "society:large_milk"},
+          {"nn": "11", "filter": "item_tag(society:large_eggs)", "count": 8, "title": ["Eggs That Don't Fit the Carton", "Ovos Que Não Cabem na Caixa"], "task": ["Any large egg", "Qualquer ovo grande"], "icon": "society:large_egg"},
+          {"nn": "12", "after": ["11"], "item": "society:mayonnaise", "count": 8},
+          {"nn": "13", "item": "society:fine_wool", "count": 4},
+          {"nn": "14", "after": ["13"], "item": "society:merino_wool"}
+        ],
+        "fisher": [
+          {"nn": "10", "after": ["11A3"], "filter": "or(item(netherdepthsupgrade:searing_cod)item(netherdepthsupgrade:magmacubefish)item(netherdepthsupgrade:blazefish)item(netherdepthsupgrade:lava_pufferfish)item(netherdepthsupgrade:glowdine)item(netherdepthsupgrade:obsidianfish)item(netherdepthsupgrade:bonefish))", "count": 4, "title": ["Fish That Swim in Fire", "Peixes Que Nadam no Fogo"], "task": ["Any lava fish", "Qualquer peixe da lava"], "icon": "netherdepthsupgrade:searing_cod"},
+          {"nn": "11", "item": "society:fish_radar"},
+          {"nn": "12", "after": ["11"], "item": "aquaculture:neptunium_ingot"}
+        ],
+        "winemaker": [
+          {"nn": "10", "after": ["3C9A"], "filter": "item_tag(society:wine)", "count": 4, "title": ["A Shelf of Reds and Whites", "Prateleira de Tintos e Brancos"], "task": ["Any wine", "Qualquer vinho"], "icon": "vinery:red_wine"},
+          {"nn": "11", "item": "kaleidoscope_tavern:barrel"},
+          {"nn": "12", "after": ["11"], "item": "kaleidoscope_tavern:shaker"},
+          {"nn": "13", "item": "brewery:copper_brewingstation"}
+        ],
+        "cook": [
+          {"nn": "10", "item": "kaleidoscope_cookery:stockpot"},
+          {"nn": "11", "item": "herbalbrews:tea_kettle"}
+        ],
+        "blacksmith": [
+          {"nn": "10", "item": "society:magma_geode"},
+          {"nn": "11", "after": ["10"], "filter": "item_tag(c:gems)", "count": 16, "title": ["A Pouch of Gems", "Um Saquinho de Gemas"], "task": ["Any gem", "Qualquer gema"], "icon": "minecraft:amethyst_shard"},
+          {"nn": "12", "after": ["10"], "filter": "item_tag(society:mineral)", "count": 16, "title": ["What the Rock Kept", "O Que a Rocha Guardou"], "task": ["Any mineral", "Qualquer mineral"], "icon": "society:marble"},
+          {"nn": "13", "filter": "or(item(justhammers:gold_hammer)item(justhammers:diamond_hammer)item(justhammers:netherite_hammer))", "title": ["A Heavier Swing", "Um Golpe Mais Pesado"], "task": ["Gold hammer or better", "Martelo de ouro ou melhor"], "icon": "justhammers:gold_hammer"}
+        ],
+        "scavenger": [
+          {"nn": "10", "filter": "or(item(betterarcheology:chicken_fossil)item(betterarcheology:sheep_fossil)item(betterarcheology:wolf_fossil)item(betterarcheology:ocelot_fossil)item(betterarcheology:villager_fossil)item(betterarcheology:creeper_fossil)item(betterarcheology:guardian_fossil))", "title": ["Bones With a Name", "Ossos Com Nome"], "task": ["Any complete fossil", "Qualquer fóssil completo"], "icon": "betterarcheology:chicken_fossil"}
+        ]
+      }
+    },
+    "4": {
+      "file": "iv__prismatic_farming",
+      "end_title": ["End of Chapter IV", "Fim do Capítulo IV"],
+      "opens": null,
+      "moved_in": {"6971": "2"},
+      "optional": ["2567","2167","785F","1DCB","3979","505C","0630","1506","76A6","4107","4084","7667","458E","3C12","642F","224A"],
+      "branches": {
+        "farmer": ["4E5B","63F8","4CCA","0037","5558","72CC","1301","52A7","35A8","33BD","6635"],
+        "rancher": ["4D1F","4092","6971"],
+        "fisher": ["42B4","73D3"],
+        "winemaker": ["40AD","506B","0944"],
+        "cook": ["038D"],
+        "blacksmith": ["1157","0E4E","3C61","4564","38AC","4A96","0E13","7D25"],
+        "scavenger": ["6891"]
+      },
+      "new": {
+        "rancher": [{"nn": "10", "after": ["6971"], "item": "society:truffle_oil"}],
+        "fisher": [
+          {"nn": "10", "after": ["42B4"], "item": "society:fish_pond_hatchery"},
+          {"nn": "11", "filter": "item_tag(minecraft:fishes)", "count": 64, "title": ["Full Nets", "Redes Cheias"], "task": ["Any fish", "Qualquer peixe"], "icon": "minecraft:cod"}
+        ],
+        "winemaker": [
+          {"nn": "10", "after": ["40AD"], "item": "society:ancient_cask"},
+          {"nn": "11", "filter": "item_tag(society:wine)", "count": 32, "title": ["A Cellar Worth Visiting", "Uma Adega Que Vale a Visita"], "task": ["Any wine", "Qualquer vinho"], "icon": "vinery:strad_wine"},
+          {"nn": "12", "item": "brewery:netherite_brewingstation"}
+        ],
+        "cook": [
+          {"nn": "10", "item": "kaleidoscope_cookery:steamer"},
+          {"nn": "11", "item": "herbalbrews:copper_tea_kettle"},
+          {"nn": "12", "after": ["10"], "filter": "item_tag(society:dish)", "count": 32, "title": ["Banquet for the Whole Town", "Banquete Para a Vila Toda"], "task": ["Any dish", "Qualquer prato"], "icon": "farmersdelight:roast_chicken_block"}
+        ],
+        "scavenger": [
+          {"nn": "10", "item": "society:relic_trove", "count": 2},
+          {"nn": "11", "after": ["10"], "filter": "item_tag(society:artifacts)", "count": 3, "title": ["Things Someone Loved", "Coisas Que Alguém Amou"], "task": ["Any artifact", "Qualquer artefato"], "icon": "society:ribbit_drum"},
+          {"nn": "12", "filter": "item_tag(c:music_discs)", "count": 3, "title": ["Forgotten Songs", "Canções Esquecidas"], "task": ["Any music disc", "Qualquer disco de música"], "icon": "minecraft:music_disc_relic"}
+        ]
+      }
+    }
+  }
+}

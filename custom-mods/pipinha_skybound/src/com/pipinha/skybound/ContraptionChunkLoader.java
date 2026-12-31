@@ -32,7 +32,7 @@ import org.slf4j.Logger;
 /**
  * Keeps every Sable contraption (sub-level) loaded, and the world chunk it stands in loaded and ticking,
  * following its movement. The Sable ticket keeps the sub-level itself alive across restarts; the vanilla
- * region ticket keeps the chunk under it entity ticking.
+ * region ticket keeps the chunk under it entity ticking. CreateChunkLoader does the same for the ones of Create.
  */
 public final class ContraptionChunkLoader {
     private static final Logger LOGGER = LogUtils.getLogger();
@@ -78,6 +78,7 @@ public final class ContraptionChunkLoader {
         }
 
         for (ServerLevel level : server.getAllLevels()) {
+            CreateChunkLoader.update(level, enabled);
             try {
                 ServerSubLevelContainer container = SubLevelContainer.getContainer(level);
                 if (container == null) {

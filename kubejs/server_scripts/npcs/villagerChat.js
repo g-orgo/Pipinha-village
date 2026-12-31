@@ -11,7 +11,8 @@ console.info("[SOCIETY] villagerChat.js loaded");
 // - A Blacksmith never sees Aiden falling for Leon (global.townCrushHidden): neither the pair nor the lines in
 //   TALK_CRUSH_DIRECT.
 // - Now and then a villager brings up what the player last bought from, gave to or talked about with them
-//   (global.rememberVillager, in startup_scripts/globalNPCHandlers.js). Each memory is told once.
+//   (global.rememberVillager, in startup_scripts/globalNPCHandlers.js). Each memory is told once, with a
+//   text that suits the item: food, drink or thing (global.villagerItemSort).
 // - Nothing said to the player waits for an answer.
 // - Only the player whose friendship is used sees the messages. Nothing here changes friendship.
 const $TalkSerializer = Java.loadClass("net.minecraft.network.chat.Component$Serializer");
@@ -111,17 +112,29 @@ const talkRecentOptions = (player, hearts, data) => {
     Object.keys(global.villagerTalks.recent[npcId]).forEach((kind) => {
       const since = memory.getInt(`${kind}_day`);
       if (since < 1 || since > day || day - since > TALK_RECENT_DAYS) return;
-      options.push({ id: `recent_${npcId}_${kind}`, npc: npcId, kind: kind, item: String(memory.getString(`${kind}_item`)) });
+      options.push({ id: `recent_${npcId}_${kind}`, npc: npcId, kind: kind, item: String(memory.getString(`${kind}_item`)), sort: String(memory.getString(`${kind}_sort`)) });
     });
   });
   const things = options.filter((option) => option.kind !== "visit");
   return things.length ? things : options;
 };
 
+// Number of a text of that memory that suits the item. Clothes, and memories from before the sort was
+// kept, take the texts about things.
+const talkRecentNumber = (option) => {
+  const sort = option.sort === "food" || option.sort === "drink" ? option.sort : "thing";
+  const fit = [];
+  global.villagerTalks.recent[option.npc][option.kind].forEach((sorts, i) => {
+    if (sorts === "any" || sorts.split(",").indexOf(sort) >= 0) fit.push(i);
+  });
+  return fit[Math.floor(Math.random() * fit.length)];
+};
+
 const talkForget = (data, npcId, kind) => {
   const memory = data.getCompound(`recent_${npcId}`);
   memory.remove(`${kind}_day`);
   memory.remove(`${kind}_item`);
+  memory.remove(`${kind}_sort`);
   data.put(`recent_${npcId}`, memory);
 };
 
@@ -163,7 +176,7 @@ const talkStart = (server, player) => {
   if (!direct.length) return null; // nobody moved in yet
   if (recent.length && Math.random() < TALK_RECENT_CHANCE) {
     pick = recent[Math.floor(Math.random() * recent.length)];
-    messages = [{ npc: pick.npc, key: `society_talk.recent.${pick.npc}.${pick.kind}.${Math.floor(Math.random() * global.villagerTalks.recent[pick.npc][pick.kind])}`, item: pick.item }];
+    messages = [{ npc: pick.npc, key: `society_talk.recent.${pick.npc}.${pick.kind}.${talkRecentNumber(pick)}`, item: pick.item }];
     talkForget(data, pick.npc, pick.kind);
   } else if (pairs.length && Math.random() < TALK_PAIR_CHANCE) {
     pick = talkPick(pairs, data);

@@ -86,7 +86,7 @@
 	# As an example, a value of -6 will reduce the player's temperature by 6 for each 64 blocks (the calculus is done linearly).
 	# Default: -6.0
 	# Range: -1000.0 ~ 1000.0
-	"Altitude Modifier" = -6.0
+	"Altitude Modifier" = -9.0
 
 	[temperature.temperature-immunity]
 		# If enabled, players will be immune to temperature effects after death.
@@ -112,7 +112,7 @@
 		# How much thirst exhaustion will be added every 50 ticks with no amplification effect, when the player suffers from heat.
 		# Default: 0.2
 		# Range: 0.0 ~ 1000.0
-		"Heat Thirst Effect Modifier" = 0.2
+		"Heat Thirst Effect Modifier" = 0.05
 		# How much food exhaustion will be added every 50 ticks with no amplification effect, when the player suffers from frostbite.
 		# As reference, the hunger effect add 0.025 food exhaustion every 50 ticks.
 		# Default: 0.1
@@ -374,13 +374,13 @@
 				[temperature.integration.serene-seasons.temperate.winter]
 					# Default: -7.0
 					# Range: -1000.0 ~ 1000.0
-					"Early Winter Modifier" = -7.0
+					"Early Winter Modifier" = -15.0
 					# Default: -12.0
 					# Range: -1000.0 ~ 1000.0
-					"Mid Winter Modifier" = -12.0
+					"Mid Winter Modifier" = -26.0
 					# Default: -7.0
 					# Range: -1000.0 ~ 1000.0
-					"Late Winter Modifier" = -7.0
+					"Late Winter Modifier" = -15.0
 
 			# Temperature modifiers per season in tropical biomes.
 			[temperature.integration.serene-seasons.tropical]
@@ -438,23 +438,23 @@
 		# Hydration exhausted every 10 ticks.
 		# Default: 0.03
 		# Range: 0.0 ~ 1000.0
-		"Base Hydration Exhaustion" = 0.03
+		"Base Hydration Exhaustion" = 0.01
 		# Hydration exhausted when sprinting, replacing the base hydration exhausted.
 		# Default: 0.1
 		# Range: 0.0 ~ 1000.0
-		"Sprinting Hydration Exhaustion" = 0.1
+		"Sprinting Hydration Exhaustion" = 0.03
 		# Hydration exhausted on every jump.
 		# Default: 0.15
 		# Range: 0.0 ~ 1000.0
-		"On Jump Hydration Exhaustion" = 0.15
+		"On Jump Hydration Exhaustion" = 0.02
 		# Hydration exhausted on every block break.
 		# Default: 0.07
 		# Range: 0.0 ~ 1000.0
-		"On Block Break Hydration Exhaustion" = 0.07
+		"On Block Break Hydration Exhaustion" = 0.01
 		# Hydration exhausted on every attack.
 		# Default: 0.3
 		# Range: 0.0 ~ 1000.0
-		"On Attack Hydration Exhaustion" = 0.3
+		"On Attack Hydration Exhaustion" = 0.05
 
 	[thirst.canteen]
 		# If enabled, the player can water himself by using the canteen while crouching.

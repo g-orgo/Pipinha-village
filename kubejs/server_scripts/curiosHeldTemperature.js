@@ -14,6 +14,8 @@ console.info("[SOCIETY] curiosHeldTemperature.js loaded");
 // 2) Held items. LSO skips any Curios item in the hand (a lantern is a charm) and, in 1.21.1, never
 //    counts the off hand. Here a warm or cold item counts in the off hand, and a Curios item counts
 //    in the main hand too. A non-Curios item in the main hand is left to LSO, which already counts it.
+// 3) Cold ward. A full outfit (head, chest, legs and feet) lined with Thermal or Warming Coats of
+//    level II or III never needs a heat source nearby (owner request, 2026-12-30). Heat is untouched.
 (function () {
   // Diagnostic logs "[curiostemp]" in logs/latest.log; turn off after the owner confirms in game.
   const TEMP_DEBUG = true;
@@ -29,6 +31,20 @@ console.info("[SOCIETY] curiosHeldTemperature.js loaded");
 
   const HELD_HEAT_ID = $ResourceLocation.fromNamespaceAndPath("kubejs", "held_item_heating");
   const HELD_COOL_ID = $ResourceLocation.fromNamespaceAndPath("kubejs", "held_item_cooling");
+  const COLD_WARD_ID = $ResourceLocation.fromNamespaceAndPath("kubejs", "lined_outfit_cold_ward");
+  // On top of the 12 the four level II coats already give. Covers a snowy mid winter night in a snowy
+  // biome up to about y 150. LSO never lets resistance push the player past neutral.
+  const COLD_WARD = 36;
+  const WARD_COATS = { thermal2: true, thermal3: true, heating2: true, heating3: true };
+  const $EquipmentSlot = Java.loadClass("net.minecraft.world.entity.EquipmentSlot");
+  const $TemperatureUtil = Java.loadClass("sfiomn.legendarysurvivaloverhaul.api.temperature.TemperatureUtil");
+  // Each body part is covered by its armor slot or by the matching Curios slot.
+  const WARD_PARTS = [
+    { armor: $EquipmentSlot.HEAD, curio: "head" },
+    { armor: $EquipmentSlot.CHEST, curio: "body" },
+    { armor: $EquipmentSlot.LEGS, curio: "legs" },
+    { armor: $EquipmentSlot.FEET, curio: "feet" },
+  ];
   // Held items are checked once per second.
   const STEP_TICKS = 20;
   // Curios resync runs at these player ages (ticks since login or respawn).
@@ -188,7 +204,50 @@ console.info("[SOCIETY] curiosHeldTemperature.js loaded");
     }
   };
 
-  PlayerEvents.tick((e) => {
+  const hasWardCoat = (stack) =>
+    !stack.isEmpty() && WARD_COATS[String($TemperatureUtil.getArmorCoatTag(stack))] === true;
+
+  const curioHasWardCoat = (curios, slotId) => {
+    let handler = null;
+    let stacks = null;
+    let i = 0;
+    handler = curios ? curios.get(slotId) : null;
+    if (!handler) return false;
+    stacks = handler.getStacks();
+    for (i = 0; i < stacks.getSlots(); i++) {
+      if (hasWardCoat(stacks.getStackInSlot(i))) return true;
+    }
+    return false;
+  };
+
+  const updateColdWard = (player, s) => {
+    let inv = null;
+    let curios = null;
+    let covered = 0;
+    let i = 0;
+    inv = $CuriosApi.getCuriosInventory(player);
+    curios = inv.isPresent() ? inv.get().getCurios() : null;
+    for (i = 0; i < WARD_PARTS.length; i++) {
+      if (hasWardCoat(player.getItemBySlot(WARD_PARTS[i].armor)) || curioHasWardCoat(curios, WARD_PARTS[i].curio)) {
+        covered++;
+      }
+    }
+    setModifier(player, $AttributeRegistry.COLD_RESISTANCE, COLD_WARD_ID, covered === WARD_PARTS.length ? COLD_WARD : 0);
+    if (covered !== s.ward) {
+      s.ward = covered;
+      debug(
+        () =>
+          "cold ward " +
+          player.getName().getString() +
+          ": " +
+          covered +
+          "/4 parts lined, cold_resistance=" +
+          player.getAttributeValue($AttributeRegistry.COLD_RESISTANCE)
+      );
+    }
+  };
+
+  PlayerEvents.tick(global.timed("curiosTemperature", (e) => {
     const { player } = e;
     let ticks = 0;
     let id = "";
@@ -199,7 +258,7 @@ console.info("[SOCIETY] curiosHeldTemperature.js loaded");
       ticks = global.playerTicks(player);
       if (ticks % STEP_TICKS !== 0) return;
       id = String(player.uuid);
-      s = state[id] || (state[id] = { resynced: {}, held: "" });
+      s = state[id] || (state[id] = { resynced: {}, held: "", ward: 0 });
       for (r = 0; r < RESYNC_AT.length; r++) {
         if (ticks >= RESYNC_AT[r] && !s.resynced[r]) {
           s.resynced[r] = true;
@@ -207,11 +266,12 @@ console.info("[SOCIETY] curiosHeldTemperature.js loaded");
         }
       }
       updateHeld(player, s);
+      updateColdWard(player, s);
     } catch (err) {
       if (!s || !s.failed) console.error("[curiostemp] tick failed: " + err);
       if (s) s.failed = true;
     }
-  });
+  }));
 
   // Transient modifiers die with the body; a new body or a new login starts over.
   PlayerEvents.respawned((e) => {

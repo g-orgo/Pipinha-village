@@ -1,12 +1,13 @@
 package com.pipinha.skybound.npc;
 
 import com.mojang.logging.LogUtils;
-import dev.ryanhcode.sable.sublevel.SubLevel;
+import com.pipinha.skybound.hull.Hull;
 import java.util.ArrayList;
 import java.util.EnumSet;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 import java.util.Set;
 import java.util.WeakHashMap;
 import javax.annotation.Nullable;
@@ -21,10 +22,11 @@ import net.minecraft.world.phys.Vec3;
 import org.slf4j.Logger;
 
 /**
- * Respects the space of the players, on land and on a contraption. When a player stops within two blocks of the
- * NPC, it walks away at once and no goal brings it back until the place has been free for some seconds, busy at its
- * trade or at the helm included. It only stays while someone near has a dialog or shop open. Maria on a horse wants
- * more space, five blocks, and gets off to leave. It also leaves the doors and gates it stopped at, player or not.
+ * Respects the space of the players on a contraption; on land they have none. When a player stops within two blocks of
+ * an NPC aboard, it walks away at once and no goal brings it back until the place has been free for some seconds, busy
+ * at its trade or at the helm included. It only stays while someone near has a dialog or shop open. Maria on a horse
+ * wants more space, five blocks, and gets off to leave. On land and aboard, it also leaves the doors and gates it
+ * stopped at, player or not.
  */
 final class GiveWayGoal extends AboardGoal {
     private static final Logger LOGGER = LogUtils.getLogger();
@@ -69,7 +71,7 @@ final class GiveWayGoal extends AboardGoal {
     @Nullable
     private Vec3 avoided;
     @Nullable
-    private SubLevel avoidedShip;
+    private Hull avoidedShip;
     private double avoidedSpace = SPACE;
     private int avoidedUntil;
     // Where the NPC is stepping aside to.
@@ -88,8 +90,8 @@ final class GiveWayGoal extends AboardGoal {
 
     /** Called every tick, whether this goal is running or not. Who is at the helm may stay in a doorway. */
     void watch(boolean atHelm) {
-        SubLevel ship = this.ship();
-        if (this.avoided != null && ship != this.avoidedShip) {
+        Hull ship = this.ship();
+        if (this.avoided != null && !Objects.equals(ship, this.avoidedShip)) {
             this.avoided = null;
         }
         Deck deck = new Deck(ship, this.mob);
@@ -99,13 +101,13 @@ final class GiveWayGoal extends AboardGoal {
         Horse mount = RideGoal.mountOf(this.mob);
         double reach = mount == null ? SPACE : MOUNTED_SPACE;
         Vec3 feet = deck.toLocal(mount == null ? this.mob.position() : mount.position());
-        boolean contested = this.isPlayerStillNear(deck, feet, reach);
+        boolean contested = ship != null && this.isPlayerStillNear(deck, feet, reach);
         boolean inDoorway = !atHelm && this.isStoppedInDoorway(deck, mount == null ? this.mob : mount);
         if (this.isDealing(deck, feet)) {
             this.leaving = false;
             if (this.walkingAside) {
                 this.avoided = null;
-                this.mob.getNavigation().stop();
+                this.walk().stop();
             }
         } else if (!contested && !inDoorway) {
             this.leaving = false;
@@ -137,9 +139,9 @@ final class GiveWayGoal extends AboardGoal {
             return;
         }
         // The strolls of EasyNPC know nothing about the avoided space.
-        BlockPos target = this.mob.getNavigation().getTargetPos();
-        if (!this.walkingAside && !this.mob.getNavigation().isDone() && target != null && this.avoids(target)) {
-            this.mob.getNavigation().stop();
+        BlockPos target = this.walk().target();
+        if (!this.walkingAside && !this.walk().isDone() && target != null && this.avoids(target)) {
+            this.walk().stop();
         }
     }
 
@@ -164,7 +166,7 @@ final class GiveWayGoal extends AboardGoal {
 
     private boolean isStoppedInDoorway(Deck deck, LivingEntity body) {
         BlockPos cell = deck.cellOf(body);
-        if (!cell.equals(this.stoppedAt) || !this.mob.getNavigation().isDone()) {
+        if (!cell.equals(this.stoppedAt) || !this.walk().isDone()) {
             this.stoppedAt = cell;
             this.stoppedSince = this.mob.tickCount;
         }
@@ -172,7 +174,7 @@ final class GiveWayGoal extends AboardGoal {
     }
 
     /** Leaves a place to the players until it has been free of them for AVOID_TICKS. */
-    void avoid(@Nullable SubLevel ship, Vec3 center) {
+    void avoid(@Nullable Hull ship, Vec3 center) {
         this.avoided = center;
         this.avoidedShip = ship;
         this.avoidedSpace = SPACE;
@@ -280,8 +282,8 @@ final class GiveWayGoal extends AboardGoal {
         BlockPos cell = deck.cellOf(this.mob);
         deck.openDoorAt(cell, this.mob);
         List<BlockPos> spots = deck.spotsAround(cell, (int) this.avoidedSpace + ASIDE_SEARCH, ASIDE_HEIGHT, 1);
-        spots.removeIf(spot -> this.avoids(spot) || this.isPlayerNear(deck, Vec3.atBottomCenterOf(spot))
-                || this.isTaken(deck, spot));
+        spots.removeIf(spot -> this.avoids(spot) || this.isTaken(deck, spot)
+                || this.avoidedShip != null && this.isPlayerNear(deck, Vec3.atBottomCenterOf(spot)));
         if (this.failedSpots.containsAll(spots)) {
             this.failedSpots.clear();
         }
@@ -292,8 +294,7 @@ final class GiveWayGoal extends AboardGoal {
         // space, but whoever stops there still blocks it. In a tight room, anything is better than staying.
         if (this.walkToNearest(deck.outOfTheWay(clear, SPACE)) || this.walkToNearest(deck.outOfTheWay(spots, SPACE))
                 || this.walkToNearest(clear) || this.walkToNearest(spots)) {
-            Path path = this.mob.getNavigation().getPath();
-            this.asideTo = path == null ? null : path.getTarget();
+            this.asideTo = this.walk().target();
             LOGGER.info("[npcsAboard] {}: stepping aside from {} to {}", this.mob.getName().getString(),
                     cell.toShortString(), this.asideTo == null ? "?" : this.asideTo.toShortString());
             return;
@@ -310,8 +311,8 @@ final class GiveWayGoal extends AboardGoal {
 
     @Override
     public boolean canContinueToUse() {
-        return this.avoided != null && (this.landing || !this.mob.getNavigation().isDone())
-                && this.ship() == this.avoidedShip;
+        return this.avoided != null && (this.landing || !this.walk().isDone())
+                && Objects.equals(this.ship(), this.avoidedShip);
     }
 
     @Override

@@ -7,6 +7,7 @@
   "gui.pipinha_curiosfix.wheel.hint": "Release %s: choose | Right click: exit",
   "gui.pipinha_curiosfix.wheel.return": "Return items to their Curios slots",
   "message.pipinha_curiosfix.wheel.slot_taken": "This hotbar slot is taken. Pick an empty one",
+  "message.pipinha_curiosfix.wheel.inventory_full": "Your inventory is full. Free a slot for the item in your hand",
   "gui.pipinha_curiosfix.wheel.horse_whistle": "Whistle (calls your horse)",
   "gui.pipinha_curiosfix.wheel.pet.follow": "Follow",
   "gui.pipinha_curiosfix.wheel.pet.wander": "Wander",

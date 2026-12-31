@@ -23,9 +23,6 @@ NOISES = {
     'contorno': (-8, [1.0, 0.6, 0.35, 0.2]), 'altitude': (-8, [1.0, 0.5]),
     'relevo': (-7, [1.0, 0.6, 0.35, 0.2]), 'fundo': (-5, [1.0, 0.6, 0.3]),
     'rocha': (-6, [1.0, 0.5, 0.25]), 'contorno_massiva': (-10, [1.0, 0.8, 0.6, 0.3]),
-    # Climate of the massive islands, wide enough for biomes of 300 to 1000 blocks.
-    'temperatura': (-12, [1.0, 0.5, 0.15]), 'umidade': (-12, [1.0, 0.7, 0.2]), 'continente': (-11, [1.0, 0.5]),
-    'erosao': (-11, [1.0, 0.5]), 'estranheza': (-11, [1.0, 0.5]),
 }
 # Layout, every length in blocks. Two jittered grids (lithostitched:cellular). Each cell of the wide grid
 # (REG) is drawn as one massive island (share MASSIVE), an open void (share OPEN) or an archipelago; cells
@@ -42,10 +39,14 @@ P = dict(CELL=1150, JIT=0.62, R0=60, R1=200, R2=540, SMALL=0.15, WARP=0.5, GAP=1
 KEEP = 420
 # SHORE is the coast ramp, BOWL_W the distance from the coast where the underside reaches full depth (D0..D0+D1).
 SALT_CELL, SALT_SEED, SALT_REG = 730127, 730128, 730129
-# One climate per archipelago island, [temperature, humidity, continentalness, erosion, weirdness], picked to
-# cover every land biome of Terralith, BOP, BWG, Atmospheric, Autumnity and Windswept. The family (snow, sand,
-# cold, mild...) comes from the grid position (7x7 pattern shifted by the world seed), so neighbours never share
-# it and sand and snow are one island in seven each; the climate inside the family is drawn.
+# One climate per island, [temperature, humidity, continentalness, erosion, weirdness], picked to cover the
+# land biomes of Terralith, BOP, BWG, Atmospheric, Autumnity and Windswept. A family is a look, not a
+# temperature (snow, ice, sand, red rock, autumn, blossom, jungle...; the plain green is one of the 13), and in
+# most climates of a family every mod gives a biome of that look, so an island has one face. The family comes
+# from the grid position (13x13 pattern shifted by the world seed): an island and its 8 neighbours never share
+# it. Families 1, 4, 5 or 6 places apart in the file are neighbours, so similar looks sit 2 or 3 apart. The
+# climate inside the family is drawn. Massive islands are patches of the same grid, with bent borders (PATCH).
+PATCH = 130
 FAMILIES = list(json.load(open(os.path.join(ROOT, 'tools', 'pack_tools', 'ilhas_climas.json'))).values())
 CLIMATES = [c for family in FAMILIES for c in family]
 PER_FAMILY = len(FAMILIES[0])
@@ -161,13 +162,13 @@ def world_value():
 
 
 def level(kx, kz, shift):
-    """Level 0..6 of the island: (kx * cell x + kz * cell z + shift) mod 7, read at the island centre.
+    """Family of the cell: (kx * cell x + kz * cell z + shift) mod the number of families, read at its centre.
     The cellular function only tells whether a condition holds at the centre, so it is read bit by bit."""
     # Density function constants only go up to 1e6, so the clamp comes after the scaling.
     index = lambda axis: floor(clamp(op('mul', 1.0 / P['CELL'], op('add', 0.5, {'type': 'lithostitched:axis', 'axis': axis})), -1e5, 1e5))
-    lev = wrap(add(op('mul', float(kx), index('x')), op('mul', float(kz), index('z')), shift), 7)
+    lev = wrap(add(op('mul', float(kx), index('x')), op('mul', float(kz), index('z')), shift), len(FAMILIES))
     bits = []
-    for b in range(3):
+    for b in range((len(FAMILIES) - 1).bit_length()):
         bit = wrap(floor(op('mul', 0.5 ** b, op('add', 0.01, lev))), 2)
         on = {'type': 'minecraft:range_choice', 'input': cell('cell_value', {
             'function': bit, 'range': {'min_inclusive': 0.5, 'max_inclusive': 1.5}, 'fallback_value': -1.0}),
@@ -182,8 +183,8 @@ def pick(index, values):
 
 
 def digit(k, n):
-    """Independent draw 0..n-1 of the island, taken from the low digits of its random value."""
-    x = op('mul', float(k), df('sorteio'))
+    """Independent draw 0..n-1 of the cell, taken from the low digits of its random value."""
+    x = op('mul', float(k), cell('cell_value'))
     return floor(op('mul', float(n), op('add', x, op('mul', -1.0, floor(x)))))
 
 
@@ -202,21 +203,18 @@ def functions():
         n('contorno_massiva'), op('mul', 0.12, n('contorno')))))), op('mul', -1.0, clamp(cell('distance_1', None, True), 0.0, 9000.0)))
     border = add(-float(P['MGAP']), op('mul', 0.5, clamp(cell('distance_2_sub', None, True), 0.0, 9000.0)),
                  op('mul', 200.0, n('contorno_massiva')), op('mul', P['GAPN'], n('contorno')))
-    # The home island takes its climate from the same noises as the massive ones. (r^2 - d^2) / 2r is close to r - d.
+    # The home island. (r^2 - d^2) / 2r is close to r - d.
     r = op('mul', P['HOME'] / 1000, op('add', 1.0, op('mul', P['WARP'], n('contorno'))))
     home = clamp(op('mul', 500 / (P['HOME'] / 1000), op('add', {'type': 'minecraft:square', 'argument': r}, op('mul', -1.0, origin2()))), -3000.0, 3000.0)
     f['mascara_massiva'] = flat(op('max', home, choice(df('regiao'), -1.0, P['MASSIVE'], op('min', own, border), -3000.0)))
     massive = lambda a, b: choice(df('mascara_massiva'), -100.0, 100000.0, a, b)
-    family = level(1, 3, floor(op('mul', 7.0, world_value())))
-    f['indice'] = flat(op('add', op('mul', float(PER_FAMILY), family), digit(53, PER_FAMILY)))
-    wide = lambda k, scale, mid, lo, hi: clamp(op('add', mid, op('mul', scale, n(k))), lo, hi)
-    climate = lambda i, noise: flat(massive(noise, pick(df('indice'), [c[i] for c in CLIMATES])))
-    f['clima_temperatura'] = climate(0, wide('temperatura', 1.7, 0.0, -0.85, 0.85))
-    f['clima_umidade'] = climate(1, wide('umidade', 1.5, 0.0, -0.8, 0.8))
-    f['clima_erosao'] = climate(3, wide('erosao', 1.6, 0.05, -0.85, 0.7))
-    weird = wide('estranheza', 1.7, 0.0, -0.95, 0.95)  # weirdness near 0 is the river biome, dry up here
-    f['clima_estranheza'] = climate(4, choice(weird, -0.1, 0.1, 0.12, weird))
-    f['clima_interior'] = climate(2, wide('continente', 1.2, 0.35, 0.02, 0.56))
+    family = level(1, 5, floor(op('mul', float(len(FAMILIES)), world_value())))
+    f['indice_celula'] = op('add', op('mul', float(PER_FAMILY), family), digit(53, PER_FAMILY))
+    f['indice'] = flat(massive({'type': 'lithostitched:shift', 'input': df('indice_celula'), 'shift_x': op('mul', PATCH, n('contorno')),
+                                'shift_y': 0.0, 'shift_z': op('mul', PATCH, n('altitude'))}, df('indice_celula')))
+    climate = lambda i: flat(pick(df('indice'), [c[i] for c in CLIMATES]))
+    f['clima_temperatura'], f['clima_umidade'], f['clima_interior'] = climate(0), climate(1), climate(2)
+    f['clima_erosao'], f['clima_estranheza'] = climate(3), climate(4)
     small, large = (P['R1'] - P['R0']) / P['SMALL'], (P['R2'] - P['R1']) / (1 - P['SMALL'])
     f['raio'] = flat(spline(op('max', v, 0.0), [(0.0, P['R0'], small), (P['SMALL'], P['R1'], large), (1.0, P['R2'], large)]))
     # Then the archipelago island.

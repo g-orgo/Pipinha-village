@@ -236,6 +236,48 @@ const applyPriceBalance = () => {
     });
   }
 
+  // 2c) A storage block never sells for less than the 9 items inside it. Step 2 scales the crate and the
+  // crop separately, so rounding left some crates below their contents (3 x 9 = 27, crate 24).
+  // Only raises. The base is the cheapest item the recipe accepts, so crafting never profits.
+  [
+    ["atmospheric:currant_crate", "atmospheric:currant"],
+    ["farm_and_charm:barley_ball", "farm_and_charm:barley"],
+    ["farmersdelight:cabbage_crate", "farmersdelight:cabbage"],
+    ["farmersrespite:black_tea_leaves_sack", "farmersrespite:black_tea_leaves"],
+    ["farmersrespite:green_tea_leaves_sack", "farmersrespite:green_tea_leaves"],
+    ["farmersrespite:yellow_tea_leaves_sack", "farmersrespite:yellow_tea_leaves"],
+    ["hearthandharvest:apple_crate", "minecraft:apple"],
+    ["hearthandharvest:brown_mushroom_crate", "minecraft:brown_mushroom"],
+    ["hearthandharvest:green_grape_crate", "kaleidoscope_tavern:green_grape"],
+    ["hearthandharvest:raspberry_crate", "hearthandharvest:raspberry"],
+    ["hearthandharvest:red_grape_crate", "kaleidoscope_tavern:grape"],
+    ["hearthandharvest:red_mushroom_crate", "minecraft:red_mushroom"],
+    ["herbalbrews:coffee_beans_sack", "herbalbrews:coffee_beans"],
+    ["herbalbrews:green_tea_leaf_block", "herbalbrews:green_tea_leaf"],
+    ["herbalbrews:rooibos_leaf_block", "herbalbrews:rooibos_leaf"],
+    ["quark:apple_crate", "minecraft:apple"],
+    ["society:salmonberry_crate", "society:salmonberry"],
+    ["vinery:apple_bag", "minecraft:apple"],
+    ["vinery:cherry_bag", "vinery:cherry"],
+    ["vinery:red_grape_bag", "vinery:red_grape"],
+    ["vinery:white_grape_bag", "vinery:white_grape"],
+    ["windswept:wild_berry_basket", "windswept:wild_berries"],
+    ["youkaishomecoming:black_grape_crate", "youkaishomecoming:black_grape"],
+    ["youkaishomecoming:red_grape_crate", "kaleidoscope_tavern:grape"],
+    ["youkaishomecoming:redbean_bag", "youkaishomecoming:redbean"],
+    ["youkaishomecoming:soybean_bag", "youkaishomecoming:soybean"],
+    ["youkaishomecoming:white_grape_crate", "vinery:white_grape"],
+  ].forEach((pair) => {
+    const finalValue = (id) => {
+      if (newCrops[id] !== undefined) return newCrops[id];
+      return global.trades.has(id) ? Number(global.trades.get(id).value) : undefined;
+    };
+    const current = finalValue(pair[0]);
+    const base = finalValue(pair[1]);
+    if (current === undefined || base === undefined) return;
+    if (current < base * 9) newCrops[pair[0]] = base * 9;
+  });
+
   // 3) Sucos: uma etapa sobre a fruta, com o fator de etapa 1.35.
   const cocktails = indexValues(global.cocktails);
   const newCocktails = {};

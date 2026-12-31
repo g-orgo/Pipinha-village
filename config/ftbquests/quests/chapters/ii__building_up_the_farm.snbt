@@ -71,22 +71,7 @@
 			y: -1.5d
 		}
 		{
-			dependencies: [
-				"2F61A7C4D90B3E58"
-				"5A3C91E07D264BF8"
-				"679F77E46148B5D1"
-				"77E2AE3656E32182"
-				"34FCF481CDFD3380"
-				"459BA5CC983CFAB9"
-				"287FFC7E15278504"
-				"28029230D7FD63D6"
-				"7D1394F6356086D0"
-				"23C02B36014CC450"
-				"382DC5EBB8C7C19E"
-				"3E08F21BA8F69499"
-				"318022FDED8803BD"
-				"0056C1BBCA79C58A"
-			]
+			dependencies: ["6B02010000000001"]
 			icon: {
 				id: "minecraft:farmland"
 			}
@@ -109,13 +94,9 @@
 			y: -1.5d
 		}
 		{
-			dependencies: [
-				"6EEBD017839FF628"
-				"6ADD884F3FFE5D42"
-			]
+			dependencies: ["6ADD884F3FFE5D42"]
 			hide_until_deps_complete: true
 			id: "596D2298299CCEED"
-			min_required_dependencies: 1
 			rewards: [{
 				count: 8
 				id: "7CA8E1317ECA8880"
@@ -131,11 +112,26 @@
 				match_components: "fuzzy"
 				type: "item"
 			}]
-			x: -1.5d
-			y: 1.5d
+			x: -0.75d
+			y: 0.25d
 		}
 		{
-			dependencies: ["6ADD884F3FFE5D42"]
+			dependencies: [
+				"679F77E46148B5D1"
+				"77E2AE3656E32182"
+				"34FCF481CDFD3380"
+				"459BA5CC983CFAB9"
+				"287FFC7E15278504"
+				"28029230D7FD63D6"
+				"7D1394F6356086D0"
+				"23C02B36014CC450"
+				"382DC5EBB8C7C19E"
+				"3E08F21BA8F69499"
+				"318022FDED8803BD"
+				"2F61A7C4D90B3E58"
+				"5A3C91E07D264BF8"
+				"0056C1BBCA79C58A"
+			]
 			id: "07858B887B222BC2"
 			rewards: [
 				{
@@ -161,7 +157,11 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["07858B887B222BC2"]
+			dependencies: [
+				"6B02050000000001"
+				"07858B887B222BC2"
+			]
+			hide_until_deps_visible: true
 			icon: {
 				id: "farmersdelight:cooking_pot"
 			}
@@ -186,8 +186,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:cooking_pot)item(farm_and_charm:crafting_bowl)item(farmersdelight:cutting_board))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -3.0d
+			x: 4.5d
+			y: -5.25d
 		}
 		{
 			dependencies: ["07858B887B222BC2"]
@@ -229,8 +229,12 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["2B3BEC36F6C0F6BE"]
+			dependencies: [
+				"6B02010000000001"
+				"2B3BEC36F6C0F6BE"
+			]
 			hide_until_deps_complete: true
+			hide_until_deps_visible: true
 			id: "230E02067CBC21CF"
 			rewards: [{
 				id: "5D513DA30D642A58"
@@ -269,8 +273,12 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["7B2EB2B56F155E49"]
+			dependencies: [
+				"6B02040000000001"
+				"7B2EB2B56F155E49"
+			]
 			hide_until_deps_complete: true
+			hide_until_deps_visible: true
 			icon: {
 				id: "brewery:beer_wheat"
 			}
@@ -292,8 +300,8 @@
 					type: "item"
 				}
 			]
-			x: 8.5d
-			y: 2.5d
+			x: 7.5d
+			y: 2.75d
 		}
 		{
 			dependencies: ["2B3BEC36F6C0F6BE"]
@@ -363,8 +371,6 @@
 		}
 		{
 			dependencies: [
-				"2F61A7C4D90B3E58"
-				"5A3C91E07D264BF8"
 				"679F77E46148B5D1"
 				"77E2AE3656E32182"
 				"34FCF481CDFD3380"
@@ -376,6 +382,8 @@
 				"382DC5EBB8C7C19E"
 				"3E08F21BA8F69499"
 				"318022FDED8803BD"
+				"2F61A7C4D90B3E58"
+				"5A3C91E07D264BF8"
 				"0056C1BBCA79C58A"
 			]
 			icon: {
@@ -428,7 +436,11 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["6EEBD017839FF628"]
+			dependencies: [
+				"6B02020000000001"
+				"6EEBD017839FF628"
+			]
+			hide_until_deps_visible: true
 			id: "2C3FD9E2DA520620"
 			rewards: [{
 				count: 32
@@ -586,7 +598,6 @@
 		}
 		{
 			dependencies: ["45739CCE73037CBB"]
-			hide_dependency_lines: false
 			hide_until_deps_complete: true
 			id: "1A300B5030B2A1C1"
 			rewards: [
@@ -634,8 +645,6 @@
 		}
 		{
 			dependencies: [
-				"2F61A7C4D90B3E58"
-				"5A3C91E07D264BF8"
 				"679F77E46148B5D1"
 				"77E2AE3656E32182"
 				"34FCF481CDFD3380"
@@ -647,6 +656,8 @@
 				"382DC5EBB8C7C19E"
 				"3E08F21BA8F69499"
 				"318022FDED8803BD"
+				"2F61A7C4D90B3E58"
+				"5A3C91E07D264BF8"
 				"0056C1BBCA79C58A"
 			]
 			icon: {
@@ -718,7 +729,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: -8.5d
+			y: -12.0d
 		}
 		{
 			dependencies: ["21B07E7D0C412FFA"]
@@ -737,7 +748,7 @@
 				type: "item"
 			}]
 			x: 5.0d
-			y: -8.5d
+			y: -12.0d
 		}
 		{
 			dependencies: ["63FDC7BA6801CF64"]
@@ -761,7 +772,7 @@
 				type: "item"
 			}]
 			x: 7.0d
-			y: -8.5d
+			y: -12.0d
 		}
 		{
 			dependencies: ["63FDC7BA6801CF64"]
@@ -784,7 +795,7 @@
 				type: "item"
 			}]
 			x: 5.0d
-			y: -10.0d
+			y: -13.5d
 		}
 		{
 			dependencies: ["63FDC7BA6801CF64"]
@@ -805,7 +816,7 @@
 				type: "item"
 			}]
 			x: 6.5d
-			y: -10.0d
+			y: -13.5d
 		}
 		{
 			dependencies: ["26315E4AC203348C"]
@@ -824,7 +835,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: -7.0d
+			y: -10.5d
 		}
 		{
 			dependencies: ["03773C88CA88552A"]
@@ -844,7 +855,7 @@
 				type: "item"
 			}]
 			x: 5.0d
-			y: -7.0d
+			y: -10.5d
 		}
 		{
 			dependencies: ["4A48308E11476E9B"]
@@ -865,7 +876,7 @@
 				type: "item"
 			}]
 			x: 9.0d
-			y: -8.5d
+			y: -12.0d
 		}
 		{
 			dependencies: ["4A48308E11476E9B"]
@@ -885,7 +896,7 @@
 				type: "item"
 			}]
 			x: 9.0d
-			y: -5.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["4A48308E11476E9B"]
@@ -903,7 +914,7 @@
 				type: "item"
 			}]
 			x: 9.0d
-			y: -7.0d
+			y: -10.5d
 		}
 		{
 			dependencies: ["7B2EB2B56F155E49"]
@@ -951,11 +962,15 @@
 				type: "item"
 			}]
 			x: 7.0d
-			y: -7.0d
+			y: -10.5d
 		}
 		{
-			dependencies: ["5B6FD08D6063D6AA"]
+			dependencies: [
+				"6B02010000000001"
+				"5B6FD08D6063D6AA"
+			]
 			hide_until_deps_complete: true
+			hide_until_deps_visible: true
 			icon: {
 				id: "pamhc2trees:starfruit_sapling"
 			}
@@ -974,7 +989,7 @@
 				type: "item"
 			}]
 			x: 9.0d
-			y: -2.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["6ADD884F3FFE5D42"]
@@ -1062,7 +1077,11 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["429FEBEC239B975F"]
+			dependencies: [
+				"6B02030000000001"
+				"429FEBEC239B975F"
+			]
+			hide_until_deps_visible: true
 			id: "26315E4AC203348C"
 			tasks: [{
 				id: "5441A6041EAB94DE"
@@ -1070,11 +1089,15 @@
 				type: "item"
 			}]
 			x: 1.0d
-			y: -7.5d
+			y: -11.0d
 		}
 		{
-			dependencies: ["5B6FD08D6063D6AA"]
+			dependencies: [
+				"6B02060000000001"
+				"5B6FD08D6063D6AA"
+			]
 			hide_until_deps_complete: true
+			hide_until_deps_visible: true
 			id: "242D49A4D71EDBEA"
 			rewards: [{
 				count: 8
@@ -1091,7 +1114,7 @@
 				type: "item"
 			}]
 			x: 9.0d
-			y: -0.5d
+			y: -2.9d
 		}
 		{
 			dependencies: ["5AD7C2BCDA001A53"]
@@ -1194,7 +1217,7 @@
 				type: "item"
 			}]
 			x: 7.0d
-			y: -5.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["2C3FD9E2DA520620"]
@@ -1255,7 +1278,7 @@
 				type: "item"
 			}]
 			x: 11.0d
-			y: -7.0d
+			y: -10.5d
 		}
 		{
 			dependencies: ["21B07E7D0C412FFA"]
@@ -1278,7 +1301,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: -10.0d
+			y: -13.5d
 		}
 		{
 			dependencies: ["42C8E1F0D9A5B2BD"]
@@ -1374,29 +1397,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"0E4EA6B5E8E6361C"
-				"3719F024051F60DA"
-			]
-			hide_until_deps_complete: true
-			id: "6971F0B3FC26D411"
-			rewards: [{
-				id: "6515152543861EE5"
-				item: {
-					count: 1
-					id: "society:oil"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "4B83A80BBA2CE38D"
-				item: { count: 1, id: "society:oil_maker" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 6.0d
-		}
-		{
 			dependencies: ["3D324E99DF28D224"]
 			hide_until_deps_complete: true
 			id: "3E4F57BA2601FD6F"
@@ -1427,11 +1427,15 @@
 				type: "checkmark"
 			}]
 			x: 1.0d
-			y: -9.0d
+			y: -12.5d
 		}
 		{
-			dependencies: ["5B6FD08D6063D6AA"]
+			dependencies: [
+				"6B02010000000001"
+				"5B6FD08D6063D6AA"
+			]
 			hide_until_deps_complete: true
+			hide_until_deps_visible: true
 			icon: {
 				id: "minecraft:apple"
 			}
@@ -1455,12 +1459,15 @@
 				type: "checkmark"
 			}]
 			x: 10.5d
-			y: -3.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["07858B887B222BC2"]
+			dependencies: [
+				"6B02060000000001"
+				"07858B887B222BC2"
+			]
+			hide_until_deps_visible: true
 			id: "7FFED918C5367350"
-			invisible: true
 			rewards: [{
 				count: 4
 				id: "5450DB07AC379B0E"
@@ -1475,11 +1482,14 @@
 				item: { count: 1, id: "society:geode" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: -3.5d
+			x: 6.0d
+			y: -3.25d
 		}
 		{
-			dependencies: ["5B6FD08D6063D6AA"]
+			dependencies: [
+				"6B02060000000001"
+				"5B6FD08D6063D6AA"
+			]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
 			id: "1F12BF72B966E0CC"
@@ -1503,11 +1513,15 @@
 				item: { count: 1, id: "extractinator:extractinator" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: 0.0d
+			x: 9.25d
+			y: -4.25d
 		}
 		{
-			dependencies: ["5B6FD08D6063D6AA"]
+			dependencies: [
+				"6B02050000000001"
+				"5B6FD08D6063D6AA"
+			]
+			hide_until_deps_visible: true
 			id: "723A5C8DB06D8C36"
 			rewards: [
 				{
@@ -1538,8 +1552,8 @@
 				item: { count: 1, id: "cozycafe:cafe_manager" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: -3.0d
+			x: 10.5d
+			y: -5.25d
 		}
 		{
 			dependencies: ["723A5C8DB06D8C36"]
@@ -1561,8 +1575,8 @@
 				id: "64723DD811BD1C1F"
 				type: "checkmark"
 			}]
-			x: 13.5d
-			y: -4.5d
+			x: 12.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["723A5C8DB06D8C36"]
@@ -1593,8 +1607,8 @@
 					type: "item"
 				}
 			]
-			x: 13.5d
-			y: -3.0d
+			x: 12.0d
+			y: -4.7d
 		}
 		{
 			dependencies: ["5B6FD08D6063D6AA"]
@@ -1681,6 +1695,799 @@
 			}]
 			x: 3.0d
 			y: -0.5d
+		}
+		{
+			dependencies: [
+				"679F77E46148B5D1"
+				"77E2AE3656E32182"
+				"34FCF481CDFD3380"
+				"459BA5CC983CFAB9"
+				"287FFC7E15278504"
+				"28029230D7FD63D6"
+				"7D1394F6356086D0"
+				"23C02B36014CC450"
+				"382DC5EBB8C7C19E"
+				"3E08F21BA8F69499"
+				"318022FDED8803BD"
+				"2F61A7C4D90B3E58"
+				"5A3C91E07D264BF8"
+				"0056C1BBCA79C58A"
+			]
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:iron_hoe"
+			}
+			id: "6B02010000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02010000000001"
+				stage: "profession_farmer"
+				type: "gamestage"
+			}]
+			x: -3.75d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"596D2298299CCEED"
+				"66DEF5ED5F277804"
+				"5FBE3685CF008A5A"
+				"0EE5A175B0417403"
+				"54B618CF0AB9DC20"
+				"1D5820FBDD8EB900"
+				"166D3A381C5C9A8F"
+				"6F3FC6227213B886"
+				"0E68DD5DFB2DFD97"
+				"057A1891E5864EBF"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_hoe"
+			}
+			id: "6B02010000000002"
+			rewards: [{
+				count: 2
+				id: "6D02010000000002"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02010000000002"
+				stage: "profession_farmer"
+				type: "gamestage"
+			}]
+			x: 15.0d
+			y: -3.75d
+		}
+		{
+			dependencies: [
+				"679F77E46148B5D1"
+				"77E2AE3656E32182"
+				"34FCF481CDFD3380"
+				"459BA5CC983CFAB9"
+				"287FFC7E15278504"
+				"28029230D7FD63D6"
+				"7D1394F6356086D0"
+				"23C02B36014CC450"
+				"382DC5EBB8C7C19E"
+				"3E08F21BA8F69499"
+				"318022FDED8803BD"
+				"2F61A7C4D90B3E58"
+				"5A3C91E07D264BF8"
+				"0056C1BBCA79C58A"
+			]
+			icon: {
+				id: "society:milk_pail"
+			}
+			id: "6B02020000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02020000000001"
+				stage: "profession_rancher"
+				type: "gamestage"
+			}]
+			x: -1.5d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"6D534E699BF820CE"
+				"1A300B5030B2A1C1"
+				"75181B22DAF5E9A6"
+				"3719F024051F60DA"
+				"729467D224F25987"
+				"649860C19CAE0F17"
+				"3E4F57BA2601FD6F"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "society:milk_pail"
+			}
+			id: "6B02020000000002"
+			rewards: [{
+				count: 2
+				id: "6D02020000000002"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02020000000002"
+				stage: "profession_rancher"
+				type: "gamestage"
+			}]
+			x: 6.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"679F77E46148B5D1"
+				"77E2AE3656E32182"
+				"34FCF481CDFD3380"
+				"459BA5CC983CFAB9"
+				"287FFC7E15278504"
+				"28029230D7FD63D6"
+				"7D1394F6356086D0"
+				"23C02B36014CC450"
+				"382DC5EBB8C7C19E"
+				"3E08F21BA8F69499"
+				"318022FDED8803BD"
+				"2F61A7C4D90B3E58"
+				"5A3C91E07D264BF8"
+				"0056C1BBCA79C58A"
+			]
+			icon: {
+				id: "aquaculture:iron_fishing_rod"
+			}
+			id: "6B02030000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02030000000001"
+				stage: "profession_fisher"
+				type: "gamestage"
+			}]
+			x: -1.5d
+			y: -11.0d
+		}
+		{
+			dependencies: [
+				"58FB1A6006C36FD8"
+				"3E48E03F3F044FF2"
+				"28203635739BC73E"
+				"187FBE0E4FB5B7AD"
+				"77690255DF58F118"
+				"238D909D360FC27C"
+				"6132A6DBE97F16BD"
+				"6FE9F992ACD90629"
+				"73E15D00539BF7CD"
+				"2A02C6E45ED944F4"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "aquaculture:iron_fishing_rod"
+			}
+			id: "6B02030000000002"
+			rewards: [{
+				count: 2
+				id: "6D02030000000002"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02030000000002"
+				stage: "profession_fisher"
+				type: "gamestage"
+			}]
+			x: 13.25d
+			y: -10.5d
+		}
+		{
+			dependencies: ["6B02040000000001"]
+			icon: {
+				id: "vinery:red_grape"
+			}
+			id: "6B02040000000010"
+			rewards: [{
+				id: "6D02040000000010"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "6C02040000000010"
+				item: { components: { "ftbfiltersystem:filter": "or(item(vinery:red_grape)item(vinery:white_grape))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 5.25d
+		}
+		{
+			dependencies: ["6B02040000000010"]
+			id: "6B02040000000011"
+			rewards: [{
+				id: "6D02040000000011"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C02040000000011"
+				item: { count: 1, id: "kaleidoscope_tavern:pressing_tub" }
+				type: "item"
+			}]
+			x: 11.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["6B02040000000010"]
+			id: "6B02040000000012"
+			rewards: [{
+				id: "6D02040000000012"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C02040000000012"
+				item: { count: 1, id: "vinery:apple_press" }
+				type: "item"
+			}]
+			x: 11.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["6B02040000000011"]
+			id: "6B02040000000013"
+			rewards: [{
+				id: "6D02040000000013"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6C02040000000013"
+				item: { count: 1, id: "vinery:wine_bottle" }
+				type: "item"
+			}]
+			x: 12.75d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"679F77E46148B5D1"
+				"77E2AE3656E32182"
+				"34FCF481CDFD3380"
+				"459BA5CC983CFAB9"
+				"287FFC7E15278504"
+				"28029230D7FD63D6"
+				"7D1394F6356086D0"
+				"23C02B36014CC450"
+				"382DC5EBB8C7C19E"
+				"3E08F21BA8F69499"
+				"318022FDED8803BD"
+				"2F61A7C4D90B3E58"
+				"5A3C91E07D264BF8"
+				"0056C1BBCA79C58A"
+			]
+			icon: {
+				id: "vinery:wine_bottle"
+			}
+			id: "6B02040000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02040000000001"
+				stage: "profession_winemaker"
+				type: "gamestage"
+			}]
+			x: 7.75d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"1AADE5D96B701A97"
+				"6B02040000000012"
+				"6B02040000000013"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "vinery:wine_bottle"
+			}
+			id: "6B02040000000002"
+			rewards: [{
+				count: 2
+				id: "6D02040000000002"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02040000000002"
+				stage: "profession_winemaker"
+				type: "gamestage"
+			}]
+			x: 14.75d
+			y: 5.25d
+		}
+		{
+			dependencies: ["122BB9885C33C85F"]
+			icon: {
+				id: "farmersdelight:beef_stew"
+			}
+			id: "6B02050000000010"
+			rewards: [{
+				id: "6D02050000000010"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6C02050000000010"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(society:dish)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["122BB9885C33C85F"]
+			id: "6B02050000000011"
+			rewards: [
+				{
+					id: "6D02050000000011"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "15FDB20192C03EE0"
+					table_id: 3196005534963922433L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6C02050000000011"
+				item: { count: 1, id: "farmersdelight:stove" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.75d
+		}
+		{
+			dependencies: [
+				"679F77E46148B5D1"
+				"77E2AE3656E32182"
+				"34FCF481CDFD3380"
+				"459BA5CC983CFAB9"
+				"287FFC7E15278504"
+				"28029230D7FD63D6"
+				"7D1394F6356086D0"
+				"23C02B36014CC450"
+				"382DC5EBB8C7C19E"
+				"3E08F21BA8F69499"
+				"318022FDED8803BD"
+				"2F61A7C4D90B3E58"
+				"5A3C91E07D264BF8"
+				"0056C1BBCA79C58A"
+			]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "6B02050000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02050000000001"
+				stage: "profession_cook"
+				type: "gamestage"
+			}]
+			x: 7.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"62129A6009E60E0F"
+				"7C30FC21953CF7D3"
+				"6B02050000000010"
+				"6B02050000000011"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "6B02050000000002"
+			rewards: [{
+				count: 2
+				id: "6D02050000000002"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02050000000002"
+				stage: "profession_cook"
+				type: "gamestage"
+			}]
+			x: 14.0d
+			y: -5.35d
+		}
+		{
+			dependencies: ["6B02060000000001"]
+			id: "6B02060000000010"
+			rewards: [{
+				id: "6D02060000000010"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C02060000000010"
+				item: { count: 1, id: "justhammers:iron_hammer" }
+				type: "item"
+			}]
+			x: 6.9d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6B02060000000001"]
+			id: "6B02060000000011"
+			rewards: [{
+				id: "6D02060000000011"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C02060000000011"
+				item: { count: 1, id: "gag:mining_dynamite" }
+				type: "item"
+			}]
+			x: 8.1d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"679F77E46148B5D1"
+				"77E2AE3656E32182"
+				"34FCF481CDFD3380"
+				"459BA5CC983CFAB9"
+				"287FFC7E15278504"
+				"28029230D7FD63D6"
+				"7D1394F6356086D0"
+				"23C02B36014CC450"
+				"382DC5EBB8C7C19E"
+				"3E08F21BA8F69499"
+				"318022FDED8803BD"
+				"2F61A7C4D90B3E58"
+				"5A3C91E07D264BF8"
+				"0056C1BBCA79C58A"
+			]
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "6B02060000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02060000000001"
+				stage: "profession_blacksmith"
+				type: "gamestage"
+			}]
+			x: 7.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"7FFED918C5367350"
+				"242D49A4D71EDBEA"
+				"1F12BF72B966E0CC"
+				"6B02060000000010"
+				"6B02060000000011"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "6B02060000000002"
+			rewards: [{
+				count: 2
+				id: "6D02060000000002"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02060000000002"
+				stage: "profession_blacksmith"
+				type: "gamestage"
+			}]
+			x: 12.25d
+			y: -3.25d
+		}
+		{
+			dependencies: ["6B02070000000001"]
+			id: "6B02070000000010"
+			rewards: [
+				{
+					id: "6D02070000000010"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7B18E9347061EA03"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6C02070000000010"
+				item: { count: 1, id: "gag:escape_rope" }
+				type: "item"
+			}]
+			x: 10.25d
+			y: 7.625d
+		}
+		{
+			dependencies: ["6B02070000000001"]
+			id: "6B02070000000011"
+			rewards: [{
+				id: "6D02070000000011"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C02070000000011"
+				item: { count: 1, id: "minecraft:decorated_pot" }
+				type: "item"
+			}]
+			x: 10.25d
+			y: 8.875d
+		}
+		{
+			dependencies: ["6B02070000000011"]
+			id: "6B02070000000012"
+			rewards: [{
+				id: "6D02070000000012"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C02070000000012"
+				item: { count: 1, id: "betterarcheology:archeology_table" }
+				type: "item"
+			}]
+			x: 11.75d
+			y: 8.875d
+		}
+		{
+			dependencies: ["6B02070000000010"]
+			id: "6B02070000000013"
+			rewards: [
+				{
+					id: "6D02070000000013"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "3C9BA0EC5DC185CE"
+					table_id: 5512012573742825763L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6C02070000000013"
+				item: { count: 1, id: "society:artifact_trove" }
+				type: "item"
+			}]
+			x: 11.75d
+			y: 7.625d
+		}
+		{
+			dependencies: ["6B02070000000013"]
+			id: "6B02070000000014"
+			rewards: [{
+				id: "6D02070000000014"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C02070000000014"
+				item: { count: 1, id: "extractinator:extractinator" }
+				type: "item"
+			}]
+			x: 13.25d
+			y: 7.625d
+		}
+		{
+			dependencies: [
+				"679F77E46148B5D1"
+				"77E2AE3656E32182"
+				"34FCF481CDFD3380"
+				"459BA5CC983CFAB9"
+				"287FFC7E15278504"
+				"28029230D7FD63D6"
+				"7D1394F6356086D0"
+				"23C02B36014CC450"
+				"382DC5EBB8C7C19E"
+				"3E08F21BA8F69499"
+				"318022FDED8803BD"
+				"2F61A7C4D90B3E58"
+				"5A3C91E07D264BF8"
+				"0056C1BBCA79C58A"
+			]
+			icon: {
+				id: "minecraft:brush"
+			}
+			id: "6B02070000000001"
+			invisible: true
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02070000000001"
+				stage: "profession_scavenger"
+				type: "gamestage"
+			}]
+			x: 8.25d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"6B02070000000012"
+				"6B02070000000014"
+			]
+			icon: {
+				id: "minecraft:brush"
+			}
+			id: "6B02070000000002"
+			rewards: [{
+				count: 2
+				id: "6D02070000000002"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C02070000000002"
+				stage: "profession_scavenger"
+				type: "gamestage"
+			}]
+			x: 15.25d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"6B02010000000002"
+				"6B02020000000002"
+				"6B02030000000002"
+				"6B02040000000002"
+				"6B02050000000002"
+				"6B02060000000002"
+				"6B02070000000002"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6B02080000000003"
+			invisible: true
+			tasks: [{
+				id: "6C02080000000003"
+				stage: "profession_chosen"
+				type: "gamestage"
+			}]
+			x: 17.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"6B02080000000003"
+				"2DD84A5F127B1463"
+				"1DC8E69A916864DC"
+				"6EEBD017839FF628"
+				"429FEBEC239B975F"
+				"4513A91DA55E8069"
+				"546AA268840CA5B3"
+				"64A93713A3B85B9A"
+				"69C3121C90AABBF4"
+				"55D658B5939D9DEB"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6B02080000000004"
+			rewards: [{
+				count: 4
+				id: "6D02080000000004"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "6C02080000000004"
+				stage: "profession_chosen"
+				type: "gamestage"
+			}]
+			x: 17.5d
+			y: -1.5d
 		}
 	]
 }

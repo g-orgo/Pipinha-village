@@ -1,7 +1,8 @@
 console.info("[SOCIETY] petAssistOwner.js loaded");
 
-// Pets fight for their owner like vanilla wolves, until the target dies. Three automatic triggers:
-// - the owner damages a mob: every fighting pet of the owner nearby goes after it, tamed targets
+// Pets fight for their owner like vanilla wolves, until the target dies. Every pet does it by itself,
+// except ranch animals (RANCH_ANIMALS and the horse family). Three automatic triggers:
+// - the owner damages a mob: every such pet of the owner nearby goes after it, tamed targets
 //   included (Redomesticate's TargetGoalMixin and vanilla Wolf.wantsToAttack refuse tamed ones);
 // - a mob damages the owner: the same pets go after the attacker;
 // - a mob is coming after the owner (the owner is its target): pets that are not fighting yet go
@@ -26,6 +27,7 @@ console.info("[SOCIETY] petAssistOwner.js loaded");
   const CREEPER = Java.loadClass("net.minecraft.world.entity.monster.Creeper");
   const GHAST = Java.loadClass("net.minecraft.world.entity.monster.Ghast");
   const BEE = Java.loadClass("net.minecraft.world.entity.animal.Bee");
+  const ABSTRACT_HORSE = Java.loadClass("net.minecraft.world.entity.animal.horse.AbstractHorse");
   const ARMOR_STAND = Java.loadClass("net.minecraft.world.entity.decoration.ArmorStand");
   const COMPONENT = Java.loadClass("net.minecraft.network.chat.Component");
   const UUID_CLASS = Java.loadClass("java.util.UUID");
@@ -33,6 +35,14 @@ console.info("[SOCIETY] petAssistOwner.js loaded");
   const PET_FOLLOW = Java.loadClass("com.pipinha.deerfix.PetFollow");
   const PET_STRIKE = Java.loadClass("com.pipinha.deerfix.PetStrike");
   const PET_MARK_CHANNEL = "society.pet_mark";
+  // Livestock: only fights when ordered from the wheel. A new farm animal of the pack goes here.
+  const RANCH_ANIMALS = [
+    "minecraft:cow", "minecraft:mooshroom", "minecraft:pig", "minecraft:sheep", "minecraft:chicken",
+    "minecraft:goat", "minecraft:rabbit", "buzzier_bees:moobloom", "snowpig:snow_pig",
+    "meadow:water_buffalo", "meadow:wooly_cow", "meadow:wooly_sheep", "meadow:umbra_cow", "meadow:warped_cow",
+    "etcetera:chapple", "wildernature:minisheep", "untitledduckmod:duck", "untitledduckmod:goose",
+    "autumnity:turkey", "snuffles:snuffle",
+  ];
   // Pets that follow the owner stay well inside this box; vanilla OwnerHurtTargetGoal has no range.
   const SCAN_RADIUS = 24;
   // A target this far from its pet is lost (it fled or was carried away): the lock ends.
@@ -70,13 +80,29 @@ console.info("[SOCIETY] petAssistOwner.js loaded");
     return false;
   };
 
-  // A pet that can bite: the vanilla "owner hurt target" goal (wolf, mod dogs) or a melee attack
-  // goal (fox, lion, Wilder Nature dog, Redomesticate fighters). Ducks and sheep have neither.
-  // Bees have the goal but only sting when angry, and die from it: they only bump on command.
+  // A pet with a bite of its own: the vanilla "owner hurt target" goal (wolf, mod dogs) or a melee attack
+  // goal (fox, lion, Wilder Nature dog, Redomesticate fighters). Quark's shiba, cats and ducks have neither.
+  // Bees have the goal but only sting when angry, and die from it: they bump with PetStrike instead.
   const isFighter = (pet) =>
     !(pet instanceof BEE) &&
     (hasGoal(pet["redomesticate$getTargetSelector"](), OWNER_HURT_TARGET) ||
       hasGoal(pet["redomesticate$getGoalSelector"](), MELEE_ATTACK));
+
+  // Pets without an attack of their own, and the babies (their attack waits for the adult), borrow the
+  // PetStrike goal.
+  const needsStrike = (pet) => !isFighter(pet) || pet.isBaby();
+
+  const isFarFrom = (pet, owner) =>
+    String(pet.level.dimension) !== String(owner.level.dimension) ||
+    pet["distanceTo(net.minecraft.world.entity.Entity)"](owner) > SCAN_RADIUS;
+
+  // Pets that fight without an order: all but the ranch animals. PetStrike moves the pet before any other
+  // goal, so it never starts by itself on one that carries someone or is carried.
+  const joinsAlone = (pet, owner) => {
+    if (pet instanceof ABSTRACT_HORSE || RANCH_ANIMALS.indexOf(String(pet.type)) !== -1) return false;
+    if (!needsStrike(pet)) return true;
+    return TAMEABLE_UTILS.isTamed(pet) && !pet.isVehicle() && !pet.isPassenger() && !isFarFrom(pet, owner);
+  };
 
   // Sitting (vanilla order) or staying (Redomesticate command 1): these pets never fight.
   const isStaying = (pet) => {
@@ -133,7 +159,15 @@ console.info("[SOCIETY] petAssistOwner.js loaded");
     debug(`release ${reason}: pet=${lock.pet.type} target=${lock.victim.type} retargets=${lock.retargets}`);
   };
 
-  // Sends every fighting pet of the owner near the owner after the target and locks it there.
+  // Sends the pet after a target. Returns true when it goes with PetStrike.
+  const sendAfter = (pet, target) => {
+    let strike = needsStrike(pet);
+    if (strike) PET_STRIKE.start(pet, target);
+    else pet.setTarget(target);
+    return strike;
+  };
+
+  // Sends every pet of the owner that joins fights alone, near the owner, after the target and locks it there.
   // idleOnly: pets already locked on a target keep it.
   const sendPets = (owner, target, why, idleOnly) => {
     let sent = 0;
@@ -146,9 +180,9 @@ console.info("[SOCIETY] petAssistOwner.js loaded");
       if (locks[key] && locks[key].commanded) return;
       if (graces[key]) return;
       if (isStaying(pet)) return skipped.push(`${pet.type}:sitting`);
-      if (!isFighter(pet)) return;
-      pet.setTarget(target);
-      locks[key] = { pet: pet, victim: target, owner: String(owner.uuid), retargets: 0, commanded: false, queue: [] };
+      if (!joinsAlone(pet, owner)) return;
+      if (locks[key] && locks[key].strike) PET_STRIKE.stop(pet);
+      locks[key] = { pet: pet, victim: target, owner: String(owner.uuid), retargets: 0, commanded: false, strike: sendAfter(pet, target), queue: [] };
       sent++;
       debug(`lock ${why}: pet=${pet.type} target=${target.type} owner=${owner.username}`);
     });
@@ -180,22 +214,19 @@ console.info("[SOCIETY] petAssistOwner.js loaded");
   const releaseReason = (lock) => {
     let pet = lock.pet;
     let victim = lock.victim;
+    let owner = null;
     if (!pet.isAlive()) return "pet_gone";
     if (!victim.isAlive()) return "target_dead";
     if (isStaying(pet)) return "sit";
     if (String(TAMEABLE_UTILS.getOwnerUUIDOf(pet)) !== lock.owner) return "owner_changed";
     if (String(pet.level.dimension) !== String(victim.level.dimension)) return "other_dimension";
     if (pet["distanceTo(net.minecraft.world.entity.Entity)"](victim) > LOST_DISTANCE) return "lost";
+    // PetStrike holds the follow goals back: without an order, the pet gives up when its owner walks away.
+    if (lock.strike && !lock.commanded) {
+      owner = playerOf(lock.owner, pet.level);
+      if (!owner || isFarFrom(pet, owner)) return "owner_far";
+    }
     return null;
-  };
-
-  // Sends the pet after a target. Every pet attacks on command: the ones without an attack of their own,
-  // and the babies (their attack waits for the adult), borrow the PetStrike goal. Returns true for those.
-  const sendAfter = (pet, target) => {
-    let strike = !isFighter(pet) || pet.isBaby();
-    if (strike) PET_STRIKE.start(pet, target);
-    else pet.setTarget(target);
-    return strike;
   };
 
   // Moves a lock whose target is over to the next one in its queue that can still be reached.
@@ -337,15 +368,15 @@ console.info("[SOCIETY] petAssistOwner.js loaded");
     release: release,
   };
 
-  ServerEvents.tick((e) => {
+  ServerEvents.tick(global.timed("petAssist", (e) => {
     try {
       if (e.server.tickCount % CHASE_SCAN_TICKS === 0) e.server.players.forEach((player) => defendFromChasers(player));
     } catch (err) {
       logError("chase scan", err);
     }
-  });
+  }));
 
-  ServerEvents.tick(() => {
+  ServerEvents.tick(global.timed("petAssist", () => {
     let key = null;
     let lock = null;
     let reason = null;
@@ -381,5 +412,5 @@ console.info("[SOCIETY] petAssistOwner.js loaded");
     } catch (err) {
       logError("lock tick", err);
     }
-  });
+  }));
 })();

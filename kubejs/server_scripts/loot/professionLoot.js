@@ -35,7 +35,8 @@ LootJS.modifiers((e) => {
   e.addBlockModifier(global.cropList).customAction((context, loot) => specialtyLootPerk("context", () => {
     // 1.21 LootContext has no getPlayerOrNull: the breaking entity is THIS_ENTITY.
     const player = context.getParamOrNull(profLootParams.THIS_ENTITY);
-    if (!player || !player.isPlayer() || player.isFake() || global.specialtyTier(player, "farming") === 0) return;
+    if (!player || !player.isPlayer() || player.isFake()) return;
+    if (global.specialtyTier(player, "farming") === 0 && global.workClothesPieces(player, "farmer") === 0) return;
 
     const state = context.getParamOrNull(profLootParams.BLOCK_STATE);
     if (!state || !isProfessionCropMaxGrown(state)) return;

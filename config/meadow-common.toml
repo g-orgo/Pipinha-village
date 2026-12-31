@@ -128,7 +128,7 @@
 	#Knockback resistance in percent from the full fur armor set.
 	# Default: 20
 	# Range: 0 ~ 100
-	furSetKnockbackResistance = 20
+	furSetKnockbackResistance = 0
 
 #Changes to the landscape of the Meadow biome.
 [World]

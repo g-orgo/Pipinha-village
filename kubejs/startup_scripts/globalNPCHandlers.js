@@ -214,6 +214,41 @@ global.getVillagerGiftResult = (npcId, gift) => {
 const VILLAGER_GIFT_MEMORY = { loved: "gift", liked: "gift", neutral: "meh", disliked: "bad", hated: "bad" };
 const $VillagerMemorySerializer = Java.loadClass("net.minecraft.network.chat.Component$Serializer");
 
+// What an item is to a villager, so nobody wonders what a loaf of bread is for: "food", "drink", "clothes"
+// or "thing". Crates, cheese wheels, pots and bottles that are blocks have no food component, so the lists
+// of the pack's products (globalRegistry.js) answer for them, minus what those lists hold and nobody eats.
+const VILLAGER_DRINK_LISTS = ["wines", "brews", "cocktails", "herbalBrews"];
+const VILLAGER_FOOD_LISTS = ["crops", "fruits", "preserves", "dehydrated", "animalProducts", "artisanGoods", "fish", "smokedFish", "agedRoe", "cooking"];
+const VILLAGER_NOT_DRINK = /icecream|^dried_/;
+const VILLAGER_DRINK_NAME = /(juice|_tea|wine|beer|milk|milk_bucket|milk_cup|_drink|wine_bottle|brew_bottle|water_bottle|sake_bottle|beer_standard)$/;
+const VILLAGER_DISH_NAME = /_(in|on)_/; // salmon on white wine is still a salmon
+const VILLAGER_NOT_FOOD = /^botania:|tubasmoke|tubabacco|charcoal|teapot|tea_banner|saucer|sickle|:steamer|:stove$|:barrel$|empty_cup|cactus(_block)?$|bamboo_(block|thatch)|glass_spines|flax(_block)?$|torchflower|pitcher_plant|nether_wart(_sack)?$|pinecone$|hay_block|(barley|oat)_ball$|battery|canvas|wool$|mana_string|manaweave|resin|pine_tar|:sap$|rubber|:oil$|crab_shell|butterfly_amber|caterpillar_eggs|moth_pollen|leather|hide$|grouper_plate|foot$|feather|fluff|honeycomb|husk$|carmine_block|cotton_flower|ichor|turtle(_egg|_egg_crate|_roe)?$|jellyfish|:goldfish|_seeds$|:(crimson|warped)_fungus(_colony|_crate)?$/;
+let villagerSortById = null;
+
+const villagerListedSort = (id) => {
+    const drinkNames = {}; // an aged wine is listed with the artisan goods, next to the cheeses
+    if (!villagerSortById) {
+        villagerSortById = {};
+        VILLAGER_DRINK_LISTS.forEach((list) => (global[list] || []).forEach((entry) => {
+            const name = String(entry.item).split(":")[1];
+            if (!VILLAGER_NOT_DRINK.test(name)) drinkNames[name] = villagerSortById[String(entry.item)] = "drink";
+        }));
+        VILLAGER_FOOD_LISTS.forEach((list) => (global[list] || []).forEach((entry) => {
+            const listed = String(entry.item);
+            const name = listed.split(":")[1];
+            if (!villagerSortById[listed] && !VILLAGER_NOT_FOOD.test(listed)) villagerSortById[listed] = drinkNames[name.replace(/^(double_)?aged_/, "")] || (VILLAGER_DRINK_NAME.test(name) && !VILLAGER_DISH_NAME.test(name) ? "drink" : "food");
+        }));
+    }
+    return villagerSortById[id];
+};
+
+global.villagerItemSort = (stack) => {
+    const id = String(stack.getId());
+    if (stack.hasTag("society:clothing") || stack.hasTag("etcetera:sweaters") || stack.hasTag("etcetera:hats")) return "clothes";
+    if (String(stack.getUseAnimation()) === "DRINK" || stack.hasTag("c:drinks")) return "drink";
+    return villagerListedSort(id) || (global.isConsumableStack(stack) || stack.hasTag("c:foods") ? "food" : "thing");
+};
+
 global.rememberVillager = (player, npcId, kind, stack) => {
     const slot = VILLAGER_GIFT_MEMORY[kind] || kind;
     let data, memory;
@@ -222,10 +257,13 @@ global.rememberVillager = (player, npcId, kind, stack) => {
         data = player.persistentData.getCompound("villagerChat");
         memory = data.getCompound(`recent_${npcId}`);
         memory.putInt(`${slot}_day`, global.getDay(player.level));
-        if (stack) memory.putString(`${slot}_item`, $VillagerMemorySerializer.toJson(stack.getHoverName(), player.server.registryAccess()));
+        if (stack) {
+            memory.putString(`${slot}_item`, $VillagerMemorySerializer.toJson(stack.getHoverName(), player.server.registryAccess()));
+            memory.putString(`${slot}_sort`, global.villagerItemSort(stack));
+        }
         data.put(`recent_${npcId}`, memory);
         player.persistentData.put("villagerChat", data);
-        console.info(`[villagerChat] ${player.username}: ${npcId} remembers ${slot}`);
+        console.info(`[villagerChat] ${player.username}: ${npcId} remembers ${slot}${stack ? ` (${global.villagerItemSort(stack)})` : ""}`);
     } catch (err) {
         console.error(`[villagerChat] could not remember ${kind} for ${npcId}: ${err}`);
     }

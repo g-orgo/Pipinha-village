@@ -7,10 +7,13 @@ modId="pipinha_skybound"
 version="1.0.0"
 displayName="Pipinha Skybound"
 authors="Pipinha's Village"
-description="Skybound Anchor: a block that keeps Sable airships level. Also fixes the Portable Engine goggle tooltip (fuel name and burn time) and lets ParCool moves and ReHooked hooks work on Sable contraptions, and Distant Horizons draw floating islands with their real underside. The void between the islands is the Vacuum biome, without weather, and a layer of fog covers its bottom. Villagers on a contraption stay away from its open edges, and Haruna takes the helm. NPCs move as players do with Punchy Moves, with their hands on the block they work at. Create networks on a contraption no longer load as overstressed. Mobs and items on a moving contraption no longer slide back. Items that fall into the void rise back to the height of the player, and the blue flames under a contraption held by the void show with any shader pack. Names of entities behind blocks stay readable with shaders on."
+description="Skybound Anchor: a block that keeps Sable airships level. Also fixes the Portable Engine goggle tooltip (fuel name and burn time) and lets ParCool moves and ReHooked hooks work on contraptions, of Sable and of Create, and Distant Horizons draw floating islands with their real underside. The void between the islands is the Vacuum biome, without weather, and a layer of fog covers its bottom. Villagers on a contraption stay away from its open edges, and Haruna takes the helm. NPCs move as players do with Punchy Moves, with their hands on the block they work at. Create networks on a contraption no longer load as overstressed. Mobs and items on a moving contraption no longer slide back. Items that fall into the void rise back to the height of the player, and the blue flames under a contraption held by the void show with any shader pack. Names of entities behind blocks stay readable with shaders on. Rope winches and rope connectors hold up to three ropes each. Every contraption shows on the FTB Chunks large map, and stays loaded. What it does for the ones of Sable it does for the ones of Create too."
 
 [[mixins]]
 config="pipinha_skybound.mixins.json"
+
+[[mixins]]
+config="pipinha_skybound.hull.mixins.json"
 
 [[mixins]]
 config="pipinha_skybound.aboard.mixins.json"
@@ -47,6 +50,18 @@ config="pipinha_skybound.nametag.mixins.json"
 
 [[mixins]]
 config="pipinha_skybound.stature.mixins.json"
+
+[[mixins]]
+config="pipinha_skybound.rope.mixins.json"
+
+[[mixins]]
+config="pipinha_skybound.shipmap.mixins.json"
+
+[[mixins]]
+config="pipinha_skybound.biomemap.mixins.json"
+
+[[mixins]]
+config="pipinha_skybound.helm.mixins.json"
 
 [[dependencies.pipinha_skybound]]
 modId="neoforge"
@@ -105,6 +120,13 @@ ordering="AFTER"
 side="BOTH"
 
 [[dependencies.pipinha_skybound]]
+modId="climbable_ropes"
+type="optional"
+versionRange="[2.2.3,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.pipinha_skybound]]
 modId="distanthorizons"
 type="optional"
 versionRange="[3.3.3,)"
@@ -129,5 +151,12 @@ side="CLIENT"
 modId="servercore"
 type="optional"
 versionRange="[1.5,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.pipinha_skybound]]
+modId="create_aeronautics_ftb_chunks"
+type="optional"
+versionRange="[1.2.1,)"
 ordering="AFTER"
 side="BOTH"

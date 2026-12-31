@@ -18,12 +18,14 @@ high
 bought
 + {item}. The purchase is in the books, %s. Everything adds up. | {item}. A compra está nos livros, %s. Tudo confere.
 + I reviewed your last purchase, %s: {item}. A defensible expense. | Revisei sua última compra, %s: {item}. Um gasto defensável.
-+ I trust {item} will pay for itself, %s. Most things should. | Confio que {item} vai se pagar, %s. Quase tudo deveria.
++thing I trust {item} will pay for itself, %s. Most things should. | Confio que {item} vai se pagar, %s. Quase tudo deveria.
 gift
 + I have been thinking about your gift, %s. {item}. You chose well. | Andei pensando no seu presente, %s. {item}. Você escolheu bem.
 + {item} improved my entire week, %s. Do not let it go to your head. | {item} melhorou minha semana inteira, %s. Não deixe isso subir à cabeça.
++food,drink Veronica and I shared {item}, %s. We used the good tableware. | Veronica e eu dividimos {item}, %s. Usamos a louça boa.
 meh
-+ I filed your gift under miscellaneous, %s. {item}. Thank you. | Arquivei seu presente em "diversos", %s. {item}. Agradeço.
++thing I filed your gift under miscellaneous, %s. {item}. Thank you. | Arquivei seu presente em "diversos", %s. {item}. Agradeço.
++food,drink {item} was adequate, %s. Nothing was left. Waste is an expense. | {item} estava aceitável, %s. Não sobrou nada. Desperdício é despesa.
 bad
 + About {item}, %s. I recorded it as a loss. We move on. | Sobre {item}, %s. Lancei como prejuízo. Seguimos em frente.
 visit
@@ -46,14 +48,16 @@ high
 + The new fashion archive arrived, %s. I left the good pages marked for you. | Chegou o novo arquivo de moda, %s. Deixei as melhores páginas marcadas para você.
 + It's quiet at the shop today, %s. The nice kind of quiet. | A loja está quieta hoje, %s. Aquele silêncio bom.
 bought
-+ I hope {item} found a good shelf, %s. With a label. | Espero que {item} tenha encontrado uma boa prateleira, %s. Com etiqueta.
++thing I hope {item} found a good shelf, %s. With a label. | Espero que {item} tenha encontrado uma boa prateleira, %s. Com etiqueta.
 + I still see the empty spot where {item} was, %s. It's fine. I'll restock. | Ainda olho para o espaço vazio onde ficava {item}, %s. Tudo bem. Eu reponho.
 + You took {item}, %s. I approve. Academically. | Você levou {item}, %s. Eu aprovo. Academicamente.
 gift
 + I keep thinking about {item}, %s. Nobody notices what I like. You did. | Não paro de pensar em {item}, %s. Ninguém repara no que eu gosto. Você reparou.
 + I told Caroline about your gift, %s. {item}. Twice. She was patient. | Contei do seu presente para a Caroline, %s. {item}. Duas vezes. Ela teve paciência.
++food,drink Um... I meant to save {item}, %s. It didn't last until closing time. | Hum... eu ia guardar {item}, %s. Não durou até fechar a loja.
 meh
-+ {item} was a kind thought, %s. I'm deciding where to catalog it. | {item} foi uma gentileza, %s. Estou decidindo onde catalogar.
++thing {item} was a kind thought, %s. I'm deciding where to catalog it. | {item} foi uma gentileza, %s. Estou decidindo onde catalogar.
++food,drink {item} went well with my book, %s. Not a single stain. | {item} combinou com o meu livro, %s. Nenhuma mancha.
 bad
 + About {item}, %s. I know you meant well. Let's never mention it again. | Sobre {item}, %s. Sei que a intenção foi boa. Vamos nunca mais tocar no assunto.
 visit
@@ -79,11 +83,14 @@ bought
 + {item}, %s. A purchase with a plot. I hope it ends well. | {item}, %s. Uma compra com enredo. Espero que termine bem.
 + The shelf misses {item}, %s. I don't, but the shelf does. | A prateleira sente falta de {item}, %s. Eu não, mas a prateleira sente.
 + No refunds on {item}, %s. Just making conversation. | Não aceito devolução de {item}, %s. Só puxando assunto.
++food,drink {item}, %s. It won't last. The best things rarely do. | {item}, %s. Não vai durar. As melhores coisas quase nunca duram.
 gift
 + I'm still thinking about {item}, %s. You have taste. It's unsettling. | Ainda estou pensando em {item}, %s. Você tem bom gosto. É perturbador.
 + {item} was the best part of my week, %s. I'll deny it if asked. | {item} foi a melhor parte da minha semana, %s. Se perguntarem, eu nego.
++food,drink {item} is gone, %s. We had one evening. It was enough. | {item} já acabou, %s. Tivemos uma noite só. Bastou.
 meh
 + Your gift was a gift, %s. {item}. I'll give it three stars. | Seu presente foi um presente, %s. {item}. Dou três estrelas.
++food,drink {item}, %s. I had it standing, by the sink. It asked for no ceremony. | {item}, %s. Foi de pé mesmo, na beira da pia. Não pedia cerimônia.
 bad
 + {item}, %s. I've written a poem about the experience. It's a tragedy. | {item}, %s. Escrevi um poema sobre a experiência. É uma tragédia.
 visit

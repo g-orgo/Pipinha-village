@@ -21,10 +21,10 @@ DAY++;
 samples(6, true);
 check('a new day resets the limit', affectionOf(cow) === 128);
 takeXp();
-for (var i = 0; i < 10; i++) { GAME_TIME += 1200; global.runtime.petBond.act(ME, cow, 'click'); }
-check('five paid orders or clicks a day', takeXp().split(',').length === 5 && affectionOf(cow) === 143);
+for (var i = 0; i < 10; i++) { GAME_TIME += 1200; global.runtime.petBond.act(ME, cow, 'follow'); }
+check('five paid orders a day', takeXp().split(',').length === 5 && affectionOf(cow) === 143);
 GAME_TIME += 1200;
-global.runtime.petBond.act(ME, stranger, 'click');
+global.runtime.petBond.act(ME, stranger, 'follow');
 check('an animal of somebody else gives nothing', takeXp() === '' && affectionOf(stranger) === 50);
 cow.owner = 'p2';
 var horse = bondHorse(3, 'horse', 'p1', 999);

@@ -1,12 +1,12 @@
 = 6B4F994116C4DE02 maria
 Some animals of the valley become &6companions&r, and many others can be tamed or befriended. Each box in this chapter is one of my little friends, so get to know them! Nothing here gives a reward, it is only for you to meet them. | Uns bichos do vale viram &6companheiros&r, e muitos outros podem ser domados ou virar amigos. Cada caixa deste capítulo é um desses bichinhos que eu conheço de perto. Nada aqui dá recompensa, é só para você fazer amizade com eles!
 A box is completed when you get the animal's &6spawn egg&r, or when you pet, tame or befriend it. Any of them does the trick, so pick the way you like best. | Uma caixa fica completa quando você pega o &6ovo de spawn&r do bichinho, ou quando faz carinho, doma ou faz amizade com ele. Qualquer um desses serve, escolha o seu jeito.
-The &6valley companions&r sit in the boxes around this one and earn companion hearts. Pet them with a right click and an empty hand, once a day: every pet adds affection, and 100 affection is 1 heart, up to 10 hearts. Riding a tamed one, taking it along in &6Follow&r and playing with it can add as much again each day. A hungry or crowded animal loses affection, so keep them fed and give them room. | Os &6companheiros do vale&r ficam nas caixas em volta desta e ganham corações de companheiro. Dê carinho com botão direito e mão vazia, uma vez por dia: cada carinho soma afeição, e 100 de afeição vira 1 coração, até 10 corações. Montar num bicho seu, levar ele junto em &6Seguir&r e brincar com ele podem somar outro tanto por dia. Animal com fome ou apertado perde afeição, então alimente e dê espaço para eles.
+The &6valley companions&r sit in the boxes around this one and earn companion hearts. Pet them with a right click and an empty hand, once a day: every pet adds affection, and 100 affection is 1 heart, up to 10 hearts. Riding a tamed one, taking it along in &6Follow&r and giving it orders can add as much again each day. A hungry or crowded animal loses affection, so keep them fed and give them room. | Os &6companheiros do vale&r ficam nas caixas em volta desta e ganham corações de companheiro. Dê carinho com botão direito e mão vazia, uma vez por dia: cada carinho soma afeição, e 100 de afeição vira 1 coração, até 10 corações. Montar num bicho seu, levar ele junto em &6Seguir&r e brincar com ele podem somar outro tanto por dia. Animal com fome ou apertado perde afeição, então alimente e dê espaço para eles.
 From &65 hearts&r a companion gains bonuses that grow until &610 hearts&r. Its max health also rises: 4 points per heart, up to 40. | Com &65 corações&r o companheiro começa a ganhar bônus, que crescem até os &610 corações&r. A vida máxima dele também sobe: 4 pontos por coração, até 40.
 At &610 hearts&r it gives you a gift, only once. Enjoy it, because there is no second one. | Aos &610 corações&r ele te dá um presente, uma vez só. Aproveite, porque não tem segunda.
 Companion spawn eggs are made at a crafting table: 4 coins, 3 Bone Blocks, 1 egg and a mineral of each animal. Write it down, because the mineral changes from one animal to the next. | Ovos de spawn de companheiro saem na bancada: 4 moedas, 3 Blocos de Osso, 1 ovo e um mineral de cada bichinho. Anote direitinho, porque o mineral muda de um bichinho para o outro.
 The animals further down the chapter are the ones you can tame, and they grow with your affection too: some fight better, some run faster, some give you an effect or bring you things. They only skip the 10 heart gift, and I explain each one in its box. | Mais abaixo tem os bichos que dá para domar. Eles também crescem com o seu afeto: uns lutam melhor, outros correm mais, outros te dão um efeito ou trazem coisas. Só não dão o presente dos 10 corações, e eu explico na caixa de cada um.
-Every animal of the valley can be tamed. Farm animals, dogs, cats and small critters are tamed by &6petting&r: right click with an empty hand, and once is enough. Mounts and big animals keep their own way, and the ones with no way of their own accept the treat shown in their box: each try uses one and works 1 time in 3. Tamed, it never despawns, follows you when you pick &6Follow&r on its wheel (hold Shift + right click) and takes a &6Collar Tag&r with pet enchantments. Each box tells what the animal is good for. Hold &6Shift&r and right click to open its wheel: follow, wander, stay still or attack target, with its health and affection hearts. The center is &6Whistle&r, and it calls the pet back to you. Attack target sends it at the mob in your crosshair; only pets that fight have it. Horses and their kin and the orchestra musicians have no wheel. On valley companions, the first click of the day is the petting. While you ride, the animals that follow you wait out of sight and come back at your feet when you get off. | Todo bichinho do vale pode ser domado. Bicho de fazenda, cachorro, gato e os pequenos são domados com &6carinho&r: botão direito com a mão vazia, e uma vez basta. Montaria e bicho grande têm jeito próprio, e quem não tem jeito aceita o petisco mostrado na caixa dele: cada tentativa gasta um e dá certo 1 vez em 3. Domado, ele nunca some do mundo, segue você quando você escolhe &6Seguir&r na roda dele (segure Shift + clique direito) e aceita uma &6Etiqueta de Coleira&r com encantamentos de pet. Cada caixa conta para que serve o bichinho. Segure &6Shift&r e clique com o botão direito para abrir a roda dele: seguir, passear, ficar parado ou atacar um alvo, com os corações de vida e de afeto à mostra. No centro fica &6Assobio&r, e ele volta para você. &6Atacar alvo&r manda o pet no mob selvagem da mira, a até 15 blocos; só pets de briga têm essa opção. Cavalos e parentes e os músicos da orquestra não têm roda. Nos companheiros do vale, o primeiro clique do dia é o carinho. Quando você monta, os bichos que te seguem esperam fora de vista e voltam aos seus pés quando você desce.
+Every animal of the valley can be tamed. Farm animals, dogs, cats and small critters are tamed by &6petting&r: right click with an empty hand, and once is enough. Mounts and big animals keep their own way, and the ones with no way of their own accept the treat shown in their box: each try uses one and works 1 time in 3. Tamed, it never despawns, follows you when you pick &6Follow&r on its wheel (hold Shift + right click) and takes a &6Collar Tag&r with pet enchantments. Each box tells what the animal is good for. Hold &6Shift&r and right click to open its wheel: follow, wander, stay still or attack target, with its health and affection hearts. The center is &6Whistle&r, and it calls the pet back to you. Attack target sends it at the mob in your crosshair, up to 15 blocks away; every pet with a wheel has it. Horses and their kin and the orchestra musicians have no wheel. On valley companions, the first click of the day is the petting. While you ride, the animals that follow you wait out of sight and come back at your feet when you get off. | Todo bichinho do vale pode ser domado. Bicho de fazenda, cachorro, gato e os pequenos são domados com &6carinho&r: botão direito com a mão vazia, e uma vez basta. Montaria e bicho grande têm jeito próprio, e quem não tem jeito aceita o petisco mostrado na caixa dele: cada tentativa gasta um e dá certo 1 vez em 3. Domado, ele nunca some do mundo, segue você quando você escolhe &6Seguir&r na roda dele (segure Shift + clique direito) e aceita uma &6Etiqueta de Coleira&r com encantamentos de pet. Cada caixa conta para que serve o bichinho. Segure &6Shift&r e clique com o botão direito para abrir a roda dele: seguir, passear, ficar parado ou atacar um alvo, com os corações de vida e de afeto à mostra. No centro fica &6Assobio&r, e ele volta para você. &6Atacar alvo&r manda o pet no mob selvagem da mira, a até 15 blocos; todo pet que tem roda tem essa opção. Cavalos e parentes e os músicos da orquestra não têm roda. Nos companheiros do vale, o primeiro clique do dia é o carinho. Quando você monta, os bichos que te seguem esperam fora de vista e voltam aos seus pés quando você desce.
 
 = 48A39EF43A6ED258 maria
 The wolf is the classic companion, and I have lost count of the ones I petted. Tame it by &6petting&r: right click with an empty hand. | O lobo é o companheiro clássico, e eu já perdi a conta de quantos fiz carinho. Dê &6carinho&r: botão direito com a mão vazia, e ele já vem abanando o rabo.
@@ -71,7 +71,7 @@ Spawn egg: crafting table with &6Nekoite&r, 4 &6Crowns&r, 3 Bone Blocks and an e
 = 354D481CFF63F72C maria
 This small, shy hedgehog from Wildernature curls up at the slightest noise. Tame it by &6petting&r: right click with an empty hand, slowly, so it does not roll up. | Esse ouriço tímido do Wildernature se enrola com qualquer barulho. Dome com &6carinho&r: botão direito com a mão vazia, devagar, para ele não se encolher.
 From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts (flight speed too, if you fly). | Com &65 corações&r ele anda mais rápido, até &6+20%% de velocidade&r aos 10 corações. Se você voa, a velocidade de voo sobe junto.
-On the daily petting it may find 2 &6Mushrooms&r (5 hearts). | No carinho do dia pode achar 2 &6Cogumelos&r (5 corações).
+On the daily petting it may find 2 &6Mushrooms&r (2 hearts). | No carinho do dia pode achar 2 &6Cogumelos&r (2 corações).
 Gift at 10 hearts: a hat. Do not ask me how he carries it. | Aos 10 corações ele te dá um chapéu. Não me pergunte como ele consegue carregar isso.
 Spawn egg: crafting table with &6Wheel Of Adaptation&r, 4 &6Crowns&r, 3 Bone Blocks and an egg. | Ovo de spawn: bancada com &6Roda da Adaptação&r, 4 &6Moedas de Ouro&r, 3 Blocos de Osso e um ovo.
 
@@ -104,7 +104,7 @@ Like cats, it scares &6creepers&r away: &68 blocks&r at 5 hearts and &618 blocks
 Wild foxes run from everyone, so sneak up and tame one by &6petting&r: right click with an empty hand. | Raposa selvagem foge de todo mundo, então chegue agachado e dome com &6carinho&r: botão direito com a mão vazia.
 A baby from two foxes bred with &6sweet berries&r is born trusting you. A trusting fox defends you and loves to carry items in its mouth. | O filhote de duas raposas cruzadas com &6Bagas Doces&r já nasce confiando em você. Uma raposa de confiança te defende e adora carregar itens na boca.
 From &65 hearts&r it gains up to &6+2 attack&r and &6+15%% speed&r at 10 hearts. Small, but quick to bite. | A partir de &65 corações&r ganha até &6+2 de ataque&r e &6+15%% de velocidade&r aos 10 corações. Pequeno, mas rápido na mordida.
-On the daily petting it may find &6Sweet Berries&r (5 hearts), &6Rabbit Hide&r (7) and a &6Rabbit's Foot&r (10). | No carinho do dia pode achar &6Bagas Doces&r (5 corações), &6Pele de Coelho&r (7) e &6Pé de Coelho&r (10).
+On the daily petting it may find &6Sweet Berries&r (2 hearts), &6Rabbit Hide&r (7) and a &6Rabbit's Foot&r (10). | No carinho do dia pode achar &6Bagas Doces&r (2 corações), &6Pele de Coelho&r (7) e &6Pé de Coelho&r (10).
 
 = 137FF8E197C9D53C maria
 Tame it by riding it until hearts appear, and it will carry you without a fuss. While riding, hold &6Left Alt&r to look around without turning the donkey (free look). | Dome montando nele até aparecerem corações, e ele carrega você sem reclamar. Enquanto estiver montando, segure &6Alt esquerdo&r para olhar em volta sem virar o burro (câmera livre).
@@ -194,7 +194,7 @@ From &65 hearts&r it gains up to &6+3 attack&r and &6+5 armor&r at 10 hearts. I 
 The stick bug is so hard to spot among the twigs that I always end up looking twice. Tame it by &6petting&r: right click with an empty hand. | O bicho-pau é difícil de achar no meio dos galhos, e eu sempre olho duas vezes. Dome com &6carinho&r: botão direito com a mão vazia.
 Once tamed, it can follow you around. Easy to keep, since it never makes a sound. | Domado, ele pode te seguir por aí. Fácil de manter, porque nunca faz barulho.
 From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts (flying speed too, if it flies). Try to keep up! | A partir de &65 corações&r ganha até &6+20%% de velocidade&r aos 10 corações (de voo também, se voar). Tente acompanhar!
-On the daily petting it may find &6Sticks&r (5 hearts) and &6Apples&r (8). | No carinho do dia pode achar &6Gravetos&r (5 corações) e &6Maçãs&r (8).
+On the daily petting it may find &6Sticks&r (2 hearts) and &6Apples&r (8). | No carinho do dia pode achar &6Gravetos&r (2 corações) e &6Maçãs&r (8).
 
 = 6B19BF8484432947 maria
 The acorn weevil looks harmless, but it is a little warrior. Tame it by &6petting&r: right click with an empty hand. | O gorgulho parece inofensivo, mas é um guerreirinho. Dome com &6carinho&r: botão direito com a mão vazia.
@@ -270,13 +270,13 @@ More hearts, more finds: each one asks for a minimum, shown in JEI on the animal
 The crow is clever, and it keeps watch over my fields. Tame it by &6petting&r: right click with an empty hand. | O corvo é esperto, e cuida dos meus campos como um vigia. Dome com &6carinho&r: botão direito com a mão vazia.
 Once tamed, it rides on your shoulder like a parrot, and it caws when danger comes close. Watch out, it is a bit of a gossip. | Domado, ele vai no seu ombro, como o papagaio, e grasna quando um perigo chega perto. Cuidado, ele é um fofoqueiro.
 From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts (flying speed too, if it flies). If it flies, it flies faster too. | A partir de &65 corações&r ganha até &6+20%% de velocidade&r aos 10 corações (de voo também, se voar). Se voar, voa mais rápido também.
-On the daily petting it may find shiny things: &6Gold Nuggets&r (5 hearts, more at 8) and an &6Emerald&r (10). | No carinho do dia pode achar coisas brilhantes: &6Pepitas de Ouro&r (5 corações, mais aos 8) e uma &6Esmeralda&r (10).
+On the daily petting it may find shiny things: &6Gold Nuggets&r (2 hearts, more at 8) and an &6Emerald&r (10). | No carinho do dia pode achar coisas brilhantes: &6Pepitas de Ouro&r (2 corações, mais aos 8) e uma &6Esmeralda&r (10).
 
 = 367D33FEB1D7C90B maria
 This cow gives me the best milk in the valley, and she knows it. Tame it by &6petting&r: right click with an empty hand. | Essa vaca me dá o melhor leite do vale, e ela sabe disso. Dome com &6carinho&r: botão direito com a mão vazia.
 She gives &6Milk&r with the &6Milk Pail&r, and once tamed she can follow you all the way to the barn. | Ela dá &6Leite&r com o &6Balde de Leite&r, e domada pode seguir você até o celeiro.
 More hearts, more finds: each one asks for a minimum, shown in JEI on the animal's spawn egg. From &65 hearts&r it also accepts the &6Magic Shears&r. Pet it and feed it every day, that is the secret. | Mais corações, mais achados: cada um pede um mínimo, que aparece no JEI pelo ovo de spawn do animal. A partir de &65 corações&r ele também aceita a &6Tesoura Mágica&r. Carinho e comida todo dia, esse é o segredo.
-On the daily petting it may find &6Fertilizer&r (4 hearts, more at 8). | No carinho do dia pode achar &6Fertilizante&r (4 corações, mais aos 8).
+On the daily petting it may find &6Fertilizer&r (1 heart, more at 8). | No carinho do dia pode achar &6Fertilizante&r (1 coração, mais aos 8).
 
 = 60D0D04231C25779 maria
 The mooshroom is my favorite cow in the mushroom field. Tame it by &6petting&r: right click with an empty hand. | O mooshroom é a minha vaca favorita do campo de cogumelos. Dome com &6carinho&r: botão direito com a mão vazia.
@@ -302,7 +302,7 @@ More hearts, more finds: each one asks for a minimum, shown in JEI on the animal
 This goat is a bit of a rascal, and it headbutts everything it sees. Tame it by &6petting&r: right click with an empty hand. | Essa cabra é danadinha, e dá cabeçada em tudo que vê. Dome com &6carinho&r: botão direito com a mão vazia.
 Use a &6Milk Pail&r for &6Goat Milk&r. When it headbutts, it may drop a &6Goat Horn&r, so keep your eyes open. | Use o &6Balde de Leite&r para tirar &6Leite de Cabra&r. Quando ela dá cabeçada, pode soltar um &6Chifre de Cabra&r, então fique de olho.
 More hearts, more finds: each one asks for a minimum, shown in JEI on the animal's spawn egg. From &65 hearts&r it also accepts the &6Magic Shears&r. I check on mine every morning. | Mais corações, mais achados: cada um pede um mínimo, que aparece no JEI pelo ovo de spawn do animal. A partir de &65 corações&r ele também aceita a &6Tesoura Mágica&r. Eu passo nos meus toda manhã.
-On the daily petting it may find &6Amethyst Shards&r in the rocks (5 hearts, more at 9). | No carinho do dia pode achar &6Fragmentos de Ametista&r nas pedras (5 corações, mais aos 9).
+On the daily petting it may find &6Amethyst Shards&r in the rocks (2 hearts, more at 9). | No carinho do dia pode achar &6Fragmentos de Ametista&r nas pedras (2 corações, mais aos 9).
 
 = 4520DD204F2E7E17 maria
 Bats are shy, and I only see them at dusk. Tame it by &6petting&r: right click with an empty hand. | Morcego é tímido, e eu só vejo no fim do dia. Dome com &6carinho&r: botão direito com a mão vazia.
@@ -313,7 +313,7 @@ More hearts, more finds: each one asks for a minimum, shown in JEI on the animal
 Bees are the best helpers in my garden. Tame it by &6petting&r: right click with an empty hand. | Abelha é a melhor ajudante da minha horta. Dome com &6carinho&r: botão direito com a mão vazia.
 It pollinates the crops it passes by, and it fills the hives with honey. My kind of worker! | Ela poliniza as plantações por onde passa, e enche as colmeias de mel. Trabalhadora do jeito que eu gosto!
 From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts (flying speed too, if it flies). Affection gives it energy. | A partir de &65 corações&r ganha até &6+20%% de velocidade&r aos 10 corações (de voo também, se voar). Carinho dá energia.
-On the daily petting it may give &6Honeycomb&r (5 hearts) and a &6Honey Bottle&r (8). | No carinho do dia pode dar &6Favo de Mel&r (5 corações) e &6Frasco de Mel&r (8).
+On the daily petting it may give &6Honeycomb&r (2 hearts) and a &6Honey Bottle&r (8). | No carinho do dia pode dar &6Favo de Mel&r (2 corações) e &6Frasco de Mel&r (8).
 
 = 4259B4E591AE0952 maria
 Turtles are slow and patient, and I admire that. Tame it by &6petting&r: right click with an empty hand. | Tartaruga é lenta e paciente, e eu admiro isso. Dome com &6carinho&r: botão direito com a mão vazia.
@@ -345,7 +345,7 @@ More hearts, more finds: each one asks for a minimum, shown in JEI on the animal
 The armadillo rolls up in a ball when it feels scared, and I understand it completely. Tame it by &6petting&r: right click with an empty hand. | O tatu se enrola numa bolinha quando sente medo, e eu entendo bem. Dome com &6carinho&r: botão direito com a mão vazia.
 Brush it with a &6Brush&r to get &6Armadillo Scutes&r, which makes the &6Wolf Armor&r. Be gentle with the brush, please. | Escove com o &6Pincel&r para tirar &6Escama de Tatu&r, que faz a &6Armadura de Lobo&r. Escove com jeitinho, por favor.
 From &65 hearts&r it gains up to &6+10 armor&r at 10 hearts. Nothing cracks it easily. | A partir de &65 corações&r ganha até &6+10 de armadura&r aos 10 corações. Nada quebra ele fácil.
-On the daily petting it may drop 1 &6Armadillo Scute&r (5 hearts) and 2 more (9). | No carinho do dia pode soltar 1 &6Escama de Tatu&r (5 corações) e mais 2 (9).
+On the daily petting it may drop 1 &6Armadillo Scute&r (2 hearts) and 2 more (9). | No carinho do dia pode soltar 1 &6Escama de Tatu&r (2 corações) e mais 2 (9).
 
 = 5BC6CFF0A226515F maria
 This sniffer digs through the ground like it is looking for a lost necklace. Tame it with a &6Moss Block&r. | Esse farejador fuça o chão como se procurasse um colar perdido. Dome com um &6Bloco de Musgo&r.
@@ -372,25 +372,25 @@ More hearts, more finds: each one asks for a minimum, shown in JEI on the animal
 The water buffalo loves to wallow in the mud, and it is calmer than it looks. Tame it by &6petting&r: right click with an empty hand. | O búfalo-d'água adora se afundar na lama, e é mais calmo do que parece. Dome com &6carinho&r: botão direito com a mão vazia.
 Use a &6Milk Pail&r on it for &6Buffalo Milk&r. | Use o &6Balde de Leite&r nele para tirar &6Leite de Búfala&r.
 More hearts, more finds: each one asks for a minimum, shown in JEI on the animal's spawn egg. From &65 hearts&r it also accepts the &6Magic Shears&r. I check on mine every morning. | Mais corações, mais achados: cada um pede um mínimo, que aparece no JEI pelo ovo de spawn do animal. A partir de &65 corações&r ele também aceita a &6Tesoura Mágica&r. Eu passo nos meus toda manhã.
-On the daily petting it may find &6Alpine Salt&r (4 hearts, more at 8). | No carinho do dia pode achar &6Sal Alpino&r (4 corações, mais aos 8).
+On the daily petting it may find &6Alpine Salt&r (1 heart, more at 8). | No carinho do dia pode achar &6Sal Alpino&r (1 coração, mais aos 8).
 
 = 51CFED5AEFDECBC2 maria
 The highland cattle has that big fringe that makes it look like a rock star. Tame it by &6petting&r: right click with an empty hand. | O iaque tem aquela franja enorme que faz parecer uma estrela do rock. Dome com &6carinho&r: botão direito com a mão vazia.
 Use a &6Milk Pail&r for &6Milk&r and shears for wool. The dark and warped variants count too. | Use o &6Balde de Leite&r para tirar &6Leite&r e a tesoura para lã. As variantes sombria e distorcida contam junto.
 More hearts, more finds: each one asks for a minimum, shown in JEI on the animal's spawn egg. From &65 hearts&r it also accepts the &6Magic Shears&r. Pet it and feed it every day, that is the secret. | Mais corações, mais achados: cada um pede um mínimo, que aparece no JEI pelo ovo de spawn do animal. A partir de &65 corações&r ele também aceita a &6Tesoura Mágica&r. Carinho e comida todo dia, esse é o segredo.
-On the daily petting it may find &6Fine Wool&r (4 hearts). | No carinho do dia pode achar &6Lã Fina&r (4 corações).
+On the daily petting it may find &6Fine Wool&r (1 heart). | No carinho do dia pode achar &6Lã Fina&r (1 coração).
 
 = 0AC6822565D0B6D6 maria
 The chapple is a fluffy little friend that loves apples. Tame it by &6petting&r: right click with an empty hand. | O brahmaçã é um amiguinho fofo que adora maçãs. Dome com &6carinho&r: botão direito com a mão vazia.
 It lays &6Apples&r every so often. Lays them! And you can shear it too. | De tempos em tempos ela bota &6Maçãs&r. Bota! E também dá para tosquiar.
 More hearts, more finds: each one asks for a minimum, shown in JEI on the animal's spawn egg. From &65 hearts&r it also accepts the &6Magic Shears&r. | Mais corações, mais achados: cada um pede um mínimo, que aparece no JEI pelo ovo de spawn do animal. A partir de &65 corações&r ele também aceita a &6Tesoura Mágica&r.
-On the daily petting it may find &6Apples&r (3 hearts) and a &6Golden Apple&r (9). | No carinho do dia pode achar &6Maçãs&r (3 corações) e uma &6Maçã Dourada&r (9).
+On the daily petting it may find &6Apples&r (1 heart) and a &6Golden Apple&r (9). | No carinho do dia pode achar &6Maçãs&r (1 coração) e uma &6Maçã Dourada&r (9).
 
 = 11E9241D2D228614 maria
 The bison is big, strong, and a little grumpy until you offer it a snack. Tame it with an &6Apple&r. | O bisão é grande, forte e meio ranzinza até você oferecer um lanche. Dome com uma &6Maçã&r.
 Use a &6Milk Pail&r on it for &6Buffalo Milk&r. | Use o &6Balde de Leite&r nele para tirar &6Leite de Búfala&r.
 From &65 hearts&r it gains up to &6+4 attack&r and &6+10 armor&r at 10 hearts. With that size, few things get past it. | A partir de &65 corações&r ganha até &6+4 de ataque&r e &6+10 de armadura&r aos 10 corações. Com esse tamanho, pouca coisa passa por ele.
-On the daily petting it may find &6Fine Wool&r (5 hearts) and &6Leather&r (7). | No carinho do dia pode achar &6Lã Fina&r (5 corações) e &6Couro&r (7).
+On the daily petting it may find &6Fine Wool&r (2 hearts) and &6Leather&r (7). | No carinho do dia pode achar &6Lã Fina&r (2 corações) e &6Couro&r (7).
 
 = 3B61250814C5134C maria
 The minisheep is tiny and so cute I could cry. Tame it by &6petting&r: right click with an empty hand. | A mini ovelha é minúscula e tão fofa que me dá vontade de chorar. Dome com &6carinho&r: botão direito com a mão vazia.
@@ -411,7 +411,7 @@ From &65 hearts&r it gains up to &6+3 attack&r and &6+5 armor&r at 10 hearts. I 
 The beaver is a little engineer, always gnawing on wood. Tame it by &6petting&r: right click with an empty hand. | O castor é um pequeno engenheiro, sempre roendo madeira. Dome com &6carinho&r: botão direito com a mão vazia.
 Give it logs, and it gnaws the bark and gives you &6Stripped Logs&r. | Dê toras para ele, e ele rói a casca e devolve &6Troncos Descascados&r.
 From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts (flying speed too, if it flies). Try to keep up! | A partir de &65 corações&r ganha até &6+20%% de velocidade&r aos 10 corações (de voo também, se voar). Tente acompanhar!
-On the daily petting it may find 4 &6Logs&r of oak, birch or spruce (5 hearts). | No carinho do dia pode achar 4 &6Troncos&r de carvalho, bétula ou pinheiro (5 corações).
+On the daily petting it may find 4 &6Logs&r of oak, birch or spruce (2 hearts). | No carinho do dia pode achar 4 &6Troncos&r de carvalho, bétula ou pinheiro (2 corações).
 
 = 6A939C743A7228BC maria
 The elephant is huge, but it is gentle with me. Tame it with a &6Hay Bale&r. | O elefante é enorme, mas comigo é gentil. Dome com um &6Fardo de Feno&r.
@@ -453,7 +453,7 @@ From &65 hearts&r it gains up to &6+2 attack&r and &6+15%% speed&r at 10 hearts.
 The otter is my favorite swimmer on the river. Tame it by &6petting&r: right click with an empty hand. | A lontra é a minha nadadora favorita do rio. Dome com &6carinho&r: botão direito com a mão vazia.
 It hunts fish in the river and cracks shellfish floating on its back. | Ela caça peixes no rio e quebra mariscos boiando de barriga para cima.
 From &65 hearts&r it gains up to &6+2 attack&r and &6+15%% speed&r at 10 hearts. Keep an eye on it, it is fast! | A partir de &65 corações&r ganha até &6+2 de ataque&r e &6+15%% de velocidade&r aos 10 corações. Fique de olho, que ele é ligeiro!
-On the daily petting it may find a &6Clam&r (5 hearts) and a &6Pearl&r (9). | No carinho do dia pode achar um &6Marisco&r (5 corações) e uma &6Pérola&r (9).
+On the daily petting it may find a &6Clam&r (2 hearts) and a &6Pearl&r (9). | No carinho do dia pode achar um &6Marisco&r (2 corações) e uma &6Pérola&r (9).
 
 = 1641FE6C605599E4 maria
 The dumbo octopus is round and soft, with ears like a cartoon, and it floats around the deep sea like a balloon. Tame it by &6petting&r: right click with an empty hand. | O polvo-dumbo é redondinho e macio, com orelhas de desenho animado, e flutua pelo fundo do mar como um balão. Dome com &6carinho&r: botão direito com a mão vazia.
@@ -471,13 +471,13 @@ From &65 hearts&r it gives you &6Luck&r while you are within &68 blocks&r of it,
 The leaf insect looks exactly like a leaf, so I always have to look twice. Tame it by &6petting&r: right click with an empty hand. | O inseto-folha parece uma folha de verdade, então eu sempre preciso olhar duas vezes. Dome com &6carinho&r: botão direito com a mão vazia.
 It is a companion: once tamed, it can follow you and never despawns. | É um bicho de companhia: domado, pode seguir você e nunca some do mundo.
 From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts (flying speed too, if it flies). I can barely keep up with it. | A partir de &65 corações&r ganha até &6+20%% de velocidade&r aos 10 corações (de voo também, se voar). Eu mal consigo acompanhar.
-On the daily petting it may find &6Saplings&r of oak, birch or cherry (5 hearts). | No carinho do dia pode achar &6Mudas&r de carvalho, bétula ou cerejeira (5 corações).
+On the daily petting it may find &6Saplings&r of oak, birch or cherry (2 hearts). | No carinho do dia pode achar &6Mudas&r de carvalho, bétula ou cerejeira (2 corações).
 
 = 447A38475908BEF2 maria
 Butterflies are my favorite visitors in the garden, so pretty and so light. Tame it by &6petting&r: right click with an empty hand. | Borboletas são minhas visitas favoritas no jardim, tão bonitas e tão leves. Dome com &6carinho&r: botão direito com a mão vazia.
 It is a companion: once tamed, it can follow you and never despawns. | É um bicho de companhia: domado, pode seguir você e nunca some do mundo.
 From &65 hearts&r it gains up to &6+20%% speed&r at 10 hearts (flying speed too, if it flies). Try to keep up! | A partir de &65 corações&r ganha até &6+20%% de velocidade&r aos 10 corações (de voo também, se voar). Tente acompanhar!
-On the daily petting it may find 3 &6Flowers&r (5 hearts). | No carinho do dia pode achar 3 &6Flores&r (5 corações).
+On the daily petting it may find 3 &6Flowers&r (2 hearts). | No carinho do dia pode achar 3 &6Flores&r (2 corações).
 
 = 19D40D0DC63240D3 maria
 The emperor penguin is tall and proud, and it looks like it wears a tuxedo. Tame it with a &6Snowball&r. | O pinguim-imperador é alto e orgulhoso, e parece que usa smoking. Dome com uma &6Bola de Neve&r.
@@ -507,13 +507,13 @@ From &65 hearts&r it gives you &6Luck&r while you are within &68 blocks&r of it,
 The boar is a stout, grumpy little companion. Tame it with a &6Brown Mushroom&r. | O javali é um companheiro baixinho e meio ranzinza. Dome com um &6Cogumelo Marrom&r.
 It is a companion: once tamed, it can follow you and never despawns. | É um bicho de companhia: domado, pode seguir você e nunca some do mundo.
 From &65 hearts&r it gains up to &6+10 armor&r at 10 hearts. Nothing cracks it easily. | A partir de &65 corações&r ganha até &6+10 de armadura&r aos 10 corações. Nada quebra ele fácil.
-On the daily petting it may find &6Truffles&r, like the pig (5 hearts). | No carinho do dia pode achar &6Trufas&r, como o porco (5 corações).
+On the daily petting it may find &6Truffles&r, like the pig (2 hearts). | No carinho do dia pode achar &6Trufas&r, como o porco (2 corações).
 
 = 2AC9C3D0971C7A68 maria
 This crab digs in the sand, and it is always hiding somewhere on the beach. Tame it by &6petting&r: right click with an empty hand. | Esse caranguejo cava na areia, e vive se escondendo pela praia. Dome com &6carinho&r: botão direito com a mão vazia.
 It fits in a bucket. | Cabe num balde.
 From &65 hearts&r it gains up to &6+10 armor&r at 10 hearts. Tough on the outside, sweet on the inside. | A partir de &65 corações&r ganha até &6+10 de armadura&r aos 10 corações. Duro por fora, doce por dentro.
-On the daily petting it may find &6Clay Balls&r (5 hearts) and a &6Nautilus Shell&r (9). | No carinho do dia pode achar &6Bolas de Argila&r (5 corações) e uma &6Concha de Náutilo&r (9).
+On the daily petting it may find &6Clay Balls&r (2 hearts) and a &6Nautilus Shell&r (9). | No carinho do dia pode achar &6Bolas de Argila&r (2 corações) e uma &6Concha de Náutilo&r (9).
 
 = 174D55E31983631E maria
 The snail is slow and carries its house on its back, and I respect that a lot. Tame it by &6petting&r: right click with an empty hand. | O caracol é lento e carrega a casa nas costas, e eu respeito muito isso. Dome com &6carinho&r: botão direito com a mão vazia.
@@ -564,7 +564,7 @@ From &65 hearts&r it gives you &6Night Vision&r while you are within &68 blocks&
 This crab is a shiny little companion that scuttles along the beach at my side. Tame it by &6petting&r: right click with an empty hand. | Esse caranguejo é um companheiro brilhante que anda de lado pela praia ao meu lado. Dome com &6carinho&r: botão direito com a mão vazia.
 It is a companion: once tamed, it can follow you and never despawns. | É um bicho de companhia: domado, pode seguir você e nunca some do mundo.
 From &65 hearts&r it gains up to &6+10 armor&r at 10 hearts. Pet it often and it handles any hit. | A partir de &65 corações&r ganha até &6+10 de armadura&r aos 10 corações. Com carinho todo dia ele aguenta qualquer pancada.
-On the daily petting it may find a &6Clam&r (5 hearts) and a &6Pearl&r (8). | No carinho do dia pode achar um &6Marisco&r (5 corações) e uma &6Pérola&r (8).
+On the daily petting it may find a &6Clam&r (2 hearts) and a &6Pearl&r (8). | No carinho do dia pode achar um &6Marisco&r (2 corações) e uma &6Pérola&r (8).
 
 = 210E28A3EDE9FE72 maria
 The snuffle is a fluffy friend with a messy coat, and it is hard to keep it looking neat. Tame it by &6petting&r: right click with an empty hand. | O snuffle é um amigo fofinho com pelagem bagunçada, e é difícil deixar ele arrumado. Dome com &6carinho&r: botão direito com a mão vazia.

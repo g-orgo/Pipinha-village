@@ -80,11 +80,15 @@ const catadorAddLoot = (player, menu, slots, source, count) => {
   menu.broadcastChanges();
 };
 
+// Wearables come only once per player (loot/uniqueCosmetics.js), so they are never doubled.
+const catadorCanDouble = (player, stack) => typeof chestRulesWearable !== "function" || !chestRulesWearable(String(stack.getId()), player.level);
+
 // Extra portion: half (rounded up) of a random stack.
 const catadorRummage = (player, menu) => {
   let slots = catadorLootSlots(menu);
-  if (slots.filled.length === 0) return;
-  let source = slots.filled[Math.floor(Math.random() * slots.filled.length)].getItem();
+  let sources = slots.filled.filter((slot) => catadorCanDouble(player, slot.getItem()));
+  if (sources.length === 0) return;
+  let source = sources[Math.floor(Math.random() * sources.length)].getItem();
   catadorAddLoot(player, menu, slots, source, Math.max(1, Math.ceil(source.getCount() / 2)));
 };
 
@@ -95,7 +99,7 @@ const catadorKeenNose = (player, menu) => {
   let bestValue = 0;
   slots.filled.forEach((slot) => {
     let stack = slot.getItem();
-    let value = stack.getMaxStackSize() > 1 ? catadorStackValue(stack) : 0;
+    let value = stack.getMaxStackSize() > 1 && catadorCanDouble(player, stack) ? catadorStackValue(stack) : 0;
     if (value <= bestValue) return;
     best = stack;
     bestValue = value;

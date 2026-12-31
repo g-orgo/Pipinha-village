@@ -1979,6 +1979,40 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Verificação**: `run_profession_talents.sh` (estava quebrado, consertado), `run_town_lines.sh`, `run_villager_chat.sh`, `run_catador_loot.sh`, `run_bounty_objectives.sh`, `run_profession_titles.sh`, `run_dialog_shop.sh`, `check_shops.py` e geradores. Não visto no jogo.
 - **Reverter**: pelo git.
 
+#### 2026-12-27: troca de gancho só na direção em que o jogador olha (pedido do dono)
+- **Pedido**: o gancho mais próximo só deve ser o escolhido se estiver na orientação em que o jogador está olhando; um gancho atrás ou na direção oposta não pode ser puxado só por estar fisicamente mais perto.
+- **Decisão** (`pipinha_skybound`, `HookSwap`): só entram na escolha os ganchos cujo ponto de apoio está à frente dos olhos do jogador (`(ponto - olhos) · olhar > 0`). Entre esses continua quem está mais perto do ponto mirado, com a mesma tolerância de 1 bloco para o mais antigo. Se nenhum estiver à frente, sai o mais antigo, como no ReHooked original. Gancho voltando continua saindo antes de todos.
+- **Textos**: dica `hook_swap` e linha do changelog atualizadas nos dois idiomas.
+- **Verificação**: jar compilado, regra conferida com números (gancho atrás mais perto é ignorado, mais perto à frente vence, empate no mais antigo, nenhum à frente cai no mais antigo), `unzip -t`. Não visto no jogo; o log `[hookSwap]` agora mostra também `facing`.
+- **Reverter**: pelo git e recompilar.
+
+#### 2026-12-27: paraglider do slot só abre em espaço livre (pedido do dono)
+- **Pedido**: o paraglider aberto pelo slot do Curios segurando Espaço só pode abrir quando NÃO existe colisão perto do jogador: até 3 blocos para baixo e 1 bloco de distância horizontal nas laterais, contando blocos de contraption do Sable como chão firme. Também precisa desacelerar a queda enquanto plana. O pedido anterior tinha sido entendido ao contrário (só abrir perto do chão) e foi corrigido.
+- **Decisão** (`pipinha_curiosfix`, `GliderSlot.hasCollisionNear`, `SableGround`): antes de abrir, procura qualquer colisão de bloco numa caixa de 1 bloco para cada lado em volta do jogador e de 3 blocos para baixo dos pés, subindo até a altura do corpo. Se achar qualquer colisão, não abre; só abre em ar livre. Blocos em contraption do Sable entram na mesma conta: `Sable.HELPER.getAllIntersecting` acha as contraptions na caixa, o `BoundingBox3d.transformInverse` leva a caixa ao plot e `getBlockCollisions` procura colisão lá. O paraglider na mão continua igual, sem essa checagem.
+- **Queda**: o estado `PARAGLIDING` do Paraglider já zera `fallDistance` e limita a velocidade vertical a -0,05 (ou mais devagar) em `PlayerMovement.applyMovement`; abrir pelo slot passa pelo mesmo estado.
+- **Textos**: dica `paraglider_slot` e linha do changelog do slot nos dois idiomas.
+- **Verificação**: jar compilado contra Sable 2.0.6 (jar + `sable-companion-common`), `unzip -t` e classes do `SableGround` no jar. Geometria conferida fora do jogo com `AABB.intersects`: 3 blocos abaixo e lateral a 1 contam como colisão, acima disso não. A contraption não foi testada no jogo; a primeira vez que bloquear grava `[gliderSlot] collision within ...` no log.
+- **Ajuste em 2026-12-30** (pedido do dono): o limite lateral caiu de 1 para 0,5 bloco (`CLEAR_SIDEWAYS`), medido do centro do jogador como antes. Os 3 blocos para baixo não mudaram.
+- **Reverter**: pelo git e recompilar `pipinha_curiosfix`.
+
+#### 2026-12-27: até 3 cordas no mesmo conector ou guincho (pedido do dono)
+- **Pedido**: o jogador pode conectar até 3 cordas no mesmo item que as usa (polia/guincho e conector).
+- **Como** (`pipinha_skybound`, pacote `rope`, 9 mixins em `pipinha_skybound.rope.mixins.json`): `RopeStrandHolderBehavior` passa a guardar até 3 cordas por suporte (lista no NBT, `PipinhaStrands`/`PipinhaRopeIds`/`PipinhaOwnedIds`, mantendo os campos antigos sincronizados com a primeira). O `RopeItem` só anexa enquanto houver menos de 3 dos dois lados; nenhuma corda é quebrada ou substituída para abrir espaço. Tesoura e pacote de quebra cortam só a corda mais nova; o guincho recolhe todas juntas; o renderizador e o rastreamento desenham/sincronizam todas; as duas pontas continuam independentes ao mover a contraption (`afterMove` reata cada corda no destino).
+- **Limite**: 3 no total por suporte, contando as cordas próprias e as que chegam de outros conectores/guinchos.
+- **Textos**: dica `multi_rope` nova em `en_us` e `pt_br`; linha no changelog do menu nos dois idiomas.
+- **Verificação**: jar compilado e `unzip -t`, varredura `ranges.py`/`mixscan.py` sem problema para o jar, mixins aplicados num harness fora do jogo aos 9 alvos (9 classes carregadas e transformadas sem erro, `afterMove` presente em `RopeConnectorBlock` e `RopeWinchBlock`). Não visto no jogo; exige reiniciar o jogo.
+- **Correção depois do primeiro teste no jogo (2026-12-27)**: o primeiro jar compilou contra o DataFixerUpper 6.0.8 (onde `DataResult` é classe) e no jogo roda o 8.0.16 (onde é interface). O `read` e o `write` do NBT dos suportes lançavam `IncompatibleClassChangeError`: ao carregar o mundo os 10 `rope_connector` de sublevels e os 4 `rope_winch` do mundo principal falharam e foram pulados (as cordas antigas sumiram e o save seguinte gravou os suportes sem a corda); ao colocar corda nova, o save crashou. `build.sh` agora põe `datafixerupper-8.0.16.jar` antes do classpath e tira o `6.0.8`; o bytecode do mixin tem 6 `invokeinterface` em `DataResult.result()` e nenhum `invokevirtual`. O save de teste ficou com as cordas antigas perdidas; o backup de 16:00 (anterior ao jar quebrado) está íntegro para restauração.
+- **Reverter**: pelo git e recompilar `pipinha_skybound`.
+
+#### 2026-12-28: troca de gancho só ao prender, Shift mantém os antigos e W/S move o ponto de espera (pedido do dono)
+- **Pedido**: sem Shift, um disparo novo só substitui os ganchos antigos quando o gancho novo prende; se errar, os antigos continuam. Com Shift, os antigos ficam e o jogador fica pendurado no meio deles. Enquanto estiver pendurado em vários ganchos, mirar num gancho e usar W/S move o personagem para mais perto ou para mais longe dele. A primeira versão usava a roda do mouse; o dono pediu para trocar por W/S, com uma opção nas configurações e a explicação nas missões.
+- **Substituição ao prender** (`pipinha_skybound`: `HookReplace`, `ServerHookHandlerMixin`, `HookEntityMixin`): no `lambda$shootFromRotation$9` do `SPlayerHookHandler`, sem Shift o `removeHook` nativo é cancelado no disparo e o gancho novo é marcado com `pipinha$replaceOnCatch`; no `tickShot` do servidor, quando ele passa a `PULLING`, todos os ganchos mais antigos da lista são soltos (retraem e saem do handler) — um erro de tiro nunca chega a `PULLING`, então os antigos ficam. Com Shift continua o fluxo nativo de capacidade, com o `HookSwap` escolhendo quem cede entre os ganchos à frente do olhar.
+- **W/S na corda** (`HookPullBias`, `HookMove`, `HookMoveEvents`, `HookMovePayload`, `PlayerHookHandlerMixin`): cada `CPlayerHookHandler`/`SPlayerHookHandler` guarda um `Vec3` de deslocamento do centro de puxada; `getPullCenter` devolve o meio dos ganchos `PULLING` mais esse deslocamento, limitado ao raio até o gancho mais distante, só com 2 ou mais ganchos puxando. A cada tick do cliente, se a opção estiver ligada, sem tela aberta e com o jogador vivo, lê `player.input.forwardImpulse` (+1 com W, -1 com S; menus, Freecam e mods que zeram a entrada também param), procura o gancho `PULLING` mais perto do raio do olhar (até 1,5 bloco de distância perpendicular), desliza o alvo 0,15 bloco por tick (3 blocos/s) na direção do gancho (positivo = para perto, negativo = para longe), sem ultrapassar o gancho nem o raio, e manda `HookMovePayload` a cada tick com movimento; o servidor valida jogador, 2+ ganchos puxando e o gancho mirado, limita o passo a 0,5 bloco e aplica o mesmo ajuste. O deslocamento zera ao adicionar/remover gancho e quando resta menos de 2 puxando. Só é registrado quando `rehooked` está carregado, evento de cliente só no cliente.
+- **Configurações**: `SkyboundClientConfig` (antes `VoidFogConfig`) registra a config de cliente e a tela de config do mod; a seção `[hooks]` tem `move_on_rope = true` (`config/pipinha_skybound-client.toml` e Mods > Pipinha Skybound > Configurar), com tradução em `en_us` e `pt_br`. Desligada, W/S não mexe no ponto de puxada e não manda pacote.
+- **Textos**: dica `hook_swap` reescrita para o disparo sem/com Shift; dica nova `hook_move` em `en_us` e `pt_br`, citando a opção nas configurações; missões "De ilha em ilha" e dos Ganchos de Ferro agora explicam W/S (e a dos Ganchos de Ferro já explicava o Shift); linha do changelog do menu nos dois idiomas.
+- **Verificação**: jar compilado, `unzip -t`, `ranges.py`/`mixscan.py` sem problema para o jar; alvos e descritores dos mixins conferidos no bytecode do `SPlayerHookHandler`/`HookEntity`; contas de `HookMove` conferidas fora do jogo com stubs (mira, passo por tick, limite de 0,5 bloco por pacote, não passar do gancho, limite do raio, eixo vertical, gancho único e reset), `SkyboundClientConfig` compilado e chaves de config/idioma validadas. Não visto no jogo; os logs `[hookSwap]` (disparo, troca ao prender) e `[hookMove]` (W/S no cliente e no servidor, limitados a 2 linhas por segundo) marcam cada passo. Exige reiniciar o jogo.
+- **Reverter**: pelo git e recompilar `pipinha_skybound`.
+
 #### 2026-12-28: leva de decoração MOA, Beyond Outdoors e This Rocks!
 
 - **Pedido**: misturar ao pack os 10 mods novos que o dono colocou em `mods/` (tradução, receitas e loot, harmonização, lojas, dica e protocolo de mods). A regra de que todo mod novo é misturado ao pack ficou escrita em `conventions.md`, seção "Protocolo de mods".
@@ -1990,3 +2024,376 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Menu e textos**: 10 linhas novas em Novidades nos dois idiomas do FancyMenu, parágrafos do `README.md`, `READ_FIRST.txt` e `READ_FIRST_PT-BR.txt`, dica `home_decor_blend` em `en_us` e `pt_br`.
 - **Verificação**: `unzip -t` e metadata dos 10 jars, `ranges.py`/`mixscan.py` sem problema, paridade das chaves de idioma, validação de todos os JSON novos e convertidos, `home_catalog.py` sem problema, `check_shops.py` (0 erros), `mercantil_discounts.py --check`, `tools/pack_tools/js_harness/run_loot_fill.sh` (0 falhas). Não visto no jogo; o log atual (`latest.log`) é anterior aos jars. Olhar no jogo: os 10 mods no Mod List, nomes em português, receitas e loot do Electronics e do BATH (cuba, receita de banheiro acessível), trocas do Carpinteiro (tamanho do pacote da loja), geração de pedrinhas, gravetos e gêiseres do This Rocks! e os containers novos ganhando loot nas cidades.
 - **Reverter**: pelo git (apagar os arquivos novos em `kubejs/assets`, `kubejs/data` e `tips/home_decor_blend.json`, e reverter `home_goods.json`, `carpenter.json`, `check_shops.py`, `emptyContainerLoot.js`, `lootFillTests.js`, `sheep_products.json`, textos e docs); os jars em `mods/` são do dono.
+
+#### 2026-12-30: só a primeira interação do dia é carinho (relato do dono)
+
+- **Causa**: o carinho do dia já valia uma vez só, mas o clique seguinte parecia outro: a convivência (`petBond.js`) contava o clique e dava coração, 3 de afeição e 3 de XP, e o painel de corações vinha com o balanço da mão.
+- **Decisão**: clique direito não conta mais como convivência (as ordens da roda seguem contando) e, depois do carinho do dia, a mão vazia só mostra os corações. Vale para todo animal. Dica `pet_company` e missão "Companheiros" corrigidas.
+- **Verificação**: `run_pet_bond.sh` e `run_pet_adopt.sh`; o balanço da mão só foi conferido por leitura. Não visto no jogo.
+- **Reverter**: `petFirstInteraction.js`, `petBond.js` e `player.swing()` em `zz_port_globals_misc.js`.
+
+#### 2026-12-30: todas as contraptions do Sable no mapa grande
+
+- **Pedido**: "Quero poder ver as contraption do sable pelo mapa (mapa, não minimapa)".
+- **Causa**: o Create Aeronautics: FTB Chunks já desenha o ícone de navio, mas o servidor (`ShipMapSyncManager.collectShips`) descarta toda contraption sem Contraption Claim Block a bordo.
+- **Decisão**: o `pipinha_skybound` (pacote `shipmap`) soma as sem bloco de claim à lista de cada jogador. Elas não têm dono, então todos veem, e a dica do ícone sai sem a linha "Dono". As com claim seguem visíveis só para a equipe. No minimapa nenhuma aparece, nem as com claim, que antes apareciam. Mesmo ícone do mod; o desenho no formato real ficou de fora.
+- **Verificação**: jar compilado, `unzip -t`, `ranges.py`/`mixscan.py`, alvos dos mixins e fórmulas de direção e velocidade conferidos no bytecode do mod 1.2.1. Não visto no jogo; o log `[shipMap]` diz quantas foram para o mapa.
+- **Reverter**: apagar o pacote `shipmap`, o `pipinha_skybound.shipmap.mixins.json` e as entradas dele no `neoforge.mods.toml`, e recompilar.
+
+#### 2026-12-30: espaço pessoal do jogador só a bordo de contraption do Sable (pedido do dono)
+
+- **Pedido**: "Fora da contraption sable não deve haver o 'espaço pessoal' do jogador." Revoga, em terra, a regra de 2026-12-25 e a dos 5 blocos da Maria montada.
+- **Decisão** (`pipinha_skybound`, `GiveWayGoal` e `RideGoal`): vale onde o NPC está. Em terra, ele não sai por causa de jogador parado, a Maria não desce do cavalo por isso e pode montar com jogador perto. A bordo, nada muda (2 blocos; 5 com a Maria montada). Sair de porta e portão continua em terra e a bordo, porque não depende do jogador.
+- **Textos**: dicas `villager_space` e `villager_maria_horse` e changelog do menu corrigidos em `en_us` e `pt_br`.
+- **Verificação**: jar compilado e conferido. Não visto no jogo.
+- **Reverter**: tirar os testes de `ship`, `avoidedShip` e `this.ship()` ligados a jogador em `GiveWayGoal.java` e `RideGoal.java`, e recompilar.
+
+#### 2026-12-30: linha de subprocesso só para item de duas etapas ou mais (pedido do dono)
+
+- **Pedido**: a resina de carvalho mostrava "Subprocessos: 126 moedas (+6300%)", e ela é um processo só. Subprocesso quer dizer várias etapas, cada uma somando um pouco de valor.
+- **Causa**: `globalProcessValue.js` comparava a saída de qualquer máquina com o ingrediente, e na torneira o ingrediente era o tronco (2 moedas), que nem é consumido.
+- **Decisão**: a linha só aparece quando todo ingrediente com preço da receita já passou por um processo que agregou valor (`PROCESSED_INPUTS`). De 371 itens ficam 4: espresso, tecido manaweave, picles de cenoura dourada e sidra de maçã. O valor mostrado continua sendo o ganho da última máquina. Preços não mudam.
+- **Alternativas**: dar a linha também aos envelhecidos dos barris, ou tirar só dos itens de árvore e tronco. O dono não respondeu à pergunta e valeu a opção recomendada.
+- **Verificação**: scripts de startup executados fora do jogo. Não visto no jogo.
+- **Reverter**: tirar `PROCESSED_INPUTS` e `singleStep` do script.
+
+#### 2026-12-30: uma cara por ilha, sem platôs de grama repetidos (pedido do dono)
+
+- **Pedido**: "parece que eu passo por uns 5 platôs diferentes com a mesma cara só que com o nome pouco diferente... eu queria ver uma ilha de cada cor, ou várias ilhas repletas de árvores/construções diferentes".
+- **Causa**: as 7 famílias de clima eram por temperatura, duas delas amenas, e o TerraBlender troca o bioma do mesmo clima conforme o mod, então uma ilha amena virava plains + prairie + field + highland. No save (68 mil chunks), neve e gelo eram 29% da terra e o verde comum 13%. Nas massivas, o clima por ruído puxava para o meio-termo.
+- **Decisão** (`gen_ilhas_flutuantes.py`, `ilhas_climas.json`): 312 climas em 13 famílias por aparência (neve, selva, gelo, pântano, conífera, areia, bosque, rocha vermelha, estranha, savana, outono, rocha, flores), 24 em cada. Em 18 a maioria dos biomas possíveis, somando todos os mods, tem a cara da família; os outros 6 trazem os que ficariam de fora (o gramado aberto entra na família do bosque). A grade é 13x13 (`x + 5z`), então uma ilha nunca repete a família das 8 vizinhas. As massivas e a inicial usam manchas da mesma grade, com a borda entortada (`PATCH`).
+- **Save atual**: a forma das ilhas não muda, então o `Floating Islands` não precisa do formato antigo. Ilha já gerada fica como está; 9 das 46 estão pela metade e continuam com outro bioma, num corte reto.
+- **Verificação**: `ilhas_check` (codecs reais) em 2 seeds de 12 km, antes e depois: mesma terra, custo por amostra de 74 para 81 us, vizinhas com a mesma cara de 5% e 7% para 0%, verde comum de 18% e 20% para 14% e 7%. O modelo dos mods cobre 236 biomas. Em troca, cada 12 km mostram menos nomes de bioma (de 159 e 179 para 126 e 135). Nada foi visto no jogo.
+- **Reverter**: voltar pelo git o gerador, o JSON e a pasta `pipinha_ilhas`.
+
+#### 2026-12-30: livro de missões reorganizado (pedido do dono)
+
+- **Pedido**: "A Queda" no lugar de "Seu Barco Voador", o barco dentro de "Primeiros Passos", sem a missão que exige Redstone Link nem a "Mais Empuxo" do piloto automático, e Companheiros e Profissões nos Guias.
+- **Decisão**: `airship.snbt` sai e as 9 caixas dele vão para `getting_started.snbt` com os mesmos ids, então missão feita continua feita. Elas são `optional`: não trancam os capítulos II a IV.II nem contam para terminar o I, como já era. Saem "Propulsores Laterais" (`1A536A624CDB9EF3`) e "Mais Empuxo" (`007C4A4A05C279ED`); as duas caixas que vinham depois de "Mais Empuxo" herdam a trava dela, e "Piloto Automático" passa a explicar as hélices laterais.
+- **Verificação**: ids, dependências, textos e sobreposição de caixas conferidos por script. Não visto no jogo.
+- **Reverter**: voltar pelo git `config/ftbquests/quests`, `airship_guide/`, `build_pet_guide.py`, `quest_voices/` e os textos do localizer.
+
+#### 2026-12-30: buscas de item acham pelo nome em português e em inglês (pedido do dono)
+
+- **Pedido**: com o jogo em português, procurar "Corda" ou "Rope" tem que dar o mesmo resultado.
+- **Decisão**: no `pipinha_langfilter` (o mod de idioma que já existe, sem jar novo). Ao carregar o idioma, ele guarda os textos curtos cujo inglês é diferente (`EnglishNames`), e cada busca passa a comparar com "nome atual + nome em inglês". O que aparece na tela não muda. Com o jogo em inglês, nada é guardado.
+- **Buscas cobertas**: EMI, JEI, inventário criativo e livro de receitas, baús (Quark), Sophisticated Storage e Backpacks, Refined Storage (grades e gerenciador de autocrafters), Tom's Storage, Stock Keeper do Create (e do Factory Logistics), Classic Pipes, Functional Storage, lojas (Society Trading e Farming for Blockheads), bancadas (Chipped, Rechiseled, Sawmill, Decocraft, Fantasy's Furniture, Tanuki Decor, livros de receita do Let's Do), Patchouli, FTB Library e Filter System, CreativeCore, Trofers e o destaque do More Overlays.
+- **Limite**: vale para nome de item e de fluido. Busca por tooltip, tag e mod segue como era.
+- **Custo**: cerca de 12 MB de heap e uma leitura a mais dos `en_us.json` a cada troca de idioma ou F3+T.
+- **Mixins**: `pipinha_langfilter.search.mixins.json` é `required: false` e `defaultRequire: 0`: se um desses mods mudar por dentro, a busca dele volta a aceitar só o português, sem erro. Ao atualizar um deles, conferir o alvo.
+- **Verificação**: os 34 alvos transformados pelo Mixin de verdade contra os jars do pack, todos com o gancho aplicado; 46.935 nomes de itens e blocos achados pelos dois idiomas com os textos reais. Não visto no jogo. O log diz `[enSearch] N English names ready`.
+- **Reverter**: tirar o segundo bloco `[[mixins]]` do `neoforge.mods.toml` do mod e recompilar; apagar a dica `search_both_names`.
+
+#### 2026-12-30: saco de dormir usado pela roda do Curios volta para o slot dele (pedido do dono)
+
+- **Causa**: o Comforts gasta o item ao pôr o saco no chão, então o elo entre a hotbar e o slot do Curios (`HandLinks`) terminava como "item gasto". Ao acordar, o saco cai como item e era pego como um item comum da hotbar.
+- **Decisão** (`pipinha_curiosfix`): o `HandLinks` guarda de qual slot do Curios e da hotbar o saco saiu (salvo com o jogador). Ao ser pego (`Inventory.add`), ele volta para o slot do Curios e para a hotbar, ligado como antes. Se o lugar na hotbar foi ocupado, volta só para o Curios; se o slot do Curios foi ocupado, é pego como item comum. Vale para toda a tag `comforts:sleeping_bags`, dormindo direto ou colocando com Shift.
+- **Verificação**: jar compilado e alvo do mixin conferido no bytecode. Não visto no jogo; logs `[CuriosFix/Wheel] sleeping bag placed` e `sleeping bag back`.
+- **Reverter**: pelo git e recompilar `pipinha_curiosfix`.
+
+#### 2026-12-30: todo pet ataca sozinho, menos os de rancho (pedido do dono)
+- **Pedido**: com exceção dos animais de rancho, todo animal domado tem ataque passivo. O shiba domado só atacava mandado.
+- **Causa**: o `petAssistOwner.js` só mandava sozinho o pet com `OwnerHurtTargetGoal` ou `MeleeAttackGoal`. O shiba do Quark não tem nenhuma das duas, nem gato, ouriço, furão e a maioria dos bichos pequenos.
+- **Decisão**: a regra se inverte: todo domado entra, e fica fora só a lista `RANCH_ANIMALS` (os bichos de fazenda da doma por carinho) e a família do cavalo, que não tem roda. Sem ataque próprio e filhotes usam o `PetStrike`, o mesmo da ordem da roda. Abelha entra, sem ferrão. Substitui o "Fora" da abelha de 2026-12-26.
+- **Limites**: sem ordem, quem usa o `PetStrike` larga a briga a mais de 24 blocos do dono (senão ficaria para trás) e não começa briga carregando alguém. Creeper e ghast seguem só por ordem.
+- **Verificação**: `run_pet_orders.sh` (Rhino do pack) e metas do shiba lidas no jar do Quark. Não visto no jogo.
+
+#### 2026-12-30: todos os animais têm fome (pedido do dono)
+- **Pedido**: todos os animais devem ter fome; só os de `#society:husbandry_animal` tinham.
+- **Decisão**: a mesma regra para todo animal que recebe carinho (`global.isPettableAnimal`), domado ou selvagem: um dia sem comer avisa, dois dias é fome (nome vermelho, e o carinho tira 15 de afeição em vez de dar). Pet com fome não traz achados no carinho; alimentado, ainda traz no mesmo dia.
+- **Como matar a fome**: qualquer item de `#society:animal_feed` na mão, uma vez por dia, ou o Comedouro, que agora atende qualquer animal no alcance (inclusive selvagens, peixes e morcegos, que gastam ração). A comida própria do animal (osso, peixe, trigo) não conta, como já era nos de fazenda.
+- **Saves antigos**: o pet começa como alimentado ontem no primeiro contato (`petHunger` no `persistentData`), para não aparecer faminto de uma vez.
+- **Não mudou**: o humor do pet segue fixo, e o Acariciador Automático (`auto_petter`) segue só para os de fazenda.
+- **Verificação**: `run_pet_progress.sh` (só a parte dos achados). Não visto no jogo.
+- **Reverter**: pelo git, em `zz_port_globals_misc.js`, `petTraits.js` e `feedingTrough.js`.
+
+#### 2026-12-30: os primeiros corações dos animais rendem mais (pedido do dono)
+- **Pedido**: antes de uns 4 corações o animal quase não dava nada, e dali em diante dava muito. O topo (vários itens, só qualidade boa) está certo e fica.
+- **Causa**: o primeiro achado do carinho do dia pedia de 3 a 6 corações na maioria dos animais, e a qualidade só começava com 6 (`getHusbandryQuality`).
+- **Decisão**: o primeiro achado que pedia 3 ou 4 corações sai com 1, e o que pedia 5 ou 6 sai com 2. Chance e quantidade iguais. A qualidade 1 começa com 3 corações, ainda limitada pelo humor.
+- **Não mudou**: os achados das faixas seguintes, os prêmios raros (ovo de sniffer, Totem de Crescimento), ovos grandes (4), Tesoura Mágica, ovo natural, atributos e efeitos (5), e a qualidade de 6 corações para cima.
+- **Verificação**: `run_pet_progress.sh` e comparação da tabela de achados e de qualidade antes e depois. Não visto no jogo.
+- **Reverter**: `minHearts` em `husbandryDefinitions.js` e a linha `hearts >= 3` de `getHusbandryQuality`.
+
+#### 2026-12-30: roupa no Curios dá os mesmos atributos do slot de armadura (pedido do dono)
+- **Causa**: o Curios só lê o componente de atributos dele (`curios:attribute_modifiers`), nunca os atributos normais do item, então "+2 de armadura" não valia nada lá. O LSO soma a temperatura do item no Curios, mas não o forro costurado (`Coat`), e nomeia o modificador pelo item, então dois chapéus iguais contavam uma vez.
+- **Decisão** (`pipinha_curiosfix`, `WornAttributes` e `WornTemperature`): no `CurioAttributeModifierEvent`, toda peça vestível soma o que daria no slot de armadura dela, com um id por slot do Curios. Soma com a armadura vestida. Substitui a regra antiga de que roupa no Curios não dava pontos de armadura.
+- **Fora**: encantamentos que não são atributo (Proteção e afins) e poderes que o mod da peça procura só no slot de armadura (bota de neve do Windswept, chapéu do fazendeiro do Hearth and Harvest, bota fofa do Fauna and Orchestra e outros). Os bônus de conjunto do Let's Do já contam no Curios.
+- **Verificação**: jar compilado e conferido; log `[CuriosFix/Worn]` no `latest.log` ao vestir ou tirar. Não visto no jogo.
+- **Reverter**: tirar o registro de `WornAttributes` em `CuriosFix` e recompilar.
+
+#### 2026-12-30: quanto mais alto, mais frio (pedido do dono)
+- **Causa**: o LSO já esfriava com a altitude, mas pouco (-6 a cada 64 blocos acima de y 64). Num clima neutro (20) o frio (abaixo de 10) só chegava perto de y 171, acima do chão das ilhas (y 60 a 150). A conta usava a distância até y 64 sem sinal, então descer também esfriava.
+- **Decisão**: `Altitude Modifier` vai a -9 no `legendarysurvivaloverhaul-common.toml` (frio por volta de y 135 no clima neutro) e o `AltitudeModifierMixin` (`pipinha_society`) só conta a altura acima de y 64. Abaixo disso a altitude não muda a temperatura, então o fundo das cavernas ficou menos frio. Nether e End seguem sem efeito de altitude.
+- **Verificação**: conta lida no bytecode do LSO, jar compilado e alvo do mixin conferido. Não visto no jogo.
+- **Reverter**: voltar o valor a -6, tirar `AltitudeModifierMixin` de `society.compat.mixins.json` e recompilar.
+
+#### 2026-12-30: inverno que se sente, e forro nível II dispensa fonte de calor (pedido do dono)
+- **Pedido**: na 1.20.1 o frio era absurdo e aqui o inverno passou sem ser notado. A partir da proteção térmica II o jogador não deve precisar de fonte de calor por perto.
+- **Causa**: os valores do inverno eram os mesmos da 1.20.1 (-7/-12/-7), mas aqui a roupa do Curios soma com a armadura. Couro com forro I, lã e lanterna dão uns 17 graus, e o corpo só congela abaixo de 7,5.
+- **Decisão**: inverno do LSO em -15/-26/-15 (`legendarysurvivaloverhaul-common.toml`). Em clima ameno, só com o kit inicial o dia limpo fica no limite e a noite e a neve pedem calor; com lã por cima, só a neve pede. Forro Térmico ou de Aquecimento II ou III nas quatro partes do corpo (armadura ou slot equivalente do Curios) soma +36 de resistência ao frio (`curiosHeldTemperature.js`, `COLD_WARD`), que cobre noite de neve em bioma nevado até perto de y 150. Vale o ano todo.
+- **Não mudou**: valores dos forros e proteção contra o calor. O subsolo fica uns 2 a 3 graus mais frio o ano todo, porque o LSO usa lá a média das estações.
+- **Verificação**: conta feita com as fórmulas lidas no bytecode do LSO; sintaxe do script e JSON conferidos. Log `[curiostemp] cold ward`. Não visto no jogo.
+- **Reverter**: voltar os três valores do inverno e tirar `updateColdWard`.
+
+#### 2026-12-30: a Tesoura Mágica funciona em todo animal domado (pedido do dono)
+- **Pedido**: os animais de outros mods, domados, devem dar com a Tesoura Mágica os drops que dariam se fossem abatidos, como os vanilla.
+- **Causa**: `husbandryTools.js` e o ramo dos pets de `handleHusbandryBase` só deixavam a tesoura chegar em `#society:husbandry_animal`.
+- **Decisão**: todo pet domado (`global.isSocietyPet` e `global.isTamedAnimal`) segue as regras dos de fazenda: 5 corações, uma vez por dia, 7 de afeição, 15 XP, qualidade e talentos. O drop vem da tabela que o próprio animal usa ao morrer (`getLootTable()`), e o jogador conta como quem abateu, para sair também o que exige morte por jogador (náutilo). Selvagem fora da fazenda mantém o clique normal.
+- **Sem drop**: quem não solta nada ao morrer (lobo, raposa, axolote, abelha, os do Fauna and Orchestra e boa parte dos do Critters and Companions) avisa que não tem nada para soltar, sem gastar afeição nem dar XP. Nenhum drop novo foi inventado.
+- **Não mudou**: a Coletora Automática (`auto_grabber`) segue só para os de fazenda.
+- **Verificação**: Rhino do pack com stubs e tabelas lidas nos jars. Não visto no jogo.
+- **Reverter**: pelo git, em `husbandryTools.js`, `globalAnimalHandlers.js` e `zz_port_globals_misc.js`.
+
+#### 2026-12-30: cosmético do loot sai uma vez só, e o conjunto começado vem primeiro (pedido do dono)
+
+- **Pedido**: muito cosmético repetido. Peça achada ou que o jogador já tem nunca mais aparece; quem tem uma peça de um conjunto tem mais chance de achar as que faltam; o guia explica que cosmético é um só, para guardar ou vender.
+- **Decisão**: `loot/uniqueCosmetics.js` guarda por jogador (`persistentData`, `pipinhaCosmeticsFound`) tudo o que ele achou, pegou, veste ou viu num baú aberto. O sorteio só usa o que falta, e metade dele (`setChance`) vai para os conjuntos começados. Peça repetida vinda da tabela de qualquer mod é trocada por uma nova. Com tudo achado, não sai cosmético. Cada cor é uma peça.
+- **Vale para**: baús, escavações, pesca e caixas da pesca, arqueologia, cofres, presentes, drop de mob, saco de chapéu aberto e o cosmético das missões. A tabela `quest_cosmetic` virou uma recompensa `custom` que o script sorteia de `society:cosmetic/*`. Os talentos do Catador que dobram uma pilha do baú pulam roupa.
+- **Fora**: loja, receita e presente fixo (pet, lago de peixes), que não são sorteio; equipamento de combate segue o `rareGearLoot.js`.
+- **Conjuntos**: por nome (`_helmet`, `_chestplate`, `_leggings`, `_boots`) ou na lista `sets`. Roupa nova com outros nomes entra na lista.
+- **Limite**: peça guardada antes desta regra só conta depois que o baú dela for aberto uma vez.
+- **Verificação**: `tools/pack_tools/js_harness/run_unique_cosmetics.sh` (Rhino do pack). Não visto no jogo; log `[uniqueCosmetics]`.
+- **Reverter**: pelo git, junto com `chestRulesLoot.js`, `catador.js`, `quest_cosmetic.snbt` e `quest_snacks.py`.
+
+#### 2026-12-30: cavalgada inclinada e moradores que trabalham com o corpo todo (pedido do dono)
+- **Pedido**: jogador cavalgando parecia parado, só com o balanço; inclinar um pouco e aproximar as mãos. Moradores com gestos mais reais, a Maria se abaixando para a galinha e se esticando para o cavalo. A Haruna está perfeita. Estudar emotes e Punchy e documentar como padrão.
+- **Padrão**: `../animacoes-personagens.md`.
+- **Cavalgada**: tronco inclinado pelo quadril (24 graus no galope, 15 no trote, 11 no balanço) e mãos juntas nas rédeas, em todas as montarias da regra. Antes o corpo inteiro girava 7 graus com as pernas. A pose parada não mudou.
+- **Maria**: o carinho ganhou pose própria (`PET`), que substitui o "Sem pose: animal do pastor" de 2026-12-25. Ela segue o bicho que andou, ele espera quando ela chega a 3 blocos, e ela se aproxima até alcançar. Vira para o animal também com jogador perto, como já era com os blocos.
+- **Outros ofícios**: bancada (`WORK`) e martelada (`STRIKE`) com tronco, quadril, pernas e cabeça. Todas as poses da Haruna ficaram como estavam.
+- **Verificação**: jar compilado e poses desenhadas fora do jogo com o modelo do Minecraft (mão a menos de 1 pixel da altura do alvo, pés no chão). Não visto no jogo; log `[npcAnim] Maria: Station[motion=PET, ...]`.
+- **Reverter**: pelo git, em `make_riding.py` (e rodar de novo) e no pacote `npc` do `pipinha_skybound` (e recompilar).
+
+#### 2026-12-30: mais estruturas por ilha, conforme o tamanho (pedido do dono)
+- **Pedido**: aumentar a geração de estruturas por ilha, com algumas ainda vazias e mais estruturas quanto maior a ilha, sem exagero.
+- **Achado**: as casas, torres e ruínas do Moog's Voyager e as `society:*` (estábulo, ferraria, galinheiro) usam a `GenericJigsawStructure` do Moog's Structure Lib, que só aceita 3 blocos de desnível entre os centros de até 5x5 chunks. No relevo das ilhas isso passa em 0,0% dos chunks: nos 355 mil chunks do `Floating Islands` não nasceu nenhuma casa do Moog's nem estrutura `society:*`. Só vinham as miudezas sem a checagem (feno, poste, poço). O Structurify não alcança as estruturas do Moog's, que têm sorteio próprio.
+- **Decisão**: `IslandStructureTerrainMixin` no `pipinha_cityspacing` (1.0.0, mesmo nome de jar): só no gerador `pipinha:ilhas_flutuantes`, raio de 1 chunk e até 10 blocos de desnível. O vazio reprova na checagem, então a borda fica livre e a ilha com mais interior ganha mais. Spacing, vilas e o mundo Padrão não mudaram.
+- **Estimativa** (relevo real do save, fora do jogo): até 50 chunks, continua vazia; 401 a 1000 chunks, de 13 para ~16 estruturas de superfície; 1001 a 2500, de 29 para ~35; acima disso, de 62 para ~76.
+- **Saves**: só chunks novos. Perto da borda do que já foi gerado pode nascer construção cortada.
+- **Verificação**: jar compilado, alvos do mixin conferidos no bytecode. Não visto no jogo; o log deve ter `[islandstructures] terrain check relaxed`.
+- **Ajustar ou reverter**: `PIPINHA_HEIGHT_RANGE` no mixin (maior, mais estruturas) e `build.sh`; para reverter, tirar o `pipinha_cityspacing.structures.mixins.json` do `neoforge.mods.toml` e recompilar.
+
+#### 2026-12-30: buff da roupa segue o ofício dela (pedido do dono)
+- **Pedido**: os buffs das roupas devem vir do contexto do modpack, por exemplo do que o Rancheiro faz.
+- **Decisão**: `professions/workClothes.js` soma chance aos perks de `SPECIALTY_PERKS` conforme as peças vestidas (armadura e Curios, sem Cosmetic Armor). Vale para todos e dobra para quem segue a profissão, porque efeito de profissão nunca tranca conteúdo.
+- **Ofícios**: Fazendeiro (colheita e semente), Rancheiro (produto animal e gêmeos), Pescador (peixe), Dono de Vinícola (bebida e qualidade), Cozinheiro (prato), Ferreiro (minério), Catador (achado de baú).
+- **Saíram**: Graça do Golfinho do conjunto de fazendeiro do Kaleidoscope (tag `farmer_armor`) e resistência a empurrão do conjunto de pele do Meadow (`furSetKnockbackResistance = 0`).
+- **Ficaram**: bônus dos mods que já combinam (chef, vinicultor, Brewfest, jardineira, chapéu de fazendeiro, praia) e o clima do LSO.
+- **Limite**: o Ferreiro só tem peças de cabeça; o pack não tem avental ou bota de ferreiro.
+- **Verificação**: Rhino do pack com stubs. Não visto no jogo.
+- **Reverter**: apagar os três `workClothes.js` e desfazer `professionLoot.js` e `meadow-common.toml` pelo git.
+
+#### 2026-12-30: jogador pendurado em gancho segura a corrente, com a segunda mão travada (pedido do dono)
+- **Pedido**: animação de quem está pendurado em gancho, e ao se mover para frente ou para trás; hoje parece queda. Uma mão agarra a corrente e a mão principal da configuração fica livre; o slot da segunda mão desabilitado.
+- **Animação** (`pipinha_skybound`, `HangPose` e `HangAnimator`): pendurado, avançando (puxada com o corpo), recuando (solta corrente) e recolhido rápido. Vale para todo jogador à vista. A corrente agora termina na mão, e não na cintura. Em primeira pessoa ela continua na cintura e o braço não aparece.
+- **Segunda mão** (`Hanging`): enquanto um gancho puxa, o item dela não é usado (inclui escudo e totem), não troca pela tecla e não sai nem entra no slot em nenhuma tela. O item fica no lugar, some da mão e escurece na barra. Efeito que outro mod dá só por o item estar ali (ex.: luz dinâmica) continua.
+- **Conserto junto**: `PlayerHookHandlerMixin` não aplicava desde 2026-12-28, então o W/S nos ganchos e o acompanhamento de barco voador não funcionavam; ver `erros-comuns.md`.
+- **Textos**: dica `hook_hand` e changelog nos dois idiomas.
+- **Verificação**: jar compilado, mixins do pacote `hook` aplicados às classes reais fora do jogo, poses desenhadas com o modelo do Minecraft. Não visto no jogo; log `[hookPose]`.
+- **Reverter**: tirar os mixins `Hanging*` e o `HookChainMixin` do `pipinha_skybound.hook.mixins.json` e o registro de `Hanging` e `HangingClient` no `PipinhaSkybound`, e recompilar.
+
+#### 2026-12-30: nome dos biomas no mapa, antes de gerar o terreno (pedido do dono)
+
+- **Pedido**: ver no mapa um texto flutuante com o bioma de cada parte da região, mesmo não gerada (ex.: a ilha amarelada vista de longe é deserto, praia ou terracota?).
+- **Decisão**: o `pipinha_skybound` (pacote `biomemap`) faz o mapa aberto pedir ao servidor os quadrados que mostra. O servidor pergunta o bioma de superfície à fonte de biomas do mundo (Terralith e regiões do TerraBlender incluídas), sem carregar nem gerar chunk, numa thread própria de prioridade baixa. Vale em toda dimensão e em todo zoom; no minimapa não aparece.
+- **Vazio**: nas Ilhas Flutuantes só conta como terra onde a continentalidade em Y 0 é 0.45 ou mais (`SHORE` em `BiomeForecast`), o meio do `CONT_PTS` do `gen_ilhas_flutuantes.py`: mudar os dois juntos.
+- **Já explorado**: o bioma gravado no mapa do FTB Chunks vence a previsão, porque ilha gerada antes da troca de climas de 2026-12-30 guarda o bioma antigo. Ilha que só aparece pelo Distant Horizons com LOD antigo pode ter outra cara no horizonte: o nome é o do que vai ser gerado.
+- **Texto**: um nome por mancha, na parte mais larga dela, as maiores primeiro e sem sobrepor. Mancha pequena demais para o zoom só ganha nome ao aproximar. Fica por baixo de waypoints e ícones.
+- **Verificação**: jar compilado, `unzip -t`, `ranges.py`, `mixscan.py`, alvo do mixin conferido no bytecode; previsão e posição dos nomes rodadas fora do jogo com o gerador real das ilhas e os biomas do Minecraft puro (10 a 35 ms por quadrado de 32x32 pontos). Os 300 biomas do pack têm nome em português. Não visto no jogo; log `[biomeMap]`.
+- **Reverter**: apagar o pacote `biomemap`, o `pipinha_skybound.biomemap.mixins.json` e a entrada dele no `neoforge.mods.toml`, e recompilar.
+
+#### 2026-12-30: corda, gancho e ParCool não se misturam (pedido do dono)
+
+- **Pedido**: sem ParCool enquanto escala corda ou está no gancho; teleportar ou passar para uma corda solta o gancho, e vice-versa.
+- **ParCool** (`pipinha_skybound`, `Grip.NoParkour`): `TryToStart` e `TryToContinue` são cancelados com o jogador numa corda ou com gancho puxando, então ação em andamento também termina.
+- **Corda e gancho** (`RopeGrip`, no cliente): agarrar corda recolhe todos os ganchos, inclusive os no ar; gancho que prende solta a corda (disparo que erra não solta). Vale para as cordas do Climbable Ropes (corda pendurada e corda do êmbolo) e para a tirolesa delas e do Simulated.
+- **Teleporte** (`PlayerTeleportMixin`, `RopeReleasePayload`): comando, waystone, pérola e portal soltam os dois. Os ganchos são apagados em vez de recolhidos, porque recolher faria o gancho cruzar o mundo atrás do jogador. Correção de posição do servidor não conta como teleporte.
+- **Textos**: dica `hook_rope` e changelog nos dois idiomas.
+- **Verificação**: jar compilado e os três mixins novos aplicados às classes reais fora do jogo. Não visto no jogo; log `[grip]`.
+- **Reverter**: tirar `PlayerTeleportMixin`, `RopeRideMixin` e `RopeRideDispatcherInvoker` do `pipinha_skybound.hook.mixins.json` e os registros de `Grip`, `RopeReleasePayload` e `RopeGrip` no `PipinhaSkybound`, e recompilar.
+
+#### 2026-12-30: um caminho por profissão nos capítulos numerados (pedido do dono)
+
+- **Pedido**: os capítulos com número romano pediam o conteúdo inteiro do pack. Cada profissão passa a ter a própria árvore, quem joga avança só com ela, mas sem poder pular conteúdo. O genérico, como o Create, fica fora da regra.
+- **Como**: II, III e IV têm um tronco comum e 7 ramos. O ramo começa numa missão invisível que fecha com o estágio `profession_<id>`, então só aparece para quem assinou aquele contrato. A última missão de cada capítulo exige o tronco inteiro e um ramo inteiro.
+- **Ordem**: o III abre com o II fechado, e o IV com o III. Antes os três abriam juntos depois do I. IV.I (Create) e IV.II (Botania) seguem abrindo depois do I e da profissão, e não são exigidos. O I é anterior à escolha da profissão e continua comum.
+- **Missões novas**: vários ofícios quase não tinham missão nesses capítulos. Os ramos foram completados com itens que já existem no pack.
+- **Maestrias**: ficaram opcionais. Elas pedem nível 12 em todas as árvores, o que impediria avançar com uma profissão só.
+- **Mais de uma profissão**: os dois caminhos aparecem, e um completo já basta. O Cristal do Arrependimento esconde o caminho antigo.
+- **Limite conhecido**: o capítulo não recebe o visto de completo do FTB Quests, porque os ramos das outras profissões continuam existindo, escondidos. Quem marca o fim é a missão "Fim do Capítulo". Marcar os ramos como opcionais daria o visto, mas mostraria "Opcional" em missão exigida.
+- **Saves**: ids mantidos, então missão feita continua feita. Quem já estava no III ou no IV precisa fechar o anterior para continuar.
+- **Verificação**: bytecode do FTB Quests e simulação das 7 profissões (`check_profession_paths.py`). Não visto no jogo.
+- **Reverter**: voltar pelo git os três capítulos, `lang/en_us.snbt`, os textos do localizer e `professionCrystals.js`.
+
+#### 2026-12-30: a primeira conversa do dia já pergunta qual loja abrir (pedido do dono)
+
+- **Relato**: como Rancheiro, a Maria não ofereceu os Insumos do Rancho; a loja comum dela abriu direto. O pedido original era como o Ace, com as opções na conversa.
+- **Causa**: em 2026-12-27 o menu ficou só para a segunda conversa do dia. A primeira terminava em `openshop @p <npc>`. Valia para Maria, Haruna, Carlos e Aiden. No Ace, só as falas de Dono de Vinícola traziam os insumos, e as outras não.
+- **Decisão**: quem segue a profissão do par recebe, na própria fala do dia, as opções do menu `<npc>_profession_shop_*`. O `npcInteraction.js` (`showSuppliesTalk`) troca o final da fala na hora de enviar ao jogador; nenhum arquivo de diálogo mudou. Quem não segue a profissão continua como antes. Se a montagem falhar, a fala comum aparece e o erro vai para o log.
+- **Fora**: apresentação, resposta a presente e entrega de encomenda continuam terminando sem loja, como para todos os moradores.
+- **Textos**: a dica `phone_contacts` e as missões de contrato de Fazendeiro, Rancheiro, Pescador, Ferreiro e Catador mandavam falar de novo depois da conversa do dia; corrigidas em inglês e português.
+- **Verificação**: `run_supplies_talk.sh` passa todas as falas do dia dos 5 moradores pelo código real e relê o resultado com as classes do SVDialog. Não visto no jogo.
+- **Reverter**: tirar o bloco `SUPPLIES TALK` e o uso dele em `npcInteraction.js`, e voltar os textos das missões.
+
+#### 2026-12-30: bloco e caixa valem os 9 itens de dentro (pedido do dono)
+
+- **Relato**: alguns blocos pagam bem menos que os 9 itens somados.
+- **Causa**: cinco valores cadastrados errados em `globalRegistry.js`, e caixas que perdiam no arredondamento do corte de colheita (o item e a caixa são arredondados em separado; o saco de cereja vinha de um valor já pela metade).
+- **Decisão**: caixa de fruta de mana 1024 para 2304, bloco de bambu 9 para 45, bambu reforçado 81 para 405, bloco de mel 24 para 32 (4 garrafas), bloco de pérola 512 para 576, saco de cereja 36 para 72. Outras 26 caixas subiram 3 moedas (passo 2c de `globalPriceBalance.js`, que só aumenta).
+- **Metais**: já estavam certos (ferro 11, bloco 99). Um lingote artificial na receita marca o bloco inteiro, que vende por 30% a menos.
+- **Fora**: bloco de bengala doce (50) e saco de café do Youkai (90) aceitam o item barato do outro mod; subir pela versão de 30 daria lucro. Compactados que pagam mais que o conteúdo e os que não têm preço seguem como estavam.
+- **Textos**: dica `metal_blocks` em inglês e português.
+- **Verificação**: receitas dos jars contra `sell_values.js`, e `check_shops.py` sem erro. Não visto no jogo.
+- **Reverter**: voltar os cinco valores e tirar o passo 2c.
+
+#### 2026-12-30: fome e sede no ritmo de no máximo 3 refeições por dia (pedido do dono)
+
+- **Relato**: comia umas 25 vezes por dia de jogo; o certo é no máximo 3, com o pack travado no difícil.
+- **Causa**: o dia do pack dura uns 36 minutos reais (vanilla: 20), o LSO soma gasto próprio ao do vanilla e cobra 6 de exaustão por ponto de vida curado. Só correr dava cerca de 0,76 de exaustão por segundo, 1 ponto de fome a cada 5 segundos.
+- **Fome**: fator único de 0,15 em `FoodData.addExhaustion` (`pipinha_eating`, `FoodDataMixin`). Vale para tudo: correr, pular, quebrar, atacar, cura, frio, ultimine e efeito Fome. Valor negativo (efeito que devolve fome) não muda.
+- **Sede** (config do LSO): base 0,03 para 0,01; correndo 0,1 para 0,03; pulo 0,15 para 0,02; bloco 0,07 para 0,01; ataque 0,3 para 0,05; calor 0,2 para 0,05. O efeito Sede da água suja não mudou.
+- **Estimativa** (dia sem dormir, 40% correndo, 40% andando, 300 pulos, 500 blocos, 60 ataques, 15 de vida curada, frio o dia todo): fome de cerca de 220 para 33 pontos; sede de cerca de 80 para 21 pontos, ou 31 com calor o dia todo. Água purificada devolve 10 por garrafa.
+- **Não mudou**: valor das comidas e bebidas, dano por fome e desidratação, dificuldade.
+- **Verificação**: bytecode do LSO e do vanilla, jar compilado e conta acima. Não visto no jogo.
+- **Reverter**: tirar `food.FoodDataMixin` do `pipinha_eating.mixins.json`, recompilar, e voltar os seis valores do LSO.
+
+#### 2026-12-30: cantil e outros itens de nível saem da bancada (pedido do dono)
+
+- **Pedido**: o Cantil Grande pedia irídio na bancada; o certo é a smithing table com o template de irídio. Há mais itens fora do padrão.
+- **Causa**: as receitas de fábrica do Legendary Survival Overhaul, FTB Stuff, Supplementaries e a varinha de netherite não tinham sido convertidas.
+- **Decisão**: 16 receitas novas em `addToolRecipes.js`, sempre template do nível + item anterior + 1 barra (ou diamante): Cantil Grande, casacos de resfriamento e aquecimento 2 e 3, geradores de pedregulho e basalto (ferro a netherite), porta e alçapão de irídio, varinha de netherite. As de bancada, inclusive as que faziam o gerador do zero, saem por id em `removeRecipes.js`.
+- **Varinha infinita**: passa a vir da varinha de netherite, não da de diamante, porque as duas pediriam os mesmos três itens. Custa um template e uma barra a mais.
+- **Custo**: o cantil pedia 1 fragmento e couro; agora pede o Cantil, 1 barra e 1 template. A porta e o alçapão também passam a gastar um template cada.
+- **Fora**: casaco térmico (junta dois casacos), martelo automático (já pede o martelo do nível), irrigadores e estações de cerveja (receitas do pack com vários insumos), melhorias de pilha do Sophisticated e itens da Botania.
+- **Dica**: `gear_smithing`.
+- **Verificação**: scripts rodados no Node com evento simulado (sem combinação repetida) e ids conferidos nos jars. Não visto no jogo.
+- **Reverter**: tirar as receitas dos dois scripts e a dica.
+
+#### 2026-12-30: grupo quebrado com o Ultimine volta inteiro do vazio (pedido do dono)
+
+- **Pedido**: umas 20 madeiras cortadas juntas pelo Ultimine caíam no vazio e se perdiam; devem voltar como os outros itens.
+- **Causa**: o FTB Ultimine recolhe os drops do grupo e solta tudo como itens novos no primeiro bloco. O `VoidItems` só lembrava o último bloco quebrado no tick, a mais de 3 blocos dali, e os itens novos ficavam sem a marca de jogador.
+- **Decisão** (`pipinha_skybound`, `VoidItems`): guarda todos os blocos que os jogadores quebraram ou usaram no tick (`HAND_SPOTS`). Vale para qualquer bloco do grupo, não só madeira; a madeira continua indo para quem cortou.
+- **Limite**: item sem marca (muda de folha que se decompõe) que se junta no chão ou no ar com um igual de jogador pode ficar com a pilha, e ela não volta.
+- **Textos**: nenhum mudou; missão, dica `void_items` e changelog já diziam que o que você quebra volta.
+- **Verificação**: bytecode do FTB Ultimine 2101.1.15; jar compilado, só `VoidItems` mudou. Não visto no jogo; o log `[voiditem] first item from a group` mostra o caminho.
+- **Reverter**: pelo git e recompilar.
+
+#### 2026-12-30: estamina extra só no primeiro raio da barra (pedido do dono)
+
+- **Pedido**: as skills de estamina devem aparecer só como o primeiro raio demorando mais para ser gasto, sem a barra tomar espaço da GUI.
+- **Situação**: o ParCool já desenha sempre 10 raios; o bônus fazia todos renderem mais por igual.
+- **Decisão** (`pipinha_skybound`, `StaminaBarMixin` e `StaminaBarScale`): o raio da esquerda, o primeiro a ser gasto, guarda o bônus inteiro; os outros 9 valem sempre 200, um décimo da base. Muda só o desenho: total, gasto e recuperação são os mesmos. Vale também para os Stamina Vessels, que usam o mesmo atributo.
+- **Textos**: dica `shared_stamina`, skill de Criação, missão do Parkour e changelog diziam que a barra ficava maior.
+- **Verificação**: jar compilado e conta conferida fora do jogo. Não visto no jogo.
+- **Reverter**: tirar `StaminaBarMixin` do `pipinha_skybound.parcool.mixins.json` e recompilar.
+
+#### 2026-12-30: fumaça de fogueira no Laço Celeste (pedido do dono)
+
+- **Pedido**: a tela de quem cai é invadida e preenchida por fumaça de fogueira; em terceira pessoa, e para quem olha outro jogador, o personagem é consumido por ela.
+- **Decisão** (`pipinha_skybound`, pacote `skyloop.client`): só no cliente, sem pacote de rede. `SkyLoopSmoke` calcula a fumaça de cada jogador pela altura e pela velocidade; `ScreenSmoke` preenche a tela das bordas para o centro, embaixo do HUD; `BodySmoke` sobe pelo corpo, dos pés à cabeça, e não aparece na primeira pessoa do próprio jogador. Texturas `big_smoke_*`, as da fogueira do jogo.
+- **Tempo**: nas ilhas começa no Y 40, em queda livre sem nada embaixo, para ser vista antes do mar de fumaça cobrir quem cai; fica completa em `min_y - 56` (cerca de 3 s) e se abre em 2 s depois do teleporte. O corpo some antes da tela. Planando, só começa abaixo do mundo.
+- **Ligação**: `RESCUE_DEPTH` repete o `VOID_FALL_DEPTH` do `voidFall.js`. Mudou um, muda o outro e recompila.
+- **Particle Core**: ele faz o tick das partículas em outra thread, então a posição da fumaça do corpo sai na hora do desenho.
+- **Verificação**: jar compilado, só o pacote novo entrou; queda simulada e prévias da tela e do corpo feitas fora do jogo, com as texturas reais. Não visto no jogo; o log `[skyloop]` mostra quanto de fumaça havia em cada resgate.
+- **Reverter**: apagar o pacote `skyloop`, a dica e a linha do changelog, e recompilar.
+
+#### 2026-12-30: corda nova nasce com a tensão das que já estão na âncora
+
+- **Decisão** (`pipinha_skybound`, `RopeHelper.stretch` e `createRope` do `RopeStrandHolderBehaviorMixin`): o esticamento é o comprimento atual dividido pelo natural. A corda nova usa o da mais esticada entre todas as das duas pontas, encurtando o comprimento natural sobre a mesma distância. Sem outra corda, ou com todas frouxas, nada muda.
+- **Textos**: dica `rope_tension` e linha do changelog.
+- **Verificação**: lida no código. Não visto no jogo.
+- **Reverter**: em `createRope`, usar `distance` no lugar de `restLength`, e recompilar.
+
+#### 2026-12-30: roda do Curios marca a hotbar e troca o item que estiver no slot
+
+- **Marca** (`pipinha_curiosfix`, `HotbarMarks`): o slot ligado à roda usa a arte e a posição da marca que o Create dá aos itens da toolbox, sempre acesa, porque o slot do Curios nunca fica fora de alcance. A camada `pipinha_curiosfix:hotbar_marks` está no `additionalLayerIds` do `autohidehud-client.toml`, para sumir com a hotbar.
+- **Troca** (`HandLinks.take`): o slot selecionado não precisa mais estar vazio. Item comum que estava nele vai para o primeiro espaço livre, hotbar antes do resto; sem espaço, nada é trocado e a tela avisa. Item da roda que estava nele volta a ficar só no Curios, como já era.
+- **Textos**: dica `curio_wheel`.
+- **Verificação**: lida no código. Não visto no jogo; log `[CuriosFix/Wheel] moved`.
+- **Reverter**: tirar o registro de `HotbarMarks` e a camada do toml; a troca, pelo git em `HandLinks`; recompilar.
+
+#### 2026-12-30: agachar a bordo de contraption em movimento
+
+- **Causa**: o Sable testa se a pose cabe com o convés onde ele estava no começo do tick, mas o jogador já andou junto. O convés conta como obstáculo, nenhuma pose cabe e o jogo mantém a antiga: a câmera não desce.
+- **Decisão** (`pipinha_skybound`, `PoseRoom` e `PlayerPoseMixin`): só quando o Sable recusa a pose, uma segunda conta usa a posição certa do convés e ignora os 0,0625 bloco junto dos pés. Teto baixo continua impedindo.
+- **Textos**: nenhum, é correção de defeito.
+- **Verificação**: lida no código. Não visto no jogo; log `[PoseRoom]`.
+- **Reverter**: tirar `PlayerPoseMixin` do `pipinha_skybound.aboard.mixins.json` e recompilar.
+
+#### 2026-12-30: gancho não é recolhido com o paraglider aberto
+
+- **Causa**: a tecla de pulo mantém o paraglider aberto e também solta os ganchos, e segurada ela repete o clique.
+- **Decisão** (`pipinha_skybound`, `GlideHooks`): planando, as teclas de soltar todos e de recolher o gancho são ignoradas; lançar continua valendo. Tecla que vinha segurada só volta a contar depois de solta, mesmo que o voo já tenha acabado.
+- **Textos**: dica `glide_hook`.
+- **Verificação**: lida no código. Não visto no jogo; log `[glideHooks]`.
+- **Reverter**: tirar o registro de `GlideHooks` no `PipinhaSkybound` e recompilar.
+
+#### 2026-12-30: bolas de slime nos baús de loot
+
+- **Decisão** (`chestRulesLoot.js`, `slimeChance` 0,25 e `slimeBalls` 1 a 2): vale para todo baú de loot, cidades incluídas. Baú que já sorteou bola de slime não ganha outra.
+- **Textos**: dica `loot_slime`.
+- **Verificação**: lida no código. Não visto no jogo.
+- **Reverter**: `slimeChance` em 0.
+
+#### 2026-12-30: slab de terreno dropa a própria slab
+
+- **Causa**: no Terrain Slabs, a slab gerada pelo mundo só dropava a si mesma com Toque Suave.
+- **Decisão** (`kubejs/data/terrain_slabs/loot_table/blocks/`): as 50 loot tables do mod são trocadas por uma sem condição, com 2 itens na slab dupla. As de pedra (`terrain_*_slab`, como andesito e arenito) dão a slab vanilla correspondente quando ela existe.
+- **Textos**: dica `terrain_slabs`.
+- **Verificação**: os 50 arquivos batem com os do jar 3.1.2. Não visto no jogo. Ao atualizar o mod, conferir se entrou slab nova.
+- **Reverter**: apagar a pasta.
+
+#### 2026-12-30: animais grandes sobem escadas
+
+- **Causa**: o vanilla pede a área inteira do corpo livre na altura do nó. Quem tem mais de 1 bloco de largura nunca achava caminho em escada que sobe para leste ou para o sul.
+- **Decisão** (`pipinha_deerfix`, `StairRide`, `StairCells` e `WalkNodeEvaluatorMixin`): o nó também vale quando a frente do corpo já está sobre os próximos degraus. É para todo mob que anda, não só para pet; os estreitos já subiam. Muda só o caminho, e o corpo ainda precisa caber.
+- **Textos**: dica `animal_stairs`.
+- **Verificação**: lida no código. Não visto no jogo; log `[StairRide]`, uma vez por espécie.
+- **Reverter**: tirar `WalkNodeEvaluatorMixin` do `pipinha_deerfix.mixins.json` e recompilar.
+
+#### 2026-12-30: missão "Construção de barcos" sai, "Içar velas" fica
+
+- **Decisão**: "Construção de barcos" (`3BC6467B02D74FAC`, capítulo Transporte), que pedia um Pequeno Barco e falava dos biomas de oceano, foi removida com os textos; nenhuma missão dependia dela. "Içar velas" (`4513A91DA55E8069`, Capítulo II) continua, e a fala da Haruna diz que quase não há oceano entre as ilhas e que o barco é para os lagos maiores. O mod Small Ships não muda.
+- **Verificação**: id ausente de capítulos, textos e fontes. Não visto no jogo.
+- **Reverter**: voltar a missão no `transportation.snbt` e os textos pelo git.
+
+#### 2026-12-31: controle da terceira pessoa (Shoulder Surfing 5.3.1)
+
+- **Pedido**: em terceira pessoa ficava ruim de controlar, a ponto de atrapalhar o teste das animações.
+- **Causa**: a câmera é solta do corpo (`decoupled_camera`), e vários mods usam a direção do corpo como se fosse a da mira. A compat do Sable com o Shoulder Surfing mira classes que a 5.3 renomeou.
+- **Decisão**: a câmera continua solta, para dar para ver o personagem de frente, e cada caso é acertado (`pipinha_freelook`, pacotes `shoulder`, `mixin/ss`, `mixin/rehooked` e `mixin/parcool`):
+  - A pé e planando: `turning_speed_multiplier` de 0,25 para 0,6. O corpo vira em cerca de 3 ticks.
+  - ParCool: a escolha da tecla de lado usava o seno de um ângulo em graus.
+  - Gancho: disparar, soltar (Shift+C) e andar na corda com W/S viram o corpo para a mira antes.
+  - Montado: cavalo e parecidos seguem iguais. Porco, strider, ghast feliz, náutilos e canhão do Small Ships, guiados pelo olhar, prendem o corpo à câmera.
+  - Barco, carro, trem e assento: WASD não gira mais o corpo, e a câmera recebe o giro que o veículo dá ao jogador.
+  - Naves do Sable: a câmera gira com o convés, para no casco e converte a direção ao sentar e levantar; a mira não alcança entidade atrás do casco.
+- **Sable x Create**: em trem e contraption do Create a câmera gira junto com quem está sentado. De pé, o Create não gira o jogador nem em primeira pessoa, e desde 2026-12-31 a câmera para nos blocos dela (ver "tudo que valia só para contraption do Sable").
+- **Textos**: dica `third_person` e linha do menu inicial.
+- **Verificação**: compilado; pontos de injeção conferidos no bytecode dos jars instalados. Não visto no jogo; log `[shoulder]` a cada troca de veículo. Exige reiniciar o jogo.
+- **Reverter**: pelo git, recompilar `pipinha_freelook` e voltar `turning_speed_multiplier` a 0,25.
+
+#### 2026-12-31: ganchos do ReHooked prendem em contraption do Create (pedido do dono)
+- **Pedido**: o gancho não funcionava nas contraptions do Create; o que vale para as do Sable vale sempre para as do Create.
+- **Causa**: os blocos da contraption do Create ficam dentro de uma entidade, e o raio do ReHooked só procura bloco no mundo.
+- **Decisão** (`pipinha_skybound`, pacote `hook`: `CreateHit`, `CreateHooks`, `CreateRide`, `client/HookDraw`): o raio também procura nas contraptions carregadas e fica com o ponto mais próximo. O gancho guarda o id da entidade e o bloco local, e segue a posição e a rotação dela. Vale para qualquer `AbstractContraptionEntity`: trem, elevador, pistão, rolamento, carrinho, e também a montada em cima de uma nave do Sable.
+- **Jogador**: com todos os ganchos na mesma contraption, ele anda o que ela andou no tick, antes do puxão. Encostado nela, o Create já o leva para os lados, e o mod só cuida da altura. Ao pular para soltar, leva o embalo.
+- **Montar e desmontar**: pistão, elevador e rolamento só são contraption enquanto montados. O gancho preso no bloco passa para a contraption quando ela monta e volta para o bloco quando ela desmonta.
+- **Limite**: igual ao do Sable. Com ganchos em contraptions diferentes (dois vagões contam como duas), o jogador é puxado para o meio, sem ser carregado. Se a contraption descarrega ou atravessa portal, o gancho solta.
+- **Verificação**: build; os mixins aplicados às 5 classes do ReHooked com o Mixin 0.8.7 e verificador de bytecode; conta de carregar com as classes do Create, 400 ticks andando e girando, 0,03 bloco de desvio. Não visto no jogo; log `[createHook]` em cada etapa.
+- **Reverter**: no `VectorHelperMixin`, tirar a chamada de `CreateHooks.nearest` (devolver só `ShipHooks.toWorld(entity.level(), hit)`) e recompilar; o gancho volta a atravessar as contraptions do Create.
+
+#### 2026-12-31: tudo que valia só para contraption do Sable vale para as do Create (pedido do dono)
+- **Pedido**: o que se aplica às contraptions do Sable se aplica sempre às do Create.
+- **Base** (`pipinha_skybound`, pacote `hull`): `Hull` é o corpo que se move, `SableHull` ou `CreateHull`. Os blocos do Create ficam dentro de uma entidade, então cada contraption ganha um lugar só dela depois da borda do mundo (x a partir de 30,2 milhões), e `HullLevel` responde pelos blocos nesse lugar. `CreateDecks` diz quem está em cima, no que se bate e quem é levado. Código novo que olhe para contraption usa `Hull`, não `SubLevel`.
+- **ParCool**: todas as ações que olham bloco, inclusive o gancho do ParCool com o indicador e o esconder em bloco. O jogador recebe o `HullLevel` só durante a ação.
+- **Moradores**: abrem espaço, passeiam, visitam o ofício e a Haruna vai aos controles do trem. O jogo não acha caminho dentro da entidade, então `DeckWalk` procura e segue. Contraption parada há 5 s conta como terra firme (menos trem), senão o morador nunca sairia de um elevador.
+- **Chunks** (`CreateChunkLoader`): a contraption montada há mais de 5 s fica carregada, com a mesma área das do Sable (7x7 chunks) e a mesma opção `contraption_chunk_loader.enabled`. Custa memória por contraption isolada; as que ficam perto dividem os chunks.
+- **Casa** (`CreateAnchors`): `/sethome` e a casa do morador acompanham a contraption; quem usa `/home` espera no lugar até ela carregar.
+- **Também**: tick sem pulo para quem é levado, item que cai no vazio, fumaça do Laço Celeste, queda no vazio, claim automático, mapa grande, chão do paraglider e câmera da terceira pessoa.
+- **Não coube**: corda (guincho e conector são `create:non_movable` e a corda é física do Sable); tirolesa do ParCool presa na contraption (os ganchos perdem a corda ao montar); chamar de volta morador sumido cuja casa está na contraption (o bloco está guardado e não pode ser escrito); bloco de claim.
+- **Não precisa**: vácuo e líquidos no vazio (só excluem os chunks da nave, e o Create não tem), agachar (o Create não recusa a pose), rede sobrecarregada (não há rede girando dentro da contraption), Âncora Celeste (não tomba), trem no mapa e em chunk descarregado (o próprio Create faz).
+- **Verificação**: build; mixins do ParCool e o acesso ao campo do nível aplicados com o Mixin 0.8.7 e verificador de bytecode; conta de posição contra a do Create, 2000 casos, desvio de 0,001 bloco; testes dos scripts em `tools/pack_tools/js_harness`. Não visto no jogo; logs `[parcoolsable]`, `[npcsAboard]`, `[home]`, `[voidfall]` e `Create contraption`.
+- **Reverter**: pelo git, recompilar `pipinha_skybound`, `pipinha_curiosfix` e `pipinha_freelook`.

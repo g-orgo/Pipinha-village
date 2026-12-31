@@ -1,7 +1,7 @@
 #!/bin/sh
 # Builds pipinha_cityspacing-1.0.0.jar inside a detached JDK 21 container (no local JDK needed)
 # and copies it to the instance mods folder. Usage: sh build.sh
-# Compiles against the NeoForge, Minecraft client and SkillExpNotifier jars (mods/), so rebuild after updating them.
+# Compiles against the NeoForge, Minecraft client, Lost Cities and Moog's Structure Lib jars (mods/), so rebuild after updating them.
 set -eu
 
 MOD_NAME=pipinha_cityspacing
@@ -34,6 +34,9 @@ CP=$CP:/opt/libs/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240
 CP=$CP:/opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.jar
 CP=$CP:/opt/libs/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar
 CP=$CP:/mods/lostcities-1.21-8.4.6.jar
+CP=$CP:$(ls /mods/MoogsStructureLib-neoforge-*.jar | head -n 1)
+mkdir -p /src/out/lib && (cd /src/out/lib && jar xf /opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.jar META-INF/jarjar/mixinextras-neoforge-0.5.5.jar)
+CP=$CP:/src/out/lib/META-INF/jarjar/mixinextras-neoforge-0.5.5.jar
 CP=$CP:$(find /opt/libs -name "*.jar" | while read -r j; do jar tf "$j" >/dev/null 2>&1 && printf "%s:" "$j"; done)
 mkdir -p /src/out/classes
 javac -proc:none --release 21 -d /src/out/classes -cp "$CP" $(find src -name "*.java")

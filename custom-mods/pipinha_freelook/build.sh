@@ -1,7 +1,7 @@
 #!/bin/sh
 # Builds pipinha_freelook-1.0.0.jar inside a detached JDK 21 container (no local JDK needed)
 # and copies it to the instance mods folder. Usage: sh build.sh
-# Compiles against the NeoForge, Minecraft client, Shoulder Surfing, Freecam, ParCool and Create jars (mods/), so rebuild after updating them.
+# Compiles against the NeoForge, Minecraft client, Shoulder Surfing, Freecam, ParCool, Create, ReHooked and Sable jars (mods/), so rebuild after updating them.
 set -eu
 
 MOD_NAME=pipinha_freelook
@@ -35,12 +35,18 @@ CP=$CP:/opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.jar
 CP=$CP:/opt/libs/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar
 CP=$CP:/mods/ShoulderSurfing-NeoForge-1.21.1-5.3.1.jar
 CP=$CP:$(ls /mods/freecam-neoforge-*.jar | head -n 1):$(ls /mods/ParCool-1.21.1-*.jar | head -n 1):$(ls /mods/create-1.21.1-*.jar | head -n 1)
+CP=$CP:$(ls /mods/rehooked-*.jar | head -n 1):$(ls /mods/sable-neoforge-*.jar | head -n 1)
 CP=$CP:$(find /opt/libs -name "*.jar" | while read -r j; do jar tf "$j" >/dev/null 2>&1 && printf "%s:" "$j"; done)
 mkdir -p /src/out/lib && (cd /src/out/lib && jar xf /opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.jar META-INF/jarjar/mixinextras-neoforge-0.5.5.jar)
 CP=$CP:/src/out/lib/META-INF/jarjar/mixinextras-neoforge-0.5.5.jar
 # Freecam bundles Cloth Config, which its config classes extend.
 (cd /src/out/lib && jar xf $(ls /mods/freecam-neoforge-*.jar | head -n 1) META-INF/jars)
 CP=$CP:$(ls /src/out/lib/META-INF/jars/cloth-config-*.jar)
+# Sable bundles the library its poses come from.
+(cd /src/out/lib && jar xf $(ls /mods/sable-neoforge-*.jar | head -n 1) META-INF/jarjar)
+mkdir -p /src/out/create && (cd /src/out/create && jar xf $(ls /mods/create-1.21.1-*.jar | head -n 1) META-INF/jarjar)
+CP=$CP:$(ls /src/out/create/META-INF/jarjar/ponder-*.jar)
+CP=$CP:$(ls /src/out/lib/META-INF/jarjar/sable-companion-*.jar)
 mkdir -p /src/out/classes
 javac -proc:none --release 21 -d /src/out/classes -cp "$CP" $(find src -name "*.java")
 cp -r res/. /src/out/classes/

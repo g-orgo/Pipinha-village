@@ -6,10 +6,13 @@ license="All Rights Reserved"
 modId="pipinha_langfilter"
 version="1.0.0"
 displayName="Pipinha's Village Language Filter"
-description="Limits the language list to English (US) and Brazilian Portuguese."
+description="Limits the language list to English (US) and Brazilian Portuguese, and lets item searches match the English name too."
 
 [[mixins]]
 config="pipinha_langfilter.mixins.json"
+
+[[mixins]]
+config="pipinha_langfilter.search.mixins.json"
 
 [[dependencies.pipinha_langfilter]]
 modId="neoforge"

@@ -1,7 +1,7 @@
 package com.pipinha.skybound.npc;
 
 import com.mojang.logging.LogUtils;
-import dev.ryanhcode.sable.sublevel.SubLevel;
+import com.pipinha.skybound.hull.Hull;
 import java.util.Comparator;
 import java.util.EnumSet;
 import java.util.List;
@@ -29,7 +29,7 @@ final class HelmGoal extends AboardGoal {
 
     private final GiveWayGoal space;
     @Nullable
-    private SubLevel helmShip;
+    private Hull helmShip;
     private BlockPos helm = BlockPos.ZERO;
     private BlockPos spot = BlockPos.ZERO;
     private int nextSearchTick;
@@ -51,7 +51,7 @@ final class HelmGoal extends AboardGoal {
             return false;
         }
         this.nextSearchTick = this.mob.tickCount + SEARCH_INTERVAL_TICKS;
-        SubLevel ship = this.isHaruna() ? this.ship() : null;
+        Hull ship = this.isHaruna() ? this.ship() : null;
         return ship != null && this.findHelm(ship);
     }
 
@@ -59,7 +59,7 @@ final class HelmGoal extends AboardGoal {
         return HARUNA.equals(NpcsAboard.villagerId(this.mob));
     }
 
-    private boolean findHelm(SubLevel ship) {
+    private boolean findHelm(Hull ship) {
         Deck deck = new Deck(ship, this.mob);
         BlockPos cell = deck.cellOf(this.mob);
         List<BlockPos> helms = deck.helms();
@@ -111,7 +111,7 @@ final class HelmGoal extends AboardGoal {
 
     @Override
     public boolean canContinueToUse() {
-        return !this.lost && this.ship() != null && this.ship() == this.helmShip;
+        return !this.lost && this.helmShip != null && this.helmShip.equals(this.ship());
     }
 
     @Override
@@ -134,7 +134,7 @@ final class HelmGoal extends AboardGoal {
 
     @Override
     public void tick() {
-        SubLevel ship = this.helmShip;
+        Hull ship = this.helmShip;
         if (ship == null) {
             return;
         }
@@ -148,7 +148,7 @@ final class HelmGoal extends AboardGoal {
             this.lost = true;
             return;
         }
-        if (!this.mob.getNavigation().isDone()) {
+        if (!this.walk().isDone()) {
             this.hands = null;
             return;
         }

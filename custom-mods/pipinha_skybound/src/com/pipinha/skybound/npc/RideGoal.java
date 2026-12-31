@@ -1,7 +1,7 @@
 package com.pipinha.skybound.npc;
 
 import com.mojang.logging.LogUtils;
-import dev.ryanhcode.sable.sublevel.SubLevel;
+import com.pipinha.skybound.hull.Hull;
 import java.util.Comparator;
 import java.util.EnumSet;
 import java.util.List;
@@ -99,11 +99,12 @@ final class RideGoal extends AboardGoal {
         return false;
     }
 
-    /** Not where a player or a doorway would make her get off right away. */
+    /** Not where a doorway, or a player while aboard, would make her get off right away. */
     private boolean canGetOn(Deck deck, Horse candidate) {
         return this.canCarry(candidate) && !candidate.isBaby() && !candidate.isVehicle() && !candidate.isPassenger()
                 && !this.space.avoids(deck.cellOf(candidate)) && !deck.isDoorway(deck.cellOf(candidate))
-                && !this.space.isPlayerNear(deck, deck.toLocal(candidate.position()), GiveWayGoal.MOUNTED_SPACE);
+                && (this.ship() == null
+                || !this.space.isPlayerNear(deck, deck.toLocal(candidate.position()), GiveWayGoal.MOUNTED_SPACE));
     }
 
     /** A horse with her on its back neither swims nor runs away, so she leaves it free to do both. */
@@ -179,14 +180,14 @@ final class RideGoal extends AboardGoal {
         boolean arrived = deck.toLocal(this.mob.position()).distanceTo(station) <= NEAR;
         if (arrived && this.isBesideHorse(deck, station)) {
             // Her own path, before her navigation becomes the one of the horse.
-            this.mob.getNavigation().stop();
+            this.walk().stop();
             if (this.canGetOn(deck, this.horse) && this.mob.startRiding(this.horse)) {
                 RideGoal.holdStill(this.mob);
                 this.beginRide();
             } else {
                 this.lost = true;
             }
-        } else if (this.mob.getNavigation().isDone() && this.mob.tickCount >= this.nextWalkTick) {
+        } else if (this.walk().isDone() && this.mob.tickCount >= this.nextWalkTick) {
             // Not there yet, or the horse walked on.
             this.nextWalkTick = this.mob.tickCount + REWALK_TICKS;
             this.lost = !this.walkBeside(deck, this.horse);
@@ -197,12 +198,12 @@ final class RideGoal extends AboardGoal {
         return deck.toLocal(this.horse.position()).distanceTo(station) <= REACH;
     }
 
-    /** Also when another goal takes over, as when a player wants space: she always gets off first. */
+    /** Also when another goal takes over, as when a player aboard wants space: she always gets off first. */
     @Override
     public void stop() {
         super.stop();
         if (this.horse != null && this.mob.getVehicle() == this.horse) {
-            SubLevel ship = this.ship();
+            Hull ship = this.ship();
             this.mob.stopRiding();
             Deck deck = new Deck(ship, this.mob);
             if (!this.mob.isPassenger() && this.spot != null

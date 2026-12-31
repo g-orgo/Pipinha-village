@@ -3,8 +3,8 @@
 // feet -> curios:feet.
 // Real armor stays out: every vanilla piece (leather, chainmail, iron, gold, diamond, netherite,
 // turtle, copper from VanillaBackport) and the armor sets of other mods.
-// Curios does not read the item's armor attributes, so clothing in a Curios slot gives no
-// armor points; the LSO temperature values do count there (LSO reads Curios slots).
+// Clothing in a Curios slot gives the same attributes as in its armor slot (armor points, LSO
+// temperature and coat, attribute enchantments): pipinha_curiosfix, worn/WornAttributes.
 
 // Logs the tagged and skipped items to logs/kubejs/server.log on every tag load.
 const PIPINHA_CLOTHING_CURIOS_DEBUG = true;

@@ -8,13 +8,14 @@ and the entity tags they use), writes the tag of the mobs tamed by petting (cont
 "tame_by_petting", read by kubejs/startup_scripts/petTaming.js) and turns off the Redomesticate built-in
 item taming of those mobs, writes the Redomesticate command whitelist (every tameable mob of the
 guide minus content.json "command_exclude": an empty-hand click of the owner cycles follow, stay and
-wander), and sets the order of the chapters without a group (Welcome, Companions, Professions)
-and of the Tutorial group.
+wander), and sets the order of the chapters of the Tutorial and Guides groups.
 Chapter texts live only in content.json: an edit made straight in the lang files is lost on the next run.
 Run from anywhere: python3 -I tools/pack_tools/pet_guide/build_pet_guide.py
 Print fresh ids for new boxes: python3 -I tools/pack_tools/pet_guide/build_pet_guide.py --new-ids 4
 """
+import hashlib
 import json
+import math
 import random
 import re
 import sys
@@ -27,10 +28,11 @@ LOCALIZER = ROOT / "kubejs/assets/ftbquestlocalizer/lang"
 JS = ROOT / "kubejs/server_scripts/entities/petGuideQuests.js"
 TAMING_JS = ROOT / "kubejs/startup_scripts/petTaming.js"
 TRAITS_JS = ROOT / "kubejs/startup_scripts/petTraits.js"
-GROUP = "457DCF55318282CA"  # Tutorial
-TOP = ["welcome", "companheiros", "profissoes"]  # no group: listed above Tutorial
-ORDER = ["airship", "getting_started", "ii__building_up_the_farm", "iii__advanced_farming",
-         "iv__prismatic_farming", "ivi__mechanical_farming", "botania"]
+GROUP = "439B0423947443D3"  # Guides
+TUTORIAL = ["welcome", "getting_started", "ii__building_up_the_farm", "iii__advanced_farming",
+            "iv__prismatic_farming", "ivi__mechanical_farming", "botania"]
+GUIDES = ["valley_life", "transportation", "villagers", "tools", "armor_weapons__tools", "creatures",
+          "settings_interface", "companheiros", "profissoes"]
 COINS = {"crown": {"en": "Crowns", "pt": "Moedas de Ouro"},
          "ancient": {"en": "Ancient Coins", "pt": "Moedas Antigas"}}
 EGG_LINE = {"en": "Spawn egg: crafting table with &6{m}&r, 4 &6{c}&r, 3 Bone Blocks and an egg.",
@@ -47,6 +49,27 @@ REDOMESTICATE_BUILTIN = {
     "ocelot": {"entity": "minecraft:ocelot", "items": {"tag": "minecraft:cat_food"}},
     "rabbit": {"entity": "minecraft:rabbit", "items": {"item": "minecraft:hay_block"}},
 }
+
+
+# Plain lines between boxes that do not depend on each other. FTB only draws lines for
+# dependencies, and a dependency here would lock the box.
+LINK_TEXTURE = "society:textures/gui/quest_link.png"
+
+
+def link_images(filename, links):
+    """Chapter images, one per link [x1, y1, x2, y2], as an SNBT list."""
+    out = []
+    for x1, y1, x2, y2 in links:
+        key = "%s:%s,%s,%s,%s" % (filename, x1, y1, x2, y2)
+        iid = "%016X" % (int(hashlib.sha256(key.encode()).hexdigest()[:16], 16) >> 1)
+        # FTB scales image sizes by 1.5 and positions by 1.75, hence the 7/6.
+        length = math.hypot(x2 - x1, y2 - y1) * 7 / 6
+        angle = math.degrees(math.atan2(y2 - y1, x2 - x1))
+        out.append("\t\t{\n\t\t\talpha: 150\n\t\t\tcolor: 13411235\n\t\t\theight: 0.12d\n\t\t\tid: \"%s\"\n"
+                   "\t\t\timage: \"%s\"\n\t\t\trotation: %sd\n\t\t\twidth: %sd\n\t\t\tx: %sd\n\t\t\ty: %sd\n\t\t}"
+                   % (iid, LINK_TEXTURE, round(angle, 3), round(length, 3),
+                      round((x1 + x2) / 2, 3), round((y1 + y2) / 2, 3)))
+    return "[\n%s\n\t]" % "\n".join(out) if out else "[ ]"
 
 
 def other_ids(filename):
@@ -144,14 +167,16 @@ def build(content):
         if len(lines["en"]) != len(lines["pt"]):
             sys.exit("en/pt line count differs: " + mob["key"])
         add_quest(mob["id"], mob["task"], mob["title"], sub, lines, task_title)
-        quests.append("\t\t{\n\t\t\tid: \"%s\"\n\t\t\ttasks: [{\n\t\t\t\tid: \"%s\"\n"
+        size = "\t\t\tsize: %sd\n" % mob["size"] if "size" in mob else ""
+        quests.append("\t\t{\n\t\t\tid: \"%s\"\n%s\t\t\ttasks: [{\n\t\t\t\tid: \"%s\"\n"
                       "\t\t\t\titem: { count: 1, id: \"%s\" }\n\t\t\t\ttype: \"item\"\n\t\t\t}]\n"
-                      "\t\t\tx: %.1fd\n\t\t\ty: %.1fd\n\t\t}" % (mob["id"], mob["task"], mob["egg"], mob["x"], mob["y"]))
+                      "\t\t\tx: %sd\n\t\t\ty: %sd\n\t\t}" % (mob["id"], size, mob["task"], mob["egg"], mob["x"], mob["y"]))
 
     chapter = ("{\n\tautofocus_id: \"%s\"\n\tdefault_hide_dependency_lines: false\n\tdefault_quest_shape: \"\"\n"
-               "\tfilename: \"%s\"\n\tgroup: \"%s\"\n\ticon: {\n\t\tid: \"%s\"\n\t}\n\tid: \"%s\"\n\timages: [ ]\n"
+               "\tfilename: \"%s\"\n\tgroup: \"%s\"\n\ticon: {\n\t\tid: \"%s\"\n\t}\n\tid: \"%s\"\n\timages: %s\n"
                "\torder_index: 0\n\tquest_links: [ ]\n\tquests: [\n%s\n\t]\n}\n"
-               % (intro["id"], ch["filename"], "", ch["icon"], ch["id"], "\n".join(quests)))
+               % (intro["id"], ch["filename"], GROUP, ch["icon"], ch["id"], link_images(ch["filename"], content.get("links", [])),
+                  "\n".join(quests)))
     # Minecraft's I18n.get runs String.format on the text: a lone % shows "Format error".
     loc = {lang: {k: v.replace("%", "%%") for k, v in loc[lang].items()} for lang in loc}
     return chapter, snbt_lang, loc
@@ -328,7 +353,7 @@ def write_commands(content):
 
 def set_order():
     changed = []
-    for index, name in [*enumerate(TOP), *enumerate(ORDER)]:
+    for index, name in [*enumerate(TUTORIAL), *enumerate(GUIDES)]:
         path = QUESTS / "chapters" / (name + ".snbt")
         if not path.exists():
             continue

@@ -8,7 +8,41 @@
 		id: "sereneseasons:calendar"
 	}
 	id: "4B8E17C3F05A6D92"
-	images: [ ]
+	images: [
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "460E902D7E78AC4E"
+			image: "society:textures/gui/quest_link.png"
+			rotation: -90.0d
+			width: 2.333d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "5DE615AB989D6D3D"
+			image: "society:textures/gui/quest_link.png"
+			rotation: -90.0d
+			width: 2.333d
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "1A1E92EBB31211F3"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 0.0d
+			width: 2.333d
+			x: 3.25d
+			y: 0.5d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -26,12 +60,13 @@
 				}
 				type: "item"
 			}]
+			size: 1.5d
 			tasks: [{
 				id: "1751982CCE09E023"
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: -4.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["7A7B131D229E5279"]
@@ -62,8 +97,8 @@
 				id: "464C7A8C47E8791F"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: -4.0d
+			x: 2.25d
+			y: 0.5d
 		}
 		{
 			dependencies: ["73A85902CE35A43A"]
@@ -75,8 +110,8 @@
 				id: "36CB36D030D7F67B"
 				type: "checkmark"
 			}]
-			x: 5.0d
-			y: -4.0d
+			x: 4.25d
+			y: 0.5d
 		}
 		{
 			dependencies: ["472F40ECF199DD42"]
@@ -84,12 +119,13 @@
 				id: "refurbished_furniture:computer"
 			}
 			id: "18490F31FFAB134E"
+			size: 1.5d
 			tasks: [{
 				id: "7A3A17A854FF5FAB"
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: -1.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["18490F31FFAB134E"]
@@ -101,8 +137,8 @@
 				id: "252348AEE006A1CE"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: -1.5d
+			x: 2.25d
+			y: -4.0d
 		}
 		{
 			dependencies: ["63DFF7FEBC553219"]
@@ -114,8 +150,8 @@
 				id: "53CF1BDCF0F70286"
 				type: "checkmark"
 			}]
-			x: 5.0d
-			y: -1.5d
+			x: 4.25d
+			y: -4.0d
 		}
 		{
 			dependencies: ["1E5531421815CDB3"]
@@ -128,7 +164,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 1.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["429FEBEC239B975F"]
@@ -140,14 +176,15 @@
 				id: "7E1C15ECA8C21A8F"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: 1.0d
+			x: 0.0d
+			y: -1.5d
 		}
 		{
 			icon: {
 				id: "minecraft:lead"
 			}
 			id: "2C7A51E8D04B9F36"
+			size: 1.5d
 			tasks: [{
 				id: "19E4B7305FA86CD2"
 				type: "checkmark"
@@ -165,7 +202,7 @@
 				id: "3A60D9C8E715F24B"
 				type: "checkmark"
 			}]
-			x: 2.5d
+			x: 2.25d
 			y: 4.0d
 		}
 		{
@@ -178,8 +215,8 @@
 				id: "47B2E05D9C681FA3"
 				type: "checkmark"
 			}]
-			x: 5.0d
-			y: 3.0d
+			x: 4.25d
+			y: 3.25d
 		}
 		{
 			dependencies: ["5D83F6A21C70BE49"]
@@ -191,8 +228,8 @@
 				id: "72C5D41B8E03A69F"
 				type: "checkmark"
 			}]
-			x: 5.0d
-			y: 5.0d
+			x: 4.25d
+			y: 4.75d
 		}
 	]
 }

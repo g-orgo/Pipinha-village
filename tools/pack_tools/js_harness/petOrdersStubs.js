@@ -37,6 +37,7 @@ var PlayerEvents = { loggedIn: function () {}, tick: function () {} };
 var EntityEvents = { afterHurt: function (fn) { HURT = fn; } };
 var ServerEvents = { tick: function (fn) { TICKS.push(fn); } };
 var global = {
+  timed: function (name, fn) { return fn; },
   runtime: {},
   checkEntityTag: function (t, tag) { return tag === 'redomesticate:command_whitelist' && t.command !== null; },
 };

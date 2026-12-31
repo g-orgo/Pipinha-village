@@ -37,7 +37,7 @@
         "At &610 hearts&r it gives you a gift, only once.",
         "Companion spawn eggs are made at a crafting table: 4 coins, 3 Bone Blocks, 1 egg and a mineral of each animal.",
         "The boxes further down show the other animals you can tame. They do not give the 10 heart gift, but they grow with affection too: fighting, speed, armor, effects for you or finds. Each box says which.",
-        "Every animal of the valley can be tamed. Farm animals, dogs, cats and small critters are tamed by &6petting&r: right click with an empty hand, and once is enough. Mounts and big animals keep their own way, and the ones with no way of their own accept the treat shown in their box: each try uses one and works 1 time in 3. Tamed, it never despawns, follows you when you pick &6Follow&r on its wheel (hold Shift + right click) and takes a &6Collar Tag&r with pet enchantments. Each box tells what the animal is good for. Look at it, hold &6Shift&r and right click to open its wheel: follow, wander, stay still or attack target, with its health and affection hearts. The center is &6Whistle&r, and it calls the pet back to you. Attack target sends it at the mob in your crosshair; only pets that fight have it. Horses and their kin and the orchestra musicians do not take these orders. On valley companions, the first click of the day is the petting. While you ride, the animals that follow you wait out of sight and come back at your feet when you get off."
+        "Every animal of the valley can be tamed. Farm animals, dogs, cats and small critters are tamed by &6petting&r: right click with an empty hand, and once is enough. Mounts and big animals keep their own way, and the ones with no way of their own accept the treat shown in their box: each try uses one and works 1 time in 3. Tamed, it never despawns, follows you when you pick &6Follow&r on its wheel (hold Shift + right click) and takes a &6Collar Tag&r with pet enchantments. Each box tells what the animal is good for. Look at it, hold &6Shift&r and right click to open its wheel: follow, wander, stay still or attack target, with its health and affection hearts. The center is &6Whistle&r, and it calls the pet back to you. Attack target sends it at the mob in your crosshair, up to 15 blocks away; every pet with a wheel has it. Horses and their kin and the orchestra musicians do not take these orders. On valley companions, the first click of the day is the petting. While you ride, the animals that follow you wait out of sight and come back at your feet when you get off."
       ],
       "pt": [
         "Alguns animais do vale viram &6companheiros&r, e muitos outros podem ser domados ou virar amigos. Cada caixa deste capítulo apresenta um deles. Nada aqui dá recompensa: é só para você conhecer seus bichos.",
@@ -47,7 +47,7 @@
         "Aos &610 corações&r ele te dá um presente, uma vez só.",
         "Ovos de spawn de companheiro saem na bancada: 4 moedas, 3 Blocos de Osso, 1 ovo e um mineral próprio de cada animal.",
         "As caixas mais abaixo mostram os outros animais que dá para domar. Eles não dão o presente dos 10 corações, mas também crescem com o afeto: luta, velocidade, armadura, efeitos para você ou achados. A caixa de cada um diz o quê.",
-        "Todo animal do vale pode ser domado. Animais de fazenda, cães, gatos e bichos pequenos são domados com &6carinho&r: botão direito com a mão vazia, e uma vez basta. Montarias e bichos grandes mantêm o jeito próprio, e quem não tem jeito próprio aceita o petisco da caixa dele: cada tentativa gasta um e dá certo 1 vez em 3. Domado, ele não some do mundo, segue você quando você escolhe &6Seguir&r na roda dele (segure Shift + clique direito) e aceita a &6Etiqueta de Coleira&r com encantamentos de pet. Cada caixa diz para que serve o animal. Olhe para ele, segure &6Shift&r e clique com o botão direito para abrir a roda dele: seguir, passear, ficar parado ou atacar um alvo, com os corações de vida e de afeto à mostra. No centro fica &6Assobio&r, e ele volta para você. &6Atacar alvo&r manda o pet no mob selvagem da mira, a até 15 blocos; só pets de briga têm essa opção. Cavalos e parentes e os músicos da orquestra não aceitam essas ordens. Nos companheiros do vale, o primeiro clique do dia é o carinho. Enquanto você monta, os animais que te seguem esperam fora de vista e voltam aos seus pés quando você desce."
+        "Todo animal do vale pode ser domado. Animais de fazenda, cães, gatos e bichos pequenos são domados com &6carinho&r: botão direito com a mão vazia, e uma vez basta. Montarias e bichos grandes mantêm o jeito próprio, e quem não tem jeito próprio aceita o petisco da caixa dele: cada tentativa gasta um e dá certo 1 vez em 3. Domado, ele não some do mundo, segue você quando você escolhe &6Seguir&r na roda dele (segure Shift + clique direito) e aceita a &6Etiqueta de Coleira&r com encantamentos de pet. Cada caixa diz para que serve o animal. Olhe para ele, segure &6Shift&r e clique com o botão direito para abrir a roda dele: seguir, passear, ficar parado ou atacar um alvo, com os corações de vida e de afeto à mostra. No centro fica &6Assobio&r, e ele volta para você. &6Atacar alvo&r manda o pet no mob selvagem da mira, a até 15 blocos; todo pet que tem roda tem essa opção. Cavalos e parentes e os músicos da orquestra não aceitam essas ordens. Nos companheiros do vale, o primeiro clique do dia é o carinho. Enquanto você monta, os animais que te seguem esperam fora de vista e voltam aos seus pés quando você desce."
       ]
     }
   },
@@ -175,8 +175,8 @@
       "task": "080825C0158DA76A",
       "egg": "minecraft:wolf_spawn_egg",
       "mineral": "Thunder Egg",
-      "x": -3.0,
-      "y": -3.0,
+      "x": 0.88,
+      "y": -3.28,
       "title": {
         "en": "Wolf",
         "pt": "Lobo"
@@ -198,8 +198,8 @@
       "task": "56B4EAED5F38D089",
       "egg": "quark:shiba_spawn_egg",
       "mineral": "Hematite",
-      "x": -1.0,
-      "y": -3.0,
+      "x": 2.4,
+      "y": -2.4,
       "title": {
         "en": "Shiba",
         "pt": "Shiba"
@@ -221,8 +221,8 @@
       "task": "672022EC418D2C94",
       "egg": "quark:foxhound_spawn_egg",
       "mineral": "Tigerseye",
-      "x": 1.0,
-      "y": -3.0,
+      "x": 3.28,
+      "y": -0.88,
       "title": {
         "en": "Foxhound",
         "pt": "Foxhound"
@@ -244,8 +244,8 @@
       "task": "437608F91E0A91CD",
       "egg": "wildernature:dog_spawn_egg",
       "mineral": "Aquamarine",
-      "x": 3.0,
-      "y": -3.0,
+      "x": 3.28,
+      "y": 0.88,
       "title": {
         "en": "Dog",
         "pt": "Cachorro"
@@ -267,8 +267,8 @@
       "task": "08C64849A01323D0",
       "egg": "minecraft:horse_spawn_egg",
       "mineral": "Jagoite",
-      "x": -5.0,
-      "y": 0.0,
+      "x": 2.4,
+      "y": 2.4,
       "title": {
         "en": "Horse",
         "pt": "Cavalo"
@@ -290,8 +290,8 @@
       "task": "0F25E4708C4C6AEC",
       "egg": "minecraft:axolotl_spawn_egg",
       "mineral": "Pure Obsidian",
-      "x": -3.0,
-      "y": 0.0,
+      "x": 0.88,
+      "y": 3.28,
       "title": {
         "en": "Axolotl",
         "pt": "Axolote"
@@ -313,8 +313,8 @@
       "task": "13B213DDBA88638E",
       "egg": "minecraft:polar_bear_spawn_egg",
       "mineral": "Opal",
-      "x": 3.0,
-      "y": 0.0,
+      "x": -0.88,
+      "y": 3.28,
       "title": {
         "en": "Polar Bear",
         "pt": "Urso-polar"
@@ -337,8 +337,8 @@
       "egg": "buzzier_bees:grizzly_bear_spawn_egg",
       "mineral": "Beemonican Seal",
       "coin": "ancient",
-      "x": 5.0,
-      "y": 0.0,
+      "x": -2.4,
+      "y": 2.4,
       "title": {
         "en": "Grizzly Bear",
         "pt": "Urso-pardo"
@@ -360,8 +360,8 @@
       "task": "16AB52C7B5FC6D3F",
       "egg": "minecraft:cat_spawn_egg",
       "mineral": "Nekoite",
-      "x": -3.0,
-      "y": 3.0,
+      "x": -3.28,
+      "y": 0.88,
       "title": {
         "en": "Cat",
         "pt": "Gato"
@@ -383,8 +383,8 @@
       "task": "3ECD99D574367447",
       "egg": "wildernature:hedgehog_spawn_egg",
       "mineral": "Wheel Of Adaptation",
-      "x": -1.0,
-      "y": 3.0,
+      "x": -3.28,
+      "y": -0.88,
       "title": {
         "en": "Hedgehog",
         "pt": "Ouriço"
@@ -399,8 +399,8 @@
       },
       "entity": "wildernature:hedgehog",
       "trait": {
-        "en": "On the daily petting it may find 2 &6Mushrooms&r (5 hearts).",
-        "pt": "No carinho do dia pode achar 2 &6Cogumelos&r (5 corações)."
+        "en": "On the daily petting it may find 2 &6Mushrooms&r (2 hearts).",
+        "pt": "No carinho do dia pode achar 2 &6Cogumelos&r (2 corações)."
       }
     },
     {
@@ -410,8 +410,8 @@
       "task": "24E2557AEB410EDB",
       "egg": "minecraft:allay_spawn_egg",
       "mineral": "Celestine",
-      "x": 1.0,
-      "y": 3.0,
+      "x": -2.4,
+      "y": -2.4,
       "title": {
         "en": "Allay",
         "pt": "Allay"
@@ -435,8 +435,8 @@
       "egg": "crittersandcompanions:ferret_spawn_egg",
       "mineral": "Glitched VHS",
       "mineral_pt": "Fita VHS Corrompida",
-      "x": 3.0,
-      "y": 3.0,
+      "x": -0.88,
+      "y": -3.28,
       "title": {
         "en": "Ferret",
         "pt": "Furão"
@@ -474,8 +474,8 @@
       "task": "34E4DC56D46A01D7",
       "egg": "minecraft:parrot_spawn_egg",
       "complete": "tame",
-      "x": -6.0,
-      "y": 6.0,
+      "x": 7.5,
+      "y": 8.0,
       "title": {
         "en": "Parrot",
         "pt": "Papagaio"
@@ -504,8 +504,8 @@
       "task": "28FBD973F989B910",
       "egg": "minecraft:ocelot_spawn_egg",
       "complete": "tame",
-      "x": -4.0,
-      "y": 6.0,
+      "x": -10.5,
+      "y": 9.75,
       "title": {
         "en": "Ocelot",
         "pt": "Jaguatirica"
@@ -537,8 +537,8 @@
       "task": "5EA7584019181379",
       "egg": "minecraft:fox_spawn_egg",
       "complete": "tame",
-      "x": -2.0,
-      "y": 6.0,
+      "x": 2.5,
+      "y": 10.75,
       "title": {
         "en": "Fox",
         "pt": "Raposa"
@@ -559,9 +559,10 @@
       },
       "perk": "hunter",
       "trait": {
-        "en": "On the daily petting it may find &6Sweet Berries&r (5 hearts), &6Rabbit Hide&r (7) and a &6Rabbit's Foot&r (10).",
-        "pt": "No carinho do dia pode achar &6Bagas Doces&r (5 corações), &6Pele de Coelho&r (7) e &6Pé de Coelho&r (10)."
-      }
+        "en": "On the daily petting it may find &6Sweet Berries&r (2 hearts), &6Rabbit Hide&r (7) and a &6Rabbit's Foot&r (10).",
+        "pt": "No carinho do dia pode achar &6Bagas Doces&r (2 corações), &6Pele de Coelho&r (7) e &6Pé de Coelho&r (10)."
+      },
+      "size": 1.5
     },
     {
       "key": "donkey",
@@ -570,8 +571,8 @@
       "task": "51C6A6DE7CD812A2",
       "egg": "minecraft:donkey_spawn_egg",
       "complete": "tame",
-      "x": 0.0,
-      "y": 6.0,
+      "x": -7.5,
+      "y": 11.75,
       "title": {
         "en": "Donkey",
         "pt": "Burro"
@@ -599,8 +600,8 @@
       "task": "250EC043570CBC86",
       "egg": "minecraft:mule_spawn_egg",
       "complete": "tame",
-      "x": 2.0,
-      "y": 6.0,
+      "x": -9.0,
+      "y": 9.75,
       "title": {
         "en": "Mule",
         "pt": "Mula"
@@ -631,8 +632,8 @@
       "task": "32F9CF6A6A50F2C4",
       "egg": "minecraft:llama_spawn_egg",
       "complete": "tame",
-      "x": 4.0,
-      "y": 6.0,
+      "x": -7.5,
+      "y": 9.75,
       "title": {
         "en": "Llama",
         "pt": "Lhama"
@@ -663,8 +664,8 @@
       "task": "523C821C6D960B52",
       "egg": "minecraft:camel_spawn_egg",
       "complete": "interact",
-      "x": 6.0,
-      "y": 6.0,
+      "x": -6.0,
+      "y": 11.75,
       "title": {
         "en": "Camel",
         "pt": "Camelo"
@@ -695,8 +696,8 @@
       "task": "341388578F373084",
       "egg": "minecraft:nautilus_spawn_egg",
       "complete": "tame",
-      "x": -6.0,
-      "y": 8.0,
+      "x": -7.5,
+      "y": 13.5,
       "title": {
         "en": "Nautilus",
         "pt": "Náutilo"
@@ -724,8 +725,8 @@
       "task": "513A0E5588A8A2D2",
       "egg": "minecraft:happy_ghast_spawn_egg",
       "complete": "interact",
-      "x": -4.0,
-      "y": 8.0,
+      "x": 2.5,
+      "y": 18.25,
       "title": {
         "en": "Happy Ghast",
         "pt": "Ghast Feliz"
@@ -745,7 +746,8 @@
         ]
       },
       "perk": "nimble",
-      "aura": "minecraft:slow_falling"
+      "aura": "minecraft:slow_falling",
+      "size": 1.5
     },
     {
       "key": "scorpion",
@@ -754,8 +756,8 @@
       "task": "2D8ECD6CCAB676D8",
       "egg": "wildernature:scorpion_spawn_egg",
       "complete": "interact",
-      "x": -2.0,
-      "y": 8.0,
+      "x": 9.0,
+      "y": 18.25,
       "title": {
         "en": "Scorpion",
         "pt": "Escorpião"
@@ -783,7 +785,7 @@
       "task": "42E346D1A01B50C6",
       "egg": "untitledduckmod:duck_spawn_egg",
       "complete": "tame",
-      "x": 0.0,
+      "x": 4.5,
       "y": 8.0,
       "title": {
         "en": "Duck",
@@ -812,8 +814,8 @@
       "task": "4A2766AB14B4AD74",
       "egg": "untitledduckmod:goose_spawn_egg",
       "complete": "tame",
-      "x": 2.0,
-      "y": 8.0,
+      "x": 6.0,
+      "y": 6.0,
       "title": {
         "en": "Goose",
         "pt": "Ganso"
@@ -841,8 +843,8 @@
       "task": "1076ABE7E69D66A2",
       "egg": "windswept:frostbiter_spawn_egg",
       "complete": "tame",
-      "x": 4.0,
-      "y": 8.0,
+      "x": 6.0,
+      "y": 19.25,
       "title": {
         "en": "Frostbiter",
         "pt": "Mordigelo"
@@ -870,8 +872,8 @@
       "task": "51570D407CA751F2",
       "egg": "crittersandcompanions:red_panda_spawn_egg",
       "complete": "tame",
-      "x": 6.0,
-      "y": 8.0,
+      "x": 10.5,
+      "y": 9.75,
       "title": {
         "en": "Red Panda",
         "pt": "Panda-vermelho"
@@ -899,8 +901,8 @@
       "task": "572466EA00B9ACB5",
       "egg": "crittersandcompanions:shima_enaga_spawn_egg",
       "complete": "tame",
-      "x": -6.0,
-      "y": 10.0,
+      "x": 7.5,
+      "y": 6.0,
       "title": {
         "en": "Shima Enaga",
         "pt": "Shima Enaga"
@@ -928,8 +930,8 @@
       "task": "351B8A7F19901057",
       "egg": "crittersandcompanions:ladybug_spawn_egg",
       "complete": "tame",
-      "x": -4.0,
-      "y": 10.0,
+      "x": -4.5,
+      "y": 17.25,
       "title": {
         "en": "Ladybug",
         "pt": "Joaninha"
@@ -958,8 +960,8 @@
       "task": "65365857DD546D90",
       "egg": "crittersandcompanions:roly_poly_spawn_egg",
       "complete": "tame",
-      "x": -2.0,
-      "y": 10.0,
+      "x": -4.5,
+      "y": 19.25,
       "title": {
         "en": "Roly-Poly",
         "pt": "Tatuzinho"
@@ -988,8 +990,8 @@
       "task": "4BB0A3BD7BC2221D",
       "egg": "crittersandcompanions:snail_spawn_egg",
       "complete": "tame",
-      "x": 0.0,
-      "y": 10.0,
+      "x": 9.0,
+      "y": 13.5,
       "title": {
         "en": "Snail",
         "pt": "Caracol"
@@ -1018,8 +1020,8 @@
       "task": "2FEDC30FD4263936",
       "egg": "crittersandcompanions:stag_beetle_spawn_egg",
       "complete": "tame",
-      "x": 2.0,
-      "y": 10.0,
+      "x": -6.0,
+      "y": 17.25,
       "title": {
         "en": "Stag Beetle",
         "pt": "Besouro-veado"
@@ -1047,8 +1049,8 @@
       "task": "5BF801D7DFAE1520",
       "egg": "crittersandcompanions:stick_bug_spawn_egg",
       "complete": "tame",
-      "x": 4.0,
-      "y": 10.0,
+      "x": -6.0,
+      "y": 19.25,
       "title": {
         "en": "Stick Bug",
         "pt": "Bicho-pau"
@@ -1069,8 +1071,8 @@
       },
       "perk": "nimble",
       "trait": {
-        "en": "On the daily petting it may find &6Sticks&r (5 hearts) and &6Apples&r (8).",
-        "pt": "No carinho do dia pode achar &6Gravetos&r (5 corações) e &6Maçãs&r (8)."
+        "en": "On the daily petting it may find &6Sticks&r (2 hearts) and &6Apples&r (8).",
+        "pt": "No carinho do dia pode achar &6Gravetos&r (2 corações) e &6Maçãs&r (8)."
       }
     },
     {
@@ -1080,8 +1082,8 @@
       "task": "4C50BE92C855F164",
       "egg": "crittersandcompanions:weevil_spawn_egg",
       "complete": "tame",
-      "x": 6.0,
-      "y": 10.0,
+      "x": -7.5,
+      "y": 17.25,
       "title": {
         "en": "Acorn Weevil",
         "pt": "Gorgulho"
@@ -1110,8 +1112,8 @@
       "task": "6EE86CB35C6B8C4A",
       "egg": "faunaandorchestra:penguin_spawn_egg",
       "complete": "tame",
-      "x": -6.0,
-      "y": 12.0,
+      "x": 10.5,
+      "y": 6.0,
       "title": {
         "en": "Penguin",
         "pt": "Pinguim"
@@ -1140,8 +1142,8 @@
       "task": "28CD40B81CCA4A4C",
       "egg": "faunaandorchestra:mantis_spawn_egg",
       "complete": "tame",
-      "x": -4.0,
-      "y": 12.0,
+      "x": -9.0,
+      "y": 17.25,
       "title": {
         "en": "Mantis",
         "pt": "Louva-a-deus"
@@ -1170,8 +1172,8 @@
       "task": "306C7B752049E2FE",
       "egg": "faunaandorchestra:macaw_spawn_egg",
       "complete": "tame",
-      "x": -2.0,
-      "y": 12.0,
+      "x": 9.0,
+      "y": 6.0,
       "title": {
         "en": "Macaw",
         "pt": "Arara"
@@ -1200,8 +1202,8 @@
       "task": "5F7D9497A2F74964",
       "egg": "faunaandorchestra:beaver_spawn_egg",
       "complete": "tame",
-      "x": 0.0,
-      "y": 12.0,
+      "x": 12.0,
+      "y": 9.75,
       "title": {
         "en": "Beaver",
         "pt": "Castor"
@@ -1230,8 +1232,8 @@
       "task": "33DE977FEF5C92E8",
       "egg": "faunaandorchestra:sea_lion_spawn_egg",
       "complete": "tame",
-      "x": 2.0,
-      "y": 12.0,
+      "x": -4.5,
+      "y": 13.5,
       "title": {
         "en": "Sea Lion",
         "pt": "Leão-marinho"
@@ -1260,8 +1262,8 @@
       "task": "65CC0ACC5ECEFDB6",
       "egg": "faunaandorchestra:lemur_spawn_egg",
       "complete": "tame",
-      "x": 4.0,
-      "y": 12.0,
+      "x": -9.0,
+      "y": 11.75,
       "title": {
         "en": "Lemur",
         "pt": "Lêmure"
@@ -1290,8 +1292,8 @@
       "task": "3046CC12EDE4AD7D",
       "egg": "faunaandorchestra:red_panda_spawn_egg",
       "complete": "tame",
-      "x": 6.0,
-      "y": 12.0,
+      "x": 10.5,
+      "y": 11.75,
       "title": {
         "en": "Musician Red Panda",
         "pt": "Panda-vermelho Músico"
@@ -1320,8 +1322,8 @@
       "task": "6034B5C12008A2D4",
       "egg": "faunaandorchestra:madame_butterfly_spawn_egg",
       "complete": "tame",
-      "x": -1.0,
-      "y": 14.0,
+      "x": -12.0,
+      "y": 19.25,
       "title": {
         "en": "Madame Butterfly",
         "pt": "Madame Borboleta"
@@ -1350,8 +1352,8 @@
       "task": "4225BDFC4424367F",
       "egg": "faunaandorchestra:quirky_frog_spawn_egg",
       "complete": "tame",
-      "x": 1.0,
-      "y": 14.0,
+      "x": 7.5,
+      "y": 15.5,
       "title": {
         "en": "Quirky Frog",
         "pt": "Sapo Excêntrico"
@@ -1380,8 +1382,8 @@
       "task": "38AA8611BD6AD5A7",
       "egg": "minecraft:rabbit_spawn_egg",
       "complete": "tame",
-      "x": -6.0,
-      "y": 16.0,
+      "x": 6.0,
+      "y": 11.75,
       "title": {
         "en": "Rabbit",
         "pt": "Coelho"
@@ -1409,8 +1411,8 @@
       "task": "01764A0C4A16AA09",
       "egg": "minecraft:frog_spawn_egg",
       "complete": "tame",
-      "x": -4.0,
-      "y": 16.0,
+      "x": 7.5,
+      "y": 13.5,
       "title": {
         "en": "Frog",
         "pt": "Sapo"
@@ -1438,8 +1440,8 @@
       "task": "54DE786E3967477F",
       "egg": "hearthandharvest:crow_spawn_egg",
       "complete": "tame",
-      "x": -2.0,
-      "y": 16.0,
+      "x": 6.0,
+      "y": 8.0,
       "title": {
         "en": "Crow",
         "pt": "Corvo"
@@ -1460,8 +1462,8 @@
       },
       "perk": "nimble",
       "trait": {
-        "en": "On the daily petting it may find shiny things: &6Gold Nuggets&r (5 hearts, more at 8) and an &6Emerald&r (10).",
-        "pt": "No carinho do dia pode achar coisas brilhantes: &6Pepitas de Ouro&r (5 corações, mais aos 8) e uma &6Esmeralda&r (10)."
+        "en": "On the daily petting it may find shiny things: &6Gold Nuggets&r (2 hearts, more at 8) and an &6Emerald&r (10).",
+        "pt": "No carinho do dia pode achar coisas brilhantes: &6Pepitas de Ouro&r (2 corações, mais aos 8) e uma &6Esmeralda&r (10)."
       }
     },
     {
@@ -1471,8 +1473,8 @@
       "task": "666127F39813F434",
       "egg": "minecraft:cow_spawn_egg",
       "complete": "tame",
-      "x": 0.0,
-      "y": 16.0,
+      "x": -2.5,
+      "y": 7.0,
       "title": {
         "en": "Cow",
         "pt": "Vaca"
@@ -1493,9 +1495,10 @@
       },
       "perk": "farm",
       "trait": {
-        "en": "On the daily petting it may find &6Fertilizer&r (4 hearts, more at 8).",
-        "pt": "No carinho do dia pode achar &6Fertilizante&r (4 corações, mais aos 8)."
-      }
+        "en": "On the daily petting it may find &6Fertilizer&r (1 heart, more at 8).",
+        "pt": "No carinho do dia pode achar &6Fertilizante&r (1 coração, mais aos 8)."
+      },
+      "size": 1.5
     },
     {
       "key": "mooshroom",
@@ -1504,8 +1507,8 @@
       "task": "39A5EC9878EF9488",
       "egg": "minecraft:mooshroom_spawn_egg",
       "complete": "tame",
-      "x": 2.0,
-      "y": 16.0,
+      "x": -4.5,
+      "y": 6.0,
       "title": {
         "en": "Mooshroom",
         "pt": "Mooshroom"
@@ -1533,8 +1536,8 @@
       "task": "35694E1749DE5DAD",
       "egg": "minecraft:pig_spawn_egg",
       "complete": "tame",
-      "x": 4.0,
-      "y": 16.0,
+      "x": -6.0,
+      "y": 6.0,
       "title": {
         "en": "Pig",
         "pt": "Porco"
@@ -1562,8 +1565,8 @@
       "task": "596BAD06E03E4BC3",
       "egg": "minecraft:sheep_spawn_egg",
       "complete": "tame",
-      "x": 6.0,
-      "y": 16.0,
+      "x": -7.5,
+      "y": 6.0,
       "title": {
         "en": "Sheep",
         "pt": "Ovelha"
@@ -1591,8 +1594,8 @@
       "task": "73708565855E5C9C",
       "egg": "minecraft:chicken_spawn_egg",
       "complete": "tame",
-      "x": -6.0,
-      "y": 18.0,
+      "x": 2.5,
+      "y": 7.0,
       "title": {
         "en": "Chicken",
         "pt": "Galinha"
@@ -1611,7 +1614,8 @@
           "Bota ovos e, com afeição, &6Ovos Grandes&r."
         ]
       },
-      "perk": "farm"
+      "perk": "farm",
+      "size": 1.5
     },
     {
       "key": "goat",
@@ -1620,8 +1624,8 @@
       "task": "0A0D86F791F13DD9",
       "egg": "minecraft:goat_spawn_egg",
       "complete": "tame",
-      "x": -4.0,
-      "y": 18.0,
+      "x": -9.0,
+      "y": 6.0,
       "title": {
         "en": "Goat",
         "pt": "Cabra"
@@ -1642,8 +1646,8 @@
       },
       "perk": "farm",
       "trait": {
-        "en": "On the daily petting it may find &6Amethyst Shards&r in the rocks (5 hearts, more at 9).",
-        "pt": "No carinho do dia pode achar &6Fragmentos de Ametista&r nas pedras (5 corações, mais aos 9)."
+        "en": "On the daily petting it may find &6Amethyst Shards&r in the rocks (2 hearts, more at 9).",
+        "pt": "No carinho do dia pode achar &6Fragmentos de Ametista&r nas pedras (2 corações, mais aos 9)."
       }
     },
     {
@@ -1653,8 +1657,8 @@
       "task": "7BD0C730204A4D8B",
       "egg": "minecraft:bat_spawn_egg",
       "complete": "tame",
-      "x": -2.0,
-      "y": 18.0,
+      "x": 7.5,
+      "y": 19.25,
       "title": {
         "en": "Bat",
         "pt": "Morcego"
@@ -1682,8 +1686,8 @@
       "task": "3B628E59CFB9E42A",
       "egg": "minecraft:bee_spawn_egg",
       "complete": "tame",
-      "x": 0.0,
-      "y": 18.0,
+      "x": -2.5,
+      "y": 18.25,
       "title": {
         "en": "Bee",
         "pt": "Abelha"
@@ -1704,9 +1708,10 @@
       },
       "perk": "nimble",
       "trait": {
-        "en": "On the daily petting it may give &6Honeycomb&r (5 hearts) and a &6Honey Bottle&r (8).",
-        "pt": "No carinho do dia pode dar &6Favo de Mel&r (5 corações) e &6Frasco de Mel&r (8)."
-      }
+        "en": "On the daily petting it may give &6Honeycomb&r (2 hearts) and a &6Honey Bottle&r (8).",
+        "pt": "No carinho do dia pode dar &6Favo de Mel&r (2 corações) e &6Frasco de Mel&r (8)."
+      },
+      "size": 1.5
     },
     {
       "key": "turtle",
@@ -1715,8 +1720,8 @@
       "task": "2889D5C66659E990",
       "egg": "minecraft:turtle_spawn_egg",
       "complete": "tame",
-      "x": 2.0,
-      "y": 18.0,
+      "x": 2.5,
+      "y": 14.5,
       "title": {
         "en": "Turtle",
         "pt": "Tartaruga"
@@ -1735,7 +1740,8 @@
           "Com afeição, traz &6Ovo de Tartaruga&r e &6Asa de Libélula&r. O filhote solta &6Escama de Tartaruga&r ao crescer."
         ]
       },
-      "perk": "farm"
+      "perk": "farm",
+      "size": 1.5
     },
     {
       "key": "panda",
@@ -1744,8 +1750,8 @@
       "task": "7422D7F5EA0E9FEB",
       "egg": "minecraft:panda_spawn_egg",
       "complete": "tame",
-      "x": 4.0,
-      "y": 18.0,
+      "x": 9.0,
+      "y": 11.75,
       "title": {
         "en": "Panda",
         "pt": "Panda"
@@ -1773,8 +1779,8 @@
       "task": "1043636F187E9B99",
       "egg": "minecraft:dolphin_spawn_egg",
       "complete": "tame",
-      "x": 6.0,
-      "y": 18.0,
+      "x": -2.5,
+      "y": 14.5,
       "title": {
         "en": "Dolphin",
         "pt": "Golfinho"
@@ -1794,7 +1800,8 @@
         ]
       },
       "perk": "nimble",
-      "aura": "minecraft:dolphins_grace"
+      "aura": "minecraft:dolphins_grace",
+      "size": 1.5
     },
     {
       "key": "squid",
@@ -1804,7 +1811,7 @@
       "egg": "minecraft:squid_spawn_egg",
       "complete": "tame",
       "x": -6.0,
-      "y": 20.0,
+      "y": 13.5,
       "title": {
         "en": "Squid",
         "pt": "Lula"
@@ -1832,8 +1839,8 @@
       "task": "5CD3713E06F362AE",
       "egg": "minecraft:glow_squid_spawn_egg",
       "complete": "tame",
-      "x": -4.0,
-      "y": 20.0,
+      "x": -6.0,
+      "y": 15.5,
       "title": {
         "en": "Glow Squid",
         "pt": "Lula-Brilhante"
@@ -1861,8 +1868,8 @@
       "task": "03DFF3AA1986627A",
       "egg": "minecraft:armadillo_spawn_egg",
       "complete": "tame",
-      "x": -2.0,
-      "y": 20.0,
+      "x": -10.5,
+      "y": 11.75,
       "title": {
         "en": "Armadillo",
         "pt": "Tatu"
@@ -1883,8 +1890,8 @@
       },
       "perk": "shell",
       "trait": {
-        "en": "On the daily petting it may drop 1 &6Armadillo Scute&r (5 hearts) and 2 more (9).",
-        "pt": "No carinho do dia pode soltar 1 &6Escama de Tatu&r (5 corações) e mais 2 (9)."
+        "en": "On the daily petting it may drop 1 &6Armadillo Scute&r (2 hearts) and 2 more (9).",
+        "pt": "No carinho do dia pode soltar 1 &6Escama de Tatu&r (2 corações) e mais 2 (9)."
       }
     },
     {
@@ -1894,8 +1901,8 @@
       "task": "320F2572F436F7C8",
       "egg": "minecraft:sniffer_spawn_egg",
       "complete": "tame",
-      "x": 0.0,
-      "y": 20.0,
+      "x": 4.5,
+      "y": 17.25,
       "title": {
         "en": "Sniffer",
         "pt": "Farejador"
@@ -1923,8 +1930,8 @@
       "task": "0DF2CB0BD30E9DBF",
       "egg": "minecraft:strider_spawn_egg",
       "complete": "tame",
-      "x": 2.0,
-      "y": 20.0,
+      "x": 6.0,
+      "y": 17.25,
       "title": {
         "en": "Strider",
         "pt": "Marchador"
@@ -1953,8 +1960,8 @@
       "task": "26B47F6A1DE1758F",
       "egg": "buzzier_bees:moobloom_spawn_egg",
       "complete": "tame",
-      "x": 4.0,
-      "y": 20.0,
+      "x": -4.5,
+      "y": 8.0,
       "title": {
         "en": "Moobloom",
         "pt": "Florivaca"
@@ -1982,8 +1989,8 @@
       "task": "0865DA6C56727C7B",
       "egg": "snowpig:snow_pig_spawn_egg",
       "complete": "tame",
-      "x": 6.0,
-      "y": 20.0,
+      "x": -6.0,
+      "y": 8.0,
       "title": {
         "en": "Snow Pig",
         "pt": "Porco da Neve"
@@ -2011,8 +2018,8 @@
       "task": "56AF7ED026CBCED7",
       "egg": "meadow:water_buffalo_spawn_egg",
       "complete": "tame",
-      "x": -6.0,
-      "y": 22.0,
+      "x": -9.0,
+      "y": 8.0,
       "title": {
         "en": "Water Buffalo",
         "pt": "Búfalo-d'água"
@@ -2033,8 +2040,8 @@
       },
       "perk": "farm",
       "trait": {
-        "en": "On the daily petting it may find &6Alpine Salt&r (4 hearts, more at 8).",
-        "pt": "No carinho do dia pode achar &6Sal Alpino&r (4 corações, mais aos 8)."
+        "en": "On the daily petting it may find &6Alpine Salt&r (1 heart, more at 8).",
+        "pt": "No carinho do dia pode achar &6Sal Alpino&r (1 coração, mais aos 8)."
       }
     },
     {
@@ -2044,8 +2051,8 @@
       "task": "1157ED5E7B4D1826",
       "egg": "meadow:wooly_cow_spawn_egg",
       "complete": "tame",
-      "x": -4.0,
-      "y": 22.0,
+      "x": -10.5,
+      "y": 6.0,
       "title": {
         "en": "Highland Cattle",
         "pt": "Iaque"
@@ -2071,8 +2078,8 @@
       ],
       "perk": "farm",
       "trait": {
-        "en": "On the daily petting it may find &6Fine Wool&r (4 hearts).",
-        "pt": "No carinho do dia pode achar &6Lã Fina&r (4 corações)."
+        "en": "On the daily petting it may find &6Fine Wool&r (1 heart).",
+        "pt": "No carinho do dia pode achar &6Lã Fina&r (1 coração)."
       }
     },
     {
@@ -2082,8 +2089,8 @@
       "task": "42B70412111E6D83",
       "egg": "etcetera:chapple_spawn_egg",
       "complete": "tame",
-      "x": -2.0,
-      "y": 22.0,
+      "x": 7.5,
+      "y": 17.25,
       "title": {
         "en": "Chapple",
         "pt": "Brahmaçã"
@@ -2104,8 +2111,8 @@
       },
       "perk": "farm",
       "trait": {
-        "en": "On the daily petting it may find &6Apples&r (3 hearts) and a &6Golden Apple&r (9).",
-        "pt": "No carinho do dia pode achar &6Maçãs&r (3 corações) e uma &6Maçã Dourada&r (9)."
+        "en": "On the daily petting it may find &6Apples&r (1 heart) and a &6Golden Apple&r (9).",
+        "pt": "No carinho do dia pode achar &6Maçãs&r (1 coração) e uma &6Maçã Dourada&r (9)."
       }
     },
     {
@@ -2115,8 +2122,8 @@
       "task": "5FE1E559BFC9ADFD",
       "egg": "wildernature:bison_spawn_egg",
       "complete": "tame",
-      "x": 0.0,
-      "y": 22.0,
+      "x": -10.5,
+      "y": 8.0,
       "title": {
         "en": "Bison",
         "pt": "Bisão"
@@ -2137,8 +2144,8 @@
       },
       "perk": "heavy",
       "trait": {
-        "en": "On the daily petting it may find &6Fine Wool&r (5 hearts) and &6Leather&r (7).",
-        "pt": "No carinho do dia pode achar &6Lã Fina&r (5 corações) e &6Couro&r (7)."
+        "en": "On the daily petting it may find &6Fine Wool&r (2 hearts) and &6Leather&r (7).",
+        "pt": "No carinho do dia pode achar &6Lã Fina&r (2 corações) e &6Couro&r (7)."
       }
     },
     {
@@ -2148,8 +2155,8 @@
       "task": "47558A02E6443C38",
       "egg": "wildernature:minisheep_spawn_egg",
       "complete": "tame",
-      "x": 2.0,
-      "y": 22.0,
+      "x": -7.5,
+      "y": 8.0,
       "title": {
         "en": "Minisheep",
         "pt": "Mini Ovelha"
@@ -2177,8 +2184,8 @@
       "task": "088A56CEDB7A7AD4",
       "egg": "wildernature:deer_spawn_egg",
       "complete": "tame",
-      "x": 4.0,
-      "y": 22.0,
+      "x": 7.5,
+      "y": 9.75,
       "title": {
         "en": "Deer",
         "pt": "Cervo"
@@ -2206,8 +2213,8 @@
       "task": "6A1E4C5B9615DD9F",
       "egg": "wildernature:cassowary_spawn_egg",
       "complete": "tame",
-      "x": 6.0,
-      "y": 22.0,
+      "x": 9.0,
+      "y": 8.0,
       "title": {
         "en": "Cassowary",
         "pt": "Casuar"
@@ -2235,8 +2242,8 @@
       "task": "364332D2FBD73CDA",
       "egg": "wildernature:beaver_spawn_egg",
       "complete": "tame",
-      "x": -6.0,
-      "y": 24.0,
+      "x": 12.0,
+      "y": 11.75,
       "title": {
         "en": "Beaver",
         "pt": "Castor"
@@ -2257,8 +2264,8 @@
       },
       "perk": "nimble",
       "trait": {
-        "en": "On the daily petting it may find 4 &6Logs&r of oak, birch or spruce (5 hearts).",
-        "pt": "No carinho do dia pode achar 4 &6Troncos&r de carvalho, bétula ou pinheiro (5 corações)."
+        "en": "On the daily petting it may find 4 &6Logs&r of oak, birch or spruce (2 hearts).",
+        "pt": "No carinho do dia pode achar 4 &6Troncos&r de carvalho, bétula ou pinheiro (2 corações)."
       }
     },
     {
@@ -2268,8 +2275,8 @@
       "task": "6714A873EB5E67EB",
       "egg": "wildernature:elephant_spawn_egg",
       "complete": "tame",
-      "x": -4.0,
-      "y": 24.0,
+      "x": -2.5,
+      "y": 10.75,
       "title": {
         "en": "Elephant",
         "pt": "Elefante"
@@ -2288,7 +2295,8 @@
           "Dá para montar, e domado ele investe contra quem atacar você."
         ]
       },
-      "perk": "heavy"
+      "perk": "heavy",
+      "size": 1.5
     },
     {
       "key": "giraffe",
@@ -2297,8 +2305,8 @@
       "task": "4CDBCB051E1C66DC",
       "egg": "wildernature:giraffe_spawn_egg",
       "complete": "tame",
-      "x": -2.0,
-      "y": 24.0,
+      "x": -4.5,
+      "y": 9.75,
       "title": {
         "en": "Giraffe",
         "pt": "Girafa"
@@ -2326,8 +2334,8 @@
       "task": "197BAA9E7C32C5B7",
       "egg": "wildernature:hippo_spawn_egg",
       "complete": "tame",
-      "x": 0.0,
-      "y": 24.0,
+      "x": -4.5,
+      "y": 11.75,
       "title": {
         "en": "Hippo",
         "pt": "Hipopótamo"
@@ -2355,8 +2363,8 @@
       "task": "0DC81D7B0A2F82A4",
       "egg": "wildernature:lion_spawn_egg",
       "complete": "tame",
-      "x": 2.0,
-      "y": 24.0,
+      "x": -6.0,
+      "y": 9.75,
       "title": {
         "en": "Lion",
         "pt": "Leão"
@@ -2387,8 +2395,8 @@
       "task": "7C53BC5C1C7F744E",
       "egg": "wildernature:raccoon_spawn_egg",
       "complete": "tame",
-      "x": 4.0,
-      "y": 24.0,
+      "x": 4.5,
+      "y": 11.75,
       "title": {
         "en": "Raccoon",
         "pt": "Guaxinim"
@@ -2417,7 +2425,7 @@
       "egg": "wildernature:squirrel_spawn_egg",
       "complete": "tame",
       "x": 6.0,
-      "y": 24.0,
+      "y": 9.75,
       "title": {
         "en": "Squirrel",
         "pt": "Esquilo"
@@ -2445,8 +2453,8 @@
       "task": "33B43B53AD26953C",
       "egg": "wildernature:swift_fox_spawn_egg",
       "complete": "tame",
-      "x": -6.0,
-      "y": 26.0,
+      "x": 4.5,
+      "y": 9.75,
       "title": {
         "en": "Swift Fox",
         "pt": "Raposa-veloz"
@@ -2474,8 +2482,8 @@
       "task": "1DD6C0A27B3091AE",
       "egg": "crittersandcompanions:otter_spawn_egg",
       "complete": "tame",
-      "x": -4.0,
-      "y": 26.0,
+      "x": -4.5,
+      "y": 15.5,
       "title": {
         "en": "Otter",
         "pt": "Lontra"
@@ -2496,8 +2504,8 @@
       },
       "perk": "hunter",
       "trait": {
-        "en": "On the daily petting it may find a &6Clam&r (5 hearts) and a &6Pearl&r (9).",
-        "pt": "No carinho do dia pode achar um &6Marisco&r (5 corações) e uma &6Pérola&r (9)."
+        "en": "On the daily petting it may find a &6Clam&r (2 hearts) and a &6Pearl&r (9).",
+        "pt": "No carinho do dia pode achar um &6Marisco&r (2 corações) e uma &6Pérola&r (9)."
       }
     },
     {
@@ -2507,8 +2515,8 @@
       "task": "7DD0803450B0D638",
       "egg": "crittersandcompanions:dumbo_octopus_spawn_egg",
       "complete": "tame",
-      "x": -2.0,
-      "y": 26.0,
+      "x": -7.5,
+      "y": 15.5,
       "title": {
         "en": "Dumbo Octopus",
         "pt": "Polvo-Dumbo"
@@ -2537,8 +2545,8 @@
       "task": "35CEDDE880CE1661",
       "egg": "crittersandcompanions:sea_bunny_spawn_egg",
       "complete": "tame",
-      "x": 0.0,
-      "y": 26.0,
+      "x": -9.0,
+      "y": 13.5,
       "title": {
         "en": "Sea Bunny",
         "pt": "Coelho-do-Mar"
@@ -2567,8 +2575,8 @@
       "task": "42EC2F1C15AD4A7B",
       "egg": "crittersandcompanions:leaf_insect_spawn_egg",
       "complete": "tame",
-      "x": 2.0,
-      "y": 26.0,
+      "x": -7.5,
+      "y": 19.25,
       "title": {
         "en": "Leaf Insect",
         "pt": "Inseto-Folha"
@@ -2589,8 +2597,8 @@
       },
       "perk": "nimble",
       "trait": {
-        "en": "On the daily petting it may find &6Saplings&r of oak, birch or cherry (5 hearts).",
-        "pt": "No carinho do dia pode achar &6Mudas&r de carvalho, bétula ou cerejeira (5 corações)."
+        "en": "On the daily petting it may find &6Saplings&r of oak, birch or cherry (2 hearts).",
+        "pt": "No carinho do dia pode achar &6Mudas&r de carvalho, bétula ou cerejeira (2 corações)."
       }
     },
     {
@@ -2600,8 +2608,8 @@
       "task": "61C31C1F220240B0",
       "egg": "faunaandorchestra:butterfly_spawn_egg",
       "complete": "tame",
-      "x": 4.0,
-      "y": 26.0,
+      "x": -12.0,
+      "y": 17.25,
       "title": {
         "en": "Butterfly",
         "pt": "Borboleta"
@@ -2622,8 +2630,8 @@
       },
       "perk": "nimble",
       "trait": {
-        "en": "On the daily petting it may find 3 &6Flowers&r (5 hearts).",
-        "pt": "No carinho do dia pode achar 3 &6Flores&r (5 corações)."
+        "en": "On the daily petting it may find 3 &6Flowers&r (2 hearts).",
+        "pt": "No carinho do dia pode achar 3 &6Flores&r (2 corações)."
       }
     },
     {
@@ -2633,8 +2641,8 @@
       "task": "44B2541098EF062C",
       "egg": "faunaandorchestra:emperor_penguin_spawn_egg",
       "complete": "tame",
-      "x": 6.0,
-      "y": 26.0,
+      "x": 10.5,
+      "y": 8.0,
       "title": {
         "en": "Emperor Penguin",
         "pt": "Pinguim-Imperador"
@@ -2663,8 +2671,8 @@
       "task": "27750423B12D1664",
       "egg": "quark:crab_spawn_egg",
       "complete": "tame",
-      "x": -6.0,
-      "y": 28.0,
+      "x": -10.5,
+      "y": 13.5,
       "title": {
         "en": "Crab",
         "pt": "Caranguejo"
@@ -2693,8 +2701,8 @@
       "task": "772508B55F192878",
       "egg": "quark:toretoise_spawn_egg",
       "complete": "tame",
-      "x": -4.0,
-      "y": 28.0,
+      "x": 6.0,
+      "y": 15.5,
       "title": {
         "en": "Oretoise",
         "pt": "Pedraruga"
@@ -2726,8 +2734,8 @@
       "task": "2C3DD569F2FAA12B",
       "egg": "youkaishomecoming:deer_spawn_egg",
       "complete": "tame",
-      "x": -2.0,
-      "y": 28.0,
+      "x": 7.5,
+      "y": 11.75,
       "title": {
         "en": "Deer",
         "pt": "Cervo"
@@ -2756,8 +2764,8 @@
       "task": "5DE1A59A7EF44B2E",
       "egg": "youkaishomecoming:boar_spawn_egg",
       "complete": "tame",
-      "x": 0.0,
-      "y": 28.0,
+      "x": 9.0,
+      "y": 9.75,
       "title": {
         "en": "Boar",
         "pt": "Javali"
@@ -2778,8 +2786,8 @@
       },
       "perk": "shell",
       "trait": {
-        "en": "On the daily petting it may find &6Truffles&r, like the pig (5 hearts).",
-        "pt": "No carinho do dia pode achar &6Trufas&r, como o porco (5 corações)."
+        "en": "On the daily petting it may find &6Truffles&r, like the pig (2 hearts).",
+        "pt": "No carinho do dia pode achar &6Trufas&r, como o porco (2 corações)."
       }
     },
     {
@@ -2789,8 +2797,8 @@
       "task": "5CC0DDF2C5A8FD10",
       "egg": "youkaishomecoming:crab_spawn_egg",
       "complete": "tame",
-      "x": 2.0,
-      "y": 28.0,
+      "x": -10.5,
+      "y": 15.5,
       "title": {
         "en": "Crab",
         "pt": "Caranguejo"
@@ -2811,8 +2819,8 @@
       },
       "perk": "shell",
       "trait": {
-        "en": "On the daily petting it may find &6Clay Balls&r (5 hearts) and a &6Nautilus Shell&r (9).",
-        "pt": "No carinho do dia pode achar &6Bolas de Argila&r (5 corações) e uma &6Concha de Náutilo&r (9)."
+        "en": "On the daily petting it may find &6Clay Balls&r (2 hearts) and a &6Nautilus Shell&r (9).",
+        "pt": "No carinho do dia pode achar &6Bolas de Argila&r (2 corações) e uma &6Concha de Náutilo&r (9)."
       }
     },
     {
@@ -2822,8 +2830,8 @@
       "task": "0BF2DC52E6CA96A6",
       "egg": "autumnity:snail_spawn_egg",
       "complete": "tame",
-      "x": 4.0,
-      "y": 28.0,
+      "x": 9.0,
+      "y": 15.5,
       "title": {
         "en": "Snail",
         "pt": "Caracol"
@@ -2851,8 +2859,8 @@
       "task": "3CCDFB9364973969",
       "egg": "autumnity:turkey_spawn_egg",
       "complete": "tame",
-      "x": 6.0,
-      "y": 28.0,
+      "x": 4.5,
+      "y": 6.0,
       "title": {
         "en": "Turkey",
         "pt": "Peru"
@@ -2880,8 +2888,8 @@
       "task": "779D9AE9B258EC8C",
       "egg": "longwings:butterfly_spawn_egg",
       "complete": "tame",
-      "x": -6.0,
-      "y": 30.0,
+      "x": -10.5,
+      "y": 19.25,
       "title": {
         "en": "Butterfly",
         "pt": "Borboleta"
@@ -2910,8 +2918,8 @@
       "task": "6D9232D50668FB2C",
       "egg": "longwings:moth_spawn_egg",
       "complete": "tame",
-      "x": -4.0,
-      "y": 30.0,
+      "x": -10.5,
+      "y": 17.25,
       "title": {
         "en": "Moth",
         "pt": "Mariposa"
@@ -2940,8 +2948,8 @@
       "task": "60036FC5C4191760",
       "egg": "atmospheric:cochineal_spawn_egg",
       "complete": "tame",
-      "x": -2.0,
-      "y": 30.0,
+      "x": -9.0,
+      "y": 19.25,
       "title": {
         "en": "Cochineal",
         "pt": "Cochonilha"
@@ -2969,8 +2977,8 @@
       "task": "5D6185439E1CFF48",
       "egg": "aquaculture:box_turtle_spawn_egg",
       "complete": "tame",
-      "x": 0.0,
-      "y": 30.0,
+      "x": 4.5,
+      "y": 13.5,
       "title": {
         "en": "Box Turtle",
         "pt": "Tartaruga-de-Caixa"
@@ -2999,8 +3007,8 @@
       "task": "3A1B7EC14B286132",
       "egg": "aquaculture:arrau_turtle_spawn_egg",
       "complete": "tame",
-      "x": 2.0,
-      "y": 30.0,
+      "x": 4.5,
+      "y": 15.5,
       "title": {
         "en": "Arrau Turtle",
         "pt": "Tartaruga-da-Amazônia"
@@ -3029,8 +3037,8 @@
       "task": "61B8D390C46EC933",
       "egg": "aquaculture:starshell_turtle_spawn_egg",
       "complete": "tame",
-      "x": 4.0,
-      "y": 30.0,
+      "x": 6.0,
+      "y": 13.5,
       "title": {
         "en": "Starshell Turtle",
         "pt": "Tartaruga-Estrelada"
@@ -3059,8 +3067,8 @@
       "task": "0FFCF2E2C2FBFFD9",
       "egg": "crabbersdelight:crab_spawn_egg",
       "complete": "tame",
-      "x": 6.0,
-      "y": 30.0,
+      "x": -9.0,
+      "y": 15.5,
       "title": {
         "en": "Crab",
         "pt": "Caranguejo"
@@ -3081,8 +3089,8 @@
       },
       "perk": "shell",
       "trait": {
-        "en": "On the daily petting it may find a &6Clam&r (5 hearts) and a &6Pearl&r (8).",
-        "pt": "No carinho do dia pode achar um &6Marisco&r (5 corações) e uma &6Pérola&r (8)."
+        "en": "On the daily petting it may find a &6Clam&r (2 hearts) and a &6Pearl&r (8).",
+        "pt": "No carinho do dia pode achar um &6Marisco&r (2 corações) e uma &6Pérola&r (8)."
       }
     },
     {
@@ -3092,8 +3100,8 @@
       "task": "50E02B5336474466",
       "egg": "snuffles:snuffle_spawn_egg",
       "complete": "tame",
-      "x": 0.0,
-      "y": 32.0,
+      "x": 4.5,
+      "y": 19.25,
       "title": {
         "en": "Snuffle",
         "pt": "Snuffle"
@@ -3396,5 +3404,67 @@
         "pt": "Resiliência"
       }
     }
-  }
+  },
+  "links": [
+    [0.0, 0.0, 0.88, -3.28],
+    [0.0, 0.0, 2.4, -2.4],
+    [0.0, 0.0, 3.28, -0.88],
+    [0.0, 0.0, 3.28, 0.88],
+    [0.0, 0.0, 2.4, 2.4],
+    [0.0, 0.0, 0.88, 3.28],
+    [0.0, 0.0, -0.88, 3.28],
+    [0.0, 0.0, -2.4, 2.4],
+    [0.0, 0.0, -3.28, 0.88],
+    [0.0, 0.0, -3.28, -0.88],
+    [0.0, 0.0, -2.4, -2.4],
+    [0.0, 0.0, -0.88, -3.28],
+    [0.0, 0.0, 0.0, 18.25],
+    [-4.5, 6.0, -4.5, 8.0],
+    [-6.0, 6.0, -6.0, 8.0],
+    [-7.5, 6.0, -7.5, 8.0],
+    [-9.0, 6.0, -9.0, 8.0],
+    [-10.5, 6.0, -10.5, 8.0],
+    [0.0, 7.0, -10.5, 7.0],
+    [4.5, 6.0, 4.5, 8.0],
+    [6.0, 6.0, 6.0, 8.0],
+    [7.5, 6.0, 7.5, 8.0],
+    [9.0, 6.0, 9.0, 8.0],
+    [10.5, 6.0, 10.5, 8.0],
+    [0.0, 7.0, 10.5, 7.0],
+    [-4.5, 9.75, -4.5, 11.75],
+    [-6.0, 9.75, -6.0, 11.75],
+    [-7.5, 9.75, -7.5, 11.75],
+    [-9.0, 9.75, -9.0, 11.75],
+    [-10.5, 9.75, -10.5, 11.75],
+    [0.0, 10.75, -10.5, 10.75],
+    [4.5, 9.75, 4.5, 11.75],
+    [6.0, 9.75, 6.0, 11.75],
+    [7.5, 9.75, 7.5, 11.75],
+    [9.0, 9.75, 9.0, 11.75],
+    [10.5, 9.75, 10.5, 11.75],
+    [12.0, 9.75, 12.0, 11.75],
+    [0.0, 10.75, 12.0, 10.75],
+    [-4.5, 13.5, -4.5, 15.5],
+    [-6.0, 13.5, -6.0, 15.5],
+    [-7.5, 13.5, -7.5, 15.5],
+    [-9.0, 13.5, -9.0, 15.5],
+    [-10.5, 13.5, -10.5, 15.5],
+    [0.0, 14.5, -10.5, 14.5],
+    [4.5, 13.5, 4.5, 15.5],
+    [6.0, 13.5, 6.0, 15.5],
+    [7.5, 13.5, 7.5, 15.5],
+    [9.0, 13.5, 9.0, 15.5],
+    [0.0, 14.5, 9.0, 14.5],
+    [-4.5, 17.25, -4.5, 19.25],
+    [-6.0, 17.25, -6.0, 19.25],
+    [-7.5, 17.25, -7.5, 19.25],
+    [-9.0, 17.25, -9.0, 19.25],
+    [-10.5, 17.25, -10.5, 19.25],
+    [-12.0, 17.25, -12.0, 19.25],
+    [0.0, 18.25, -12.0, 18.25],
+    [4.5, 17.25, 4.5, 19.25],
+    [6.0, 17.25, 6.0, 19.25],
+    [7.5, 17.25, 7.5, 19.25],
+    [0.0, 18.25, 9.0, 18.25]
+  ]
 }

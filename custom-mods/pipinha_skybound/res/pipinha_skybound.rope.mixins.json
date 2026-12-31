@@ -1,0 +1,22 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.skybound.rope.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "RopeBreakPacketMixin",
+    "RopeConnectorBlockEntityMixin",
+    "RopeConnectorBlockMixin",
+    "RopeItemMixin",
+    "RopeStrandHolderBehaviorMixin",
+    "RopeWinchBlockEntityMixin",
+    "RopeWinchBlockMixin",
+    "ServerRopeTrackingSystemMixin"
+  ],
+  "client": [
+    "RopeStrandRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

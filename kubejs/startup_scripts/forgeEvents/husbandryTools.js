@@ -27,12 +27,16 @@ NativeEvents.onEvent(HUSBANDRY_TOOL_PRIORITY.HIGHEST, HUSBANDRY_ENTITY_INTERACT,
     level = player.level;
     if (level.isClientSide()) return;
     target = e.getTarget();
-    if (!global.checkEntityTag(target, "society:husbandry_animal")) return;
     item = player.getItemInHand(e.getHand());
     itemId = String(item.id);
     milkPail = itemId === "society:milk_pail";
     magicShears = itemId === "society:magic_shears";
     if (!milkPail && !magicShears) return;
+    // The shears also work on every tamed pet; on a wild one the click keeps its normal use.
+    if (
+      !global.checkEntityTag(target, "society:husbandry_animal") &&
+      !(magicShears && global.isSocietyPet(target) && global.isTamedAnimal(target))
+    ) return;
 
     server = player.server;
     uuid = String(target.uuid);

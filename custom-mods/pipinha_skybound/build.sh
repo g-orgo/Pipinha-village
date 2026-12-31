@@ -1,7 +1,7 @@
 #!/bin/sh
 # Builds pipinha_skybound-1.0.0.jar inside a detached JDK 21 container (no local JDK needed)
 # and copies it to the instance mods folder. Usage: sh build.sh
-# Compiles against the NeoForge, Minecraft client, Sable, Create, Create Aeronautics, ParCool, Paraglider, ReHooked, Distant Horizons, Easy NPC, Punchy Moves, ServerCore, Serene Seasons, GlitchCore, Legendary Survival Overhaul, Iris and Falling Trees jars (mods/), so rebuild after updating them.
+# Compiles against the NeoForge, Minecraft client, Sable, Create, Create Aeronautics, ParCool, Paraglider, ReHooked, Distant Horizons, Easy NPC, Punchy Moves, ServerCore, Serene Seasons, GlitchCore, Legendary Survival Overhaul, Iris, Falling Trees, Create Aeronautics: FTB Chunks, FTB Chunks and FTB Library jars (mods/), so rebuild after updating them.
 set -eu
 
 MOD_NAME=pipinha_skybound
@@ -51,8 +51,12 @@ CP=$CP:/mods/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar:/mods/GlitchCore-neoforg
 CP=$CP:/mods/legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar
 CP=$CP:/mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar
 CP=$CP:/mods/fallingtrees-neoforge-1.21.1-0.14.0.jar
+CP=$CP:/mods/create_aeronautics_ftb_chunks-1.21.1-NeoForge-1.2.1.jar:/mods/ftb-chunks-neoforge-2101.1.23.jar:/mods/ftb-library-neoforge-2101.1.39.jar
 CP=$CP:/mods/sable-neoforge-1.21.1-2.0.6.jar:$(find /src/out/nested -name "*.jar" | tr "\n" ":")
-CP=$CP:$(find /opt/libs -name "*.jar" | while read -r j; do jar tf "$j" >/dev/null 2>&1 && printf "%s:" "$j"; done)
+# Runtime NeoForge loads datafixerupper 8.0.16 (DataResult is an interface);
+# /opt/libs also has 6.0.8 (class), so it must never win the classpath.
+CP=/opt/libs/com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar:$CP
+CP=$CP:$(find /opt/libs -name "*.jar" ! -path "*/datafixerupper/6.0.8/*" | while read -r j; do jar tf "$j" >/dev/null 2>&1 && printf "%s:" "$j"; done)
 mkdir -p /src/out/classes
 javac -proc:none --release 21 -d /src/out/classes -cp "$CP" $(find src -name "*.java")
 cp -r res/. /src/out/classes/

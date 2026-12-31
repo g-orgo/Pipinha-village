@@ -28,6 +28,15 @@ public final class SsCompat {
         return isLoaded() && ShoulderSurfing.getInstance().isFreeLooking();
     }
 
+    /** Turns the body to the point under the crosshair, as when using an item. False outside the shoulder view. */
+    public static boolean faceCrosshair() {
+        if (!isShoulderSurfing()) {
+            return false;
+        }
+        ShoulderSurfing.getInstance().lookAtCrosshairTarget();
+        return true;
+    }
+
     /** The key that switches between first person and the shoulder camera. Only call when the mod is loaded. */
     public static KeyMapping toggleFirstPersonKey() {
         return InputHandler.TOGGLE_FIRST_PERSON;

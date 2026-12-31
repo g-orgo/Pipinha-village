@@ -98,7 +98,7 @@ console.info("[SOCIETY] petTaming.js loaded");
 
   // Every animal of the pack (vanilla and mods) can be petted and shows the hearts HUD: any
   // Animal, WaterAnimal (fish, squid, dolphin) or AmbientCreature (bat). One that is not a
-  // husbandry animal is handled like a pet (no feeding, fixed mood).
+  // husbandry animal is handled like a pet (gets hungry too, but has a fixed mood).
   const ANIMAL = Java.loadClass("net.minecraft.world.entity.animal.Animal");
   const WATER_ANIMAL = Java.loadClass("net.minecraft.world.entity.animal.WaterAnimal");
   const AMBIENT_CREATURE = Java.loadClass("net.minecraft.world.entity.ambient.AmbientCreature");

@@ -2,10 +2,11 @@ function order(pet, action, target) {
   var data = { action: action, uuid: pet.uuid, target: target || 0 };
   RECEIVE({ player: ME, data: { getString: function (k) { return data[k]; }, getInt: function (k) { return data[k]; } } });
 }
-function tick() { TICKS.forEach(function (fn) { fn({ server: { tickCount: 1, players: [ME] } }); }); }
+function tick(count) { TICKS.forEach(function (fn) { fn({ server: { tickCount: count || 1, players: [ME] } }); }); }
 check('both scripts load with a read-only global', !!RECEIVE && !!global.runtime.petAssist && !!global.runtime.petApplyMode);
 var lion = animal(1, 'lion', 'p1', 0, true, false);
 var cow = animal(2, 'cow', 'p1', 0, false, false);
+cow.type = 'minecraft:cow';
 var other = animal(3, 'otherTamable', 'p1', null, false, true);
 var zombie = animal(9, 'zombie', null, 0, true, false);
 [lion, cow, other].forEach(function (pet) {
@@ -31,7 +32,32 @@ for (var i = 0; i < 201; i++) tick();
 ME.isAlive = function () { return true; };
 HURT({ getEntity: function () { return ME; }, getSource: function () { return { getActual: function () { return zombie; } }; } });
 check('lion defends the owner by itself', lion.target === zombie);
+check('a pet with no attack of its own defends the owner too', STRIKES.otherTamable === zombie);
 check('cow does not join by itself', !STRIKES.cow && cow.target === null);
+tick();
+check('the pet stays on the attacker', STRIKES.otherTamable === zombie);
+other.away = 30;
+tick();
+check('it gives up when the owner is far', !STRIKES.otherTamable);
+other.away = 0;
+function hitZombie() { HURT({ getEntity: function () { return zombie; }, getSource: function () { return { getActual: function () { return ME; } }; } }); }
+hitZombie();
+check('it attacks what the owner hits', STRIKES.otherTamable === zombie);
+order(other, 'stay');
+tick();
+hitZombie();
+check('a pet that stays does not join', !STRIKES.otherTamable);
+order(other, 'follow');
+other.isVehicle = function () { return true; };
+hitZombie();
+check('a pet carrying someone does not join', !STRIKES.otherTamable);
+other.isVehicle = function () { return false; };
+zombie.target = ME;
+tick(10);
+check('it goes after a mob coming for the owner', STRIKES.otherTamable === zombie);
+zombie.target = null;
+order(other, 'stay');
+tick();
 order(cow, 'attack', 9);
 order(cow, 'stay');
 tick();

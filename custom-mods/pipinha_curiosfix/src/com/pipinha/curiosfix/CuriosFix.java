@@ -7,6 +7,7 @@ import com.pipinha.curiosfix.client.QuarkButtonsOnTop;
 import com.pipinha.curiosfix.client.TrashSlotCompat;
 import com.pipinha.curiosfix.client.TrashSlotDiagnostics;
 import com.pipinha.curiosfix.client.wheel.CurioWheelEvents;
+import com.pipinha.curiosfix.client.wheel.HotbarMarks;
 import com.pipinha.curiosfix.client.wheel.PetWheelEvents;
 import com.pipinha.curiosfix.glide.GlideJumpPayload;
 import com.pipinha.curiosfix.glide.GliderSlot;
@@ -15,6 +16,7 @@ import com.pipinha.curiosfix.wheel.HandLinks;
 import com.pipinha.curiosfix.wheel.HorseWhistle;
 import com.pipinha.curiosfix.wheel.ToolSlots;
 import com.pipinha.curiosfix.wheel.WheelSounds;
+import com.pipinha.curiosfix.worn.WornAttributes;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
@@ -34,6 +36,7 @@ public class CuriosFix {
         NeoForge.EVENT_BUS.register(ToolSlots.class);
         NeoForge.EVENT_BUS.register(HandLinks.class);
         NeoForge.EVENT_BUS.register(HorseWhistle.class);
+        NeoForge.EVENT_BUS.register(WornAttributes.class);
         // Paraglider classes are only loaded when it is present.
         boolean paraglider = ModList.get().isLoaded("paraglider");
         if (paraglider) {
@@ -41,6 +44,7 @@ public class CuriosFix {
         }
         if (FMLEnvironment.dist == Dist.CLIENT) {
             modBus.addListener(CurioWheelEvents::registerKey);
+            modBus.addListener(HotbarMarks::registerLayer);
             NeoForge.EVENT_BUS.register(CurioWheelEvents.class);
             // The pet orders run in the pack's KubeJS scripts, over Redomesticate pets.
             if (ModList.get().isLoaded("redomesticate") && ModList.get().isLoaded("kubejs")) {

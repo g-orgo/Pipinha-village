@@ -6,13 +6,22 @@ license="All Rights Reserved"
 modId="pipinha_freelook"
 version="1.0.0"
 displayName="Pipinha's Village Free Look"
-description="Client-only free look while riding: hold the Free Look key to look around with the camera while the player keeps the original heading, aim and crosshair. Also makes the Freecam camera behave like spectator mode: no HUD, no sounds, no collision, and the player left behind ignores every key but the emote wheel."
+description="Client-only free look while riding: hold the Free Look key to look around with the camera while the player keeps the original heading, aim and crosshair. Makes the Shoulder Surfing camera, crosshair and body agree on foot, on hooks, on vehicles and aboard contraptions. Also makes the Freecam camera behave like spectator mode: no HUD, no sounds, no collision, and the player left behind ignores every key but the emote wheel."
 
 [[mixins]]
 config="pipinha_freelook.mixins.json"
 
 [[mixins]]
 config="pipinha_freelook.shouldersurfing.mixins.json"
+requiredMods=["shouldersurfing"]
+
+[[mixins]]
+config="pipinha_freelook.rehooked.mixins.json"
+requiredMods=["shouldersurfing", "rehooked"]
+
+[[mixins]]
+config="pipinha_freelook.parcool.mixins.json"
+requiredMods=["shouldersurfing", "parcool"]
 
 [[mixins]]
 config="pipinha_freelook.freecam.mixins.json"
@@ -54,5 +63,26 @@ side="CLIENT"
 modId="parcool"
 type="optional"
 versionRange="[4.0,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.pipinha_freelook]]
+modId="rehooked"
+type="optional"
+versionRange="[1.9,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.pipinha_freelook]]
+modId="create"
+type="optional"
+versionRange="[6.0,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.pipinha_freelook]]
+modId="sable"
+type="optional"
+versionRange="[2.0,)"
 ordering="AFTER"
 side="CLIENT"

@@ -5,8 +5,7 @@ import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.oe.rehooked.entities.hook.HookEntity;
 import com.oe.rehooked.entities.hook.HookEntityRenderer;
-import com.pipinha.skybound.hook.ShipHook;
-import dev.ryanhcode.sable.sublevel.ClientSubLevel;
+import com.pipinha.skybound.hook.client.HookDraw;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.util.Mth;
 import net.minecraft.world.phys.Vec3;
@@ -18,12 +17,11 @@ public abstract class HookEntityRendererMixin {
     @WrapMethod(method = "render(Lcom/oe/rehooked/entities/hook/HookEntity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V")
     private void pipinha$drawOnShip(HookEntity hook, float yaw, float partial, PoseStack pose, MultiBufferSource buffer,
             int light, Operation<Void> original) {
-        Vec3 grip = ((ShipHook) hook).pipinha$grip();
-        if (grip == null || !(((ShipHook) hook).pipinha$ship() instanceof ClientSubLevel ship)) {
+        Vec3 point = HookDraw.point(hook, partial);
+        if (point == null) {
             original.call(hook, yaw, partial, pose, buffer, light);
             return;
         }
-        Vec3 point = ship.renderPose(partial).transformPosition(grip);
         pose.pushPose();
         pose.translate(
                 point.x - Mth.lerp(partial, hook.xOld, hook.getX()),

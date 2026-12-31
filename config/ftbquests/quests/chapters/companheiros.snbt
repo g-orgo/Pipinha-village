@@ -3,13 +3,245 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "companheiros"
-	group: ""
+	group: "439B0423947443D3"
 	icon: {
 		id: "minecraft:wolf_spawn_egg"
 	}
 	id: "7F2B6A60431A9D58"
-	images: [ ]
-	order_index: 1
+	images: [
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "7BCBB9CE5815120F"
+			image: "society:textures/gui/quest_link.png"
+			rotation: -74.982d
+			width: 3.962d
+			x: 0.44d
+			y: -1.64d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "10F31B2ABD9855B0"
+			image: "society:textures/gui/quest_link.png"
+			rotation: -45.0d
+			width: 3.96d
+			x: 1.2d
+			y: -1.2d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "6B82E6F576FA7F96"
+			image: "society:textures/gui/quest_link.png"
+			rotation: -15.018d
+			width: 3.962d
+			x: 1.64d
+			y: -0.44d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "16674AD25583CF52"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 15.018d
+			width: 3.962d
+			x: 1.64d
+			y: 0.44d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "2003B28E2AB64ACD"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 45.0d
+			width: 3.96d
+			x: 1.2d
+			y: 1.2d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "6D45D1C61CFC2545"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 74.982d
+			width: 3.962d
+			x: 0.44d
+			y: 1.64d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "6028D331DCE2A2F8"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 105.018d
+			width: 3.962d
+			x: -0.44d
+			y: 1.64d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "368E81BE7E5B7692"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 135.0d
+			width: 3.96d
+			x: -1.2d
+			y: 1.2d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "7685A6BA3AFD2ECB"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 164.982d
+			width: 3.962d
+			x: -1.64d
+			y: 0.44d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "2FFEB385B5AC6A18"
+			image: "society:textures/gui/quest_link.png"
+			rotation: -164.982d
+			width: 3.962d
+			x: -1.64d
+			y: -0.44d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "7F4955C055570E0F"
+			image: "society:textures/gui/quest_link.png"
+			rotation: -135.0d
+			width: 3.96d
+			x: -1.2d
+			y: -1.2d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "3F7669BBC9095896"
+			image: "society:textures/gui/quest_link.png"
+			rotation: -105.018d
+			width: 3.962d
+			x: -0.44d
+			y: -1.64d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "6C8876B9FBD6F73B"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 90.0d
+			width: 21.292d
+			x: 0.0d
+			y: 9.125d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "3DAD4E8A1B403A90"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 0.0d
+			width: 17.5d
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "094EF006A34B59D6"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 0.0d
+			width: 17.5d
+			x: 0.0d
+			y: 7.75d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "057ED5DEF95BB1E7"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 0.0d
+			width: 17.5d
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "16A7DA224C21E868"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 0.0d
+			width: 17.5d
+			x: 0.0d
+			y: 11.25d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "5490A020A73D4A30"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 0.0d
+			width: 17.5d
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "632700FB5434B144"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 0.0d
+			width: 17.5d
+			x: 0.0d
+			y: 14.75d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "075D73C525A74E66"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 0.0d
+			width: 17.5d
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "052CC5F679583D2F"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 0.0d
+			width: 15.75d
+			x: -0.75d
+			y: 18.25d
+		}
+	]
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
@@ -32,8 +264,8 @@
 				item: { count: 1, id: "minecraft:wolf_spawn_egg" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -3.0d
+			x: -2.4d
+			y: 2.4d
 		}
 		{
 			id: "3FB74D5F629E5B76"
@@ -42,8 +274,8 @@
 				item: { count: 1, id: "quark:shiba_spawn_egg" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: -3.0d
+			x: -3.28d
+			y: -0.88d
 		}
 		{
 			id: "181896459F921040"
@@ -52,8 +284,8 @@
 				item: { count: 1, id: "quark:foxhound_spawn_egg" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: -3.0d
+			x: 2.4d
+			y: 2.4d
 		}
 		{
 			id: "25D4764B77361CBA"
@@ -62,8 +294,8 @@
 				item: { count: 1, id: "wildernature:dog_spawn_egg" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: -3.0d
+			x: 3.28d
+			y: -0.88d
 		}
 		{
 			id: "350DFEA0CE57756A"
@@ -72,8 +304,8 @@
 				item: { count: 1, id: "minecraft:horse_spawn_egg" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 0.0d
+			x: 3.28d
+			y: 0.88d
 		}
 		{
 			id: "0E8CF01014C8ED14"
@@ -82,8 +314,8 @@
 				item: { count: 1, id: "minecraft:axolotl_spawn_egg" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 0.0d
+			x: 2.4d
+			y: -2.4d
 		}
 		{
 			id: "4E83174CE115538A"
@@ -92,8 +324,8 @@
 				item: { count: 1, id: "minecraft:polar_bear_spawn_egg" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 0.0d
+			x: -0.88d
+			y: -3.28d
 		}
 		{
 			id: "232FAB1EF5F6945A"
@@ -102,8 +334,8 @@
 				item: { count: 1, id: "buzzier_bees:grizzly_bear_spawn_egg" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 0.0d
+			x: -2.4d
+			y: -2.4d
 		}
 		{
 			id: "1F0FAD7E407A83A9"
@@ -112,8 +344,8 @@
 				item: { count: 1, id: "minecraft:cat_spawn_egg" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 3.0d
+			x: -0.88d
+			y: 3.28d
 		}
 		{
 			id: "354D481CFF63F72C"
@@ -122,8 +354,8 @@
 				item: { count: 1, id: "wildernature:hedgehog_spawn_egg" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: 3.0d
+			x: -3.28d
+			y: 0.88d
 		}
 		{
 			id: "3ADFE08DDB8E65DA"
@@ -132,8 +364,8 @@
 				item: { count: 1, id: "minecraft:allay_spawn_egg" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 3.0d
+			x: 0.88d
+			y: -3.28d
 		}
 		{
 			id: "66D2698A1FA73C57"
@@ -142,8 +374,8 @@
 				item: { count: 1, id: "crittersandcompanions:ferret_spawn_egg" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 0.88d
+			y: 3.28d
 		}
 		{
 			id: "03DEDE9731E24183"
@@ -157,8 +389,8 @@
 				item: { count: 1, id: "minecraft:parrot_spawn_egg" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 6.0d
+			x: 7.5d
+			y: 14.75d
 		}
 		{
 			id: "3A924EFB429FED78"
@@ -167,8 +399,8 @@
 				item: { count: 1, id: "minecraft:ocelot_spawn_egg" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 6.0d
+			x: 4.5d
+			y: 11.25d
 		}
 		{
 			id: "7A4BC47465B34503"
@@ -177,8 +409,8 @@
 				item: { count: 1, id: "minecraft:fox_spawn_egg" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 6.0d
+			x: 4.5d
+			y: 16.5d
 		}
 		{
 			id: "137FF8E197C9D53C"
@@ -192,7 +424,7 @@
 				item: { count: 1, id: "minecraft:donkey_spawn_egg" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: 6.0d
 			y: 6.0d
 		}
 		{
@@ -207,8 +439,8 @@
 				item: { count: 1, id: "minecraft:mule_spawn_egg" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 6.0d
+			x: -1.5d
+			y: 14.75d
 		}
 		{
 			id: "4E9B756A65B89AD4"
@@ -217,8 +449,8 @@
 				item: { count: 1, id: "minecraft:llama_spawn_egg" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 6.0d
+			x: -3.0d
+			y: 13.0d
 		}
 		{
 			id: "53BC0BBC564412AE"
@@ -227,8 +459,8 @@
 				item: { count: 1, id: "minecraft:camel_spawn_egg" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 6.0d
+			x: -7.5d
+			y: 7.75d
 		}
 		{
 			id: "2A22693422EE7D17"
@@ -237,8 +469,8 @@
 				item: { count: 1, id: "minecraft:nautilus_spawn_egg" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 8.0d
+			x: 0.0d
+			y: 14.75d
 		}
 		{
 			id: "5EC29AFDBE20BBEE"
@@ -247,8 +479,8 @@
 				item: { count: 1, id: "minecraft:happy_ghast_spawn_egg" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 8.0d
+			x: -7.5d
+			y: 11.25d
 		}
 		{
 			id: "15ABFF30F95EADA1"
@@ -257,8 +489,8 @@
 				item: { count: 1, id: "wildernature:scorpion_spawn_egg" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 8.0d
+			x: 0.0d
+			y: 9.5d
 		}
 		{
 			id: "55185DC57EDED459"
@@ -267,8 +499,8 @@
 				item: { count: 1, id: "untitledduckmod:duck_spawn_egg" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 8.0d
+			x: -7.5d
+			y: 16.5d
 		}
 		{
 			id: "110B2983ED2A7A45"
@@ -282,8 +514,8 @@
 				item: { count: 1, id: "untitledduckmod:goose_spawn_egg" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 8.0d
+			x: 7.5d
+			y: 9.5d
 		}
 		{
 			id: "7CE269ADEA2460C8"
@@ -292,8 +524,8 @@
 				item: { count: 1, id: "windswept:frostbiter_spawn_egg" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 8.0d
+			x: -3.0d
+			y: 14.75d
 		}
 		{
 			id: "30A7BAA7AF791393"
@@ -302,8 +534,8 @@
 				item: { count: 1, id: "crittersandcompanions:red_panda_spawn_egg" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 8.0d
+			x: 4.5d
+			y: 14.75d
 		}
 		{
 			id: "46B84873E7AA9767"
@@ -318,7 +550,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 10.0d
+			y: 18.25d
 		}
 		{
 			id: "0CAAF6281B2B2635"
@@ -327,8 +559,8 @@
 				item: { count: 1, id: "crittersandcompanions:ladybug_spawn_egg" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 10.0d
+			x: 7.5d
+			y: 11.25d
 		}
 		{
 			id: "03B38AF7A1CA1A48"
@@ -337,8 +569,8 @@
 				item: { count: 1, id: "crittersandcompanions:roly_poly_spawn_egg" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 10.0d
+			x: 4.5d
+			y: 18.25d
 		}
 		{
 			id: "5333D675E9C5369B"
@@ -347,8 +579,8 @@
 				item: { count: 1, id: "crittersandcompanions:snail_spawn_egg" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 10.0d
+			x: -6.0d
+			y: 7.75d
 		}
 		{
 			id: "5E3FD2CE963BA0CE"
@@ -362,8 +594,8 @@
 				item: { count: 1, id: "crittersandcompanions:stag_beetle_spawn_egg" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 10.0d
+			x: -4.5d
+			y: 6.0d
 		}
 		{
 			id: "7C1C7B9AE139DF40"
@@ -377,8 +609,8 @@
 				item: { count: 1, id: "crittersandcompanions:stick_bug_spawn_egg" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 10.0d
+			x: -3.0d
+			y: 6.0d
 		}
 		{
 			id: "6B19BF8484432947"
@@ -387,8 +619,8 @@
 				item: { count: 1, id: "crittersandcompanions:weevil_spawn_egg" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 10.0d
+			x: -3.0d
+			y: 11.25d
 		}
 		{
 			id: "003377D7813A7DFC"
@@ -397,8 +629,8 @@
 				item: { count: 1, id: "faunaandorchestra:penguin_spawn_egg" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 12.0d
+			x: -3.0d
+			y: 16.5d
 		}
 		{
 			id: "7F846C3950533683"
@@ -407,8 +639,8 @@
 				item: { count: 1, id: "faunaandorchestra:mantis_spawn_egg" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 12.0d
+			x: 0.0d
+			y: 13.0d
 		}
 		{
 			id: "507D6DEB530D6B8D"
@@ -417,8 +649,8 @@
 				item: { count: 1, id: "faunaandorchestra:macaw_spawn_egg" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 12.0d
+			x: -6.0d
+			y: 6.0d
 		}
 		{
 			id: "710E93F24F2BBAFE"
@@ -427,8 +659,8 @@
 				item: { count: 1, id: "faunaandorchestra:beaver_spawn_egg" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 12.0d
+			x: 1.5d
+			y: 7.75d
 		}
 		{
 			id: "034271E79166090F"
@@ -437,8 +669,8 @@
 				item: { count: 1, id: "faunaandorchestra:sea_lion_spawn_egg" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 12.0d
+			x: -6.0d
+			y: 13.0d
 		}
 		{
 			id: "58B7A9407E93302E"
@@ -447,8 +679,8 @@
 				item: { count: 1, id: "faunaandorchestra:lemur_spawn_egg" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 12.0d
+			x: -4.5d
+			y: 13.0d
 		}
 		{
 			id: "7AA804869DC7C0F6"
@@ -458,7 +690,7 @@
 				type: "item"
 			}]
 			x: 6.0d
-			y: 12.0d
+			y: 14.75d
 		}
 		{
 			id: "0D29281FD84CCD06"
@@ -467,8 +699,8 @@
 				item: { count: 1, id: "faunaandorchestra:madame_butterfly_spawn_egg" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: 14.0d
+			x: 4.5d
+			y: 13.0d
 		}
 		{
 			id: "605A3DB021F4A005"
@@ -477,8 +709,8 @@
 				item: { count: 1, id: "faunaandorchestra:quirky_frog_spawn_egg" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 14.0d
+			x: -7.5d
+			y: 18.25d
 		}
 		{
 			id: "745E12F1496AAA8E"
@@ -488,7 +720,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 16.0d
+			y: 9.5d
 		}
 		{
 			id: "4D020AF53048B9EB"
@@ -502,8 +734,8 @@
 				item: { count: 1, id: "minecraft:frog_spawn_egg" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 16.0d
+			x: 7.5d
+			y: 16.5d
 		}
 		{
 			id: "7D07451F33AF864E"
@@ -517,8 +749,8 @@
 				item: { count: 1, id: "hearthandharvest:crow_spawn_egg" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 16.0d
+			x: -3.0d
+			y: 9.5d
 		}
 		{
 			id: "367D33FEB1D7C90B"
@@ -532,8 +764,8 @@
 				item: { count: 1, id: "minecraft:cow_spawn_egg" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 16.0d
+			x: 6.0d
+			y: 18.25d
 		}
 		{
 			id: "60D0D04231C25779"
@@ -542,8 +774,8 @@
 				item: { count: 1, id: "minecraft:mooshroom_spawn_egg" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 16.0d
+			x: -6.0d
+			y: 14.75d
 		}
 		{
 			id: "48710754E517BF8D"
@@ -552,8 +784,8 @@
 				item: { count: 1, id: "minecraft:pig_spawn_egg" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 16.0d
+			x: 1.5d
+			y: 16.5d
 		}
 		{
 			id: "3861BE4428797177"
@@ -562,8 +794,8 @@
 				item: { count: 1, id: "minecraft:sheep_spawn_egg" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 16.0d
+			x: 1.5d
+			y: 14.75d
 		}
 		{
 			id: "75C199E0A9952048"
@@ -572,8 +804,8 @@
 				item: { count: 1, id: "minecraft:chicken_spawn_egg" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 18.0d
+			x: 6.0d
+			y: 9.5d
 		}
 		{
 			id: "67C62E53FD17AC23"
@@ -587,8 +819,8 @@
 				item: { count: 1, id: "minecraft:goat_spawn_egg" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 18.0d
+			x: 7.5d
+			y: 6.0d
 		}
 		{
 			id: "4520DD204F2E7E17"
@@ -597,8 +829,8 @@
 				item: { count: 1, id: "minecraft:bat_spawn_egg" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 18.0d
+			x: -4.5d
+			y: 14.75d
 		}
 		{
 			id: "0A38C32A6C0A2331"
@@ -607,8 +839,8 @@
 				item: { count: 1, id: "minecraft:bee_spawn_egg" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 18.0d
+			x: -7.5d
+			y: 6.0d
 		}
 		{
 			id: "4259B4E591AE0952"
@@ -617,8 +849,8 @@
 				item: { count: 1, id: "minecraft:turtle_spawn_egg" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 18.0d
+			x: -3.0d
+			y: 18.25d
 		}
 		{
 			id: "7201D9ACFD2DAC26"
@@ -627,8 +859,8 @@
 				item: { count: 1, id: "minecraft:panda_spawn_egg" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 18.0d
+			x: 3.0d
+			y: 14.75d
 		}
 		{
 			id: "79C6272D7F3AA36E"
@@ -637,8 +869,8 @@
 				item: { count: 1, id: "minecraft:dolphin_spawn_egg" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 18.0d
+			x: -4.5d
+			y: 11.25d
 		}
 		{
 			id: "502C5ACC41C89777"
@@ -652,8 +884,8 @@
 				item: { count: 1, id: "minecraft:squid_spawn_egg" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 20.0d
+			x: 1.5d
+			y: 13.0d
 		}
 		{
 			id: "48937E5E5ABA6B3E"
@@ -662,8 +894,8 @@
 				item: { count: 1, id: "minecraft:glow_squid_spawn_egg" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 20.0d
+			x: 3.0d
+			y: 13.0d
 		}
 		{
 			id: "2A6AD09B34353D26"
@@ -677,8 +909,8 @@
 				item: { count: 1, id: "minecraft:armadillo_spawn_egg" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 20.0d
+			x: 3.0d
+			y: 18.25d
 		}
 		{
 			id: "5BC6CFF0A226515F"
@@ -687,8 +919,8 @@
 				item: { count: 1, id: "minecraft:sniffer_spawn_egg" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 20.0d
+			x: 3.0d
+			y: 9.5d
 		}
 		{
 			id: "103A7D70BC9934F2"
@@ -697,8 +929,8 @@
 				item: { count: 1, id: "minecraft:strider_spawn_egg" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 20.0d
+			x: 6.0d
+			y: 13.0d
 		}
 		{
 			id: "7DB892628987C76B"
@@ -707,8 +939,8 @@
 				item: { count: 1, id: "buzzier_bees:moobloom_spawn_egg" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 20.0d
+			x: 4.5d
+			y: 9.5d
 		}
 		{
 			id: "185AAD8298006233"
@@ -717,8 +949,8 @@
 				item: { count: 1, id: "snowpig:snow_pig_spawn_egg" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 20.0d
+			x: 3.0d
+			y: 16.5d
 		}
 		{
 			id: "51949971F1E01210"
@@ -732,8 +964,8 @@
 				item: { count: 1, id: "meadow:water_buffalo_spawn_egg" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 22.0d
+			x: 4.5d
+			y: 6.0d
 		}
 		{
 			id: "51CFED5AEFDECBC2"
@@ -742,8 +974,8 @@
 				item: { components: { "ftbquests:missing_item": "meadow:wooly_cow_spawn_egg" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 22.0d
+			x: 1.5d
+			y: 11.25d
 		}
 		{
 			id: "0AC6822565D0B6D6"
@@ -757,8 +989,8 @@
 				item: { count: 1, id: "etcetera:chapple_spawn_egg" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 22.0d
+			x: 3.0d
+			y: 6.0d
 		}
 		{
 			id: "11E9241D2D228614"
@@ -767,8 +999,8 @@
 				item: { count: 1, id: "wildernature:bison_spawn_egg" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 22.0d
+			x: -1.5d
+			y: 6.0d
 		}
 		{
 			id: "3B61250814C5134C"
@@ -782,8 +1014,8 @@
 				item: { count: 1, id: "wildernature:minisheep_spawn_egg" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 22.0d
+			x: -7.5d
+			y: 14.75d
 		}
 		{
 			id: "5F3A6D74B5373F58"
@@ -792,8 +1024,8 @@
 				item: { count: 1, id: "wildernature:deer_spawn_egg" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 22.0d
+			x: 6.0d
+			y: 7.75d
 		}
 		{
 			id: "7C3CAB5C225719CA"
@@ -802,8 +1034,8 @@
 				item: { count: 1, id: "wildernature:cassowary_spawn_egg" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 22.0d
+			x: 4.5d
+			y: 7.75d
 		}
 		{
 			id: "18362280BD4E74AC"
@@ -817,8 +1049,8 @@
 				item: { count: 1, id: "wildernature:beaver_spawn_egg" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 24.0d
+			x: 3.0d
+			y: 7.75d
 		}
 		{
 			id: "6A939C743A7228BC"
@@ -827,8 +1059,8 @@
 				item: { count: 1, id: "wildernature:elephant_spawn_egg" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 24.0d
+			x: -1.5d
+			y: 9.5d
 		}
 		{
 			id: "1CB2606907846CD6"
@@ -837,8 +1069,8 @@
 				item: { count: 1, id: "wildernature:giraffe_spawn_egg" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 24.0d
+			x: -6.0d
+			y: 11.25d
 		}
 		{
 			id: "2241D48BD94E1431"
@@ -848,7 +1080,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 24.0d
+			y: 11.25d
 		}
 		{
 			id: "7E7E4E803D6571FE"
@@ -857,8 +1089,8 @@
 				item: { count: 1, id: "wildernature:lion_spawn_egg" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 24.0d
+			x: -7.5d
+			y: 13.0d
 		}
 		{
 			id: "42FA42470529C95D"
@@ -867,8 +1099,8 @@
 				item: { count: 1, id: "wildernature:raccoon_spawn_egg" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 24.0d
+			x: -1.5d
+			y: 11.25d
 		}
 		{
 			id: "56EE22F9BC0C9111"
@@ -877,8 +1109,8 @@
 				item: { count: 1, id: "wildernature:squirrel_spawn_egg" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 24.0d
+			x: 1.5d
+			y: 9.5d
 		}
 		{
 			id: "037A3F72ADEB17C0"
@@ -892,8 +1124,8 @@
 				item: { count: 1, id: "wildernature:swift_fox_spawn_egg" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 26.0d
+			x: 6.0d
+			y: 16.5d
 		}
 		{
 			id: "17633E40D8FB7D5E"
@@ -902,8 +1134,8 @@
 				item: { count: 1, id: "crittersandcompanions:otter_spawn_egg" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 26.0d
+			x: -1.5d
+			y: 13.0d
 		}
 		{
 			id: "1641FE6C605599E4"
@@ -912,8 +1144,8 @@
 				item: { count: 1, id: "crittersandcompanions:dumbo_octopus_spawn_egg" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 26.0d
+			x: 0.0d
+			y: 16.5d
 		}
 		{
 			id: "039119DCEAB868F8"
@@ -922,8 +1154,8 @@
 				item: { count: 1, id: "crittersandcompanions:sea_bunny_spawn_egg" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 26.0d
+			x: -4.5d
+			y: 9.5d
 		}
 		{
 			id: "47F485C070CAEFB5"
@@ -932,8 +1164,8 @@
 				item: { count: 1, id: "crittersandcompanions:leaf_insect_spawn_egg" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 26.0d
+			x: 3.0d
+			y: 11.25d
 		}
 		{
 			id: "447A38475908BEF2"
@@ -942,8 +1174,8 @@
 				item: { count: 1, id: "faunaandorchestra:butterfly_spawn_egg" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 26.0d
+			x: 0.0d
+			y: 6.0d
 		}
 		{
 			id: "19D40D0DC63240D3"
@@ -957,8 +1189,8 @@
 				item: { count: 1, id: "faunaandorchestra:emperor_penguin_spawn_egg" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 26.0d
+			x: -1.5d
+			y: 16.5d
 		}
 		{
 			id: "5BD60DC8674FFEBD"
@@ -967,8 +1199,8 @@
 				item: { count: 1, id: "quark:crab_spawn_egg" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 28.0d
+			x: -3.0d
+			y: 7.75d
 		}
 		{
 			id: "71ED907267717B78"
@@ -977,8 +1209,8 @@
 				item: { count: 1, id: "quark:toretoise_spawn_egg" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 28.0d
+			x: -6.0d
+			y: 16.5d
 		}
 		{
 			id: "42F867F215874DC7"
@@ -987,8 +1219,8 @@
 				item: { count: 1, id: "youkaishomecoming:deer_spawn_egg" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 28.0d
+			x: 7.5d
+			y: 7.75d
 		}
 		{
 			id: "6FE50EEAC2BFFBCA"
@@ -997,8 +1229,8 @@
 				item: { count: 1, id: "youkaishomecoming:boar_spawn_egg" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 28.0d
+			x: 6.0d
+			y: 11.25d
 		}
 		{
 			id: "2AC9C3D0971C7A68"
@@ -1012,8 +1244,8 @@
 				item: { count: 1, id: "youkaishomecoming:crab_spawn_egg" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 28.0d
+			x: -1.5d
+			y: 7.75d
 		}
 		{
 			id: "174D55E31983631E"
@@ -1022,8 +1254,8 @@
 				item: { count: 1, id: "autumnity:snail_spawn_egg" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 28.0d
+			x: -4.5d
+			y: 7.75d
 		}
 		{
 			id: "1E0F2F60BECE7BC2"
@@ -1032,8 +1264,8 @@
 				item: { count: 1, id: "autumnity:turkey_spawn_egg" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 28.0d
+			x: -4.5d
+			y: 16.5d
 		}
 		{
 			id: "36B168BF3CC42425"
@@ -1042,8 +1274,8 @@
 				item: { count: 1, id: "longwings:butterfly_spawn_egg" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 30.0d
+			x: 1.5d
+			y: 6.0d
 		}
 		{
 			id: "514FB526D8EC5609"
@@ -1052,8 +1284,8 @@
 				item: { count: 1, id: "longwings:moth_spawn_egg" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 30.0d
+			x: 7.5d
+			y: 13.0d
 		}
 		{
 			id: "6AC91A81F65CB617"
@@ -1062,8 +1294,8 @@
 				item: { count: 1, id: "atmospheric:cochineal_spawn_egg" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 30.0d
+			x: -7.5d
+			y: 9.5d
 		}
 		{
 			id: "7A65158F13A57530"
@@ -1073,7 +1305,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 30.0d
+			y: 18.25d
 		}
 		{
 			id: "21D5A5D0E96EC78B"
@@ -1082,8 +1314,8 @@
 				item: { count: 1, id: "aquaculture:arrau_turtle_spawn_egg" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 30.0d
+			x: -1.5d
+			y: 18.25d
 		}
 		{
 			id: "6B3D0A1C8D8AA2FB"
@@ -1097,8 +1329,8 @@
 				item: { count: 1, id: "aquaculture:starshell_turtle_spawn_egg" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 30.0d
+			x: 1.5d
+			y: 18.25d
 		}
 		{
 			id: "1BC4D73235F525BC"
@@ -1107,8 +1339,8 @@
 				item: { count: 1, id: "crabbersdelight:crab_spawn_egg" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 30.0d
+			x: 0.0d
+			y: 7.75d
 		}
 		{
 			id: "210E28A3EDE9FE72"
@@ -1117,8 +1349,8 @@
 				item: { count: 1, id: "snuffles:snuffle_spawn_egg" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 32.0d
+			x: -4.5d
+			y: 18.25d
 		}
 	]
 }

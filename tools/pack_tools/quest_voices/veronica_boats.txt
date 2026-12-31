@@ -1,8 +1,5 @@
 # Boat quests: only an opening line, the original text stays untouched below it.
 
-= 007C4A4A05C279ED veronica
-+ I sell most of these parts, and I tested them with the manual open on my lap. This is what I wrote down. | Eu vendo boa parte dessas peças, e testei todas com o manual aberto no colo. Isto é o que eu anotei.
-
 = 5AFB032F4009F7F1 veronica
 + I like to have everything measured and labeled, and height is no exception. Let me show you my favorite dial. | Eu gosto de tudo medido e etiquetado, e a altura não é exceção. Deixa eu mostrar o meu medidor favorito.
 

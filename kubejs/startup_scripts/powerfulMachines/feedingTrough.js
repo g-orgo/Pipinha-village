@@ -62,7 +62,7 @@ const feedFunction = (
   }
   return fed;
 };
-global.runFeedingTrough = (be, inventory, block, level) => {
+global.runFeedingTrough = global.timed("feedingTrough", (be, inventory, block, level) => {
   let radius = 6;
   let hasAnimalFeed = global.inventoryHasItems(inventory, "society:animal_feed", 1) == 1;
   let hasCandiedFeed = global.inventoryHasItems(inventory, "society:candied_animal_feed", 1) == 1;
@@ -77,7 +77,7 @@ global.runFeedingTrough = (be, inventory, block, level) => {
   let initializedCount = 0;
   nearbyFarmAnimals = level
     .getEntitiesWithin(AABB.ofBlock(block).inflate(radius))
-    .filter((entity) => global.checkEntityTag(entity, "society:husbandry_animal"));
+    .filter((entity) => global.isPettableAnimal(entity));
 
   nearbyFarmAnimals.forEach((animal) => {
     let lastFed = animal.persistentData.getInt("ageLastFed");
@@ -100,7 +100,7 @@ global.runFeedingTrough = (be, inventory, block, level) => {
     facing: be.block.properties.facing,
     fill: String(fill),
   });
-};
+});
 StartupEvents.registry("block", (event) => {
   event
     .create("society:feeding_trough", "cardinal")

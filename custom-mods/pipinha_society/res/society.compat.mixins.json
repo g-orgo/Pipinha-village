@@ -4,6 +4,7 @@
   "package": "com.pipinha.society.mixin.compat",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "AltitudeModifierMixin",
     "BountyBoardMixin",
     "BountyCreatorMixin",
     "DewDropInvoker",

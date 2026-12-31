@@ -3,6 +3,7 @@
   "minVersion": "0.8",
   "package": "com.pipinha.eating.mixin",
   "compatibilityLevel": "JAVA_21",
+  "mixins": ["food.FoodDataMixin"],
   "client": ["GameplayEventsMixin", "KeyboardHandlerSwitchMixin", "ItemInHandRendererMixin"],
   "injectors": { "defaultRequire": 1 }
 }

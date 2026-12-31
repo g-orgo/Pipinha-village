@@ -22,8 +22,8 @@ narrator:0
 particles:0
 reducedDebugInfo:false
 renderClouds:"false"
-renderDistance:12
-simulationDistance:14
+renderDistance:6
+simulationDistance:8
 screenEffectScale:1.0
 soundDevice:""
 autoJump:false
@@ -48,7 +48,7 @@ mouseSensitivity:0.3204225352112676
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","vanillabackport","pamhc2trees","minecraft","biomeswevegone","biomesoplenty","mod/punchy:resourcepacks/punchy","generated/fragmentum_layer","mod_resources","moonlight:merged_pack","eatinganimations_compat","mod/culturaldelights:resourcepacks/supplementaries","file/6Immersive8_6Interfaces8.zip","file/6Immersive_Interfaces_Modded.zip","file/Better+Lanterns+v1.2(mc-1.21).zip","file/CreateSophBackpacks.zip","file/Create_Style_for_Refined_Storage.zip","file/Drigo-3D-Lantern-s-x-Punchy.zip","file/EatAnimation Farmer\u0027s Delight\u0027s Compat 1.20-26.x.zip","file/Enhanced Audio Ambience r2.zip","file/FA+Classic_Horses-v1.5.zip","file/FA-Objects-v2.1.3.zip","file/Fancy Crops v1.3.zip","file/Fluid-Foolish-1.0.1.zip","file/FreshAnimations_v1.10.4.zip","file/HyperPunchy-v2.8.zip","file/JadeStardewValleyTheme.zip","file/MobCrates_26.3_v2.4.zip","file/RAYs_3D_Ladders_v2.5.zip","file/SocietyCoins.zip","file/Stardew_plaques v1.0.zip","file/farmers-delight-x-punchy-1.0.0.zip","file/glow_up-1.0-1.21.zip","file/pipinha_overrides.zip","file/updated_aquaculture-1.1.zip","file/§6Immersive_Interfaces_Farmersdelight1.20-26.x.zip","file/§6Immersive_Interfaces_Quark1.20-26.x.zip","file/§6Immersive_Interfaces_Sophisticated_B_1.20-26.x.zip","file/§6Immersive§8_§6Interfaces§8_§6Accesories§8.zip","file/§6Immersive§8_§6Interfaces§8_§6cosmetic§8_§6armor§8_§6rework.zip","supplementaries:darker_ropes","scholar:colored_books","scholar:chiseled_bookshelf_colored_books","vinery:bushy_leaves","mod/meadow:resourcepacks/betterleaves","mod/meadow:resourcepacks/connectedtexturesupport","mod/minecraft_cursor:resourcepacks/cursors_extended","file/Extra Flowery GUI.zip","file/Overgrown Flowery Cursors.zip","file/Overgrown Flowery GUI.zip","file/Overgrown Flowery Hotbar.zip","file/HeartCrosshair.zip"]
+resourcePacks:["vanilla","serilum_mod_translations","vanillabackport","pamhc2trees","minecraft","biomeswevegone","biomesoplenty","mod/punchy:resourcepacks/punchy","generated/fragmentum_layer","mod_resources","moonlight:merged_pack","eatinganimations_compat","mod/culturaldelights:resourcepacks/supplementaries","file/6Immersive8_6Interfaces8.zip","file/6Immersive_Interfaces_Modded.zip","file/Better+Lanterns+v1.2(mc-1.21).zip","file/CreateSophBackpacks.zip","file/Create_Style_for_Refined_Storage.zip","file/Drigo-3D-Lantern-s-x-Punchy.zip","file/EatAnimation Farmer\u0027s Delight\u0027s Compat 1.20-26.x.zip","file/Enhanced Audio Ambience r2.zip","file/FA+Classic_Horses-v1.5.zip","file/FA-Objects-v2.1.3.zip","file/Fancy Crops v1.3.zip","file/Fluid-Foolish-1.0.1.zip","file/FreshAnimations_v1.10.4.zip","file/HyperPunchy-v2.8.zip","file/JadeStardewValleyTheme.zip","file/MobCrates_26.3_v2.4.zip","file/RAYs_3D_Ladders_v2.5.zip","file/SocietyCoins.zip","file/Stardew_plaques v1.0.zip","file/farmers-delight-x-punchy-1.0.0.zip","file/glow_up-1.0-1.21.zip","file/pipinha_overrides.zip","file/updated_aquaculture-1.1.zip","file/§6Immersive_Interfaces_Farmersdelight1.20-26.x.zip","file/§6Immersive_Interfaces_Quark1.20-26.x.zip","file/§6Immersive_Interfaces_Sophisticated_B_1.20-26.x.zip","file/§6Immersive§8_§6Interfaces§8_§6Accesories§8.zip","file/§6Immersive§8_§6Interfaces§8_§6cosmetic§8_§6armor§8_§6rework.zip","supplementaries:darker_ropes","scholar:colored_books","scholar:chiseled_bookshelf_colored_books","vinery:bushy_leaves","mod/meadow:resourcepacks/betterleaves","mod/meadow:resourcepacks/connectedtexturesupport","mod/minecraft_cursor:resourcepacks/cursors_extended","file/Extra Flowery GUI.zip","file/Overgrown Flowery Cursors.zip","file/Overgrown Flowery GUI.zip","file/Overgrown Flowery Hotbar.zip","file/HeartCrosshair.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -246,10 +246,10 @@ key_placebo.toggleWings:key.keyboard.keypad.8
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.unknown
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
-key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
 key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.z:ALT
 key_key.carry.desc:key.keyboard.left.shift
 key_key.kjgrass.config:key.keyboard.g
@@ -426,7 +426,6 @@ key_key.jade.show_recipes:key.keyboard.keypad.3
 key_key.jade.show_uses:key.keyboard.keypad.4
 key_key.jade.narrate:key.keyboard.keypad.5
 key_key.jade.show_details:key.keyboard.left.shift
-key_key.pipinha_curiosfix.curio_wheel:key.keyboard.left.alt
 key_key.parcool.fast_move:key.keyboard.left.control
 key_key.parcool.crawl:key.keyboard.c
 key_key.parcool.hang:key.mouse.right
@@ -438,7 +437,6 @@ key_key.parcool.hide_in_block:key.keyboard.c
 key_key.parcool.open_setting_skilltree:key.keyboard.p:ALT
 key_key.parcool.enable:key.keyboard.p:CONTROL
 key_key.paraglider.paragliderSettings:key.keyboard.p:CONTROL
-key_key.pipinha_freelook.free_look:key.keyboard.left.alt
 key_key.l2mods.up:key.keyboard.up
 key_key.l2mods.down:key.keyboard.down
 key_key.l2mods.left:key.keyboard.left
@@ -466,10 +464,12 @@ key_key.let_it_walk.dash:key.keyboard.f
 key_key.let_it_walk.grab:key.keyboard.r
 key_key.let_it_walk.crab:key.keyboard.v
 key_key.let_it_walk.lean_mode:key.keyboard.tab
+key_key.pipinha_freelook.free_look:key.keyboard.left.alt
+key_key.pipinha_curiosfix.curio_wheel:key.keyboard.left.alt
 key_key.pickup.item:key.keyboard.unknown
-key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
 key_key.punchy.triggerable.hyperpunchy_map_look:key.keyboard.g
 key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.j
+key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
 key_key.punchy_moves.camera_toggle_v:key.keyboard.unknown
 key_key.punchy_moves.camera_editor:key.keyboard.f7
 key_key.punchy_moves.free_camera:key.keyboard.unknown
@@ -491,12 +491,12 @@ key_key.punchy_moves.emote.quark_headbang:key.keyboard.unknown
 key_key.punchy_moves.emote.quark_weep:key.keyboard.unknown
 key_key.punchy_moves.emote.quark_facepalm:key.keyboard.unknown
 soundCategory_master:1.0
-soundCategory_music:0.3028169014084507
+soundCategory_music:0.08215962441314548
 soundCategory_record:0.307511737089202
 soundCategory_weather:0.5023474178403756
-soundCategory_block:0.6079812206572769
+soundCategory_block:0.5046948356807514
 soundCategory_hostile:0.25704225352112675
-soundCategory_neutral:0.1056338028169014
+soundCategory_neutral:0.20657276995305152
 soundCategory_player:0.5
 soundCategory_ambient:0.5070422535211268
 soundCategory_voice:1.0

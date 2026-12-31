@@ -1,7 +1,7 @@
 #!/bin/sh
 # Builds pipinha_society-1.0.0.jar inside a detached JDK 21 container (no local JDK needed)
 # and copies it to the instance mods folder. Usage: sh build.sh
-# Gives the KubeJS "society" namespace a display name, and holds the hostile spawn guard, the town palette check, the season plan, the morning report and the memory watch ([ramWatch] in the log).
+# Gives the KubeJS "society" namespace a display name, and holds the hostile spawn guard, the town palette check, the season plan, the morning report the memory watch ([ramWatch] in the log) and the speed watch ([perfWatch]).
 set -eu
 
 MOD_NAME=pipinha_society

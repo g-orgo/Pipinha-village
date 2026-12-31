@@ -50,7 +50,14 @@ function makeShip(x, y, z) {
   SHIPS[String(ship.id)] = ship;
   return ship;
 }
+// CreateAnchors: who is aboard a Create contraption (p.deck), and what the script asked for.
+var ANCHORS = { followed: {}, forgotten: 0, held: [] };
 var CLASSES = {
+  'com.pipinha.skybound.hull.CreateAnchors': {
+    follow: function (l, id, who) { var on = !!(who && who.deck); ANCHORS.followed[String(id)] = on || !!ANCHORS.followed[String(id)]; return on; },
+    forget: function (l, id) { ANCHORS.forgotten++; delete ANCHORS.followed[String(id)]; },
+    hold: function (p, id, lift) { ANCHORS.held.push(String(id)); },
+  },
   'dev.ryanhcode.sable.sublevel.tracking_points.SubLevelTrackingPointSavedData': { getOrLoad: function (l) { return l.points; } },
   'dev.ryanhcode.sable.Sable': { HELPER: { getTrackingOrVehicleSubLevel: function (p) { return p.ship; } } },
   'ht.treechop.api.ChopEvent$BeforeFellEvent': 'fell',

@@ -3,6 +3,7 @@ var OUT = [], RESULT = 0, ERRORS = [], TICKS = [], COMMANDS = [], EFFECTS = [], 
 function check(name, ok) { OUT.push((ok ? 'ok   ' : 'FAIL ') + name); if (!ok) RESULT++; }
 var console = { info: function () {}, log: function () {}, error: function (m) { ERRORS.push(String(m)); } };
 var global = {
+  timed: function (name, fn) { return fn; },
   runtime: {},
   petScareRadius: function (h) { return h < 5 ? 6 : 6 + 2 * (h - 4); },
   isTamedAnimal: function (a) { return a.owner !== null; },

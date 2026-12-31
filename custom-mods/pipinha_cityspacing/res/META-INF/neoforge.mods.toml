@@ -6,10 +6,13 @@ license="All Rights Reserved"
 modId="pipinha_cityspacing"
 version="1.0.0"
 displayName="Pipinha's Village City Spacing"
-description="Lost Cities cities become rare in new Pipinha's Village worlds: at most one city per grid cell, at least 2000 blocks between the edges of two cities, and one city near world 0,0. Older saves keep their cities."
+description="Lost Cities cities become rare in new Pipinha's Village worlds: at most one city per grid cell, at least 2000 blocks between the edges of two cities, and one city near world 0,0. Older saves keep their cities. On the floating islands, houses and towers accept hilly ground."
 
 [[mixins]]
 config="pipinha_cityspacing.mixins.json"
+
+[[mixins]]
+config="pipinha_cityspacing.structures.mixins.json"
 
 [[dependencies.pipinha_cityspacing]]
 modId="neoforge"
@@ -28,6 +31,13 @@ side="BOTH"
 [[dependencies.pipinha_cityspacing]]
 modId="lostcities"
 type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.pipinha_cityspacing]]
+modId="moogs_structures"
+type="optional"
 versionRange="*"
 ordering="AFTER"
 side="BOTH"

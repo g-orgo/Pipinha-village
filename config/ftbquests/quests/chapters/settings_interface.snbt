@@ -8,7 +8,52 @@
 		id: "minecraft:comparator"
 	}
 	id: "6D21F84A9C3B750E"
-	images: [ ]
+	images: [
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "789B27F90E661A4E"
+			image: "society:textures/gui/quest_link.png"
+			rotation: -147.995d
+			width: 2.752d
+			x: -1.0d
+			y: -0.625d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "4B7677D67A7782BC"
+			image: "society:textures/gui/quest_link.png"
+			rotation: -32.005d
+			width: 2.752d
+			x: 1.0d
+			y: -0.625d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "7FB258D2CC6FD79B"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 147.995d
+			width: 2.752d
+			x: -1.0d
+			y: 0.625d
+		}
+		{
+			alpha: 150
+			color: 13411235
+			height: 0.12d
+			id: "6CD140DD47CCA831"
+			image: "society:textures/gui/quest_link.png"
+			rotation: 32.005d
+			width: 2.752d
+			x: 1.0d
+			y: 0.625d
+		}
+	]
 	order_index: 6
 	quest_links: [ ]
 	quests: [
@@ -21,8 +66,8 @@
 				id: "656AD09E45594435"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -2.0d
+			y: -1.25d
 		}
 		{
 			icon: {
@@ -33,8 +78,8 @@
 				id: "58D13F7AC640E92B"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: 0.0d
+			x: 2.0d
+			y: -1.25d
 		}
 		{
 			icon: {
@@ -45,8 +90,8 @@
 				id: "5268786D837BACF0"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 2.5d
+			x: -2.0d
+			y: 1.25d
 		}
 		{
 			icon: {
@@ -57,20 +102,21 @@
 				id: "5330CA06B1E9BEE3"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: 2.5d
+			x: 2.0d
+			y: 1.25d
 		}
 		{
 			icon: {
 				id: "gamediscs:gaming_console"
 			}
 			id: "6EA5618181628D34"
+			size: 2.0d
 			tasks: [{
 				id: "56C063A91C4834B3"
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6EA5618181628D34"]
@@ -82,8 +128,8 @@
 				id: "5F3330533AD364D1"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: 5.0d
+			x: 0.0d
+			y: 2.25d
 		}
 	]
 }

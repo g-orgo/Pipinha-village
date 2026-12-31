@@ -1,0 +1,125 @@
+= 6B02010000000001 maria
+This stretch of the book belongs to whoever works the land. Finish everything on it and the season is ours! | Este pedaço do livro é de quem trabalha a terra. Termine tudo o que está nele e a estação é nossa!
+
+= 6B02010000000002 maria
+You did all of it! I counted twice, because I was so happy the first time that I lost track. | Você fez tudo! Contei duas vezes, porque na primeira fiquei tão feliz que me perdi.
+
+= 6B02020000000001 maria
+From here on it's you, me and the animals. Go through every step, they notice when you skip one! | Daqui para a frente somos você, eu e os bichos. Passe por cada etapa, eles percebem quando você pula uma!
+
+= 6B02020000000002 maria
+All done, and every animal is well fed! That's the part I'm proudest of. | Tudo pronto, e os bichos todos de barriga cheia! É disso que eu mais me orgulho.
+
+= 6B02030000000001 haruna
+The water has its own order. Follow it from one bank to the other, without skipping the middle. | A água tem a ordem dela. Siga de uma margem à outra, sem pular o meio.
+
+= 6B02030000000002 haruna
+You reached the other bank. Rest a little, the river will still be there tomorrow. | Você chegou à outra margem. Descanse um pouco, o rio ainda vai estar lá amanhã.
+
+= 6B02040000000001 ace
+Here's the winery side of things, partner. Every barrel counts, and none of them likes to be rushed. | Aqui é a parte da vinícola, parceria. Todo barril conta, e nenhum deles gosta de pressa.
+
+= 6B02040000000002 ace
+Nothing left to do here but wait for the barrels. My favorite part of the job. | Não sobrou nada aqui além de esperar os barris. Minha parte favorita do serviço.
+
+= 6B02050000000001 carlos
+The kitchen is yours, and I tell everyone I saw your talent first. Finish the whole menu, not only the main course. | A cozinha é sua, e eu conto para todo mundo que vi seu talento primeiro. Termine o cardápio inteiro, não só o prato principal.
+
+= 6B02050000000002 carlos
+Clean plates, full house. I'd say I taught you everything, but someone might ask you to confirm it. | Pratos limpos, casa cheia. Eu diria que ensinei tudo a você, mas alguém pode pedir para você confirmar.
+
+= 6B02060000000001 aiden
+This is the forge's side of the book. Take it one step at a time, I'll keep the fire lit for you. | Este é o lado da forja no livro. Vá um passo de cada vez, eu deixo o fogo aceso para você.
+
+= 6B02060000000002 aiden
+You finished every piece. I put my hammer down for a moment just to look at it. | Você terminou cada peça. Larguei o martelo um instante só para olhar.
+
+= 6B02070000000001 haruna
+What others lost is waiting for you here. Pick up every piece, even the small ones. | O que os outros perderam espera por você aqui. Recolha cada pedaço, até os pequenos.
+
+= 6B02070000000002 haruna
+Nothing was left behind. There are people who live a whole life without being able to say that. | Nada ficou para trás. Tem gente que vive uma vida inteira sem poder dizer isso.
+
+= 6B03010000000001 maria
+This stretch of the book belongs to whoever works the land. Finish everything on it and the season is ours! | Este pedaço do livro é de quem trabalha a terra. Termine tudo o que está nele e a estação é nossa!
+
+= 6B03010000000002 maria
+You did all of it! I counted twice, because I was so happy the first time that I lost track. | Você fez tudo! Contei duas vezes, porque na primeira fiquei tão feliz que me perdi.
+
+= 6B03020000000001 maria
+From here on it's you, me and the animals. Go through every step, they notice when you skip one! | Daqui para a frente somos você, eu e os bichos. Passe por cada etapa, eles percebem quando você pula uma!
+
+= 6B03020000000002 maria
+All done, and every animal is well fed! That's the part I'm proudest of. | Tudo pronto, e os bichos todos de barriga cheia! É disso que eu mais me orgulho.
+
+= 6B03030000000001 haruna
+The water has its own order. Follow it from one bank to the other, without skipping the middle. | A água tem a ordem dela. Siga de uma margem à outra, sem pular o meio.
+
+= 6B03030000000002 haruna
+You reached the other bank. Rest a little, the river will still be there tomorrow. | Você chegou à outra margem. Descanse um pouco, o rio ainda vai estar lá amanhã.
+
+= 6B03040000000001 ace
+Here's the winery side of things, partner. Every barrel counts, and none of them likes to be rushed. | Aqui é a parte da vinícola, parceria. Todo barril conta, e nenhum deles gosta de pressa.
+
+= 6B03040000000002 ace
+Nothing left to do here but wait for the barrels. My favorite part of the job. | Não sobrou nada aqui além de esperar os barris. Minha parte favorita do serviço.
+
+= 6B03050000000001 carlos
+The kitchen is yours, and I tell everyone I saw your talent first. Finish the whole menu, not only the main course. | A cozinha é sua, e eu conto para todo mundo que vi seu talento primeiro. Termine o cardápio inteiro, não só o prato principal.
+
+= 6B03050000000002 carlos
+Clean plates, full house. I'd say I taught you everything, but someone might ask you to confirm it. | Pratos limpos, casa cheia. Eu diria que ensinei tudo a você, mas alguém pode pedir para você confirmar.
+
+= 6B03060000000001 aiden
+This is the forge's side of the book. Take it one step at a time, I'll keep the fire lit for you. | Este é o lado da forja no livro. Vá um passo de cada vez, eu deixo o fogo aceso para você.
+
+= 6B03060000000002 aiden
+You finished every piece. I put my hammer down for a moment just to look at it. | Você terminou cada peça. Larguei o martelo um instante só para olhar.
+
+= 6B03070000000001 haruna
+What others lost is waiting for you here. Pick up every piece, even the small ones. | O que os outros perderam espera por você aqui. Recolha cada pedaço, até os pequenos.
+
+= 6B03070000000002 haruna
+Nothing was left behind. There are people who live a whole life without being able to say that. | Nada ficou para trás. Tem gente que vive uma vida inteira sem poder dizer isso.
+
+= 6B04010000000001 maria
+This stretch of the book belongs to whoever works the land. Finish everything on it and the season is ours! | Este pedaço do livro é de quem trabalha a terra. Termine tudo o que está nele e a estação é nossa!
+
+= 6B04010000000002 maria
+You did all of it! I counted twice, because I was so happy the first time that I lost track. | Você fez tudo! Contei duas vezes, porque na primeira fiquei tão feliz que me perdi.
+
+= 6B04020000000001 maria
+From here on it's you, me and the animals. Go through every step, they notice when you skip one! | Daqui para a frente somos você, eu e os bichos. Passe por cada etapa, eles percebem quando você pula uma!
+
+= 6B04020000000002 maria
+All done, and every animal is well fed! That's the part I'm proudest of. | Tudo pronto, e os bichos todos de barriga cheia! É disso que eu mais me orgulho.
+
+= 6B04030000000001 haruna
+The water has its own order. Follow it from one bank to the other, without skipping the middle. | A água tem a ordem dela. Siga de uma margem à outra, sem pular o meio.
+
+= 6B04030000000002 haruna
+You reached the other bank. Rest a little, the river will still be there tomorrow. | Você chegou à outra margem. Descanse um pouco, o rio ainda vai estar lá amanhã.
+
+= 6B04040000000001 ace
+Here's the winery side of things, partner. Every barrel counts, and none of them likes to be rushed. | Aqui é a parte da vinícola, parceria. Todo barril conta, e nenhum deles gosta de pressa.
+
+= 6B04040000000002 ace
+Nothing left to do here but wait for the barrels. My favorite part of the job. | Não sobrou nada aqui além de esperar os barris. Minha parte favorita do serviço.
+
+= 6B04050000000001 carlos
+The kitchen is yours, and I tell everyone I saw your talent first. Finish the whole menu, not only the main course. | A cozinha é sua, e eu conto para todo mundo que vi seu talento primeiro. Termine o cardápio inteiro, não só o prato principal.
+
+= 6B04050000000002 carlos
+Clean plates, full house. I'd say I taught you everything, but someone might ask you to confirm it. | Pratos limpos, casa cheia. Eu diria que ensinei tudo a você, mas alguém pode pedir para você confirmar.
+
+= 6B04060000000001 aiden
+This is the forge's side of the book. Take it one step at a time, I'll keep the fire lit for you. | Este é o lado da forja no livro. Vá um passo de cada vez, eu deixo o fogo aceso para você.
+
+= 6B04060000000002 aiden
+You finished every piece. I put my hammer down for a moment just to look at it. | Você terminou cada peça. Larguei o martelo um instante só para olhar.
+
+= 6B04070000000001 haruna
+What others lost is waiting for you here. Pick up every piece, even the small ones. | O que os outros perderam espera por você aqui. Recolha cada pedaço, até os pequenos.
+
+= 6B04070000000002 haruna
+Nothing was left behind. There are people who live a whole life without being able to say that. | Nada ficou para trás. Tem gente que vive uma vida inteira sem poder dizer isso.

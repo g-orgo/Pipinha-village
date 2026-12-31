@@ -34,6 +34,10 @@ CP=$CP:/opt/libs/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240
 CP=$CP:/opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.jar
 CP=$CP:/opt/libs/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar
 CP=$CP:$(find /opt/libs -name "*.jar" | while read -r j; do jar tf "$j" >/dev/null 2>&1 && printf "%s:" "$j"; done)
+# MixinExtras ships nested inside NeoForge; Catnip (Ponder) inside Create.
+mkdir -p /src/out/rt
+(cd /src/out/rt && jar xf /opt/libs/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-universal.jar META-INF/jarjar/mixinextras-neoforge-0.5.5.jar && jar xf /mods/create-1.21.1-6.0.10.jar META-INF/jarjar)
+CP=$CP:$(find /src/out/rt /mods -name "*.jar" | tr "\n" ":")
 mkdir -p /src/out/classes
 javac -proc:none --release 21 -d /src/out/classes -cp "$CP" $(find src -name "*.java")
 cp -r res/. /src/out/classes/

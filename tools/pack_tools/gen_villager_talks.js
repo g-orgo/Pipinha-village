@@ -8,6 +8,8 @@
 //                "+ en | pt" is small talk to the player.
 //                bought, gift, meh, bad and visit open what is said about something the player did with
 //                that villager (global.rememberVillager), also with "+". All but visit name the {item}.
+//                "+" suits any item; "+food", "+drink", "+food,drink" and "+thing" only that sort of item
+//                (global.villagerItemSort). Every sort needs at least one text. Clothes count as thing.
 // partners.txt   "= Name profession" opens the player's partner in that profession (professionPartners, in
 //                townLines.js), with the same low, mid and high small talk.
 // Nothing said to the player may wait for an answer. %s is the player's name. In Portuguese the player's
@@ -25,6 +27,7 @@ const PARTNERS = JSON.parse(fs.readFileSync(path.join(__dirname, "profession_rom
 const BONDS = ["couple", "crush", "friends", "boss", "rivals", "tense", "neighbors"];
 const TIERS = ["low", "mid", "high"];
 const MEMORIES = ["bought", "gift", "meh", "bad", "visit"];
+const SORTS = ["food", "drink", "thing"];
 const texts = { en_us: {}, pt_br: {} };
 const pairs = [];
 const direct = [];
@@ -94,12 +97,14 @@ const readDirect = (line) => {
   let match;
   if ((match = line.match(/^= (\w+)$/))) {
     npc = npcOf(match[1]);
-    recent[npc] = { bought: 0, gift: 0, meh: 0, bad: 0, visit: 0 };
+    recent[npc] = { bought: [], gift: [], meh: [], bad: [], visit: [] };
   } else if (TIERS.includes(line) || MEMORIES.includes(line)) {
     tier = line;
-  } else if ((match = line.match(/^\+ (.+)$/)) && MEMORIES.includes(tier)) {
-    put(`society_talk.recent.${npc}.${tier}.${recent[npc][tier]++}`, match[1]);
-  } else if (match) {
+  } else if ((match = line.match(/^\+([a-z,]*) (.+)$/)) && MEMORIES.includes(tier)) {
+    if (match[1] && (tier === "visit" || !match[1].split(",").every((sort) => SORTS.includes(sort)))) fail(`unknown sort of item ${match[1]}`);
+    put(`society_talk.recent.${npc}.${tier}.${recent[npc][tier].length}`, match[2]);
+    recent[npc][tier].push(match[1] || "any");
+  } else if ((match = line.match(/^\+ (.+)$/))) {
     const number = direct.filter((talk) => talk.npc === npc && talk.tier === tier).length;
     const id = `${npc}_${tier}_${number}`;
     direct.push({ id, npc, tier });
@@ -127,7 +132,11 @@ ids.forEach((id) => TIERS.forEach((level) => {
 Object.keys(PARTNERS).forEach((id) => TIERS.forEach((level) => {
   if (!direct.some((talk) => talk.prof === id && talk.tier === level)) fail(`partner of the ${id} ${level}: no text`);
 }));
-ids.forEach((id) => MEMORIES.forEach((kind) => { if (!recent[id][kind]) fail(`${id} ${kind}: no text`); }));
+ids.forEach((id) => MEMORIES.forEach((kind) => {
+  SORTS.forEach((sort) => {
+    if (!recent[id][kind].some((sorts) => sorts === "any" || sorts.split(",").includes(sort))) fail(`${id} ${kind}: no text for ${sort}`);
+  });
+}));
 
 const langDir = path.join(root, "kubejs/assets/society_talk/lang");
 fs.mkdirSync(langDir, { recursive: true });

@@ -22,7 +22,14 @@ function Vehicle() {}
 Vehicle.prototype = new Ent();
 var SABLE = { getTrackingOrVehicleSubLevel: function (p) { return p.ship; } };
 SABLE['getContaining(net.minecraft.world.entity.Entity)'] = function (p) { return p.plot || null; };
+// Create: entity.deck is the contraption it stands or sits on, with its vertical speed in blocks per second.
+var Contraption = function () {};
 var CLASSES = {
+  'com.pipinha.skybound.hull.CreateDecks': {
+    aboard: function (e) { return e.deck || (e.vehicle && e.vehicle.deck) || null; },
+    verticalSpeed: function (deck) { return deck.speed; },
+  },
+  'com.simibubi.create.content.contraptions.AbstractContraptionEntity': Contraption,
   'dev.ryanhcode.sable.Sable': { HELPER: SABLE },
   'net.minecraft.world.entity.LivingEntity': Living,
   'net.minecraft.world.entity.vehicle.VehicleEntity': Vehicle,

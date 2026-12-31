@@ -79,6 +79,8 @@ const saveHomePoint = (level, block, uuid) => {
   } else {
     homeTrackingPoints(level).setTrackingPoint(id, new TrackingPoint(false, null, null, at, null));
   }
+  // On a Create contraption the point is kept in place by the pipinha_skybound mod.
+  Java.loadClass("com.pipinha.skybound.hull.CreateAnchors").follow(level, id, null);
   saved.putString(uuid, `${String(level.dimension)}|${String(id)}`);
   data.put(HOME_POINTS_KEY, saved);
   return String(id);
@@ -94,6 +96,7 @@ const forgetHomePoint = (level, uuid) => {
   data.put(HOME_POINTS_KEY, saved);
   if (parts[0] === String(level.dimension)) {
     homeTrackingPoints(level).removeTrackingPoint(Java.loadClass("java.util.UUID").fromString(parts[1]));
+    Java.loadClass("com.pipinha.skybound.hull.CreateAnchors").forget(level, Java.loadClass("java.util.UUID").fromString(parts[1]));
   }
 };
 

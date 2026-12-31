@@ -53,6 +53,11 @@ public final class Stature {
         return factor == 1.0F ? 0.0F : (factor - 1.0F) * (drawnHeight(entity) - pivot(entity));
     }
 
+    /** Blocks that one pixel of the player model takes in the world. */
+    public static float playerPixel(AbstractClientPlayer player) {
+        return DRAWN_PLAYER_HEIGHT / 32.0F * factor(player) * player.getScale();
+    }
+
     private static float factor(Entity entity) {
         float wanted = wantedHeight(entity);
         return wanted <= 0.0F ? 1.0F : wanted / drawnHeight(entity);

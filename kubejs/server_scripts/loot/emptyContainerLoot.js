@@ -11,8 +11,9 @@ console.info("[SOCIETY] emptyContainerLoot.js loaded");
 //   barrel follows that structure's own chest; with no neighbor, drawers and cabinets are bedroom, the rest home.
 // Each container is checked once: a NeoForge persistent flag marks it, so a looted container is never refilled.
 // Containers placed by a player are flagged on placement, claimed chunks (player bases) are skipped, and so
-// are Sable contraption plots (far away coordinates). Runs from sunlitTownsLife.js (town population and the
-// per-chunk retrofit of every loaded overworld chunk). Diagnostic log: [lootFill].
+// are Sable contraption plots (far away coordinates). Runs from sunlitTownsLife.js (town population) and, for
+// every chunk loaded in the vanilla dimensions, from the queue of startup_scripts/forgeEvents/lootFillChunks.js
+// drained at the end of this file. Diagnostic log: [lootFill].
 const $LootFillRL = Java.loadClass("net.minecraft.resources.ResourceLocation");
 const $LootFillKey = Java.loadClass("net.minecraft.resources.ResourceKey");
 const $LootFillRegistries = Java.loadClass("net.minecraft.core.registries.Registries");
@@ -25,6 +26,8 @@ const LOOT_FILL = {
   minSize: 3,
   // Sable plots live around 20 million blocks out; nothing generated sits beyond this
   maxChunk: 62500,
+  // time the chunk queue may use per server tick
+  budgetMs: 5,
   // never filled: redstone parts, single slot pots, cooking blocks, trash cans
   skip: /hopper|dropper|dispenser|crafter|decorated_pot|lectern|jukebox|brewing|furnace|smoker|campfire|chiseled_bookshelf|trash|garbage|recycl/,
   rules: [
@@ -96,7 +99,8 @@ const pipinhaFillContainers = (level, cx, cz) => {
       bid = String(b.getBlockState().getBlock().getDescriptionId());
       if (LOOT_FILL.skip.test(bid) || b.getContainerSize() < LOOT_FILL.minSize) return;
       table = b.getLootTable();
-      if (table != null) {
+      // never compare it with null: Rhino calls ResourceKey.specialEquals, which throws past every catch
+      if (table) {
         if (!LOOT_FILL.noLend.test(bid) && !LOOT_FILL.noLendTable.test(String(table.location()))) sources.push({ be: b, table: table });
         if (!b.getPersistentData().getBoolean(LOOT_FILL.flag)) lootFillMark(b);
         return;
@@ -158,3 +162,23 @@ BlockEvents.placed((e) => {
     lootFillWarn("placed flag", err);
   }
 });
+
+// every loaded chunk is checked, so structures of any mod get their empty containers filled
+ServerEvents.tick(global.timed("lootFill", (e) => {
+  let queue = global.pipinhaLootFillQueue, levels = {}, started = 0, item = null, f = null, level = null;
+  if (!queue || queue.isEmpty()) return;
+  try {
+    e.server.getAllLevels().forEach((l) => (levels[String(l.dimension)] = l));
+    started = Date.now();
+    while (Date.now() - started < LOOT_FILL.budgetMs) {
+      item = queue.poll();
+      if (!item) break;
+      f = String(item).split("|");
+      level = levels[f[0]];
+      // a chunk that already unloaded comes back to the queue the next time it loads
+      if (level && level.hasChunk(parseInt(f[1]), parseInt(f[2]))) pipinhaFillContainers(level, parseInt(f[1]), parseInt(f[2]));
+    }
+  } catch (err) {
+    lootFillWarn("chunk queue", err);
+  }
+}));

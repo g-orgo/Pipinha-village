@@ -4,7 +4,7 @@ Cada missão com dono é contada por um morador: retrato, nome e o texto na fala
 Fonte: `*.txt` desta pasta. Aplicar: `python3 -I tools/pack_tools/gen_quest_voices.py` (`--check` só confere).
 Rodar de novo depois de `build_pet_guide.py` ou `build_airship_guide.py`, que regravam os textos dos capítulos deles.
 
-O capítulo 0 (`prologue.txt`) é contado pelos moradores. Continuam com o narrador: as caixas dele de JEI/EMI e de experiência pacífica, as que saíram dele para os Guias, Seu Barco Voador (menos a abertura e a última caixa), regras de bundle e missões de interface ou configuração.
+O capítulo 0 (`prologue.txt`) é contado pelos moradores. Continuam com o narrador: as caixas dele de JEI/EMI e de experiência pacífica, as que saíram dele para os Guias, as do barco inicial, no Capítulo I (menos a abertura e a última caixa), regras de bundle e missões de interface ou configuração.
 
 ## Formato
 

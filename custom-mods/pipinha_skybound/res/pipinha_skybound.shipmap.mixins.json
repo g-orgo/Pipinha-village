@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.skybound.shipmap.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ShipMapSyncManagerMixin"
+  ],
+  "client": [
+    "ShipMapIconMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

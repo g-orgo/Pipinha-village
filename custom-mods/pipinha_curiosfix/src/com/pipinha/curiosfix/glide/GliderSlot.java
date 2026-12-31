@@ -4,9 +4,12 @@ import com.mojang.logging.LogUtils;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.shapes.VoxelShape;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.ICancellableEvent;
 import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.event.entity.living.LivingSwapItemsEvent;
 import net.neoforged.neoforge.event.entity.player.AttackEntityEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
@@ -29,7 +32,13 @@ public final class GliderSlot {
     public static final String ID = "paraglider";
 
     private static final Logger LOGGER = LogUtils.getLogger();
+    private static final double CLEAR_BELOW = 3.0;
+    private static final double CLEAR_SIDEWAYS = 0.5;
+    private static final double EPSILON = 1.0E-4;
+    private static final boolean SABLE = ModList.get().isLoaded("sable");
+    private static final boolean CREATE = ModList.get().isLoaded("create");
     private static boolean logged;
+    private static boolean loggedBlocked;
 
     private GliderSlot() {
     }
@@ -62,7 +71,39 @@ public final class GliderSlot {
             return false;
         }
         ItemStack stack = equipped(player);
-        return !stack.isEmpty() && ParagliderUtils.getCaps(stack).canDoParagliding(player, stack);
+        if (stack.isEmpty() || !ParagliderUtils.getCaps(stack).canDoParagliding(player, stack)) {
+            return false;
+        }
+        if (hasCollisionNear(player)) {
+            if (!loggedBlocked) {
+                loggedBlocked = true;
+                LOGGER.info("[gliderSlot] collision within {} blocks below or {} to the sides, not opening",
+                        CLEAR_BELOW, CLEAR_SIDEWAYS);
+            }
+            return false;
+        }
+        return true;
+    }
+
+    /**
+     * The slot paraglider only opens in clear air: no block collision within 3 blocks below the
+     * player's body or half a block to the sides. The blocks of contraptions, of Sable and of
+     * Create, count as ground too.
+     * The held paraglider skips this check.
+     */
+    private static boolean hasCollisionNear(Player player) {
+        AABB area = new AABB(
+                player.getX() - CLEAR_SIDEWAYS - EPSILON, player.getY() - CLEAR_BELOW - EPSILON,
+                player.getZ() - CLEAR_SIDEWAYS - EPSILON,
+                player.getX() + CLEAR_SIDEWAYS + EPSILON, player.getY() + player.getBbHeight() + EPSILON,
+                player.getZ() + CLEAR_SIDEWAYS + EPSILON);
+        for (VoxelShape shape : player.level().getBlockCollisions(null, area)) {
+            if (!shape.isEmpty()) {
+                return true;
+            }
+        }
+        return SABLE && SableGround.hasCollision(player, area)
+                || CREATE && CreateGround.hasCollision(player, area, SABLE);
     }
 
     /** The worn paraglider in use right now, or an empty stack. Works on both sides. */

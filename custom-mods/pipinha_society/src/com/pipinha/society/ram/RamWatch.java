@@ -52,6 +52,10 @@ public final class RamWatch extends Thread {
             thread = null;
         }
 
+        Thread thread() {
+            return thread;
+        }
+
         private long stuckMs() {
             Thread t = thread;
             return t == null || !t.isAlive() ? 0 : now() - at;

@@ -5,8 +5,10 @@ import com.pipinha.society.morning.MorningReportPayload;
 import com.pipinha.society.morning.SleepUntilMorning;
 import com.pipinha.society.morning.client.MorningReportHud;
 import com.pipinha.society.memory.NestedJars;
+import com.pipinha.society.ram.PerfWatch;
 import com.pipinha.society.ram.RamWatch;
 import com.pipinha.society.ram.ServerBeat;
+import com.pipinha.society.ram.client.FrameClock;
 import com.pipinha.society.ram.client.PlayerActivity;
 import com.pipinha.society.season.SeasonCommand;
 import com.pipinha.society.season.SeasonPlanPayload;
@@ -24,7 +26,7 @@ import org.slf4j.Logger;
 // Registers the "society" mod id so the KubeJS items under that namespace show "Society" as their
 // mod name (EMI, JEI, Jade, mod list), as the 1.20.1 society jar did, the hostile spawn guard and
 // its chat warnings, the check of the town palettes, the season plan (region and length of the seasons),
-// the sleep that lasts until 6:00, the morning report and the memory watch that writes to the log.
+// the sleep that lasts until 6:00, the morning report and the memory and speed watches that write to the log.
 @Mod("society")
 public class Society {
 
@@ -47,9 +49,11 @@ public class Society {
             NeoForge.EVENT_BUS.register(MorningReportHud.class);
             modBus.addListener(MorningReportHud::registerLayer);
             NeoForge.EVENT_BUS.register(PlayerActivity.class);
+            NeoForge.EVENT_BUS.register(FrameClock.class);
             RamWatch.activity = PlayerActivity::summary;
         }
         new RamWatch(Path.of("/proc")).start();
+        new PerfWatch().start();
         Thread nestedJars = new Thread(Society::moveNestedJars, "nestedJars");
         nestedJars.setDaemon(true);
         nestedJars.start();

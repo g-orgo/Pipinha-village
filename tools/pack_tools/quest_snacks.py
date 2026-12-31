@@ -21,58 +21,6 @@ QUESTS = "config/ftbquests/quests"
 LANG_SNBT = QUESTS + "/lang/en_us.snbt"
 LOCALIZER = "kubejs/assets/ftbquestlocalizer/lang/%s.json"
 
-COLORS = ["white", "light_gray", "gray", "black", "brown", "red", "orange", "yellow",
-          "lime", "green", "cyan", "light_blue", "blue", "purple", "magenta", "pink"]
-
-# Cosmetic draw: (share of the table in %, entries). Each entry is one outfit piece and splits its
-# share evenly among its variants, so 16 dyed sweaters do not bury the other clothes.
-# Looks only: no combat armor and nothing with powers (Relics, Botania rings, LSO thermal sets).
-COSMETICS = [
-    # clothes
-    (55, [
-        ["etcetera:%s_sweater" % c for c in COLORS], ["etcetera:trader_robe"],
-        ["candlelight:shirt"], ["candlelight:formal_shirt"], ["candlelight:trousers_and_vest"],
-        ["candlelight:dress"], ["candlelight:chefs_jacket"], ["candlelight:chefs_pants"],
-        ["candlelight:chefs_boots"], ["brewery:brewfest_dress"], ["brewery:brewfest_blouse"],
-        ["brewery:brewfest_regalia"], ["brewery:brewfest_trousers"], ["brewery:brewfest_shoes"],
-        ["brewery:brewfest_boots"], ["vinery:winemaker_apron"], ["vinery:winemaker_leggings"],
-        ["vinery:winemaker_boots"], ["beachparty:trunks"], ["beachparty:bikini"],
-        ["wildernature:fur_cloak"], ["windswept:snow_boots"],
-    ]),
-    # hats
-    (25, [
-        ["simplehats:hatbag_common"], ["simplehats:hatbag_common"], ["simplehats:hatbag_uncommon"],
-        ["etcetera:%s_hat" % c for c in COLORS], ["railways:%s_conductor_cap" % c for c in COLORS],
-        ["candlelight:cooking_hat"], ["candlelight:flower_crown"],
-        ["brewery:brewfest_hat", "brewery:brewfest_hat_red"],
-        ["vinery:straw_hat", "youkaishomecoming:straw_hat", "hearthandharvest:farmers_hat"],
-        ["beachparty:beach_hat"], ["herbalbrews:top_hat"], ["herbalbrews:witch_hat"],
-        ["wildernature:stylin_purple_hat"], ["windswept:lavender_crown"],
-        ["windswept:antler_helmet"], ["crittersandcompanions:acorn_hat"],
-    ]),
-    # accessories
-    (20, [
-        ["candlelight:necktie"], ["crabbersdelight:pearl_necklace"], ["beachparty:sunglasses"],
-        ["beachparty:swim_wings"],
-        ["beachparty:rubber_ring_%s" % v for v in ("axolotl", "blue", "pelican", "pink", "stripped")],
-    ] + [["botania:cosmetic_%s" % v] for v in (
-        "puffy_scarf", "black_bowtie", "black_tie", "red_glasses", "orange_shades",
-        "groucho_glasses", "engineer_goggles", "eyepatch", "cat_ears", "red_ribbons",
-        "polka_dotted_bows", "pink_flower_bud", "blue_butterfly", "four_leaf_clover", "witch_pin",
-        "devil_horns", "devil_tail", "unicorn_horn")]),
-]
-
-
-def cosmetic_items():
-    """[(id, weight)] of the cosmetic table; the weights add up to 100."""
-    out = {}
-    for share, entries in COSMETICS:
-        for variants in entries:
-            for item in variants:
-                out[item] = out.get(item, 0) + share / len(entries) / len(variants)
-    return [(item, round(w, 3)) for item, w in out.items()]
-
-
 # Low nutrition foods and drinks with low LSO hydration/saturation; canonical ids of
 # normalizeDuplicateItems.js. Weights are equal so Spice of Life sees variety.
 TABLES = {
@@ -99,7 +47,10 @@ TABLES = {
     },
     "quest_cosmetic": {
         "id": "4C7E9A3B5F6D8123",
-        "items": cosmetic_items(),
+        # One custom reward: kubejs/server_scripts/loot/uniqueCosmetics.js draws a piece the player does not
+        # have from kubejs/data/society/loot_table/cosmetic (looks only, no combat armor, nothing with powers).
+        "custom": "4E1B7C93A6D20F58",
+        "icon": "etcetera:red_sweater",
         "title": {"en_us": "Quest Cosmetic", "pt_br": "Cosmético da missão"},
     },
 }
@@ -134,14 +85,19 @@ def write_tables(used):
     order = max(orders) + 1
     for name, t in TABLES.items():
         lines = []
-        for entry in t["items"]:
+        extra = ""
+        if "custom" in t:
+            used.add(t["custom"])
+            lines.append('\t\t{ id: "%s", type: "custom" }' % t["custom"])
+            extra = "\thide_tooltip: true\n\ticon: { id: \"%s\" }\n" % t["icon"]
+        for entry in t.get("items", []):
             item, weight = entry if isinstance(entry, tuple) else (entry, None)
             rid = "%016X" % (h(name, item) & 0x7FFFFFFFFFFFFFFF)
             used.add(rid)
             w = ", weight: %sf" % float(weight) if weight else ""
             lines.append('\t\t{ id: "%s", item: { count: 1, id: "%s" }%s }' % (rid, item, w))
-        text = "{\n\tid: \"%s\"\n\tloot_size: 1\n\torder_index: %d\n\trewards: [\n%s\n\t]\n}\n" % (
-            t["id"], order, "\n".join(lines))
+        text = "{\n%s\tid: \"%s\"\n\tloot_size: 1\n\torder_index: %d\n\trewards: [\n%s\n\t]\n}\n" % (
+            extra, t["id"], order, "\n".join(lines))
         order += 1
         path = "%s/reward_tables/%s.snbt" % (QUESTS, name)
         if os.path.exists(path) and loads(open(path, encoding="utf-8").read()) == loads(text):

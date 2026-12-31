@@ -7,6 +7,7 @@ import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexBuffer;
 import com.mojang.logging.LogUtils;
 import com.pipinha.skybound.PipinhaSkybound;
+import com.pipinha.skybound.SkyboundClientConfig;
 import java.io.IOException;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
@@ -83,7 +84,7 @@ final class VoidSmoke {
 
     static void draw(RenderLevelStageEvent event, float strength, int lodDepth) {
         RenderTarget target = Minecraft.getInstance().getMainRenderTarget();
-        VoidFogConfig.Quality quality = VoidFogConfig.QUALITY.get();
+        SkyboundClientConfig.Quality quality = SkyboundClientConfig.QUALITY.get();
         resize(Mth.positiveCeilDiv(target.width, quality.scale), Mth.positiveCeilDiv(target.height, quality.scale));
         startTimer();
 
@@ -217,7 +218,7 @@ final class VoidSmoke {
         }
     }
 
-    private static void stopTimer(VoidFogConfig.Quality quality, int lodDepth) {
+    private static void stopTimer(SkyboundClientConfig.Quality quality, int lodDepth) {
         if (frames == 1) {
             LOGGER.info("[voidsmoke] drawing {}x{} at {}, lod depth texture {}, gl error {}", width, height, quality,
                     lodDepth, GlStateManager._getError());

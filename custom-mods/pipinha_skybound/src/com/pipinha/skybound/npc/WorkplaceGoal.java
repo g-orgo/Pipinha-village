@@ -3,13 +3,14 @@ package com.pipinha.skybound.npc;
 import com.mojang.logging.LogUtils;
 import de.markusbordihn.easynpc.entity.easynpc.EasyNPC;
 import de.markusbordihn.easynpc.entity.easynpc.data.NavigationDataCapable;
-import dev.ryanhcode.sable.sublevel.SubLevel;
+import com.pipinha.skybound.hull.Hull;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.EnumSet;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Objects;
 import java.util.Random;
 import java.util.Set;
 import java.util.UUID;
@@ -70,7 +71,14 @@ final class WorkplaceGoal extends AboardGoal {
     private static final int TREE_HEIGHT = 16;
     private static final double HELM_DISTANCE = 3.5;
     private static final double ANIMAL_LEASH = 4.0;
-    private static final double TALK_DISTANCE = 6.0;
+    // She stands this far from the skin of the animal, and never touches its box, which would push it away.
+    private static final double PET_GAP = 0.45;
+    private static final double BOX_GAP = 0.35;
+    // How far from the middle of her cell she may go for that, and how much the animal may move before she does again.
+    private static final double MAX_STEP_CLOSER = 0.7;
+    private static final double RESTAND = 0.35;
+    // An animal waits for her from here on.
+    private static final double CALL_DISTANCE = 3.0;
     private static final double SAME_PLACE = 0.8;
     private static final double NEAR = 1.2;
     private static final double CENTERED = 0.25;
@@ -90,7 +98,7 @@ final class WorkplaceGoal extends AboardGoal {
     @Nullable
     private Place place;
     @Nullable
-    private SubLevel placeShip;
+    private Hull placeShip;
     @Nullable
     private Block block;
     private int nextSearchTick;
@@ -98,6 +106,9 @@ final class WorkplaceGoal extends AboardGoal {
     private int endTick;
     private boolean arrived;
     private int nextPetTick;
+    // Where she stands to reach the animal, in the coordinates of the contraption.
+    @Nullable
+    private Vec3 besideAnimal;
     // The animals already seen in this round.
     private final Set<UUID> seen = new HashSet<>();
     private boolean lost;
@@ -124,7 +135,7 @@ final class WorkplaceGoal extends AboardGoal {
             return false;
         }
         this.nextSearchTick = this.mob.tickCount + SEARCH_INTERVAL_TICKS;
-        SubLevel ship = this.ship();
+        Hull ship = this.ship();
         Deck deck = new Deck(ship, this.mob);
         this.place = this.choosePlace(deck);
         if (this.place == null) {
@@ -279,6 +290,7 @@ final class WorkplaceGoal extends AboardGoal {
     public void start() {
         this.lost = false;
         this.arrived = false;
+        this.besideAnimal = null;
         this.endTick = this.mob.tickCount + MAX_WALK_TICKS;
         // The goal this one interrupts clears the path found in canUse, so tick() walks right away.
         this.nextWalkTick = this.mob.tickCount;
@@ -287,7 +299,7 @@ final class WorkplaceGoal extends AboardGoal {
     @Override
     public boolean canContinueToUse() {
         return !this.lost && this.place != null && this.mob.tickCount < this.endTick
-                && !this.mob.isPassenger() && !this.mob.isVehicle() && this.ship() == this.placeShip;
+                && !this.mob.isPassenger() && !this.mob.isVehicle() && Objects.equals(this.ship(), this.placeShip);
     }
 
     @Override
@@ -318,8 +330,12 @@ final class WorkplaceGoal extends AboardGoal {
         }
         this.passReachedNode();
         Deck deck = new Deck(this.placeShip, this.mob);
+        if (this.place.target.animal != null) {
+            this.meetAnimal(deck, this.place.target.animal);
+        }
         Target target = this.place.target;
-        Vec3 station = Vec3.atBottomCenterOf(this.place.spot);
+        Vec3 station = target.animal != null ? this.standBeside(deck, target.animal)
+                : Vec3.atBottomCenterOf(this.place.spot);
         Vec3 offset = deck.toLocal(this.mob.position()).subtract(station);
         // On another floor, right above or below the spot, the villager has not arrived yet.
         double distance = Math.abs(offset.y) > NEAR ? offset.length() : offset.horizontalDistance();
@@ -328,13 +344,13 @@ final class WorkplaceGoal extends AboardGoal {
             return;
         }
         if (distance > NEAR) {
-            if (this.mob.getNavigation().isDone() && this.mob.tickCount >= this.nextWalkTick) {
+            if (this.walk().isDone() && this.mob.tickCount >= this.nextWalkTick) {
                 this.nextWalkTick = this.mob.tickCount + REWALK_TICKS;
                 this.lost = !this.walkTo(this.place.spot);
             }
             return;
         }
-        if (!this.mob.getNavigation().isDone()) {
+        if (!this.walk().isDone()) {
             return;
         }
         Vec3 stand = deck.toWorld(station);
@@ -352,7 +368,6 @@ final class WorkplaceGoal extends AboardGoal {
                     : BuiltInRegistries.BLOCK.getKey(this.block)) + " " + target.pos.toShortString());
         }
         if (target.animal != null) {
-            this.faceAnimal(target.animal);
             if (this.mob.tickCount >= this.nextPetTick) {
                 this.nextPetTick = this.mob.tickCount + PET_INTERVAL_TICKS;
                 this.pet(target.animal);
@@ -360,9 +375,51 @@ final class WorkplaceGoal extends AboardGoal {
         }
     }
 
+    /** The animal waits while she is close, and she goes after one that walked on before that. */
+    private void meetAnimal(Deck deck, LivingEntity animal) {
+        if (animal instanceof Mob waiting && animal.distanceTo(this.mob) < CALL_DISTANCE && !animal.isVehicle()
+                && animal.getLastHurtByMob() == null) {
+            waiting.getNavigation().stop();
+        }
+        BlockPos cell = deck.cellOf(animal);
+        if (this.arrived || this.mob.tickCount % 20 != 0 || cell.equals(this.place.target.pos)) {
+            return;
+        }
+        Target moved = new Target(cell, animal, this.place.target.rank);
+        BlockPos spot = this.spotBeside(deck, moved, deck.helms());
+        if (spot != null && (spot.equals(this.place.spot) || this.walkTo(spot))) {
+            this.place = new Place(moved, spot);
+            this.besideAnimal = null;
+        }
+    }
+
+    /** Within reach of the animal, on the line between it and the cell she walked to. */
+    private Vec3 standBeside(Deck deck, LivingEntity animal) {
+        Vec3 spot = Vec3.atBottomCenterOf(this.place.spot);
+        Vec3 there = deck.toLocal(animal.position());
+        Vec3 away = new Vec3(spot.x - there.x, 0.0, spot.z - there.z);
+        if (away.lengthSqr() < 1.0E-4) {
+            return spot;
+        }
+        double gap = Math.max(Station.halfBody(animal, away) + PET_GAP, animal.getBbWidth() / 2.0 + BOX_GAP);
+        double closer = Mth.clamp(away.length() - gap, -BOX_GAP, MAX_STEP_CLOSER);
+        Vec3 stand = spot.subtract(away.normalize().scale(closer));
+        // Not down a step nor up one: from another height she stays in her cell.
+        if (Math.abs(there.y - spot.y) > 0.3) {
+            stand = spot;
+        }
+        if (this.besideAnimal == null || this.besideAnimal.distanceTo(stand) > RESTAND) {
+            this.besideAnimal = stand;
+        }
+        return this.besideAnimal;
+    }
+
     /** Only for show: the affection and the daily petting of the animal belong to the player. */
     private void pet(LivingEntity animal) {
-        this.mob.swing(InteractionHand.MAIN_HAND);
+        if (this.hands == null) {
+            // Out of reach of the pose.
+            this.mob.swing(InteractionHand.MAIN_HAND);
+        }
         if (animal instanceof Mob petted) {
             petted.getNavigation().stop();
             petted.getLookControl().setLookAt(this.mob);
@@ -394,34 +451,23 @@ final class WorkplaceGoal extends AboardGoal {
         return player == null || player.isSpectator();
     }
 
-    /** Turns to the animal, unless there is a player to look at. Blocks are up to faceWork(). */
-    private void faceAnimal(LivingEntity animal) {
-        if (this.mob.level().getNearestPlayer(this.mob, TALK_DISTANCE) != null) {
-            return;
-        }
-        float yaw = this.yawTo(animal.position());
-        this.mob.setYRot(yaw);
-        this.mob.setYBodyRot(yaw);
-        this.mob.getLookControl().setLookAt(animal.getX(), animal.getEyeY(), animal.getZ());
-    }
-
     private float yawTo(Vec3 point) {
         return (float) (Mth.atan2(point.z - this.mob.getZ(), point.x - this.mob.getX()) * Mth.RAD_TO_DEG) - 90.0F;
     }
 
-    /** What the hands do at the block being visited, or null while the villager is not facing one. */
+    /** What the hands do at the block or animal being visited, or null while the villager is not facing one. */
     @Nullable
     Station station() {
         return this.hands;
     }
 
     /**
-     * Faces the block of the trade during a visit to it. Called after the tick of the mob: the client turns the body
-     * after the head, so the head must not be left to the goals of EasyNPC that look at players and other mobs.
+     * Faces the block of the trade, or the animal, during a visit to it. Called after the tick of the mob: the client
+     * turns the body after the head, so the head must not be left to the goals of EasyNPC that look at players and
+     * other mobs.
      */
     void faceWork() {
-        if (!this.arrived || this.place == null || this.place.target.animal != null
-                || !this.mob.getNavigation().isDone() || this.mob.getTarget() != null) {
+        if (!this.arrived || this.place == null || !this.walk().isDone() || this.mob.getTarget() != null) {
             this.hands = null;
             return;
         }
@@ -430,12 +476,27 @@ final class WorkplaceGoal extends AboardGoal {
             return;
         }
         Deck deck = new Deck(this.placeShip, this.mob);
+        LivingEntity animal = this.place.target.animal;
+        if (animal != null) {
+            Vec3 offset = deck.toLocal(animal.position()).subtract(deck.toLocal(this.mob.position()));
+            boolean starts = this.hands == null;
+            this.hands = Station.atAnimal(animal, offset, this.hands);
+            if (starts && this.hands != null) {
+                // The hearts come with the first stroke.
+                this.nextPetTick = this.mob.tickCount + PET_DELAY_TICKS;
+            }
+            this.face(animal.position().add(0.0, animal.getBbHeight() * 0.8, 0.0));
+            return;
+        }
         BlockPos pos = this.place.target.pos;
         BlockState state = deck.stateAt(pos);
         if (this.hands == null && state != null) {
-            this.hands = Station.atWork(this.mob, state, pos, deck.toLocal(this.mob.position()).y);
+            this.hands = Station.atWork(this.mob, this.villager, state, pos, deck.toLocal(this.mob.position()).y);
         }
-        Vec3 work = deck.toWorld(Vec3.atCenterOf(pos));
+        this.face(deck.toWorld(Vec3.atCenterOf(pos)));
+    }
+
+    private void face(Vec3 work) {
         Vec3 offset = work.subtract(this.mob.getEyePosition());
         float yaw = this.yawTo(work);
         float pitch = (float) (-Mth.atan2(offset.y, offset.horizontalDistance()) * Mth.RAD_TO_DEG);

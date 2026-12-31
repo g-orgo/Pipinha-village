@@ -1,10 +1,18 @@
 package com.pipinha.skybound;
 
+import com.pipinha.skybound.hook.Grip;
+import com.pipinha.skybound.hook.Hanging;
+import com.pipinha.skybound.hook.HookMoveEvents;
+import com.pipinha.skybound.hook.HookMovePayload;
+import com.pipinha.skybound.hook.RopeReleasePayload;
+import com.pipinha.skybound.hook.client.GlideHooks;
+import com.pipinha.skybound.hook.client.HangingClient;
+import com.pipinha.skybound.hook.client.RopeGrip;
+import com.pipinha.skybound.hull.CreateAnchors;
 import com.pipinha.skybound.kinetic.ContraptionStress;
 import com.pipinha.skybound.npc.NpcsAboard;
 import com.pipinha.skybound.npc.client.NpcAvatar;
 import com.pipinha.skybound.stamina.VesselStamina;
-import com.pipinha.skybound.voidfog.VoidFogConfig;
 import java.util.function.Supplier;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
@@ -21,6 +29,7 @@ import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.loading.FMLEnvironment;
+import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -53,6 +62,7 @@ public class PipinhaSkybound {
         bus.addListener(PipinhaSkybound::addToCreativeTab);
         ContraptionChunkLoader.init();
         ContraptionStress.init();
+        CreateAnchors.init();
         if (ModList.get().isLoaded("easy_npc")) {
             NpcsAboard.init(bus);
             if (FMLEnvironment.dist.isClient()) {
@@ -62,9 +72,25 @@ public class PipinhaSkybound {
         if (ModList.get().isLoaded("parcool") && ModList.get().isLoaded("paraglider")) {
             VesselStamina.init();
         }
+        if (ModList.get().isLoaded("rehooked")) {
+            bus.addListener(HookMovePayload::register);
+            bus.addListener(RopeReleasePayload::register);
+            NeoForge.EVENT_BUS.register(Hanging.class);
+            if (ModList.get().isLoaded("parcool")) {
+                NeoForge.EVENT_BUS.register(Grip.NoParkour.class);
+            }
+            if (FMLEnvironment.dist.isClient()) {
+                NeoForge.EVENT_BUS.register(HangingClient.class);
+                NeoForge.EVENT_BUS.register(HookMoveEvents.class);
+                NeoForge.EVENT_BUS.register(RopeGrip.class);
+                if (ModList.get().isLoaded("paraglider")) {
+                    NeoForge.EVENT_BUS.register(GlideHooks.class);
+                }
+            }
+        }
         container.registerConfig(ModConfig.Type.COMMON, SkyboundConfig.SPEC);
         if (FMLEnvironment.dist.isClient()) {
-            VoidFogConfig.register(container);
+            SkyboundClientConfig.register(container);
         }
     }
 

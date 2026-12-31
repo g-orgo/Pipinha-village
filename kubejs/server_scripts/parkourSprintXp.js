@@ -10,12 +10,15 @@ const SWIM_TICKS_PER_REWARD = 120;
 const SPRINT_MIN_TICK_DELTA = 0.1;
 // Single-tick horizontal deltas above this are teleports and are ignored.
 const SPRINT_MAX_TICK_DELTA = 10;
+// Gliding with the paraglider, held or worn in its Curios slot, counts as sprinting at any speed:
+// every gliding state spends stamina, so the bar already limits it.
+const $ParagliderMovement = Java.loadClass("tictim.paraglider.api.movement.Movement");
 
 const sprintLastPos = {};
 const sprintTicks = {};
 const swimTicks = {};
 
-PlayerEvents.tick((e) => {
+PlayerEvents.tick(global.timed("parkourSprintXp", (e) => {
   const { player } = e;
   if (player.level.isClientSide() || player.isFake()) return;
 
@@ -29,10 +32,11 @@ PlayerEvents.tick((e) => {
   const dx = x - last.x;
   const dz = z - last.z;
   const delta = Math.sqrt(dx * dx + dz * dz);
-  if (delta < SPRINT_MIN_TICK_DELTA || delta > SPRINT_MAX_TICK_DELTA) return;
-  if (!player.isSprinting()) return;
+  if (delta > SPRINT_MAX_TICK_DELTA) return;
+  const gliding = $ParagliderMovement.get(player).state().paragliding();
+  if (!gliding && (delta < SPRINT_MIN_TICK_DELTA || !player.isSprinting())) return;
 
-  const swimming = player.isSwimming() || player.isInWater();
+  const swimming = !gliding && (player.isSwimming() || player.isInWater());
   const counters = swimming ? swimTicks : sprintTicks;
   const interval = swimming ? SWIM_TICKS_PER_REWARD : SPRINT_TICKS_PER_REWARD;
   const ticks = (counters[id] || 0) + 1;
@@ -42,4 +46,4 @@ PlayerEvents.tick((e) => {
   } else {
     counters[id] = ticks;
   }
-});
+}));

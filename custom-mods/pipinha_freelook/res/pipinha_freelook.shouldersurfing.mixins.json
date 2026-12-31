@@ -4,7 +4,10 @@
   "package": "com.pipinha.freelook.mixin.ss",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "ShoulderSurfingCameraMixin"
+    "GameRendererMixin",
+    "ObjectPickerMixin",
+    "ShoulderSurfingCameraMixin",
+    "ShoulderSurfingMixin"
   ],
   "injectors": {
     "defaultRequire": 0

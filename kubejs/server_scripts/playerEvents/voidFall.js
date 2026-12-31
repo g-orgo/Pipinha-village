@@ -8,7 +8,7 @@ console.info("[SOCIETY] voidFall.js loaded");
 //
 // - The vanilla void hurts below min_y - 64. The teleport comes VOID_FALL_DEPTH blocks under
 //   min_y, before that: y -120 in the overworld, y -56 in the End and in the Lost City.
-// - Standing or sitting on a Sable contraption that is not sinking: the player stays there,
+// - Standing or sitting on a contraption (Sable or Create) that is not sinking: the player stays there,
 //   whatever the height (the End holds ships around y -41). The guard blocks the damage.
 // - On a contraption that keeps sinking for VOID_FALL_SINK_TICKS: the player is taken out.
 //   The contraption itself (and its seats) is never moved.
@@ -73,7 +73,7 @@ let voidFallPetFailed = false;
 const voidFallState = (player) => {
   let id = String(player.uuid);
   if (!voidFallStates[id]) {
-    voidFallStates[id] = { lastAboard: -1000, sinking: 0, landed: 0, failed: false, mount: null, logged: -1000 };
+    voidFallStates[id] = { lastAboard: -1000, sinking: 0, onCreate: false, landed: 0, failed: false, mount: null, logged: -1000 };
   }
   return voidFallStates[id];
 };
@@ -82,11 +82,24 @@ const voidFallSable = () => Java.loadClass("dev.ryanhcode.sable.Sable").HELPER;
 
 const voidFallSubLevel = (entity) => voidFallSable().getTrackingOrVehicleSubLevel(entity);
 
+// The Create contraption (train, elevator, piston...) the entity is on, or null.
+const VOID_FALL_DECKS = Java.loadClass("com.pipinha.skybound.hull.CreateDecks");
+const VOID_FALL_CONTRAPTION = Java.loadClass("com.simibubi.create.content.contraptions.AbstractContraptionEntity");
+const voidFallCreateDeck = (entity) => VOID_FALL_DECKS.aboard(entity);
+
+const voidFallOnDeck = (entity) => !!voidFallSubLevel(entity) || !!voidFallCreateDeck(entity);
+
+// Blocks per second. Create keeps no speed, only how far the contraption went in the last tick.
+const voidFallDeckSpeed = (ship, deck, entity) => ship ? Number(ship.latestLinearVelocity.y())
+  : Number(VOID_FALL_DECKS.verticalSpeed(deck, entity));
+
 // An entity that may be moved: not a player, not a seat, not part of a contraption.
 const voidFallIsMount = (entity) => {
   if (entity.isPlayer()) return false;
   if (!(entity instanceof VOID_FALL_LIVING) && !(entity instanceof VOID_FALL_VEHICLE)
     && VOID_FALL_VEHICLES.indexOf(String(entity.type)) < 0) return false;
+  // A minecart that carries a Create contraption is part of it.
+  if (voidFallStack(entity).some((other) => other instanceof VOID_FALL_CONTRAPTION)) return false;
   return !voidFallSable()["getContaining(net.minecraft.world.entity.Entity)"](entity);
 };
 
@@ -120,18 +133,22 @@ const voidFallIsTamed = (entity) => entity instanceof VOID_FALL_LIVING && !entit
 // "no" (falling), "held" (contraption that holds its height) or "sinking".
 // A rider is aboard while the mount stands on the deck; on a seat, always.
 const voidFallAboard = (player, mount, state, now) => {
-  let ship = voidFallSubLevel(mount || player);
+  let body = mount || player;
+  let ship = voidFallSubLevel(body);
+  let deck = ship ? null : voidFallCreateDeck(body);
   let standing = mount ? mount.onGround() : player.onGround() || player.isPassenger() || player.onClimbable();
-  if (!ship) {
+  if (!ship && !deck) {
     state.sinking = 0;
-    return "no";
+    // Create forgets who jumps, so its last contraption counts for as long as a jump takes.
+    return state.onCreate && now - state.lastAboard <= VOID_FALL_ABOARD_TICKS ? "held" : "no";
   }
+  state.onCreate = !!deck;
   if (standing) state.lastAboard = now;
   if (now - state.lastAboard > VOID_FALL_ABOARD_TICKS) {
     state.sinking = 0;
     return "no";
   }
-  state.sinking = Number(ship.latestLinearVelocity.y()) < -VOID_FALL_SINK_SPEED ? state.sinking + 1 : 0;
+  state.sinking = voidFallDeckSpeed(ship, deck, body) < -VOID_FALL_SINK_SPEED ? state.sinking + 1 : 0;
   return state.sinking >= VOID_FALL_SINK_TICKS ? "sinking" : "held";
 };
 
@@ -245,6 +262,7 @@ const voidFallProtectPlayer = (player) => {
   voidFallSoften(player);
   player.fallDistance = VOID_FALL_NO_FALL;
   state.lastAboard = -1000;
+  state.onCreate = false;
   state.sinking = 0;
   state.landed = 0;
 };
@@ -318,7 +336,7 @@ const voidFallSendNearPets = (near, player) => {
   let bottom = player.level.getMinBuildHeight();
   near.forEach((entity) => {
     if (entity.y >= bottom || entity.isPassenger() || entity.isRemoved() || !voidFallIsTamed(entity)) return;
-    if (!voidFallIsMount(entity) || voidFallHasPlayer(entity) || (entity.onGround() && voidFallSubLevel(entity))) return;
+    if (!voidFallIsMount(entity) || voidFallHasPlayer(entity) || (entity.onGround() && voidFallOnDeck(entity))) return;
     voidFallSendLoose(entity, player, "tamed, with the player");
   });
 };
@@ -432,7 +450,7 @@ const voidFallRescuePet = (entity, server) => {
   let owner = null;
   // With a player aboard, the player's own tick decides. On a deck or a seat, it stays there.
   if (entity.isRemoved() || !entity.isAlive() || voidFallHasPlayer(root) || !voidFallIsMount(root)) return;
-  if (root.onGround() && voidFallSubLevel(root)) return;
+  if (root.onGround() && voidFallOnDeck(root)) return;
   if (root.y >= root.level.getMinBuildHeight()) return;
   if (VOID_FALL_NPCS.indexOf(String(entity.type)) >= 0) {
     voidFallSendHome(entity);

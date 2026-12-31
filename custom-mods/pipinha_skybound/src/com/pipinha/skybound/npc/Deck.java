@@ -1,7 +1,10 @@
 package com.pipinha.skybound.npc;
 
+import com.pipinha.skybound.hull.CreateHull;
+import com.pipinha.skybound.hull.Hull;
+import com.pipinha.skybound.hull.SableHull;
+import com.pipinha.skybound.hull.mixin.EntityLevelAccessor;
 import dev.ryanhcode.sable.companion.math.BoundingBox3ic;
-import dev.ryanhcode.sable.sublevel.SubLevel;
 import dev.ryanhcode.sable.sublevel.plot.LevelPlot;
 import dev.ryanhcode.sable.sublevel.plot.PlotChunkHolder;
 import java.util.ArrayList;
@@ -36,8 +39,8 @@ import net.minecraft.world.level.pathfinder.WalkNodeEvaluator;
 import net.minecraft.world.phys.Vec3;
 
 /**
- * The blocks around an NPC as it sees them: those of a Sable contraption, with every BlockPos in plot coordinates, or
- * those of the world when the contraption is null.
+ * The blocks around an NPC as it sees them: those of a contraption, of Sable or of Create, with every BlockPos in its
+ * local coordinates, or those of the world when the contraption is null.
  */
 final class Deck {
     // How many blocks are searched for something to stand on (or lean against) beside a spot, from the feet down.
@@ -48,7 +51,8 @@ final class Deck {
     // Whether the block's "facing" points at the pilot. The wheel faces who placed it, the walker controls look ahead.
     private static final Map<ResourceLocation, Boolean> HELMS = Map.of(
             ResourceLocation.fromNamespaceAndPath("simulated", "steering_wheel"), true,
-            ResourceLocation.fromNamespaceAndPath("let_it_walk", "pilot_controls"), false);
+            ResourceLocation.fromNamespaceAndPath("let_it_walk", "pilot_controls"), false,
+            ResourceLocation.fromNamespaceAndPath("create", "controls"), true);
 
     // The doors of Dramatic Doors are neither DoorBlock nor in the tag of the game.
     private static final TagKey<Block> SHORT_DOORS = doorTag("short_doors");
@@ -61,17 +65,33 @@ final class Deck {
             ResourceLocation.fromNamespaceAndPath("cluttered", "wooden_picket_fence_gate"));
 
     @Nullable
-    private final SubLevel ship;
+    private final Hull ship;
+    // The same as ship when it is one of Create.
+    @Nullable
+    private final CreateHull create;
     @Nullable
     private final LevelPlot plot;
     private final Level level;
     private final PathfindingContext context;
 
-    Deck(@Nullable SubLevel ship, Mob mob) {
+    Deck(@Nullable Hull ship, Mob mob) {
         this.ship = ship;
-        this.plot = ship == null ? null : ship.getPlot();
-        this.level = mob.level();
-        this.context = new PathfindingContext(mob.level(), mob);
+        this.create = ship instanceof CreateHull hull ? hull : null;
+        this.plot = ship instanceof SableHull hull ? hull.ship().getPlot() : null;
+        this.level = ship == null ? mob.level() : ship.blocks(mob.level());
+        if (this.create == null) {
+            this.context = new PathfindingContext(this.level, mob);
+        } else {
+            // The context takes the cache of the level of the mob, which nobody tells when a door of the contraption opens.
+            Level home = mob.level();
+            EntityLevelAccessor body = (EntityLevelAccessor) mob;
+            body.pipinha$setLevelField(this.level);
+            try {
+                this.context = new PathfindingContext(this.level, mob);
+            } finally {
+                body.pipinha$setLevelField(home);
+            }
+        }
     }
 
     private static TagKey<Block> doorTag(String name) {
@@ -79,11 +99,11 @@ final class Deck {
     }
 
     Vec3 toWorld(Vec3 local) {
-        return this.ship == null ? local : this.ship.logicalPose().transformPosition(local);
+        return this.ship == null ? local : this.ship.pose().transformPosition(local);
     }
 
     Vec3 toLocal(Vec3 world) {
-        return this.ship == null ? world : this.ship.logicalPose().transformPositionInverse(world);
+        return this.ship == null ? world : this.ship.pose().transformPositionInverse(world);
     }
 
     /** The cell the feet are in. Half a block up, so slabs and carpets give the cell above them, as pathfinding does. */
@@ -102,6 +122,9 @@ final class Deck {
 
     @Nullable
     BlockState stateAt(BlockPos pos) {
+        if (this.create != null) {
+            return this.level.getBlockState(pos);
+        }
         LevelChunk chunk = this.chunkAt(new ChunkPos(pos));
         return chunk == null ? null : chunk.getBlockState(pos);
     }
@@ -124,6 +147,21 @@ final class Deck {
                 && WalkNodeEvaluator.getPathTypeStatic(this.context, pos.mutable()) == PathType.WALKABLE;
     }
 
+    /** Whether who is in one cell of a Create contraption can walk to the one beside it, at most a block up or down. */
+    boolean canStep(BlockPos from, BlockPos to) {
+        PathType type = WalkNodeEvaluator.getPathTypeStatic(this.context, to.mutable());
+        if (type != PathType.WALKABLE && type != PathType.DOOR_OPEN || !this.isFree(to.above())) {
+            return false;
+        }
+        // The head of who goes up or down passes over the higher of the two cells.
+        return to.getY() == from.getY() || this.isFree((to.getY() > from.getY() ? from : to).above(2));
+    }
+
+    private boolean isFree(BlockPos pos) {
+        BlockState state = this.stateAt(pos);
+        return state != null && (state.getCollisionShape(this.level, pos).isEmpty() || isDoor(state));
+    }
+
     /** Same as canStand, the shore included: pathfinding gives the cells beside water a type of their own. */
     boolean canStandOnShore(BlockPos pos) {
         if (this.stateAt(pos) == null) {
@@ -136,6 +174,15 @@ final class Deck {
     /** Blocks around a cell that match. Whole chunk sections without any are skipped, so a wide search stays cheap. */
     List<BlockPos> findBlocks(BlockPos center, int radius, int height, Predicate<BlockState> filter) {
         List<BlockPos> found = new ArrayList<>();
+        if (this.create != null) {
+            this.create.eachBlock((pos, state) -> {
+                if (Math.abs(pos.getX() - center.getX()) <= radius && Math.abs(pos.getZ() - center.getZ()) <= radius
+                        && Math.abs(pos.getY() - center.getY()) <= height && filter.test(state)) {
+                    found.add(pos);
+                }
+            });
+            return found;
+        }
         ChunkPos first = new ChunkPos(center.offset(-radius, 0, -radius));
         ChunkPos last = new ChunkPos(center.offset(radius, 0, radius));
         ChunkPos.rangeClosed(first, last).forEach(chunkPos -> {
@@ -205,7 +252,8 @@ final class Deck {
     /** Opens the closed door someone is standing in, when a hand can open it. Its panel would keep them there. */
     void openDoorAt(BlockPos pos, LivingEntity who) {
         BlockState state = this.stateAt(pos);
-        if (state != null && state.getBlock() instanceof DoorBlock door && door.type().canOpenByHand()
+        // Create opens the doors of its contraptions by itself.
+        if (this.create == null && state != null && state.getBlock() instanceof DoorBlock door && door.type().canOpenByHand()
                 && !door.isOpen(state)) {
             door.setOpen(who, this.level, state, pos, true);
         }
@@ -230,8 +278,8 @@ final class Deck {
         List<BlockPos> spots = new ArrayList<>();
         BlockPos first = center.offset(-radius, -height, -radius);
         BlockPos last = center.offset(radius, height, radius);
-        if (this.plot != null) {
-            BoundingBox3ic box = this.plot.getBoundingBox();
+        if (this.ship != null) {
+            BoundingBox3ic box = this.create != null ? this.create.blockBounds() : this.plot.getBoundingBox();
             if (box == null) {
                 return spots;
             }
@@ -282,6 +330,14 @@ final class Deck {
 
     List<BlockPos> helms() {
         List<BlockPos> helms = new ArrayList<>();
+        if (this.create != null) {
+            this.create.eachBlock((pos, state) -> {
+                if (this.pilotSide(pos) != null) {
+                    helms.add(pos);
+                }
+            });
+            return helms;
+        }
         if (this.plot == null) {
             return helms;
         }

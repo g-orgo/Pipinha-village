@@ -4,6 +4,7 @@
   var p = makePlayer('faller', over, -119);
   var q = null;
   var s = null;
+  var s2 = null;
   var i = 0;
 
   tick([p]); check('overworld y -119: no teleport', p.tps === 0);
@@ -35,6 +36,18 @@
   q.ship = makeShip(-8); tick([q], 39); check('short dive: stays', q.tps === 0);
   q.ship = makeShip(0); tick([q]); q.ship = makeShip(-8); tick([q], 39); check('dive counter restarts', q.tps === 0);
   tick([q]); check('ship sinking for 2 s: player taken out, seat and ship stay', q.tps === 1 && !q.vehicle && q.y === 256 && s.tps === 0);
+
+  q = makePlayer('train', end, -57); q.deck = { speed: 0 }; q.ground = true;
+  tick([q], 200); check('standing on a Create contraption: stays', q.tps === 0);
+  q.deck = null; q.ground = false; tick([q], 12); check('jump on it: stays', q.tps === 0);
+  tick([q], 10); check('off it: sent up', q.tps === 1);
+  q = makePlayer('train seat', end, -60); s = makeMount('create:seat', Ent, end, -60); s.deck = { speed: 0 }; ride(q, s);
+  tick([q], 100); check('seated on a Create contraption: stays', q.tps === 0 && q.vehicle === s);
+  s.deck = { speed: -8 }; tick([q], 39); check('it sinks for less than 2 s: stays', q.tps === 0);
+  tick([q]); check('it sinks for 2 s: player taken out', q.tps === 1 && !q.vehicle && s.tps === 0);
+  q = makePlayer('cart contraption', end, -60); s = makeMount('minecraft:minecart', Vehicle, end, -60); s.deck = { speed: 0 };
+  s2 = new Contraption(); s2.getPassengers = function () { return []; }; s2.isPlayer = function () { return false; }; s2.riders = []; s.riders.push(s2); ride(q, s);
+  tick([q], 100); check('minecart that carries a contraption is not a mount', q.tps === 0 && s.tps === 0);
 
   q = makePlayer('real vector', over, -125); q.ground = true; q.ship = { latestLinearVelocity: REAL_VECTOR };
   tick([q], 39); check('real JOML velocity, 39 ticks', q.tps === 0);

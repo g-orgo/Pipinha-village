@@ -1,0 +1,6 @@
+#Sun Dec 27 15:15:35 BRT 2026
+AO=true
+LIGHT_SHAFT=true
+TAA=true
+shadowDistance=512.0
+shadowMapResolution=4096

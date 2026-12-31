@@ -6,13 +6,18 @@ import java.util.List;
 import com.mojang.logging.LogUtils;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.IEventBus;
@@ -36,6 +41,7 @@ import top.theillusivec4.curios.api.type.inventory.IDynamicStackHandler;
  * Curios slot and a hotbar slot holds the very same ItemStack object, so damage and use reach both.
  * While linked it can be moved from neither side. Every tick the pair is checked and at most one real
  * item is kept, so a mod that gets around the locks cannot duplicate it.
+ * A sleeping bag leaves the inventory while it is placed; when picked up again it is linked as before.
  */
 public final class HandLinks {
 
@@ -55,6 +61,17 @@ public final class HandLinks {
                 Link::new);
     }
 
+    /** A placed sleeping bag and the link it had. */
+    private record PlacedBag(Link link, Item item) {
+
+        static final Codec<PlacedBag> CODEC = RecordCodecBuilder.create(instance -> instance.group(
+                Link.CODEC.fieldOf("link").forGetter(PlacedBag::link),
+                BuiltInRegistries.ITEM.byNameCodec().fieldOf("item").forGetter(PlacedBag::item)).apply(instance, PlacedBag::new));
+    }
+
+    private static final TagKey<Item> SLEEPING_BAGS =
+            TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("comforts", "sleeping_bags"));
+
     private static final DeferredRegister<AttachmentType<?>> ATTACHMENTS =
             DeferredRegister.create(NeoForgeRegistries.ATTACHMENT_TYPES, "pipinha_curiosfix");
 
@@ -68,12 +85,24 @@ public final class HandLinks {
     private static final AttachmentType<ItemStack[]> SHARED =
             AttachmentType.<ItemStack[]>builder(() -> new ItemStack[9]).build();
 
+    /** The item of each shared stack, since a used up stack no longer tells what it was. Not saved. */
+    private static final AttachmentType<Item[]> SHARED_ITEMS =
+            AttachmentType.<Item[]>builder(() -> new Item[9]).build();
+
+    /** Saved, so a bag left on the ground is still known after loading. Lists are never changed in place. */
+    private static final AttachmentType<List<PlacedBag>> PLACED_BAGS =
+            AttachmentType.<List<PlacedBag>>builder(() -> List.of())
+                    .serialize(PlacedBag.CODEC.listOf(), bags -> !bags.isEmpty())
+                    .build();
+
     private HandLinks() {
     }
 
     public static void register(IEventBus modBus) {
         ATTACHMENTS.register("hand_links", () -> LINKS);
         ATTACHMENTS.register("hand_links_shared", () -> SHARED);
+        ATTACHMENTS.register("hand_links_shared_items", () -> SHARED_ITEMS);
+        ATTACHMENTS.register("hand_links_placed_bags", () -> PLACED_BAGS);
         ATTACHMENTS.register(modBus);
     }
 
@@ -99,7 +128,20 @@ public final class HandLinks {
         return false;
     }
 
-    /** Shows one Curios item in the selected hotbar slot, which must be empty or already show another one. */
+    /** First empty slot, hotbar before the rest of the inventory, or -1. Armor and offhand do not count. */
+    private static int freeSlot(Player player) {
+        for (int i = 0; i < Inventory.INVENTORY_SIZE; i++) {
+            if (player.getInventory().getItem(i).isEmpty() && !isLocked(player, i)) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    /**
+     * Shows one Curios item in the selected hotbar slot. An item of the player's own that is there moves
+     * to a free slot; one from Curios goes back to being only in its slot.
+     */
     static void take(Player player, String slotId, int index) {
         reconcile(player);
         IDynamicStackHandler stacks = find(player, slotId, index);
@@ -112,13 +154,24 @@ public final class HandLinks {
         // A linked item is also in its Curios slot, so it can be replaced. Without that slot the hotbar has the only copy.
         boolean replaced = links.removeIf(link -> link.hotbar() == hotbar
                 && find(player, link.slotId(), link.index()) != null);
-        if (!replaced && !inventory.getItem(hotbar).isEmpty()) {
-            player.displayClientMessage(Component.translatable("message.pipinha_curiosfix.wheel.slot_taken"), true);
-            return;
+        ItemStack occupant = inventory.getItem(hotbar);
+        if (!replaced && !occupant.isEmpty()) {
+            if (isLocked(player, hotbar)) {
+                player.displayClientMessage(Component.translatable("message.pipinha_curiosfix.wheel.slot_taken"), true);
+                return;
+            }
+            int free = freeSlot(player);
+            if (free < 0) {
+                player.displayClientMessage(Component.translatable("message.pipinha_curiosfix.wheel.inventory_full"), true);
+                return;
+            }
+            // The slot is set directly, so the item is never equipped nor sent to Curios. The hotbar slot is filled below.
+            inventory.setItem(free, occupant);
+            LOGGER.info("[CuriosFix/Wheel] moved {} from hotbar {} to inventory {}", occupant, hotbar, free);
         }
         ItemStack stack = stacks.getStackInSlot(index);
         inventory.setItem(hotbar, stack);
-        player.getData(SHARED)[hotbar] = stack;
+        share(player, hotbar, stack);
         links.add(new Link(hotbar, slotId, index));
         player.setData(LINKS, List.copyOf(links));
         LOGGER.info("[CuriosFix/Wheel] took {}[{}] into hotbar {} replaced={}", slotId, index, hotbar, replaced);
@@ -136,10 +189,77 @@ public final class HandLinks {
             if (find(player, link.slotId(), link.index()) != null) {
                 player.getInventory().setItem(link.hotbar(), ItemStack.EMPTY);
             }
-            player.getData(SHARED)[link.hotbar()] = null;
+            unshare(player, link.hotbar());
         }
         player.setData(LINKS, List.of());
         LOGGER.info("[CuriosFix/Wheel] returned {} linked hotbar item(s)", links.size());
+    }
+
+    /**
+     * Called with every stack about to enter the inventory: a placed sleeping bag goes back to its Curios
+     * slot, and to its hotbar slot if that is still free. Takes one item from the stack, or none.
+     */
+    public static void takeBackBag(ServerPlayer player, ItemStack incoming) {
+        List<PlacedBag> bags = player.getData(PLACED_BAGS);
+        if (bags.isEmpty() || !incoming.is(SLEEPING_BAGS) || !player.isAlive()) {
+            return;
+        }
+        for (PlacedBag bag : bags) {
+            if (!incoming.is(bag.item())) {
+                continue;
+            }
+            Link link = bag.link();
+            IDynamicStackHandler stacks = find(player, link.slotId(), link.index());
+            if (stacks == null) {
+                continue;
+            }
+            List<PlacedBag> left = new ArrayList<>(bags);
+            left.remove(bag);
+            player.setData(PLACED_BAGS, List.copyOf(left));
+            if (!stacks.getStackInSlot(link.index()).isEmpty() || !stacks.isItemValid(link.index(), incoming)) {
+                LOGGER.info("[CuriosFix/Wheel] {}[{}] was filled, sleeping bag picked up as usual", link.slotId(), link.index());
+                return;
+            }
+            ItemStack stack = incoming.split(1);
+            stacks.setStackInSlot(link.index(), stack);
+            boolean linked = player.getInventory().getItem(link.hotbar()).isEmpty() && !isLocked(player, link.hotbar());
+            if (linked) {
+                player.getInventory().setItem(link.hotbar(), stack);
+                share(player, link.hotbar(), stack);
+                List<Link> links = new ArrayList<>(player.getData(LINKS));
+                links.add(link);
+                player.setData(LINKS, List.copyOf(links));
+            }
+            LOGGER.info("[CuriosFix/Wheel] sleeping bag back in {}[{}] hotbar {} linked={}",
+                    link.slotId(), link.index(), link.hotbar(), linked);
+            return;
+        }
+    }
+
+    /** Called when a link ends, before its shared data is cleared. */
+    private static void rememberPlacedBag(Player player, Link link) {
+        Item item = player.getData(SHARED_ITEMS)[link.hotbar()];
+        IDynamicStackHandler stacks = find(player, link.slotId(), link.index());
+        if (item == null || !item.builtInRegistryHolder().is(SLEEPING_BAGS) || stacks == null
+                || !stacks.getStackInSlot(link.index()).isEmpty()
+                || !player.getInventory().getItem(link.hotbar()).isEmpty()) {
+            return;
+        }
+        List<PlacedBag> bags = new ArrayList<>(player.getData(PLACED_BAGS));
+        bags.removeIf(bag -> bag.link().index() == link.index() && bag.link().slotId().equals(link.slotId()));
+        bags.add(new PlacedBag(link, item));
+        player.setData(PLACED_BAGS, List.copyOf(bags));
+        LOGGER.info("[CuriosFix/Wheel] sleeping bag placed from {}[{}] hotbar {}", link.slotId(), link.index(), link.hotbar());
+    }
+
+    private static void share(Player player, int hotbar, ItemStack stack) {
+        player.getData(SHARED)[hotbar] = stack;
+        player.getData(SHARED_ITEMS)[hotbar] = stack.getItem();
+    }
+
+    private static void unshare(Player player, int hotbar) {
+        player.getData(SHARED)[hotbar] = null;
+        player.getData(SHARED_ITEMS)[hotbar] = null;
     }
 
     private static IDynamicStackHandler find(Player player, String slotId, int index) {
@@ -161,7 +281,8 @@ public final class HandLinks {
             if (check(player, link)) {
                 kept.add(link);
             } else {
-                player.getData(SHARED)[link.hotbar()] = null;
+                rememberPlacedBag(player, link);
+                unshare(player, link.hotbar());
             }
         }
         if (kept.size() != links.size()) {
@@ -172,13 +293,12 @@ public final class HandLinks {
     /** Makes both slots hold one object again, or ends the link (false) with one real item left. */
     private static boolean check(Player player, Link link) {
         Inventory inventory = player.getInventory();
-        ItemStack[] shared = player.getData(SHARED);
         int hotbar = link.hotbar();
         int index = link.index();
         IDynamicStackHandler stacks = find(player, link.slotId(), index);
         ItemStack stored = stacks == null ? ItemStack.EMPTY : stacks.getStackInSlot(index);
         ItemStack held = inventory.getItem(hotbar);
-        ItemStack last = shared[hotbar];
+        ItemStack last = player.getData(SHARED)[hotbar];
 
         if (stacks == null && last == null) {
             // Loaded, but that Curios slot is not there yet: wait for it.
@@ -225,7 +345,7 @@ public final class HandLinks {
             }
             return false;
         }
-        shared[hotbar] = held;
+        share(player, hotbar, held);
         return true;
     }
 

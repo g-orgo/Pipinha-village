@@ -1,13 +1,15 @@
 console.info("[SOCIETY] homeCommand.js loaded");
 
 // /sethome and /home (2026-12-19, owner request): one home per player, on the ground or on a
-// Sable structure (boat, airship), which may move, unload or be taken apart in the meantime.
+// structure of Sable (boat, airship) or Create (train, elevator), which may move, unload or be taken apart in the meantime.
 // The place is a Sable tracking point (the system Sable uses for beds and logins). Sable keeps it
 // on the structure, reads it from disk when the structure is unloaded, and moves it from the
 // world to the structure and back on assembly and disassembly. So a home set on a boat that is
 // still parked also follows the boat after the first takeoff.
 // The point is kept HOME_SINK below the feet, inside the block the player stands on: assembly
 // only takes the points inside the bounds of its blocks.
+// Sable knows nothing of the Create contraptions: CreateAnchors, in the pipinha_skybound mod, keeps the
+// points of the homes on them in place, and holds who arrives until the contraption is loaded.
 // Saved in server.persistentData as "dimension|point uuid|yaw|pitch". Log tag: [home].
 const HOME_KEY = "pipinhaHome_";
 const HOME_SINK = 0.1;
@@ -16,6 +18,8 @@ const HOME_SHIP_LIFT = 0.2;
 
 const homePoints = (level) =>
   Java.loadClass("dev.ryanhcode.sable.sublevel.tracking_points.SubLevelTrackingPointSavedData").getOrLoad(level);
+
+const homeAnchors = () => Java.loadClass("com.pipinha.skybound.hull.CreateAnchors");
 
 const homeLevel = (server, dimension) => {
   let found = null;
@@ -45,6 +49,7 @@ const homeSet = (player) => {
   let Vector3d = Java.loadClass("org.joml.Vector3d");
   let TrackingPoint = Java.loadClass("dev.ryanhcode.sable.sublevel.tracking_points.TrackingPoint");
   let ship = null;
+  let aboard = false;
   let old = homeRead(player);
   let oldLevel = null;
   let points = homePoints(player.level);
@@ -64,16 +69,20 @@ const homeSet = (player) => {
   } else {
     points.setTrackingPoint(id, new TrackingPoint(false, null, null, at, null));
   }
+  aboard = homeAnchors().follow(player.level, id, ship ? null : player);
   if (old) {
     oldLevel = homeLevel(player.server, old.dimension);
-    if (oldLevel) homePoints(oldLevel).removeTrackingPoint(UUID.fromString(old.point));
+    if (oldLevel) {
+      homePoints(oldLevel).removeTrackingPoint(UUID.fromString(old.point));
+      homeAnchors().forget(oldLevel, UUID.fromString(old.point));
+    }
   }
   player.server.persistentData.putString(
     HOME_KEY + String(player.uuid),
     [String(player.level.dimension), String(id), player.getYRot(), player.getXRot()].join("|")
   );
-  homeTell(player, ship ? "set_ship" : "set", "green");
-  console.info(`[home] ${player.username} set ${String(player.level.dimension)} ${Math.round(player.x)} ${Math.round(player.y)} ${Math.round(player.z)}, structure ${ship ? String(ship.getUniqueId()) : "none"}`);
+  homeTell(player, ship || aboard ? "set_ship" : "set", "green");
+  console.info(`[home] ${player.username} set ${String(player.level.dimension)} ${Math.round(player.x)} ${Math.round(player.y)} ${Math.round(player.z)}, structure ${ship ? String(ship.getUniqueId()) : aboard ? "Create" : "none"}`);
   return 1;
 };
 
@@ -104,13 +113,15 @@ const homeGo = (player) => {
   let place = null;
   let at = null;
   let local = null;
+  let point = null;
   let lift = HOME_SINK;
   if (!home) {
     homeTell(player, "none", "red");
     return 0;
   }
   level = homeLevel(player.server, home.dimension);
-  if (level) place = homePoints(level).take(Java.loadClass("java.util.UUID").fromString(home.point), false);
+  point = Java.loadClass("java.util.UUID").fromString(home.point);
+  if (level) place = homePoints(level).take(point, false);
   if (!place) {
     homeTell(player, "lost", "red");
     console.warn(`[home] ${player.username}: no place for ${home.dimension} ${home.point}`);
@@ -128,6 +139,10 @@ const homeGo = (player) => {
   if (place.subLevelId()) {
     homeHold(player, place.subLevelId(), new Vector3d(local.x(), local.y() + lift, local.z()));
     homeReport(player, level, home.point);
+  } else {
+    // The homes from before this existed start being followed here.
+    homeAnchors().follow(level, point, null);
+    homeAnchors().hold(player, point, HOME_SINK + HOME_SHIP_LIFT);
   }
   homeTell(player, "welcome", "green");
   console.info(`[home] ${player.username} -> ${home.dimension} ${Math.round(at.x())} ${Math.round(at.y())} ${Math.round(at.z())}, structure ${place.subLevelId() ? String(place.subLevelId()) : "none"}`);

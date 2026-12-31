@@ -1,7 +1,5 @@
 package com.pipinha.skybound.hook.client;
 
-import com.pipinha.skybound.npc.client.Curve;
-import com.pipinha.skybound.npc.client.Curve.Ease;
 import net.minecraft.client.model.PlayerModel;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.util.Mth;
@@ -10,7 +8,8 @@ import org.joml.Quaternionf;
 import org.joml.Vector3f;
 
 /**
- * The whole body of a player hanging by one hand from the chain of a hook, as in docs/animacoes-personagens.md.
+ * The whole body of a player hanging by one hand from the chain of a hook, as in docs/animacoes-personagens.md. Hanging
+ * still is posed here; moving along the chain is the pose of the ropes, taken from {@link #ride}.
  * Angles in degrees; pixels of the model, with +x to the left of the player, y pointing down from the neck and -z
  * forward. The other hand is left to whatever the player does with it.
  */
@@ -24,111 +23,79 @@ final class HangPose {
     private static final float SWAY = 0.075F;
     private static final float NOD = 0.052F;
 
-    // One pull toward the hook: the arm winds down a little, reaches past the grip, holds it, and hauls the body.
-    /** How far the arm has gone from the chain to the hip. */
-    private static final Curve PULL_ARM = new Curve(1.0F, 0.42F)
-            .to(0.12F, 0.5F).to(0.42F, 0.0F, Ease.OUT).to(0.6F, 0.0F).to(0.92F, 0.46F).to(1.0F, 0.42F);
-    private static final Curve PULL_SHOULDER = new Curve(1.0F, 0.5F)
-            .to(0.12F, 0.0F).to(0.42F, 4.5F, Ease.OUT).to(0.6F, 3.0F).to(0.92F, 0.5F).to(1.0F, 0.5F);
-    private static final Curve PULL_TWIST = new Curve(1.0F, -10.0F)
-            .to(0.12F, -13.0F).to(0.45F, 18.0F, Ease.BACK).to(0.6F, 16.0F).to(0.94F, -12.0F).to(1.0F, -10.0F);
-    private static final Curve PULL_LEAN = new Curve(1.0F, 7.0F)
-            .to(0.12F, 9.0F).to(0.45F, -5.0F).to(0.6F, -5.0F).to(0.94F, 9.0F, Ease.BACK).to(1.0F, 7.0F);
-    private static final Curve PULL_LEGS = new Curve(1.0F, 16.0F)
-            .to(0.12F, 18.0F).to(0.45F, -16.0F).to(0.6F, -14.0F).to(0.94F, 19.0F, Ease.BACK).to(1.0F, 16.0F);
-    private static final Curve PULL_RISE = new Curve(1.0F, 1.2F)
-            .to(0.12F, 0.9F).to(0.45F, -1.0F).to(0.6F, -1.0F).to(0.92F, 1.6F, Ease.OUT).to(1.0F, 1.2F);
-
-    // One length of chain let out: a short grip closer to the body, and the weight takes the arm straight again.
-    private static final Curve SLIP_ARM = new Curve(1.0F, 0.0F)
-            .to(0.3F, 0.26F, Ease.OUT).to(0.42F, 0.26F).to(0.92F, 0.0F).to(1.0F, 0.0F);
-    private static final Curve SLIP_TWIST = new Curve(1.0F, 12.0F)
-            .to(0.3F, -3.0F).to(0.42F, -3.0F).to(0.92F, 14.0F, Ease.BACK).to(1.0F, 12.0F);
-    private static final Curve SLIP_LEAN = new Curve(1.0F, 0.0F)
-            .to(0.3F, 6.0F).to(0.42F, 6.0F).to(0.92F, -3.0F, Ease.BACK).to(1.0F, 0.0F);
-    private static final Curve SLIP_LEGS = new Curve(1.0F, 0.0F)
-            .to(0.3F, 11.0F).to(0.42F, 11.0F).to(0.92F, -7.0F, Ease.BACK).to(1.0F, 0.0F);
-    /** The head and the second leg answer this much of a cycle later. */
-    private static final float HEAD_LATE = 0.22F;
-    private static final float LEG_LATE = 0.1F;
-
     /** 1 when the left hand holds the chain, -1 for the right one. */
     float side = 1.0F;
     float time;
     /** Where the chain is from the shoulder. Unit length. */
     final Vector3f grip = new Vector3f(0.0F, -1.0F, 0.0F);
-    /** 1 moving to where the player looks, -1 moving away from it, 0 hanging still. */
-    float move;
-    /** Pulls or slips done so far, in cycles. */
-    float phase;
-    /** 1 while the hook reels the player in, too fast for the hand to do anything but hold on. */
-    float reel;
-    /** Where the reeling goes. Unit length. */
-    final Vector3f way = new Vector3f(0.0F, -1.0F, 0.0F);
+    /** 1 moving along the chain, 0 hanging still. */
+    float moving;
     /** 1 while the free hand attacks, uses or aims, and keeps the pose the game gave it. */
     float busy;
     boolean holdsItem;
     float attack;
 
+    private final Limb head = new Limb();
+    private final Limb body = new Limb();
+    private final Limb rightArm = new Limb();
+    private final Limb leftArm = new Limb();
+    private final Limb rightLeg = new Limb();
+    private final Limb leftLeg = new Limb();
+
+    /** Where the ropes put a part of the body. */
+    private static final class Limb {
+        final Vector3f position = new Vector3f();
+        final Quaternionf rotation = new Quaternionf();
+
+        void take(ModelPart part) {
+            this.position.set(part.x, part.y, part.z);
+            this.rotation.rotationZYX(part.zRot, part.yRot, part.xRot);
+        }
+    }
+
+    /** Takes the pose of the ropes from a model that has just been given it. */
+    void ride(PlayerModel<?> model) {
+        this.head.take(model.head);
+        this.body.take(model.body);
+        this.rightArm.take(model.rightArm);
+        this.leftArm.take(model.leftArm);
+        this.rightLeg.take(model.rightLeg);
+        this.leftLeg.take(model.leftLeg);
+    }
+
     /** Where the palm on the chain ended up. */
     Vector3f apply(PlayerModel<?> model, float weight, float headYaw, float headPitch) {
-        float walking = 1.0F - this.reel;
-        float forward = Math.max(this.move, 0.0F) * walking;
-        float back = Math.max(-this.move, 0.0F) * walking;
-        float still = (1.0F - Math.abs(this.move)) * walking;
         float sway = Mth.sin(this.time * SWAY);
         float nod = Mth.sin(this.time * NOD);
 
-        float lean = still * (2.5F * nod - 4.0F)
-                + forward * (12.0F + PULL_LEAN.at(this.phase))
-                + back * (SLIP_LEAN.at(this.phase) - 14.0F)
-                + this.reel * -this.way.z * (this.way.z < 0.0F ? 52.0F : 28.0F);
+        float lean = 2.5F * nod - 4.0F;
         // The shoulder of the hand on the chain is the high one, and the hip hangs under it.
-        float tilt = -this.side * (8.0F - 4.0F * this.reel) + sway * (1.5F + 2.0F * still)
-                + this.reel * 30.0F * this.way.x;
-        float twist = this.side * (6.0F * still + forward * PULL_TWIST.at(this.phase)
-                + back * SLIP_TWIST.at(this.phase) + 8.0F * this.reel)
-                + this.side * 12.0F * Mth.sin(Mth.sqrt(this.attack) * Mth.TWO_PI);
+        float tilt = -this.side * 8.0F + sway * 3.5F;
+        float twist = this.side * 6.0F + this.side * 12.0F * Mth.sin(Mth.sqrt(this.attack) * Mth.TWO_PI);
         Quaternionf torso = new Quaternionf().rotationZYX(tilt * Mth.DEG_TO_RAD, twist * Mth.DEG_TO_RAD,
                 lean * Mth.DEG_TO_RAD);
-        Vector3f waist = new Vector3f(this.side * 0.5F * sway, WAIST_Y + 0.4F * nod * still
-                - forward * PULL_RISE.at(this.phase), 0.0F);
+        Vector3f waist = new Vector3f(this.side * 0.5F * sway, WAIST_Y + 0.4F * nod, 0.0F);
 
         Vector3f neck = at(torso, waist, 0.0F, 0.0F);
-        place(model.body, neck, torso, weight);
-        float late = -0.4F * forward * PULL_LEAN.at(this.phase - HEAD_LATE)
-                - 0.4F * back * SLIP_LEAN.at(this.phase - HEAD_LATE)
-                + still * 1.8F * Mth.sin(this.time * NOD - 0.6F);
-        place(model.head, neck, turn(headPitch + late, headYaw, 0.3F * tilt), weight);
+        this.place(model.body, this.body, new Vector3f(neck), new Quaternionf(torso), weight);
+        float late = 1.8F * Mth.sin(this.time * NOD - 0.6F);
+        this.place(model.head, this.head, neck, turn(headPitch + late, headYaw, 0.3F * tilt), weight);
 
-        float slide = forward * PULL_ARM.at(this.phase) + back * SLIP_ARM.at(this.phase);
-        float stretch = 1.6F * still + 1.6F * back + 3.5F * this.reel + forward * PULL_SHOULDER.at(this.phase);
-        Vector3f hold = this.arm(slide);
-        ModelPart holding = this.side > 0.0F ? model.leftArm : model.rightArm;
-        place(holding, at(torso, waist, this.side * SHOULDER_X, SHOULDER_Y).add(new Vector3f(hold).mul(stretch)),
-                this.aim(hold), weight);
+        boolean left = this.side > 0.0F;
+        ModelPart holding = left ? model.leftArm : model.rightArm;
+        this.place(holding, left ? this.leftArm : this.rightArm,
+                at(torso, waist, this.side * SHOULDER_X, SHOULDER_Y).add(new Vector3f(this.grip).mul(1.6F)),
+                this.aim(this.grip), weight);
 
-        this.freeArm(this.side > 0.0F ? model.rightArm : model.leftArm, torso, waist, lean, forward, back, still,
+        this.freeArm(left ? model.rightArm : model.leftArm, left ? this.rightArm : this.leftArm, torso, waist, lean,
                 weight);
 
-        float trail = lean * (0.35F + 0.7F * this.reel)
-                - 14.0F * this.reel * Math.max(this.way.y, 0.0F);
-        this.leg(model.rightLeg, -1.0F, torso, waist, trail, tilt, forward, back, still, weight);
-        this.leg(model.leftLeg, 1.0F, torso, waist, trail, tilt, forward, back, still, weight);
+        this.leg(model.rightLeg, this.rightLeg, -1.0F, torso, waist, lean, tilt, weight);
+        this.leg(model.leftLeg, this.leftLeg, 1.0F, torso, waist, lean, tilt, weight);
 
         return new Quaternionf().rotationZYX(holding.zRot, holding.yRot, holding.xRot)
                 .transform(new Vector3f(this.side * HAND_OFFSET, PALM, 0.0F))
                 .add(holding.x, holding.y, holding.z);
-    }
-
-    /** From the chain down in front of the body to the hip, which is the way a rope is hauled. */
-    private Vector3f arm(float slide) {
-        float left = 1.0F - slide;
-        Vector3f hip = new Vector3f(this.side * 0.3F, 0.85F, -0.45F);
-        Vector3f front = new Vector3f(this.side * 0.2F, 0.0F, -1.0F);
-        return new Vector3f(this.grip).mul(left * left)
-                .add(front.mul(2.2F * left * slide))
-                .add(hip.mul(slide * slide)).normalize();
     }
 
     /**
@@ -141,14 +108,12 @@ final class HangPose {
         return new Quaternionf().rotationTo(raised, hold).mul(new Quaternionf().rotationTo(hanging, raised));
     }
 
-    private void freeArm(ModelPart arm, Quaternionf torso, Vector3f waist, float lean, float forward, float back,
-            float still, float weight) {
+    private void freeArm(ModelPart arm, Limb riding, Quaternionf torso, Vector3f waist, float lean, float weight) {
         Vector3f shoulder = at(torso, waist, -this.side * SHOULDER_X, SHOULDER_Y);
-        float swing = lean * 0.5F + still * 5.0F * Mth.sin(this.time * SWAY - 0.8F)
-                - forward * 0.9F * PULL_LEGS.at(this.phase - LEG_LATE)
-                - back * 12.0F + this.reel * 16.0F - (this.holdsItem ? 18.0F : 0.0F);
-        float out = 8.0F + 18.0F * back + 6.0F * forward + 6.0F * this.reel + 2.0F * Mth.sin(this.time * NOD);
+        float swing = lean * 0.5F + 5.0F * Mth.sin(this.time * SWAY - 0.8F) - (this.holdsItem ? 18.0F : 0.0F);
+        float out = 8.0F + 2.0F * Mth.sin(this.time * NOD);
         Quaternionf relaxed = turn(swing, 0.0F, this.side * out);
+        this.towardRide(riding, shoulder, relaxed);
         if (this.busy > 0.0F) {
             relaxed.slerp(new Quaternionf().rotationZYX(arm.zRot, arm.yRot, arm.xRot), this.busy);
             Vector3f moved = new Vector3f(arm.x + this.side * SHOULDER_X, arm.y - SHOULDER_Y, arm.z);
@@ -157,18 +122,25 @@ final class HangPose {
         place(arm, shoulder, relaxed, weight);
     }
 
-    private void leg(ModelPart leg, float legSide, Quaternionf torso, Vector3f waist, float trail, float tilt,
-            float forward, float back, float still, float weight) {
+    private void leg(ModelPart leg, Limb riding, float legSide, Quaternionf torso, Vector3f waist, float lean,
+            float tilt, float weight) {
         boolean first = legSide != this.side;
-        float cycle = first ? this.phase : this.phase - LEG_LATE;
-        float amount = first ? 1.0F : 0.75F;
-        float swing = trail
-                + still * ((first ? 8.0F : -9.0F) + 5.0F * Mth.sin(this.time * SWAY - (first ? 1.0F : 1.6F)))
-                + forward * amount * PULL_LEGS.at(cycle)
-                + back * ((first ? -14.0F : -22.0F) + amount * SLIP_LEGS.at(cycle))
-                + this.reel * legSide * 5.0F * Mth.sin(this.time * 0.45F);
-        place(leg, at(torso, waist, legSide * HIP_HALF_WIDTH, 12.0F),
+        float swing = lean * 0.35F + (first ? 8.0F : -9.0F)
+                + 5.0F * Mth.sin(this.time * SWAY - (first ? 1.0F : 1.6F));
+        this.place(leg, riding, at(torso, waist, legSide * HIP_HALF_WIDTH, 12.0F),
                 turn(swing, 0.0F, 0.45F * tilt - legSide * 3.0F), weight);
+    }
+
+    private void place(ModelPart part, Limb riding, Vector3f position, Quaternionf rotation, float weight) {
+        this.towardRide(riding, position, rotation);
+        place(part, position, rotation, weight);
+    }
+
+    private void towardRide(Limb riding, Vector3f position, Quaternionf rotation) {
+        if (this.moving > 0.0F) {
+            position.lerp(riding.position, this.moving);
+            rotation.slerp(riding.rotation, this.moving);
+        }
     }
 
     private static Vector3f at(Quaternionf torso, Vector3f waist, float x, float y) {

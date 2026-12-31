@@ -88,18 +88,18 @@ nod    # cabeça, quase reta: quem inclina é o tronco
 grip   # coxas
 ```
 
-O **jogador pendurado em gancho** é `HangPose.java` (pacote `hook/client`), com as mesmas curvas:
+O **jogador pendurado em gancho** é `HangPose.java` (pacote `hook/client`). Parado, a pose é nossa. Andando na corrente, é a da tirolesa do Simulated:
 
 ```py title:HangPose
 side: float     # mão que segura: a contrária da mão principal da configuração
 grip: vetor     # do ombro para a corrente, um pouco acima dele; a corrente é desenhada até a palma
-move: float     # 1 avança para onde olha, -1 recua, 0 pendurado
-phase: float    # puxadas já feitas: anda com a distância (1,8 bloco por puxada), não com o relógio
-reel: float     # 1 enquanto o gancho recolhe rápido: só segura, com o corpo esticado para o destino
+moving: float   # 1 andando na corrente (para qualquer lado e em qualquer velocidade), 0 parado
 busy: float     # 1 enquanto a mão livre ataca, usa ou mira: ela fica com a pose do jogo e do Punchy
 ```
 
-`HangAnimator.java` acompanha cada jogador à vista e mede a velocidade contra os ganchos, não contra o mundo, para um barco voando não parecer movimento. A pose entra depois do último passo do Punchy (prioridade 3200), senão fica a queda dele.
+O Simulated não tem pose própria: quem está na corda dele recebe a `setHangingPose` do `PlayerSkyhookRenderer` do Create. O `HangAnimator.java` chama esse mesmo método (`SkyhookPoseInvoker`), com a mão que segura a corrente, e mistura com a pose parada.
+
+`HangAnimator.java` acompanha cada jogador à vista e mede quanto o comprimento da corrente mudou no tick. Assim, contraption do Sable ou do Create, voando ou girando com o jogador, não parece movimento. A pose entra depois do último passo do Punchy (prioridade 3200), senão fica a queda dele.
 
 O jogo **soma** a pose sentada (`pose`) com a de movimento (`moving`). O script calcula a pose final e desconta a sentada. Por isso a pose parada continua a mesma, e o jogador só se debruça quando a montaria anda.
 

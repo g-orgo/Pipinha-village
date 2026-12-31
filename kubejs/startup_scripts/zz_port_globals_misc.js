@@ -770,7 +770,6 @@ const handleMagicHarvest = (name, data, e) => {
   let hearts = Math.floor((affection > 1000 ? 1000 : affection) / 100);
 
   let errorText = null;
-  let messageSent = false;
   let droppedLoot = global.getMagicShearsOutput(level, target, player, undefined, player.stages);
   let nothingToDrop = droppedLoot !== -1 && droppedLoot.length === 0 && global.isSocietyPet(target);
   if (droppedLoot !== -1 && !nothingToDrop) {
@@ -803,7 +802,8 @@ const handleMagicHarvest = (name, data, e) => {
     }
     if (!player.isFake()) {
       try {
-        messageSent = server.runCommandSilent(global.getEmbersTextAPICommand(
+        // No result to read here (runCommandSilent is void): sendcustom itself falls back to the chat.
+        server.runCommandSilent(global.getEmbersTextAPICommand(
           player.username,
           global.animalMessageSettings,
           40,
@@ -811,8 +811,8 @@ const handleMagicHarvest = (name, data, e) => {
         ));
       } catch (err) {
         console.error(`[SOCIETY] Magic Shears feedback command failed: ${err}`);
+        player.tell(errorText);
       }
-      if (!messageSent) player.tell(errorText);
     }
     global.addItemCooldown(player, item, 10);
   }

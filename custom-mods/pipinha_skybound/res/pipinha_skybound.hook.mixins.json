@@ -19,7 +19,8 @@
     "HookChainMixin",
     "HookEntityRendererMixin",
     "RopeRideDispatcherInvoker",
-    "RopeRideMixin"
+    "RopeRideMixin",
+    "SkyhookPoseInvoker"
   ],
   "injectors": {
     "defaultRequire": 1

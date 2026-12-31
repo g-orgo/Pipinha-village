@@ -6,7 +6,7 @@ license="All Rights Reserved"
 modId="pipinha_lostcityfix"
 version="1.0.0"
 displayName="Pipinha's Village Lost City Fix"
-description="Keeps Better Caves from carving below the Lost City build height and keeps Biome Spawn Point from moving the spawn into the Lost City dimension. Also stops the Sunrise Gardening crash with splash potions that have no thrower, and keeps the KJ Foliage mushrooms and plants on the ground over Terrain Slabs."
+description="Keeps Better Caves from carving below the Lost City build height and keeps Biome Spawn Point from moving the spawn into the Lost City dimension. Also stops the Sunrise Gardening crash with splash potions that have no thrower, and keeps the KJ Foliage mushrooms and plants on the ground over Terrain Slabs, and Snow! Real Magic! snow resting on slabs instead of floating."
 
 [[mixins]]
 config="pipinha_lostcityfix.mixins.json"
@@ -16,6 +16,9 @@ config="pipinha_lostcityfix.sunrise.mixins.json"
 
 [[mixins]]
 config="pipinha_lostcityfix.kjfoliage.mixins.json"
+
+[[mixins]]
+config="pipinha_lostcityfix.snow.mixins.json"
 
 [[dependencies.pipinha_lostcityfix]]
 modId="neoforge"
@@ -58,3 +61,10 @@ type="optional"
 versionRange="*"
 ordering="AFTER"
 side="CLIENT"
+
+[[dependencies.pipinha_lostcityfix]]
+modId="snowrealmagic"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"

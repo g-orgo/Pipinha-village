@@ -132,7 +132,13 @@ ServerEvents.commandRegistry((event) => {
                   let sent = 0;
                   players.forEach((player) => {
                     // A fresh message per player: ImmersiveMessage keeps per-instance animation state
-                    $EmbersTextAPI.sendMessage(player, etaBuildMessage(server, data, duration, text));
+                    try {
+                      $EmbersTextAPI.sendMessage(player, etaBuildMessage(server, data, duration, text));
+                    } catch (err) {
+                      console.error("[embersTextSendCustom] on-screen text failed, sent to chat: " + err);
+                      // Text.of does not depend on the serializer used by etaBuildMessage
+                      player.tell(Text.of(JSON.parse(text)));
+                    }
                     sent++;
                   });
                   return sent;

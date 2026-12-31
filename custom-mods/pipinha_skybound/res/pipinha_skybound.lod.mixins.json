@@ -7,6 +7,7 @@
     "CaveFillMixin",
     "HangingLiquidMixin",
     "IslandGroundMixin",
+    "RegenPaceMixin",
     "RoughSurfaceMixin",
     "UndersideFacesMixin"
   ],

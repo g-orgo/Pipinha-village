@@ -724,7 +724,7 @@ _version = 5
 		# 2.0 = 200%
 		# 
 		# Does nothing on a dedicated server.
-		surfaceRegenMaxDistancePercent = "-1.0"
+		surfaceRegenMaxDistancePercent = "1.5"
 		#
 		# How should distant generator progress be displayed? 
 		# 

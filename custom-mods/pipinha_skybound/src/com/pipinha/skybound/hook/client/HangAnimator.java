@@ -4,8 +4,10 @@ import com.mojang.logging.LogUtils;
 import com.oe.rehooked.entities.hook.HookEntity;
 import com.oe.rehooked.utils.PositionHelper;
 import com.pipinha.skybound.hook.HookMove;
+import com.pipinha.skybound.hook.mixin.SkyhookPoseInvoker;
 import com.pipinha.skybound.stature.client.Stature;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.WeakHashMap;
@@ -38,21 +40,18 @@ public final class HangAnimator {
     /** Punchy Moves plays an attack for longer than the game swings the arm. */
     private static final float BUSY_LINGER = 8.0F;
     private static final float GRIP_FOLLOW_TICKS = 3.0F;
-    private static final float DRIFT_FOLLOW_TICKS = 5.0F;
-    /** Blocks per tick: under the first nothing is moving, and between the others holding on replaces hauling. */
+    private static final float SPEED_FOLLOW_TICKS = 5.0F;
+    /** Blocks of chain per tick: under the first the player hangs still, and from the second on it is all moving. */
     private static final float STILL_SPEED = 0.02F;
     private static final float FULL_MOVE_SPEED = 0.12F;
-    private static final float REEL_FROM = 0.2F;
-    private static final float REEL_TO = 0.4F;
-    /** Blocks hauled by one pull of the arm, and the fastest hauling the arm follows. */
-    private static final float STRIDE = 1.8F;
-    private static final float STRIDE_SPEED = 0.18F;
     /** The model stands on y 24, and the game lifts it this much more. */
     private static final float FEET_Y = 24.016F;
 
     private static boolean inGui;
 
     private final HangPose pose = new HangPose();
+    private final Map<HookEntity, Chain> chains = new HashMap<>();
+    private int chainTick;
     private float time;
     private float progress;
     private float freeHandTime;
@@ -61,9 +60,15 @@ public final class HangAnimator {
     private float bodyYaw;
     private boolean hanging;
     private Vec3 pull = new Vec3(0.0, 1.0, 0.0);
-    private Vec3 drift = Vec3.ZERO;
     @Nullable
     private Vector3f palm;
+
+    /** The chain of one hook: its length, how much of it went by in the last tick, and the same followed smoothly. */
+    private static final class Chain {
+        double length;
+        float change;
+        float speed;
+    }
 
     private HangAnimator(float time) {
         this.time = time;
@@ -144,32 +149,52 @@ public final class HangAnimator {
             float partial) {
         Vec3 shoulder = player.getPosition(partial).add(0.0, 22.0 * Stature.playerPixel(player), 0.0);
         Vec3 toHooks = Vec3.ZERO;
-        // Against the hooks and not the world, so a flying ship carrying both is no movement.
-        Vec3 moved = player.position().subtract(player.xo, player.yo, player.zo);
         for (HookEntity hook : hooks) {
             toHooks = toHooks.add(hook.getPosition(partial).subtract(shoulder).normalize());
-            moved = moved.subtract(hook.position().subtract(hook.xo, hook.yo, hook.zo).scale(1.0 / hooks.size()));
         }
         toHooks = toHooks.scale(1.0 / hooks.size());
         this.pull = starts ? toHooks : this.pull.lerp(toHooks, 1.0 - Math.exp(-elapsed / GRIP_FOLLOW_TICKS));
-        this.drift = starts ? moved : this.drift.lerp(moved, 1.0 - Math.exp(-elapsed / DRIFT_FOLLOW_TICKS));
+        this.measureChains(player, hooks, starts);
 
-        float speed = (float) this.drift.length();
-        float along = (float) this.drift.dot(player.getViewVector(partial));
-        float move = Mth.clamp(Math.max(Math.abs(along) - STILL_SPEED, 0.0F) / (FULL_MOVE_SPEED - STILL_SPEED),
-                0.0F, 1.0F) * Mth.sign(along);
-        this.pose.move = move;
-        this.pose.reel = smooth(Mth.clamp((speed - REEL_FROM) / (REEL_TO - REEL_FROM), 0.0F, 1.0F));
-        this.pose.phase = Mth.frac(this.pose.phase + Math.min(Math.abs(along), STRIDE_SPEED) * elapsed / STRIDE);
-        if (speed > STILL_SPEED) {
-            this.toModel(this.drift.scale(1.0 / speed), this.pose.way);
+        float speed = 0.0F;
+        float follow = 1.0F - (float) Math.exp(-elapsed / SPEED_FOLLOW_TICKS);
+        for (Chain chain : this.chains.values()) {
+            chain.speed = Mth.lerp(follow, chain.speed, chain.change);
+            speed = Math.max(speed, Math.abs(chain.speed));
         }
-        this.reach(speed > STILL_SPEED ? this.drift.scale(move * 0.9 / speed) : Vec3.ZERO);
+        this.pose.moving = smooth(Mth.clamp((speed - STILL_SPEED) / (FULL_MOVE_SPEED - STILL_SPEED), 0.0F, 1.0F));
+        this.reach();
     }
 
-    /** The hand goes to the chain, a little over the shoulder, and on the way of the movement takes the one ahead. */
-    private void reach(Vec3 ahead) {
-        Vector3f grip = this.toModel(this.pull.add(ahead).add(0.0, 0.55, 0.0), this.pose.grip);
+    /**
+     * By the length of the chain and not by the place of the player, so that no contraption counts as movement, of Sable
+     * or of Create, flying or turning with both.
+     */
+    private void measureChains(Player player, List<HookEntity> hooks, boolean starts) {
+        int ticks = player.tickCount - this.chainTick;
+        if (starts || ticks < 0) {
+            this.chains.clear();
+        } else if (ticks == 0) {
+            return;
+        }
+        this.chainTick = player.tickCount;
+        this.chains.keySet().retainAll(hooks);
+        for (HookEntity hook : hooks) {
+            double length = hook.position().distanceTo(player.position());
+            Chain chain = this.chains.get(hook);
+            if (chain == null) {
+                chain = new Chain();
+                this.chains.put(hook, chain);
+            } else {
+                chain.change = (float) (length - chain.length) / ticks;
+            }
+            chain.length = length;
+        }
+    }
+
+    /** The hand goes to the chain, a little over the shoulder. */
+    private void reach() {
+        Vector3f grip = this.toModel(this.pull.add(0.0, 0.55, 0.0), this.pose.grip);
         float side = this.pose.side;
         grip.add(side * 0.15F, 0.0F, -0.2F).normalize();
         // An arm goes across the chest in front of the face, and hardly behind the back.
@@ -213,6 +238,7 @@ public final class HangAnimator {
         if (PUNCHY) {
             Punchy.settleRoot(model, weight);
         }
+        this.ride(player, model, headYaw, headPitch);
         Vector3f hand = this.pose.apply(model, weight, headYaw, headPitch);
         model.hat.copyFrom(model.head);
         model.jacket.copyFrom(model.body);
@@ -222,6 +248,27 @@ public final class HangAnimator {
         model.rightPants.copyFrom(model.rightLeg);
         if (!inGui) {
             this.palm = hand;
+        }
+    }
+
+    /** The pose Create gives to who rides a rope of Simulated, asked of Create itself and put aside. */
+    private void ride(AbstractClientPlayer player, PlayerModel<?> model, float headYaw, float headPitch) {
+        // Create poses nobody while the game is paused: the last pose stays.
+        if (this.pose.moving <= 0.0F || Minecraft.getInstance().isPaused()) {
+            return;
+        }
+        ModelPart[] parts = {model.head, model.body, model.rightArm, model.leftArm, model.rightLeg, model.leftLeg};
+        ModelPart[] before = new ModelPart[parts.length];
+        for (int i = 0; i < parts.length; i++) {
+            before[i] = new ModelPart(List.of(), Map.of());
+            before[i].copyFrom(parts[i]);
+        }
+        model.head.resetPose();
+        model.head.setRotation(headPitch * Mth.DEG_TO_RAD, headYaw * Mth.DEG_TO_RAD, 0.0F);
+        SkyhookPoseInvoker.pipinha$setHangingPose(player.getMainArm() == HumanoidArm.RIGHT, model);
+        this.pose.ride(model);
+        for (int i = 0; i < parts.length; i++) {
+            parts[i].copyFrom(before[i]);
         }
     }
 

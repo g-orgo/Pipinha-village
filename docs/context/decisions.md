@@ -2397,3 +2397,30 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Não precisa**: vácuo e líquidos no vazio (só excluem os chunks da nave, e o Create não tem), agachar (o Create não recusa a pose), rede sobrecarregada (não há rede girando dentro da contraption), Âncora Celeste (não tomba), trem no mapa e em chunk descarregado (o próprio Create faz).
 - **Verificação**: build; mixins do ParCool e o acesso ao campo do nível aplicados com o Mixin 0.8.7 e verificador de bytecode; conta de posição contra a do Create, 2000 casos, desvio de 0,001 bloco; testes dos scripts em `tools/pack_tools/js_harness`. Não visto no jogo; logs `[parcoolsable]`, `[npcsAboard]`, `[home]`, `[voidfall]` e `Create contraption`.
 - **Reverter**: pelo git, recompilar `pipinha_skybound`, `pipinha_curiosfix` e `pipinha_freelook`.
+
+#### 2026-12-31: andar na corrente do gancho usa a animação da corda do Simulated (pedido do dono)
+- **Pedido**: a pose parada na corrente ficou boa, a de andar ficou horrível; usar a mesma animação das cordas do Simulated.
+- **Decisão** (`pipinha_skybound`, pacote `hook`): saem as poses de puxar, soltar corrente e recolhido rápido. Em qualquer movimento na corrente o corpo recebe a pose da tirolesa do Simulated, que é a `setHangingPose` do Create, chamada direto (`SkyhookPoseInvoker`) e não copiada. A parada continua igual. A mão livre segue usando item e atacando.
+- **Andando ou parado**: medido pelo comprimento da corrente, que não muda quando a contraption leva ou gira o jogador. Vale para gancho no mundo, no Sable e no Create.
+- **Fora**: a escalada com as duas mãos, que aparece ao subir a corda de mãos vazias, é do Climbable Ropes e ocuparia a mão principal, que o dono pediu livre.
+- **Verificação**: build; fora do jogo, com o modelo do Minecraft, a parada saiu igual à anterior em 3000 casos e a de andar igual à do Create em 800 quadros (diferença menor que 0,0001 pixel); mixin aplicado à classe real do Create com o Mixin 0.8.7. Não visto no jogo. Exige reiniciar o jogo.
+- **Reverter**: pelo git, `HangPose`, `HangAnimator` e `pipinha_skybound.hook.mixins.json`, apagar o `SkyhookPoseInvoker` e recompilar.
+
+#### 2026-12-31: neve encostada na slab, sem camada flutuando (pedido do dono)
+- **Pedido**: a camada fina de neve às vezes flutua sobre a slab; deve acompanhar a slab ou não estar lá.
+- **Causa**: nevando de novo no mesmo ponto, o Snow! Real Magic! trocava a slab pela versão coberta dele (`snowrealmagic:slab`, com a neve já encostada) e a primeira camada ficava sobrando em cima. No save, 7.269 casos em 220 das 813 regiões.
+- **Decisão**: a neve encostada fica e a camada que sobra sai. A tag `snow_layer_cannot_survive_on` (`kubejs/data/minecraft`) impede neve nova sobre a slab já coberta; o `SnowRealMagicSlabMixin` não troca a slab que já tem neve em cima; o `SnowOnSlabs` tira a camada que sobra quando o chunk carrega (os dois no `pipinha_lostcityfix`).
+- **Desempenho**: nada por tick nem no desenho. No carregamento, só a seção que tem slab coberta é percorrida.
+- **Outras coberturas**: folhas caídas, pétalas e trevos já descem com a slab; líquen, teia e flores de azaleia só aparecem presos em parede ou teto. Nenhum tapete de musgo sobre slab nas regiões lidas.
+- **Verificação**: build; mixin aplicado à classe real com o Mixin 0.8.7; contagem no save, só leitura. Não visto no jogo; log `[snowslab]`. Exige reiniciar o jogo.
+- **Reverter**: pelo git, apagar a tag, os 2 arquivos Java e o `pipinha_lostcityfix.snow.mixins.json`, voltar o `neoforge.mods.toml` e recompilar. A neve já retirada não volta.
+
+#### 2026-12-31: Distant Horizons refazendo LOD longe da vista, sem pausa (lag, pedido do dono)
+- **Medido** com o jogo aberto (sessão das 02:21): placa de vídeo sobrando (espera de 0 a 2% no render), Render thread em 91 a 93% de um núcleo e `DH-Regen Queue` em 97 a 99% de outro, com 38 min de CPU acumulados. O G1 marcava em 51% do tempo com 3 threads, porque o heap vivo é de 5,4 GB em 6,8 GB. 3,4 GB do jogo estavam em swap.
+- **Causa da thread**: `FullDataUpdatePropagatorV2` repete a consulta ao banco sem pausa enquanto as seções mais próximas já estão em geração. Com `SURFACE_THEN_CHUNKS`, `INTERNAL_SERVER` (desde 2026-12-23) e `surfaceRegenMaxDistancePercent = -1.0` (sem limite), havia 95.231 seções na fila, nenhuma a menos de 3.200 blocos, com raio visível de 800. O servidor gerava e gravava chunks de verdade para isso.
+- **Decisão**: `surfaceRegenMaxDistancePercent = 1.5` (1.200 blocos com raio 50, cobre as diagonais do que se vê) e `RegenPaceMixin` (`pipinha_skybound`, pacote `lod`), 2 s de pausa entre consultas na própria thread. No Vácuo o raio sobe para 500 e a geração volta, já com a pausa.
+- **Não é novo**: a mesma thread já ocupava 79% de um núcleo em 2026-12-27 e 8% em 2026-12-29. Não está provado que ela explique sozinha a queda de FPS.
+- **A base continua mais pesada**: 7 a 13 fps nela contra 11 a 35 fora, na mesma sessão. Em 2026-12-27 já eram 5 a 18.
+- **RAM**: heap ao entrar no mundo igual ao de 26 a 30/12 (5,3 GB); nenhum vazamento novo. Fora do jogo, 22 processos do Claude Code somavam 2,2 GB.
+- **Verificação**: build, conteúdo do jar e consulta numa cópia do banco. Não visto no jogo. Exige reiniciar o jogo.
+- **Reverter**: voltar o valor para `-1.0`, apagar o `RegenPaceMixin` (classe e linha do `lod.mixins.json`) e recompilar.

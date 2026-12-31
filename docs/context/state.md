@@ -151,6 +151,7 @@ sturdy_farmland = "terra arada -> farmland, aspersores -> ar"
 - Contraption do Create em tudo que valia só para a do Sable (2026-12-31, `pipinha_skybound`, pacote `hull`): lista do que entrou e do que não coube em `decisions.md`. Não visto no jogo.
 - Agachar a bordo de contraption em movimento baixa a câmera (2026-12-30, `pipinha_skybound`, `PoseRoom`). Não visto no jogo.
 - Animais de 1 bloco de largura ou mais sobem escadas (2026-12-30, `pipinha_deerfix`, `StairRide`). Não visto no jogo.
+- Neve encostada nas slabs, sem camada flutuando (2026-12-31, `pipinha_lostcityfix`, `SnowOnSlabs`). Não visto no jogo.
 - Slabs do Terrain Slabs dropam a própria slab, sem Toque Suave (2026-12-30, 50 loot tables em `kubejs/data/terrain_slabs`). Não visto no jogo.
 - Missão "Construção de barcos" fora do capítulo Transporte (2026-12-30); "Içar velas" fica no Capítulo II. Não visto no jogo.
 - Decoração MOA, Beyond Outdoors e This Rocks! (2026-12-28): textos em pt-BR dos 10 mods, receitas e loot tables legados dos MOA consertados, 224 itens de lã novos na tag de presentes `#society:sheep_products`, 79 móveis e enfeites no Carpinteiro (vitrines sazonais e do dia), containers novos reconhecidos pelo `emptyContainerLoot.js`, dica `home_decor_blend` e textos do menu; aguarda teste do dono.

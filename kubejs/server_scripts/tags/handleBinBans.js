@@ -218,6 +218,8 @@ ServerEvents.tags("item", (e) => {
     "functionalstorage:diamond_upgrade",
     "functionalstorage:netherite_upgrade",
     "vintagedelight:wild_peanuts",
+    "parcool:grappling_hook",
+    "parcool:hook",
     "paraglider:heart_container",
     "create_central_kitchen:cooking_guide",
     "crabbersdelight:crab_trap",

@@ -72,7 +72,7 @@ const CHEST_RULES = {
   combatSetDefense: 7,
   maxCombatSetDefense: 11,
   // Curios slots that are tools or pack utilities, not something worn
-  cosmeticDenySlots: ["chat_color", "card", "bank_meter", "calendarslot", "crafting_on_a_stick", "hook", "fish_radar"],
+  cosmeticDenySlots: ["chat_color", "card", "bank_meter", "calendarslot", "crafting_on_a_stick", "hook", "pendulum_hook", "fish_radar"],
   cosmeticDenyIds: ["minecraft:lantern", "minecraft:soul_lantern", "meadow:oil_lantern", "minecraft:elytra"],
   // backpacks only come from the bonus chest (decision 2026-10-10); creative and debug items never drop
   cosmeticDenyWords: ["backpack", "creative", "debug", "spawn_egg"],

@@ -95,7 +95,8 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 + Paraglider e Gancho de Madeira agora fazem parte do Capítulo I e são exigidos para abrir o Capítulo II; e o gancho tem receita
 + O parkour e o paraglider agora gastam a mesma barra de estamina; as habilidades de estamina, nas árvores de Parkour e de Criação, e os Stamina Vessels fazem o primeiro raio dela durar mais
 + O paraglider tem um slot próprio no Curios: segure Espaço na queda para abrir e desacelerar a queda, sem ocupar a hotbar; só abre quando não há bloco a até 3 blocos abaixo ou meio bloco para os lados, contando qualquer contraption (barco, trem, elevador)
-+ Os únicos ganchos agora são os que você veste no slot do Curios, do de madeira ao melhor: os do ParCool e do Critters and Companions saíram das receitas e das lojas
++ Os ganchos do pack agora são os que você veste no Curios, do de madeira ao melhor, cada tipo no seu slot: o do Critters and Companions saiu das receitas e das lojas
++ Gancho de Pêndulo: em vez de puxar, ele balança você como um pêndulo. Vem de presente na missão do primeiro gancho, tem slot próprio no Curios e a tecla X lança e solta
 + O gancho agora prende em barcos voadores e em qualquer construção que se mexe, como trens, elevadores, pistões e carrinhos, puxa você até lá e acompanha o movimento
 + Disparar um gancho sem Shift só solta os ganchos antigos quando o novo gancho prende; se errar, os antigos ficam. Segure Shift para manter os antigos e ficar pendurado entre eles; com todos os ganchos em uso, cede o mais perto da sua mira na direção em que você olha, e não mais sempre o primeiro
 + Pendurado em dois ou mais ganchos, mire em um deles e segure W para mover seu ponto de espera para mais perto, ou S para mais longe; dá para desligar em Mods > Pipinha Skybound > Configurar
@@ -134,7 +135,7 @@ Para aproveitar ao máximo o que a 1.21.1 traz, todo mundo novo é um mapa de il
 
 + Conectores de Corda e Guinchos de Corda agora seguram até 3 cordas ao mesmo tempo, cada uma independente
 + Corda nova presa num conector ou guincho que já tem outras nasce com a tensão da mais esticada das duas pontas, em vez de frouxa
-+ O mapa grande (M) mostra todas as contraptions, do Sable e do Create, com direção, altitude e velocidade, mesmo sem bloco de claim (os trens aparecem com os trilhos deles); no minimapa elas não aparecem
++ O minimapa e o mapa grande (M) desenham todas as contraptions, do Sable e do Create, vistas de cima, com os blocos, o tamanho e o giro delas, mesmo sem bloco de claim (os trens aparecem com os trilhos deles); no mapa grande, o mouse em cima mostra altitude e velocidade
 + Parkour em tudo que se mexe: pendure-se, suba e corra pela parede de barcos voadores, trens, elevadores e qualquer outra contraption, e vá junto com ela
 + MOA: ART: instrumentos, quadros e esculturas para decorar a casa
 + MOA: BATH: banheiros completos com banheiras, cubas, chuveiros, toalhas e roupões

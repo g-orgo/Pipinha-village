@@ -22,7 +22,7 @@ Um... the &6Sky Loop&r is mine. I mean, I made it. It catches whoever falls into
 
 = 3B7E15D94C2A6F08 haruna
 Whoever travels needs to know the way back. Type &6/sethome&r in the chat to mark your home where you stand. From then on, &6/home&r brings you back from anywhere. | Quem viaja precisa saber voltar. Digite &6/sethome&r no chat para marcar sua casa onde você está. Depois, &6/home&r traz você de volta de qualquer lugar.
-It also works on a &6boat or airship&r: the home moves along with it. Each player has one home, and using &6/sethome&r again changes the place. | Também funciona num &6barco ou estrutura voadora&r: a casa vai junto com ele. Cada jogador tem uma casa, e usar &6/sethome&r de novo troca o lugar.
+It also works on a &6boat, airship, train or elevator&r: the home moves along with it. Each player has one home, and using &6/sethome&r again changes the place. | Também funciona num &6barco, estrutura voadora, trem ou elevador&r: a casa vai junto com ele. Cada jogador tem uma casa, e usar &6/sethome&r de novo troca o lugar.
 &aDo this right at the start.&r The first trip is usually a jump from the boat to the nearest island. Use &6/sethome&r on the deck first. This time, the boat will wait for you. | &aFaça isso logo no começo.&r A primeira viagem costuma ser um pulo do barco para a ilha mais próxima. Use &6/sethome&r no convés antes. Desta vez, o barco espera por você.
 
 = 27D3A90C5E814B6F haruna

@@ -3,9 +3,7 @@ global.removedItems = [
   "numismatics:salepoint",
   // Replaced by the vanilla mule (entities/vineryMuleToVanilla.js)
   "vinery:mule_spawn_egg",
-  // ReHooked has the only grappling hooks of the pack (itemEvents/removedHooks.js)
-  "parcool:grappling_hook",
-  "parcool:hook",
+  // The pack's hooks are ReHooked's and ParCool's pendulum hook (itemEvents/removedHooks.js)
   "crittersandcompanions:grappling_hook",
   // 2.0 TODO - rename to new item
   "veggiesdelight:lasagna_pan",

@@ -1,7 +1,7 @@
 #!/bin/sh
 # Builds pipinha_curiosfix-1.0.0.jar inside a detached JDK 21 container (no local JDK needed)
 # and copies it to the instance mods folder. Usage: sh build.sh
-# Compiles against the NeoForge (with its bundled MixinExtras), Sable, Create, Curios, TrashSlot, Balm, Sodium Dynamic Lights Quark, Redomesticate, KubeJS, Horseman, Simple Hats, Paraglider, Punchy! Moves, Beachparty and Legendary Survival Overhaul jars (mods/), so rebuild after updating them.
+# Compiles against the NeoForge (with its bundled MixinExtras), Sable, Create, Curios, TrashSlot, Balm, Sodium Dynamic Lights Quark, Redomesticate, KubeJS, Horseman, Simple Hats, Paraglider, ParCool, Punchy! Moves, Beachparty and Legendary Survival Overhaul jars (mods/), so rebuild after updating them.
 set -eu
 
 MOD_NAME=pipinha_curiosfix
@@ -43,6 +43,7 @@ CP=$CP:/mods/curios-neoforge-9.5.1+1.21.1.jar:/mods/trashslot-neoforge-1.21.1-21
 CP=$CP:/mods/sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar:/mods/Quark-4.1-488.jar
 CP=$CP:/mods/redomesticate-2.0.2+1.21.1-neoforge.jar:/mods/kubejs-neoforge-2101.7.2-build.381.jar:/mods/horseman-neoforge-1.21.1-1.5.13.jar:/mods/simplehats-neoforge-1.21.1-0.4.1.jar
 CP=$CP:/mods/Paraglider-neoforge-21.1.5.jar:/mods/punchy-moves-1.0.8-neoforge-1.21.1.jar:/mods/letsdo-beachparty-neoforge-2.1.5.jar
+CP=$CP:/mods/ParCool-1.21.1-4.0.2.0.jar
 CP=$CP:/mods/legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar
 CP=$CP:$(find /opt/libs -name "*.jar" | while read -r j; do jar tf "$j" >/dev/null 2>&1 && printf "%s:" "$j"; done)
 mkdir -p /src/out/classes

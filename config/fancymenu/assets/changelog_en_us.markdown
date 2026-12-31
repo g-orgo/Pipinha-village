@@ -95,7 +95,8 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 + Paraglider and Wooden Hook are now part of Chapter I and required to open Chapter II; and the hook can be crafted
 + Parkour and the paraglider now share a single stamina bar; the Stamina skills, in the Parkour and Husbandry trees, and Stamina Vessels make its first bolt last longer
 + The paraglider has its own Curios slot: hold Space while falling to open it and slow your fall, without taking up your hotbar; it only opens when there is no block within 3 blocks below or half a block to the sides, counting any contraption (boat, train, elevator)
-+ The only grappling hooks are now the ones worn in the Curios slot, from wood to the best: the hooks from ParCool and Critters and Companions are gone from recipes and shops
++ The pack's hooks are now the ones worn in Curios, from wood to the best, each kind in its own slot: the one from Critters and Companions is gone from recipes and shops
++ Pendulum Hook: instead of pulling, it swings you like a pendulum. It comes as a gift from the first hook quest, has its own Curios slot, and X throws it and lets go
 + The hook now grabs flying boats and any build that moves, such as trains, elevators, pistons and carts, pulls you in and follows the movement
 + Firing a hook without Shift releases the old hooks only when the new hook catches; if it misses, the old ones stay. Hold Shift to keep the older hooks and hang between them; with every hook in use, the one closest to your aim in the direction you are looking makes room, no longer always the first
 + Hanging from two or more hooks, aim at one of them and hold W to move your hanging point closer, or S to move it farther away; it can be turned off in Mods > Pipinha Skybound > Config
@@ -134,7 +135,7 @@ To make the most of what 1.21.1 brings, every new world is a floating islands ma
 
 + Rope Connectors and Rope Winches now hold up to 3 ropes at once, each one independent
 + A new rope tied to a connector or winch that already holds others starts as tight as the tightest one on either end, instead of loose
-+ The large map (M) shows every contraption, of Sable and of Create, with heading, altitude and speed, even without a claim block (trains show up with their tracks); they do not show on the minimap
++ The minimap and the large map (M) draw every contraption, of Sable and of Create, seen from above, with its blocks, size and turn, even without a claim block (trains show up with their tracks); on the large map, hover over one to see its altitude and speed
 + Parkour on everything that moves: hang from, climb and run along the walls of flying boats, trains, elevators and any other contraption, and go along with it
 + MOA: ART: instruments, paintings and sculptures to decorate the house
 + MOA: BATH: complete bathrooms with bathtubs, sinks, showers, towels and bathrobes

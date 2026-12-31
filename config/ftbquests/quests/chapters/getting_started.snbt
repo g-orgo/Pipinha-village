@@ -697,6 +697,14 @@
 					id: "numismatics:cog"
 				}
 				type: "item"
+			}
+			{
+				id: "2D7A40F6B8913CE5"
+				item: {
+					count: 1
+					id: "parcool:grappling_hook"
+				}
+				type: "item"
 			}]
 			size: 1.5d
 			tasks: [{

@@ -2447,3 +2447,18 @@ Se o servidor ficar 90 s sem completar um tick, grava a pilha de todas as thread
 - **Limites**: contraption que o servidor descarregou não aparece, como antes. Trem segue com o desenho do Create.
 - **Verificação**: as classes do jar rodadas fora do jogo com a ponte e os dois dirigíveis do save (área desenhada igual à do Sable, com menos de 1 bloco de diferença); os mixins aplicados de verdade nas classes dos mods. Não visto no jogo; o log `[shipMap] drew` diz o tamanho e o tempo de cada desenho.
 - **Reverter**: pelo git, o pacote `shipmap`, o `pipinha_skybound.shipmap.mixins.json` e os textos, e recompilar.
+
+#### 2026-12-31: Gancho de Pêndulo, o gancho do ParCool de volta (pedido do dono)
+
+- **Pedido**: reativar o gancho do ParCool, com identidade que remeta ao movimento de pêndulo, de presente na missão em que o jogador faz o primeiro gancho e com slot próprio no Curios. Revoga a parte do ParCool em "só o gancho do ReHooked" (2026-12-27); o do Critters segue fora.
+- **Nome**: `parcool:grappling_hook` é "Gancho de Pêndulo" / "Pendulum Hook", e a peça `parcool:hook` é "Ponta de Gancho" / "Hook Tip". O ícone do slot vazio é um gancho na corda com o arco do balanço. A textura do item não mudou.
+- **Presente**: segunda recompensa da missão "De ilha em ilha" (`2D7A40F6B8913CE5`). Quem já concluiu a missão pode resgatar. As receitas do mod voltaram, para quem perder o seu.
+- **Slot** (`pipinha_curiosfix`, pacote `pendulum`): `pendulum_hook`, separado do slot `hook`. O ParCool só aceitava o gancho na mão principal; vestido, a tecla X lança e solta (categoria do ReHooked, que a câmera livre já silencia). Na mão, atacar continua funcionando.
+- **Usar**: preso na corda, o botão de usar só puxa o jogador; não coloca bloco nem usa o item da mão.
+- **Terceira pessoa** (`pipinha_freelook`, `parcool/GrappleMixin`): sai para a mira, como o do ReHooked.
+- **Já valia**: prende em contraption do Sable e do Create (`pipinha_skybound`, 2026-12-31) e não se mistura com corda, gancho puxando ou paraglider aberto.
+- **Limite**: o marcador de onde o gancho vai prender só aparece com ele na mão, para não ficar sempre na tela de quem o veste.
+- **Config**: `action.parcool.grapple` com `available = true` em `config/parcool-server.toml` e no `serverconfig` do Solito solamente.
+- **Textos**: missão, dica `pendulum_hook`, menu inicial, e o slot do ReHooked em português, que dizia "Anzol", agora é "Gancho". A fonte da fala do `/sethome` em `quest_voices/prologue.txt` estava velha e foi igualada ao texto do jogo.
+- **Verificação**: jars compilados; os mixins aplicados à classe real do ParCool fora do jogo, junto com o do `pipinha_skybound`; `check_shops.py`, `check_profession_paths.py`, `gen_quest_voices.py`. Não visto no jogo; log `[pendulum]`.
+- **Reverter**: pelo git, recompilar `pipinha_curiosfix` e `pipinha_freelook`, e `available = false` no save.

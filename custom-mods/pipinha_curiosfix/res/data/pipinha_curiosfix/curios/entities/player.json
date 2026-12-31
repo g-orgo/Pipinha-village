@@ -1,4 +1,4 @@
 {
   "entities": ["minecraft:player"],
-  "slots": ["tools", "paraglider"]
+  "slots": ["tools", "paraglider", "pendulum_hook"]
 }

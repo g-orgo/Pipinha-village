@@ -3,6 +3,7 @@ package com.pipinha.curiosfix;
 import com.pipinha.curiosfix.client.CuriosDynamicLight;
 import com.pipinha.curiosfix.client.GliderSlotClient;
 import com.pipinha.curiosfix.client.LanternRenderer;
+import com.pipinha.curiosfix.client.PendulumKey;
 import com.pipinha.curiosfix.client.QuarkButtonsOnTop;
 import com.pipinha.curiosfix.client.TrashSlotCompat;
 import com.pipinha.curiosfix.client.TrashSlotDiagnostics;
@@ -52,6 +53,11 @@ public class CuriosFix {
             }
             if (paraglider) {
                 NeoForge.EVENT_BUS.register(GliderSlotClient.class);
+            }
+            // ParCool classes are only loaded when it is present.
+            if (ModList.get().isLoaded("parcool")) {
+                modBus.addListener(PendulumKey::register);
+                NeoForge.EVENT_BUS.register(PendulumKey.class);
             }
             modBus.addListener(this::onClientSetup);
         }

@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.pipinha.curiosfix.mixin.pendulum",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GrappleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

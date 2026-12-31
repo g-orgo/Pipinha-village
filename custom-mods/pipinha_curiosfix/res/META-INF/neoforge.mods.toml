@@ -32,6 +32,9 @@ config="pipinha_curiosfix.botania.mixins.json"
 [[mixins]]
 config="pipinha_curiosfix.paraglider.mixins.json"
 
+[[mixins]]
+config="pipinha_curiosfix.pendulum.mixins.json"
+
 [[dependencies.pipinha_curiosfix]]
 modId="neoforge"
 type="required"
@@ -146,6 +149,13 @@ side="CLIENT"
 
 [[dependencies.pipinha_curiosfix]]
 modId="legendarysurvivaloverhaul"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.pipinha_curiosfix]]
+modId="parcool"
 type="optional"
 versionRange="*"
 ordering="AFTER"

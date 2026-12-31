@@ -4,6 +4,7 @@
   "package": "com.pipinha.freelook.mixin.parcool",
   "compatibilityLevel": "JAVA_21",
   "client": [
+    "GrappleMixin",
     "ShoulderSurfingManagerMixin"
   ],
   "injectors": {
